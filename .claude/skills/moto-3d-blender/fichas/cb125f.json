@@ -1,0 +1,104 @@
+{
+ "moto": "cb125f",
+ "entrada": "privado/tripo/cb125f/modelo-3d-despiece-cb125f.glb",
+ "etiquetas": "garaje/etiquetas_3d/modelo-3d-despiece-cb125f.json",
+ "salida": "garaje/static/garaje/modelos/cb125f_tripo1.glb",
+ "fotos": "FOTOS_MODELADO_TRIPO/honda_cb_125f/referencia",
+ "distancia_ejes": 1.28,
+ "ruedas": {
+  "tras": {
+   "llanta": [
+    8
+   ],
+   "rin": [
+    13
+   ]
+  },
+  "del": {
+   "llanta": [
+    7
+   ],
+   "rin": [
+    10
+   ],
+   "disco": [
+    9
+   ]
+  }
+ },
+ "luces": [
+  {
+   "tipo": "faro",
+   "de": [
+    6,
+    0
+   ]
+  },
+  {
+   "tipo": "stop",
+   "de": [
+    5,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    1,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    2,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    3,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    4,
+    0
+   ]
+  }
+ ],
+ "placa": {
+  "parte": 31
+ },
+ "notas_forzar": {
+  "origen": "Tripo de UNA malla (sin despiezar): partes separadas con moto-3d-tripo/despiezar.py (ficha fichas/cb125f.py) y pre-etiquetadas; el usuario corrige en /garaje/etiquetar-3d/modelo-3d-despiece-cb125f/",
+  "simplificar": "Tripo de una malla ya liviano (62 mil caras): simplificar poco",
+  "14": "mordaza delantera dorada (fotos Galgo); la deduccion la daba como disco",
+  "33/36": "escape y motor negros en las fotos de la CB 125F MAX",
+  "34/35": "amortiguadores con resorte rojo (fotos); Tripo no separa resorte y cuerpo: todo rojo"
+ },
+ "simplificar": {
+  "ratio": 0.7,
+  "error": 0.0008
+ },
+ "forzar": {
+  "14": {
+   "0": "caliper/@dorado"
+  },
+  "33": {
+   "0": "escape/@oscuro"
+  },
+  "36": {
+   "0": "motor/@oscuro"
+  },
+  "34": {
+   "0": "amortiguador/@rojo"
+  },
+  "35": {
+   "0": "amortiguador/@rojo"
+  }
+ }
+}

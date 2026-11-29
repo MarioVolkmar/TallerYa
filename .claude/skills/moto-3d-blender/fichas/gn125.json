@@ -1,0 +1,94 @@
+{
+ "moto": "gn125",
+ "entrada": "privado/tripo/gn125/modelo-3d-despiece-gn125.glb",
+ "etiquetas": "garaje/etiquetas_3d/modelo-3d-despiece-gn125.json",
+ "salida": "garaje/static/garaje/modelos/gn125_tripo1.glb",
+ "fotos": "FOTOS_MODELADO_TRIPO/suzuki_gn_125/referencia",
+ "distancia_ejes": 1.295,
+ "ruedas": {
+  "tras": {
+   "llanta": [
+    9
+   ],
+   "rin": [
+    14
+   ]
+  },
+  "del": {
+   "llanta": [
+    8
+   ],
+   "rin": [
+    11
+   ],
+   "disco": [
+    10
+   ]
+  }
+ },
+ "luces": [
+  {
+   "tipo": "faro",
+   "de": [
+    6,
+    0
+   ]
+  },
+  {
+   "tipo": "stop",
+   "de": [
+    5,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    1,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    2,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    3,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    4,
+    0
+   ]
+  }
+ ],
+ "placa": {
+  "parte": 29
+ },
+ "notas_forzar": {
+  "origen": "Tripo de UNA malla (sin despiezar), girada 11 grados en planta: partes separadas con moto-3d-tripo/despiezar.py (ficha fichas/gn125.py) y pre-etiquetadas; el usuario corrige en /garaje/etiquetar-3d/modelo-3d-despiece-gn125/",
+  "simplificar": "Tripo de una malla ya liviano (65 mil caras): simplificar poco",
+  "tanque": "el bulto del tanque y de algunas tapas lo invento Tripo por las calcas de Suzuki (nota del usuario): se deja, no se corrige",
+  "31/32": "amortiguadores con resorte cromado (fotos)"
+ },
+ "simplificar": {
+  "ratio": 0.7,
+  "error": 0.0008
+ },
+ "forzar": {
+  "31": {
+   "0": "amortiguador/@cromo"
+  },
+  "32": {
+   "0": "amortiguador/@cromo"
+  }
+ }
+}

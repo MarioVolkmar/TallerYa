@@ -1,0 +1,89 @@
+{
+ "moto": "duke200",
+ "entrada": "privado/tripo/duke200/modelo-3d-despiece-duke200.glb",
+ "etiquetas": "garaje/etiquetas_3d/modelo-3d-despiece-duke200.json",
+ "salida": "garaje/static/garaje/modelos/duke200_tripo1.glb",
+ "fotos": "FOTOS_MODELADO_TRIPO/ktm_duke_200/referencia",
+ "distancia_ejes": 1.367,
+ "ruedas": {
+  "tras": {
+   "llanta": [
+    9
+   ],
+   "rin": [
+    14
+   ],
+   "disco": [
+    13
+   ]
+  },
+  "del": {
+   "llanta": [
+    8
+   ],
+   "rin": [
+    11
+   ],
+   "disco": [
+    10
+   ]
+  }
+ },
+ "luces": [
+  {
+   "tipo": "faro",
+   "de": [
+    3,
+    0
+   ]
+  },
+  {
+   "tipo": "stop",
+   "de": [
+    6,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    1,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    2,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    4,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    5,
+    0
+   ]
+  }
+ ],
+ "placa": {
+  "parte": 28
+ },
+ "notas_forzar": {
+  "origen": "Tripo de UNA malla: partes separadas con moto-3d-tripo/despiezar.py (fichas/duke200.py) y pre-etiquetadas; el usuario corrige en /garaje/etiquetar-3d/modelo-3d-despiece-duke200/",
+  "simplificar": "Tripo de una malla ya liviano: simplificar poco",
+  "colores": "chasis, basculante y rines naranja en las fotos: el visor no tiene material naranja; Tripo fundio el chasis en una pieza"
+ },
+ "simplificar": {
+  "ratio": 0.7,
+  "error": 0.0008
+ },
+ "forzar": {}
+}

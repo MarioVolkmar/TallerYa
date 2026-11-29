@@ -1,0 +1,95 @@
+{
+ "moto": "raider125",
+ "entrada": "privado/tripo/raider125/modelo-3d-despiece-raider125.glb",
+ "etiquetas": "garaje/etiquetas_3d/modelo-3d-despiece-raider125.json",
+ "salida": "garaje/static/garaje/modelos/raider125_tripo1.glb",
+ "fotos": "FOTOS_MODELADO_TRIPO/tvs_raider_125/referencia",
+ "distancia_ejes": 1.326,
+ "ruedas": {
+  "tras": {
+   "llanta": [
+    8
+   ],
+   "rin": [
+    13
+   ]
+  },
+  "del": {
+   "llanta": [
+    7
+   ],
+   "rin": [
+    10
+   ],
+   "disco": [
+    9
+   ]
+  }
+ },
+ "luces": [
+  {
+   "tipo": "faro",
+   "de": [
+    6,
+    0
+   ]
+  },
+  {
+   "tipo": "stop",
+   "de": [
+    5,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    1,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    2,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    3,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    4,
+    0
+   ]
+  }
+ ],
+ "placa": {
+  "parte": 30
+ },
+ "notas_forzar": {
+  "origen": "Tripo de UNA malla (sin despiezar): partes separadas con moto-3d-tripo/despiezar.py (ficha fichas/raider125.py) y pre-etiquetadas; el usuario corrige en /garaje/etiquetar-3d/modelo-3d-despiece-raider125/",
+  "simplificar": "Tripo de una malla ya liviano (63 mil caras): simplificar poco",
+  "14": "mordaza delantera oscura (la deduccion la da como disco)",
+  "32/33": "motor negro en las fotos (el escape queda metal: silenciador cromado)",
+  "ruedas": "las llantas de Tripo vienen ladeadas 2-3 grados respecto a su rin (geometria de Tripo, no se toca): la revision avisa cabeceo"
+ },
+ "simplificar": {
+  "ratio": 0.7,
+  "error": 0.0008
+ },
+ "forzar": {
+  "14": {
+   "0": "caliper/@oscuro"
+  },
+  "33": {
+   "0": "motor/@oscuro"
+  }
+ }
+}

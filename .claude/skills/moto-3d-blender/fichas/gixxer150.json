@@ -1,0 +1,97 @@
+{
+ "moto": "gixxer150",
+ "entrada": "privado/tripo/gixxer150/modelo-3d-despiece-gixxer150.glb",
+ "etiquetas": "garaje/etiquetas_3d/modelo-3d-despiece-gixxer150.json",
+ "salida": "garaje/static/garaje/modelos/gixxer150_tripo1.glb",
+ "fotos": "FOTOS_MODELADO_TRIPO/suzuki_gixxer_150/referencia",
+ "distancia_ejes": 1.335,
+ "ruedas": {
+  "tras": {
+   "llanta": [
+    8
+   ],
+   "rin": [
+    13
+   ]
+  },
+  "del": {
+   "llanta": [
+    7
+   ],
+   "rin": [
+    10
+   ],
+   "disco": [
+    9
+   ]
+  }
+ },
+ "luces": [
+  {
+   "tipo": "faro",
+   "de": [
+    6,
+    0
+   ]
+  },
+  {
+   "tipo": "stop",
+   "de": [
+    5,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    1,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    2,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    3,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    4,
+    0
+   ]
+  }
+ ],
+ "placa": {
+  "parte": 31
+ },
+ "notas_forzar": {
+  "origen": "Tripo de UNA malla (sin despiezar): partes separadas con moto-3d-tripo/despiezar.py (ficha fichas/gixxer150.py) y pre-etiquetadas; el usuario corrige en /garaje/etiquetar-3d/modelo-3d-despiece-gixxer150/",
+  "simplificar": "Tripo de una malla ya liviano (63 mil caras): simplificar poco",
+  "14": "mordaza negra; la deduccion la daba como disco",
+  "32/35": "escape y motor negros (fotos de la Gixxer 150)"
+ },
+ "simplificar": {
+  "ratio": 0.7,
+  "error": 0.0008
+ },
+ "forzar": {
+  "14": {
+   "0": "caliper/@oscuro"
+  },
+  "32": {
+   "0": "escape/@oscuro"
+  },
+  "35": {
+   "0": "motor/@oscuro"
+  }
+ }
+}

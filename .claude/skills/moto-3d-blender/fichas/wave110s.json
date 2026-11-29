@@ -1,0 +1,92 @@
+{
+ "moto": "wave110s",
+ "entrada": "privado/tripo/wave110s/modelo-3d-despiece-wave110s.glb",
+ "etiquetas": "garaje/etiquetas_3d/modelo-3d-despiece-wave110s.json",
+ "salida": "garaje/static/garaje/modelos/wave110s_tripo1.glb",
+ "fotos": "FOTOS_MODELADO_TRIPO/honda_wave_110s/referencia",
+ "distancia_ejes": 1.227,
+ "ruedas": {
+  "tras": {
+   "llanta": [
+    8
+   ]
+  },
+  "del": {
+   "llanta": [
+    7
+   ],
+   "rin": [
+    10
+   ],
+   "disco": [
+    9
+   ]
+  }
+ },
+ "luces": [
+  {
+   "tipo": "faro",
+   "de": [
+    6,
+    0
+   ]
+  },
+  {
+   "tipo": "stop",
+   "de": [
+    5,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    1,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    2,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    3,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    4,
+    0
+   ]
+  }
+ ],
+ "placa": {
+  "parte": 27
+ },
+ "notas_forzar": {
+  "origen": "Tripo de UNA malla (sin despiezar): partes separadas con moto-3d-tripo/despiezar.py (ficha fichas/wave110s.py) y pre-etiquetadas; el usuario corrige en /garaje/etiquetar-3d/modelo-3d-despiece-wave110s/",
+  "simplificar": "Tripo de una malla ya liviano (62 mil caras): simplificar poco",
+  "14": "mordaza delantera roja en las fotos (la deduccion la da como disco)",
+  "26": "escudo y piso negros (fotos)",
+  "13": "rin trasero FIJO (fuera de ruedas.tras): a Tripo le falta el aro arriba (sectores 45-120 grados, bajo el guardabarros); girando se veia el hueco dar vueltas"
+ },
+ "simplificar": {
+  "ratio": 0.7,
+  "error": 0.0008
+ },
+ "forzar": {
+  "14": {
+   "0": "caliper/@rojo"
+  },
+  "26": {
+   "0": "escudo/@negro_brillo"
+  }
+ }
+}

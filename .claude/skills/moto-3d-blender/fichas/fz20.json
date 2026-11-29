@@ -1,0 +1,97 @@
+{
+ "moto": "fz20",
+ "entrada": "privado/tripo/fz20/modelo-3d-despiece-fz20.glb",
+ "etiquetas": "garaje/etiquetas_3d/modelo-3d-despiece-fz20.json",
+ "salida": "garaje/static/garaje/modelos/fz20_tripo1.glb",
+ "fotos": "FOTOS_MODELADO_TRIPO/yamaha_fz_20/referencia",
+ "distancia_ejes": 1.334,
+ "ruedas": {
+  "tras": {
+   "llanta": [
+    8
+   ],
+   "rin": [
+    13
+   ]
+  },
+  "del": {
+   "llanta": [
+    7
+   ],
+   "rin": [
+    10
+   ],
+   "disco": [
+    9
+   ]
+  }
+ },
+ "luces": [
+  {
+   "tipo": "faro",
+   "de": [
+    6,
+    0
+   ]
+  },
+  {
+   "tipo": "stop",
+   "de": [
+    5,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    1,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    2,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    3,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    4,
+    0
+   ]
+  }
+ ],
+ "placa": {
+  "parte": 31
+ },
+ "notas_forzar": {
+  "origen": "Tripo de UNA malla (sin despiezar), girada 17 grados en planta: partes separadas con moto-3d-tripo/despiezar.py (ficha fichas/fz20.py) y pre-etiquetadas; el usuario corrige en /garaje/etiquetar-3d/modelo-3d-despiece-fz20/",
+  "simplificar": "Tripo de una malla ya liviano (63 mil caras): simplificar poco",
+  "14": "mordaza negra; la deduccion la daba como disco",
+  "32/35": "escape y motor negros en las fotos de la FZ 2.0"
+ },
+ "simplificar": {
+  "ratio": 0.7,
+  "error": 0.0008
+ },
+ "forzar": {
+  "14": {
+   "0": "caliper/@oscuro"
+  },
+  "32": {
+   "0": "escape/@oscuro"
+  },
+  "35": {
+   "0": "motor/@oscuro"
+  }
+ }
+}

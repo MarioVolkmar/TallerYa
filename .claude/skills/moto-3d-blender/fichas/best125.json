@@ -1,0 +1,90 @@
+{
+ "moto": "best125",
+ "entrada": "privado/tripo/best125/modelo-3d-despiece-best125.glb",
+ "etiquetas": "garaje/etiquetas_3d/modelo-3d-despiece-best125.json",
+ "salida": "garaje/static/garaje/modelos/best125_tripo1.glb",
+ "fotos": "FOTOS_MODELADO_TRIPO/suzuki_best_125/referencia",
+ "distancia_ejes": 1.23,
+ "ruedas": {
+  "tras": {
+   "llanta": [
+    8
+   ],
+   "rin": [
+    13
+   ]
+  },
+  "del": {
+   "llanta": [
+    7
+   ],
+   "rin": [
+    10
+   ],
+   "disco": [
+    9
+   ]
+  }
+ },
+ "luces": [
+  {
+   "tipo": "faro",
+   "de": [
+    3,
+    0
+   ]
+  },
+  {
+   "tipo": "stop",
+   "de": [
+    6,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    1,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    2,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    4,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    5,
+    0
+   ]
+  }
+ ],
+ "placa": {
+  "parte": 27
+ },
+ "notas_forzar": {
+  "origen": "Tripo de UNA malla: partes separadas con moto-3d-tripo/despiezar.py (fichas/best125.py) y pre-etiquetadas; el usuario corrige en /garaje/etiquetar-3d/modelo-3d-despiece-best125/",
+  "simplificar": "Tripo de una malla ya liviano: simplificar poco",
+  "14": "mordaza: la deduccion la daba como disco"
+ },
+ "simplificar": {
+  "ratio": 0.7,
+  "error": 0.0008
+ },
+ "forzar": {
+  "14": {
+   "0": "caliper/@oscuro"
+  }
+ }
+}

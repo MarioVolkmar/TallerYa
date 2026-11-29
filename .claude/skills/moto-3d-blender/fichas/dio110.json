@@ -1,0 +1,82 @@
+{
+ "moto": "dio110",
+ "entrada": "privado/tripo/dio110/modelo-3d-despiece-dio110.glb",
+ "etiquetas": "garaje/etiquetas_3d/modelo-3d-despiece-dio110.json",
+ "salida": "garaje/static/garaje/modelos/dio110_tripo1.glb",
+ "fotos": "FOTOS_MODELADO_TRIPO/honda_dio_110/referencia",
+ "distancia_ejes": 1.26,
+ "ruedas": {
+  "tras": {
+   "llanta": [
+    8
+   ],
+   "rin": [
+    12
+   ]
+  },
+  "del": {
+   "llanta": [
+    7
+   ],
+   "rin": [
+    10
+   ]
+  }
+ },
+ "luces": [
+  {
+   "tipo": "faro",
+   "de": [
+    3,
+    0
+   ]
+  },
+  {
+   "tipo": "stop",
+   "de": [
+    6,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    1,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    2,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    4,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    5,
+    0
+   ]
+  }
+ ],
+ "placa": {
+  "parte": 23
+ },
+ "notas_forzar": {
+  "origen": "Tripo de UNA malla: partes separadas con moto-3d-tripo/despiezar.py (fichas/dio110.py) y pre-etiquetadas; el usuario corrige en /garaje/etiquetar-3d/modelo-3d-despiece-dio110/",
+  "simplificar": "Tripo de una malla ya liviano: simplificar poco"
+ },
+ "simplificar": {
+  "ratio": 0.7,
+  "error": 0.0008
+ },
+ "forzar": {}
+}

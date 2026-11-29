@@ -1,0 +1,97 @@
+{
+ "moto": "hunk150",
+ "entrada": "privado/tripo/hunk150/modelo-3d-despiece-hunk150.glb",
+ "etiquetas": "garaje/etiquetas_3d/modelo-3d-despiece-hunk150.json",
+ "salida": "garaje/static/garaje/modelos/hunk150_tripo1.glb",
+ "fotos": "FOTOS_MODELADO_TRIPO/hero_hunk_150/referencia",
+ "distancia_ejes": 1.325,
+ "ruedas": {
+  "tras": {
+   "llanta": [
+    9
+   ],
+   "rin": [
+    14
+   ]
+  },
+  "del": {
+   "llanta": [
+    8
+   ],
+   "rin": [
+    11
+   ],
+   "disco": [
+    10
+   ]
+  }
+ },
+ "luces": [
+  {
+   "tipo": "faro",
+   "de": [
+    6,
+    0
+   ]
+  },
+  {
+   "tipo": "stop",
+   "de": [
+    5,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    1,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    2,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    3,
+    0
+   ]
+  },
+  {
+   "tipo": "direccional",
+   "de": [
+    4,
+    0
+   ]
+  }
+ ],
+ "placa": {
+  "parte": 31
+ },
+ "notas_forzar": {
+  "origen": "Tripo de UNA malla (sin despiezar): partes separadas con moto-3d-tripo/despiezar.py (ficha fichas/hunk150.py) y pre-etiquetadas; el usuario corrige en /garaje/etiquetar-3d/modelo-3d-despiece-hunk150/",
+  "simplificar": "Tripo de una malla ya liviano (63 mil caras): simplificar poco",
+  "32/35": "escape y motor negros (fotos de la Hunk 150)",
+  "15": "mordaza negra; la deduccion la daba como disco"
+ },
+ "simplificar": {
+  "ratio": 0.7,
+  "error": 0.0008
+ },
+ "forzar": {
+  "15": {
+   "0": "caliper/@oscuro"
+  },
+  "32": {
+   "0": "escape/@oscuro"
+  },
+  "35": {
+   "0": "motor/@oscuro"
+  }
+ }
+}
