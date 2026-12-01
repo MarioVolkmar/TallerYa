@@ -14,6 +14,14 @@ Leer cuando haga falta (no de entrada):
 - `referencia/visor.md`: contrato con `moto3d/glb.js` (lados, llantas torneadas, extras por nodo), verificar en la página
   y capturar con el panel oculto.
 
+## Tripo de UNA malla → «modelo completo» (15 motos, 28-nov-2026)
+
+Si el GLB es una sola malla sin textura (~1 MB) y va al modo «modelo completo»: **leer `referencia/una-malla.md`** (pasos, giro
+y nivelado, medir ruedas, ficha de corte → `despiezar.py` → pre-etiquetas → armado con `moto-3d-blender`, trampas). Una vuelta:
+`bash scripts/una_malla/vuelta.sh <moto> <T> <informe>` (renumera la ficha de armado; `solo-armado` no toca etiquetas).
+Revisar después con la skill `revisar-3d`. La geometría de Tripo no se cambia (ver «Reglas» de `moto-3d-blender`); única excepción: enderezar ruedas ladeadas con un giro
+rígido en el armado (`ruedas.<lado>.enderezar`, solo si queda bien).
+
 ## Idea central
 
 El modelo llega como **una sola malla fundida**. No se clasifica triángulo por triángulo (queda dentado): cada pieza es un

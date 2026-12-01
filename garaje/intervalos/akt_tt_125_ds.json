@@ -19,16 +19,17 @@
       "km": 600,
       "dias": null,
       "fuente": "Manual de usuario AKT AK 125/150 TTR, copia entregada por el usuario, sección 'Cadena'; consultado el 14-nov-2026; TallerYa unifica la lubricación de la cadena a 600 km para todas las líneas (decisión del 15-nov-2026)",
-      "aproximado": false,
+      "aproximado": true,
       "especificacion": "Juego de la cadena 1,5–2,5 cm",
-      "notas": "Manual: sin cifra fija de km. Usamos 600 km para todas las motos."
+      "notas": ""
     },
     "liquido-frenos": {
-      "km": null,
+      "km": 13000,
       "dias": null,
-      "fuente": "Manual de usuario AKT AK 125/150 TTR, copia entregada por el usuario; consultado el 14-nov-2026",
-      "aproximado": false,
-      "especificacion": "DOT 4"
+      "fuente": "Manual de usuario AKT AK 125/150 TTR, copia entregada por el usuario, 'Cuadro de mantenimiento' p. 34 del PDF (revisiones cada 2.500 km, de 500-1.000 a 18.000-18.500 km), fila 'Líquido de frenos' (cambiar en la columna de 13.000-13.500 km, la única dentro del cuadro); consultado el 29-nov-2026",
+      "aproximado": true,
+      "especificacion": "DOT 4",
+      "notas": "El cuadro solo marca un cambio, a los 13.000 km; también aplica el plazo por tiempo."
     },
     "llanta-del": {
       "km": null,
@@ -43,6 +44,46 @@
       "fuente": "Manual de usuario AKT AK 125/150 TTR, copia entregada por el usuario; consultado el 14-nov-2026",
       "aproximado": false,
       "especificacion": "110/90-17; presión en frío 28 psi (32 psi con pasajero)"
+    },
+    "bateria": {
+      "km": 2500,
+      "dias": null,
+      "fuente": "Manual de usuario AKT AK 125/150 TTR, copia entregada por el usuario, 'Cuadro de mantenimiento' p. 34 del PDF (revisiones cada 2.500 km, de 500-1.000 a 18.000-18.500 km), fila 'Batería' (verificar y limpiar en cada revisión); consultado el 29-nov-2026",
+      "aproximado": false
+    },
+    "pastillas-del": {
+      "km": 2500,
+      "dias": null,
+      "fuente": "Manual de usuario AKT AK 125/150 TTR, copia entregada por el usuario, 'Cuadro de mantenimiento' p. 34 del PDF (revisiones cada 2.500 km, de 500-1.000 a 18.000-18.500 km), fila 'Revisión de freno delantero y trasero' (verificar y ajustar en cada revisión); consultado el 29-nov-2026",
+      "aproximado": false,
+      "notas": "Es revisión: se cambian según el desgaste."
+    },
+    "bandas-tras": {
+      "km": 2500,
+      "dias": null,
+      "fuente": "Manual de usuario AKT AK 125/150 TTR, copia entregada por el usuario, 'Cuadro de mantenimiento' p. 34 del PDF (revisiones cada 2.500 km, de 500-1.000 a 18.000-18.500 km), fila 'Revisión de freno delantero y trasero' (verificar y ajustar en cada revisión); consultado el 29-nov-2026",
+      "aproximado": false,
+      "notas": "Es revisión: se cambian según el desgaste."
+    },
+    "valvulas": {
+      "km": 2500,
+      "dias": null,
+      "fuente": "Manual de usuario AKT AK 125/150 TTR, copia entregada por el usuario, 'Cuadro de mantenimiento' p. 34 del PDF (revisiones cada 2.500 km, de 500-1.000 a 18.000-18.500 km), fila 'Holgura de válvulas' (verificar y ajustar en cada revisión); consultado el 29-nov-2026",
+      "aproximado": false
+    },
+    "bujia": {
+      "km": 10500,
+      "dias": null,
+      "fuente": "Manual de usuario AKT AK 125/150 TTR, copia entregada por el usuario, 'Cuadro de mantenimiento' p. 34 del PDF (revisiones cada 2.500 km, de 500-1.000 a 18.000-18.500 km), fila 'Bujía' (cambiar en la columna de 10.500-11.000 km, la única dentro del cuadro); consultado el 29-nov-2026",
+      "aproximado": true,
+      "notas": "El cuadro solo marca un cambio, a los 10.500 km."
+    },
+    "suspension-del": {
+      "km": 13000,
+      "dias": null,
+      "fuente": "Manual de usuario AKT AK 125/150 TTR, copia entregada por el usuario, 'Cuadro de mantenimiento' p. 34 del PDF (revisiones cada 2.500 km, de 500-1.000 a 18.000-18.500 km), fila 'Aceite de suspensión' (cambiar en la columna de 13.000-13.500 km, la única dentro del cuadro); consultado el 29-nov-2026",
+      "aproximado": true,
+      "notas": "El cuadro solo marca un cambio, a los 13.000 km."
     }
   }
 }

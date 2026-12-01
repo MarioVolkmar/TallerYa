@@ -34,7 +34,7 @@
     };
   }
 
-  // 2. Resumen de una línea: «Se cambia · Mejor en el taller · Cada 2 años»
+  // 2. Resumen de una línea (solo en la hoja del celular; en la ficha el dato ya está en sus secciones): «Se cambia · Mejor en el taller · Cada 2 años»
   function cadaCuanto(F) {
     const t = limpia(F.cuando);
     const m = t.match(/cada\s+(?:\d[\d.]*\s*(?:años?|meses|km|kilómetros|horas)|(?:año|mes|servicio|cambio de aceite)\b)/i)
@@ -54,9 +54,6 @@
     const h = $("#ficha .esq-cab h3, #ficha h3"); return h ? K_DE_NOMBRE[h.textContent.trim()] : null;
   }
   function parchear() {
-    // resumen en la ficha
-    const cab = $("#ficha .esq-cab");
-    if (cab && !$("#ficha .p3-resumen")) { const k = kDeFicha(); const r = k && resumenHTML(k); if (r) cab.insertAdjacentHTML("afterend", r); }
     // resumen en la hoja inferior (si el motor la tiene)
     const t = $("#h2T"), box = t && t.parentElement;
     if (box) {

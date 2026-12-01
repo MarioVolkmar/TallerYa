@@ -13,7 +13,7 @@
   "laminaAria": "Dibujo del clutch de la Honda CB 125F en el eje de la caja: campana, manzana, discos, placa de presión, resortes, placa elevadora y la varilla que los separa. Cada número abre la ficha de su pieza.",
   "introFunciona": "Del ralentí a la moto andando en cinco pasos. A la izquierda, el clutch cortado; a la derecha, el cigüeñal moviendo la campana, el eje de la caja adentro y cuánto aprietas la palanca.",
   "introCadenas": "En el clutch una pieza mal cuidada carga a las demás. Toca un número para ver la pieza en el dibujo.",
-  "introCuando": "Lo que pide el manual del propietario de la CB 125F y lo que conviene revisar en el taller."
+  "introCuando": "Plazos del manual de tu moto."
  },
  "pie": "Dibujo propio de TallerYa a partir del catálogo de partes Honda CB 125F GLH125SH (fig. E-6-1). Prototipo local.",
  "encuadreArmado": [
@@ -97,7 +97,7 @@
   ],
   "aproximado": [
    "Proporciones, vista y orden del dibujo: deducidos del plano del catálogo, en vista caballera con el eje de la caja hacia ti, como los otros clutch.",
-   "Orden interno (placa de presión adentro, manzana y placa elevadora afuera, guía y arandela de 17 mm detrás de la campana): deducido del plano y de la práctica de taller.",
+   "Orden interno (placa de presión adentro, manzana y placa elevadora afuera, guía detrás de la campana y arandela de 17 mm entre la campana y la placa de presión): deducido del plano y de la práctica de taller.",
    "Torques, largo libre de los resortes, espesor de los discos y en qué puesto va cada tipo de disco: no están en el manual del propietario; van como «manual de servicio»."
   ],
   "lista": [
@@ -1542,7 +1542,7 @@
    }
   },
   {
-   "t": "<b>Manzana y discos.</b> Saca la [[3|manzana]], los [[4|discos de fricción]] de los dos tipos, los [[6|separadores]] y la [[7|placa de presión]]. Anota o fotografía el orden en que salen los discos. Al armar: discos de fricción remojados en aceite del motor.",
+   "t": "<b>Manzana y discos.</b> Saca la [[3|manzana]], los [[4|discos de fricción]] de los dos tipos, los [[6|separadores]] y la [[7|placa de presión]]. Orden del plano: tipo B en los extremos y un separador entre cada par. Al armar: discos de fricción remojados en aceite del motor.",
    "m": {
     "3": [
      265,
@@ -1574,12 +1574,12 @@
      -130
     ],
     "2": [
-     -119,
-     -88
+     -225,
+     -162
     ],
     "13": [
-     -47,
-     -29
+     -140,
+     -101
     ]
    }
   }
@@ -1591,6 +1591,7 @@
    "cat": "OUTER COMP., CLUTCH(67T) · 1 pieza",
    "codigo": "22100-KVX-700",
    "que": "La canasta con la corona de 67 dientes atrás: la mueve el piñón del cigüeñal y en sus ventanas entran las orejas de los [[4|discos de fricción]].",
+   "corto": "Recibe la fuerza del motor y la reparte a los discos que agarran. Es la canasta del clutch, movida por el cigüeñal, donde encajan las orejas de esos discos.",
    "sirve": "Recibe la fuerza del motor y se la pasa a los discos de fricción.",
    "sintomas": [
     "Golpeteo o «clac» al soltar la palanca.",
@@ -1631,9 +1632,6 @@
    ],
    "certezaDe": {
     "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1669,6 +1667,7 @@
    "cat": "GUIDE, CLUTCH OUTER · 1 pieza",
    "codigo": "22115-KSP-910",
    "que": "El buje de acero que va en el eje de la caja, dentro de la [[1|campana]].",
+   "corto": "Deja girar libre la campana sobre el eje cuando aprietas la palanca. Es un buje de acero en el eje de la caja, metido dentro de la campana del clutch.",
    "sirve": "Deja que la campana gire suelta sobre el eje cuando aprietas la palanca.",
    "sintomas": [
     "Campana con juego o que cabecea.",
@@ -1702,10 +1701,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1715,6 +1710,7 @@
    "cat": "CENTER, CLUTCH · 1 pieza",
    "codigo": "22120-KTE-910",
    "que": "El disco con estrías por fuera y por dentro: por fuera engranan los [[6|separadores]] y por dentro el eje de la caja.",
+   "corto": "Pasa la fuerza de los discos del clutch al eje de la caja, para mover la moto. Es el cubo del centro, con ranuras por dentro y por fuera.",
    "sirve": "Pasa la fuerza de los discos al eje de la caja.",
    "sintomas": [
     "Clutch que arrastra aunque los discos estén buenos."
@@ -1749,10 +1745,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1761,7 +1753,8 @@
    "nombre": "Discos de fricción",
    "cat": "DISK, CLUTCH FRICTION · 2 piezas",
    "codigo": "22201-KTT-900",
-   "que": "Los discos con forro y orejas por fuera. El catálogo trae dos tipos con código distinto: este y el [[5|otro tipo]], dos de cada uno.",
+   "que": "Los discos con forro y orejas por fuera. El catálogo trae dos tipos con código distinto: este y el [[5|otro tipo]], dos de cada uno. Según el plano van los dos en el medio, entre separadores (aprox.). Según el plano van los dos en el medio, entre separadores (aprox.). Según el plano van los dos en el medio, entre separadores (aprox.). Según el plano van los dos en el medio, entre separadores (aprox.). Según el plano van los dos en el medio, entre separadores (aprox.). Según el plano van los dos en el medio, entre separadores (aprox.). Según el plano van los dos en el medio, entre separadores (aprox.). Según el plano van los dos en el medio, entre separadores (aprox.). Según el plano van los dos en el medio, entre separadores (aprox.).",
+   "corto": "Se aprietan contra los discos lisos y así pasan la fuerza del motor hacia la rueda. Van dentro del clutch, con orejas que encajan en la canasta; se gastan con el uso.",
    "sirve": "Al apretarse contra los [[6|separadores]] pasan la fuerza de la [[1|campana]] a la [[3|manzana]].",
    "sintomas": [
     "El motor sube de vueltas y la moto no avanza igual (patina), sobre todo en subida.",
@@ -1800,10 +1793,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1812,7 +1801,8 @@
    "nombre": "Discos de fricción (tipo B)",
    "cat": "DISK, CLUTCH FRICTION · 2 piezas",
    "codigo": "22202-KTT-900",
-   "que": "El segundo tipo de disco de fricción que trae el catálogo, con otro código; van dos.",
+   "que": "El segundo tipo de disco de fricción que trae el catálogo, con otro código; van dos. Según el plano van los dos en los extremos del paquete (aprox.).",
+   "corto": "Hacen lo mismo que los otros discos que agarran en el clutch, pero van en puestos específicos. El manual de servicio indica en qué orden se arman dentro del paquete.",
    "sirve": "Trabaja igual que los [[4|discos de fricción]] del otro tipo; va en el lugar que indica el manual de servicio.",
    "sintomas": [
     "Puede agarrar a saltos si quedó en el puesto equivocado."
@@ -1845,10 +1835,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1858,6 +1844,7 @@
    "cat": "PLATE, CLUTCH · 3 piezas",
    "codigo": "22321-KTT-900",
    "que": "Los discos lisos de acero con estrías por dentro; van tres, entre los de fricción.",
+   "corto": "Van intercalados entre los discos que agarran y mueven el eje de la caja. Son discos de acero lisos, con dientes por dentro, dentro del clutch.",
    "sirve": "Hacen de cara de apoyo para los discos de fricción y giran con la [[3|manzana]].",
    "sintomas": [
     "Clutch que arrastra: la moto se mueve con la palanca apretada."
@@ -1891,10 +1878,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1904,6 +1887,7 @@
    "cat": "PLATE, CLUTCH PRESSURE · 1 pieza",
    "codigo": "22355-KTE-910",
    "que": "La placa de adentro con cuatro torres: ahí roscan los [[11|tornillos]] que comprimen los [[10|resortes]].",
+   "corto": "Aprieta los discos del clutch para que el motor mueva la moto; en algunas ayuda a soltarlos al reducir. Es la placa del paquete que empujan los resortes.",
    "sirve": "Aprieta el paquete de discos contra la [[3|manzana]] con la fuerza de los resortes.",
    "sintomas": [
     "Patina aunque los discos sean nuevos.",
@@ -1939,10 +1923,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1987,6 +1967,7 @@
    "cat": "PLATE, CLUTCH LIFTER · 1 pieza",
    "codigo": "22361-KTT-900",
    "que": "La placa de afuera con cuatro orejas: lleva la [[15|balinera]] en el centro y los cuatro [[11|tornillos]].",
+   "corto": "Separa los discos del clutch cuando la varilla la empuja al apretar la palanca. Es la placa de afuera, con la balinera en el centro y varias orejas.",
    "sirve": "Recibe el empuje de la [[9|varilla]] y aleja la [[7|placa de presión]] para soltar los discos.",
    "sintomas": [
     "Clutch que no suelta parejo."
@@ -2021,10 +2002,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -2034,6 +2011,7 @@
    "cat": "ROD, CLUTCH LIFTER · 1 pieza",
    "codigo": "22366-KRM-840",
    "que": "La varilla corta de acero que va entre el brazo del clutch, en la tapa, y la [[15|balinera]].",
+   "corto": "Lleva el tirón del cable hasta la placa que suelta los discos del clutch. Es una varilla corta de acero entre el brazo de la tapa y la balinera.",
    "sirve": "Pasa el movimiento del cable a la [[8|placa elevadora]].",
    "sintomas": [
     "Palanca dura o que no suelta del todo."
@@ -2066,10 +2044,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -2079,6 +2053,7 @@
    "cat": "SPRING, CLUTCH · 4 piezas",
    "codigo": "22401-KRM-840",
    "que": "Los cuatro resortes que van entre la [[8|placa elevadora]] y la [[3|manzana]]; por dentro de cada uno pasa una torre de la [[7|placa de presión]].",
+   "corto": "Mantienen apretados los discos para que la moto no patine al acelerar. Son resortes en espiral del clutch, que tú comprimes un poco más cuando aprietas la palanca.",
    "sirve": "Aprietan los discos para que el clutch no patine.",
    "sintomas": [
     "Patina con discos buenos.",
@@ -2113,10 +2088,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -2126,6 +2097,7 @@
    "cat": "BOLT, FLANGE, 6X25 · 4 piezas",
    "codigo": "90008-KTT-900",
    "que": "Los cuatro tornillos con brida que sujetan la [[8|placa elevadora]] y comprimen los [[10|resortes]].",
+   "corto": "Aprietan la placa de afuera del clutch y comprimen sus resortes para que los discos agarren. Son tornillos que van a las torres de la placa de presión.",
    "sirve": "Aprietan la placa elevadora contra las torres de la [[7|placa de presión]].",
    "sintomas": [
     "Clutch que agarra disparejo si uno quedó flojo."
@@ -2159,10 +2131,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -2172,6 +2140,7 @@
    "cat": "NUT, SPECIAL FLANGE, 14MM · 1 pieza",
    "codigo": "90202-KRM-840",
    "que": "La tuerca de 14 mm con brida que sujeta la [[3|manzana]] en el eje de la caja.",
+   "corto": "Impide que el centro del clutch se salga del eje de la caja. Es la tuerca grande que lo asegura ahí; se aprieta con su torque indicado.",
    "sirve": "Impide que la manzana se salga del eje.",
    "sintomas": [
     "Ruido metálico en el clutch si quedó floja."
@@ -2205,9 +2174,6 @@
    ],
    "certezaDe": {
     "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -2217,6 +2183,7 @@
    "cat": "WASHER, PLAIN, 17MM · 1 pieza",
    "codigo": "90405-KTT-900",
    "que": "La arandela plana de 17 mm que va en el eje de la caja, entre la [[1|campana]] y la [[3|manzana]] (posición aprox.).",
+   "corto": "Sirve de apoyo para que el centro del clutch no roce contra la campana. Es una arandela plana en el eje de la caja, entre las dos (posición aproximada).",
    "sirve": "Hace de apoyo para que la manzana no roce contra la campana.",
    "sintomas": [
     "Campana con juego hacia adentro y hacia afuera."
@@ -2250,9 +2217,6 @@
    ],
    "certezaDe": {
     "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -2262,6 +2226,7 @@
    "cat": "WASHER, 14.1X29X2.8 · 1 pieza",
    "codigo": "90501-KPT-A00",
    "que": "La arandela de 14,1 × 29 × 2,8 mm que va debajo de la [[12|tuerca]].",
+   "corto": "Reparte el apriete de la tuerca para que el centro del clutch quede firme sin marcarse. Es la arandela que va justo debajo de esa tuerca.",
    "sirve": "Reparte el apriete de la tuerca sobre la [[3|manzana]].",
    "sintomas": [
     "Tuerca que se afloja."
@@ -2295,9 +2260,6 @@
    ],
    "certezaDe": {
     "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -2307,6 +2269,7 @@
    "cat": "BEARING, RADIAL BALL, 6003 · 1 pieza",
    "codigo": "96100-60030-00",
    "que": "La balinera 6003 que va en el centro de la [[8|placa elevadora]].",
+   "corto": "Deja girar la placa que separa los discos mientras la varilla la empuja quieta. Es una balinera en el centro de esa placa, en el clutch.",
    "sirve": "Deja que la placa elevadora gire con el clutch mientras la [[9|varilla]] la empuja sin girar.",
    "sintomas": [
     "Chillido al apretar la palanca.",
@@ -2340,10 +2303,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -2412,20 +2371,26 @@
  ],
  "cuando": [
   {
-   "que": "Cambiar el aceite del motor (baña el clutch)",
-   "cuando": "Cada <b>4.000 km</b> o cada <b>1 año</b> (el primero, a los 1.000 km). Aceite para moto <b>10W-30</b>, 0,9 L (JASO MA, API SG o superior).",
+   "que": "Cambiar aceite del motor",
+   "cuando": "<b>A los 1.000 km y luego cada 4.000 km o 1 año</b>. Baña el clutch: 10W-30 para moto, JASO MA, API SG o superior; 0,9 L.",
    "fuente": "Manual del propietario Honda CB125F Twister (español), copia entregada por el usuario, cuadro de mantenimiento (pág. 35-36 del manual; columnas 1.000 / 4.000 … 24.000 km, anual y sustitución normal; círculo gris = revisar, figura oscura = cambiar), fila 'Aceite del motor' (cambiar a los 1.000 km, en cada columna desde los 4.000 y en la anual); consultado el 14-nov-2026 <span class=\"esq-s-ok\">Seguro</span>",
-   "tarea": "aceite"
+   "tarea": "aceite",
+   "plazo": "A los 1.000 km y luego cada 4.000 km o 1 año",
+   "detalle": "Baña el clutch: 10W-30 para moto, JASO MA, API SG o superior; 0,9 L."
   },
   {
-   "que": "Revisar el juego libre de la palanca",
-   "cuando": "<b>10 - 20 mm</b> en la punta de la palanca; ajústalo con la tuerca del cable si se sale de ahí.",
-   "fuente": "Manual del propietario Honda CB125F (español), pp. 74-75. <span class=\"esq-s-ok\">Seguro</span>"
+   "que": "Revisar juego de la palanca del clutch",
+   "cuando": "<b>Juego: 10-20 mm</b>. En la punta. Si se sale, ajusta con la tuerca del cable.",
+   "fuente": "Manual del propietario Honda CB125F (español), pp. 74-75. <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "Juego: 10-20 mm",
+   "detalle": "En la punta. Si se sale, ajusta con la tuerca del cable."
   },
   {
    "que": "Revisar discos y resortes",
-   "cuando": "Cuando patine con el juego libre bien ajustado.",
-   "fuente": "Práctica de taller. <span class=\"esq-s-ap\">Aproximado</span>"
+   "cuando": "<b>Si patina con el juego bien ajustado</b>.",
+   "fuente": "Práctica de taller. <span class=\"esq-s-ap\">Aproximado</span>",
+   "plazo": "Si patina con el juego bien ajustado",
+   "detalle": ""
   }
  ],
  "sujeta": {
@@ -2623,10 +2588,9 @@
   ]
  },
  "pendientes": [
-  "Confirmar con el manual de servicio el orden interno y en qué puesto van los discos de fricción de los dos tipos (refs. 4 y 5).",
+  "Orden de los discos tomado del plano E-6-1 (5-6-4-6-4-6-5: los tipo B en los extremos), aprox.; confirmar con el manual de servicio.",
   "Torques de los tornillos de los resortes y de la tuerca de la manzana, largo libre de los resortes y espesor mínimo de los discos: manual de servicio.",
   "La tapa derecha del motor (fig. E-5) y el brazo del clutch quedan para otra lámina.",
-  "Posición de la arandela de 17 mm (ref. 13): el texto la pone entre campana y manzana (aprox.), pero el dibujo del despiece la saca detrás de la campana; confirmar con el manual de servicio y mover su despiece.",
   "Medición a 1024: botones de enlace «Varilla del clutch» de 22 px de alto (menos de 44): el CSS del motor solo da 44 px a .esq-enlaces/.esq-efecto bajo 700 px; aviso a Auxiliares."
  ]
 }

@@ -17,6 +17,9 @@ class Command(BaseCommand):
             nombre, ayuda = traducir(parte.descripcion), ayuda_para(parte.descripcion)
             if not nombre:
                 sin_nombre.add(parte.descripcion)
+                # Sin entrada en el glosario se conserva el nombre del importador (español del catálogo bilingüe o
+                # traducción por palabras): el glosario mejora nombres, no los borra (29-nov: dejaba «Weight» en inglés)
+                nombre = parte.nombre_es
             if (nombre, ayuda) != (parte.nombre_es, parte.ayuda):
                 parte.nombre_es, parte.ayuda = nombre, ayuda
                 parte.save(update_fields=["nombre_es", "ayuda"])

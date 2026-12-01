@@ -24,7 +24,7 @@ class DatosFallasTests(TestCase):
             self.assertTrue(3 <= len(datos["fallas"]) <= 6, ruta.name)
             self.assertTrue(3 <= len(datos["tips"]) <= 5, ruta.name)
         fallas.limpiar_cache()
-        self.assertEqual(set(fallas._generales()), {"scooter", "calle", "enduro"})
+        self.assertEqual(set(fallas._generales()), {"scooter", "calle", "enduro", "sport"})
 
     def test_slug_igual_que_intervalos(self):
         nmax = LineaMoto.objects.get(nombre="NMAX 155")
@@ -40,9 +40,28 @@ class DatosFallasTests(TestCase):
             fallas.validar({"fuentes": {}, "fallas": [{**base, "gravedad": "cuidado"}], "tips": []})
 
 
-    def test_cada_linea_del_catalogo_tiene_archivo(self):
-        sin = [slug_linea(l) for l in LineaMoto.objects.select_related("marca") if not fallas.de_linea(l)]
-        self.assertEqual(sin, [])
+    def test_familias_apuntan_a_fallas_propias_del_hermano(self):
+        fallas.limpiar_cache()
+        slugs = {slug_linea(l) for l in LineaMoto.objects.select_related("marca")}
+        for slug, fam in fallas._familias().items():
+            self.assertTrue({slug, fam["hermano"]} <= slugs, slug)
+            self.assertTrue(fam["comparte"] and fam["fuentes"] and fam["claves"], slug)
+            propias = {f["clave"] for f in fallas._cargar(fam["hermano"])["fallas"] if f["alcance"] == "modelo"}
+            self.assertTrue(set(fam["claves"]) <= propias, slug)
+
+    def test_toda_linea_tiene_algo_que_mostrar_con_su_nivel(self):
+        for linea in LineaMoto.objects.select_related("marca"):
+            r = fallas.por_niveles(linea)
+            self.assertTrue(r["fallas"], linea)
+            self.assertEqual(r["fallas"][0]["nivel"], r["nivel"], linea)
+            self.assertEqual(len({f["clave"] for f in r["fallas"]}), len(r["fallas"]), linea)
+            self.assertTrue(all(f["nivel"] in ("modelo", "motor", "tipo") for f in r["fallas"]), linea)
+            self.assertEqual(fallas.de_talleres(linea), [])
+
+    def test_linea_sin_archivo_usa_nivel_de_motor_o_de_tipo(self):
+        for linea in LineaMoto.objects.select_related("marca"):
+            if not fallas.de_linea(linea):  # no se exige archivo: las fallas no se inventan
+                self.assertIn(fallas.por_niveles(linea)["nivel"], ("motor", "tipo"), linea)
 
 
 class SeccionFallasTests(TestCase):
@@ -90,4 +109,34 @@ class SeccionFallasTests(TestCase):
         r = self.client.get(reverse("garaje:moto", args=[moto.pk]))
         self.assertContains(r, 'id="fallas-frecuentes"')
         self.assertContains(r, "Cadena después de la lluvia")
-        self.assertNotContains(r, "¿Te está pasando?")
+        self.assertContains(r, "Comunes en motos de este tipo")
+        self.assertContains(r, "Traqueteo de la cadena")
+        self.assertContains(r, "De este tipo de moto")
+        self.assertNotContains(r, "De este modelo")
+        self.assertNotContains(r, "Lo que más les pasa")
+
+    @override_settings(FALLAS_FRECUENTES_ACTIVO=True)
+    def test_nivel_modelo_marca_cada_falla(self):
+        r = self.client.get(reverse("garaje:moto", args=[self._moto("NMAX 155").pk]))
+        self.assertContains(r, "De este modelo")
+        self.assertContains(r, "De este tipo de moto")
+        self.assertNotContains(r, "De motor emparentado")
+
+    @override_settings(FALLAS_FRECUENTES_ACTIVO=True)
+    def test_nivel_motor_hereda_del_hermano(self):
+        r = self.client.get(reverse("garaje:moto", args=[self._moto("Boxer CT 125").pk]))
+        self.assertContains(r, "Típicas de motos con este motor (Bajaj Discover 125)")
+        self.assertContains(r, "Vibra al subir de velocidad")
+        self.assertContains(r, "De motor emparentado")
+        self.assertContains(r, "Además, comunes en motos de este tipo")
+        self.assertNotContains(r, "Reportes de dueños de cadena ruidosa")  # no es del motor: no se hereda
+        self.assertNotContains(r, "Lo que más les pasa")
+        self.assertNotContains(r, "De talleres de TallerYa")
+
+    @override_settings(FALLAS_FRECUENTES_ACTIVO=True)
+    def test_nivel_tipo_sin_hermano(self):
+        r = self.client.get(reverse("garaje:moto", args=[self._moto("NKD 125").pk]))
+        self.assertContains(r, "Comunes en motos de este tipo")
+        self.assertContains(r, "De este tipo de moto")
+        self.assertNotContains(r, "De motor emparentado")
+        self.assertNotContains(r, "Lo que más les pasa")

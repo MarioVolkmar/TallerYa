@@ -1,0 +1,29 @@
+rueda tras: eje [-0.6729, 0.3188] R 0.318  restos fuera del nodo que gira: 713 tri (fijo)
+rueda del: disco de revolución 0.51 -> gira
+rueda del: eje [0.6694, 0.302] R 0.301  restos fuera del nodo que gira: 32 tri (fijo)
+  recorte mica: y = -0.012·z + 0.918 (36/46 columnas); contorno no; huecos a mica 0 tri
+C:\dev\TallerYa\garaje/static/garaje/modelos/fz20_tripo1.glb: 1.124 MB, 82206 tri, 37 nodos
+C:\dev\TallerYa\garaje/static/garaje/modelos/fz20_tripo1.glb: 0.996 MB, 71679 tri, 37 nodos
+escala 1.0212 ejes {'tras': [-0.6729, 0.3188], 'del': [0.6694, 0.302]} nodos 37
+rueda del: talón llanta r=0.246  pestaña rin r=0.255  hueco -9 mm  rin descentrado 4.1 mm
+rueda del: borde de la llanta 0.289-0.304 (redondez 15.4 mm)  vértices fuera del radio 0
+rueda del: eje real inclinado 1.70° respecto a z
+rueda del: caucho.llanta_del de revolución 0.85
+rueda del: rin.rin_del de revolución 0.77
+rueda del: metal.disco_del de revolución 0.51
+rueda tras: talón llanta r=0.258  pestaña rin r=0.292  hueco -34 mm  rin descentrado 11.1 mm
+rueda tras: borde de la llanta 0.293-0.322 (redondez 29.7 mm)  vértices fuera del radio 25
+rueda tras: eje real inclinado 1.61° respecto a z
+rueda tras: caucho.llanta_tras de revolución 0.00
+rueda tras: rin.rin_tras de revolución 0.77
+gltf-transform validate: sin errores
+fz20_tripo1.glb: 1.00 MB, 71679 triángulos, 37 nodos, luces {'faro': 2, 'stop': 1, 'direccional': 4}
+FALLA: rueda del: la llanta no es redonda alrededor del pivote (15 mm): pivote descentrado o restos pegados
+FALLA: rueda del: el eje real de la llanta está inclinado 1.7° (el visor gira sobre z: cabecea)
+FALLA: rueda tras: el rin no está centrado en el eje (11.1 mm)
+FALLA: rueda tras: la llanta no es redonda alrededor del pivote (30 mm): pivote descentrado o restos pegados
+FALLA: rueda tras: 25 vértices del nodo que gira por fuera de la llanta (restos de otra pieza)
+FALLA: rueda tras: el eje real de la llanta está inclinado 1.6° (el visor gira sobre z: cabecea)
+FALLA: rueda tras: caucho.llanta_tras gira pero no es de revolución (0.00): hueco o bulto que da vueltas; dejarlo fijo
+REVISIÓN CON 7 FALLAS
+resumen: C:\dev\TallerYa\informes_noche/3d-tripo-entero/fz20\resumen.png | revisión: CON FALLAS

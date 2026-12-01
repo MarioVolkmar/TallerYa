@@ -1,0 +1,1530 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · fig. 20",
+  "titulo": "Freno delantero · BWS 125",
+  "aviso": "Prototipo local. Dibujos propios de TallerYa; números de la figura 20 del catálogo de partes de la BWS 125 (YW125FI, BA54, 2018, Colombia)."
+ },
+ "visor": {
+  "titulo": "Cáliper de freno delantero y pastillas",
+  "sub": "Fig. 20 · 12 piezas · dibujo TallerYa"
+ },
+ "textos": {
+  "pestanasAria": "Qué ver del freno",
+  "laminaAria": "Dibujo del freno delantero de la BWS 125. Cada número abre la ficha de su pieza.",
+  "introFunciona": "De la mano al disco en siete pasos. El cáliper aparece cortado por la mitad, como si lo miraras desde arriba: de sus dos pistones ves uno.",
+  "introCadenas": "En un freno nada falla solo. Toca un número para ver la pieza en el dibujo.",
+  "introCuando": "Manual de otra versión: confírmalo con el tuyo."
+ },
+ "pie": "TallerYa · piloto de esquema v8 · 29-nov-2026 · solo local",
+ "encuadreArmado": [
+  223,
+  140,
+  613,
+  477
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "-6 14 512 700",
+  "vbEscritorio": "0 0 900 440",
+  "pasos": [
+   {
+    "t": "<b>1 · En reposo.</b> La rueda gira y el disco gira con ella. Las pastillas quedan casi tocando el disco, a una fracción de milímetro (aquí el espacio está exagerado para que se vea).",
+    "s": {
+     "lever": 0,
+     "mp": 0,
+     "pulso": false,
+     "piston": 0,
+     "cuerpo": 0,
+     "calor": 0,
+     "rueda": ""
+    }
+   },
+   {
+    "t": "<b>2 · Aprietas la manigueta derecha.</b> La manigueta es una palanca: con poco esfuerzo empuja un pistón pequeño dentro de la bomba, en el manubrio.",
+    "s": {
+     "lever": -4,
+     "mp": 22,
+     "pulso": false,
+     "piston": 0,
+     "cuerpo": 0,
+     "calor": 0,
+     "rueda": ""
+    }
+   },
+   {
+    "t": "<b>3 · La presión viaja por el líquido.</b> El líquido no se comprime: la presión llega al cáliper al instante, y sus dos pistones, con mucha más área que el de la bomba, multiplican tu fuerza (aprox.).",
+    "s": {
+     "lever": -4,
+     "mp": 22,
+     "pulso": true,
+     "piston": 0,
+     "cuerpo": 0,
+     "calor": 0,
+     "rueda": ""
+    }
+   },
+   {
+    "t": "<b>4 · Los pistones empujan una pastilla.</b> La presión saca los dos pistones (en el corte ves uno) y pegan la pastilla de su lado contra el disco. Cada sello se tuerce un poquito: eso servirá al soltar.",
+    "s": {
+     "lever": -4,
+     "mp": 22,
+     "pulso": true,
+     "piston": 7,
+     "cuerpo": 0,
+     "calor": 0,
+     "rueda": ""
+    }
+   },
+   {
+    "t": "<b>5 · El cáliper flota y jala la otra.</b> El cuerpo del cáliper se desliza sobre pasadores: al empujar, se corre al otro lado y trae la otra pastilla, y el disco queda prensado por los dos lados. Si los pasadores están oxidados, frena una sola pastilla.",
+    "s": {
+     "lever": -4,
+     "mp": 22,
+     "pulso": true,
+     "piston": 7,
+     "cuerpo": -7,
+     "calor": 0,
+     "rueda": "lento"
+    }
+   },
+   {
+    "t": "<b>6 · Fricción: el movimiento se vuelve calor.</b> Las pastillas frenan el disco y la rueda. En una bajada larga el disco se calienta tanto que no se puede tocar. El líquido viejo, con agua, hierve antes y la manigueta se vuelve esponjosa.",
+    "s": {
+     "lever": -4,
+     "mp": 22,
+     "pulso": true,
+     "piston": 7,
+     "cuerpo": -7,
+     "calor": 1,
+     "rueda": "quieto"
+    }
+   },
+   {
+    "t": "<b>7 · Sueltas.</b> La presión cae. El sello, que estaba torcido, regresa el pistón y las pastillas se despegan apenas del disco. Si el sello está viejo o el pistón sucio, el pistón no regresa: el freno queda pegado y se calienta solo.",
+    "s": {
+     "lever": 0,
+     "mp": 0,
+     "pulso": false,
+     "piston": 0,
+     "cuerpo": 0,
+     "calor": 0.35,
+     "rueda": ""
+    }
+   }
+  ],
+  "sinIndicador": true
+ },
+ "fuentes": {
+  "seguro": [
+   "Números, nombres y cantidad de piezas: catálogo de partes Yamaha BWS 125 (YW125FI, BA54, 2018, Colombia), figura 20 «Calibre freno delantera».",
+   "Cáliper flotante de <b>dos pistones</b> (el catálogo los vende como un solo conjunto, cantidad 1), del lado izquierdo, con disco de cinco tornillos (catálogo y plano).",
+   "Líquido DOT 4, cambio del líquido y de los componentes internos cada 2 años y manguera cada 4: manual del propietario YW125, pág. 41 del PDF y págs. 6-19, 6-20 y 8-2."
+  ],
+  "aproximado": [
+   "Dibujo propio de TallerYa, adaptado del cáliper de dos pistones de otra lámina del esquema: vista de lado, proporciones aproximadas.",
+   "El soporte del cáliper no tiene número propio: viene con el cáliper completo (3).",
+   "La pieza 8 es el pasador de abajo del soporte, como en el plano; el catálogo la llama «spring, support». Este cáliper no tiene pasador de pastillas: cuelgan del soporte.",
+   "Los avisos «los pistones, pero el catálogo trae 1» no aplican: el plano dibuja dos pistones y el número 4 es el juego.",
+   "Torques: no tenemos el manual de servicio («manual de servicio»)."
+  ],
+  "lista": [
+   "Catálogo de partes Yamaha BWS 125 (BA54, 2018, Colombia), fig. 20, pág. 27. Copia local, solo referencia.",
+   "Manual del propietario Yamaha YW125 (1CE, otro mercado; la BWS colombiana es otra versión): págs. 6-18 a 6-20, 8-2 y nota del cuadro de mantenimiento. Copia local."
+  ]
+ },
+ "comun": {
+  "atras": [
+   -1,
+   0
+  ],
+  "sombra": "url(#fSombra)",
+  "colores": {
+   "acero": "url(#gAcero)",
+   "cromo": "url(#gCromoV)",
+   "rosca": "url(#pRosca)"
+  }
+ },
+ "lamina": "bws-freno",
+ "moto": "bws-ba54",
+ "figura": 20,
+ "catalogo": "bws-ba54",
+ "intervalos": "yamaha_bws_125",
+ "arte": "bws-freno",
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12"
+ ],
+ "nombres": {
+  "5": "Sellos del pistón (juego)",
+  "7": "Pastillas de freno (juego)",
+  "6": "Purgador",
+  "4": "Pistón del cáliper",
+  "10": "Lámina de soporte de las pastillas",
+  "9": "Guardapolvo del pasador",
+  "8": "Pasador de abajo del soporte",
+  "3": "Cáliper (completo)",
+  "12": "Tornillos del soporte",
+  "1": "Disco de freno",
+  "2": "Tornillos del disco",
+  "11": "Grapa de soporte de las pastillas"
+ },
+ "ordenChips": [
+  "7",
+  "8",
+  "10",
+  "11",
+  "4",
+  "5",
+  "6",
+  "9",
+  "3",
+  "12",
+  "1",
+  "2"
+ ],
+ "ocultas": [
+  "4",
+  "5",
+  "7",
+  "10"
+ ],
+ "piezas": [
+  {
+   "id": "1",
+   "n": "1",
+   "arte": "arteDisco",
+   "anc": [
+    462,
+    581
+   ],
+   "et": [
+    -80,
+    8
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "arte": "arteTornillosDisco",
+   "anc": [
+    540,
+    505
+   ],
+   "et": [
+    34,
+    52
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "7a",
+   "n": "7",
+   "arte": "artePastilla",
+   "args": [
+    -8,
+    0,
+    0
+   ],
+   "anc": [
+    392.59,
+    382.197
+   ],
+   "et": [
+    -52,
+    34
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "7b",
+   "n": "7",
+   "arte": "artePastilla",
+   "args": [
+    -1,
+    3,
+    0
+   ],
+   "anc": [
+    398.405,
+    383.755
+   ],
+   "et": [
+    36,
+    50
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "arte": "arteResorte",
+   "anc": [
+    412.645,
+    267.479
+   ],
+   "et": [
+    -40,
+    -20
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "11",
+   "n": "11",
+   "comun": "placa",
+   "vis": "arm",
+   "p": {
+    "contorno": [
+     [
+      -10,
+      -5
+     ],
+     [
+      10,
+      -5
+     ],
+     [
+      10,
+      5
+     ],
+     [
+      -10,
+      5
+     ]
+    ],
+    "huecos": [],
+    "x": 528,
+    "y": 290
+   },
+   "anc": [
+    528,
+    290
+   ],
+   "et": [
+    44,
+    -24
+   ]
+  },
+  {
+   "id": "4a",
+   "n": "4",
+   "arte": "artePiston",
+   "anc": [
+    422.2,
+    311.5
+   ],
+   "et": [
+    -30,
+    -40
+   ],
+   "vis": "exp",
+   "args": [
+    -26
+   ]
+  },
+  {
+   "id": "4b",
+   "n": "4",
+   "arte": "artePiston",
+   "anc": [
+    408.8,
+    361.7
+   ],
+   "et": [
+    -26,
+    60
+   ],
+   "vis": "exp",
+   "args": [
+    26
+   ]
+  },
+  {
+   "id": "5a",
+   "n": "5",
+   "arte": "arteSello",
+   "args": [
+    4,
+    17,
+    5,
+    false,
+    -26
+   ],
+   "anc": [
+    423.7,
+    305.9
+   ],
+   "et": [
+    36,
+    86
+   ],
+   "vis": "exp",
+   "chica": 1
+  },
+  {
+   "id": "5b",
+   "n": "5",
+   "arte": "arteSello",
+   "args": [
+    4,
+    17,
+    5,
+    true,
+    26
+   ],
+   "anc": [
+    410.3,
+    356.1
+   ],
+   "et": [
+    29,
+    -20
+   ],
+   "vis": "exp",
+   "chica": 1
+  },
+  {
+   "id": "3b",
+   "n": "3",
+   "arte": "arteSoporte",
+   "anc": [
+    490.07,
+    377.258
+   ],
+   "et": [
+    44,
+    10
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "arte": "arteBota6",
+   "anc": [
+    398.033,
+    441.631
+   ],
+   "et": [
+    20,
+    34
+   ],
+   "vis": "exp",
+   "chica": 1
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "anc": [
+    470,
+    420
+   ],
+   "et": [
+    44,
+    30
+   ],
+   "vis": "arm",
+   "chica": 1,
+   "comun": "pasador",
+   "marco": "LOC",
+   "p": {
+    "x": 40,
+    "y": 73,
+    "cuerpo": "lateral",
+    "r": 4.5,
+    "largo": 40,
+    "cabeza": 8
+   }
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "arte": "arteCaliper",
+   "anc": [
+    361.023,
+    373.739
+   ],
+   "et": [
+    -62,
+    22
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "arte": "artePurgador",
+   "anc": [
+    458.404,
+    236.258
+   ],
+   "et": [
+    42,
+    -8
+   ],
+   "vis": "arm",
+   "chica": 1
+  },
+  {
+   "id": "12",
+   "n": "12",
+   "anc": [
+    492.416,
+    321.982
+   ],
+   "et": [
+    44,
+    -36
+   ],
+   "vis": "arm",
+   "comun": "tornillo",
+   "marco": "LOC",
+   "p": {
+    "x": 0,
+    "y": 0,
+    "brida": 14,
+    "cabeza": 10,
+    "largo": 46,
+    "d": 12,
+    "copias": [
+     [
+      86,
+      -54
+     ],
+     [
+      86,
+      56
+     ]
+    ],
+    "sombra": true
+   }
+  }
+ ],
+ "pasos": [
+  {
+   "t": "<b>Tornillos del soporte.</b> Moto firme en su gato central y freno frío. Cubre pintura y plásticos: el líquido de frenos los daña. Afloja los dos tornillos del soporte del cáliper en la barra izquierda.",
+   "m": {
+    "12": [
+     300,
+     -250
+    ]
+   }
+  },
+  {
+   "t": "<b>Sacar el cáliper.</b> Sale con su soporte, fuera del disco. Para cambiar pastillas no sueltes la manguera: déjala colgando sin estirarla. No aprietes la manigueta con el cáliper fuera: los pistones se salen.",
+   "m": {
+    "3": [
+     -30,
+     -40
+    ],
+    "3b": [
+     -30,
+     -40
+    ],
+    "9": [
+     -30,
+     -40
+    ],
+    "6": [
+     -30,
+     -40
+    ],
+    "4a": [
+     -30,
+     -40
+    ],
+    "4b": [
+     -30,
+     -40
+    ],
+    "5a": [
+     -30,
+     -40
+    ],
+    "5b": [
+     -30,
+     -40
+    ],
+    "7a": [
+     -30,
+     -40
+    ],
+    "7b": [
+     -30,
+     -40
+    ],
+    "10": [
+     -30,
+     -40
+    ],
+    "11": [
+     -30,
+     -40
+    ],
+    "8": [
+     -30,
+     -40
+    ]
+   },
+   "manguera": false
+  },
+  {
+   "t": "<b>Separar el cuerpo del soporte.</b> Desliza el cuerpo del cáliper fuera del soporte: las pastillas quedan colgadas del soporte. Sin drenar ni soltar la manguera.",
+   "m": {
+    "3": [
+     -88,
+     -126
+    ],
+    "6": [
+     -83,
+     -122
+    ],
+    "4a": [
+     -83,
+     -122
+    ],
+    "4b": [
+     -83,
+     -122
+    ],
+    "5a": [
+     -83,
+     -122
+    ],
+    "5b": [
+     -83,
+     -122
+    ]
+   }
+  },
+  {
+   "t": "<b>Pastillas.</b> Salen las dos del soporte. Mira la ranura de desgaste: si una llegó al límite, cambia las dos (manual del propietario). <b>Al armar:</b> limpia los pistones antes de empujarlos, despacio y vigilando el depósito.",
+   "m": {
+    "7a": [
+     -183,
+     88
+    ],
+    "7b": [
+     -93,
+     108
+    ]
+   }
+  },
+  {
+   "t": "<b>Lámina y grapa de soporte.</b> Las pastillas se apoyan en ellas para no traquetear. Al armar, cada una va en la misma posición; si perdieron tensión o están oxidadas, van nuevas.",
+   "m": {
+    "10": [
+     -275,
+     60
+    ],
+    "11": [
+     70,
+     -60
+    ]
+   }
+  },
+  {
+   "t": "<b>Pasador de abajo y guardapolvo.</b> Con el cuerpo ya fuera, saca del soporte el pasador de abajo con su caucho y el guardapolvo del agujero de arriba. Rajados o duros, van nuevos. <b>Al armar:</b> grasa de silicona para frenos.",
+   "m": {
+    "8": [
+     -74,
+     40
+    ],
+    "9": [
+     54,
+     60
+    ]
+   }
+  },
+  {
+   "t": "<b>Pistones.</b> Antes drena el líquido y suelta el tornillo de unión de la manguera. Con el purgador puesto y cerrado, sácalos con aire a poca presión por la entrada del líquido, trapo grueso delante, gafas y nunca los dedos: salen con fuerza.",
+   "m": {
+    "4a": [
+     113,
+     -12
+    ],
+    "4b": [
+     95,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Sellos.</b> Sácalos con un palillo de plástico, sin rayar la ranura. Van siempre nuevos. <b>Al armar:</b> líquido DOT 4 de envase sellado, purgar y probar la manigueta antes de rodar.",
+   "m": {
+    "5a": [
+     159,
+     22
+    ],
+    "5b": [
+     223,
+     40
+    ]
+   }
+  },
+  {
+   "t": "<b>Purgador.</b> Desenróscalo con cuidado: es de acero y el cáliper de aluminio. Si está pegado, no lo fuerces. <b>Al armar:</b> ciérralo antes de llenar el líquido y purga por él.",
+   "m": {
+    "6": [
+     54,
+     -35
+    ]
+   }
+  },
+  {
+   "t": "<b>Tornillos del disco.</b> Con la rueda desmontada (otra lámina), afloja en cruz los cinco tornillos del disco. Llevan fijador de rosca.",
+   "m": {
+    "2": [
+     40,
+     14
+    ]
+   }
+  },
+  {
+   "t": "<b>Disco.</b> <b>Al armar:</b> tornillos con fijador, en cruz y al torque del manual de servicio; pastillas nuevas si cambiaste el disco; líquido DOT 4 nuevo y purgar hasta que la manigueta quede firme. <b>Antes de rodar, prueba el freno con la moto quieta.</b>",
+   "m": {
+    "1": [
+     150,
+     30
+    ],
+    "2": [
+     150,
+     30
+    ]
+   }
+  }
+ ],
+ "textoArmado": "<b>Armado.</b> El cáliper abraza el borde del disco y su soporte se atornilla a la barra. Lo de adentro (dos pistones, pastillas, resorte) no se ve: elige «Transparente» bajo el dibujo o tócalo en la lista.",
+ "fichas": {
+  "5": {
+   "nombre": "Sellos del pistón (juego)",
+   "cat": "JUEGO DE RETENES DE PINZA · 1 pieza",
+   "que": "Dos juegos de cauchos, uno por [[4|pistón]]: el sello va en la ranura del cáliper y el guardapolvo afuera. En el dibujo, cada número 5 es el par de su pistón.",
+   "corto": "No dejan salir líquido, protegen del mugre y ayudan a que los pistones regresen al soltar el freno. Son dos cauchos por pistón, dentro del cáliper.",
+   "sirve": "El sello no deja salir el líquido y, al soltar el freno, jala el [[4|pistón]] de vuelta: se tuerce un poquito al frenar y regresa. El guardapolvo no deja entrar agua ni mugre.",
+   "fallas": [
+    [
+     "edad",
+     "Se endurecen con los años y el calor: pierden elasticidad y ya no regresan el pistón."
+    ],
+    [
+     "maluso",
+     "Se hinchan y se dañan con un líquido equivocado (DOT 5, aceite, gasolina usada para «lavar»)."
+    ],
+    [
+     "humedad",
+     "Si el guardapolvo se rompe, entra agua y el pistón se oxida."
+    ]
+   ],
+   "sintomas": [
+    "El freno queda pegado o la rueda se calienta.",
+    "Fuga de líquido en el cáliper.",
+    "La manigueta se va al fondo (entró aire)."
+   ],
+   "cuando": "Van nuevos cada vez que abras el cáliper, y cada 2 años con el líquido (el manual pide cambiar los componentes internos de la pinza cada dos años), o antes si hay fuga.",
+   "decision": "cambia",
+   "dif": "taller",
+   "conecta": [
+    "4",
+    "3"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo bws-ba54, fig. 20."
+    ]
+   ],
+   "porque": "El caucho no se repara. Se cambian siempre los dos, nunca se reutilizan.",
+   "arrastra": [
+    "Sello endurecido → el [[4|pistón]] no regresa y las pastillas rozan el disco."
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "5NW-W0047-10",
+   "rodar": "no"
+  },
+  "7": {
+   "nombre": "Pastillas de freno (juego)",
+   "cat": "JUEGO DE COJIN DE FRENO · 1 pieza",
+   "que": "Dos placas de acero con un bloque de material de fricción pegado. Tienen una ranura que avisa el desgaste.",
+   "corto": "Rozan el disco para frenar la moto y se gastan para que él dure más. Son dos placas dentro del cáliper, con una ranura que avisa el desgaste.",
+   "sirve": "Son las que rozan el disco. Se gastan a propósito para que el disco dure.",
+   "fallas": [
+    [
+     "desgaste",
+     "Cada frenada las gasta. En Medellín se gastan más rápido por las lomas, el trancón y frenar solo con el delantero."
+    ],
+    [
+     "calor",
+     "Con calor sostenido se cristalizan: la cara queda brillante, chillan y frenan menos."
+    ],
+    [
+     "maluso",
+     "Aceite, grasa o líquido de frenos las contaminan. Una pastilla untada no se recupera."
+    ],
+    [
+     "desgaste",
+     "Si llegan al metal, el acero raya el disco."
+    ]
+   ],
+   "sintomas": [
+    "La ranura del centro ya casi no se ve.",
+    "Chillido metálico o raspado al frenar.",
+    "Frena menos y tienes que apretar más.",
+    "El nivel del depósito baja poco a poco."
+   ],
+   "cuando": "Revísalas antes de rodar y en cada servicio (manual del propietario). Cámbialas cuando una llegue al indicador de desgaste, siempre el juego completo.",
+   "decision": "cambia",
+   "dif": "taller",
+   "conecta": [
+    "4",
+    "8",
+    "10",
+    "11"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo bws-ba54, fig. 20."
+    ]
+   ],
+   "porque": "Se cambia el juego completo, siempre, cuando la ranura casi desaparece.",
+   "arrastra": [
+    "Pastillas al metal → rayan el disco.",
+    "Pastillas untadas → frenas menos y toca cambiarlas."
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ok"
+   },
+   "codigo": "2JS-W0045-00",
+   "rodar": "no"
+  },
+  "6": {
+   "nombre": "Purgador",
+   "cat": "CJTO TORNILLO DE PURGA · 1 pieza",
+   "que": "Un tornillo hueco en la parte alta del [[3|cáliper]], con una tapita de caucho (el catálogo los vende juntos).",
+   "sirve": "Por ahí sale el aire y el líquido viejo cuando cambias el líquido o purgas.",
+   "fallas": [
+    [
+     "maluso",
+     "Se parte o barre la rosca del cáliper si lo aprietas de más."
+    ],
+    [
+     "humedad",
+     "Sin tapita entran agua y mugre, el agujero se tapa y el purgador se pega por óxido."
+    ]
+   ],
+   "sintomas": [
+    "Gotas de líquido en el purgador.",
+    "No deja purgar (está tapado).",
+    "La manigueta sigue esponjosa después de purgar."
+   ],
+   "cuando": "Se usa en cada cambio de líquido: cada 2 años, con DOT 4 (manual del propietario).",
+   "decision": "cambia",
+   "dif": "taller",
+   "conecta": [
+    "3"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo bws-ba54, fig. 20."
+    ]
+   ],
+   "porque": "Si está pegado, barrido o tapado, va uno nuevo.",
+   "arrastra": [
+    "Purgador tapado → no sale el aire y la manigueta queda esponjosa."
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ok"
+   },
+   "codigo": "2JS-W0048-00",
+   "rodar": "no"
+  },
+  "4": {
+   "nombre": "Pistón del cáliper",
+   "cat": "PISTON COMPLETO PINZA · 1 pieza",
+   "que": "Un cilindro metálico, hueco por delante, que vive dentro del [[3|cáliper]]. Este cáliper lleva dos, uno al lado del otro.",
+   "corto": "El líquido lo empuja por detrás y él aprieta la pastilla contra el disco. Es un cilindro metálico hueco que vive dentro del cáliper del freno.",
+   "sirve": "El líquido los empuja por detrás y ellos empujan la [[7|pastilla]]. Juntos tienen mucha más área que el pistón de la bomba: así multiplican la fuerza de tu mano.",
+   "fallas": [
+    [
+     "humedad",
+     "El agua del líquido viejo lo pica por dentro (corrosión)."
+    ],
+    [
+     "desgaste",
+     "Con pastillas muy gastadas sale de más y se le pega mugre. Al meterlo para poner pastillas nuevas, esa parte sucia raya el [[5|sello]]."
+    ],
+    [
+     "calor",
+     "El calor de un freno pegado lo dilata y empeora el problema."
+    ]
+   ],
+   "sintomas": [
+    "El freno no suelta del todo.",
+    "Fuga de líquido detrás de la pastilla.",
+    "La pastilla del lado del pistón se gasta más."
+   ],
+   "cuando": "Revísalos cada vez que abras el cáliper o cambies el líquido (cada 2 años). Antes de meterlos para poner pastillas nuevas, límpiales la parte que queda afuera.",
+   "decision": "cambia",
+   "dif": "taller",
+   "conecta": [
+    "3",
+    "5",
+    "7"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo bws-ba54, fig. 20."
+    ]
+   ],
+   "porque": "Si está picado o rayado no sella y va uno nuevo.",
+   "arrastra": [
+    "Pistón sucio o picado → rompe el [[5|sello]] y el cáliper bota líquido."
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "2JS-W0057-00",
+   "rodar": "no"
+  },
+  "10": {
+   "nombre": "Lámina de soporte de las pastillas",
+   "cat": "SOPORTE DE PASTILLAS · 1 pieza",
+   "que": "Una lámina de acero doblada que va bajo las [[7|pastillas]], dentro del [[3|cáliper]].",
+   "corto": "Empuja las pastillas contra su apoyo para que no vibren ni suenen. Es una lámina de acero doblada que va debajo de ellas, dentro del cáliper.",
+   "sirve": "Las empuja contra su apoyo para que no traqueteen ni vibren.",
+   "fallas": [
+    [
+     "edad",
+     "Pierde tensión."
+    ],
+    [
+     "humedad",
+     "Se oxida."
+    ],
+    [
+     "maluso",
+     "Se monta al revés al cambiar pastillas."
+    ]
+   ],
+   "sintomas": [
+    "Traqueteo en los huecos o en el empedrado.",
+    "Chillido.",
+    "Pastillas gastadas en cuña."
+   ],
+   "cuando": "Revísala en cada cambio de pastillas.",
+   "decision": "cambia",
+   "dif": "taller",
+   "conecta": [
+    "7",
+    "3",
+    "11"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo bws-ba54, fig. 20."
+    ]
+   ],
+   "porque": "Si perdió tensión o está oxidada, cámbiala; es barata.",
+   "arrastra": [
+    "Lámina floja → las [[7|pastillas]] traquetean y se gastan en cuña."
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "2JS-F5919-00",
+   "rodar": "pronto"
+  },
+  "9": {
+   "nombre": "Guardapolvo del pasador",
+   "cat": "FUNDA · 1 pieza",
+   "que": "Un fuelle de caucho en el agujero de arriba del soporte, donde entra el pasador largo del cuerpo del [[3|cáliper]].",
+   "sirve": "Protege el pasador para que el cáliper siga deslizándose (flotando) sin oxidarse.",
+   "fallas": [
+    [
+     "edad",
+     "El caucho se reseca y se raja."
+    ],
+    [
+     "calor",
+     "El calor del freno lo endurece."
+    ],
+    [
+     "maluso",
+     "Se hincha con grasa común (no de frenos) o se sale de su sitio si lo montas mal."
+    ]
+   ],
+   "sintomas": [
+    "El caucho está rajado o fuera de su sitio.",
+    "Con el cáliper desmontado, el pasador del soporte no se mueve con la mano.",
+    "Las pastillas se gastan disparejo."
+   ],
+   "cuando": "Míralo en cada cambio de pastillas.",
+   "decision": "cambia",
+   "dif": "taller",
+   "conecta": [
+    "3"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo bws-ba54, fig. 20."
+    ]
+   ],
+   "porque": "Si está rajado o suelto, cámbialo; con el caucho roto el pasador se oxida.",
+   "arrastra": [
+    "Guardapolvo roto → entra agua, el pasador del soporte del [[3|cáliper]] se oxida y el cáliper deja de flotar."
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "2JS-F5937-00",
+   "rodar": "pronto"
+  },
+  "8": {
+   "nombre": "Pasador de abajo del soporte",
+   "cat": "CAJA DE CONTROL · 1 pieza",
+   "que": "Un pasador de acero con cabeza hexagonal y un caucho que, según el plano, va en el agujero de abajo del soporte del [[3|cáliper]]; no atraviesa las [[7|pastillas]]. El catálogo lo llama «spring, support» (caja de control).",
+   "corto": "Es una de las guías sobre las que se desliza el cáliper al frenar. Es un pasador de acero en la parte baja del soporte, con su caucho.",
+   "sirve": "Es una de las dos guías sobre las que se desliza (flota) el cuerpo del cáliper; las pastillas las sostienen la [[11|grapa]] y la [[10|lámina]].",
+   "fallas": [
+    [
+     "humedad",
+     "Se oxida y las pastillas no deslizan."
+    ],
+    [
+     "desgaste",
+     "Las orejas de las pastillas le hacen surcos con la vibración."
+    ],
+    [
+     "golpe",
+     "Se dobla si lo sacas a golpes."
+    ]
+   ],
+   "sintomas": [
+    "Una pastilla se gasta mucho más que la otra.",
+    "El cuerpo no se desliza con la mano.",
+    "Ruido metálico al frenar."
+   ],
+   "cuando": "Límpialo y engrásalo con grasa de silicona para frenos cada vez que separes el cuerpo del soporte.",
+   "decision": "cambia",
+   "dif": "taller",
+   "conecta": [
+    "9",
+    "3"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo bws-ba54, fig. 20."
+    ],
+    [
+     "ap",
+     "Pasador de abajo del soporte según el plano (línea punteada al agujero de abajo); el catálogo dice «spring, support»."
+    ]
+   ],
+   "porque": "Si está oxidado, doblado o con surcos, cámbialo.",
+   "arrastra": [
+    "Pasador oxidado → el cuerpo no flota → frena una sola [[7|pastilla]] y se recalienta."
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "2JS-F5927-00",
+   "rodar": "no"
+  },
+  "3": {
+   "nombre": "Cáliper (completo)",
+   "cat": "CALIBRE COMPLETO (IZQUIERDO) · 1 pieza",
+   "que": "La «pinza» del freno: un cuerpo de aluminio con dos pistones adentro y su soporte, que se atornilla a la barra izquierda. En la BWS 125 es flotante: el cuerpo se desliza sobre dos pasadores: el largo del cuerpo, que entra en el soporte, y el [[8|pasador de abajo del soporte]]. El catálogo lo vende completo (número 3).",
+   "corto": "Aprieta las pastillas contra el disco cuando frenas. Es la «pinza» que abraza el disco de la rueda delantera, atornillada a una barra de la suspensión.",
+   "sirve": "Convierte la presión del líquido en fuerza sobre las [[7|pastillas]]. Los [[4|pistones]] empujan una pastilla y el cuerpo se corre en sus pasadores para jalar la otra.",
+   "fallas": [
+    [
+     "humedad",
+     "El líquido viejo trae agua: oxida el cilindro y el pistón por dentro y el pistón se pega."
+    ],
+    [
+     "edad",
+     "Los sellos se endurecen con los años y el calor: aparecen fugas o el pistón no regresa."
+    ],
+    [
+     "humedad",
+     "Si los pasadores se oxidan, el cuerpo deja de flotar y solo trabaja una pastilla."
+    ],
+    [
+     "maluso",
+     "La rosca del purgador se daña si lo aprietas de más. La hidrolavadora a presión directa también lo daña."
+    ]
+   ],
+   "sintomas": [
+    "La rueda queda frenada o caliente después de rodar.",
+    "Olor a quemado después de frenar.",
+    "Una pastilla se gasta mucho más que la otra.",
+    "Manchas de líquido alrededor, o el nivel del depósito baja sin que las pastillas estén gastadas."
+   ],
+   "cuando": "Límpialo y revísalo en cada cambio de pastillas. Los sellos de adentro se renuevan cada 2 años con el líquido (manual del propietario), o antes si hay fuga o el freno queda pegado.",
+   "decision": "repara",
+   "dif": "taller",
+   "conecta": [
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo bws-ba54, fig. 20."
+    ]
+   ],
+   "porque": "El cuerpo se limpia y se le cambian los [[5|sellos]] y el líquido. Solo se cambia entero si el cilindro está picado.",
+   "arrastra": [
+    "Cáliper que no flota → una sola pastilla se gasta y el disco se recalienta de un lado.",
+    "Cilindro oxidado → el [[4|pistón]] se pega y el freno queda arrastrando."
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ok"
+   },
+   "codigo": "2JS-F580T-30",
+   "rodar": "no"
+  },
+  "12": {
+   "nombre": "Tornillos del soporte",
+   "cat": "TORNILLO · 2 piezas",
+   "que": "Los dos tornillos que fijan el soporte del [[3|cáliper]] a las orejas de la barra izquierda.",
+   "sirve": "Aguantan toda la fuerza del frenado de la rueda delantera. Son de seguridad.",
+   "fallas": [
+    [
+     "maluso",
+     "Quedan flojos si después de montar la rueda no los aprietas con torquímetro."
+    ],
+    [
+     "maluso",
+     "Se barren si aprietas de más; sin fijador se aflojan con la vibración."
+    ]
+   ],
+   "sintomas": [
+    "Golpe o clic al frenar.",
+    "El cáliper se mueve con la mano.",
+    "Marcas del cáliper en el rin o en el disco."
+   ],
+   "cuando": "Revisa el apriete después de cualquier trabajo en la rueda o en los frenos.",
+   "decision": "cambia",
+   "dif": "taller",
+   "conecta": [
+    "3"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo bws-ba54, fig. 20."
+    ]
+   ],
+   "porque": "Si están barridos o dudosos, van nuevos, con el torque y el fijador que indique el manual de servicio.",
+   "arrastra": [
+    "Tornillo flojo → el soporte del [[3|cáliper]] golpea al frenar y el cáliper puede morder el disco."
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "90105-10638",
+   "rodar": "no"
+  },
+  "1": {
+   "nombre": "Disco de freno",
+   "que": "El disco de acero perforado que va atornillado al lado izquierdo del cubo de la rueda delantera con cinco [[2|tornillos]]. Trae grabado su espesor mínimo.",
+   "corto": "Gira con la rueda y las pastillas lo aprietan para frenar, soltando calor. Es el disco de acero atornillado al centro de la rueda delantera.",
+   "sirve": "Gira con la rueda; las [[7|pastillas]] lo prensan y convierten el movimiento en calor.",
+   "sintomas": [
+    "Vibra o pulsa la manigueta al frenar.",
+    "Rayas profundas o un escalón en el borde.",
+    "Color azulado por calor."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Las pastillas lo adelgazan con los años; con pastillas al metal se raya en pocos días."
+    ],
+    [
+     "calor",
+     "Una bajada larga frenando o un freno pegado lo tuercen."
+    ],
+    [
+     "maluso",
+     "Aceite o grasa en la cara lo dejan sin agarre."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Por debajo del espesor mínimo grabado, torcido o con rayas profundas va nuevo, y con pastillas nuevas. No se rectifica a mano.",
+   "dif": "taller",
+   "cuando": "Míralo cada vez que revises las pastillas: cada 6.000 km o cada año.",
+   "arrastra": [
+    "Disco torcido → pulsa la manigueta → las pastillas se gastan disparejo."
+   ],
+   "conecta": [
+    "2",
+    "7",
+    "3"
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ok"
+   },
+   "cat": "DISCO DE FRENO (IZQUIERDO) · 1 pieza",
+   "codigo": "2JS-F582T-00",
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo bws-ba54, fig. 20."
+    ]
+   ]
+  },
+  "2": {
+   "nombre": "Tornillos del disco",
+   "que": "Los cinco tornillos que sujetan el [[1|disco]] al cubo de la rueda.",
+   "corto": "Pasan toda la fuerza de la frenada del disco a la rueda, así que son de seguridad. Son los tornillos que lo sujetan al centro de ella.",
+   "sirve": "Pasan toda la fuerza de la frenada del disco a la rueda. Son de seguridad.",
+   "sintomas": [
+    "Clic al frenar o al empujar la moto.",
+    "El disco se mueve con la mano."
+   ],
+   "fallas": [
+    [
+     "vibracion",
+     "Se aflojan si se armaron sin fijador o sin apriete."
+    ],
+    [
+     "maluso",
+     "La cabeza se barre con una llave que no calza."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Barridos o dudosos, van nuevos. Se arman con fijador de rosca, en cruz y al torque del manual de servicio.",
+   "dif": "taller",
+   "cuando": "Revísalos cuando saques la rueda o cambies el disco.",
+   "arrastra": [
+    "Tornillo flojo → el disco golpea → el freno vibra y el agujero se ovala."
+   ],
+   "conecta": [
+    "1"
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "cat": "TORNILLO DE REGLAJE · 5 piezas",
+   "codigo": "90149-08814",
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo bws-ba54, fig. 20."
+    ]
+   ]
+  },
+  "11": {
+   "nombre": "Grapa de soporte de las pastillas",
+   "que": "Una grapa pequeña de acero que va en el soporte del [[3|cáliper]], donde se apoya la oreja de las [[7|pastillas]]. El catálogo trae dos piezas con el mismo nombre: esta y la [[10|lámina bajo las pastillas]].",
+   "corto": "Les da a las pastillas una superficie lisa para correr y evita que traqueteen. Es una grapa pequeña de acero en el soporte del cáliper.",
+   "sirve": "Da a las pastillas una superficie lisa para deslizarse y las mantiene firmes, sin traqueteo.",
+   "sintomas": [
+    "Traqueteo en el empedrado.",
+    "Chillido al frenar.",
+    "Las pastillas se trancan y no se despegan."
+   ],
+   "fallas": [
+    [
+     "humedad",
+     "Se oxida y las pastillas dejan de deslizarse."
+    ],
+    [
+     "perdida",
+     "Se cae al cambiar pastillas y se arma sin ella."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si está oxidada, deformada o perdió tensión, va nueva; es barata.",
+   "dif": "taller",
+   "cuando": "Límpiala y revísala en cada cambio de pastillas.",
+   "arrastra": [
+    "Grapa oxidada → la pastilla no se despega → el freno roza y se calienta."
+   ],
+   "conecta": [
+    "7",
+    "3",
+    "10"
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "cat": "SOPORTE DE PASTILLAS · 1 pieza",
+   "codigo": "2JS-F5919-10",
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo bws-ba54, fig. 20."
+    ]
+   ]
+  }
+ },
+ "cadenas": [
+  {
+   "t": "Pastillas que llegan al metal",
+   "p": [
+    [
+     "7",
+     "Se gastan y nadie mira el indicador de desgaste."
+    ],
+    [
+     "7",
+     "La placa de acero raya el disco: ahora toca cambiar disco y pastillas."
+    ],
+    [
+     "4",
+     "Los pistones salieron de más para alcanzar el disco y se les pegó mugre."
+    ],
+    [
+     "5",
+     "Al meterlos para poner pastillas nuevas, la parte sucia raya el sello y aparece una fuga. Por eso se limpian antes de empujarlos."
+    ]
+   ]
+  },
+  {
+   "t": "Líquido de más de 2 años",
+   "p": [
+    [
+     "4",
+     "El líquido viejo tiene agua y pica los pistones."
+    ],
+    [
+     "5",
+     "El pistón picado rompe el sello: fuga y freno que no suelta."
+    ],
+    [
+     "7",
+     "La pastilla queda rozando, se recalienta y se cristaliza: frena menos."
+    ]
+   ]
+  },
+  {
+   "t": "Pasador del soporte seco",
+   "p": [
+    [
+     "9",
+     "El guardapolvo roto deja entrar agua y polvo."
+    ],
+    [
+     "3",
+     "El pasador del soporte se oxida y el cáliper deja de flotar."
+    ],
+    [
+     "7",
+     "Frena una sola pastilla: se gasta dispareja y la moto frena menos."
+    ]
+   ]
+  }
+ ],
+ "cuando": [
+  {
+   "que": "Revisar pastillas delanteras",
+   "cuando": "<b>Cada 6.000 km o 1 año</b>. Cambia las dos cuando una llegue a la línea límite de la ranura.",
+   "fuente": "Manual del propietario Yamaha YW125 (1CE, otro mercado; la BWS colombiana es otra versión), cuadro de mantenimiento (págs. 6-3 a 6-5) y págs. 6-18 y 6-19: pastillas. <span class=\"esq-s-ap\">Aproximado</span>",
+   "tarea": "pastillas-del",
+   "plazo": "Cada 6.000 km o 1 año",
+   "detalle": "Cambia las dos cuando una llegue a la línea límite de la ranura."
+  },
+  {
+   "que": "Cambiar líquido de frenos y sellos del cáliper",
+   "cuando": "<b>Cada 2 años</b>. DOT 4 sellado; también si abres el cáliper o sueltas la manguera (manguera: cada 4 años). Antes de rodar, nivel sobre la marca mínima.",
+   "fuente": "Manual del propietario Yamaha YW125 (1CE, otro mercado; la BWS colombiana es otra versión), nota del cuadro de mantenimiento (pág. 41 del PDF), págs. 6-19 y 6-20 y especificaciones (pág. 8-2: DOT 4). <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "Cada 2 años",
+   "detalle": "DOT 4 sellado; también si abres el cáliper o sueltas la manguera (manguera: cada 4 años). Antes de rodar, nivel sobre la marca mínima."
+  }
+ ],
+ "sujeta": {
+  "12": [
+   "3b",
+   "3"
+  ],
+  "2": [
+   "1"
+  ]
+ },
+ "v2": {
+  "grupos": [
+   {
+    "id": "disco",
+    "nombre": "Disco",
+    "piezas": [
+     "1"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillos del disco",
+      "corto": "Tornillos",
+      "ids": [
+       "2"
+      ],
+      "cant": 5
+     }
+    ],
+    "pasos": [
+     9,
+     10
+    ],
+    "marca": [
+     650,
+     500
+    ]
+   },
+   {
+    "id": "caliper",
+    "nombre": "Cáliper",
+    "piezas": [
+     "3",
+     "3b",
+     "9",
+     "8",
+     "6",
+     "4a",
+     "4b",
+     "5a",
+     "5b"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillos del soporte",
+      "corto": "Tornillos",
+      "ids": [
+       "12"
+      ],
+      "cant": 2
+     }
+    ],
+    "pasos": [
+     0,
+     1,
+     2,
+     5,
+     6,
+     7,
+     8
+    ],
+    "marca": [
+     450,
+     290
+    ]
+   },
+   {
+    "id": "pastillas",
+    "nombre": "Pastillas",
+    "piezas": [
+     "7a",
+     "7b",
+     "10",
+     "11"
+    ],
+    "torn": [],
+    "pasos": [
+     3,
+     4
+    ],
+    "marca": [
+     370,
+     440
+    ]
+   }
+  ],
+  "con3d": [],
+  "inicio": "Piezas del freno delantero",
+  "toqueExtra": [
+   "8"
+  ]
+ },
+ "carcasas": [
+  {
+   "id": "3",
+   "transparente": 0.26,
+   "rayosx": 0.22,
+   "brillo": true
+  },
+  {
+   "id": "3b",
+   "transparente": 0.45,
+   "rayosx": 0.22
+  },
+  {
+   "id": "9",
+   "transparente": 0.45,
+   "rayosx": 0.22
+  }
+ ],
+ "contexto": [
+  {
+   "arte": "arteBarra",
+   "despuesDe": "8",
+   "alFrente": true,
+   "clase": "esq-ctx-barra"
+  },
+  {
+   "arte": "arteManguera",
+   "alFinal": true
+  }
+ ],
+ "mapa": "",
+ "pendientes": [
+  "Torques de los tornillos del soporte y del disco (sin manual de servicio).",
+  "Confirmar la pieza 8 («spring, support» en el catálogo, pasador de abajo del soporte en el plano).",
+  "El cambio del líquido de frenos no tiene tarea en garaje/intervalos/yamaha_bws_125.json."
+ ],
+ "hermana": "cb125f-freno",
+ "remapeo": {
+  "desde": "cb125f-freno",
+  "mapa": {
+   "11": "3",
+   "12": "3b",
+   "8": "9",
+   "3": "6",
+   "5": "4",
+   "1": "5",
+   "2": "7",
+   "6": "10",
+   "10": "8",
+   "13": "12",
+   "4": "x4",
+   "7": "x7",
+   "9": "x9"
+  }
+ }
+}

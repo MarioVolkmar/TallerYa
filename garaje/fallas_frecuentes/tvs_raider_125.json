@@ -1,8 +1,8 @@
 {
   "linea": "TVS Raider 125",
   "tipo": "calle",
-  "revisado": "2026-11-18",
-  "nota": "Generado con manage.py esqueleto_fallas: alcance «tipo» con los datos del manual. Agregar fallas propias del modelo solo con fuente (skill fallas-modelo).",
+  "revisado": "2026-11-28",
+  "nota": "Fallas del modelo: reportes de dueños en India (misma Raider 125, la colombiana es de inyección). Las demás son del tipo de moto, con los datos del manual.",
   "fuentes": {
     "manual": {
       "nombre": "Manual de usuario TVS Raider 125 FI (datos en garaje/intervalos/tvs_raider_125.json)",
@@ -11,16 +11,68 @@
     "diagnostico": {
       "nombre": "Diagnóstico guiado de TallerYa (garaje/diagnostico.py): causas usuales por síntoma",
       "url": ""
+    },
+    "zigwheels": {
+      "nombre": "ZigWheels: opiniones de dueños sobre la caja de la TVS Raider (India)",
+      "url": "https://zigwheels.com/newbikes/faqs/is-there-any-gear-problem-in-tvs-raider/2513029"
+    },
+    "bikewale": {
+      "nombre": "BikeWale: opiniones de dueños de la TVS Raider 125 (India)",
+      "url": "https://www.bikewale.com/tvs-bikes/raider-125/reviews/"
     }
   },
   "fallas": [
+    {
+      "clave": "cambios-duros",
+      "titulo": "Los cambios entran duros o no pasan",
+      "sintoma": "La palanca se siente dura, un cambio no entra o el tablero marca mal la marcha.",
+      "causa": "Hay reportes de dueños sin una causa única: conviene descartar primero clutch mal ajustado y aceite vencido o equivocado.",
+      "gravedad": "cuidado",
+      "que_hacer": "Revisa el juego de la manigueta del clutch y la fecha del aceite. Si sigue igual, llévala al taller antes de forzar la palanca.",
+      "alcance": "modelo",
+      "fuentes": [
+        "zigwheels",
+        "bikewale"
+      ],
+      "tareas": [
+        "aceite"
+      ],
+      "pieza": "aceite",
+      "diagnostico": {
+        "s": "cambios",
+        "que": "duro"
+      },
+      "taller": "Mantenimiento general",
+      "domicilio": "Mantenimiento general"
+    },
+    {
+      "clave": "vibracion-velocidad",
+      "titulo": "Vibra en el manubrio a ciertas velocidades",
+      "sintoma": "Cosquilleo fuerte en las manos, sobre todo hacia los 55-60 km/h.",
+      "causa": "Varios dueños lo cuentan; puede empeorar con tornillería floja, cadena mal tensionada o llantas desbalanceadas.",
+      "gravedad": "molestia",
+      "que_hacer": "Pide revisar presión y estado de llantas, tensión de la cadena y apriete de los soportes del motor y del manubrio.",
+      "alcance": "modelo",
+      "fuentes": [
+        "bikewale"
+      ],
+      "tareas": [
+        "cadena-lubricar"
+      ],
+      "pieza": "cadena",
+      "diagnostico": {
+        "s": "vibracion"
+      },
+      "taller": "Mantenimiento general",
+      "domicilio": "Mantenimiento general"
+    },
     {
       "clave": "arrastre-gastado",
       "titulo": "Traqueteo de la cadena o tirones al acelerar",
       "sintoma": "La cadena suena, cuelga o da golpecitos al soltar y dar acelerador.",
       "causa": "Kit de arrastre gastado por falta de lubricar y tensar; con lluvia, parrillero y lomas se gasta más rápido.",
       "gravedad": "cuidado",
-      "que_hacer": "Lubrica y tensa ya. Deja el juego de la cadena en 20–30 mm, como pide el manual. Si la corona tiene los dientes en punta, cambia el kit completo.",
+      "que_hacer": "Con el motor apagado, lubrica y tensa ya. Deja el juego de la cadena en 20–30 mm, como pide el manual. Si la corona tiene los dientes en punta, cambia el kit completo.",
       "tareas": [
         "cadena-lubricar",
         "kit-arrastre"
@@ -44,7 +96,7 @@
       "sintoma": "Tienes que pisar o apretar más para que frene, o chilla al frenar.",
       "causa": "Bandas gastadas o freno desajustado. En las bajadas de Medellín se gastan rápido.",
       "gravedad": "peligro",
-      "que_hacer": "Ajusta el freno y revisa el indicador de desgaste; si las bandas llegaron al límite, cámbialas ya.",
+      "que_hacer": "Ajusta el freno y revisa el indicador de desgaste; si las bandas llegaron al límite, cámbialas ya. Si sigue frenando poco o el pedal o la manigueta llegan al fondo, no la ruedes: llévala al taller.",
       "tareas": [
         "bandas-tras"
       ],

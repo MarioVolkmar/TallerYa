@@ -1,8 +1,8 @@
 {
   "linea": "Honda Dio 110",
   "tipo": "scooter",
-  "revisado": "2026-11-18",
-  "nota": "Generado con manage.py esqueleto_fallas: alcance «tipo» con los datos del manual. Agregar fallas propias del modelo solo con fuente (skill fallas-modelo).",
+  "revisado": "2026-11-28",
+  "nota": "Fallas propias del modelo según las fuentes listadas; el resto es del tipo de moto con los datos del manual.",
   "fuentes": {
     "manual": {
       "nombre": "Manual de mantenimiento Honda Dio SCV110 (datos en garaje/intervalos/honda_dio_110.json)",
@@ -11,9 +11,36 @@
     "diagnostico": {
       "nombre": "Diagnóstico guiado de TallerYa (garaje/diagnostico.py): causas usuales por síntoma",
       "url": ""
+    },
+    "poi": {
+      "nombre": "PricesOfIndia: reportes de varios dueños de la Honda Dio 110 (arranque y batería, India)",
+      "url": "https://compare.pricesofindia.com/problems/honda-dio-110"
     }
   },
   "fallas": [
+    {
+      "clave": "arranque-bateria",
+      "titulo": "Cuesta prenderla, con el botón o con pedal",
+      "sintoma": "El arranque eléctrico no responde o gira flojo, y a veces con pedal también cuesta.",
+      "causa": "Reportes frecuentes de dueños en India; algunos siguieron igual después de cambiar la batería. Puede ser batería, carga, bujía o alimentación de gasolina.",
+      "gravedad": "cuidado",
+      "que_hacer": "Antes de cambiar la batería, pide medirla y medir la carga. Si está bien, revisar bujía, relé y motor de arranque, y alimentación.",
+      "tareas": [
+        "bateria",
+        "bujia"
+      ],
+      "pieza": "bateria",
+      "diagnostico": {
+        "s": "no_prende",
+        "arranque": "lento"
+      },
+      "taller": "Sistema eléctrico",
+      "domicilio": "Batería y arranque",
+      "alcance": "modelo",
+      "fuentes": [
+        "poi"
+      ]
+    },
     {
       "clave": "cvt-tiembla",
       "titulo": "Tiembla al arrancar desde parado",
@@ -65,7 +92,7 @@
       "sintoma": "Tienes que pisar o apretar más para que frene, o chilla al frenar.",
       "causa": "Bandas gastadas o freno desajustado. En las bajadas de Medellín se gastan rápido.",
       "gravedad": "peligro",
-      "que_hacer": "Ajusta el freno y revisa el indicador de desgaste; si las bandas llegaron al límite, cámbialas ya.",
+      "que_hacer": "Ajusta el freno y revisa el indicador de desgaste; si las bandas llegaron al límite, cámbialas ya. Si sigue frenando poco o el pedal o la manigueta llegan al fondo, no la ruedes: llévala al taller.",
       "tareas": [
         "bandas-tras"
       ],

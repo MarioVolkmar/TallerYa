@@ -1,0 +1,1408 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · Crypton FI 115 · fig. 4",
+  "titulo": "Árbol de levas y cadena",
+  "aviso": "La figura trae el árbol de levas con su cojinete, placa y piñón, la cadena de distribución, las dos guías y el tensor con su tapón y empaque. Los balancines y sus ejes van en la fig. 3 (válvulas)."
+ },
+ "visor": {
+  "titulo": "Árbol de levas y cadena",
+  "sub": "Fig. 4 · 14 piezas · dibujo TallerYa"
+ },
+ "textos": {
+  "pestanasAria": "Qué ver del árbol de levas y la cadena",
+  "laminaAria": "Dibujo de la distribución de la Crypton FI 115 vista desde la izquierda: el árbol de levas con su piñón, la cadena hasta el cigüeñal, las dos guías y el tensor. Cada grupo abre sus piezas.",
+  "introFunciona": "Cómo la cadena lleva el giro del cigüeñal al árbol de levas, a la mitad, y por qué el tensor la mantiene tensa.",
+  "introCadenas": "Una cadena estirada o un tensor pegado no fallan solos: se llevan las guías y el tiempo de las válvulas.",
+  "introCuando": "El árbol y la cadena no tienen cambio por km: se cuidan con el aceite y la holgura de válvulas a tiempo."
+ },
+ "pie": "TallerYa · piloto de esquema v2 · 29-nov-2026 · solo local",
+ "encuadreArmado": [
+  20,
+  70,
+  820,
+  638
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 480 880",
+  "vbEscritorio": "0 0 900 440",
+  "pasos": [
+   {
+    "t": "<b>1 · Media vuelta.</b> El cigüeñal gira y la [[7|cadena]] lleva el giro al [[6|piñón del árbol]], que tiene el doble de dientes: cuando el cigüeñal da una vuelta (360°), el [[1|árbol]] da media (180°).",
+    "s": {
+     "ang": 360,
+     "emb": 3,
+     "estado": "Tensa"
+    }
+   },
+   {
+    "t": "<b>2 · Las marcas.</b> Con dos vueltas del cigüeñal (720°) el árbol da una y las marcas vuelven a quedar alineadas: es el PMS de compresión (pistón arriba con las dos válvulas cerradas), el punto para soltar o montar la cadena.",
+    "s": {
+     "ang": 720,
+     "emb": 3,
+     "estado": "Tensa",
+     "marcas": 1,
+     "marcasTxt": "Alineadas"
+    }
+   },
+   {
+    "t": "<b>3 · El tensor.</b> El tramo de arriba es el flojo. El [[10|tensor]] empuja la [[9|guía]] contra él y la cadena no golpea. El trinquete no deja que el émbolo se devuelva.",
+    "s": {
+     "ang": 1080,
+     "emb": 3,
+     "estado": "Tensa"
+    }
+   },
+   {
+    "t": "<b>4 · Cadena estirada.</b> Con los km la cadena se alarga. El tensor sale más para recogerla: aguanta, pero se le acaba el recorrido.",
+    "s": {
+     "ang": 1440,
+     "emb": 8,
+     "estado": "Estirada",
+     "marcasTxt": "Bien"
+    }
+   },
+   {
+    "t": "<b>5 · Tensor al tope.</b> Ya no puede tensar más: la cadena golpea la [[9|guía de admisión]] y la [[8|del escape]] (tac tac, sobre todo en frío) y las va comiendo. Toca cadena, piñón y guías.",
+    "s": {
+     "ang": 1800,
+     "emb": 11,
+     "estado": "Golpea",
+     "ruido": 1,
+     "gastada": 1
+    }
+   },
+   {
+    "t": "<b>6 · Salta un diente.</b> La cadena floja se brinca un diente del piñón: las válvulas abren a destiempo, el motor arranca mal y pierde fuerza. Si salta más, una válvula puede tocar el pistón.",
+    "s": {
+     "ang": 2190,
+     "emb": 11,
+     "estado": "Saltó",
+     "ruido": 1,
+     "salto": 1,
+     "gastada": 1,
+     "marcasTxt": "Corridas"
+    }
+   }
+  ]
+ },
+ "fuentes": {
+  "seguro": [
+   "Números, nombres, cantidades y códigos: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 4.",
+   "Lóbulo gastado → árbol nuevo; perno de 8 mm en la punta para montarlo; aceite de disulfuro de molibdeno en el árbol: manual de taller Crypton FI 115, «Árbol de levas» (p. 4-18 y 4-19).",
+   "Cadena y guía del lado del escape por el túnel del cilindro: manual de taller Crypton FI 115, «Cilindro» (p. 4-35).",
+   "Guía de admisión y cadena antes de separar el cárter, cadena dañada → cadena y piñón juntos, perno de la guía 10 N·m: manual de taller Crypton FI 115, «Cárter» (p. 4-62, 4-63 y 4-66).",
+   "Holgura de válvulas a los 5.000 km y cada 4.000: manual del propietario Crypton FI (T115FL-5), cuadro, fila 3."
+  ],
+  "aproximado": [
+   "Dibujo: vista desde la izquierda con el cilindro casi acostado; el árbol se dibuja saliendo en diagonal hacia atrás del piñón para que se vean las levas. Proporciones aproximadas.",
+   "Función de la placa 4 y del tornillo 5 (que sujeta el piñón): deducidas del plano y del perno de 8 mm que el manual enrosca en la punta del árbol.",
+   "Quitar la tapa del piñón, aflojar su tornillo con la cadena aún tensa sujetando el rotor, recoger el émbolo del tensor y soltarlo al final del armado: práctica de taller (el manual de taller disponible no trae esas páginas).",
+   "«Cómo funciona»: esquema de la distribución; recorrido del tensor en mm solo para mostrar la idea.",
+   "Fallas, síntomas y «¿se repara o se cambia?»: práctica de taller."
+  ],
+  "lista": [
+   "catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 4.",
+   "manual de taller Crypton FI 115, «Árbol de levas» (p. 4-18 y 4-19).",
+   "manual de taller Crypton FI 115, «Cilindro» (p. 4-35).",
+   "manual de taller Crypton FI 115, «Cárter» (p. 4-62, 4-63 y 4-66).",
+   "Manual del propietario Crypton FI (T115FL-5)."
+  ]
+ },
+ "comun": {
+  "atras": [
+   -0.45,
+   -0.3
+  ],
+  "colores": {
+   "placaOsc": "#59636a"
+  }
+ },
+ "lamina": "crypton-levas",
+ "moto": "crypton-bf24",
+ "figura": 4,
+ "catalogo": "crypton-bf24",
+ "intervalos": "yamaha_crypton_fi_115",
+ "arte": "crypton-levas",
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14"
+ ],
+ "nombres": {
+  "1": "Árbol de levas",
+  "2": "Anillo O del árbol",
+  "3": "Cojinete del árbol",
+  "4": "Placa de tope del árbol",
+  "5": "Tornillo del piñón del árbol",
+  "6": "Piñón del árbol de levas",
+  "7": "Cadena de distribución",
+  "8": "Guía del lado del escape",
+  "9": "Guía del lado de admisión",
+  "10": "Tensor de la cadena",
+  "11": "Tapón del tensor",
+  "12": "Empaque del tensor",
+  "13": "Tornillos del tensor",
+  "14": "Perno de la guía"
+ },
+ "ordenChips": [
+  "11",
+  "10",
+  "12",
+  "13",
+  "6",
+  "5",
+  "1",
+  "2",
+  "3",
+  "4",
+  "7",
+  "8",
+  "9",
+  "14"
+ ],
+ "ocultas": [],
+ "piezas": [
+  {
+   "id": "7",
+   "n": "7",
+   "comun": "cadena",
+   "p": {
+    "x": 270,
+    "y": 330,
+    "c1": [
+     0,
+     0
+    ],
+    "r1": 70,
+    "c2": [
+     430,
+     30
+    ],
+    "r2": 32,
+    "g": 9,
+    "paso": 10
+   },
+   "anc": [
+    560,
+    404
+   ],
+   "et": [
+    30,
+    40
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "arte": "arteGuia8",
+   "anc": [
+    420,
+    424
+   ],
+   "et": [
+    -20,
+    60
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "arte": "arteGuia9",
+   "anc": [
+    600,
+    316
+   ],
+   "et": [
+    40,
+    -60
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "14",
+   "n": "14",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 11,
+    "brida": 15,
+    "largo": 30,
+    "d": 10,
+    "x": 664,
+    "y": 322
+   },
+   "anc": [
+    664,
+    322
+   ],
+   "et": [
+    110,
+    -10
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "comun": "rodamiento",
+   "p": {
+    "r": 21,
+    "ri": 11,
+    "ancho": 8,
+    "x": 92,
+    "y": 214
+   },
+   "anc": [
+    92,
+    214
+   ],
+   "et": [
+    -50,
+    -40
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "comun": "oring",
+   "p": {
+    "r": 13,
+    "g": 3,
+    "x": 78,
+    "y": 205
+   },
+   "anc": [
+    72,
+    196
+   ],
+   "et": [
+    -30,
+    -80
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "1",
+   "n": "1",
+   "arte": "arteArbol",
+   "anc": [
+    176,
+    268
+   ],
+   "et": [
+    -90,
+    40
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "comun": "placa",
+   "p": {
+    "contorno": [
+     [
+      -56,
+      -10
+     ],
+     [
+      16,
+      -10
+     ],
+     [
+      16,
+      44
+     ],
+     [
+      44,
+      44
+     ],
+     [
+      44,
+      78
+     ],
+     [
+      -56,
+      78
+     ]
+    ],
+    "huecos": [
+     [
+      -34,
+      58,
+      7
+     ],
+     [
+      30,
+      62,
+      6
+     ]
+    ],
+    "e": 3,
+    "material": "placaOsc",
+    "x": 230,
+    "y": 362
+   },
+   "anc": [
+    196,
+    424
+   ],
+   "et": [
+    -60,
+    50
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "comun": "pinon",
+   "p": {
+    "r": 70,
+    "dientes": 30,
+    "ri": 16,
+    "x": 270,
+    "y": 330
+   },
+   "anc": [
+    310,
+    290
+   ],
+   "et": [
+    -10,
+    -140
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 13,
+    "brida": 19,
+    "largo": 30,
+    "d": 14,
+    "x": 270,
+    "y": 330
+   },
+   "anc": [
+    270,
+    330
+   ],
+   "et": [
+    -10,
+    0
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "12",
+   "n": "12",
+   "arte": "arteEmpaque",
+   "anc": [
+    420,
+    236
+   ],
+   "et": [
+    -40,
+    -40
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "arte": "arteTensor",
+   "anc": [
+    472,
+    190
+   ],
+   "et": [
+    -60,
+    -96
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "13",
+   "n": "13",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 8,
+    "brida": 11,
+    "largo": 22,
+    "d": 6,
+    "eje": "vertical",
+    "x": 426,
+    "y": 208,
+    "copias": [
+     [
+      0,
+      0
+     ],
+     [
+      92,
+      0
+     ]
+    ]
+   },
+   "anc": [
+    518,
+    208
+   ],
+   "et": [
+    70,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "11",
+   "n": "11",
+   "arte": "arteTapon",
+   "anc": [
+    472,
+    140
+   ],
+   "et": [
+    60,
+    -50
+   ],
+   "vis": "arm"
+  }
+ ],
+ "pasos": [
+  {
+   "m": {
+    "11": [
+     0,
+     -150
+    ],
+    "10": [
+     0,
+     -110
+    ],
+    "13": [
+     0,
+     -130
+    ],
+    "12": [
+     -150,
+     -40
+    ]
+   },
+   "t": "<b>Tensor.</b> Motor frío, sin la tapa del piñón en la culata y en PMS de compresión: marcas del rotor y del [[6|piñón]] alineadas. Sujeta el rotor y afloja el tornillo del piñón sin sacarlo. Quita el [[11|tapón]], recoge el émbolo y saca los [[13|tornillos]] y el [[10|tensor]]."
+  },
+  {
+   "m": {
+    "5": [
+     -199,
+     299
+    ],
+    "6": [
+     -120,
+     230
+    ]
+   },
+   "t": "<b>Piñón del árbol.</b> Saca el [[5|tornillo]] y el [[6|piñón]]. Amarra la [[7|cadena]] con un alambre para que no caiga al cárter y no gires el cigüeñal así. Al armar: marcas alineadas, tensor recogido con empaque nuevo, suelta el émbolo y aprieta el tornillo."
+  },
+  {
+   "m": {
+    "4": [
+     -131,
+     191
+    ],
+    "1": [
+     -40,
+     -60
+    ],
+    "3": [
+     -40,
+     -110
+    ],
+    "2": [
+     -20,
+     -120
+    ]
+   },
+   "t": "<b>Árbol de levas (taller).</b> Con la culata fuera (fig. 1), en el banco: quita la [[4|placa]], los ejes y los balancines y saca el [[1|árbol]] con un perno de 8 mm en la rosca del piñón. Al armar: aceite de disulfuro de molibdeno."
+  },
+  {
+   "m": {
+    "8": [
+     0,
+     120
+    ]
+   },
+   "t": "<b>Guía del escape (taller).</b> Con el cilindro fuera, saca la [[8|guía del lado del escape]]. Al armar, la cadena y esta guía pasan por el túnel del cilindro antes de bajarlo."
+  },
+  {
+   "m": {
+    "14": [
+     130,
+     120
+    ],
+    "9": [
+     40,
+     -150
+    ],
+    "7": [
+     0,
+     160
+    ]
+   },
+   "t": "<b>Guía de admisión y cadena (taller).</b> Sin el generador, quita el [[14|perno]], la [[9|guía]] y la [[7|cadena]] antes de separar el cárter (fig. 8). Al armar: perno a 10 N·m."
+  }
+ ],
+ "textoArmado": "Armado, visto desde la izquierda con el cilindro casi acostado: adelante el árbol de levas con su piñón, atrás el piñón del cigüeñal; arriba el tensor empuja la guía de admisión y abajo va la guía del escape.",
+ "fichas": {
+  "1": {
+   "nombre": "Árbol de levas",
+   "cat": "ARBOL DE LEVAS COMPLETO 1 · 1 pieza",
+   "codigo": "1DY-E2170-10",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 4, ref. 1."
+    ],
+    [
+     "ok",
+     "Lóbulo gastado → árbol nuevo; perno de 8 mm en la punta y aceite de disulfuro de molibdeno al montarlo: manual de taller Crypton FI 115, «Árbol de levas» (p. 4-18 y 4-19)."
+    ]
+   ],
+   "que": "El eje de acero que va dentro de la culata, con dos levas: una para la válvula de admisión y otra para la de escape. En la punta izquierda, la de la cadena, lleva el [[6|piñón]].",
+   "sirve": "Abre las válvulas en el momento justo: cada leva empuja su balancín. Gira a la mitad de vueltas que el cigüeñal.",
+   "sintomas": [
+    "Tic-tic en la culata que no se quita al ajustar las válvulas.",
+    "Pierde fuerza arriba.",
+    "Holgura de válvulas que se descuadra rápido."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Con aceite viejo o poco aceite se gastan las levas."
+    ],
+    [
+     "maluso",
+     "Acelerar duro en frío las castiga."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si un lóbulo está gastado, rayado o azulado, va nuevo (manual, p. 4-18): no se rectifica. Revisa también los balancines, que se gastan con él.",
+   "dif": "taller",
+   "cuando": "Revísalo cuando se abra la culata; la holgura de válvulas va a los 5.000 km y luego cada 4.000.",
+   "arrastra": [
+    "Leva gastada → la válvula abre poco → el motor pierde fuerza."
+   ],
+   "conecta": [
+    "6",
+    "3",
+    "4"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ok",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "2": {
+   "nombre": "Anillo O del árbol",
+   "cat": "ANILLO O · 1 pieza",
+   "codigo": "93210-12801",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 4, ref. 2."
+    ]
+   ],
+   "que": "El anillo de caucho del extremo derecho (el contrario al piñón) del [[1|árbol]].",
+   "sirve": "Sella ese extremo para que el aceite de la culata no salga.",
+   "sintomas": [
+    "Mancha de aceite junto a la culata, del lado derecho."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Con el calor se endurece y deja de sellar."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Cuesta poco: va nuevo cada vez que salga el árbol.",
+   "dif": "taller",
+   "cuando": "Nuevo cuando se saque el árbol.",
+   "arrastra": [
+    "Anillo duro → gotea aceite → se ensucia el motor."
+   ],
+   "conecta": [
+    "1"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "3": {
+   "nombre": "Cojinete del árbol",
+   "cat": "COJINETE · 1 pieza",
+   "codigo": "93306-002XK",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 4, ref. 3."
+    ],
+    [
+     "ok",
+     "Lóbulo gastado → árbol nuevo; perno de 8 mm en la punta y aceite de disulfuro de molibdeno al montarlo: manual de taller Crypton FI 115, «Árbol de levas» (p. 4-18 y 4-19)."
+    ]
+   ],
+   "que": "El cojinete de bolas del extremo derecho (el contrario al piñón) del [[1|árbol]], metido en la culata.",
+   "sirve": "Sostiene el árbol y lo deja girar suave.",
+   "sintomas": [
+    "Ronquido en la culata.",
+    "Aspereza o juego al girarlo con la mano."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se gasta con los km y con aceite sucio."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Con aspereza o juego, va nuevo y aceitado con aceite de motor (manual, p. 4-19).",
+   "dif": "taller",
+   "cuando": "Gíralo con la mano cuando salga el árbol.",
+   "arrastra": [
+    "Cojinete gastado → el árbol cabecea → se gastan las levas."
+   ],
+   "conecta": [
+    "1"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "4": {
+   "nombre": "Placa de tope del árbol",
+   "cat": "PLACA · 1 pieza",
+   "codigo": "54P-E111F-00",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 4, ref. 4."
+    ]
+   ],
+   "que": "La placa de acero que tranca el [[1|árbol]] en la culata.",
+   "sirve": "No deja que el árbol se corra hacia los lados.",
+   "sintomas": [
+    "Tic-tic en la culata.",
+    "Desgaste raro en el piñón o la cadena."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Si queda floja, el árbol se corre."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si está plana y sin marcas, se vuelve a poner; doblada o gastada, va nueva.",
+   "dif": "taller",
+   "cuando": "Revísala cuando salga el árbol.",
+   "arrastra": [
+    "Placa floja → el árbol se corre → la cadena trabaja torcida."
+   ],
+   "conecta": [
+    "1"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "5": {
+   "nombre": "Tornillo del piñón del árbol",
+   "cat": "TORNILLO · 1 pieza",
+   "codigo": "90105-088E1",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 4, ref. 5."
+    ]
+   ],
+   "que": "El tornillo con brida que sujeta el [[6|piñón]] a la punta del [[1|árbol]].",
+   "sirve": "Mantiene el piñón firme sobre el árbol para que no pierda el tiempo.",
+   "sintomas": [
+    "Tic-tic en la culata.",
+    "Motor que pierde fuerza o se apaga si el piñón se corre."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Mal apretado, se afloja con la vibración."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si la rosca está sana, se vuelve a poner, al torque del manual de servicio.",
+   "dif": "taller",
+   "cuando": "Cada vez que se saque el piñón.",
+   "arrastra": [
+    "Tornillo flojo → el piñón se corre → las válvulas quedan fuera de tiempo."
+   ],
+   "conecta": [
+    "6",
+    "1"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "6": {
+   "nombre": "Piñón del árbol de levas",
+   "cat": "CATALINA DE CADENA · 1 pieza",
+   "codigo": "1DY-E2176-00",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 4, ref. 6."
+    ],
+    [
+     "ok",
+     "Cadena dañada o rígida → cadena y piñón del árbol juntos (p. 4-63); guía de admisión y su perno a 10 N·m (p. 4-62 y 4-66): manual de taller Crypton FI 115, «Cárter» (p. 4-62, 4-63 y 4-66)."
+    ]
+   ],
+   "que": "La rueda dentada grande de la punta izquierda del [[1|árbol]]; tiene una marca para poner el tiempo.",
+   "sirve": "Recibe el giro de la [[7|cadena]] y lo pasa al árbol. Tiene el doble de dientes que el piñón del cigüeñal: por eso el árbol da media vuelta por cada vuelta del motor.",
+   "sintomas": [
+    "Ruido de cadena en la culata.",
+    "Dientes en punta o picados."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se gasta con la cadena estirada."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si la cadena está dañada o rígida, cadena y piñón se cambian juntos (manual, p. 4-63).",
+   "dif": "taller",
+   "cuando": "Cada vez que se cambie la cadena.",
+   "arrastra": [
+    "Piñón gastado → la cadena patina → puede saltar un diente."
+   ],
+   "conecta": [
+    "7",
+    "5",
+    "1"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ok",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "7": {
+   "nombre": "Cadena de distribución",
+   "cat": "CADENA · 1 pieza",
+   "codigo": "94568-H5090",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 4, ref. 7."
+    ],
+    [
+     "ok",
+     "Cadena dañada o rígida → cadena y piñón del árbol juntos (p. 4-63); guía de admisión y su perno a 10 N·m (p. 4-62 y 4-66): manual de taller Crypton FI 115, «Cárter» (p. 4-62, 4-63 y 4-66)."
+    ]
+   ],
+   "que": "La cadena de rodillos cerrada que va del piñón del cigüeñal al [[6|piñón del árbol]], por un túnel del lado izquierdo del cilindro.",
+   "sirve": "Lleva el giro del cigüeñal al árbol de levas para que las válvulas abran a tiempo.",
+   "sintomas": [
+    "Tic-tic o cascabel metálico del lado izquierdo del cilindro, más fuerte en frío.",
+    "Si saltó un diente: arranca mal y pierde fuerza."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Con los km se estira."
+    ],
+    [
+     "maluso",
+     "Con aceite viejo se estira más rápido."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Dañada o rígida, va nueva junto con el piñón del árbol (manual, p. 4-63). No se corta ni se le quitan eslabones.",
+   "dif": "taller",
+   "cuando": "Revísala si suena o si el tensor ya no tiene recorrido.",
+   "arrastra": [
+    "Cadena estirada → el tensor llega al tope → golpea las guías → puede saltar un diente."
+   ],
+   "conecta": [
+    "6",
+    "10",
+    "8",
+    "9"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ok",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "8": {
+   "nombre": "Guía del lado del escape",
+   "cat": "TOPE DE GUIA 1 · 1 pieza",
+   "codigo": "54P-E2231-00",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 4, ref. 8."
+    ],
+    [
+     "ok",
+     "La cadena y la guía del lado del escape pasan por el túnel del cilindro al montarlo: manual de taller Crypton FI 115, «Cilindro» (p. 4-35)."
+    ]
+   ],
+   "que": "La guía larga de plástico duro que va fija debajo de la [[7|cadena]], del lado del escape, metida en el cilindro.",
+   "sirve": "Guía el tramo tenso de la cadena para que no roce el aluminio.",
+   "sintomas": [
+    "Tic-tic de cadena.",
+    "Pedazos de plástico en el colador del aceite."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "La cadena la va comiendo con los km."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Con surcos hondos o partida, va nueva.",
+   "dif": "taller",
+   "cuando": "Revísala cuando se baje el cilindro.",
+   "arrastra": [
+    "Guía gastada → la cadena roza el aluminio → limaduras en el aceite."
+   ],
+   "conecta": [
+    "7"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "9": {
+   "nombre": "Guía del lado de admisión",
+   "cat": "TOPE DE GUIA 2 · 1 pieza",
+   "codigo": "54P-E2241-00",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 4, ref. 9."
+    ],
+    [
+     "ok",
+     "Cadena dañada o rígida → cadena y piñón del árbol juntos (p. 4-63); guía de admisión y su perno a 10 N·m (p. 4-62 y 4-66): manual de taller Crypton FI 115, «Cárter» (p. 4-62, 4-63 y 4-66)."
+    ]
+   ],
+   "que": "La guía curva de arriba, del lado de admisión: gira en el [[14|perno]] de atrás y el [[10|tensor]] la empuja contra la cadena.",
+   "sirve": "Recibe el empuje del tensor y lo reparte en el tramo flojo de la cadena para que no golpee.",
+   "sintomas": [
+    "Tic-tic de cadena.",
+    "Pedazos de plástico en el colador del aceite."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "La cadena la va comiendo con los km."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Con surcos hondos o partida, va nueva (manual, p. 4-63).",
+   "dif": "taller",
+   "cuando": "Revísala cuando se abra el cárter.",
+   "arrastra": [
+    "Guía gastada → el tensor no alcanza → la cadena golpea."
+   ],
+   "conecta": [
+    "7",
+    "10",
+    "14"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ok",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "10": {
+   "nombre": "Tensor de la cadena",
+   "cat": "TENSOR CADENA DE LEVA · 1 pieza",
+   "codigo": "2PH-E2210-00",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 4, ref. 10."
+    ]
+   ],
+   "que": "El tensor automático: un cuerpo con brida que se atornilla arriba del cilindro, con un émbolo y un resorte adentro.",
+   "sirve": "Empuja la [[9|guía]] contra la cadena y la mantiene tensa a medida que se estira; un trinquete (seguro de dientes) no deja que el émbolo se devuelva.",
+   "sintomas": [
+    "Tic-tic de cadena que no se quita.",
+    "Émbolo pegado o que se devuelve con la mano."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se gasta el trinquete."
+    ],
+    [
+     "maluso",
+     "Montarlo sin recoger el émbolo deja la cadena demasiado tensa: se gastan cadena y guías."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si el émbolo se devuelve o no sale suave, va nuevo: no se repara.",
+   "dif": "taller",
+   "cuando": "Revísalo si la cadena suena.",
+   "arrastra": [
+    "Tensor pegado → la cadena queda floja → golpea y salta un diente."
+   ],
+   "conecta": [
+    "9",
+    "7",
+    "11",
+    "12"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "11": {
+   "nombre": "Tapón del tensor",
+   "cat": "TAPON · 1 pieza",
+   "codigo": "5MX-E2222-00",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 4, ref. 11."
+    ]
+   ],
+   "que": "La tapa roscada de la parte de arriba del [[10|tensor]].",
+   "sirve": "Tapa el resorte del tensor y deja meter el destornillador para recoger el émbolo.",
+   "sintomas": [
+    "Gota de aceite en la tapa."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Pasada de apriete, se daña la rosca."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si la rosca está sana, se vuelve a poner.",
+   "dif": "media",
+   "cuando": "Cada vez que se saque el tensor.",
+   "arrastra": [
+    "Tapón flojo → gotea aceite."
+   ],
+   "conecta": [
+    "10"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "12": {
+   "nombre": "Empaque del tensor",
+   "cat": "EMPAQUE DE CAJA TENSOR · 1 pieza",
+   "codigo": "2SU-E2213-00",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 4, ref. 12."
+    ]
+   ],
+   "que": "El empaque plano entre la brida del [[10|tensor]] y el cilindro.",
+   "sirve": "Sella la unión para que el aceite no salga.",
+   "sintomas": [
+    "Aceite alrededor de la base del tensor."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Una vez apretada se aplasta y no vuelve a sellar."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Va nuevo cada vez que se saque el tensor.",
+   "dif": "media",
+   "cuando": "Nuevo cada vez que se saque el tensor.",
+   "arrastra": [
+    "Empaque viejo → gotea aceite."
+   ],
+   "conecta": [
+    "10"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "13": {
+   "nombre": "Tornillos del tensor",
+   "cat": "CERROJO, REBORDE HUECO PROFUND · 2 piezas",
+   "codigo": "95E32-06020",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 4, ref. 13."
+    ]
+   ],
+   "que": "Los dos tornillos con brida que sujetan el [[10|tensor]] al cilindro.",
+   "sirve": "Mantienen el tensor firme sobre su [[12|empaque]].",
+   "sintomas": [
+    "Aceite en la base del tensor."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Pasados de apriete, se dañan las roscas del cilindro."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Con la rosca sana se vuelven a poner, parejos y al torque del manual de servicio.",
+   "dif": "media",
+   "cuando": "Cada vez que se saque el tensor.",
+   "arrastra": [
+    "Tornillo flojo → gotea aceite → el tensor se mueve."
+   ],
+   "conecta": [
+    "10",
+    "12"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "14": {
+   "nombre": "Perno de la guía",
+   "cat": "PERNO · 1 pieza",
+   "codigo": "52B-E2228-00",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 4, ref. 14."
+    ],
+    [
+     "ok",
+     "Cadena dañada o rígida → cadena y piñón del árbol juntos (p. 4-63); guía de admisión y su perno a 10 N·m (p. 4-62 y 4-66): manual de taller Crypton FI 115, «Cárter» (p. 4-62, 4-63 y 4-66)."
+    ]
+   ],
+   "que": "El perno de atrás, junto al cigüeñal, en el que gira la [[9|guía del lado de admisión]].",
+   "sirve": "Sostiene la guía y la deja girar cuando el tensor la empuja.",
+   "sintomas": [
+    "Tic-tic de cadena."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Mal apretado, la guía baila."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si la rosca está sana, se vuelve a poner a 10 N·m (manual, p. 4-66).",
+   "dif": "taller",
+   "cuando": "Cuando se abra el cárter.",
+   "arrastra": [
+    "Perno flojo → la guía baila → la cadena golpea."
+   ],
+   "conecta": [
+    "9"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ok",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  }
+ },
+ "cadenas": [
+  {
+   "t": "Aceite vencido",
+   "p": [
+    [
+     "7",
+     "La cadena se estira más rápido."
+    ],
+    [
+     "10",
+     "El tensor llega al tope de su recorrido."
+    ],
+    [
+     "9",
+     "La cadena golpea y come la guía."
+    ]
+   ]
+  },
+  {
+   "t": "Tensor pegado",
+   "p": [
+    [
+     "10",
+     "El émbolo no sale o se devuelve."
+    ],
+    [
+     "7",
+     "La cadena queda floja y golpea."
+    ],
+    [
+     "6",
+     "Salta un diente: válvulas a destiempo."
+    ]
+   ]
+  },
+  {
+   "t": "Leva gastada",
+   "p": [
+    [
+     "1",
+     "La leva pierde altura."
+    ],
+    [
+     "3",
+     "Las limaduras de la leva van al aceite y gastan el cojinete."
+    ],
+    [
+     "6",
+     "Con el cojinete flojo el árbol cabecea: el piñón trabaja torcido y la cadena suena."
+    ]
+   ]
+  }
+ ],
+ "cuando": [
+  {
+   "que": "Holgura de válvulas (las mueve el árbol de levas)",
+   "cuando": "A los <b>5.000 km</b> y luego cada <b>4.000 km</b>, en frío y en taller.",
+   "fuente": "Manual del propietario Yamaha Crypton FI (T115FL-5, códigos BF2), copia entregada por el usuario, cuadro de mantenimiento (cap. 7; columnas 1.000 km o 1 mes, 3.000 o 4, 5.000 o 7, 7.000 o 10, 9.000 o 13; después se repite el ciclo cada 2.000 km), fila 3 'Válvulas: comprobar y ajustar la holgura' (a los 5.000 y 9.000 km); consultado el 14-nov-2026 <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "valvulas"
+  }
+ ],
+ "sujeta": {
+  "11": [
+   "10"
+  ],
+  "13": [
+   "10",
+   "12"
+  ],
+  "10": [
+   "9"
+  ],
+  "5": [
+   "6"
+  ],
+  "6": [
+   "1"
+  ],
+  "4": [
+   "1"
+  ],
+  "14": [
+   "9"
+  ],
+  "9": [
+   "7"
+  ]
+ },
+ "v2": {
+  "inicio": "Piezas del árbol de levas y la cadena",
+  "con3d": [
+   "1"
+  ],
+  "toqueExtra": [],
+  "grupos": [
+   {
+    "id": "tensor",
+    "nombre": "Tensor de la cadena",
+    "corto": "Tensor",
+    "piezas": [
+     "10",
+     "11",
+     "12"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillos del tensor",
+      "corto": "Tornillos",
+      "ids": [
+       "13"
+      ],
+      "cant": 2
+     }
+    ],
+    "pasos": [
+     0
+    ],
+    "marca": [
+     560,
+     160
+    ]
+   },
+   {
+    "id": "pinon",
+    "nombre": "Piñón del árbol",
+    "corto": "Piñón",
+    "piezas": [
+     "6"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillo del piñón",
+      "corto": "Tornillo",
+      "ids": [
+       "5"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     1
+    ],
+    "marca": [
+     360,
+     380
+    ]
+   },
+   {
+    "id": "arbol",
+    "nombre": "Árbol de levas",
+    "corto": "Árbol",
+    "piezas": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "torn": [],
+    "pasos": [
+     2
+    ],
+    "marca": [
+     130,
+     300
+    ]
+   },
+   {
+    "id": "cadena",
+    "nombre": "Cadena y guías",
+    "corto": "Cadena",
+    "piezas": [
+     "7",
+     "8",
+     "9"
+    ],
+    "torn": [
+     {
+      "nombre": "Perno de la guía",
+      "corto": "Perno",
+      "ids": [
+       "14"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     3,
+     4
+    ],
+    "marca": [
+     560,
+     460
+    ]
+   }
+  ]
+ },
+ "contexto": [
+  {
+   "arte": "arteContexto",
+   "alPrincipio": true
+  }
+ ],
+ "carcasas": [],
+ "sistema": "Árbol de levas y cadena",
+ "pendientes": [
+  "Torques del tornillo del piñón, del tensor y del tapón: el manual de taller disponible no trae la sección de culata y distribución (van «manual de servicio»).",
+  "Función exacta de la placa 4 sin confirmar en el manual (se deduce del plano).",
+  "Medidas de los lóbulos del árbol: no están en las páginas disponibles."
+ ]
+}

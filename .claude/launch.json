@@ -113,6 +113,32 @@
         "DJANGO_ALLOWED_HOSTS": "localhost,127.0.0.1,ciclo.localhost,taller.localhost,mecanico.localhost"
       },
       "url": "http://ciclo.localhost:8033"
+    },
+    {
+      "name": "tallerya-esquema",
+      "runtimeExecutable": "venv/Scripts/python.exe",
+      "runtimeArgs": [
+        "manage.py",
+        "runserver",
+        "127.0.0.1:8026",
+        "--noreload"
+      ],
+      "port": 8026,
+      "autoPort": false
+    },
+    {
+      "name": "vel-antes-temporal",
+      "runtimeExecutable": "venv/Scripts/python.exe",
+      "runtimeArgs": ["C:/Users/volkm/AppData/Local/Temp/claude/8d4b7eebc15d2ff0/de73f205-44ef-430e-ab1c-afdc00f9e657/scratchpad/server_antes.py"],
+      "port": 8041,
+      "autoPort": false
+    },
+    {
+      "name": "vel-despues-temporal",
+      "runtimeExecutable": "venv/Scripts/python.exe",
+      "runtimeArgs": ["manage.py", "runserver", "127.0.0.1:8042", "--noreload"],
+      "port": 8042,
+      "autoPort": false
     }
   ]
 }

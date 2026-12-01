@@ -1,0 +1,734 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · lámina 5",
+  "titulo": "Bomba de aceite · crypton-bf24",
+  "aviso": "Prototipo local. Dibujos propios."
+ },
+ "visor": {
+  "titulo": "Bomba de aceite",
+  "sub": "Lámina 5 · 11 piezas"
+ },
+ "textos": {
+  "pestanasAria": "Vistas de la lámina",
+  "laminaAria": "Dibujo de la lámina 5",
+  "introFunciona": "",
+  "introCadenas": "",
+  "introCuando": ""
+ },
+ "pie": "",
+ "encuadreArmado": [
+  0,
+  0,
+  900,
+  700
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 470 560",
+  "vbEscritorio": "0 0 900 320",
+  "pasos": []
+ },
+ "fuentes": {
+  "seguro": [],
+  "aproximado": [],
+  "lista": []
+ },
+ "comun": {
+  "atras": [
+   0.5,
+   -0.32
+  ],
+  "colores": {}
+ },
+ "lamina": "crypton-bomba-aceite",
+ "moto": "crypton-bf24",
+ "figura": 5,
+ "catalogo": "crypton-bf24",
+ "intervalos": "yamaha_crypton_fi_115",
+ "arte": "crypton-bomba-aceite",
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11"
+ ],
+ "nombres": {
+  "1": "Oil Pump Assy",
+  "2": "Tornillo allen",
+  "3": "Tapón roscado",
+  "4": "Junta",
+  "5": "Filtro de aceite",
+  "6": "Element Assy, Oil Cleaner",
+  "7": "Gear, Pump Drive",
+  "8": "Tapa del elemento",
+  "9": "Tornillo (gear, pump drive)",
+  "10": "Tornillo (gear, pump drive, otro)",
+  "11": "Anillo o"
+ },
+ "ordenChips": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11"
+ ],
+ "ocultas": [],
+ "piezas": [
+  {
+   "id": "1",
+   "n": "1",
+   "anc": [
+    70,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "anc": [
+    130,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 10,
+    "largo": 40,
+    "d": 10,
+    "x": 130,
+    "y": 90
+   }
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "anc": [
+    70,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 10,
+    "largo": 40,
+    "d": 10,
+    "x": 70,
+    "y": 145
+   }
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "anc": [
+    210,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "placa",
+   "p": {
+    "contorno": [
+     [
+      -24,
+      -16
+     ],
+     [
+      24,
+      -16
+     ],
+     [
+      24,
+      16
+     ],
+     [
+      -24,
+      16
+     ]
+    ],
+    "huecos": [
+     [
+      0,
+      0,
+      9
+     ]
+    ],
+    "x": 210,
+    "y": 90
+   }
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "anc": [
+    270,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "anc": [
+    350,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "anc": [
+    490,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "anc": [
+    550,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "anc": [
+    550,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 10,
+    "largo": 40,
+    "d": 10,
+    "x": 550,
+    "y": 145
+   }
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "anc": [
+    490,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 10,
+    "largo": 40,
+    "d": 10,
+    "x": 490,
+    "y": 200
+   }
+  },
+  {
+   "id": "11",
+   "n": "11",
+   "anc": [
+    490,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "oring",
+   "p": {
+    "r": 12,
+    "g": 3,
+    "x": 490,
+    "y": 145
+   }
+  }
+ ],
+ "pasos": [
+  {
+   "t": "<b>Oil Pump Assy.</b> (texto del paso)",
+   "m": {
+    "1": [
+     0,
+     0
+    ],
+    "2": [
+     0,
+     0
+    ],
+    "3": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Junta.</b> (texto del paso)",
+   "m": {
+    "4": [
+     0,
+     0
+    ],
+    "5": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Element Assy, Oil Cleaner.</b> (texto del paso)",
+   "m": {
+    "6": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Gear, Pump Drive.</b> (texto del paso)",
+   "m": {
+    "7": [
+     0,
+     0
+    ],
+    "8": [
+     0,
+     0
+    ],
+    "11": [
+     0,
+     0
+    ],
+    "9": [
+     0,
+     0
+    ],
+    "10": [
+     0,
+     0
+    ]
+   }
+  }
+ ],
+ "textoArmado": "",
+ "fichas": {
+  "1": {
+   "nombre": "Oil Pump Assy",
+   "cat": "BOMBA DE ACEITE COMPLETA · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 5."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "1DY-E3300-00"
+  },
+  "2": {
+   "nombre": "Tornillo allen",
+   "cat": "TORNILLO ALLEN · 2 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 5."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "90110-05801"
+  },
+  "3": {
+   "nombre": "Tapón roscado",
+   "cat": "TORNILLO, DE DRENAJE · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 5."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "90340-12816"
+  },
+  "4": {
+   "nombre": "Junta",
+   "cat": "JUNTA · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 5."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "90430-12803"
+  },
+  "5": {
+   "nombre": "Filtro de aceite",
+   "cat": "FILTRO DE ACEITE · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 5."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "4LS-E3411-00"
+  },
+  "6": {
+   "nombre": "Element Assy, Oil Cleaner",
+   "cat": "STRAINER, OIL ELEMENTO FILTRO DE ACEITE · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 5."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "38B-E3440-00"
+  },
+  "7": {
+   "nombre": "Gear, Pump Drive",
+   "cat": "ELEMENT ASSY, OIL CLEANER ENGRANAJE TRACC. DE BOMBA · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 5."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "5D9-E3324-00"
+  },
+  "8": {
+   "nombre": "Tapa del elemento",
+   "cat": "TAPA DEL ELEMENTO · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 5."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "1FD-E3447-00"
+  },
+  "9": {
+   "nombre": "Tornillo (gear, pump drive)",
+   "cat": "CERROJO, REBORDE HUECO PROFUND · 2 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 5."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "95E32-06020"
+  },
+  "10": {
+   "nombre": "Tornillo (gear, pump drive, otro)",
+   "cat": "CERROJO, REBORDE HUECO PROFUND · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 5."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "95E32-06100"
+  },
+  "11": {
+   "nombre": "Anillo o",
+   "cat": "ANILLO O · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 5."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "93210-60800"
+  }
+ },
+ "cadenas": [],
+ "cuando": [
+  {
+   "que": "Aceite",
+   "cuando": "Cada <b>2.000 km</b>.",
+   "fuente": "Manual del propietario Yamaha Crypton FI (T115FL-5, códigos BF2), copia entregada por el usuario, cuadro de mantenimiento (cap. 7; columnas 1.000 km o 1 mes, 3.000 o 4, 5.000 o 7, 7.000 o 10, 9.000 o 13; después se repite el ciclo cada 2.000 km), fila 20 'Aceite de motor: cambiar. En los primeros 1000 km y cada 2000 km'; consultado el 14-nov-2026 <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "aceite"
+  }
+ ],
+ "sujeta": {},
+ "v2": {
+  "grupos": [
+   {
+    "id": "oil-pump-assy",
+    "nombre": "Oil Pump Assy",
+    "piezas": [
+     "1"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillo allens",
+      "corto": "Tornillo",
+      "ids": [
+       "2"
+      ],
+      "cant": 2
+     },
+     {
+      "nombre": "Tapón roscado",
+      "corto": "Tapón",
+      "ids": [
+       "3"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     0
+    ]
+   },
+   {
+    "id": "junta",
+    "nombre": "Junta",
+    "piezas": [
+     "4",
+     "5"
+    ],
+    "torn": [],
+    "pasos": [
+     1
+    ]
+   },
+   {
+    "id": "element-assy-o",
+    "nombre": "Element Assy, Oil Cleaner",
+    "piezas": [
+     "6"
+    ],
+    "torn": [],
+    "pasos": [
+     2
+    ]
+   },
+   {
+    "id": "gear-pump-driv",
+    "nombre": "Gear, Pump Drive",
+    "piezas": [
+     "7",
+     "8",
+     "11"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillos",
+      "corto": "Tornillos",
+      "ids": [
+       "9"
+      ],
+      "cant": 2
+     },
+     {
+      "nombre": "Tornillo",
+      "corto": "Tornillo",
+      "ids": [
+       "10"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     3
+    ]
+   }
+  ],
+  "con3d": [],
+  "toqueExtra": [],
+  "inicio": "Piezas: bomba de aceite"
+ }
+}

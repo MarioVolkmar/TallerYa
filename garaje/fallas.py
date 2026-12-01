@@ -16,8 +16,18 @@ garaje/fallas_frecuentes/<marca>_<linea>.json   (mismo slug que garaje/intervalo
       "fuentes": ["manual", "motoryk"]}],
   "tips": [{"titulo": "...", "texto": "...", "fuentes": ["manual"]}]
 }
-generales.json: {"scooter": {"tips": [...]}, "calle": {...}, "enduro": {...}} para las motos sin archivo propio.
-Los archivos que empiezan por "_" no se leen. Lectura cacheada por proceso, como intervalos.py.
+La sección siempre muestra algo verdadero, en tres niveles (cada falla lleva el suyo en "nivel"):
+  1. "modelo": las del archivo de la línea con alcance "modelo".
+  2. "motor": si no tiene ninguna, las comprobadas de la línea con motor emparentado, según _familias.json:
+     {"<slug>": {"hermano": "<slug>", "nombre": "...", "comparte": "qué comparten, según las fuentes",
+                 "claves": [fallas del hermano que sí aplican por ese parentesco], "fuentes": [{"nombre", "url"}]}}
+     Solo parentescos documentados; solo se heredan fallas de alcance "modelo" del hermano.
+  3. "tipo": las de alcance "tipo" del archivo de la línea o, si no tiene, las de generales.json.
+  Futuro "taller" (reportes de talleres de TallerYa): hueco en de_talleres() y en la plantilla; sin activar.
+
+generales.json: {"scooter": {"fallas": [...], "tips": [...]}, "calle": {...}, "enduro": {...}, "sport": {...}}
+("calle" es la urbana y sirve también a las semiautomáticas).
+Los archivos que empiezan por "_" no son líneas. Lectura cacheada por proceso, como intervalos.py.
 """
 import json
 from functools import lru_cache
@@ -33,6 +43,13 @@ from .intervalos import slug_linea
 CARPETA = Path(__file__).resolve().parent / "fallas_frecuentes"
 GRAVEDADES = {"molestia": "Molestia", "cuidado": "Cuidado", "peligro": "Peligro"}
 ALCANCES = {"modelo", "tipo"}
+NIVELES = {  # etiqueta corta de cada tarjeta
+    "modelo": "De este modelo",
+    "motor": "De motor emparentado",
+    "tipo": "De este tipo de moto",
+    "taller": "De talleres de TallerYa",  # futuro: aún no se produce
+}
+TIPO_GENERAL = {"semi": "calle"}
 
 
 class FallasInvalidas(ValueError):
@@ -83,13 +100,62 @@ def _generales():
     return datos
 
 
+@lru_cache(maxsize=None)
+def _familias():
+    ruta = CARPETA / "_familias.json"
+    return json.loads(ruta.read_text(encoding="utf-8")) if ruta.exists() else {}
+
+
 def limpiar_cache():
     _cargar.cache_clear()
     _generales.cache_clear()
+    _familias.cache_clear()
 
 
 def de_linea(linea):
     return _cargar(slug_linea(linea)) if linea else None
+
+
+def de_talleres(linea):
+    """Hueco para el nivel «taller» (fallas reportadas por talleres de TallerYa). Sin activar: siempre vacío."""
+    return []
+
+
+def _con_fuentes(datos, items):
+    """Las fuentes ({nombre, url}) que de verdad citan esos ítems."""
+    usadas = {c for i in items for c in i.get("fuentes", [])}
+    return [v for k, v in (datos or {}).get("fuentes", {}).items() if k in usadas]
+
+
+def por_niveles(linea):
+    """Qué se muestra para la línea y de dónde sale: nivel, fallas (cada una con su "nivel"), tips y fuentes."""
+    datos = de_linea(linea)
+    tipo = getattr(linea, "tipo", "") or "calle"
+    general = _generales().get(TIPO_GENERAL.get(tipo, tipo)) or _generales().get("calle") or {}
+    todas = datos["fallas"] if datos else []
+    propias = [f for f in todas if f["alcance"] == "modelo"]
+    heredadas, hermano, familia = [], None, None
+    if linea and not propias:
+        familia = _familias().get(slug_linea(linea))
+        hermano = _cargar(familia["hermano"]) if familia else None
+        if hermano:
+            heredadas = [f for f in hermano["fallas"] if f["alcance"] == "modelo" and f["clave"] in familia["claves"]]
+    ya = {f["clave"] for f in propias + heredadas}
+    del_tipo, origen_tipo = [f for f in todas if f["alcance"] == "tipo"], datos
+    if not del_tipo:
+        del_tipo, origen_tipo = general.get("fallas", []), general
+    del_tipo = [f for f in del_tipo if f["clave"] not in ya]
+    tips, origen_tips = (datos["tips"], datos) if datos else (general.get("tips", []), general)
+    fuentes = (_con_fuentes(datos, propias) + _con_fuentes(hermano, heredadas) + (familia["fuentes"] if heredadas else [])
+               + _con_fuentes(origen_tipo, del_tipo) + _con_fuentes(origen_tips, tips))
+    return {"nivel": "modelo" if propias else "motor" if heredadas else "tipo", "datos": datos, "tips": tips,
+            "familia": familia if heredadas else None,
+            # "refs": las fuentes ({nombre, url}) de esa falla; la heredada suma las del parentesco
+            "fallas": [{**f, "nivel": n, "refs": _con_fuentes(origen, [f]) + (familia["fuentes"] if n == "motor" else [])}
+                       for n, lista, origen in (("modelo", propias, datos), ("motor", heredadas, hermano),
+                                                ("tipo", del_tipo, origen_tipo))
+                       for f in lista],
+            "fuentes": list({(f["nombre"], f.get("url", "")): f for f in fuentes}.values())}
 
 
 def _nombres_a_pk(modelo, nombres):
@@ -111,35 +177,34 @@ def para_moto(moto, plan, piezas_despiece=(), uso_severo=False):
     uso_severo: la moto es «La uso para trabajar»; se marcan y ordenan primero cadena, frenos, llantas y clutch."""
     if not ajuste("fallas_activo"):
         return None
-    datos = de_linea(moto.linea)
-    tipo = getattr(moto.linea, "tipo", "") or "calle"
-    if not datos:
-        general = _generales().get(tipo) or _generales().get("calle")
-        if not general:
-            return None
-        return {"general": True, "tipo": tipo, "fallas": [], "tips": general["tips"],
-                "fuentes": list(general.get("fuentes", {}).values())}
+    base = por_niveles(moto.linea)
+    if not base["fallas"] and not base["tips"]:
+        return None
 
     from domicilio.models import TipoServicio
     from talleres.models import Servicio
 
+    from . import esquemas
+
     # Lo del plan que se relaciona: urgentes (rojo) resaltan la tarjeta; lo próximo solo se menciona
     pendientes = {t.tarea.clave: (t, False) for t in plan.pronto}
     pendientes.update({t.tarea.clave: (t, True) for t in plan.urgentes})
-    talleres = _nombres_a_pk(Servicio, {f["taller"] for f in datos["fallas"] if f.get("taller")})
-    domicilio = _nombres_a_pk(TipoServicio, {f["domicilio"] for f in datos["fallas"] if f.get("domicilio")})
+    talleres = _nombres_a_pk(Servicio, {f["taller"] for f in base["fallas"] if f.get("taller")})
+    domicilio = _nombres_a_pk(TipoServicio, {f["domicilio"] for f in base["fallas"] if f.get("domicilio")})
     fallas = []
-    for f in datos["fallas"]:
+    for f in base["fallas"]:
         alertas = [{"nombre": t.tarea.nombre, "urgente": urgente}
                    for t, urgente in (pendientes[c] for c in f.get("tareas", []) if c in pendientes)]
         dx = f.get("diagnostico")
         fallas.append({
             **f,
             "gravedad_texto": GRAVEDADES[f["gravedad"]],
+            "nivel_texto": NIVELES[f["nivel"]],
             "alertas": alertas,
             "toca": any(a["urgente"] for a in alertas),
             "severo": uso_severo and es_uso_severo(f),
             "en_despiece": f.get("pieza") in set(piezas_despiece),
+            "url_funciona": esquemas.url_falla(moto.linea, f),
             "url_diagnostico": f"{reverse('garaje:diagnostico')}?{urlencode({'moto': moto.pk, **dx})}" if dx else "",
             "url_taller": f"{reverse('talleres:directorio')}?servicio={talleres[f['taller']]}" if f.get("taller") in talleres else "",
             "url_domicilio": (f"{reverse('domicilio:listado')}?servicio={domicilio[f['domicilio']]}"
@@ -148,8 +213,14 @@ def para_moto(moto, plan, piezas_despiece=(), uso_severo=False):
     # Primero lo que ya requiere atención en el plan, luego lo más grave
     orden = {"peligro": 0, "cuidado": 1, "molestia": 2}
     fallas.sort(key=lambda f: (not f["toca"], not f["severo"], orden[f["gravedad"]]))
-    usadas = {c for f in datos["fallas"] + datos["tips"] for c in f.get("fuentes", [])}
-    return {"general": False, "tipo": tipo, "modelo": datos.get("linea") or str(moto.linea), "fallas": fallas,
-            "uso_severo": uso_severo,
-            "tips": datos["tips"], "revisado": datos.get("revisado", ""),
-            "fuentes": [v for k, v in datos.get("fuentes", {}).items() if k in usadas]}
+    datos, familia = base["datos"] or {}, base["familia"]
+    # En «motor», lo heredado va aparte para que el título no cubra lo que no es de ese motor
+    if base["nivel"] == "motor":
+        grupos = [{"titulo": "", "fallas": [f for f in fallas if f["nivel"] == "motor"]},
+                  {"titulo": "Además, comunes en motos de este tipo", "fallas": [f for f in fallas if f["nivel"] == "tipo"]}]
+    else:
+        grupos = [{"titulo": "", "fallas": fallas}]
+    return {"nivel": base["nivel"], "familia": familia, "modelo": datos.get("linea") or str(moto.linea),
+            "fallas": fallas, "grupos": [g for g in grupos if g["fallas"]], "uso_severo": uso_severo,
+            "de_talleres": de_talleres(moto.linea), "tips": base["tips"], "revisado": datos.get("revisado", ""),
+            "fuentes": base["fuentes"]}

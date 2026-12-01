@@ -13,7 +13,7 @@
   "laminaAria": "Dibujo simplificado, de tres cuartos, de la culata de la CB 125F con el portalevas, la bujía y el tubo de admisión. Cada grupo abre sus piezas.",
   "introFunciona": "En la culata se abren y cierran las válvulas y salta la chispa: aquí se decide cuánto aire entra y cuándo se quema.",
   "introCadenas": "Una bujía vieja o una culata recalentada se notan primero al prender y al acelerar.",
-  "introCuando": "Lo que pide el manual para la bujía y la holgura de las válvulas, y cada cuánto."
+  "introCuando": "Plazos del manual de tu moto."
  },
  "pie": "TallerYa · piloto de esquema v2 · 16-nov-2026 · solo local",
  "encuadreArmado": [
@@ -40,7 +40,7 @@
     }
    },
    {
-    "t": "<b>3 · Chispa.</b> Un poco antes de que el pistón llegue arriba, la [[11|bujía]] salta la chispa entre sus electrodos y la mezcla se enciende. Al armar: NGK CPR6EA-9 · 0,8–0,9 mm.",
+    "t": "<b>3 · Chispa.</b> Un poco antes de que el pistón llegue arriba, la [[11|bujía]] salta la chispa entre sus electrodos y la mezcla se enciende.",
     "s": {
      "ang": 350
     }
@@ -52,7 +52,7 @@
     }
    },
    {
-    "t": "<b>5 · Escape (540–720°, ideal).</b> La leva, con su balancín, abre la válvula de escape y el pistón, al subir, saca los gases quemados. Un instante quedan las dos abiertas (el cruce). En 720° el cigüeñal dio dos vueltas y la leva una.",
+    "t": "<b>5 · Escape (540–720°, ideal).</b> La leva, con su balancín, abre la válvula de escape y el pistón, al subir, saca los gases quemados. Un instante quedan las dos abiertas (el cruce). En 720° el cigüeñal da dos vueltas y la leva una.",
     "s": {
      "ang": 630
     }
@@ -658,7 +658,7 @@
      -40
     ]
    },
-   "t": "<b>Bujía.</b> Con el motor frío, quita el capuchón y saca la [[11|bujía]] con la llave de bujías. Al armar: NGK CPR6EA-9 · 0,8–0,9 mm · nueva: ½ vuelta, afloja y ⅛ de vuelta."
+   "t": "<b>Bujía.</b> Con el motor frío, quita el capuchón y saca la [[11|bujía]] con la llave de bujías. Al armar: NGK CPR6EA-9 · 0,8–0,9 mm · se asienta a mano y se aprieta con la llave: usada ⅛ de vuelta; nueva ½ vuelta, se afloja y otra vez ⅛."
   },
   {
    "m": {
@@ -679,7 +679,7 @@
      50
     ]
    },
-   "t": "<b>Escape y admisión.</b> Quita el tubo de escape (otra figura). Afloja la [[10|abrazadera]] del carburador, quita los dos tornillos y saca el [[9|tubo]]. El [[19|o-ring]] va nuevo al armar."
+   "t": "<b>Escape y admisión.</b> Motor frío, llave de gasolina cerrada y sin chispas cerca. Quita el escape (otra figura), afloja la [[10|abrazadera]], separa el carburador (trapo debajo) y saca el [[9|tubo]] y sus [[14|tornillos]]. Al armar: [[19|o-ring]] nuevo y revisa que no gotee."
   },
   {
    "m": {
@@ -690,7 +690,12 @@
     "16": [
      0,
      -110
-    ],
+    ]
+   },
+   "t": "<b>Distribución y tuercas.</b> En frío, quita la tapa de culata (fig. E-1-1) y pon el PMS de compresión (marcas T y del piñón alineadas). Afloja el tensor, suelta el piñón y amarra la cadena (que no caiga). Luego quita en cruz las 4 [[15|tuercas]] y [[16|arandelas]]."
+  },
+  {
+   "m": {
     "12": [
      0,
      -170
@@ -702,12 +707,7 @@
     "20": [
      -136,
      -19
-    ]
-   },
-   "t": "<b>Tuercas de la culata.</b> Sin la tapa y con el pistón arriba en compresión (PMS) y las marcas alineadas, afloja en cruz y en frío las cuatro tuercas; quita los dos tornillos y la placa de tope. Al armar: torque del manual de servicio."
-  },
-  {
-   "m": {
+    ],
     "5": [
      0,
      -75
@@ -717,7 +717,7 @@
      -45
     ]
    },
-   "t": "<b>Portalevas.</b> Afloja el tensor de la cadena y suelta el piñón del árbol de levas (otra figura); amarra la cadena con un alambre. Levanta el [[5|portalevas]] derecho con el árbol y los balancines."
+   "t": "<b>Portalevas.</b> Quita los [[12|tornillos]] del portalevas y la [[6|placa]] y saca el [[5|portalevas]]. Al armar: piñón en la cadena con las marcas alineadas, tuercas en cruz al torque del manual de servicio; gira el cigüeñal dos vueltas y comprueba las marcas."
   },
   {
    "m": {
@@ -779,6 +779,7 @@
    ],
    "codigo": "12195-KTE-910",
    "que": "Bloquecitos de caucho que van metidos entre las aletas de la [[2|culata]].",
+   "corto": "Frenan la vibración de las aletas del motor para que no zumben ni se rajen. Son bloquecitos de caucho metidos entre las aletas de la culata.",
    "sirve": "Frenan la vibración de las aletas para que no zumben ni se rajen.",
    "sintomas": [
     "Zumbido metálico del motor a ciertas rpm."
@@ -800,12 +801,8 @@
     "2"
    ],
    "certezaDe": {
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap",
-    "que": "ap"
+    "cuando": "ap"
    }
   },
   "2": {
@@ -819,6 +816,7 @@
    ],
    "codigo": "12200-KVX-700",
    "que": "El bloque de aluminio con aletas que cierra el cilindro: abajo forma la cámara donde se quema la mezcla y arriba guarda las válvulas y el [[5|portalevas]].",
+   "corto": "Deja entrar la mezcla, bota los gases, sostiene la bujía y se enfría por sus aletas. Es la parte alta del motor, que cierra el cilindro.",
    "sirve": "Deja entrar la mezcla, saca los gases, sostiene la [[11|bujía]] y pasa el calor al aire por sus aletas.",
    "sintomas": [
     "Pierde fuerza y le cuesta prender en caliente.",
@@ -853,12 +851,8 @@
     "9"
    ],
    "certezaDe": {
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
-    "cuando": "ok",
-    "que": "ok"
+    "cuando": "ok"
    }
   },
   "3": {
@@ -881,9 +875,10 @@
     ]
    },
    "que": "El tubito metido a presión en la [[2|culata]] por donde corre el vástago de la válvula de escape. De repuesto viene una de medida mayor, para reparar.",
+   "corto": "Mantiene la válvula de escape derecha para que cierre parejo. Es un tubito metido a presión en la culata; si se gasta, el motor empieza a botar humo.",
    "sirve": "Mantiene la válvula centrada sobre su asiento para que cierre parejo.",
    "sintomas": [
-    "Humo azul al soltar el acelerador (admisión) o al arrancar (escape).",
+    "Humo azul al arrancar en frío.",
     "Gasta aceite sin fugas por fuera."
    ],
    "fallas": [
@@ -897,7 +892,7 @@
     ]
    ],
    "decision": "cambia",
-   "porque": "Se cambia en el taller con prensa y la culata caliente, por una de medida mayor, y después se escarían y se rectifican los asientos. Con ella va el [[7|seguro]].",
+   "porque": "Se cambia en el taller con prensa y la culata caliente, por una de medida mayor, y después se afinan con escariador y se rectifican los asientos de las válvulas. Con ella va el [[7|seguro]].",
    "dif": "taller",
    "cuando": "Revísala cuando la culata se abra por gasto de aceite o compresión baja.",
    "arrastra": [
@@ -908,12 +903,8 @@
     "7"
    ],
    "certezaDe": {
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap",
-    "que": "ok"
+    "cuando": "ap"
    }
   },
   "4": {
@@ -929,7 +920,7 @@
    "que": "El tubito metido a presión en la [[2|culata]] por donde corre el vástago de la válvula de admisión. De repuesto viene una de medida mayor, para reparar.",
    "sirve": "Mantiene la válvula centrada sobre su asiento para que cierre parejo.",
    "sintomas": [
-    "Humo azul al soltar el acelerador (admisión) o al arrancar (escape).",
+    "Humo azul al soltar el acelerador después de acelerar fuerte.",
     "Gasta aceite sin fugas por fuera."
    ],
    "fallas": [
@@ -943,7 +934,7 @@
     ]
    ],
    "decision": "cambia",
-   "porque": "Se cambia en el taller con prensa y la culata caliente, por una de medida mayor, y después se escarían y se rectifican los asientos. Con ella va el [[7|seguro]].",
+   "porque": "Se cambia en el taller con prensa y la culata caliente, por una de medida mayor, y después se afinan con escariador y se rectifican los asientos de las válvulas. Con ella va el [[7|seguro]].",
    "dif": "taller",
    "cuando": "Revísala cuando la culata se abra por gasto de aceite o compresión baja.",
    "arrastra": [
@@ -954,12 +945,8 @@
     "7"
    ],
    "certezaDe": {
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap",
-    "que": "ok"
+    "cuando": "ap"
    }
   },
   "5": {
@@ -973,6 +960,7 @@
    ],
    "codigo": "12210-KVX-600",
    "que": "El soporte de aluminio que va encima de la culata: sostiene el árbol de levas y los ejes de los balancines.",
+   "corto": "Sostiene el árbol de levas y los balancines alineados con las válvulas. Es un soporte de aluminio encima de la culata; sus tuercas también la aprietan.",
    "sirve": "Mantiene las levas alineadas con las válvulas; sus tuercas aprietan también la culata contra el cilindro.",
    "sintomas": [
     "Tic-tac fuerte arriba del motor.",
@@ -991,7 +979,7 @@
    "decision": "cambia",
    "porque": "Si los apoyos del árbol de levas están rayados, va completo con sus balancines. Al armar, las [[15|tuercas]] van en cruz, en frío y con el torque del manual de servicio.",
    "dif": "taller",
-   "cuando": "Míralo cuando ajusten la holgura de válvulas (cada 4.000 km) o cambien la cadena de distribución.",
+   "cuando": "Míralo cuando se abra la culata o se cambie la cadena de distribución; la holgura (cada 4.000 km) se ajusta sin sacarlo.",
    "arrastra": [
     "Aceite viejo → apoyos rayados → ruido y desgaste del árbol de levas."
    ],
@@ -1001,12 +989,8 @@
     "15"
    ],
    "certezaDe": {
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap",
-    "que": "ap"
+    "cuando": "ap"
    }
   },
   "6": {
@@ -1020,6 +1004,7 @@
    ],
    "codigo": "12212-KRM-840",
    "que": "La placa pequeña atornillada al [[5|portalevas]] que tranca el árbol de levas.",
+   "corto": "No deja que el árbol de levas se corra hacia un lado. Es una platina pequeña atornillada al soporte que va arriba de la culata, junto a las levas.",
    "sirve": "No deja que el árbol de levas se corra de lado.",
    "sintomas": [
     "Ruido de golpe arriba del motor."
@@ -1042,12 +1027,8 @@
     "20"
    ],
    "certezaDe": {
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap",
-    "que": "ap"
+    "cuando": "ap"
    }
   },
   "7": {
@@ -1061,6 +1042,7 @@
    ],
    "codigo": "12213-KTT-900",
    "que": "El aro elástico que va en la ranura de cada guía de válvula, por encima de la culata.",
+   "corto": "Hace de tope para que la guía de válvula no se hunda. Es un arito elástico metido en una ranura de cada guía, sobre la culata.",
    "sirve": "Hace de tope: no deja que la guía se hunda en la culata.",
    "sintomas": [
     "Golpeteo de válvulas que no se quita al ajustar la holgura."
@@ -1087,12 +1069,8 @@
     "4"
    ],
    "certezaDe": {
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap",
-    "que": "ap"
+    "cuando": "ap"
    }
   },
   "8": {
@@ -1106,6 +1084,7 @@
    ],
    "codigo": "12251-KVX-A00",
    "que": "La lámina metálica que sella entre la [[2|culata]] y el cilindro.",
+   "corto": "Guarda la compresión y evita que el aceite se salga por donde pasa. Es una lámina metálica delgada que va apretada entre la culata y el cilindro del motor.",
    "sirve": "Mantiene la compresión adentro y el aceite en su paso.",
    "sintomas": [
     "Pierde fuerza.",
@@ -1122,7 +1101,7 @@
     ]
    ],
    "decision": "cambia",
-   "porque": "Va nueva cada vez que se abre la culata, sin silicona. Con las [[17|guías]] en su lugar y las [[15|tuercas]] en cruz, en frío.",
+   "porque": "Va nueva cada vez que se abre la culata, sin silicona. Limpia las caras sin rayarlas. Con los [[17|pasadores]] en su lugar y las [[15|tuercas]] en cruz, por etapas y en frío.",
    "dif": "taller",
    "cuando": "Cámbiala siempre que se levante la culata.",
    "arrastra": [
@@ -1133,12 +1112,8 @@
     "17"
    ],
    "certezaDe": {
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap",
-    "que": "ap"
+    "cuando": "ap"
    }
   },
   "9": {
@@ -1152,6 +1127,7 @@
    ],
    "codigo": "16210-KVX-600",
    "que": "El codo de caucho con brida que une el carburador con la [[2|culata]].",
+   "corto": "Lleva la mezcla del carburador a la culata sin dejar entrar aire de afuera. Es un codo de caucho; si se raja, el ralentí se vuelve loco.",
    "sirve": "Lleva la mezcla al puerto de admisión sin dejar entrar aire de afuera.",
    "sintomas": [
     "Mínimo acelerado o que sube y baja.",
@@ -1180,12 +1156,8 @@
     "10"
    ],
    "certezaDe": {
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap",
-    "que": "ap"
+    "cuando": "ap"
    }
   },
   "10": {
@@ -1199,6 +1171,7 @@
    ],
    "codigo": "16217-KVC-900",
    "que": "La abrazadera de banda con tornillo que aprieta la boca del [[9|tubo de admisión]] sobre el carburador.",
+   "corto": "Aprieta la boca del tubo de admisión para que no entre aire por esa unión. Es una banda con tornillo puesta donde el tubo abraza el carburador.",
    "sirve": "Sella esa unión para que no entre aire por ahí.",
    "sintomas": [
     "Mínimo inestable.",
@@ -1225,12 +1198,8 @@
     "9"
    ],
    "certezaDe": {
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap",
-    "que": "ap"
+    "cuando": "ap"
    }
   },
   "11": {
@@ -1266,6 +1235,7 @@
     ]
    },
    "que": "La pieza que salta la chispa dentro de la cámara de la [[2|culata]].",
+   "corto": "Hace saltar la chispa que prende la mezcla en el momento justo para que el motor trabaje. Va enroscada en la culata, la parte alta del motor.",
    "sirve": "Enciende la mezcla en el momento justo.",
    "sintomas": [
     "Prende mal en frío.",
@@ -1283,7 +1253,7 @@
     ]
    ],
    "decision": "cambia",
-   "porque": "Se limpia y se calibra a los 4.000 km y va nueva a los 8.000 km. Estándar NGK CPR6EA-9; para andar mucho rato rápido, CPR7EA-9. Apriétala con el motor frío.",
+   "porque": "Se limpia y se calibra a los 4.000 km y va nueva a los 8.000 km. Estándar NGK CPR6EA-9; para andar mucho rato rápido, CPR7EA-9 (la que trae el catálogo de repuestos). Apriétala con el motor frío.",
    "dif": "facil",
    "cuando": "Revisar a los 4.000 km y cambiar cada 8.000 km.",
    "arrastra": [
@@ -1293,12 +1263,9 @@
     "2"
    ],
    "certezaDe": {
-    "sirve": "ap",
-    "sintomas": "ap",
     "fallas": "ap",
     "porque": "ok",
-    "cuando": "ok",
-    "que": "ok"
+    "cuando": "ok"
    }
   },
   "12": {
@@ -1312,6 +1279,7 @@
    ],
    "codigo": "90002-KRM-840",
    "que": "Uno de los dos tornillos pequeños con brida que van encima del [[5|portalevas]].",
+   "corto": "Ayuda a fijar el soporte del árbol de levas sobre la culata para que no se mueva. Es uno de los tornillos pequeños que van encima de él.",
    "sirve": "Ayuda a fijar el portalevas sobre la culata.",
    "sintomas": [
     "Aceite alrededor de la cabeza del tornillo."
@@ -1333,12 +1301,8 @@
     "5"
    ],
    "certezaDe": {
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap",
-    "que": "ap"
+    "cuando": "ap"
    }
   },
   "13": {
@@ -1378,12 +1342,8 @@
     "2"
    ],
    "certezaDe": {
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap",
-    "que": "ap"
+    "cuando": "ap"
    }
   },
   "14": {
@@ -1397,6 +1357,7 @@
    ],
    "codigo": "90091-KRM-840",
    "que": "Uno de los dos tornillos allen que sujetan la brida del [[9|tubo de admisión]] a la culata.",
+   "corto": "Aprietan el tubo de admisión contra la culata sobre su anillo de caucho, sin dejar entrar aire. Son tornillos de cabeza allen en su base.",
    "sirve": "Aprietan el tubo contra la culata sobre su [[19|o-ring]].",
    "sintomas": [
     "Mínimo inestable o acelerado."
@@ -1419,12 +1380,8 @@
     "19"
    ],
    "certezaDe": {
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap",
-    "que": "ap"
+    "cuando": "ap"
    }
   },
   "15": {
@@ -1438,6 +1395,7 @@
    ],
    "codigo": "90306-KRM-840",
    "que": "Una de las cuatro tuercas altas que van encima del [[5|portalevas]], en los espárragos que salen del cilindro.",
+   "corto": "Aprietan al tiempo la culata y el soporte de levas contra el cilindro. Son las tuercas altas que van arriba, en las varillas roscadas que salen de abajo.",
    "sirve": "Aprietan a la vez el portalevas y la [[2|culata]] contra el cilindro.",
    "sintomas": [
     "Aceite o compresión que se escapa por la unión de la culata."
@@ -1461,12 +1419,8 @@
     "2"
    ],
    "certezaDe": {
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap",
-    "que": "ap"
+    "cuando": "ap"
    }
   },
   "16": {
@@ -1480,9 +1434,10 @@
    ],
    "codigo": "90404-KPT-A00",
    "que": "La arandela plana que va debajo de cada [[15|tuerca de la culata]].",
+   "corto": "Reparte el apriete para que la tuerca no marque el aluminio de arriba. Es una arandela plana que va debajo de cada tuerca de la culata.",
    "sirve": "Reparte el apriete para que la tuerca no marque el aluminio del portalevas.",
    "sintomas": [
-    "Arandela marcada o hundida."
+    "Aceite o pérdida de compresión por la unión de la culata."
    ],
    "fallas": [
     [
@@ -1501,12 +1456,8 @@
     "15"
    ],
    "certezaDe": {
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap",
-    "que": "ap"
+    "cuando": "ap"
    }
   },
   "17": {
@@ -1520,6 +1471,7 @@
    ],
    "codigo": "90703-KRM-840",
    "que": "Uno de los dos bujes huecos que van entre el cilindro y la [[2|culata]].",
+   "corto": "Centran la culata sobre el cilindro para que el empaque asiente parejo. Son pequeños bujes huecos que van metidos entre las dos piezas del motor.",
    "sirve": "Centran la culata sobre el cilindro para que el [[8|empaque]] asiente parejo.",
    "sintomas": [
     "La culata no baja derecha al armar."
@@ -1542,12 +1494,8 @@
     "8"
    ],
    "certezaDe": {
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap",
-    "que": "ap"
+    "cuando": "ap"
    }
   },
   "18": {
@@ -1582,12 +1530,8 @@
     "5"
    ],
    "certezaDe": {
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap",
-    "que": "ap"
+    "cuando": "ap"
    }
   },
   "19": {
@@ -1601,6 +1545,7 @@
    ],
    "codigo": "91304-KVC-900",
    "que": "El anillo de caucho que sella entre la brida del [[9|tubo de admisión]] y la culata.",
+   "corto": "No deja que entre aire de afuera a la mezcla. Es un anillo de caucho que sella entre el tubo de admisión y la culata.",
    "sirve": "No deja entrar aire de afuera a la mezcla.",
    "sintomas": [
     "Mínimo acelerado o que sube y baja."
@@ -1622,12 +1567,8 @@
     "9"
    ],
    "certezaDe": {
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap",
-    "que": "ap"
+    "cuando": "ap"
    }
   },
   "20": {
@@ -1641,6 +1582,7 @@
    ],
    "codigo": "95701-06014-00",
    "que": "El tornillo pequeño con brida que fija la [[6|placa de tope]] al portalevas.",
+   "corto": "Mantiene en su sitio la platina que sostiene el árbol de levas. Es un tornillo pequeño que va sobre el soporte de arriba de la culata del motor.",
    "sirve": "Mantiene la placa en su sitio.",
    "sintomas": [
     "La placa se mueve."
@@ -1662,12 +1604,8 @@
     "6"
    ],
    "certezaDe": {
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap",
-    "que": "ap"
+    "cuando": "ap"
    }
   },
   "21": {
@@ -1681,6 +1619,7 @@
    ],
    "codigo": "95801-06105-00",
    "que": "Uno de los dos tornillos largos de 105 mm que unen la culata con el cilindro por el lado de la cadena.",
+   "corto": "Aprietan la culata contra el cilindro por el lado de la cadena, donde no llegan las tuercas. Son dos tornillos largos que atraviesan ambas piezas.",
    "sirve": "Aprietan ese lado de la [[2|culata]], donde no llegan las tuercas.",
    "sintomas": [
     "Aceite por el costado de la cadena."
@@ -1702,9 +1641,6 @@
     "2"
    ],
    "certezaDe": {
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap",
     "que": "ap"
@@ -1725,7 +1661,7 @@
     ],
     [
      "8",
-     "Con el cascabeleo sube la presión y el calor, y el empaque se puede quemar."
+     "El hollín se pone al rojo y provoca cascabeleo: sube la presión y el calor, y el empaque se puede quemar."
     ]
    ]
   },
@@ -1766,16 +1702,20 @@
  ],
  "cuando": [
   {
-   "que": "Holgura de las válvulas",
-   "cuando": "A los <b>1.000 km</b> y después cada <b>4.000 km</b>, en frío y en el taller.",
+   "que": "Revisar holgura de válvulas",
+   "cuando": "<b>A los 1.000 km y luego cada 4.000 km</b>. En frío y en el taller.",
    "fuente": "Manual del propietario Honda CB125F Twister (español), copia entregada por el usuario, cuadro de mantenimiento (pág. 35-36 del manual; columnas 1.000 / 4.000 … 24.000 km, anual y sustitución normal; círculo gris = revisar, figura oscura = cambiar), fila 'Holgura de las válvulas' (revisar a los 1.000 km y en cada columna desde los 4.000); consultado el 14-nov-2026 <span class=\"esq-s-ok\">Seguro</span>",
-   "tarea": "valvulas"
+   "tarea": "valvulas",
+   "plazo": "A los 1.000 km y luego cada 4.000 km",
+   "detalle": "En frío y en el taller."
   },
   {
-   "que": "Bujía",
-   "cuando": "Revisar a los <b>4.000 km</b> y cambiar cada <b>8.000 km</b> (NGK CPR6EA-9 · 0,8–0,9 mm).",
+   "que": "Revisar y cambiar bujía",
+   "cuando": "<b>Revisar a los 4.000 km</b>. Cambiar cada 8.000 km. NGK CPR6EA-9, separación 0,8-0,9 mm.",
    "fuente": "Manual del propietario Honda CB125F Twister (español), copia entregada por el usuario, cuadro de mantenimiento (pág. 35-36 del manual; columnas 1.000 / 4.000 … 24.000 km, anual y sustitución normal; círculo gris = revisar, figura oscura = cambiar), fila 'Bujía' (revisar a los 4.000, 12.000 y 20.000 km; cambiar a los 8.000, 16.000 y 24.000); consultado el 14-nov-2026 <span class=\"esq-s-ok\">Seguro</span>",
-   "tarea": "bujia"
+   "tarea": "bujia",
+   "plazo": "Revisar a los 4.000 km",
+   "detalle": "Cambiar cada 8.000 km. NGK CPR6EA-9, separación 0,8-0,9 mm."
   }
  ],
  "sujeta": {

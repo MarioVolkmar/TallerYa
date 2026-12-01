@@ -1,0 +1,2473 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · lámina 25",
+  "titulo": "Manubrio y cable del acelerador · Yamaha NMAX 155",
+  "aviso": "Prototipo local. Dibujos propios de TallerYa; números de la lámina 25 del catálogo de partes (NMAX BBE4)."
+ },
+ "visor": {
+  "titulo": "Manubrio y acelerador",
+  "sub": "Lámina 25 · 27 piezas"
+ },
+ "textos": {
+  "pestanasAria": "Qué ver del manubrio",
+  "laminaAria": "Dibujo simplificado, desde el asiento, del manubrio de la NMAX 155: el tubo con su poste, los dos puños, los espejos, las cubiertas de arriba y de abajo con el emblema y el cable del acelerador que baja al cuerpo de aceleración. Cada grupo abre sus piezas.",
+  "introFunciona": "Cómo el puño abre el acelerador con dos cables y por qué tiene juego libre.",
+  "introCadenas": "Casi todo se nota en el puño: que no vuelve solo o que el motor sube al girar.",
+  "introCuando": "El puño y el cable se revisan y engrasan cada 6.000 km; las cubiertas y espejos, cuando se desarman."
+ },
+ "pie": "Esquema pedagógico de TallerYa. Torques: manual de servicio Yamaha.",
+ "encuadreArmado": [
+  40,
+  40,
+  820,
+  637.8
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 470 700",
+  "vbEscritorio": "0 0 900 440",
+  "pasos": [
+   {
+    "t": "<b>1 · Juego libre.</b> Los primeros milímetros que giras el [[4|puño]] no mueven nada: es el juego libre, de 3,0 a 5,0 mm. Asegura que la mariposa cierre del todo.",
+    "s": {
+     "p": 5,
+     "m": 0,
+     "ct": "flojo (juego)",
+     "mo": "ralentí"
+    }
+   },
+   {
+    "t": "<b>2 · Abres.</b> Al girar más, el tambor enrolla el [[9|cable]] de halar, que abre la mariposa: entra más aire, la inyección pone más gasolina y el motor sube.",
+    "s": {
+     "p": 40,
+     "m": 35,
+     "c": "hale",
+     "ct": "hala",
+     "mo": "sube"
+    }
+   },
+   {
+    "t": "<b>3 · A fondo.</b> Con el puño a fondo la mariposa queda abierta del todo: el motor da toda su fuerza.",
+    "s": {
+     "p": 100,
+     "m": 100,
+     "c": "hale",
+     "ct": "hala",
+     "mo": "toda la fuerza"
+    }
+   },
+   {
+    "t": "<b>4 · Sueltas.</b> El resorte de la mariposa la cierra y el cable de retorno ayuda a que cierre aunque el de halar se pegue. El puño debe volver solo.",
+    "s": {
+     "p": 0,
+     "m": 0,
+     "c": "ret",
+     "ct": "retorno",
+     "mo": "baja a ralentí"
+    }
+   },
+   {
+    "t": "<b>5 · Giras el manubrio.</b> Bien enrutado, el cable no se tensa al girar y el ralentí no cambia. Si sube de vueltas, el cable tira: corrígelo antes de rodar.",
+    "s": {
+     "p": 0,
+     "m": 8,
+     "c": "mal",
+     "ct": "mal enrutado: tira",
+     "mo": "sube solo",
+     "gir": 1
+    }
+   }
+  ]
+ },
+ "fuentes": {
+  "seguro": [
+   "Números, nombres, cantidades y códigos: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 25 «Steering handle & cable».",
+   "Juego libre del puño (3,0–5,0 mm), revisión y engrase cada 6.000 km o 6 meses: manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4)."
+  ],
+  "aproximado": [
+   "Dibujo simplificado, visto desde el asiento (el plano lo muestra de tres cuartos por delante); lugar de abrazaderas, remaches y emblemas según el plano.",
+   "Orden del desarme: práctica de taller (no hay manual de servicio de la NMAX en la carpeta).",
+   "Porcentajes de «Cómo funciona»: aproximados, para mostrar la idea.",
+   "Fallas, síntomas y decisiones: práctica de taller."
+  ],
+  "lista": [
+   "catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 25 «Steering handle & cable».",
+   "Manual del propietario Yamaha NMAX 155 (B6Y4, 2022)."
+  ]
+ },
+ "comun": {
+  "atras": [
+   0.4,
+   -0.3
+  ],
+  "sombra": "url(#m25Sombra)",
+  "colores": {
+   "acero": "url(#m25Acero)",
+   "cromo": "url(#m25Acero)",
+   "rosca": "url(#m25AceroOsc)",
+   "plast": "#2a3034"
+  }
+ },
+ "lamina": "nmax-fig25",
+ "moto": "nmax-bbe4",
+ "figura": 25,
+ "catalogo": "nmax-bbe4",
+ "intervalos": "yamaha_nmax_155",
+ "arte": "nmax-fig25",
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27"
+ ],
+ "nombres": {
+  "1": "Manubrio",
+  "2": "Perno del manubrio",
+  "3": "Tuerca del manubrio",
+  "4": "Puño del acelerador",
+  "5": "Puño izquierdo",
+  "6": "Tapa del puño",
+  "7": "Espejo izquierdo",
+  "8": "Espejo derecho",
+  "9": "Cable del acelerador",
+  "10": "Abrazaderas del cable en el puño",
+  "11": "Tornillo de las abrazaderas",
+  "12": "Tornillos allen del cable",
+  "13": "Abrazadera del cable (adelante)",
+  "14": "Abrazaderas del cable (abajo)",
+  "15": "Abrazadera del cable (final)",
+  "16": "Cubierta de arriba",
+  "17": "Tuerca de grapa del emblema",
+  "18": "Gomas del emblema",
+  "19": "Emblema central",
+  "20": "Goma central del emblema",
+  "21": "Tornillo del emblema",
+  "22": "Cubierta de abajo",
+  "23": "Remaches de la cubierta",
+  "24": "Tornillo de la cubierta de abajo",
+  "25": "Tornillos autorroscantes de la cubierta",
+  "26": "Emblema pequeño del centro",
+  "27": "Emblema de la cubierta"
+ },
+ "ordenChips": [
+  "7",
+  "8",
+  "4",
+  "5",
+  "6",
+  "19",
+  "21",
+  "17",
+  "18",
+  "20",
+  "26",
+  "22",
+  "23",
+  "24",
+  "25",
+  "16",
+  "27",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "1",
+  "2",
+  "3"
+ ],
+ "ocultas": [
+  "2",
+  "3",
+  "17",
+  "18",
+  "20"
+ ],
+ "piezas": [
+  {
+   "id": "9",
+   "n": "9",
+   "arte": "arteCable",
+   "anc": [
+    560,
+    548
+   ],
+   "et": [
+    40,
+    40
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "12",
+   "n": "12",
+   "comun": "tornillo",
+   "p": {
+    "x": 231,
+    "y": 592,
+    "cabeza": 6,
+    "largo": 14,
+    "d": 5,
+    "tipo": "allen",
+    "copias": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      22
+     ]
+    ]
+   },
+   "anc": [
+    231,
+    592
+   ],
+   "et": [
+    30,
+    -40
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "22",
+   "n": "22",
+   "arte": "arteCubInf",
+   "anc": [
+    450,
+    440
+   ],
+   "et": [
+    -96,
+    62
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "23",
+   "n": "23",
+   "comun": "pasador",
+   "p": {
+    "x": 338,
+    "y": 410,
+    "r": 6,
+    "largo": 14,
+    "copias": [
+     [
+      0,
+      0
+     ],
+     [
+      224,
+      0
+     ]
+    ]
+   },
+   "anc": [
+    338,
+    410
+   ],
+   "et": [
+    -56,
+    -20
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "24",
+   "n": "24",
+   "comun": "tornillo",
+   "p": {
+    "x": 450,
+    "y": 452,
+    "cabeza": 7,
+    "brida": 9,
+    "largo": 16,
+    "d": 5
+   },
+   "anc": [
+    450,
+    452
+   ],
+   "et": [
+    0,
+    50
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "25",
+   "n": "25",
+   "comun": "tornillo",
+   "p": {
+    "x": 386,
+    "y": 444,
+    "cabeza": 6,
+    "largo": 14,
+    "d": 5,
+    "copias": [
+     [
+      0,
+      0
+     ],
+     [
+      128,
+      0
+     ]
+    ]
+   },
+   "anc": [
+    386,
+    444
+   ],
+   "et": [
+    -80,
+    0
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "1",
+   "n": "1",
+   "arte": "arteManubrio",
+   "anc": [
+    250,
+    324
+   ],
+   "et": [
+    -20,
+    70
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "comun": "tornillo",
+   "p": {
+    "x": 412,
+    "y": 372,
+    "cabeza": 9,
+    "brida": 12,
+    "largo": 70,
+    "d": 10,
+    "eje": "horizontal"
+   },
+   "anc": [
+    412,
+    372
+   ],
+   "et": [
+    -50,
+    0
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "comun": "tuerca",
+   "p": {
+    "x": 490,
+    "y": 372,
+    "r": 11,
+    "alto": 9,
+    "eje": "horizontal"
+   },
+   "anc": [
+    490,
+    372
+   ],
+   "et": [
+    50,
+    0
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "16",
+   "n": "16",
+   "arte": "arteCubSup",
+   "anc": [
+    560,
+    300
+   ],
+   "et": [
+    40,
+    -70
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "27",
+   "n": "27",
+   "arte": "arteEmb27",
+   "anc": [
+    543,
+    346
+   ],
+   "et": [
+    20,
+    -46
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "20",
+   "n": "20",
+   "comun": "placa",
+   "p": {
+    "x": 450,
+    "y": 268,
+    "contorno": [
+     [
+      -14,
+      -5
+     ],
+     [
+      14,
+      -5
+     ],
+     [
+      14,
+      5
+     ],
+     [
+      -14,
+      5
+     ]
+    ],
+    "e": 3,
+    "material": "caucho"
+   },
+   "anc": [
+    450,
+    268
+   ],
+   "et": [
+    0,
+    40
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "18",
+   "n": "18",
+   "comun": "placa",
+   "p": {
+    "x": 418,
+    "y": 256,
+    "contorno": [
+     [
+      -8,
+      -5
+     ],
+     [
+      8,
+      -5
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      -8,
+      5
+     ]
+    ],
+    "e": 3,
+    "material": "caucho",
+    "copias": [
+     [
+      0,
+      0
+     ],
+     [
+      64,
+      0
+     ]
+    ]
+   },
+   "anc": [
+    418,
+    256
+   ],
+   "et": [
+    -40,
+    30
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "17",
+   "n": "17",
+   "comun": "tuerca",
+   "p": {
+    "x": 450,
+    "y": 248,
+    "r": 7,
+    "alto": 5
+   },
+   "anc": [
+    450,
+    248
+   ],
+   "et": [
+    40,
+    30
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "19",
+   "n": "19",
+   "arte": "arteEmblema",
+   "anc": [
+    420,
+    246
+   ],
+   "et": [
+    -60,
+    -40
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "26",
+   "n": "26",
+   "arte": "arteEmb26",
+   "anc": [
+    476,
+    231
+   ],
+   "et": [
+    50,
+    -40
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "21",
+   "n": "21",
+   "comun": "tornillo",
+   "p": {
+    "x": 450,
+    "y": 234,
+    "cabeza": 6,
+    "largo": 16,
+    "d": 6
+   },
+   "anc": [
+    450,
+    234
+   ],
+   "et": [
+    0,
+    -50
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "arte": "artePuno",
+   "anc": [
+    140,
+    330
+   ],
+   "et": [
+    0,
+    -60
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "arte": "artePunoAcel",
+   "anc": [
+    760,
+    330
+   ],
+   "et": [
+    0,
+    -60
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "6a",
+   "n": "6",
+   "arte": "arteTapaIzq",
+   "anc": [
+    80,
+    330
+   ],
+   "et": [
+    -10,
+    50
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "6b",
+   "n": "6",
+   "arte": "arteTapaDer",
+   "anc": [
+    820,
+    330
+   ],
+   "et": [
+    10,
+    50
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "arte": "arteEspejoIzq",
+   "anc": [
+    180,
+    120
+   ],
+   "et": [
+    -40,
+    60
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "arte": "arteEspejoDer",
+   "anc": [
+    720,
+    120
+   ],
+   "et": [
+    40,
+    60
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "comun": "abrazadera",
+   "p": {
+    "x": 672,
+    "y": 398,
+    "r": 7,
+    "banda": 3,
+    "copias": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      12
+     ]
+    ]
+   },
+   "anc": [
+    672,
+    398
+   ],
+   "et": [
+    -40,
+    30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "11",
+   "n": "11",
+   "comun": "tornillo",
+   "p": {
+    "x": 712,
+    "y": 392,
+    "cabeza": 6,
+    "largo": 12,
+    "d": 5
+   },
+   "anc": [
+    712,
+    392
+   ],
+   "et": [
+    46,
+    6
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "13",
+   "n": "13",
+   "comun": "abrazadera",
+   "p": {
+    "x": 610,
+    "y": 510,
+    "r": 10,
+    "banda": 4
+   },
+   "anc": [
+    610,
+    510
+   ],
+   "et": [
+    46,
+    10
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "14",
+   "n": "14",
+   "comun": "abrazadera",
+   "p": {
+    "x": 520,
+    "y": 572,
+    "r": 10,
+    "banda": 4,
+    "copias": [
+     [
+      0,
+      0
+     ],
+     [
+      -130,
+      36
+     ]
+    ]
+   },
+   "anc": [
+    520,
+    572
+   ],
+   "et": [
+    10,
+    50
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "15",
+   "n": "15",
+   "comun": "abrazadera",
+   "p": {
+    "x": 320,
+    "y": 618,
+    "r": 8,
+    "banda": 3
+   },
+   "anc": [
+    320,
+    618
+   ],
+   "et": [
+    0,
+    46
+   ],
+   "vis": "arm"
+  }
+ ],
+ "pasos": [
+  {
+   "m": {
+    "7": [
+     -40,
+     -36
+    ],
+    "8": [
+     40,
+     -36
+    ]
+   },
+   "t": "<b>Espejos.</b> Afloja la tuerca de la base de cada [[7|espejo]] y desenróscalo de la base de su maneta. Al armar: ajústalos sentado en la moto y aprieta la tuerca sosteniendo el espejo para que no gire."
+  },
+  {
+   "m": {
+    "6a": [
+     -30,
+     0
+    ],
+    "6b": [
+     38,
+     -1
+    ],
+    "5": [
+     0,
+     70
+    ],
+    "4": [
+     0,
+     70
+    ]
+   },
+   "t": "<b>Puños.</b> Desatornilla las [[6|tapas]]. El [[5|izquierdo]] va pegado: sácalo con aire o agua jabonosa. Abre la carcasa derecha (fig. 35), desengancha el [[9|cable]] del tambor y saca el [[4|derecho]]. Al armar: pega solo el izquierdo; engancha el cable y cierra la carcasa."
+  },
+  {
+   "m": {
+    "21": [
+     0,
+     -150
+    ],
+    "19": [
+     0,
+     -104
+    ],
+    "26": [
+     96,
+     -110
+    ],
+    "17": [
+     -90,
+     -56
+    ],
+    "18": [
+     103,
+     -59
+    ],
+    "20": [
+     -7,
+     -31
+    ]
+   },
+   "t": "<b>Emblema.</b> Quita el [[21|tornillo]] del centro y levanta el [[19|emblema]]; guarda la [[17|tuerca de grapa]] y las [[18|gomas]]. Al armar: las gomas en su sitio, para que no vibre, y el tornillo suave: entra en plástico."
+  },
+  {
+   "m": {
+    "23": [
+     4,
+     79
+    ],
+    "24": [
+     0,
+     110
+    ],
+    "25": [
+     -4,
+     94
+    ],
+    "22": [
+     4,
+     62
+    ]
+   },
+   "t": "<b>Cubierta de abajo.</b> Hunde el pin del centro de cada [[23|remache]] y sácalo; quita el [[24|tornillo]] y los dos [[25|autorroscantes]] y baja la [[22|cubierta]]. Al armar: remache con su pin afuera, y se hunde al final."
+  },
+  {
+   "m": {
+    "16": [
+     0,
+     -70
+    ],
+    "27": [
+     0,
+     -70
+    ]
+   },
+   "t": "<b>Cubierta de arriba.</b> Con los espejos y el emblema fuera, levanta la [[16|cubierta]] sin forzar sus pestañas: si no sale, falta un tornillo. Al armar: que no roce los cables al girar el manubrio."
+  },
+  {
+   "m": {
+    "13": [
+     40,
+     30
+    ],
+    "14": [
+     0,
+     44
+    ],
+    "15": [
+     0,
+     44
+    ],
+    "12": [
+     -70,
+     0
+    ],
+    "11": [
+     48,
+     -9
+    ],
+    "10": [
+     44,
+     16
+    ],
+    "9": [
+     0,
+     50
+    ]
+   },
+   "t": "<b>Cable (taller).</b> Quita el [[11|tornillo]] con sus [[10|abrazaderas]]; abre la [[13|de adelante]], las [[14|de abajo]] y la [[15|del final]]; quita los [[12|allen]] y desengancha el [[9|cable]] de la mariposa. Al armar: mismo recorrido, juego 3,0–5,0 mm y, en ralentí, que no suba al girar el manubrio."
+  },
+  {
+   "m": {
+    "2": [
+     -90,
+     0
+    ],
+    "3": [
+     90,
+     0
+    ],
+    "1": [
+     -4,
+     91
+    ]
+   },
+   "t": "<b>Manubrio (taller).</b> Suelta bombas, manetas e interruptores (figs. 26 y 35) y amárralos sin colgar de mangueras ni cables, la bomba recta. Quita la [[3|tuerca]] y el [[2|perno]]. Al armar: tuerca nueva, manubrio recto; torque: manual de servicio."
+  }
+ ],
+ "textoArmado": "Armado, visto desde el asiento: el manubrio con sus dos puños y los espejos; al centro, la cubierta de arriba con el emblema y, debajo, la de abajo; el cable del acelerador baja del puño derecho hasta el cuerpo de aceleración.",
+ "fichas": {
+  "1": {
+   "nombre": "Manubrio",
+   "cat": "HANDLE COMP. · 1 pieza",
+   "que": "El tubo del manubrio con su poste central, que se monta sobre la columna con un [[2|perno]] pasante y su [[3|tuerca]].",
+   "sirve": "Te deja girar la dirección y sostiene puños, manetas, bombas, interruptores y espejos.",
+   "sintomas": [
+    "Manubrio torcido: la moto va derecha y el manubrio no.",
+    "Juego o golpeteo en el poste al frenar.",
+    "Puños a distinta altura o uno más adelante que el otro."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "Una caída lo dobla, sobre todo en las puntas."
+    ],
+    [
+     "maluso",
+     "El perno flojo deja juego en el poste."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Doblado va nuevo: enderezarlo lo debilita y puede partirse. Sano se vuelve a usar.",
+   "dif": "taller",
+   "cuando": "Míralo después de una caída: que quede recto y sin juego.",
+   "arrastra": [
+    "Manubrio doblado → manejas torcido → te cansas y frenas peor."
+   ],
+   "conecta": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "9"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 25 «Steering handle & cable», ref. 1."
+    ],
+    [
+     "ok",
+     "Montaje con un perno pasante y tuerca: dibujo de la fig. 25 del catálogo."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ap"
+   },
+   "codigo": "B6H-F6110-01"
+  },
+  "2": {
+   "nombre": "Perno del manubrio",
+   "cat": "BOLT, FLANGE · 1 pieza",
+   "que": "El perno largo con brida que atraviesa el poste del [[1|manubrio]] y la columna.",
+   "sirve": "Fija el manubrio a la columna.",
+   "sintomas": [
+    "Juego o golpeteo del manubrio al frenar."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Flojo, el manubrio se mueve y gasta el agujero."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sano y sin óxido se vuelve a usar; con la rosca dañada, nuevo. Torque: manual de servicio.",
+   "dif": "taller",
+   "cuando": "Cuando saques el manubrio.",
+   "arrastra": [
+    "Perno flojo → juego en el poste → manejas inseguro."
+   ],
+   "conecta": [
+    "3",
+    "1"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 25 «Steering handle & cable», ref. 2."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "90105-108B0"
+  },
+  "3": {
+   "nombre": "Tuerca del manubrio",
+   "cat": "NUT, SELF-LOCKING · 1 pieza",
+   "que": "La tuerca autofrenante (con anillo de nailon) del [[2|perno]] del manubrio.",
+   "sirve": "Aprieta el perno y no se suelta con la vibración.",
+   "sintomas": [
+    "Juego del manubrio."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Reutilizada pierde el agarre del nailon."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Nueva cada vez que la sueltes: el nailon ya no frena igual. Torque: manual de servicio.",
+   "dif": "taller",
+   "cuando": "Nueva cada vez que saques el manubrio.",
+   "arrastra": [
+    "Tuerca reutilizada → se afloja con la vibración → juego en el manubrio."
+   ],
+   "conecta": [
+    "2",
+    "1"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 25 «Steering handle & cable», ref. 3."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "90185-10011"
+  },
+  "4": {
+   "nombre": "Puño del acelerador",
+   "cat": "GRIP ASSY · 1 pieza",
+   "que": "El puño derecho, de caucho sobre un tubo de plástico que gira y tira del [[9|cable]] desde la carcasa del interruptor derecho (fig. 35).",
+   "sirve": "Al girarlo abres el acelerador; al soltarlo vuelve solo y cierra.",
+   "sintomas": [
+    "El puño no vuelve solo o queda pegado.",
+    "Puño duro o que raspa al girar.",
+    "Caucho gastado o resbaloso."
+   ],
+   "fallas": [
+    [
+     "suciedad",
+     "Mugre o falta de grasa entre el tubo y el manubrio."
+    ],
+    [
+     "maluso",
+     "Pegado al manubrio o rozando la tapa, no vuelve."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Gastado o rajado va nuevo (viene con su tubo). Si solo está duro, límpialo y engrásalo.",
+   "dif": "taller",
+   "cuando": "Cada 6.000 km o 6 meses: que gire suave y vuelva solo; engrasa la carcasa y el cable.",
+   "arrastra": [
+    "Puño que no vuelve → el acelerador queda abierto → peligro al frenar."
+   ],
+   "conecta": [
+    "9",
+    "6",
+    "1"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 25 «Steering handle & cable», ref. 4."
+    ],
+    [
+     "ok",
+     "Revisar el puño y engrasar carcasa y cable cada 6.000 km o 6 meses (fila 27, pág. 9-7): manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4)."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ok",
+    "que": "ok"
+   },
+   "codigo": "B6H-F6240-00"
+  },
+  "5": {
+   "nombre": "Puño izquierdo",
+   "cat": "GRIP · 1 pieza",
+   "que": "El puño fijo de caucho del lado izquierdo, pegado al [[1|manubrio]].",
+   "sirve": "Te da agarre firme en la mano izquierda.",
+   "sintomas": [
+    "Puño que gira o se sale.",
+    "Caucho gastado o rajado."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El caucho se gasta y se cuartea con el sol."
+    ],
+    [
+     "maluso",
+     "Sin pegante, gira en la mano."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Gastado o suelto va nuevo; al montarlo, pégalo.",
+   "dif": "facil",
+   "cuando": "Míralo al lavar la moto.",
+   "arrastra": [
+    "Puño suelto → gira en la mano → manejas inseguro."
+   ],
+   "conecta": [
+    "6",
+    "1"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 25 «Steering handle & cable», ref. 5."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "2DP-F6241-00"
+  },
+  "6": {
+   "nombre": "Tapa del puño",
+   "cat": "END, GRIP · 2 piezas",
+   "que": "Las dos tapas metálicas atornilladas que cierran los extremos del [[1|manubrio]], por fuera de cada puño.",
+   "sirve": "Tapan el tubo, sujetan el puño y le quitan vibración al manubrio.",
+   "sintomas": [
+    "Tapa suelta o perdida.",
+    "El puño se corre hacia afuera."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "Se raspan o se doblan en una caída."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sanas se vuelven a usar; raspadas o dobladas, nuevas. La del acelerador no debe rozar el puño.",
+   "dif": "facil",
+   "cuando": "Cuando cambies un puño.",
+   "arrastra": [
+    "Tapa que roza el puño del acelerador → no vuelve solo."
+   ],
+   "conecta": [
+    "4",
+    "5"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 25 «Steering handle & cable», ref. 6."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "2PH-F6246-00"
+  },
+  "7": {
+   "nombre": "Espejo izquierdo",
+   "cat": "REAR VIEW MIRROR ASSY (LEFT) · 1 pieza",
+   "que": "El espejo del lado izquierdo, completo: cabeza con vidrio, brazo y espiga roscada que entra en la base de la maneta.",
+   "sirve": "Te deja ver lo que viene por detrás y a tu izquierda.",
+   "sintomas": [
+    "Espejo que vibra o se va de lado.",
+    "Vidrio roto o empañado."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "Una caída o un roce lo rompe."
+    ],
+    [
+     "maluso",
+     "Tuerca floja: gira con el viento."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Con el vidrio o la cabeza rotos va nuevo (se vende completo). Flojo, solo se ajusta.",
+   "dif": "facil",
+   "cuando": "Ajústalo sentado antes de salir.",
+   "arrastra": [
+    "Espejo flojo → no ves atrás → riesgo al cambiar de carril."
+   ],
+   "conecta": [
+    "16"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 25 «Steering handle & cable», ref. 7."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "2DP-F6280-10"
+  },
+  "8": {
+   "nombre": "Espejo derecho",
+   "cat": "REAR VIEW MIRROR ASSY (RIGHT) · 1 pieza",
+   "que": "El espejo del lado derecho, completo, igual al izquierdo pero de su mano.",
+   "sirve": "Te deja ver lo que viene por detrás y a tu derecha.",
+   "sintomas": [
+    "Espejo que vibra o se va de lado.",
+    "Vidrio roto o empañado."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "Una caída o un roce lo rompe."
+    ],
+    [
+     "maluso",
+     "Tuerca floja: gira con el viento."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Con el vidrio o la cabeza rotos va nuevo (se vende completo). Flojo, solo se ajusta.",
+   "dif": "facil",
+   "cuando": "Ajústalo sentado antes de salir.",
+   "arrastra": [
+    "Espejo flojo → no ves atrás → riesgo al cambiar de carril."
+   ],
+   "conecta": [
+    "16"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 25 «Steering handle & cable», ref. 8."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "2DP-F6290-10"
+  },
+  "9": {
+   "nombre": "Cable del acelerador",
+   "cat": "THROTTLE CABLE ASSY · 1 pieza",
+   "que": "El cable doble que va del puño derecho al cuerpo de aceleración (fig. 8): uno hala para abrir y el otro de retorno ayuda a cerrar.",
+   "sirve": "Lleva el giro del [[4|puño]] a la mariposa del cuerpo de aceleración.",
+   "sintomas": [
+    "El puño no vuelve solo.",
+    "El motor sube de vueltas al girar el manubrio.",
+    "Acelerador duro, a saltos o con mucho juego."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El cable se deshilacha o se oxida por dentro."
+    ],
+    [
+     "maluso",
+     "Mal enrutado o muy templado: tira al girar el manubrio."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Deshilachado, duro o doblado va nuevo (se vende como conjunto). Solo duro y sano: engrasarlo.",
+   "dif": "taller",
+   "cuando": "Cada 6.000 km o 6 meses: juego del puño 3,0–5,0 mm y engrase del cable.",
+   "arrastra": [
+    "Cable mal enrutado → tira al girar el manubrio → el motor se acelera solo en una curva."
+   ],
+   "conecta": [
+    "4",
+    "10",
+    "14",
+    "12"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 25 «Steering handle & cable», ref. 9."
+    ],
+    [
+     "ok",
+     "Juego libre del puño 3,0–5,0 mm (pág. 9-19) y engrase cada 6.000 km o 6 meses (fila 27, pág. 9-7): manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4)."
+    ],
+    [
+     "ok",
+     "Dos cables (halar y retorno): dibujo de la fig. 25 del catálogo, dos tramos paralelos con sus extremos."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ok",
+    "que": "ok"
+   },
+   "codigo": "B6H-F6301-10"
+  },
+  "10": {
+   "nombre": "Abrazaderas del cable en el puño",
+   "cat": "CLAMP · 2 piezas",
+   "que": "Las dos abrazaderas pequeñas que sujetan el [[9|cable]] junto a la carcasa del puño, con su [[11|tornillo]].",
+   "sirve": "Mantienen el cable en su sitio a la salida del puño.",
+   "sintomas": [
+    "Cable suelto que roza o tira."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se pierden al desarmar."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sanas se vuelven a usar en el mismo sitio.",
+   "dif": "taller",
+   "cuando": "Cuando saques el cable.",
+   "arrastra": [
+    "Abrazadera perdida → el cable se mueve → cambia el juego del puño."
+   ],
+   "conecta": [
+    "9",
+    "11"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 25 «Steering handle & cable», ref. 10."
+    ],
+    [
+     "ap",
+     "Lugar junto a la salida del puño: sin comprobar en la moto."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "90464-08009"
+  },
+  "11": {
+   "nombre": "Tornillo de las abrazaderas",
+   "cat": "BOLT, BUTTON HEAD · 1 pieza",
+   "que": "El tornillo de cabeza redonda que aprieta las [[10|abrazaderas]] del cable.",
+   "sirve": "Fija las abrazaderas.",
+   "sintomas": [
+    "Cable suelto."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretado de más barre la rosca."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sano se vuelve a usar, apretado suave.",
+   "dif": "taller",
+   "cuando": "Cuando saques el cable.",
+   "arrastra": [
+    "Tornillo flojo → abrazadera suelta → cable que roza."
+   ],
+   "conecta": [
+    "10"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 25 «Steering handle & cable», ref. 11."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "92017-05016"
+  },
+  "12": {
+   "nombre": "Tornillos allen del cable",
+   "cat": "BOLT, HEXAGON SOCKET HEAD · 2 piezas",
+   "que": "Los dos tornillos allen del extremo del [[9|cable]] en el lado del cuerpo de aceleración.",
+   "sirve": "Fijan el soporte del cable.",
+   "sintomas": [
+    "Cable que se mueve en su extremo."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Flojos, el juego del puño cambia."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sanos se vuelven a usar.",
+   "dif": "taller",
+   "cuando": "Cuando saques el cable.",
+   "arrastra": [
+    "Tornillo flojo → el extremo se mueve → el acelerador no cierra bien."
+   ],
+   "conecta": [
+    "9"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 25 «Steering handle & cable», ref. 12."
+    ],
+    [
+     "ap",
+     "Qué soporte sujetan en el extremo del cable: sin comprobar en la moto."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ap"
+   },
+   "codigo": "91312-05010"
+  },
+  "13": {
+   "nombre": "Abrazadera del cable (adelante)",
+   "cat": "CLAMP · 1 pieza",
+   "que": "La abrazadera que amarra el [[9|cable]] en su bajada, cerca de la columna.",
+   "sirve": "Lo mantiene en su recorrido.",
+   "sintomas": [
+    "Cable que roza o tira al girar."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Abierta o puesta en otro sitio."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sana se vuelve a usar; si se parte, nueva.",
+   "dif": "taller",
+   "cuando": "Cuando saques el cable.",
+   "arrastra": [
+    "Abrazadera fuera de sitio → el cable tira al girar."
+   ],
+   "conecta": [
+    "9"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 25 «Steering handle & cable», ref. 13."
+    ],
+    [
+     "ap",
+     "Lugar exacto en el recorrido: sin comprobar en la moto."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "90464-16808"
+  },
+  "14": {
+   "nombre": "Abrazaderas del cable (abajo)",
+   "cat": "CLAMP · 2 piezas",
+   "que": "Las dos abrazaderas que amarran el [[9|cable]] al chasis en su recorrido.",
+   "sirve": "Lo mantienen en su recorrido.",
+   "sintomas": [
+    "Cable que roza o tira al girar."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Abiertas o puestas en otro sitio."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sanas se vuelven a usar; si se parten, nuevas.",
+   "dif": "taller",
+   "cuando": "Cuando saques el cable.",
+   "arrastra": [
+    "Abrazadera fuera de sitio → el cable tira al girar."
+   ],
+   "conecta": [
+    "9"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 25 «Steering handle & cable», ref. 14."
+    ],
+    [
+     "ap",
+     "Lugar exacto en el recorrido: sin comprobar en la moto."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "90464-24230"
+  },
+  "15": {
+   "nombre": "Abrazadera del cable (final)",
+   "cat": "CLAMP · 1 pieza",
+   "que": "La abrazadera pequeña que junta los dos tramos del [[9|cable]] antes del cuerpo de aceleración.",
+   "sirve": "Mantiene los dos cables juntos.",
+   "sintomas": [
+    "Cables sueltos que rozan."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se pierde al desarmar."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sana se vuelve a usar; si se parte, nueva.",
+   "dif": "taller",
+   "cuando": "Cuando saques el cable.",
+   "arrastra": [
+    "Cables sueltos → rozan → se gastan."
+   ],
+   "conecta": [
+    "9"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 25 «Steering handle & cable», ref. 15."
+    ],
+    [
+     "ap",
+     "Lugar exacto en el recorrido: sin comprobar en la moto."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "90464-07807"
+  },
+  "16": {
+   "nombre": "Cubierta de arriba",
+   "cat": "COVER, HANDLE UPPER 1 · 1 pieza",
+   "que": "La tapa ancha de plástico que cubre el centro del [[1|manubrio]], con huecos para los espejos y el [[19|emblema]] arriba.",
+   "sirve": "Tapa el poste, los cables y las mangueras del manubrio.",
+   "sintomas": [
+    "Cubierta que vibra o suena.",
+    "Pestañas rotas."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "Se raja en una caída."
+    ],
+    [
+     "maluso",
+     "Forzada sin quitar todos los tornillos, se parten las pestañas."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sana se vuelve a usar; rajada, nueva.",
+   "dif": "facil",
+   "cuando": "Cuando desarmes el manubrio.",
+   "arrastra": [
+    "Pestaña rota → la cubierta vibra → suena y roza los cables."
+   ],
+   "conecta": [
+    "19",
+    "22",
+    "7",
+    "8"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 25 «Steering handle & cable», ref. 16."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "B6H-F6143-00"
+  },
+  "17": {
+   "nombre": "Tuerca de grapa del emblema",
+   "cat": "NUT, SPRING · 1 pieza",
+   "que": "La tuerca de lámina (de grapa) donde enrosca el [[21|tornillo]] del emblema.",
+   "sirve": "Le da rosca al tornillo en el plástico.",
+   "sintomas": [
+    "Emblema flojo."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se pierde al desarmar."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sana se vuelve a usar.",
+   "dif": "facil",
+   "cuando": "Cuando quites el emblema.",
+   "arrastra": [
+    "Tuerca perdida → el emblema queda suelto."
+   ],
+   "conecta": [
+    "21",
+    "19"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 25 «Steering handle & cable», ref. 17."
+    ],
+    [
+     "ap",
+     "Que recibe el tornillo del emblema: tipo y lugar en el dibujo."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ap"
+   },
+   "codigo": "90183-06818"
+  },
+  "18": {
+   "nombre": "Gomas del emblema",
+   "cat": "DAMPER, PLATE · 2 piezas",
+   "que": "Las dos gomas planas que van entre el [[19|emblema]] y la cubierta.",
+   "sirve": "Quitan vibración y ruido.",
+   "sintomas": [
+    "Emblema que vibra o suena."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se endurecen con el tiempo."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sanas se vuelven a usar; duras o perdidas, nuevas.",
+   "dif": "facil",
+   "cuando": "Cuando quites el emblema.",
+   "arrastra": [
+    "Goma perdida → el emblema vibra → suena."
+   ],
+   "conecta": [
+    "19"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 25 «Steering handle & cable», ref. 18."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "90520-02849"
+  },
+  "19": {
+   "nombre": "Emblema central",
+   "cat": "EMBLEM · 1 pieza",
+   "que": "La tapa de color del centro de la cubierta de arriba, sujeta con un [[21|tornillo]].",
+   "sirve": "Tapa el tornillo y el centro de la cubierta.",
+   "sintomas": [
+    "Emblema suelto o que suena."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "Se raya o se raja en una caída."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sano se vuelve a usar; roto, nuevo (viene del color de la moto).",
+   "dif": "facil",
+   "cuando": "Cuando desarmes el manubrio.",
+   "arrastra": [
+    "Emblema flojo → vibra → suena."
+   ],
+   "conecta": [
+    "21",
+    "17",
+    "18",
+    "20",
+    "16"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 25 «Steering handle & cable», ref. 19."
+    ],
+    [
+     "ok",
+     "Código con color (BBE-F6219-00-P0, nota MNM3): catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 25 «Steering handle & cable»."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "BBE-F6219-00-P0"
+  },
+  "20": {
+   "nombre": "Goma central del emblema",
+   "cat": "DAMPER, PLATE · 1 pieza",
+   "que": "La goma plana bajo el centro del [[19|emblema]].",
+   "sirve": "Apoya el emblema sin vibrar.",
+   "sintomas": [
+    "Emblema que vibra."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se endurece."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sana se vuelve a usar.",
+   "dif": "facil",
+   "cuando": "Cuando quites el emblema.",
+   "arrastra": [
+    "Goma perdida → el emblema vibra."
+   ],
+   "conecta": [
+    "19"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 25 «Steering handle & cable», ref. 20."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "90520-02014"
+  },
+  "21": {
+   "nombre": "Tornillo del emblema",
+   "cat": "SCREW · 1 pieza",
+   "que": "El tornillo del centro del [[19|emblema]], que enrosca en la [[17|tuerca de grapa]].",
+   "sirve": "Sujeta el emblema a la cubierta.",
+   "sintomas": [
+    "Emblema suelto."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretado de más raja el plástico."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sano se vuelve a usar, apretado suave.",
+   "dif": "facil",
+   "cuando": "Cuando quites el emblema.",
+   "arrastra": [
+    "Tornillo apretado de más → raja el emblema."
+   ],
+   "conecta": [
+    "19",
+    "17"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 25 «Steering handle & cable», ref. 21."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "90149-06104"
+  },
+  "22": {
+   "nombre": "Cubierta de abajo",
+   "cat": "COVER, HANDLEBAR LOWER 1 · 1 pieza",
+   "que": "La bandeja de plástico que cierra por debajo el centro del manubrio, con [[23|remaches]] y [[24|tornillos]].",
+   "sirve": "Tapa por debajo el poste y los cables.",
+   "sintomas": [
+    "Cubierta suelta o que suena."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Remaches forzados que se parten."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sana se vuelve a usar; rajada, nueva.",
+   "dif": "facil",
+   "cuando": "Cuando desarmes el manubrio.",
+   "arrastra": [
+    "Remache perdido → la cubierta vibra."
+   ],
+   "conecta": [
+    "23",
+    "24",
+    "25",
+    "16"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 25 «Steering handle & cable», ref. 22."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "B6H-F6144-00"
+  },
+  "23": {
+   "nombre": "Remaches de la cubierta",
+   "cat": "RIVET · 2 piezas",
+   "que": "Los dos remaches plásticos de pin que sujetan la [[22|cubierta de abajo]].",
+   "sirve": "La sujetan sin tornillo.",
+   "sintomas": [
+    "Cubierta suelta."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Sacados a la fuerza, se parte el pin."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si se parte el pin, va nuevo: son baratos.",
+   "dif": "facil",
+   "cuando": "Cuando quites la cubierta.",
+   "arrastra": [
+    "Remache roto → la cubierta vibra."
+   ],
+   "conecta": [
+    "22"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 25 «Steering handle & cable», ref. 23."
+    ],
+    [
+     "ap",
+     "Que son de plástico con pin: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ap"
+   },
+   "codigo": "90269-06816"
+  },
+  "24": {
+   "nombre": "Tornillo de la cubierta de abajo",
+   "cat": "SCREW, WITH WASHER · 1 pieza",
+   "que": "El tornillo con arandela del centro de la [[22|cubierta de abajo]].",
+   "sirve": "Sujeta la cubierta.",
+   "sintomas": [
+    "Cubierta suelta."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretado de más raja el plástico."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sano se vuelve a usar, suave.",
+   "dif": "facil",
+   "cuando": "Cuando quites la cubierta.",
+   "arrastra": [
+    "Tornillo flojo → la cubierta vibra."
+   ],
+   "conecta": [
+    "22"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 25 «Steering handle & cable», ref. 24."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "90159-05032"
+  },
+  "25": {
+   "nombre": "Tornillos autorroscantes de la cubierta",
+   "cat": "SCREW, ROUND TAPPING · 2 piezas",
+   "que": "Los dos tornillos que entran directo en el plástico de la [[22|cubierta de abajo]].",
+   "sirve": "Sujetan la cubierta.",
+   "sintomas": [
+    "Cubierta suelta."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretados de más barren la rosca del plástico."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sanos se vuelven a usar; apriétalos suave.",
+   "dif": "facil",
+   "cuando": "Cuando quites la cubierta.",
+   "arrastra": [
+    "Rosca barrida → la cubierta queda floja."
+   ],
+   "conecta": [
+    "22"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 25 «Steering handle & cable», ref. 25."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "90160-05014"
+  },
+  "26": {
+   "nombre": "Emblema pequeño del centro",
+   "cat": "EMBLEM · 1 pieza",
+   "que": "El emblema adhesivo pequeño sobre el [[19|emblema central]].",
+   "sirve": "Decora.",
+   "sintomas": [
+    "Despegado."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El sol lo despega."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Despegado o roto, nuevo.",
+   "dif": "facil",
+   "cuando": "Cuando se despegue o se rompa.",
+   "arrastra": [
+    "Emblema despegado → solo estética."
+   ],
+   "conecta": [
+    "19"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 25 «Steering handle & cable», ref. 26."
+    ],
+    [
+     "ap",
+     "Lugar exacto: sin comprobar en la moto."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ap"
+   },
+   "codigo": "BK3-F1737-00"
+  },
+  "27": {
+   "nombre": "Emblema de la cubierta",
+   "cat": "EMBLEM · 1 pieza",
+   "que": "El emblema adhesivo de la [[16|cubierta de arriba]].",
+   "sirve": "Decora.",
+   "sintomas": [
+    "Despegado."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El sol lo despega."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Despegado o roto, nuevo.",
+   "dif": "facil",
+   "cuando": "Cuando se despegue o se rompa.",
+   "arrastra": [
+    "Emblema despegado → solo estética."
+   ],
+   "conecta": [
+    "16"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 25 «Steering handle & cable», ref. 27."
+    ],
+    [
+     "ap",
+     "Lugar exacto: sin comprobar en la moto."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ap"
+   },
+   "codigo": "BK3-F1737-10"
+  }
+ },
+ "cadenas": [
+  {
+   "t": "Cable mal enrutado",
+   "p": [
+    [
+     "14",
+     "La abrazadera queda en otro sitio."
+    ],
+    [
+     "9",
+     "El cable se tensa al girar el manubrio."
+    ],
+    [
+     "4",
+     "El motor sube de vueltas solo en una curva o al parquear."
+    ]
+   ]
+  },
+  {
+   "t": "Puño sin grasa",
+   "p": [
+    [
+     "4",
+     "El tubo del puño se seca y se pega."
+    ],
+    [
+     "9",
+     "El cable no alcanza a devolverlo."
+    ],
+    [
+     "1",
+     "El manubrio sigue con el acelerador abierto al soltar: peligro al frenar."
+    ]
+   ]
+  },
+  {
+   "t": "Caída",
+   "p": [
+    [
+     "7",
+     "El espejo se rompe."
+    ],
+    [
+     "1",
+     "El golpe sigue por la base del espejo y dobla el manubrio."
+    ],
+    [
+     "16",
+     "El manubrio torcido fuerza la cubierta: se raja y vibra."
+    ]
+   ]
+  }
+ ],
+ "cuando": [
+  {
+   "que": "Puño y cable del acelerador: revisar y engrasar",
+   "cuando": "Cada <b>6.000 km o 6 meses</b>: que gire suave y vuelva solo; juego libre 3,0–5,0 mm; engrasa carcasa y cable.",
+   "fuente": "manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), fila 27 (pág. 9-7) y pág. 9-19 <span class=\"esq-s-ok\">Seguro</span>"
+  },
+  {
+   "que": "Cables: revisar",
+   "cuando": "Antes de cada salida: que los cables se muevan suaves y sin daños; engrásalos si hace falta.",
+   "fuente": "manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), pág. 9-25 <span class=\"esq-s-ok\">Seguro</span>"
+  },
+  {
+   "que": "Tuerca del manubrio",
+   "cuando": "<b>Nueva</b> cada vez que saques el manubrio.",
+   "fuente": "Práctica de taller <span class=\"esq-s-ap\">Aproximado</span>"
+  }
+ ],
+ "sujeta": {
+  "7": [
+   "16"
+  ],
+  "8": [
+   "16"
+  ],
+  "21": [
+   "19"
+  ],
+  "19": [
+   "16"
+  ],
+  "23": [
+   "22"
+  ],
+  "24": [
+   "22"
+  ],
+  "25": [
+   "22"
+  ],
+  "22": [
+   "16"
+  ],
+  "16": [
+   "1",
+   "9"
+  ],
+  "13": [
+   "9"
+  ],
+  "14": [
+   "9"
+  ],
+  "15": [
+   "9"
+  ],
+  "12": [
+   "9"
+  ],
+  "11": [
+   "9"
+  ],
+  "6a": [
+   "5"
+  ],
+  "6b": [
+   "4"
+  ],
+  "4": [
+   "1"
+  ],
+  "5": [
+   "1"
+  ],
+  "3": [
+   "1"
+  ],
+  "2": [
+   "1"
+  ]
+ },
+ "v2": {
+  "grupos": [
+   {
+    "id": "espejos",
+    "nombre": "Espejos",
+    "piezas": [
+     "7",
+     "8"
+    ],
+    "torn": [],
+    "pasos": [
+     0
+    ],
+    "marca": [
+     150,
+     200
+    ]
+   },
+   {
+    "id": "emblema",
+    "nombre": "Emblema central",
+    "corto": "Emblema",
+    "piezas": [
+     "19",
+     "26",
+     "20",
+     "18"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillo y tuerca del emblema",
+      "corto": "Tornillo",
+      "ids": [
+       "21",
+       "17"
+      ],
+      "cant": 2
+     }
+    ],
+    "pasos": [
+     2
+    ],
+    "marca": [
+     450,
+     186
+    ]
+   },
+   {
+    "id": "cubinf",
+    "nombre": "Cubierta de abajo",
+    "corto": "Cubierta abajo",
+    "piezas": [
+     "22",
+     "23"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillos de la cubierta de abajo",
+      "corto": "Tornillos",
+      "ids": [
+       "24",
+       "25"
+      ],
+      "cant": 3
+     }
+    ],
+    "pasos": [
+     3
+    ],
+    "marca": [
+     600,
+     440
+    ]
+   },
+   {
+    "id": "cubsup",
+    "nombre": "Cubierta de arriba",
+    "corto": "Cubierta",
+    "piezas": [
+     "16",
+     "27"
+    ],
+    "torn": [],
+    "pasos": [
+     4
+    ],
+    "marca": [
+     350,
+     290
+    ]
+   },
+   {
+    "id": "cable",
+    "nombre": "Cable del acelerador",
+    "corto": "Cable",
+    "piezas": [
+     "9",
+     "10",
+     "13",
+     "14",
+     "15"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillos del cable",
+      "corto": "Tornillos",
+      "ids": [
+       "11",
+       "12"
+      ],
+      "cant": 3
+     }
+    ],
+    "pasos": [
+     5
+    ],
+    "marca": [
+     470,
+     620
+    ]
+   },
+   {
+    "id": "punos",
+    "nombre": "Puños",
+    "piezas": [
+     "4",
+     "5",
+     "6a",
+     "6b"
+    ],
+    "torn": [],
+    "pasos": [
+     1
+    ],
+    "marca": [
+     760,
+     270
+    ]
+   },
+   {
+    "id": "manubrio",
+    "nombre": "Manubrio",
+    "piezas": [
+     "1"
+    ],
+    "torn": [
+     {
+      "nombre": "Perno y tuerca del manubrio",
+      "corto": "Perno",
+      "ids": [
+       "2",
+       "3"
+      ],
+      "cant": 2
+     }
+    ],
+    "pasos": [
+     6
+    ],
+    "marca": [
+     250,
+     380
+    ]
+   }
+  ],
+  "con3d": [],
+  "toqueExtra": [],
+  "inicio": "Piezas del manubrio"
+ },
+ "contexto": [
+  {
+   "arte": "arteCtx",
+   "alPrincipio": true
+  }
+ ],
+ "pendientes": [
+  "Torque del perno del manubrio y de los tornillos del cable: no hay manual de servicio de la NMAX.",
+  "Qué soporte sujetan los tornillos allen del cable (12): confirmar en el cuerpo de aceleración (fig. 8).",
+  "3D: ninguno (piezas fáciles de imaginar)."
+ ]
+}

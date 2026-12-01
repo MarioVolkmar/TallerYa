@@ -1,28 +1,29 @@
+<!-- json 8b8dac086101 -->
 # Revisión rápida · cb125f-clutch
 
-Clutch · Honda CB 125F · catálogo honda-cb125f fig. E6-1 · página `motor/cb125f-clutch.html` · hermana `boxer-embrague` (lo heredado sin cambio ya se revisó allá y va resumido)
+Clutch · Honda CB 125F · catálogo honda-cb125f fig. E6-1 · página `motor/cb125f-clutch.html`
 
 Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máximo 12, graves primero, en el formato de `aplicar_hallazgos.py`.
 
 ## Lo que ya midió la máquina (no lo repitas)
 - Validador: 0 errores, 1 avisos.
   - aviso: armado transparente: 4·4 y 8·8 muy juntos (7.9 px de radio); solo se ven al tocar la pieza
-- Medición: Bloqueantes: ninguno · Medible NO APRUEBA · Notas estimadas (criterios medibles): 6: 3.5 · 8: 4.7 · 9: 5.0 · 10: 5.0 · 11: 4.8 · 12: 4.8  → promedio 4.63
+- Medición: Bloqueantes: ninguno · Medible APRUEBA (faltan las notas a ojo 1-5 y 7: --ojo) · Notas estimadas (criterios medibles): 6: 5 · 8: 4.7 · 9: 5.0 · 10: 5.0 · 11: 4.8 · 12: 4.8  → promedio 4.88
 
 ## Catálogo (ref · nombre en la lámina · cantidad · código)
 - 1 Campana del clutch ×1 · 2 Guía de la campana ×1 · 3 Manzana del clutch ×1 · 4 Discos de fricción ×2 · 5 Discos de fricción (tipo B) ×2 · 6 Discos separadores ×3 · 7 Placa de presión ×1 · 8 Placa elevadora ×1 · 9 Varilla del clutch ×1 · 10 Resortes del clutch ×4 · 11 Tornillos de los resortes ×4 · 12 Tuerca de la manzana ×1 · 13 Arandela del eje ×1 · 14 Arandela de la tuerca ×1 · 15 Balinera de la placa elevadora ×1
 
-## Grupos
-- **Varilla y balinera**: Varilla del clutch, Balinera de la placa elevadora
-- **Resortes y placa elevadora**: Placa elevadora, Resortes del clutch
-- **Manzana, discos y placa de presión**: Manzana del clutch, Discos de fricción, Discos de fricción (tipo B), Discos separadores, Placa de presión
-- **Campana del clutch**: Campana del clutch, Guía de la campana
+## Grupos (nombre (id); tornillería aparte)
+- **Varilla y balinera** [mando]: Varilla del clutch (9), Balinera de la placa elevadora (15)
+- **Resortes y placa elevadora** [resortes]: Placa elevadora (8), Resortes del clutch (10) · Tornillos de los resortes (11)
+- **Manzana, discos y placa de presión** [discos]: Manzana del clutch (3), Discos de fricción (4), Discos de fricción (tipo B) (5), Discos separadores (6), Placa de presión (7) · Tuerca y arandela de la manzana (12, 14)
+- **Campana del clutch** [campana]: Campana del clutch (1), Guía de la campana (2) · Arandela del eje (13)
 
 ## Desarme
 1. Cable, tapa y varilla. Afloja el cable y suéltalo del brazo del clutch. Con el motor frío, drena el aceite y quita la tapa derecha (fig. E-5; antes el pedal de freno si estorba). Saca la varilla (9). Al armar: empaque nuevo, 0,9 L y revisa el nivel.
 2. Resortes y placa elevadora. Afloja los tornillos (11) en cruz, media vuelta cada uno, hasta soltar los resortes (10). Saca la placa elevadora (8) con su balinera (15). Al armar: en cruz y parejo (torque: manual de servicio).
 3. Tuerca de la manzana. Traba la manzana (3) con una herramienta de sujeción y afloja la tuerca (12); saca la arandela (14). Al armar: arandela en su lugar y tuerca al torque del manual de servicio.
-4. Manzana y discos. Saca la manzana (3), los discos de fricción (4) de los dos tipos, los separadores (6) y la placa de presión (7). Anota o fotografía el orden en que salen los discos. Al armar: discos de fricción remojados en aceite del motor.
+4. Manzana y discos. Saca la manzana (3), los discos de fricción (4) de los dos tipos, los separadores (6) y la placa de presión (7). Orden del plano: tipo B en los extremos y un separador entre cada par. Al armar: discos de fricción remojados en aceite del motor.
 5. Campana. Saca la arandela (13) que quedó en el eje, la campana (1) y su guía (2). Revisa las ventanas y los dientes: si las ventanas tienen escalones, los discos se traban.
 
 ## Fichas (todos los campos; «(heredado)» = igual que en la hermana, ya revisado; «— falta» = vacío; aprox. = sin fuente)
@@ -30,7 +31,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - que: La canasta con la corona de 67 dientes atrás: la mueve el piñón del cigüeñal y en sus ventanas entran las orejas de los discos de fricción (4).
   - sirve: Recibe la fuerza del motor y se la pasa a los discos de fricción.
   - porque: Si las ventanas no tienen escalones, se vuelve a poner; con escalones hondos, campana nueva.
-  - cuando: (heredado)
+  - cuando: Revísala cada vez que cambies los discos.
   - fallas: desgaste: Las orejas de los discos marcan escalones en las ventanas.; golpe: Dientes de la corona picados por golpes al cambiar.
   - sintomas: Golpeteo o «clac» al soltar la palanca.; La palanca se siente a saltos al soltarla despacio.
   - arrastra: Ventanas con escalones → los discos de fricción (4) se traban y el clutch arrastra.
@@ -54,7 +55,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - arrastra: Estrías con escalones → los separadores (6) no se deslizan y el clutch arrastra.
   - conecta: 6, 7, 12, 14 · efectos: 0
 - **4 · Discos de fricción** · cambia · taller · DISK, CLUTCH FRICTION · 2 piezas · aprox.: sirve, sintomas, fallas, porque, cuando
-  - que: Los discos con forro y orejas por fuera. El catálogo trae dos tipos con código distinto: este y el otro tipo (5), dos de cada uno.
+  - que: Los discos con forro y orejas por fuera. El catálogo trae dos tipos con código distinto: este y el otro tipo (5), dos de cada uno. Según el plano van los dos en el medio, entre separadores (aprox.). Según el plano van los dos en el medio, entre separadores (aprox.). Según el plano van los dos en el medio, entre separadores (aprox.). Según el plano van los dos en el medio, entre separadores (aprox.). Según el plano van los dos en el medio, entre separadores (aprox.).
   - sirve: Al apretarse contra los separadores (6) pasan la fuerza de la campana (1) a la manzana (3).
   - porque: Gastados, o brillantes y duros (vitrificados), van nuevos, el juego completo de los dos tipos.
   - cuando: Revísalos cuando patine con el juego libre bien ajustado.
@@ -63,7 +64,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - arrastra: Discos gastados → los resortes (10) se calientan y se cansan.
   - conecta: 1, 5, 6 · efectos: 0
 - **5 · Discos de fricción (tipo B)** · cambia · taller · DISK, CLUTCH FRICTION · 2 piezas · aprox.: sirve, sintomas, fallas, porque, cuando
-  - que: El segundo tipo de disco de fricción que trae el catálogo, con otro código; van dos.
+  - que: El segundo tipo de disco de fricción que trae el catálogo, con otro código; van dos. Según el plano van los dos en los extremos del paquete (aprox.).
   - sirve: Trabaja igual que los discos de fricción (4) del otro tipo; va en el lugar que indica el manual de servicio.
   - porque: Va nuevo junto con los del otro tipo.
   - cuando: Revísalo con los demás discos.
@@ -111,7 +112,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - que: Los cuatro resortes que van entre la placa elevadora (8) y la manzana (3); por dentro de cada uno pasa una torre de la placa de presión (7).
   - sirve: Aprietan los discos para que el clutch no patine.
   - porque: Si están más cortos que el límite del manual de servicio, van nuevos los cuatro.
-  - cuando: (heredado)
+  - cuando: Mídelos cada vez que cambies los discos.
   - fallas: calor: Se cansan (pierden largo) con el calor de patinar.
   - sintomas: Patina con discos buenos.; Palanca muy blanda.
   - arrastra: Resortes cansados → los discos de fricción (4) patinan y se queman.
@@ -158,7 +159,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - porque: Si suena o gira áspera, va nueva.
   - cuando: Revísala cada vez que abras el clutch.
   - fallas: desgaste: Se seca o se le mete mugre del aceite viejo.
-  - sintomas: (heredado); Palanca áspera.
+  - sintomas: Chillido al apretar la palanca.; Palanca áspera.
   - arrastra: Balinera trabada → la varilla (9) se gasta en la punta.
   - conecta: 8, 9 · efectos: 0
 
@@ -184,17 +185,16 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
 - Seguro: Medidas de las arandelas (17 mm; 14,1 × 29 × 2,8 mm), de la tuerca (14 mm) y de la balinera (6003): descripción del catálogo, fig. E-6-1.
 - Seguro: Aceite SAE 10W-30, JASO MA, 0,9 L, cada 4.000 km o un año, y juego libre de la palanca de 10 - 20 mm: manual del propietario Honda CB125F (español), pp. 35-36 y 74-75.
 - Aprox.: Proporciones, vista y orden del dibujo: deducidos del plano del catálogo, en vista caballera con el eje de la caja hacia ti, como los otros clutch.
-- Aprox.: Orden interno (placa de presión adentro, manzana y placa elevadora afuera, guía y arandela de 17 mm detrás de la campana): deducido del plano y de la práctica de taller.
+- Aprox.: Orden interno (placa de presión adentro, manzana y placa elevadora afuera, guía detrás de la campana y arandela de 17 mm entre la campana y la placa de presión): deducido del plano y de la práctica de taller.
 - Aprox.: Torques, largo libre de los resortes, espesor de los discos y en qué puesto va cada tipo de disco: no están en el manual del propietario; van como «manual de servicio».
 
 ## Páginas del manual que aplican (para la mecánica: lee solo estas)
-- `manual-cb125f.pdf` (122 págs.): págs. del PDF 71 (impresa ?, 2 piezas), 76 (impresa ?, 2 piezas), 95 (impresa ?, 3 piezas), 96 (impresa ?, 2 piezas), 101 (impresa ?, 2 piezas), 117 (impresa 109, 2 piezas)
-- `manual-usuario-cb125f.pdf` (123 págs.): págs. del PDF 75 (impresa ?, 2 piezas), 92 (impresa ?, 2 piezas), 94 (impresa ?, 3 piezas), 95 (impresa ?, 2 piezas), 100 (impresa ?, 2 piezas), 116 (impresa 107, 2 piezas)
-  claves buscadas: arandela, balinera, campana, clutch, discos, manzana, placa, resortes, tornillos, tuerca, varilla
+- `manual-cb125f.pdf` (manual de propietario, sin torques de chasis ni motor; 122 págs.): págs. del PDF contando desde 1 (Read pages=N; en pymupdf, d[N-1]) 71 (impresa -, 2 piezas), 76 (impresa -, 2 piezas), 95 (impresa -, 3 piezas), 96 (impresa -, 2 piezas), 101 (impresa -, 2 piezas), 117 (impresa -, 2 piezas)
+- `manual-usuario-cb125f.pdf` (manual de propietario, sin torques de chasis ni motor; 123 págs.): págs. del PDF contando desde 1 (Read pages=N; en pymupdf, d[N-1]) 75 (impresa -, 2 piezas), 92 (impresa -, 2 piezas), 94 (impresa -, 3 piezas), 95 (impresa -, 2 piezas), 100 (impresa -, 2 piezas), 116 (impresa -, 2 piezas)
+  claves buscadas: arandela, balinera, campana, clutch, discos, manzana, placa, resortes, tornillos, tuerca, varilla · para más: `buscar_manual.py honda-cb125f "palabra,otra" --paginas N-M`
 
 ## Pendientes de la creadora
-- Confirmar con el manual de servicio el orden interno y en qué puesto van los discos de fricción de los dos tipos (refs. 4 y 5).
+- Orden de los discos tomado del plano E-6-1 (5-6-4-6-4-6-5: los tipo B en los extremos), aprox.; confirmar con el manual de servicio.
 - Torques de los tornillos de los resortes y de la tuerca de la manzana, largo libre de los resortes y espesor mínimo de los discos: manual de servicio.
 - La tapa derecha del motor (fig. E-5) y el brazo del clutch quedan para otra lámina.
-- Posición de la arandela de 17 mm (ref. 13): el texto la pone entre campana y manzana (aprox.), pero el dibujo del despiece la saca detrás de la campana; confirmar con el manual de servicio y mover su despiece.
 - Medición a 1024: botones de enlace «Varilla del clutch» de 22 px de alto (menos de 44): el CSS del motor solo da 44 px a .esq-enlaces/.esq-efecto bajo 700 px; aviso a Auxiliares.

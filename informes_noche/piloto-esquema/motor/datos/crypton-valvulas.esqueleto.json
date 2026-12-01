@@ -1,0 +1,707 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · lámina 3",
+  "titulo": "Valvula · crypton-bf24",
+  "aviso": "Prototipo local. Dibujos propios."
+ },
+ "visor": {
+  "titulo": "Valvula",
+  "sub": "Lámina 3 · 12 piezas"
+ },
+ "textos": {
+  "pestanasAria": "Vistas de la lámina",
+  "laminaAria": "Dibujo de la lámina 3",
+  "introFunciona": "",
+  "introCadenas": "",
+  "introCuando": ""
+ },
+ "pie": "",
+ "encuadreArmado": [
+  0,
+  0,
+  900,
+  700
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 470 560",
+  "vbEscritorio": "0 0 900 320",
+  "pasos": []
+ },
+ "fuentes": {
+  "seguro": [],
+  "aproximado": [],
+  "lista": []
+ },
+ "comun": {
+  "atras": [
+   0.5,
+   -0.32
+  ],
+  "colores": {}
+ },
+ "lamina": "crypton-valvulas",
+ "moto": "crypton-bf24",
+ "figura": 3,
+ "catalogo": "crypton-bf24",
+ "intervalos": "yamaha_crypton_fi_115",
+ "arte": "crypton-valvulas",
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12"
+ ],
+ "nombres": {
+  "1": "Válvula de admisión",
+  "2": "Válvula de escape",
+  "3": "Sello de aceite valvula",
+  "4": "Resorte valvula interna",
+  "5": "Seguro de valvula",
+  "6": "Reten resorte de valvula",
+  "7": "Seat, Valve Spring",
+  "8": "Arm, Valve Rocker",
+  "9": "Tuerca",
+  "10": "Tornillo de ajuste de valvula",
+  "11": "Buje",
+  "12": "Shaft, Rocker"
+ },
+ "ordenChips": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12"
+ ],
+ "ocultas": [],
+ "piezas": [
+  {
+   "id": "1",
+   "n": "1",
+   "anc": [
+    70,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "anc": [
+    130,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "anc": [
+    70,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "anc": [
+    130,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "resorte",
+   "p": {
+    "r": 9,
+    "largo": 36,
+    "x": 130,
+    "y": 145
+   }
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "anc": [
+    70,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "resorte",
+   "p": {
+    "r": 9,
+    "largo": 36,
+    "x": 70,
+    "y": 200
+   }
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "anc": [
+    130,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "resorte",
+   "p": {
+    "r": 9,
+    "largo": 36,
+    "x": 130,
+    "y": 200
+   }
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "anc": [
+    70,
+    255
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "resorte",
+   "p": {
+    "r": 9,
+    "largo": 36,
+    "x": 70,
+    "y": 255
+   }
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "anc": [
+    130,
+    255
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "anc": [
+    130,
+    310
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tuerca",
+   "p": {
+    "r": 12,
+    "x": 130,
+    "y": 310
+   }
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "anc": [
+    70,
+    365
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 10,
+    "largo": 40,
+    "d": 10,
+    "x": 70,
+    "y": 365
+   }
+  },
+  {
+   "id": "11",
+   "n": "11",
+   "anc": [
+    130,
+    365
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "buje",
+   "p": {
+    "r": 9,
+    "ri": 5,
+    "largo": 18,
+    "x": 130,
+    "y": 365
+   }
+  },
+  {
+   "id": "12",
+   "n": "12",
+   "anc": [
+    70,
+    310
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  }
+ ],
+ "pasos": [
+  {
+   "t": "<b>Levas y válvulas.</b> (texto del paso)",
+   "m": {
+    "1": [
+     0,
+     0
+    ],
+    "2": [
+     0,
+     0
+    ],
+    "3": [
+     0,
+     0
+    ],
+    "4": [
+     0,
+     0
+    ],
+    "5": [
+     0,
+     0
+    ],
+    "6": [
+     0,
+     0
+    ],
+    "7": [
+     0,
+     0
+    ],
+    "8": [
+     0,
+     0
+    ],
+    "12": [
+     0,
+     0
+    ],
+    "9": [
+     0,
+     0
+    ],
+    "10": [
+     0,
+     0
+    ],
+    "11": [
+     0,
+     0
+    ]
+   }
+  }
+ ],
+ "textoArmado": "",
+ "fichas": {
+  "1": {
+   "nombre": "Válvula de admisión",
+   "cat": "VALVULA DE ADMISION · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "2PH-E2111-00"
+  },
+  "2": {
+   "nombre": "Válvula de escape",
+   "cat": "VALVULA DE ESCAPE · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "1FD-E2121-00"
+  },
+  "3": {
+   "nombre": "Sello de aceite valvula",
+   "cat": "SELLO DE ACEITE VALVULA · 2 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "54P-E2119-00"
+  },
+  "4": {
+   "nombre": "Resorte valvula interna",
+   "cat": "RESORTE VALVULA INTERNA · 2 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "2XC-E2113-00"
+  },
+  "5": {
+   "nombre": "Seguro de valvula",
+   "cat": "SEGURO DE VALVULA · 4 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "5TL-E2118-00"
+  },
+  "6": {
+   "nombre": "Reten resorte de valvula",
+   "cat": "RETEN RESORTE DE VALVULA · 2 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "1KP-E2117-00"
+  },
+  "7": {
+   "nombre": "Seat, Valve Spring",
+   "cat": "ASIENTO RESORTE DE VALVULA2 · 2 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "2PH-E2126-00"
+  },
+  "8": {
+   "nombre": "Arm, Valve Rocker",
+   "cat": "BRAZO DE BALANCIN DE VALVULA · 2 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "2PH-E2151-00"
+  },
+  "9": {
+   "nombre": "Tuerca",
+   "cat": "TUERCA · 2 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "90170-05803"
+  },
+  "10": {
+   "nombre": "Tornillo de ajuste de valvula",
+   "cat": "TORNILLO DE AJUSTE DE VALVULA · 2 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "33S-E2159-01"
+  },
+  "11": {
+   "nombre": "Buje",
+   "cat": "COLLAR 1 · 2 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "44D-E2662-00"
+  },
+  "12": {
+   "nombre": "Shaft, Rocker",
+   "cat": "ARBOL DE BALANCIN · 2 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "54P-E2146-00"
+  }
+ },
+ "cadenas": [],
+ "cuando": [
+  {
+   "que": "Valvulas",
+   "cuando": "Cada <b>4.000 km</b>.",
+   "fuente": "Manual del propietario Yamaha Crypton FI (T115FL-5, códigos BF2), copia entregada por el usuario, cuadro de mantenimiento (cap. 7; columnas 1.000 km o 1 mes, 3.000 o 4, 5.000 o 7, 7.000 o 10, 9.000 o 13; después se repite el ciclo cada 2.000 km), fila 3 'Válvulas: comprobar y ajustar la holgura' (a los 5.000 y 9.000 km); consultado el 14-nov-2026 <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "valvulas"
+  }
+ ],
+ "sujeta": {},
+ "v2": {
+  "grupos": [
+   {
+    "id": "levas",
+    "nombre": "Levas y válvulas",
+    "piezas": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "12"
+    ],
+    "torn": [
+     {
+      "nombre": "Tuercas",
+      "corto": "Tuercas",
+      "ids": [
+       "9"
+      ],
+      "cant": 2
+     },
+     {
+      "nombre": "Tornillo de ajuste de valvulas",
+      "corto": "Tornillo",
+      "ids": [
+       "10"
+      ],
+      "cant": 2
+     },
+     {
+      "nombre": "Bujes",
+      "corto": "Bujes",
+      "ids": [
+       "11"
+      ],
+      "cant": 2
+     }
+    ],
+    "pasos": [
+     0
+    ]
+   }
+  ],
+  "con3d": [],
+  "toqueExtra": [],
+  "inicio": "Piezas: valvula"
+ }
+}

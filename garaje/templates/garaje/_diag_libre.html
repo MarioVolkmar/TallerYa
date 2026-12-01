@@ -1,0 +1,15 @@
+{% load static %}{# «Describe la falla»: texto libre → causas del árbol (vista_diagnostico_libre.py). Sin JavaScript funciona igual (GET). #}
+<form method="get" action="{{ base }}#describe" class="diag-libre{% if compacto %} diag-libre-compacto{% else %} papel{% endif %}" id="describe" data-diag-libre{% if compacto %} data-en-ventana{% endif %}{% if libre_semantico %} data-semantico="{% static 'garaje/js/diag_semantico_worker.js' %}"{% endif %} role="search" aria-labelledby="diag-libre-titulo">
+  {% if compacto %}<input type="hidden" name="compacto" value="1">{% endif %}
+  {% for k, v in libre_fijos.items %}<input type="hidden" name="{{ k }}" value="{{ v }}">{% endfor %}
+  <label for="diag-libre-q" class="diag-libre-titulo" id="diag-libre-titulo">Describe la falla con tus palabras</label>
+  <div class="diag-libre-fila">
+    <textarea name="q" id="diag-libre-q" rows="2" maxlength="500" required minlength="6" class="diag-libre-campo"
+              placeholder="Ej: tironea al acelerar en subida y se ahoga en los semáforos" aria-describedby="diag-libre-ayuda">{{ libre_q }}</textarea>
+    <button class="btn btn-lava px-5 py-3 text-sm">Buscar causas</button>
+  </div>
+  <p class="diag-libre-ayuda" id="diag-libre-ayuda">{% if libre_semantico %}<span data-semantico-estado hidden></span> {% endif %}{% if not compacto %}Te mostramos las causas más probables según lo que describes. {% endif %}Si pides ayuda a un taller o a un mecánico, tu descripción le llega en el mensaje.{% if libre_nube %} Para explicarte las causas, tu texto se envía a un proveedor externo de IA: no escribas datos personales.{% endif %}</p>
+</form>
+
+<div id="diag-libre-caja">{% include "garaje/_diag_libre_res.html" %}</div>
+<script src="{% static 'garaje/js/diag_libre.js' %}" defer></script>

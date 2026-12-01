@@ -8,6 +8,13 @@ def _renovar_cache_despiece(**kwargs):
     cache.set("generacion", cache.get("generacion", 0) + 1, None)
 
 
+def _renovar_indice_motos(raw=False, **kwargs):
+    """Si cambia el catálogo de motos, el índice público /motos/ se vuelve a armar."""
+    if not raw:
+        from .motos_publico import renovar_indice
+        renovar_indice()
+
+
 def _mantenimiento_a_hoja_vida(sender, instance, created, raw=False, **kwargs):
     """Todo mantenimiento del plan (ficha, despiece, poner al día, admin, demo) queda también en la hoja de vida."""
     if created and not raw:
@@ -37,3 +44,8 @@ class GarajeConfig(AppConfig):
             modelo = self.get_model(nombre)
             post_save.connect(_renovar_cache_despiece, sender=modelo, dispatch_uid=f"cache-despiece-save-{nombre}")
             post_delete.connect(_renovar_cache_despiece, sender=modelo, dispatch_uid=f"cache-despiece-del-{nombre}")
+        from talleres.models import Marca
+        for modelo in (Marca, self.get_model("LineaMoto"), self.get_model("TareaMantenimiento")):
+            nombre = modelo.__name__
+            post_save.connect(_renovar_indice_motos, sender=modelo, dispatch_uid=f"indice-motos-save-{nombre}")
+            post_delete.connect(_renovar_indice_motos, sender=modelo, dispatch_uid=f"indice-motos-del-{nombre}")

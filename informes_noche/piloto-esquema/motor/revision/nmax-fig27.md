@@ -1,0 +1,579 @@
+<!-- json 169d91c57604 -->
+# Revisión rápida · nmax-fig27
+
+Caballetes, pisaderas y apoyapiés · Yamaha NMAX 155 · catálogo nmax-bbe4 fig. 27 · página `motor/nmax-fig27.html`
+
+Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máximo 12, graves primero, en el formato de `aplicar_hallazgos.py`.
+
+## Lo que ya midió la máquina (no lo repitas)
+- Validador: 0 errores, 1 avisos.
+  - aviso: armado transparente: 57·57 y 52·52 muy juntos (1.8 px de radio); solo se ven al tocar la pieza
+- Medición: Bloqueantes: ninguno · Medible APRUEBA · Notas estimadas (criterios medibles): 6: 4.5 · 8: 5.0 · 9: 4.3 · 10: 5.0 · 11: 4.7 · 12: 4.8  → promedio 4.72
+
+## Catálogo (ref · nombre en la lámina · cantidad · código)
+- 1 Caballete central ×1 · 2 Eje del caballete central ×1 · 3 Seguro del eje ×1 · 4 Tope de caucho del caballete ×1 · 5 Resorte del caballete central ×1 · 6 Funda del resorte del caballete central ×1 · 7 Gancho del resorte del caballete central ×1 · 8 Caballete lateral ×1 · 9 Perno del caballete lateral ×1 · 10 Tuerca autofrenante del caballete lateral ×1 · 11 Resorte del caballete lateral ×1 · 12 Funda del resorte del caballete lateral ×1 · 13 Tope de caucho del chasis ×1 · 14 Pisadera izquierda ×1 · 15 Cauchos de la pisadera izquierda ×4 · 16 Pernos con arandela de la pisadera izquierda ×2 · 17 Perno de la pisadera izquierda ×1 · 18 Tornillo autorroscante de la pisadera izquierda ×1 · 19 Tuercas de grapa de la pisadera izquierda ×3 · 20 Caucho amortiguador de la pisadera izquierda ×1 · 21 Pisadera derecha ×1 · 22 Cauchos de la pisadera derecha ×4 · 23 Pernos con arandela de la pisadera derecha ×2 · 24 Perno de la pisadera derecha ×1 · 25 Tornillo autorroscante de la pisadera derecha ×1 · 26 Tuercas de grapa de la pisadera derecha ×3 · 27 Caucho amortiguador de la pisadera derecha ×1 · 28 Tapa del depósito del refrigerante ×1 · 29 Moldura izquierda ×1 · 30 Tornillos de la moldura izquierda ×3 · 31 Moldura derecha ×1 · 32 Tornillos de la moldura derecha ×3 · 33 Cubierta baja ×1 · 34 Remaches de la cubierta baja ×8 · 35 Tapete de la subida izquierda ×1 · 36 Tapete del piso derecho ×1 · 37 Tapete del piso izquierdo ×1 · 38 Tapete de la subida derecha ×1 · 39 REAR FOOTREST ASSY 1 ×1 · 40 Soporte del apoyapiés izquierdo ×1 · 41 Apoyapiés izquierdo del pasajero ×1 · 42 Chaveta del apoyapiés izquierdo ×1 · 43 Pasador del apoyapiés izquierdo ×1 · 44 Resorte del retén del apoyapiés izquierdo ×1 · 45 Bola del retén del apoyapiés izquierdo ×1 · 46 Buje del apoyapiés izquierdo ×1 · 47 Arandela especial del apoyapiés izquierdo ×1 · 48 Tornillos del soporte izquierdo ×2 · 49 REAR FOOTREST ASSY 2 ×1 · 50 Soporte del apoyapiés derecho ×1 · 51 Apoyapiés derecho del pasajero ×1 · 52 Chaveta del apoyapiés derecho ×1 · 53 Pasador del apoyapiés derecho ×1 · 54 Resorte del retén del apoyapiés derecho ×1 · 55 Bola del retén del apoyapiés derecho ×1 · 56 Buje del apoyapiés derecho ×1 · 57 Arandela especial del apoyapiés derecho ×1 · 58 Tornillos del soporte derecho ×2
+
+## Grupos (nombre (id); tornillería aparte)
+- **Molduras laterales** [molduras]: Moldura izquierda (29), Moldura derecha (31) · Tornillos de las molduras (30, 32)
+- **Cubierta baja** [cubierta]: Cubierta baja (33) · Remaches de la cubierta baja (34)
+- **Tapetes y tapa del depósito** [tapetes]: Tapete de la subida izquierda (35), Tapete del piso izquierdo (37), Tapete de la subida derecha (38), Tapete del piso derecho (36), Tapa del depósito del refrigerante (28)
+- **Pisadera derecha** [pisder]: Pisadera derecha (21), Cauchos de la pisadera derecha (22), Caucho amortiguador de la pisadera derecha (27) · Pernos, tornillo y tuercas de la pisadera derecha (23, 24, 25, 26)
+- **Pisadera izquierda** [pisizq]: Pisadera izquierda (14), Cauchos de la pisadera izquierda (15), Caucho amortiguador de la pisadera izquierda (20) · Pernos, tornillo y tuercas de la pisadera izquierda (16, 17, 18, 19)
+- **Caballete lateral** [cablat]: Caballete lateral (8), Resorte del caballete lateral (11), Funda del resorte del caballete lateral (12) · Perno y tuerca del caballete lateral (9, 10)
+- **Caballete central** [cabcen]: Caballete central (1), Eje del caballete central (2), Tope de caucho del caballete (4), Resorte del caballete central (5), Funda del resorte del caballete central (6), Gancho del resorte del caballete central (7), Tope de caucho del chasis (13) · Seguro del eje (3)
+- **Apoyapiés izquierdo del pasajero** [apizq]: Soporte del apoyapiés izquierdo (40), Apoyapiés izquierdo del pasajero (41), Chaveta del apoyapiés izquierdo (42), Pasador del apoyapiés izquierdo (43), Resorte del retén del apoyapiés izquierdo (44), Bola del retén del apoyapiés izquierdo (45), Buje del apoyapiés izquierdo (46), Arandela especial del apoyapiés izquierdo (47) · Tornillos del soporte izquierdo (48)
+- **Apoyapiés derecho del pasajero** [apder]: Soporte del apoyapiés derecho (50), Apoyapiés derecho del pasajero (51), Chaveta del apoyapiés derecho (52), Pasador del apoyapiés derecho (53), Resorte del retén del apoyapiés derecho (54), Bola del retén del apoyapiés derecho (55), Buje del apoyapiés derecho (56), Arandela especial del apoyapiés derecho (57) · Tornillos del soporte derecho (58)
+
+## Desarme
+1. Molduras. Moto en el caballete central, en piso plano. Quita los tres tornillos (30) de la moldura izquierda (29) y los tres de la derecha (31); para sacar esta, despliega el apoyapiés del pasajero. Al armar: tornillos suaves.
+2. Cubierta baja. Hunde el centro de cada uno de los ocho remaches (34) y sácalo; baja la cubierta (33) sin forzar sus pestañas. Al armar: remache con el centro afuera, y se hunde al final; partido, remache nuevo.
+3. Tapetes. Tira hacia arriba de los cuatro tapetes (37). Bajo el del piso derecho queda la tapa del depósito (28) del refrigerante: sácala. Al armar: la tapa en su sitio y presiona los tapetes hasta que encajen.
+4. Pisadera derecha. Sin la moldura derecha, los tapetes ni sus remaches, quita los dos pernos con arandela (23), el perno (24) y el tornillo (25) y tira de la pisadera (21) hacia fuera. Al armar: cauchos (22) y tuercas de grapa (26) en su sitio; torque: manual de servicio.
+5. Pisadera izquierda. Igual que la derecha: quita los dos pernos con arandela (16), el perno (17) y el tornillo (18) y saca la pisadera (14). Al armar: cauchos (15) y tuercas de grapa (19) en su sitio; torque: manual de servicio.
+6. Caballete lateral (taller). Moto en el central. Suelta su interruptor sin tirar del cable. Desengancha el resorte (11) con un extractor: salta con fuerza. Quita la tuerca (10) y el perno (9). Al armar: grasa de litio y tuerca nueva.
+7. Caballete central (taller). Apoya la moto firme en un soporte bajo el chasis, con ayuda: sin caballete se cae. Caballete recogido: desengancha el resorte (5) del gancho (7) con un extractor; quita el seguro (3) y saca el eje (2). Al armar: grasa de litio en el eje.
+8. Apoyapiés izquierdo del pasajero. Quita los dos tornillos (48) y sale el soporte (40). Para abrirlo, saca la chaveta (42) y el pasador (43) tapando con la mano: la bola (45) y su resorte (44) saltan. Al armar: chaveta nueva.
+9. Apoyapiés derecho del pasajero. Igual que el izquierdo: dos tornillos (58) y sale el soporte (50); chaveta (52) y pasador (53) con la mano encima, porque la bola (55) y su resorte (54) saltan. Al armar: chaveta nueva.
+
+## Fichas (todos los campos; «(heredado)» = igual que en la hermana, ya revisado; «— falta» = vacío; aprox. = sin fuente)
+- **1 · Caballete central** · repara · taller · STAND, MAIN · 1 pieza · aprox.: sirve, sintomas, fallas, porque
+  - que: El caballete en U, de acero pintado, con dos patas, una barra de apoyo abajo y el pedal a la izquierda; gira sobre su eje (2).
+  - sirve: Sostiene la moto derecha con la rueda trasera en el aire: para parquear firme y para trabajar en ella.
+  - porque: Casi siempre basta limpiar y engrasar el eje y cambiar el resorte; doblado o rajado va nuevo.
+  - cuando: Cada 6.000 km o 6 meses: que suba y baje suave; engrasa el eje con grasa de jabón de litio.
+  - fallas: humedad: El eje sin grasa se oxida y se pega.; golpe: Un hueco o un andén con el caballete abajo lo dobla.
+  - sintomas: Sube duro o se queda a medio camino.; Baja solo al rodar y toca el piso en las curvas.; La moto queda cojeando sobre él.
+  - arrastra: Eje seco → el caballete no sube del todo → toca el piso en una curva → te puedes caer.
+  - conecta: 2, 5, 4, 13 · efectos: 0
+- **2 · Eje del caballete central** · reutiliza · taller · SHAFT, MAIN STAND · 1 pieza · aprox.: sirve, sintomas, fallas, porque
+  - que: La barra de acero que cruza el soporte y las dos patas del caballete (1); la frena el seguro (3) de la punta.
+  - sirve: Es el pivote sobre el que gira el caballete.
+  - porque: Sano se limpia y se engrasa; gastado o picado, nuevo.
+  - cuando: Cada 6.000 km o 6 meses: que suba y baje suave; engrasa el eje con grasa de jabón de litio.
+  - fallas: humedad: Sin grasa se oxida y se pega.; desgaste: Con los años se gasta y deja juego.
+  - sintomas: Caballete duro o que chilla.; Juego: el caballete baila.
+  - arrastra: Eje oxidado → caballete duro → lo bajas a medias y la moto se cae.
+  - conecta: 1, 3 · efectos: 0
+- **3 · Seguro del eje** · cambia · taller · CIRCLIP · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: El anillo elástico que va en la ranura de la punta del eje (2).
+  - sirve: No deja que el eje se salga.
+  - porque: Si se deforma al sacarlo, nuevo: uno flojo deja salir el eje.
+  - cuando: Cuando saques el eje.
+  - fallas: maluso: Abierto de más con el alicate, ya no aprieta.
+  - sintomas: Eje corrido hacia un lado.; Seguro flojo o perdido.
+  - arrastra: Seguro flojo → el eje se corre → el caballete se suelta.
+  - conecta: 2 · efectos: 0
+- **4 · Tope de caucho del caballete** · cambia · facil · STOPPER, MAIN STAND · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: El taco de caucho montado en la oreja del caballete central (1).
+  - sirve: Amortigua el golpe del caballete al recogerse y evita el ruido.
+  - porque: Partido o perdido, nuevo: es barato.
+  - cuando: Míralo cuando engrases el caballete.
+  - fallas: edad: El caucho se endurece y se parte.
+  - sintomas: Golpeteo o traqueteo del caballete al rodar.; Caucho partido o perdido.
+  - arrastra: Tope perdido → el caballete golpea → ruido y pintura saltada.
+  - conecta: 1, 13 · efectos: 0
+- **5 · Resorte del caballete central** · cambia · taller · SPRING, TENSION · 1 pieza · aprox.: sirve, sintomas, fallas, porque
+  - que: El resorte de tensión que va del gancho (7) del caballete al chasis.
+  - sirve: Tira siempre del caballete hacia arriba: lo sostiene recogido al rodar y lo recoge al bajar la moto. Abajo lo traba el peso.
+  - porque: Vencido o estirado va nuevo: no se repara.
+  - cuando: Cada 6.000 km o 6 meses: que suba y baje suave; engrasa el eje con grasa de jabón de litio.
+  - fallas: desgaste: Con los años pierde fuerza.; humedad: Se oxida y se parte.
+  - sintomas: El caballete cuelga o baja solo al rodar.; Suena al pasar huecos.
+  - arrastra: Resorte vencido → el caballete baja al rodar → toca el piso en una curva → caída.
+  - conecta: 7, 6, 1 · efectos: 0
+- **6 · Funda del resorte del caballete central** · cambia · facil · HOSE 1 · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: El tubo corto de caucho que va sobre el resorte (5).
+  - sirve: Lo protege y evita que suene contra el chasis.
+  - porque: Rota, nueva: es barata.
+  - cuando: Cuando cambies el resorte.
+  - fallas: edad: El caucho se raja.
+  - sintomas: Resorte que suena al rodar.; Funda rota o perdida.
+  - arrastra: Funda perdida → el resorte golpea → ruido.
+  - conecta: 5 · efectos: 0
+- **7 · Gancho del resorte del caballete central** · cambia · taller · HOOK · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: El pasador del caballete (1) donde se engancha el resorte (5).
+  - sirve: Ancla el resorte al caballete.
+  - porque: Gastado, nuevo: si no, el resorte se zafa.
+  - cuando: Cuando cambies el resorte.
+  - fallas: desgaste: El resorte lo gasta con los años.
+  - sintomas: Resorte que se suelta.; Gancho gastado o torcido.
+  - arrastra: Gancho gastado → el resorte se suelta → el caballete cuelga.
+  - conecta: 5, 1 · efectos: 0
+- **8 · Caballete lateral** · repara · taller · STAND, SIDE · 1 pieza · aprox.: sintomas, fallas, porque
+  - que: La pata del lado izquierdo, que gira sobre su perno (9); a su lado va el interruptor que corta el encendido (pieza aparte, no está en esta figura).
+  - sirve: Sostiene la moto inclinada al parquear. Con él abajo, el motor no arranca y se apaga si estaba encendido.
+  - porque: Flojo o duro: engrase, perno y tuerca. Doblado, nuevo. Si el interruptor falla, revísalo antes de rodar.
+  - cuando: Antes de cada salida: que suba con el resorte y que el motor se apague al bajarlo (con la moto en el central). Cada 6.000 km o 6 meses: que suba y baje suave; engrasa el eje con grasa de jabón de litio.
+  - fallas: humedad: El perno sin grasa se pega.; golpe: Doblado por cargar peso de lado o por un golpe.; desgaste: El agujero se ovala y queda flojo.
+  - sintomas: Baja solo al rodar.; La moto queda muy inclinada o muy derecha.; El motor no arranca, o arranca con el caballete abajo.
+  - arrastra: Interruptor dañado → la moto arranca con el caballete abajo → arrancas con la pata abajo → caída en la primera curva.
+  - conecta: 9, 10, 11 · efectos: 0
+- **9 · Perno del caballete lateral** · reutiliza · taller · BOLT · 1 pieza · aprox.: sirve, sintomas, fallas, porque
+  - que: El perno con brida que atraviesa el soporte del chasis y el caballete lateral (8).
+  - sirve: Es el pivote del caballete.
+  - porque: Sano se limpia y se engrasa; gastado, nuevo. Torque: manual de servicio.
+  - cuando: Cada 6.000 km o 6 meses: que suba y baje suave; engrasa el eje con grasa de jabón de litio.
+  - fallas: desgaste: Se gasta y deja juego.; humedad: Sin grasa se oxida.
+  - sintomas: Caballete flojo o duro.
+  - arrastra: Perno gastado → caballete flojo → la moto queda mal apoyada.
+  - conecta: 10, 8 · efectos: 0
+- **10 · Tuerca autofrenante del caballete lateral** · cambia · taller · NUT, SELF-LOCKING · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: La tuerca con anillo de nailon del perno (9) del caballete.
+  - sirve: Fija el perno sin aflojarse con la vibración.
+  - porque: Nueva cada vez que la sueltes: el nailon ya no frena igual. Torque: manual de servicio.
+  - cuando: Nueva cada vez que saques el caballete.
+  - fallas: maluso: Reutilizada pierde el agarre del nailon.
+  - sintomas: Caballete flojo.
+  - arrastra: Tuerca reutilizada → se afloja → el perno se sale → el caballete se cae.
+  - conecta: 9, 8 · efectos: 0
+- **11 · Resorte del caballete lateral** · cambia · taller · SPRING, TENSION · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: El resorte de tensión que va de la oreja del caballete (8) al soporte del chasis.
+  - sirve: Lo recoge solo al levantarlo y lo sostiene arriba al rodar.
+  - porque: Vencido, nuevo: no se repara.
+  - cuando: Antes de cada salida: que el caballete suba solo y quede firme arriba.
+  - fallas: desgaste: Pierde fuerza con los años.; humedad: Se oxida y se parte.
+  - sintomas: El caballete baja solo al rodar.; No sube del todo.
+  - arrastra: Resorte vencido → el caballete baja al rodar → toca el piso en una curva → caída.
+  - conecta: 12, 8 · efectos: 0
+- **12 · Funda del resorte del caballete lateral** · cambia · facil · HOSE 2 · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: El tubo corto de caucho que va sobre el resorte (11).
+  - sirve: Lo protege y evita que suene.
+  - porque: Rota, nueva.
+  - cuando: Cuando cambies el resorte.
+  - fallas: edad: El caucho se raja.
+  - sintomas: Resorte que suena.; Funda rota o perdida.
+  - arrastra: Funda perdida → ruido del resorte.
+  - conecta: 11 · efectos: 0
+- **13 · Tope de caucho del chasis** · cambia · facil · STOPPER, MAIN STAND · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: Otro taco de caucho, igual al del caballete (mismo código), que en el plano va en un soporte del chasis.
+  - sirve: Amortigua el golpe del caballete central (1) contra el chasis.
+  - porque: Partido o perdido, nuevo.
+  - cuando: Míralo cuando engrases el caballete.
+  - fallas: edad: El caucho se endurece y se parte.
+  - sintomas: Golpeteo del caballete al rodar.; Caucho partido o perdido.
+  - arrastra: Tope perdido → metal contra metal → ruido.
+  - conecta: 4, 1 · efectos: 0
+- **14 · Pisadera izquierda** · reutiliza · taller · BOARD, FOOTREST · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: El panel de plástico del piso del lado izquierdo, con la subida de adelante; lo cubren los tapetes y lo sujetan dos pernos con arandela (16), un perno (17) y un tornillo (18).
+  - sirve: Es donde apoyas los pies al manejar y tapa lo de abajo del piso.
+  - porque: Sana se vuelve a usar; rajada en las fijaciones, nueva (pegarla no aguanta el peso).
+  - cuando: Cuando la quites para llegar a lo de abajo.
+  - fallas: golpe: Una caída o un andén la raja.; maluso: Pernos apretados de más rajan los huecos.
+  - sintomas: Piso que vibra o suena.; Plástico rajado en las fijaciones.
+  - arrastra: Cauchos perdidos → la pisadera vibra → se raja en los huecos.
+  - conecta: 15, 16, 17, 18, 33, 29 · efectos: 0
+- **15 · Cauchos de la pisadera izquierda** · cambia · facil · GROMMET · 4 piezas · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: Los cuatro cauchos que van en los huecos de la pisadera (14).
+  - sirve: Sostienen el panel sin que vibre ni se raje.
+  - porque: Duros o rajados, nuevos: son baratos.
+  - cuando: Míralos cada vez que quites la pisadera.
+  - fallas: edad: El caucho se endurece y se raja.
+  - sintomas: Piso que vibra o zumba.; Cauchos aplastados o perdidos.
+  - arrastra: Caucho vencido → la pisadera vibra → se raja.
+  - conecta: 14 · efectos: 0
+- **16 · Pernos con arandela de la pisadera izquierda** · reutiliza · facil · BOLT, WITH WASHER · 2 piezas · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: Los dos pernos con arandela incorporada que fijan la pisadera (14); quedan bajo los tapetes.
+  - sirve: Sujetan el panel al chasis.
+  - porque: Sanos se vuelven a usar. Torque: manual de servicio.
+  - cuando: Cuando quites la pisadera.
+  - fallas: maluso: Apretados de más rajan el plástico.
+  - sintomas: Pisadera floja.
+  - arrastra: Perno flojo → la pisadera vibra.
+  - conecta: 14, 19 · efectos: 0
+- **17 · Perno de la pisadera izquierda** · reutiliza · facil · BOLT · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: El perno suelto de la pisadera (14), en el borde de atrás.
+  - sirve: Sujeta esa esquina del panel.
+  - porque: Sano se vuelve a usar. Torque: manual de servicio.
+  - cuando: Cuando quites la pisadera.
+  - fallas: maluso: Apretado de más raja el plástico.
+  - sintomas: Esquina floja o que suena.
+  - arrastra: Perno flojo → la esquina vibra.
+  - conecta: 14 · efectos: 0
+- **18 · Tornillo autorroscante de la pisadera izquierda** · reutiliza · facil · SCREW,TAPPING · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: El tornillo que entra directo en el plástico, en la subida de la pisadera (14).
+  - sirve: Une la subida con el panel de al lado.
+  - porque: Sano se vuelve a usar; apriétalo suave.
+  - cuando: Cuando quites la pisadera.
+  - fallas: maluso: Apretado de más barre la rosca del plástico.
+  - sintomas: Subida floja.
+  - arrastra: Rosca barrida → la subida queda floja.
+  - conecta: 14 · efectos: 0
+- **19 · Tuercas de grapa de la pisadera izquierda** · cambia · facil · NUT, SPRING · 3 piezas · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: Las tres tuercas de lámina que se encajan en el borde de un panel para recibir los pernos (16).
+  - sirve: Dan rosca de metal donde solo hay plástico.
+  - porque: Abiertas o sin agarre, nuevas: son baratas.
+  - cuando: Cuando quites la pisadera.
+  - fallas: maluso: Apretadas de más se abren.
+  - sintomas: Perno que gira loco y no aprieta.
+  - arrastra: Tuerca abierta → el perno no aprieta → la pisadera vibra.
+  - conecta: 16, 14 · efectos: 0
+- **20 · Caucho amortiguador de la pisadera izquierda** · cambia · facil · DAMPER, PLATE · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: La placa de caucho que queda entre la pisadera (14) y lo de abajo.
+  - sirve: Evita que el plástico vibre o roce.
+  - porque: Duro o perdido, nuevo.
+  - cuando: Cuando quites la pisadera.
+  - fallas: edad: El caucho se endurece.
+  - sintomas: Zumbido en el piso.
+  - arrastra: Caucho perdido → el piso zumba.
+  - conecta: 14 · efectos: 0
+- **21 · Pisadera derecha** · reutiliza · taller · BOARD, FOOTREST 2 · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: El panel de plástico del piso del lado derecho, con la subida de adelante; lo cubren los tapetes y lo sujetan dos pernos con arandela (23), un perno (24) y un tornillo (25).
+  - sirve: Es donde apoyas los pies al manejar y tapa lo de abajo del piso.
+  - porque: Sana se vuelve a usar; rajada en las fijaciones, nueva (pegarla no aguanta el peso).
+  - cuando: Cuando la quites para llegar a lo de abajo.
+  - fallas: golpe: Una caída o un andén la raja.; maluso: Pernos apretados de más rajan los huecos.
+  - sintomas: Piso que vibra o suena.; Plástico rajado en las fijaciones.
+  - arrastra: Cauchos perdidos → la pisadera vibra → se raja en los huecos.
+  - conecta: 22, 23, 24, 25, 33, 31 · efectos: 0
+- **22 · Cauchos de la pisadera derecha** · cambia · facil · GROMMET · 4 piezas · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: Los cuatro cauchos que van en los huecos de la pisadera (21).
+  - sirve: Sostienen el panel sin que vibre ni se raje.
+  - porque: Duros o rajados, nuevos: son baratos.
+  - cuando: Míralos cada vez que quites la pisadera.
+  - fallas: edad: El caucho se endurece y se raja.
+  - sintomas: Piso que vibra o zumba.; Cauchos aplastados o perdidos.
+  - arrastra: Caucho vencido → la pisadera vibra → se raja.
+  - conecta: 21 · efectos: 0
+- **23 · Pernos con arandela de la pisadera derecha** · reutiliza · facil · BOLT, WITH WASHER · 2 piezas · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: Los dos pernos con arandela incorporada que fijan la pisadera (21); quedan bajo los tapetes.
+  - sirve: Sujetan el panel al chasis.
+  - porque: Sanos se vuelven a usar. Torque: manual de servicio.
+  - cuando: Cuando quites la pisadera.
+  - fallas: maluso: Apretados de más rajan el plástico.
+  - sintomas: Pisadera floja.
+  - arrastra: Perno flojo → la pisadera vibra.
+  - conecta: 21, 26 · efectos: 0
+- **24 · Perno de la pisadera derecha** · reutiliza · facil · BOLT · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: El perno suelto de la pisadera (21), en el borde de atrás.
+  - sirve: Sujeta esa esquina del panel.
+  - porque: Sano se vuelve a usar. Torque: manual de servicio.
+  - cuando: Cuando quites la pisadera.
+  - fallas: maluso: Apretado de más raja el plástico.
+  - sintomas: Esquina floja o que suena.
+  - arrastra: Perno flojo → la esquina vibra.
+  - conecta: 21 · efectos: 0
+- **25 · Tornillo autorroscante de la pisadera derecha** · reutiliza · facil · SCREW,TAPPING · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: El tornillo que entra directo en el plástico, en la subida de la pisadera (21).
+  - sirve: Une la subida con el panel de al lado.
+  - porque: Sano se vuelve a usar; apriétalo suave.
+  - cuando: Cuando quites la pisadera.
+  - fallas: maluso: Apretado de más barre la rosca del plástico.
+  - sintomas: Subida floja.
+  - arrastra: Rosca barrida → la subida queda floja.
+  - conecta: 21 · efectos: 0
+- **26 · Tuercas de grapa de la pisadera derecha** · cambia · facil · NUT, SPRING · 3 piezas · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: Las tres tuercas de lámina que se encajan en el borde de un panel para recibir los pernos (23).
+  - sirve: Dan rosca de metal donde solo hay plástico.
+  - porque: Abiertas o sin agarre, nuevas: son baratas.
+  - cuando: Cuando quites la pisadera.
+  - fallas: maluso: Apretadas de más se abren.
+  - sintomas: Perno que gira loco y no aprieta.
+  - arrastra: Tuerca abierta → el perno no aprieta → la pisadera vibra.
+  - conecta: 23, 21 · efectos: 0
+- **27 · Caucho amortiguador de la pisadera derecha** · cambia · facil · DAMPER, PLATE · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: La placa de caucho que queda entre la pisadera (21) y lo de abajo.
+  - sirve: Evita que el plástico vibre o roce.
+  - porque: Duro o perdido, nuevo.
+  - cuando: Cuando quites la pisadera.
+  - fallas: edad: El caucho se endurece.
+  - sintomas: Zumbido en el piso.
+  - arrastra: Caucho perdido → el piso zumba.
+  - conecta: 21 · efectos: 0
+- **28 · Tapa del depósito del refrigerante** · cambia · facil · COVER · 1 pieza · aprox.: sirve, sintomas, fallas, porque, que
+  - que: La tapa de plástico de la pisadera derecha (21) que cubre el depósito del líquido refrigerante; queda bajo el tapete del piso (36).
+  - sirve: Te deja llegar al depósito para revisar y completar el refrigerante sin desarmar el piso.
+  - porque: Rota, nueva.
+  - cuando: Cuando completes el refrigerante: levanta el tapete del piso derecho y quita la tapa.
+  - fallas: maluso: Forzada sin levantar antes el tapete, se parten sus pestañas.
+  - sintomas: Tapa perdida o rota.; Tapa que suena.
+  - arrastra: Tapa perdida → entra mugre al depósito.
+  - conecta: 21, 36 · efectos: 0
+- **29 · Moldura izquierda** · cambia · facil · MOLE, SIDE COVER 1 · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: La tira de plástico de color del borde de afuera de la pisadera izquierda (14), con tres tornillos (30).
+  - sirve: Cubre la unión del piso con la carrocería y da el acabado.
+  - porque: Rota, nueva (viene en el color de la moto); rayada, se puede dejar.
+  - cuando: Cuando quites la pisadera.
+  - fallas: golpe: Es lo primero que toca el piso en una caída.
+  - sintomas: Moldura floja o que suena.; Rayada o rota por una caída.
+  - arrastra: Caída → la moldura se raja → vibra y suena.
+  - conecta: 30, 14 · efectos: 0
+- **30 · Tornillos de la moldura izquierda** · reutiliza · facil · SCREW,TAPPING · 3 piezas · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: Los tres tornillos autorroscantes de la moldura izquierda (29).
+  - sirve: Sujetan la moldura.
+  - porque: Sanos se vuelven a usar; apriétalos suave.
+  - cuando: Cuando quites la moldura.
+  - fallas: maluso: Apretados de más barren la rosca del plástico.
+  - sintomas: Moldura floja.
+  - arrastra: Rosca barrida → la moldura vibra.
+  - conecta: 29 · efectos: 0
+- **31 · Moldura derecha** · cambia · facil · MOLE, SIDE COVER 2 · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: La tira de plástico de color del borde de afuera de la pisadera derecha (21), con tres tornillos (32).
+  - sirve: Cubre la unión del piso con la carrocería y da el acabado.
+  - porque: Rota, nueva (viene en el color de la moto); rayada, se puede dejar.
+  - cuando: Cuando quites la pisadera.
+  - fallas: golpe: Es lo primero que toca el piso en una caída.
+  - sintomas: Moldura floja o que suena.; Rayada o rota por una caída.
+  - arrastra: Caída → la moldura se raja → vibra y suena.
+  - conecta: 32, 21 · efectos: 0
+- **32 · Tornillos de la moldura derecha** · reutiliza · facil · SCREW,TAPPING · 3 piezas · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: Los tres tornillos autorroscantes de la moldura derecha (31).
+  - sirve: Sujetan la moldura.
+  - porque: Sanos se vuelven a usar; apriétalos suave.
+  - cuando: Cuando quites la moldura.
+  - fallas: maluso: Apretados de más barren la rosca del plástico.
+  - sintomas: Moldura floja.
+  - arrastra: Rosca barrida → la moldura vibra.
+  - conecta: 31 · efectos: 0
+- **33 · Cubierta baja** · cambia · facil · COVER, LOWER · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: La bandeja de plástico bajo el piso, sujeta con ocho remaches (34) entre las dos pisaderas.
+  - sirve: Tapa por debajo lo que va bajo el piso y lo protege del agua y las piedras.
+  - porque: Rajada o sin pestañas, nueva.
+  - cuando: Míralo al lavar la moto: que no cuelgue.
+  - fallas: golpe: Un policía acostado o un andén la raspa y la raja.
+  - sintomas: Cubierta colgando o que roza en los policías acostados.; Rajada por un golpe.
+  - arrastra: Remache perdido → la cubierta cuelga → se engancha y se rompe.
+  - conecta: 34, 14, 21 · efectos: 0
+- **34 · Remaches de la cubierta baja** · cambia · facil · RIVET · 8 piezas · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: Los ocho remaches plásticos de presión de la cubierta baja (33).
+  - sirve: La sujetan sin tornillos.
+  - porque: Partidos, nuevos: son baratos.
+  - cuando: Cuando quites la cubierta.
+  - fallas: maluso: Sacados sin hundir el centro, se parten.
+  - sintomas: Cubierta floja.
+  - arrastra: Remache partido → la cubierta cuelga.
+  - conecta: 33 · efectos: 0
+- **35 · Tapete de la subida izquierda** · cambia · facil · MAT 1 · 1 pieza · aprox.: sirve, sintomas, fallas, cuando
+  - que: El tapete de caucho con estrías que se encaja a presión en la pisadera (14).
+  - sirve: Te da agarre en los pies, con lluvia también, y protege el plástico.
+  - porque: Gastado o rajado, nuevo. No le pongas silicona: queda resbaloso.
+  - cuando: Míralo al lavar la moto.
+  - fallas: desgaste: Los zapatos lo alisan.; edad: El sol lo reseca y lo raja.
+  - sintomas: Tapete despegado o que se levanta.; Liso por el uso: los pies resbalan.
+  - arrastra: Tapete liso → el pie resbala al parar → te desequilibras.
+  - conecta: 14 · efectos: 0
+- **36 · Tapete del piso derecho** · cambia · facil · MAT 2 · 1 pieza · aprox.: sirve, sintomas, fallas, cuando
+  - que: El tapete de caucho con estrías que se encaja a presión en la pisadera (21).
+  - sirve: Te da agarre en los pies, con lluvia también, y protege el plástico.
+  - porque: Gastado o rajado, nuevo. No le pongas silicona: queda resbaloso.
+  - cuando: Míralo al lavar la moto.
+  - fallas: desgaste: Los zapatos lo alisan.; edad: El sol lo reseca y lo raja.
+  - sintomas: Tapete despegado o que se levanta.; Liso por el uso: los pies resbalan.
+  - arrastra: Tapete liso → el pie resbala al parar → te desequilibras.
+  - conecta: 21, 28 · efectos: 0
+- **37 · Tapete del piso izquierdo** · cambia · facil · MAT 3 · 1 pieza · aprox.: sirve, sintomas, fallas, cuando
+  - que: El tapete de caucho con estrías que se encaja a presión en la pisadera (14).
+  - sirve: Te da agarre en los pies, con lluvia también, y protege el plástico.
+  - porque: Gastado o rajado, nuevo. No le pongas silicona: queda resbaloso.
+  - cuando: Míralo al lavar la moto.
+  - fallas: desgaste: Los zapatos lo alisan.; edad: El sol lo reseca y lo raja.
+  - sintomas: Tapete despegado o que se levanta.; Liso por el uso: los pies resbalan.
+  - arrastra: Tapete liso → el pie resbala al parar → te desequilibras.
+  - conecta: 14 · efectos: 0
+- **38 · Tapete de la subida derecha** · cambia · facil · MAT 4 · 1 pieza · aprox.: sirve, sintomas, fallas, cuando
+  - que: El tapete de caucho con estrías que se encaja a presión en la pisadera (21).
+  - sirve: Te da agarre en los pies, con lluvia también, y protege el plástico.
+  - porque: Gastado o rajado, nuevo. No le pongas silicona: queda resbaloso.
+  - cuando: Míralo al lavar la moto.
+  - fallas: desgaste: Los zapatos lo alisan.; edad: El sol lo reseca y lo raja.
+  - sintomas: Tapete despegado o que se levanta.; Liso por el uso: los pies resbalan.
+  - arrastra: Tapete liso → el pie resbala al parar → te desequilibras.
+  - conecta: 21 · efectos: 0
+- **40 · Soporte del apoyapiés izquierdo** · cambia · facil · BRACKET 4 · 1 pieza · también en el kit ref. 39 (apoyapiés izquierdo completo, BBE-F7430-00) · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: La pieza de aluminio que se atornilla al chasis con dos tornillos (48) y sostiene el apoyapiés (41).
+  - sirve: Ancla el apoyapiés del pasajero al chasis.
+  - porque: Rajado, nuevo: lleva el peso del pasajero.
+  - cuando: Cuando el apoyapiés quede flojo o tras una caída.
+  - fallas: golpe: Una caída de lado lo raja.
+  - sintomas: Apoyapiés flojo.; Soporte rajado tras una caída.
+  - arrastra: Soporte rajado → el apoyapiés cede con el pasajero encima.
+  - conecta: 48, 41 · efectos: 0
+- **41 · Apoyapiés izquierdo del pasajero** · cambia · facil · FOOTREST, REAR 1 · 1 pieza · también en el kit ref. 39 (apoyapiés izquierdo completo, BBE-F7430-00) · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: El estribo plegable con su caucho, que gira en el pasador (43) del soporte (40).
+  - sirve: Donde apoya los pies el pasajero; se pliega para que no estorbe.
+  - porque: Doblado o con el caucho gastado, nuevo.
+  - cuando: Míralo al lavar la moto.
+  - fallas: desgaste: Se gasta el caucho y el agujero del pasador.; golpe: Una caída lo dobla.
+  - sintomas: No se queda abierto o cerrado.; Caucho gastado.
+  - arrastra: Retén sin fuerza → el apoyapiés se abre solo → se engancha al parquear.
+  - conecta: 43, 45, 40 · efectos: 0
+- **42 · Chaveta del apoyapiés izquierdo** · cambia · facil · PIN, COTTER · 1 pieza · también en el kit ref. 39 (apoyapiés izquierdo completo, BBE-F7430-00) · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: El pasador partido que frena la punta del pasador (43).
+  - sirve: No deja que el pasador se salga.
+  - porque: Nueva cada vez que la saques: doblarla dos veces la parte.
+  - cuando: Nueva cada vez que desarmes el apoyapiés.
+  - fallas: maluso: Reutilizada se parte.
+  - sintomas: Pasador corrido.
+  - arrastra: Chaveta reutilizada → se parte → se sale el pasador → cae el apoyapiés.
+  - conecta: 43 · efectos: 0
+- **43 · Pasador del apoyapiés izquierdo** · reutiliza · facil · PIN, CLEVIS · 1 pieza · también en el kit ref. 39 (apoyapiés izquierdo completo, BBE-F7430-00) · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: El pasador con cabeza que une el apoyapiés (41) al soporte (40).
+  - sirve: Es el eje en que se pliega el apoyapiés.
+  - porque: Sano se engrasa y se vuelve a usar; gastado, nuevo.
+  - cuando: Cuando desarmes el apoyapiés.
+  - fallas: desgaste: Se gasta con el uso.
+  - sintomas: Apoyapiés flojo o que chilla.
+  - arrastra: Pasador gastado → el apoyapiés baila.
+  - conecta: 42, 41, 46, 47 · efectos: 0
+- **44 · Resorte del retén del apoyapiés izquierdo** · cambia · facil · SPRING, COMPRESSION · 1 pieza · también en el kit ref. 39 (apoyapiés izquierdo completo, BBE-F7430-00) · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: El resorte pequeño que empuja la bola (45) contra el apoyapiés (41).
+  - sirve: Le da fuerza al retén para que el apoyapiés se quede abierto o cerrado.
+  - porque: Vencido, nuevo.
+  - cuando: Cuando el apoyapiés no se quede en su sitio.
+  - fallas: desgaste: Pierde fuerza.
+  - sintomas: El apoyapiés no se queda en su sitio.
+  - arrastra: Resorte vencido → la bola no empuja → el apoyapiés se abre solo.
+  - conecta: 45, 41 · efectos: 0
+- **45 · Bola del retén del apoyapiés izquierdo** · cambia · facil · BALL · 1 pieza · también en el kit ref. 39 (apoyapiés izquierdo completo, BBE-F7430-00) · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: La bola de acero que el resorte (44) empuja contra una muesca del apoyapiés (41).
+  - sirve: Encaja en la muesca y lo sostiene abierto o cerrado.
+  - porque: Perdida o gastada, nueva.
+  - cuando: Cuando desarmes el apoyapiés.
+  - fallas: desgaste: Se gasta la bola o la muesca.; maluso: Se pierde al desarmar si no tapas con la mano.
+  - sintomas: El apoyapiés no se queda en su sitio.
+  - arrastra: Bola perdida → el apoyapiés queda suelto.
+  - conecta: 44, 41 · efectos: 0
+- **46 · Buje del apoyapiés izquierdo** · cambia · facil · COLLAR · 1 pieza · también en el kit ref. 39 (apoyapiés izquierdo completo, BBE-F7430-00) · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: El buje de acero en el que gira el pasador (43).
+  - sirve: Le da un apoyo liso y sin juego al apoyapiés.
+  - porque: Gastado, nuevo.
+  - cuando: Cuando desarmes el apoyapiés.
+  - fallas: desgaste: Se gasta con los años.
+  - sintomas: Juego en el apoyapiés.
+  - arrastra: Buje gastado → el apoyapiés baila.
+  - conecta: 43 · efectos: 0
+- **47 · Arandela especial del apoyapiés izquierdo** · reutiliza · facil · WASHER, SPECIAL · 1 pieza · también en el kit ref. 39 (apoyapiés izquierdo completo, BBE-F7430-00) · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: La arandela que va en el pasador (43), junto a la chaveta (42).
+  - sirve: Da apoyo a la chaveta y evita que roce el apoyapiés.
+  - porque: Sana se vuelve a usar.
+  - cuando: Cuando desarmes el apoyapiés.
+  - fallas: desgaste: Se gasta.
+  - sintomas: Juego lateral en el apoyapiés.
+  - arrastra: Arandela perdida → la chaveta roza y se parte.
+  - conecta: 43, 42 · efectos: 0
+- **48 · Tornillos del soporte izquierdo** · reutiliza · facil · BOLT, FLANGE DEEP RECESS · 2 piezas · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: Los dos tornillos con brida que fijan el soporte (40) al chasis.
+  - sirve: Aguantan el peso del pasajero.
+  - porque: Sanos se vuelven a usar. Torque: manual de servicio.
+  - cuando: Cuando quites el apoyapiés.
+  - fallas: maluso: Flojos, el soporte se mueve y gasta los huecos.
+  - sintomas: Apoyapiés flojo.
+  - arrastra: Tornillo flojo → el soporte se mueve → se raja.
+  - conecta: 40 · efectos: 0
+- **50 · Soporte del apoyapiés derecho** · cambia · facil · BRACKET 5 · 1 pieza · también en el kit ref. 49 (apoyapiés derecho completo, BBE-F7440-00) · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: La pieza de aluminio que se atornilla al chasis con dos tornillos (58) y sostiene el apoyapiés (51).
+  - sirve: Ancla el apoyapiés del pasajero al chasis.
+  - porque: Rajado, nuevo: lleva el peso del pasajero.
+  - cuando: Cuando el apoyapiés quede flojo o tras una caída.
+  - fallas: golpe: Una caída de lado lo raja.
+  - sintomas: Apoyapiés flojo.; Soporte rajado tras una caída.
+  - arrastra: Soporte rajado → el apoyapiés cede con el pasajero encima.
+  - conecta: 58, 51 · efectos: 0
+- **51 · Apoyapiés derecho del pasajero** · cambia · facil · FOOTREST, REAR 2 · 1 pieza · también en el kit ref. 49 (apoyapiés derecho completo, BBE-F7440-00) · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: El estribo plegable con su caucho, que gira en el pasador (53) del soporte (50).
+  - sirve: Donde apoya los pies el pasajero; se pliega para que no estorbe.
+  - porque: Doblado o con el caucho gastado, nuevo.
+  - cuando: Míralo al lavar la moto.
+  - fallas: desgaste: Se gasta el caucho y el agujero del pasador.; golpe: Una caída lo dobla.
+  - sintomas: No se queda abierto o cerrado.; Caucho gastado.
+  - arrastra: Retén sin fuerza → el apoyapiés se abre solo → se engancha al parquear.
+  - conecta: 53, 55, 50 · efectos: 0
+- **52 · Chaveta del apoyapiés derecho** · cambia · facil · PIN, COTTER · 1 pieza · también en el kit ref. 49 (apoyapiés derecho completo, BBE-F7440-00) · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: El pasador partido que frena la punta del pasador (53).
+  - sirve: No deja que el pasador se salga.
+  - porque: Nueva cada vez que la saques: doblarla dos veces la parte.
+  - cuando: Nueva cada vez que desarmes el apoyapiés.
+  - fallas: maluso: Reutilizada se parte.
+  - sintomas: Pasador corrido.
+  - arrastra: Chaveta reutilizada → se parte → se sale el pasador → cae el apoyapiés.
+  - conecta: 53 · efectos: 0
+- **53 · Pasador del apoyapiés derecho** · reutiliza · facil · PIN, CLEVIS · 1 pieza · también en el kit ref. 49 (apoyapiés derecho completo, BBE-F7440-00) · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: El pasador con cabeza que une el apoyapiés (51) al soporte (50).
+  - sirve: Es el eje en que se pliega el apoyapiés.
+  - porque: Sano se engrasa y se vuelve a usar; gastado, nuevo.
+  - cuando: Cuando desarmes el apoyapiés.
+  - fallas: desgaste: Se gasta con el uso.
+  - sintomas: Apoyapiés flojo o que chilla.
+  - arrastra: Pasador gastado → el apoyapiés baila.
+  - conecta: 52, 51, 56, 57 · efectos: 0
+- **54 · Resorte del retén del apoyapiés derecho** · cambia · facil · SPRING, COMPRESSION · 1 pieza · también en el kit ref. 49 (apoyapiés derecho completo, BBE-F7440-00) · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: El resorte pequeño que empuja la bola (55) contra el apoyapiés (51).
+  - sirve: Le da fuerza al retén para que el apoyapiés se quede abierto o cerrado.
+  - porque: Vencido, nuevo.
+  - cuando: Cuando el apoyapiés no se quede en su sitio.
+  - fallas: desgaste: Pierde fuerza.
+  - sintomas: El apoyapiés no se queda en su sitio.
+  - arrastra: Resorte vencido → la bola no empuja → el apoyapiés se abre solo.
+  - conecta: 55, 51 · efectos: 0
+- **55 · Bola del retén del apoyapiés derecho** · cambia · facil · BALL · 1 pieza · también en el kit ref. 49 (apoyapiés derecho completo, BBE-F7440-00) · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: La bola de acero que el resorte (54) empuja contra una muesca del apoyapiés (51).
+  - sirve: Encaja en la muesca y lo sostiene abierto o cerrado.
+  - porque: Perdida o gastada, nueva.
+  - cuando: Cuando desarmes el apoyapiés.
+  - fallas: desgaste: Se gasta la bola o la muesca.; maluso: Se pierde al desarmar si no tapas con la mano.
+  - sintomas: El apoyapiés no se queda en su sitio.
+  - arrastra: Bola perdida → el apoyapiés queda suelto.
+  - conecta: 54, 51 · efectos: 0
+- **56 · Buje del apoyapiés derecho** · cambia · facil · COLLAR · 1 pieza · también en el kit ref. 49 (apoyapiés derecho completo, BBE-F7440-00) · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: El buje de acero en el que gira el pasador (53).
+  - sirve: Le da un apoyo liso y sin juego al apoyapiés.
+  - porque: Gastado, nuevo.
+  - cuando: Cuando desarmes el apoyapiés.
+  - fallas: desgaste: Se gasta con los años.
+  - sintomas: Juego en el apoyapiés.
+  - arrastra: Buje gastado → el apoyapiés baila.
+  - conecta: 53 · efectos: 0
+- **57 · Arandela especial del apoyapiés derecho** · reutiliza · facil · WASHER, SPECIAL · 1 pieza · también en el kit ref. 49 (apoyapiés derecho completo, BBE-F7440-00) · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: La arandela que va en el pasador (53), junto a la chaveta (52).
+  - sirve: Da apoyo a la chaveta y evita que roce el apoyapiés.
+  - porque: Sana se vuelve a usar.
+  - cuando: Cuando desarmes el apoyapiés.
+  - fallas: desgaste: Se gasta.
+  - sintomas: Juego lateral en el apoyapiés.
+  - arrastra: Arandela perdida → la chaveta roza y se parte.
+  - conecta: 53, 52 · efectos: 0
+- **58 · Tornillos del soporte derecho** · reutiliza · facil · BOLT, FLANGE DEEP RECESS · 2 piezas · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: Los dos tornillos con brida que fijan el soporte (50) al chasis.
+  - sirve: Aguantan el peso del pasajero.
+  - porque: Sanos se vuelven a usar. Torque: manual de servicio.
+  - cuando: Cuando quites el apoyapiés.
+  - fallas: maluso: Flojos, el soporte se mueve y gasta los huecos.
+  - sintomas: Apoyapiés flojo.
+  - arrastra: Tornillo flojo → el soporte se mueve → se raja.
+  - conecta: 50 · efectos: 0
+
+## Cómo funciona
+1. 1 · Caballete arriba. Recogido, el caballete central (1) queda tirado hacia arriba por su resorte (5): no cuelga al rodar.
+2. 2 · Pisas el pedal. El caballete gira sobre su eje (2) hasta tocar el piso. El resorte se estira, pero sigue tirando hacia arriba.
+3. 3 · Tiras la moto hacia atrás. Las patas pasan la vertical, la rueda trasera queda en el aire y el peso de la moto lo traba abajo. No aceleres mucho rato así (pág. 6-13).
+4. 4 · Caballete lateral abajo. Su interruptor corta el encendido: con el caballete lateral (8) abajo el motor no arranca o se apaga, y la parada-arranque se desactiva (págs. 4-3 y 6-21).
+5. 5 · Apoyapiés del pasajero. Al abrir el apoyapiés (41), la bola (45) empujada por su resorte (44) se encaja en una muesca y lo sostiene abierto; al cerrarlo, en otra.
+
+## Si falla
+- **Resorte vencido**: Resorte del caballete lateral: El resorte pierde fuerza con los años. → Caballete lateral: El caballete lateral baja solo al rodar. → Caballete lateral: La pata toca el piso en una curva: puedes perder el control.
+- **Eje sin grasa**: Eje del caballete central: El eje se seca y se oxida. → Caballete central: El caballete sube duro y se queda a medio camino. → Resorte del caballete central: El resorte no alcanza a recogerlo: toca el piso al rodar.
+- **Interruptor del lateral dañado**: Caballete lateral: El interruptor deja de cortar el encendido. → Caballete lateral: La moto arranca con la pata abajo. → Caballete lateral: Sales sin darte cuenta de la pata abajo y se clava en la primera curva.
+
+## Cuándo
+- Ejes de los caballetes: revisar y engrasar: Cada 6.000 km o 6 meses: que suban y bajen suave; grasa de jabón de litio en ejes y roces de metal. · manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), fila 16 (pág. 9-5) y pág. 9-27 Seguro
+- Caballetes: comprobar: Antes de cada salida: que suban y bajen con suavidad. · manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), pág. 9-27 Seguro
+- Interruptor del caballete lateral: comprobar: Antes de cada salida: con la moto en el central, arranca, baja el lateral y el motor debe apagarse. · manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), págs. 6-22 y 7-3 Seguro
+- Tuerca del caballete lateral y chavetas de los apoyapiés: Nuevas cada vez que las sueltes. · Práctica de taller Aproximado
+
+## Fuentes y certezas
+- Seguro: Números, nombres, cantidades y códigos: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 27 «Stand & footrest».
+- Seguro: Caballete lateral a la izquierda con interruptor de corte, revisión antes de cada salida, engrase de los ejes cada 6.000 km o 6 meses con grasa de jabón de litio, cómo salen la pisadera derecha y los tapetes, y la tapa del depósito bajo el tapete derecho: manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4).
+- Aprox.: Dibujo simplificado, de tres cuartos desde adelante y a la izquierda (el plano lo muestra parecido); caballetes dibujados abajo para que se vean.
+- Aprox.: Lados de pisaderas, molduras, tapetes y apoyapiés: deducidos del plano y de la tapa del depósito (pág. 9-16).
+- Aprox.: Orden del desarme: práctica de taller y manual del propietario (no hay manual de servicio de la NMAX en la carpeta).
+- Aprox.: Ángulos de «Cómo funciona»: aproximados, para mostrar la idea.
+- Aprox.: Fallas, síntomas y decisiones: práctica de taller.
+
+## Páginas del manual que aplican (para la mecánica: lee solo estas)
+- `yamaha-nmax-155-2022-B6Y4-manual-propietario.pdf` (manual de propietario, sin torques de chasis ni motor; 112 págs.): págs. del PDF contando desde 1 (Read pages=N; en pymupdf, d[N-1]) 57 (impresa 7-3, 7 piezas), 71 (impresa 9-10, 4 piezas), 78 (impresa 9-17, 4 piezas), 79 (impresa 9-18, 4 piezas), 93 (impresa 9-32, 6 piezas), 94 (impresa 9-33, 4 piezas)
+  claves buscadas: apoyapiés, arandela, caballete, caballetes, caucho, cauchos, chaveta, cubierta, depósito, funda, gancho, moldura, pasador, perno, pernos, pisadera, pisaderas, remaches, resorte, retén, seguro, soporte, tapete, tornillo, tornillos, tuerca, tuercas · para más: `buscar_manual.py nmax-bbe4 "palabra,otra" --paginas N-M`
+
+## Pendientes de la creadora
+- Torques de pernos de pisaderas, caballetes y soportes de los apoyapiés: no hay manual de servicio de la NMAX.
+- Lugar exacto de cada tapete y de los topes de caucho: sin foto de la moto.
+- 3D: ninguno (piezas fáciles de imaginar).
+- Cronómetro: la fase de catálogo pasó del doble (58 números en 3 páginas y lectura del manual para el acceso a la pisadera).

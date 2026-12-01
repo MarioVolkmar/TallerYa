@@ -1,0 +1,1443 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · lámina 4",
+  "titulo": "Árbol de levas y cadena · Yamaha NMAX 155",
+  "aviso": "Prototipo local. Dibujos propios de TallerYa; números de la lámina 4 del catálogo de partes (NMAX BBE4)."
+ },
+ "visor": {
+  "titulo": "Árbol de levas y cadena",
+  "sub": "Lámina 4 · 13 piezas"
+ },
+ "textos": {
+  "pestanasAria": "Qué ver de la distribución",
+  "laminaAria": "Dibujo simplificado, de lado, del árbol de levas, su piñón con el descompresor, la cadena de distribución, las guías y el tensor de la NMAX 155. Cada grupo abre sus piezas.",
+  "introFunciona": "La distribución sincroniza las válvulas con el pistón: la cadena lleva el giro del cigüeñal al árbol de levas.",
+  "introCadenas": "Una cadena estirada o un tensor pegado se oyen primero: un traqueteo arriba del motor.",
+  "introCuando": "Manual y consejos de taller."
+ },
+ "pie": "Esquema pedagógico de TallerYa. Torques y medidas: manual de servicio Yamaha.",
+ "encuadreArmado": [
+  90,
+  64,
+  720,
+  560
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 470 700",
+  "vbEscritorio": "0 0 900 440",
+  "pasos": [
+   {
+    "t": "<b>1 · El cigüeñal tira.</b> El piñón chico del cigüeñal arrastra la [[7|cadena]] y la cadena hace girar el [[4|piñón del árbol]]. Mira los dos puntos naranja: el del árbol va más despacio.",
+    "s": {
+     "ang": 180
+    }
+   },
+   {
+    "t": "<b>2 · Media vuelta.</b> El [[4|piñón del árbol]] tiene el doble de dientes: por cada dos vueltas del cigüeñal (720°), el [[1|árbol de levas]] da una (360°). Así cada válvula abre una vez por ciclo.",
+    "s": {
+     "ang": 720
+    }
+   },
+   {
+    "t": "<b>3 · La leva abre.</b> Cuando la leva de escape pasa, empuja su balancín (fig. 3) y este baja la válvula y la abre; al seguir girando, el resorte la cierra. En admisión hay dos levas: en altas, el VVA pasa a la alta, que abre más la válvula.",
+    "s": {
+     "ang": 1310
+    }
+   },
+   {
+    "t": "<b>4 · El tensor recoge.</b> Con los km la [[7|cadena]] se estira. El [[11|tensor]] empuja la [[9|guía móvil]] y recoge esa holgura solo. Si su émbolo llega al final, la cadena está estirada: va nueva y se revisan guías y tensor (taller).",
+    "s": {
+     "ang": 1440,
+     "tens": 1
+    }
+   },
+   {
+    "t": "<b>5 · Arranque suave.</b> Al dar arranque, la [[5|leva del descompresor]] deja la válvula de escape apenas abierta en la compresión: el motor gira fácil. Ya prendido, el contrapeso sale y deja de actuar.",
+    "s": {
+     "ang": 1700,
+     "desc": true
+    }
+   }
+  ]
+ },
+ "fuentes": {
+  "seguro": [
+   "Números, nombres, cantidades y códigos: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 4 «Camshaft & chain».",
+   "Holgura de válvulas en frío cada 6.000 km y aceite 10W-40 (0,90 L) cada 6.000 km: manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), cuadro de mantenimiento y especificaciones.",
+   "Aviso de aceite (OIL): a los 1.000 km, a los 5.000 km siguientes y luego cada 6.000 km (manual del propietario B6Y4, pág. 6-7)."
+  ],
+  "aproximado": [
+   "Dibujo simplificado de lado, con el cilindro acostado como en el plano y el árbol de levas hacia atrás desde el piñón para que se vean sus levas.",
+   "Tres levas (VVA), piñón incluido en el conjunto del descompresor, procedimiento del tensor y orden del desarme: plano y práctica de taller (no hay manual de servicio de la NMAX en la carpeta).",
+   "Torques del tornillo del piñón, del perno de la guía y de los tornillos del tensor: sin dato (manual de servicio).",
+   "Fallas, síntomas y decisiones: práctica de taller."
+  ],
+  "lista": [
+   "Catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 4.",
+   "Manual del propietario Yamaha NMAX 155 (B6Y4, 2022)."
+  ]
+ },
+ "comun": {
+  "atras": [
+   0.5,
+   -0.32
+  ],
+  "sombra": "url(#c4Sombra)",
+  "colores": {
+   "acero": "url(#c4Acero)",
+   "cromo": "url(#c4Acero)",
+   "rosca": "url(#c4AlumOsc)",
+   "plast": "url(#c4Negro)"
+  }
+ },
+ "lamina": "nmax-fig4",
+ "moto": "nmax-bbe4",
+ "figura": 4,
+ "catalogo": "nmax-bbe4",
+ "intervalos": "yamaha_nmax_155",
+ "arte": "nmax-fig4",
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13"
+ ],
+ "nombres": {
+  "1": "Árbol de levas",
+  "2": "O-ring del árbol de levas",
+  "3": "Rodamiento del árbol de levas",
+  "4": "Piñón del árbol con descompresor",
+  "5": "Leva del descompresor",
+  "6": "Tornillo del piñón",
+  "7": "Cadena de distribución",
+  "8": "Guía fija de la cadena",
+  "9": "Guía móvil de la cadena",
+  "10": "Perno de la guía móvil",
+  "11": "Tensor de la cadena",
+  "12": "Empaque del tensor",
+  "13": "Tornillos del tensor"
+ },
+ "ordenChips": [
+  "11",
+  "12",
+  "13",
+  "4",
+  "6",
+  "1",
+  "5",
+  "2",
+  "3",
+  "7",
+  "8",
+  "9",
+  "10"
+ ],
+ "ocultas": [
+  "2",
+  "3",
+  "12"
+ ],
+ "piezas": [
+  {
+   "id": "3",
+   "n": "3",
+   "comun": "rodamiento",
+   "p": {
+    "r": 19,
+    "ri": 9,
+    "ancho": 8,
+    "x": 348,
+    "y": 224
+   },
+   "anc": [
+    348,
+    224
+   ],
+   "et": [
+    0,
+    -26
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "comun": "oring",
+   "p": {
+    "r": 9,
+    "g": 2.5,
+    "x": 330,
+    "y": 236
+   },
+   "anc": [
+    330,
+    236
+   ],
+   "et": [
+    0,
+    -26
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "1",
+   "n": "1",
+   "arte": "arteArbol",
+   "anc": [
+    300,
+    255
+   ],
+   "et": [
+    -20,
+    -80
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "comun": "cadena",
+   "p": {
+    "c1": [
+     0,
+     0
+    ],
+    "r1": 66,
+    "c2": [
+     480,
+     40
+    ],
+    "r2": 28,
+    "g": 8,
+    "paso": 9,
+    "x": 230,
+    "y": 300
+   },
+   "anc": [
+    230,
+    300
+   ],
+   "et": [
+    250,
+    -40
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "arte": "arteGuiaFija",
+   "anc": [
+    470,
+    396
+   ],
+   "et": [
+    0,
+    44
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "arte": "arteGuiaMovil",
+   "anc": [
+    520,
+    266
+   ],
+   "et": [
+    10,
+    -50
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 9,
+    "brida": 12,
+    "largo": 30,
+    "d": 8,
+    "x": 656,
+    "y": 296
+   },
+   "anc": [
+    656,
+    296
+   ],
+   "et": [
+    44,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "12",
+   "n": "12",
+   "comun": "placa",
+   "p": {
+    "contorno": [
+     [
+      -44,
+      -3
+     ],
+     [
+      44,
+      -3
+     ],
+     [
+      44,
+      3
+     ],
+     [
+      -44,
+      3
+     ]
+    ],
+    "huecos": [],
+    "e": 2,
+    "material": "fibra",
+    "x": 402,
+    "y": 226
+   },
+   "anc": [
+    402,
+    226
+   ],
+   "et": [
+    0,
+    -26
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "11",
+   "n": "11",
+   "arte": "arteTensor",
+   "anc": [
+    402,
+    180
+   ],
+   "et": [
+    0,
+    -80
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "13",
+   "n": "13",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 7,
+    "brida": 9,
+    "largo": 22,
+    "d": 6,
+    "eje": "vertical",
+    "copias": [
+     [
+      0,
+      0
+     ],
+     [
+      60,
+      0
+     ]
+    ],
+    "x": 372,
+    "y": 214
+   },
+   "anc": [
+    372,
+    214
+   ],
+   "et": [
+    -42,
+    0
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "arte": "artePinon",
+   "anc": [
+    240,
+    360
+   ],
+   "et": [
+    -70,
+    30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "arte": "arteLevaDesc",
+   "anc": [
+    202,
+    330
+   ],
+   "et": [
+    -50,
+    10
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 11,
+    "brida": 15,
+    "largo": 30,
+    "d": 8,
+    "x": 230,
+    "y": 300
+   },
+   "anc": [
+    230,
+    300
+   ],
+   "et": [
+    -40,
+    -50
+   ],
+   "vis": "arm"
+  }
+ ],
+ "pasos": [
+  {
+   "m": {
+    "6": [
+     -30,
+     30
+    ]
+   },
+   "t": "<b>PMS y tornillo del piñón.</b> <b>Motor frío.</b> Quita la tapa de la culata (fig. 1) y gira el cigüeñal al PMS de compresión (pistón arriba): marca del [[4|piñón]] con la de la culata. Sostén el cigüeñal (rotor o polea de la CVT) y afloja, sin sacar, el [[6|tornillo]]."
+  },
+  {
+   "m": {
+    "13": [
+     60,
+     -70
+    ],
+    "11": [
+     60,
+     -90
+    ],
+    "12": [
+     60,
+     -45
+    ]
+   },
+   "t": "<b>Tensor.</b> Suelta el tapón y los dos [[13|tornillos]] y saca el [[11|tensor]] con su [[12|empaque]]. Al armar: empaque nuevo, émbolo recogido; suéltalo montado y pon el tapón. Luego [[6|tornillo]] al torque del manual de servicio (cigüeñal sostenido), dos vueltas y marcas en PMS."
+  },
+  {
+   "m": {
+    "6": [
+     -122,
+     120
+    ],
+    "4": [
+     -150,
+     130
+    ]
+   },
+   "t": "<b>Piñón.</b> Amarra la [[7|cadena]] con alambre (que no caiga) y saca el [[6|tornillo]] y el [[4|piñón]] con el contrapeso del descompresor. Al armar: marcas en PMS, cadena tensa del lado de la guía fija y tornillo a mano; el torque va en el paso 2, ya con el tensor."
+  },
+  {
+   "m": {
+    "1": [
+     -180,
+     -60
+    ],
+    "5": [
+     -168,
+     30
+    ],
+    "2": [
+     -64,
+     -128
+    ],
+    "3": [
+     -26,
+     -142
+    ]
+   },
+   "t": "<b>Árbol de levas.</b> Con los balancines y su placa fuera (fig. 3), saca el [[1|árbol]] con la [[5|leva del descompresor]], [[3|rodamiento]] y [[2|o-ring]]. Al armar: o-ring nuevo, aceite de motor en levas y apoyos, y holgura de válvulas en frío."
+  },
+  {
+   "m": {
+    "10": [
+     90,
+     -110
+    ],
+    "9": [
+     40,
+     -150
+    ],
+    "8": [
+     -20,
+     230
+    ],
+    "7": [
+     40,
+     120
+    ]
+   },
+   "t": "<b>Guías y cadena (taller).</b> La [[8|guía fija]] sale con la culata fuera (fig. 1); quitando la tapa que cubre el piñón del cigüeñal (aprox.), suelta el [[10|perno]] y saca la [[9|móvil]] y la [[7|cadena]]. Al armar: con cadena nueva, revisa guías y tensor y cambia los gastados."
+  }
+ ],
+ "textoArmado": "Armado: el cigüeñal arrastra la cadena, el piñón del árbol de levas gira a la mitad y el tensor la mantiene tensa contra la guía móvil.",
+ "fichas": {
+  "1": {
+   "nombre": "Árbol de levas",
+   "cat": "CAMSHAFT ASSY 1 · 1 pieza",
+   "que": "El eje de acero con tres levas que abren las válvulas: una de escape y dos de admisión (baja y alta) para el VVA (la distribución variable de Yamaha), que pasa a la leva alta en altas revoluciones. Lleva metida la [[5|leva del descompresor]]. Va en la culata y lo mueve el [[4|piñón]].",
+   "corto": "Abre las válvulas justo a tiempo para que entre la mezcla y salgan los gases. Es un eje de acero con levas que gira dentro de la culata.",
+   "sirve": "Abre y cierra las válvulas en el momento justo: da una vuelta por cada dos del cigüeñal.",
+   "sintomas": [
+    "Tic-tac metálico arriba del motor que sube con las revoluciones.",
+    "Pierde fuerza y prende mal aunque la bujía esté bien.",
+    "Rayas o picaduras en el árbol al destapar."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Aceite viejo o bajo gasta las puntas de leva y los apoyos."
+    ],
+    [
+     "maluso",
+     "Holgura de válvulas sin revisar golpea el árbol y lo pica."
+    ],
+    [
+     "calor",
+     "Un recalentamiento sin aceite lo raya y lo pega a la culata."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Una leva gastada o picada no se rellena: el árbol va nuevo y se revisan los balancines (fig. 3) que trabajan contra él. Al armar: aceite de motor en levas y apoyos.",
+   "dif": "taller",
+   "cuando": "Holgura de válvulas: a los 1.000 km y luego cada 6.000 km o 6 meses, en frío y en el taller. Aceite a los 1.000 km, a los 5.000 km siguientes y luego cada 6.000 km.",
+   "arrastra": [
+    "Leva gastada → la válvula abre menos → el motor respira mal y pierde fuerza."
+   ],
+   "conecta": [
+    "4",
+    "3",
+    "7",
+    "5"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 4."
+    ],
+    [
+     "ap",
+     "Tres levas (escape y dos de admisión del VVA): lectura del plano y de la NMAX 155 con VVA; sin manual de servicio."
+    ],
+    [
+     "ok",
+     "Holgura de válvulas cada 6.000 km y aceite cada 6.000 km: manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), cuadro de mantenimiento."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ok"
+   },
+   "codigo": "B6H-E2170-00",
+   "forma3d": {
+    "partes": [
+     {
+      "tipo": "torno",
+      "perfil": "@arbol4",
+      "color": "acero"
+     },
+     {
+      "tipo": "prisma",
+      "contorno": [
+       [
+        -15,
+        -12
+       ],
+       [
+        15,
+        -12
+       ],
+       [
+        7,
+        26
+       ],
+       [
+        -7,
+        26
+       ]
+      ],
+      "z": [
+       -22,
+       -8
+      ],
+      "color": "acero"
+     },
+     {
+      "tipo": "prisma",
+      "contorno": [
+       [
+        -15,
+        -12
+       ],
+       [
+        15,
+        -12
+       ],
+       [
+        7,
+        26
+       ],
+       [
+        -7,
+        26
+       ]
+      ],
+      "z": [
+       -4,
+       10
+      ],
+      "color": "acero"
+     },
+     {
+      "tipo": "prisma",
+      "contorno": [
+       [
+        -15,
+        -12
+       ],
+       [
+        15,
+        -12
+       ],
+       [
+        7,
+        26
+       ],
+       [
+        -7,
+        26
+       ]
+      ],
+      "z": [
+       14,
+       28
+      ],
+      "color": "acero"
+     }
+    ]
+   }
+  },
+  "2": {
+   "nombre": "O-ring del árbol de levas",
+   "cat": "O-RING · 1 pieza",
+   "que": "El anillo de caucho que viene con el [[1|árbol de levas]], en la punta del lado del [[3|rodamiento]].",
+   "corto": "Evita que el aceite se escape por la punta del árbol de levas. Es un anillo de caucho que va en el extremo del lado del rodamiento.",
+   "sirve": "Sella esa punta para que el aceite no se salga por ahí.",
+   "sintomas": [
+    "Aceite alrededor de la punta del árbol, en la culata."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se endurece con el calor y deja de sellar."
+    ],
+    [
+     "maluso",
+     "Se pellizca si se monta seco."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Cada vez que saques el árbol va nuevo y untado de aceite: es barato y uno viejo bota aceite.",
+   "dif": "taller",
+   "cuando": "Cuando saques el árbol de levas.",
+   "arrastra": [
+    "O-ring duro → bota aceite → baja el nivel del motor."
+   ],
+   "conecta": [
+    "1",
+    "3"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 4."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "93210-09806"
+  },
+  "3": {
+   "nombre": "Rodamiento del árbol de levas",
+   "cat": "BEARING · 1 pieza",
+   "que": "El rodamiento de bolas que sostiene la punta del [[1|árbol de levas]] en la culata, del lado contrario al [[4|piñón]].",
+   "corto": "Deja que el árbol de levas gire suave y sin juego. Es un rodamiento de bolas que lo sostiene en la culata, por la punta contraria al piñón.",
+   "sirve": "Deja girar el árbol suave y sin juego.",
+   "sintomas": [
+    "Zumbido o ruido de rodamiento arriba del motor.",
+    "Juego al mover el árbol con la mano."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Con los km se le gastan las pistas."
+    ],
+    [
+     "edad",
+     "Aceite viejo o sucio lo raya."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Con ruido o juego va nuevo: un rodamiento no se repara.",
+   "dif": "taller",
+   "cuando": "Revísalo cuando saques el árbol de levas.",
+   "arrastra": [
+    "Rodamiento con juego → el árbol baila → la cadena y el árbol se gastan antes."
+   ],
+   "conecta": [
+    "1",
+    "2"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 4."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "93306-001YG"
+  },
+  "4": {
+   "nombre": "Piñón del árbol con descompresor",
+   "cat": "DECOMPRESSION ASSY · 1 pieza",
+   "que": "La rueda dentada que recibe la [[7|cadena]] y mueve el [[1|árbol de levas]]. Trae el descompresor: un contrapeso con resorte que hace girar la [[5|leva]] metida en el árbol. Tiene una marca para el PMS (punto muerto superior: pistón arriba, al final de la compresión).",
+   "corto": "Mueve el árbol de levas con la cadena y, al arrancar, afloja la compresión para que el motor gire suave. Es la rueda dentada en la punta del árbol.",
+   "sirve": "Pasa el giro de la cadena al árbol. Al dar arranque, el descompresor afloja la compresión para que el motor gire suave.",
+   "sintomas": [
+    "Arranque pesado o que golpea al dar arranque (descompresor pegado).",
+    "Dientes en punta o brillantes."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Una cadena estirada le gasta los dientes."
+    ],
+    [
+     "edad",
+     "El resorte del descompresor se cansa o el contrapeso se pega con aceite sucio."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Con dientes en punta va nuevo, junto con la cadena; con el descompresor dañado también va nuevo (viene en el conjunto). Al armar: marca en el PMS de compresión, tensor puesto, tornillo al torque del manual de servicio y dos vueltas al cigüeñal para revisar las marcas.",
+   "dif": "taller",
+   "cuando": "Revísalo cuando cambies la cadena de distribución.",
+   "arrastra": [
+    "Descompresor pegado → no afloja la compresión → arranque pesado y se esfuerza el motor de arranque."
+   ],
+   "conecta": [
+    "7",
+    "5",
+    "6",
+    "1"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 4."
+    ],
+    [
+     "ap",
+     "El catálogo no trae el piñón aparte: en el plano va con el conjunto del descompresor (ref. 4). Lectura del plano."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "B6H-E2280-10"
+  },
+  "5": {
+   "nombre": "Leva del descompresor",
+   "cat": "CAM, DECOMPRESSION · 1 pieza",
+   "que": "La leva chica metida en el [[1|árbol]], al lado de la leva de escape, que el contrapeso del [[4|descompresor]] hace girar: al dar arranque levanta apenas, por su balancín, la válvula de escape durante la compresión.",
+   "corto": "Alivia la compresión al dar arranque para que el motor gire suave; ya prendido, se retira sola. Es una leva chiquita en el árbol de levas, junto a la de escape.",
+   "sirve": "Hace que el motor gire suave al arrancar. Con el motor andando, el contrapeso la retira y deja de actuar.",
+   "sintomas": [
+    "Arranque pesado o golpe al dar arranque.",
+    "Pierde compresión en marcha si se queda trabada actuando."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El roce la gasta en la punta."
+    ],
+    [
+     "edad",
+     "Se traba con aceite sucio."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Gastada o trabada va nueva; el catálogo trae dos códigos que sirven igual.",
+   "dif": "taller",
+   "cuando": "Revísala cuando saques el árbol de levas: sale metida en él.",
+   "arrastra": [
+    "Leva trabada actuando → la válvula no cierra del todo → baja la compresión y pierde fuerza."
+   ],
+   "conecta": [
+    "4",
+    "1"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 4."
+    ],
+    [
+     "ok",
+     "Dos códigos que sirven igual (B6H-E2288-01 y 2DP-E2288-01): catálogo nmax-bbe4, fig. 4."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "B6H-E2288-01"
+  },
+  "6": {
+   "nombre": "Tornillo del piñón",
+   "cat": "BOLT · 1 pieza",
+   "que": "El tornillo con brida que sujeta el [[4|piñón]] al [[1|árbol de levas]].",
+   "corto": "Aprieta el piñón contra el árbol de levas para que giren como una sola pieza. Es el tornillo que lo sujeta; si se afloja, se pierde el tiempo del motor.",
+   "sirve": "Aprieta el piñón contra el árbol para que giren como uno.",
+   "sintomas": [
+    "Tic metálico arriba si se afloja."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Sin el apriete del manual se afloja y el piñón juega."
+    ],
+    [
+     "desgaste",
+     "La rosca se daña si se aprieta de más."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sano se vuelve a usar; con la rosca dañada va nuevo (el catálogo trae dos códigos que sirven igual). Aflójalo antes de sacar el tensor, con el cigüeñal sostenido (rotor o polea de la CVT). Al armar: con las marcas en PMS y el tensor puesto, al torque del manual de servicio.",
+   "dif": "taller",
+   "cuando": "Cuando saques el piñón.",
+   "arrastra": [
+    "Tornillo flojo → el piñón juega → la distribución se corre."
+   ],
+   "conecta": [
+    "4",
+    "1"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 4."
+    ],
+    [
+     "ok",
+     "Dos códigos que sirven igual (5YP-E2157-01 y B63-E2157-00): catálogo nmax-bbe4, fig. 4."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "5YP-E2157-01"
+  },
+  "7": {
+   "nombre": "Cadena de distribución",
+   "cat": "CHAIN (DID SCR-0404 SV) · 1 pieza",
+   "que": "La cadena que une el piñón del cigüeñal con el [[4|piñón del árbol de levas]]. Corre entre la [[8|guía fija]] y la [[9|guía móvil]], que el [[11|tensor]] empuja.",
+   "corto": "Conecta el cigüeñal con el árbol de levas para que las válvulas abran a tiempo. Es una cadena cerrada que sube por el lado izquierdo del cilindro.",
+   "sirve": "Mueve el árbol de levas al ritmo del cigüeñal para que las válvulas abran a tiempo.",
+   "sintomas": [
+    "Ruido de cadena (traqueteo) en mínimo y al soltar el acelerador.",
+    "Ruido que baja cuando el motor calienta y vuelve en frío.",
+    "Motor que pierde fuerza o no prende si saltó un diente."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Con los km se estira: los pasadores se gastan."
+    ],
+    [
+     "edad",
+     "Aceite viejo o bajo la gasta más rápido."
+    ],
+    [
+     "maluso",
+     "Pasar de los cambios de aceite acelera el estiramiento."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Estirada va nueva, junto con las guías y el tensor si están gastados. Si salta un diente, las válvulas pueden tocar el pistón: no la uses con ruido fuerte.",
+   "dif": "taller",
+   "cuando": "Aceite a los 1.000 km, a los 5.000 km siguientes y luego cada 6.000 km (aviso OIL, pág. 6-7; 10W-40 y 0,90 L, pág. 11-1; manual del propietario B6Y4, otra versión). Revísala si suena.",
+   "arrastra": [
+    "Cadena estirada → el tensor llega al final → la cadena golpea las guías y puede saltar un diente."
+   ],
+   "conecta": [
+    "4",
+    "8",
+    "9",
+    "11"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 4."
+    ],
+    [
+     "ok",
+     "Aceite SAE 10W-40, 0,90 L en el cambio, cada 6.000 km: manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ok"
+   },
+   "codigo": "94568-F9096"
+  },
+  "8": {
+   "nombre": "Guía fija de la cadena",
+   "cat": "GUIDE, STOPPER 1 · 1 pieza",
+   "que": "El patín recto, metido en el túnel de la cadena del cilindro y sujeto arriba por la culata, que guía el tramo de la [[7|cadena]] que no lleva el tensor.",
+   "corto": "Mantiene la cadena de distribución en su carril y le quita el golpeteo. Es un patín recto metido en el cilindro, en el tramo que el tensor no empuja.",
+   "sirve": "Mantiene la cadena en su carril y le quita el golpeteo.",
+   "sintomas": [
+    "Traqueteo de cadena.",
+    "Pedacitos de plástico en el filtro o el colador de aceite."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "La cadena le come el patín."
+    ],
+    [
+     "edad",
+     "El plástico se endurece y se raja con el calor."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Con surcos hondos o rajada va nueva, junto con la cadena.",
+   "dif": "taller",
+   "cuando": "Revísala cuando cambies la cadena.",
+   "arrastra": [
+    "Guía rota → pedazos en el aceite → tapan el colador y la cadena golpea."
+   ],
+   "conecta": [
+    "7",
+    "9"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 4."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "B65-E2231-00"
+  },
+  "9": {
+   "nombre": "Guía móvil de la cadena",
+   "cat": "GUIDE, STOPPER 2 · 1 pieza",
+   "que": "El patín curvo que gira sobre su [[10|perno]] y sobre el que empuja el [[11|tensor]] para tensar la [[7|cadena]].",
+   "corto": "Pasa el empuje del tensor a la cadena de distribución para que no quede floja y suene. Es un patín curvo que gira sobre un perno.",
+   "sirve": "Pasa el empuje del tensor a la cadena para que no quede floja.",
+   "sintomas": [
+    "Traqueteo de cadena.",
+    "Surcos hondos en el patín."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "La cadena le gasta el patín."
+    ],
+    [
+     "edad",
+     "El plástico se raja con el calor."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Con surcos o rajada va nueva, con la cadena y la guía fija.",
+   "dif": "taller",
+   "cuando": "Revísala cuando cambies la cadena.",
+   "arrastra": [
+    "Guía gastada → el tensor sale más → la cadena queda floja antes."
+   ],
+   "conecta": [
+    "7",
+    "10",
+    "11"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 4."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "B6H-E2241-00"
+  },
+  "10": {
+   "nombre": "Perno de la guía móvil",
+   "cat": "BOLT · 1 pieza",
+   "que": "El perno con brida en el que pivota la [[9|guía móvil]], en la punta del lado del cigüeñal.",
+   "corto": "Sostiene la guía móvil de la cadena y la deja moverse libremente cuando el tensor empuja. Es el perno que está en su punta, del lado del cigüeñal.",
+   "sirve": "Sostiene la guía y la deja girar.",
+   "sintomas": [
+    "Traqueteo si se afloja."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Sin el apriete del manual se afloja."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sano se vuelve a usar. Al armar: torque del manual de servicio.",
+   "dif": "taller",
+   "cuando": "Cuando saques la guía móvil.",
+   "arrastra": [
+    "Perno flojo → la guía baila → la cadena golpea."
+   ],
+   "conecta": [
+    "9"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 4."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "1DB-E2228-00"
+  },
+  "11": {
+   "nombre": "Tensor de la cadena",
+   "cat": "TENSIONER ASSY, CAM CHAIN · 1 pieza",
+   "que": "El tensor automático que va atornillado al cilindro: un émbolo con resorte que empuja la [[9|guía móvil]] y solo avanza.",
+   "corto": "Mantiene tensa la cadena de distribución sola, incluso cuando ya se ha estirado, para que no suene. Es una pieza atornillada arriba del cilindro, con émbolo y resorte.",
+   "sirve": "Recoge solo la holgura que gana la [[7|cadena]] con los km, para que no suene ni salte.",
+   "sintomas": [
+    "Traqueteo de cadena aunque la cadena esté bien.",
+    "El émbolo ya no avanza o se devuelve al empujarlo."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El trinquete se gasta y deja que el émbolo se devuelva."
+    ],
+    [
+     "edad",
+     "Se pega con aceite sucio."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si no sostiene el émbolo va nuevo; si está al final de su recorrido, la cadena está estirada. Al armar: empaque nuevo; sin el tapón, recoge el émbolo girándolo a tope con un destornillador delgado (aprox., práctica de taller en Yamaha), monta el tensor y suelta el destornillador.",
+   "dif": "taller",
+   "cuando": "Revísalo si la cadena suena.",
+   "arrastra": [
+    "Tensor pegado → la cadena queda floja → golpea las guías y puede saltar un diente."
+   ],
+   "conecta": [
+    "9",
+    "7",
+    "12",
+    "13"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 4."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "2PV-E2210-01"
+  },
+  "12": {
+   "nombre": "Empaque del tensor",
+   "cat": "GASKET, TENSIONER CASE · 1 pieza",
+   "que": "El empaque delgado entre el [[11|tensor]] y el cilindro.",
+   "corto": "Evita que el aceite se salga por donde se monta el tensor de la cadena. Es una lámina delgada entre el tensor y el cilindro.",
+   "sirve": "Sella para que el aceite del motor no se salga por el tensor.",
+   "sintomas": [
+    "Aceite alrededor del tensor."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Se aplasta y deja de sellar."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Cada vez que saques el tensor va nuevo.",
+   "dif": "taller",
+   "cuando": "Cuando saques el tensor.",
+   "arrastra": [
+    "Empaque viejo → bota aceite → baja el nivel."
+   ],
+   "conecta": [
+    "11",
+    "13"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 4."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "B6H-E2213-00"
+  },
+  "13": {
+   "nombre": "Tornillos del tensor",
+   "cat": "BOLT, FLANGE DEEP RECESS · 2 piezas",
+   "que": "Los dos tornillos con brida que sujetan el [[11|tensor]] al cilindro.",
+   "corto": "Sostienen firme el tensor de la cadena contra su empaque, sin que se salga aceite. Son los dos tornillos que lo aseguran al cilindro, en un costado del motor.",
+   "sirve": "Aprietan el tensor y su [[12|empaque]].",
+   "sintomas": [
+    "Aceite alrededor del tensor si se aflojan."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretados de más dañan la rosca del cilindro."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sanos se vuelven a usar. Al armar: parejos y al torque del manual de servicio.",
+   "dif": "taller",
+   "cuando": "Cuando saques el tensor.",
+   "arrastra": [
+    "Tornillo flojo → el empaque no sella → bota aceite."
+   ],
+   "conecta": [
+    "11",
+    "12"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 4."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "95E32-06020"
+  }
+ },
+ "cadenas": [
+  {
+   "t": "Aceite viejo",
+   "p": [
+    [
+     "7",
+     "Sin aceite limpio, los pasadores se gastan y la cadena se estira."
+    ],
+    [
+     "11",
+     "El tensor avanza hasta el final de su recorrido."
+    ],
+    [
+     "9",
+     "La cadena floja golpea la guía y le come el patín: traqueteo arriba del motor."
+    ]
+   ]
+  },
+  {
+   "t": "Tensor pegado",
+   "p": [
+    [
+     "11",
+     "El émbolo se pega y ya no empuja."
+    ],
+    [
+     "7",
+     "La cadena queda floja y puede saltar un diente al desacelerar."
+    ],
+    [
+     "4",
+     "Si salta un diente, la distribución se corre: pierde fuerza o no prende."
+    ]
+   ]
+  },
+  {
+   "t": "Descompresor trabado",
+   "p": [
+    [
+     "5",
+     "La leva del descompresor se traba recogida en el árbol con aceite sucio."
+    ],
+    [
+     "4",
+     "El contrapeso del piñón ya no la puede hacer girar: no afloja la compresión al dar arranque."
+    ],
+    [
+     "1",
+     "Sin el alivio, la válvula de escape queda cerrada en la compresión: el motor gira pesado y le cuesta prender."
+    ]
+   ]
+  }
+ ],
+ "cuando": [
+  {
+   "que": "Revisar holgura de válvulas",
+   "cuando": "<b>A los 1.000 km y luego cada 6.000 km o 6 meses</b>. Revisar y ajustar en frío, en el taller.",
+   "fuente": "Plan de la NMAX en TallerYa = manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), cuadro de mantenimiento (págs. 9-2 a 9-6, fila «Holgura de las válvulas») <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "valvulas",
+   "plazo": "A los 1.000 km y luego cada 6.000 km o 6 meses",
+   "detalle": "Revisar y ajustar en frío, en el taller."
+  },
+  {
+   "que": "Cambiar aceite del motor",
+   "cuando": "<b>Primero a los 1.000 km</b>. Otra vez 5.000 km después y luego cada 6.000 km. SAE 10W-40, API SG o más, JASO MA o MB; 0,90 L. Avisa OIL.",
+   "fuente": "Plan de la NMAX en TallerYa = manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), secciones «Aceite del motor» y «Especificaciones» <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "aceite",
+   "plazo": "Primero a los 1.000 km",
+   "detalle": "Otra vez 5.000 km después y luego cada 6.000 km. SAE 10W-40, API SG o más, JASO MA o MB; 0,90 L. Avisa OIL."
+  },
+  {
+   "que": "Revisar cadena, guías y tensor",
+   "cuando": "<b>Si suena la cadena</b>. El manual del propietario no da plazo.",
+   "fuente": "Práctica de taller; no hay manual de servicio de la NMAX en la carpeta <span class=\"esq-s-ap\">Aproximado</span>",
+   "plazo": "Si suena la cadena",
+   "detalle": "El manual del propietario no da plazo."
+  }
+ ],
+ "sujeta": {
+  "6": [
+   "4"
+  ],
+  "13": [
+   "11",
+   "12"
+  ],
+  "11": [
+   "9"
+  ],
+  "4": [
+   "1",
+   "7"
+  ],
+  "10": [
+   "9"
+  ],
+  "1": [
+   "2",
+   "3"
+  ]
+ },
+ "v2": {
+  "grupos": [
+   {
+    "id": "tensor",
+    "nombre": "Tensor y su empaque",
+    "corto": "Tensor",
+    "piezas": [
+     "11",
+     "12"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillos del tensor",
+      "corto": "Tornillos",
+      "ids": [
+       "13"
+      ],
+      "cant": 2
+     }
+    ],
+    "pasos": [
+     1
+    ]
+   },
+   {
+    "id": "pinon",
+    "nombre": "Piñón y descompresor",
+    "corto": "Piñón",
+    "piezas": [
+     "4"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillo del piñón",
+      "corto": "Tornillo",
+      "ids": [
+       "6"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     0,
+     2
+    ]
+   },
+   {
+    "id": "arbol",
+    "nombre": "Árbol de levas",
+    "corto": "Árbol",
+    "piezas": [
+     "1",
+     "5",
+     "2",
+     "3"
+    ],
+    "torn": [],
+    "pasos": [
+     3
+    ],
+    "marca": [
+     320,
+     200
+    ]
+   },
+   {
+    "id": "cadena",
+    "nombre": "Cadena y guías",
+    "corto": "Cadena",
+    "piezas": [
+     "7",
+     "8",
+     "9"
+    ],
+    "torn": [
+     {
+      "nombre": "Perno de la guía móvil",
+      "corto": "Perno",
+      "ids": [
+       "10"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     4
+    ]
+   }
+  ],
+  "con3d": [
+   "1"
+  ],
+  "toqueExtra": [],
+  "inicio": "Piezas de la distribución"
+ },
+ "contexto": [
+  {
+   "arte": "arteMotor",
+   "alPrincipio": true
+  }
+ ],
+ "pendientes": [
+  "Torques del tornillo del piñón, del perno de la guía y del tensor, y límites de la cadena y de las levas: no hay manual de servicio de la NMAX.",
+  "Procedimiento exacto del tensor (cómo se recoge el émbolo) y por dónde sale la cadena (lado del cigüeñal): confirmar con el manual de servicio.",
+  "Catálogo: 5 min (pasó del doble) porque se hizo junto con la 2.ª revisión de nmax-fig17.",
+  "3D: solo el árbol de levas; la cadena no tiene 3D."
+ ],
+ "perfiles": {
+  "arbol4": [
+   [
+    0,
+    -118
+   ],
+   [
+    11,
+    -118
+   ],
+   [
+    11,
+    -60
+   ],
+   [
+    16,
+    -54
+   ],
+   [
+    16,
+    -40
+   ],
+   [
+    11,
+    -34
+   ],
+   [
+    11,
+    34
+   ],
+   [
+    17,
+    40
+   ],
+   [
+    17,
+    52
+   ],
+   [
+    11,
+    58
+   ],
+   [
+    11,
+    104
+   ],
+   [
+    0,
+    104
+   ]
+  ]
+ }
+}

@@ -109,3 +109,12 @@ En la página de cada moto aparece, después de la Agenda, la sección **«Lo qu
 - Navegador, puerto 8001: lo revisé en NMAX, NKD y NS 200 con una cuenta de prueba local (`prueba-fallas@local.test`, sin contraseña). Esa cuenta tiene copias de las motos 3, 1 y 7: son las motos 39, 40 y 41. No entré con las cuentas reales.
   - Para borrarla: `User.objects.filter(username="prueba-fallas@local.test").delete()`.
 - En el navegador del panel tocó quitar el service worker: servía la página «Sin conexión».
+
+## 28-nov-2026
+Fallas del modelo nuevas: TVS Raider 125 (2 del modelo, 3 del tipo; zigwheels, bikewale), Suzuki DR 150 (1 y 4; llamado a revisión México), Yamaha XTZ 150 (1 y 3; llamado a revisión Brasil). Apache RTR 160 4V regenerada con su manual. Detalle en `auditoria-lineas.md`.
+
+## 28-nov-2026 (salida de motoryk)
+La tabla de arriba y la lista de fuentes quedaron desactualizadas para NMAX, NS 200, RS 200, RC 200, XR 150L, Aerox, Discover, FZ 2.0, Gixxer, Apache 160, CB 125F y Dio: motoryk ya no se usa. Detalle por falla en `fallas-fuentes.md`.
+
+## 29-nov-2026
+Fallas del modelo nuevas en Wave 110S, Hunk 150, Hunk 125R, Eco Deluxe 100, FZ 25 y Apache RTR 160 4V. Detalle en `fallas-faltantes.md`.

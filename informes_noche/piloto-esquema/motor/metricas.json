@@ -863,7 +863,11 @@
    "pct_certeza_total": null,
    "pendientes": 6,
    "explicacion": "notas_ux 4.4 < 4.5: las notas a ojo (4) son estimacion prudente de la creadora sin revision UX; los medibles dan 4.72. Pendiente la revision de ux-piloto",
-   "revision_externa": true
+   "revision_externa": true,
+   "notas_revision": {
+    "mecanica": 4.5,
+    "ux": 4.6
+   }
   },
   "cb125f-freno": {
    "lamina": "cb125f-freno",
@@ -964,8 +968,8 @@
    "pendientes": 6,
    "explicacion": "Revisión 10 min (corte): fichas de plantilla con relleno en tornillería y pasadores obligaron a reescribir 12 fichas; extractor sin soporte para E-1-2. Hubo una pausa (interrupción) entre validación y revisión que no debe contarse.",
    "notas_revision": {
-    "mecanica": 3,
-    "ux": 2
+    "mecanica": 4.3,
+    "ux": 4.4
    },
    "tokens": {
     "inicio": 101475,
@@ -1196,8 +1200,8 @@
    "pendientes": 3,
    "explicacion": "dibujo_contenido 7/4: sin hermana, 15 piezas de arte propio y 26 fichas a mano. Mediciones 2: la primera dio error de consola porque v2.grupos.torn iba como lista de ids y el validador no lo detecta. Revisora 4/4 (< 4,8): 4 graves de texto (seguridad del freno tras tensar, sinónimo leva, cadena no causal) corregidos.",
    "notas_revision": {
-    "mecanica": 4,
-    "ux": 4
+    "mecanica": 4.5,
+    "ux": 4.5
    },
    "tokens": {
     "inicio": 127772,
@@ -1427,8 +1431,8 @@
    "pendientes": 5,
    "explicacion": "catalogo 2 min: la F-5 no estaba extraida. dibujo_contenido 9 min (CORTE): la hermana crypton-freno solo tenia caliper y la F-5 es el sistema entero (bomba, manigueta, interruptor, cable CBS); se trajo bomba y manigueta de nmax-fig26, se dibujo el cable y se reescribieron casi todas las fichas; un heredoc fallido costo ~1 min. notas_ux a ojo 4,0 < 4,5: notas conservadoras sin segunda mirada; el medible dio 4,88.",
    "notas_revision": {
-    "mecanica": 4.2,
-    "ux": 4.4
+    "mecanica": 3.5,
+    "ux": 4.3
    },
    "tokens": {
     "inicio": 58000,
@@ -1520,6 +1524,2740 @@
     }
    },
    "catalogo_extraccion": "extraer_catalogo.py no lee el formato TVS (lee 1 pieza basura); extracción a mano con pymupdf en ~1,5 min"
+  },
+  "crypton-horquilla": {
+   "lamina": "crypton-horquilla",
+   "fecha": "2026-11-28",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-28T21:33",
+     "fin": "2026-11-28T21:38"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-28T21:38",
+     "fin": "2026-11-28T21:40"
+    },
+    "validacion": {
+     "inicio": "2026-11-28T21:40",
+     "fin": "2026-11-28T21:42"
+    },
+    "mediciones": {
+     "inicio": "2026-11-28T21:46",
+     "fin": "2026-11-28T22:06"
+    }
+   },
+   "rondas_revision": 0,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {
+    "1": 4.5,
+    "2": 4.5,
+    "3": 4.5,
+    "4": 4.5,
+    "5": 4.5,
+    "7": 4.5,
+    "promedio": 4.88
+   },
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "Criterio 6 arreglado (28-nov, 2.ª sesión): la 8b compartía número con la 8a en otro grupo; al tocarla el motor saltaba al grupo izquierdo y el medidor probaba 3 y 4 en la vista equivocada. La 8b pasó al grupo Barra con su propio paso y el grupo derecho quedó con botella, retén y seguro.",
+   "notas_revision": {
+    "mecanica": 4,
+    "ux": 4
+   }
+  },
+  "crypton-rueda-trasera": {
+   "lamina": "crypton-rueda-trasera",
+   "fecha": "2026-11-28",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-28T21:42"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-28T22:08",
+     "fin": "2026-11-28T22:18"
+    },
+    "validacion": {
+     "inicio": "2026-11-28T22:18",
+     "fin": "2026-11-28T22:20"
+    },
+    "mediciones": {
+     "inicio": "2026-11-28T22:20",
+     "fin": "2026-11-28T22:23"
+    },
+    "revision": {
+     "inicio": "2026-11-28T22:23",
+     "fin": "2026-11-28T22:24"
+    }
+   },
+   "rondas_revision": 1,
+   "rondas_correccion": 0,
+   "errores_revisoras": {
+    "graves": 3,
+    "menores": 9,
+    "aplicados": 11,
+    "descartados": 1
+   },
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {
+    "1": 4.5,
+    "2": 4.5,
+    "3": 4.5,
+    "4": 4.5,
+    "5": 4.5,
+    "7": 4.5,
+    "promedio": 4.88
+   },
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "Revisora 4/4 antes de corregir (graves: la rueda no salía en el desarme y el espaciador 24 sin paso ni lugar seguro). 11 hallazgos aplicados; el del tambor (131 mm) va a pendientes por traducción dudosa. Catálogo cuenta desde la ronda anterior (esqueleto y remapeo).",
+   "notas_revision": {
+    "mecanica": 4.4,
+    "ux": 4.3
+   }
+  },
+  "crypton-embrague": {
+   "lamina": "crypton-embrague",
+   "fecha": "2026-11-28",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-28T22:50",
+     "fin": "2026-11-28T22:54"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-28T22:54",
+     "fin": "2026-11-28T23:07"
+    },
+    "revision": {
+     "inicio": "2026-11-28T23:21",
+     "fin": "2026-11-28T23:22"
+    }
+   },
+   "rondas_revision": 1,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "Revisora 1: 3,0/4,2 (torques 50/70 N·m invertidos por la 3.ª sesión); corregidos. Revisora 2: 4,3/4,5 sin graves, 10 menores aplicados. Queda por debajo de 4,8: lado del mecanismo de desembrague sin confirmar y píldoras de grupo sobre piezas ocultas (pendientes).",
+   "notas_revision": {
+    "mecanica": 4.4,
+    "ux": 4.3
+   }
+  },
+  "crypton-bomba-freno": {
+   "lamina": "crypton-bomba-freno",
+   "fecha": "2026-11-28",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-28T23:19",
+     "fin": "2026-11-28T23:24"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-28T23:24",
+     "fin": "2026-11-28T23:25"
+    },
+    "validacion": {
+     "inicio": "2026-11-28T23:25",
+     "fin": "2026-11-28T23:26"
+    },
+    "mediciones": {
+     "inicio": "2026-11-28T23:26",
+     "fin": "2026-11-28T23:30"
+    },
+    "revision": {
+     "inicio": "2026-11-28T23:33",
+     "fin": "2026-11-28T23:33"
+    }
+   },
+   "rondas_revision": 1,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": 1,
+   "explicacion": "Revisora 4,2/4,3 sin graves; 15 menores aplicados (12 solos, 3 a mano: torques 2 y 7 N·m confirmados como Seguro, tornillos de la tapa sin allen, título del esquema sin ABS). Hermana nmax-fig26 al 100 %: creación en 6 min.",
+   "notas_revision": {
+    "mecanica": 4.6,
+    "ux": 4.6
+   }
+  },
+  "crypton-admision": {
+   "lamina": "crypton-admision",
+   "fecha": "2026-11-28",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-28T23:27",
+     "fin": "2026-11-28T23:30"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-28T23:30",
+     "fin": "2026-11-28T23:33"
+    },
+    "validacion": {
+     "inicio": "2026-11-28T23:33",
+     "fin": "2026-11-28T23:35"
+    },
+    "mediciones": {
+     "inicio": "2026-11-28T23:35",
+     "fin": "2026-11-28T23:37"
+    },
+    "revision": {
+     "inicio": "2026-11-28T23:41",
+     "fin": "2026-11-28T23:42"
+    }
+   },
+   "rondas_revision": 1,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "Revisora 1: 3,0/3,5 (10 graves heredados de la NMAX y del plano), corregidos y redibujados; revisora 2: 4,3/4,5 sin graves, 10 menores aplicados. Bajo 4,8: torques del múltiple y del cuerpo sin dato.",
+   "notas_revision": {
+    "mecanica": 4.3,
+    "ux": 4.5
+   }
+  },
+  "crypton-culata": {
+   "lamina": "crypton-culata",
+   "fecha": "2026-11-28",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-28T23:48",
+     "fin": "2026-11-28T23:49"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-28T23:49",
+     "fin": "2026-11-28T23:57"
+    },
+    "validacion": {
+     "inicio": "2026-11-28T23:57",
+     "fin": "2026-11-28T23:58"
+    },
+    "mediciones": {
+     "inicio": "2026-11-28T23:58",
+     "fin": "2026-11-29T00:01"
+    },
+    "revision": {
+     "inicio": "2026-11-29T00:03",
+     "fin": "2026-11-29T00:03"
+    }
+   },
+   "rondas_revision": 1,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "Mecánica 4,4 (no llega a 4,8): la 2.ª revisora no halló graves; baja por el dibujo heredado con el cilindro parado (en la Crypton va acostado), que queda en pendientes. Torques de culata sin manual.",
+   "notas_revision": {
+    "mecanica": 4.4,
+    "ux": 4.2
+   }
+  },
+  "crypton-rueda-delantera": {
+   "lamina": "crypton-rueda-delantera",
+   "fecha": "2026-11-28",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-28T23:58",
+     "fin": "2026-11-29T00:01"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-29T00:01",
+     "fin": "2026-11-29T00:06"
+    },
+    "validacion": {
+     "inicio": "2026-11-29T00:06",
+     "fin": "2026-11-29T00:08"
+    },
+    "mediciones": {
+     "inicio": "2026-11-29T00:08",
+     "fin": "2026-11-29T00:10"
+    },
+    "revision": {
+     "inicio": "2026-11-29T00:12",
+     "fin": "2026-11-29T00:13"
+    }
+   },
+   "rondas_revision": 1,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "",
+   "notas_revision": {
+    "mecanica": 4.6,
+    "ux": 4.4
+   }
+  },
+  "crypton-suspension-trasera": {
+   "lamina": "crypton-suspension-trasera",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T07:05",
+     "fin": "2026-11-29T07:07"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-29T07:07",
+     "fin": "2026-11-29T07:10"
+    },
+    "validacion": {
+     "inicio": "2026-11-29T07:10",
+     "fin": "2026-11-29T07:11"
+    },
+    "mediciones": {
+     "inicio": "2026-11-29T07:11",
+     "fin": "2026-11-29T07:13"
+    },
+    "revision_espera": {
+     "inicio": "2026-11-29T07:11",
+     "fin": "2026-11-29T07:16"
+    },
+    "revision": {
+     "inicio": "2026-11-29T07:16",
+     "fin": "2026-11-29T07:17"
+    }
+   },
+   "rondas_revision": 1,
+   "rondas_correccion": 0,
+   "errores_revisoras": 0,
+   "piezas_3d": 1,
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": 100,
+   "pct_certeza_total": null,
+   "pendientes": 2,
+   "explicacion": "Mecánica 4,5 (< 4,8): la 1.ª pasada encontró que la cadena se abre por el eslabón maestro para sacar el brazo (heredado de la hermana); corregido y la 2.ª pasada aprueba sin graves.",
+   "notas_revision": {
+    "mecanica": 4.5,
+    "ux": 4.4
+   }
+  },
+  "nmax-fig23": {
+   "lamina": "nmax-fig23",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T07:27",
+     "fin": "2026-11-29T07:35"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-29T07:56",
+     "fin": "2026-11-29T07:59"
+    },
+    "validacion": {
+     "inicio": "2026-11-29T07:59",
+     "fin": "2026-11-29T08:00"
+    },
+    "mediciones": {
+     "inicio": "2026-11-29T08:00",
+     "fin": "2026-11-29T08:04"
+    },
+    "revision": {
+     "inicio": "2026-11-29T08:11",
+     "fin": "2026-11-29T08:20"
+    }
+   },
+   "rondas_revision": 1,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": 0,
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {
+    "1": 4,
+    "2": 4,
+    "3": 4,
+    "4": 4,
+    "5": 4,
+    "7": 4,
+    "6": 5,
+    "8": 4.7,
+    "9": 5,
+    "10": 5,
+    "11": 4.8,
+    "12": 4.8,
+    "promedio": 4.88
+   },
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "Mecánica 4,5 < 4,8: sin manual de servicio (torques sin dato). 1.ª revisión 3,5 (orden del cáliper) corregida; 2.ª 4,5/4,6. Catálogo 8 min por la búsqueda en el manual del propietario, compartida con la fig. 21.",
+   "notas_revision": {
+    "mecanica": 4.5,
+    "ux": 4.6
+   }
+  },
+  "nmax-fig21": {
+   "lamina": "nmax-fig21",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T07:35",
+     "fin": "2026-11-29T07:36"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-29T07:36",
+     "fin": "2026-11-29T07:45"
+    },
+    "validacion": {
+     "inicio": "2026-11-29T07:45",
+     "fin": "2026-11-29T07:46"
+    },
+    "mediciones": {
+     "inicio": "2026-11-29T07:46",
+     "fin": "2026-11-29T07:51"
+    },
+    "revision": {
+     "inicio": "2026-11-29T07:53",
+     "fin": "2026-11-29T07:55"
+    }
+   },
+   "rondas_revision": 1,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": 1,
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {
+    "1": 4,
+    "2": 4,
+    "3": 4,
+    "4": 4,
+    "5": 4,
+    "7": 4,
+    "6": 5,
+    "8": 4.7,
+    "9": 5,
+    "10": 5,
+    "11": 4.8,
+    "12": 4.8,
+    "promedio": 4.88
+   },
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "Mecánica 4,3 < 4,8: sin manual de servicio de la NMAX (torques y límites sin dato); hallazgos menores aplicados, sin 2.ª revisión. Hermana crypton-rueda-delantera (75 %).",
+   "notas_revision": {
+    "mecanica": 4.3,
+    "ux": 4.2
+   },
+   "tokens": {
+    "inicio": 117000,
+    "fin": 175000
+   }
+  },
+  "nmax-fig17": {
+   "lamina": "nmax-fig17",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T07:48",
+     "fin": "2026-11-29T07:53"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-29T08:03",
+     "fin": "2026-11-29T08:14"
+    },
+    "validacion": {
+     "inicio": "2026-11-29T08:14",
+     "fin": "2026-11-29T08:18"
+    },
+    "mediciones": {
+     "inicio": "2026-11-29T08:19",
+     "fin": "2026-11-29T08:24"
+    },
+    "revision": {
+     "inicio": "2026-11-29T08:30",
+     "fin": "2026-11-29T08:32"
+    }
+   },
+   "rondas_revision": 1,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {
+    "1": 4,
+    "2": 4,
+    "3": 4,
+    "4": 4,
+    "5": 4,
+    "7": 4,
+    "6": 5,
+    "8": 4.7,
+    "9": 5,
+    "10": 5,
+    "11": 4.8,
+    "12": 4.8,
+    "promedio": 4.88
+   },
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "Revisora 3,5/3,5 (grave: la tuerca del eje va bajo la tapa del brazo) corregido; falta la 2.ª revisión (compuerta: no se cierra). Sin hermana ni manual de servicio.",
+   "notas_revision": {
+    "mecanica": 4.5,
+    "ux": 4.4
+   }
+  },
+  "crypton-bomba-aceite": {
+   "lamina": "crypton-bomba-aceite",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T08:38",
+     "fin": "2026-11-29T08:46"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-29T09:30",
+     "fin": "2026-11-29T09:37"
+    },
+    "validacion": {
+     "inicio": "2026-11-29T09:37",
+     "fin": "2026-11-29T09:43"
+    },
+    "mediciones": {
+     "inicio": "2026-11-29T09:46",
+     "fin": "2026-11-29T09:49"
+    }
+   },
+   "rondas_revision": 0,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "3.ª revisión 4,5/4,5 sin graves (aprueba); por debajo de 4,8 por menores de texto, todos aplicados; perno de comprobación sin ubicar en el texto del manual (remite al taller).",
+   "notas_revision": {
+    "mecanica": 4.5,
+    "ux": 4.5
+   }
+  },
+  "nmax-fig4": {
+   "lamina": "nmax-fig4",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T09:30",
+     "fin": "2026-11-29T09:35"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-29T09:35",
+     "fin": "2026-11-29T09:40"
+    },
+    "validacion": {
+     "inicio": "2026-11-29T09:40",
+     "fin": "2026-11-29T09:51"
+    },
+    "mediciones": {
+     "inicio": "2026-11-29T09:51"
+    },
+    "revision": {
+     "inicio": "2026-11-29T10:04",
+     "fin": "2026-11-29T10:10"
+    }
+   },
+   "rondas_revision": 1,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "Revisiones del 29-nov (tarde): 4,4 → 4,6/4,6 sin graves; menores aplicados. El resto hasta 4,8 es dato del manual de servicio (torques del piñón, guía y tensor; límites de cadena y levas; tapa por donde sale la cadena), ya marcado aprox./pendiente. Cada ronda trae menores nuevos de redacción: falta una revisión final.",
+   "notas_revision": {
+    "mecanica": 4.6,
+    "ux": 4.6
+   }
+  },
+  "crypton-carter": {
+   "lamina": "crypton-carter",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T09:45",
+     "fin": "2026-11-29T09:57"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-29T10:15",
+     "fin": "2026-11-29T10:27"
+    },
+    "validacion": {
+     "inicio": "2026-11-29T10:27",
+     "fin": "2026-11-29T10:29"
+    },
+    "mediciones": {
+     "inicio": "2026-11-29T10:29",
+     "fin": "2026-11-29T10:31"
+    },
+    "revision": {
+     "inicio": "2026-11-29T10:38",
+     "fin": "2026-11-29T10:39"
+    }
+   },
+   "rondas_revision": 1,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "2.ª revisión 4,3/4,4 sin graves (aprueba); bajo 4,8 por menores, todos aplicados salvo el alto de las píldoras de «Cómo funciona» (motor).",
+   "notas_revision": {
+    "mecanica": 4.3,
+    "ux": 4.4
+   }
+  },
+  "nmax-fig6": {
+   "lamina": "nmax-fig6",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T09:54",
+     "fin": "2026-11-29T10:00"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-29T10:15",
+     "fin": "2026-11-29T10:16"
+    },
+    "validacion": {
+     "inicio": "2026-11-29T10:16",
+     "fin": "2026-11-29T10:22"
+    },
+    "mediciones": {
+     "inicio": "2026-11-29T10:22",
+     "fin": "2026-11-29T10:25"
+    },
+    "revision_espera": {
+     "inicio": "2026-11-29T10:22"
+    }
+   },
+   "rondas_revision": 0,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "4,5 → 15 menores aplicados → confirmación 3,5: GRAVE de dibujo y texto: recorrido de mangueras contra el plano (18 termostato→radiador arriba; 19 radiador abajo→termostato, retorno; 17 termostato→bomba; no hay manguera de paso; 15 y 16 son el mismo código). Sin corregir: queda para la próxima sesión.",
+   "notas_revision": {
+    "mecanica": 4.5,
+    "ux": 4.6
+   }
+  },
+  "nmax-fig5": {
+   "lamina": "nmax-fig5",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T10:25",
+     "fin": "2026-11-29T10:26"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-29T10:26",
+     "fin": "2026-11-29T10:34"
+    },
+    "validacion": {
+     "inicio": "2026-11-29T10:34",
+     "fin": "2026-11-29T10:36"
+    },
+    "mediciones": {
+     "inicio": "2026-11-29T10:36",
+     "fin": "2026-11-29T10:39"
+    },
+    "revision_espera": {
+     "inicio": "2026-11-29T10:36"
+    }
+   },
+   "rondas_revision": 0,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "Confirmación 3,5/3,5 por compuerta: el lado izquierdo de la bomba seguía afirmado en textoArmado, laminaAria y certezas (ya quitado del script) + 8 menores aplicados. La revisora estima 4,5 al quitarlo; el techo sin manual de servicio (torques, cómo encaja el eje, agujero testigo) es ~4,8. Falta revisión final.",
+   "notas_revision": {
+    "mecanica": 4.5,
+    "ux": 4.5
+   }
+  },
+  "crypton-ciguenal": {
+   "lamina": "crypton-ciguenal",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T10:31",
+     "fin": "2026-11-29T10:31"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-29T10:32",
+     "fin": "2026-11-29T10:39"
+    },
+    "validacion": {
+     "inicio": "2026-11-29T10:39",
+     "fin": "2026-11-29T10:43"
+    },
+    "mediciones": {
+     "inicio": "2026-11-29T10:43",
+     "fin": "2026-11-29T10:51"
+    },
+    "revision": {
+     "inicio": "2026-11-29T12:06",
+     "fin": "2026-11-29T12:13"
+    },
+    "revision_espera": {
+     "inicio": "2026-11-29T12:02",
+     "fin": "2026-11-29T12:06"
+    }
+   },
+   "rondas_revision": 2,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "1.ª revisión 3,5/4,2 por un grave de dato (biela con juego: el manual deja cambiar biela, agujas o muñón con prensa); 15 hallazgos aplicados; falta la 2.ª revisión.",
+   "notas_revision": {
+    "mecanica": 4.5,
+    "ux": 4.5
+   }
+  },
+  "nmax-fig13": {
+   "lamina": "nmax-fig13",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T10:36",
+     "fin": "2026-11-29T10:42"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-29T10:42",
+     "fin": "2026-11-29T10:54"
+    },
+    "validacion": {
+     "inicio": "2026-11-29T10:54",
+     "fin": "2026-11-29T10:58"
+    },
+    "mediciones": {
+     "inicio": "2026-11-29T12:02",
+     "fin": "2026-11-29T12:04"
+    },
+    "revision": {
+     "inicio": "2026-11-29T12:07",
+     "fin": "2026-11-29T12:11"
+    }
+   },
+   "rondas_revision": 1,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "1.ª 3,8/3,8 (rodamientos 7 y 12 sin salir; perno de drenaje 20 N·m sí está en el propietario pág. 9-15) → 2.ª 4,6/4,5 (tapa de la caja del lado de la rueda) → 3.ª 4,5/4,8 (llenado al cerrar la tapa, eje por el lado de la tapa): todo aplicado. Bajo 4,8 por torques de la tapa y límites sin manual de servicio; falta una revisión final.",
+   "notas_revision": {
+    "mecanica": 4.5,
+    "ux": 4.8
+   }
+  },
+  "crypton-levas": {
+   "lamina": "crypton-levas",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T12:02"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-29T12:08",
+     "fin": "2026-11-29T12:14"
+    },
+    "validacion": {
+     "inicio": "2026-11-29T12:14",
+     "fin": "2026-11-29T12:17"
+    },
+    "mediciones": {
+     "inicio": "2026-11-29T12:17",
+     "fin": "2026-11-29T12:20"
+    },
+    "revision_espera": {
+     "inicio": "2026-11-29T12:17",
+     "fin": "2026-11-29T12:22"
+    },
+    "revision": {
+     "inicio": "2026-11-29T12:22",
+     "fin": "2026-11-29T12:31"
+    }
+   },
+   "rondas_revision": 1,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "",
+   "notas_revision": {
+    "mecanica": 4.5,
+    "ux": 4.5
+   }
+  },
+  "nmax-fig3": {
+   "lamina": "nmax-fig3",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T12:05",
+     "fin": "2026-11-29T12:13"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-29T12:13",
+     "fin": "2026-11-29T12:22"
+    },
+    "validacion": {
+     "inicio": "2026-11-29T12:22",
+     "fin": "2026-11-29T12:24"
+    },
+    "mediciones": {
+     "inicio": "2026-11-29T12:24",
+     "fin": "2026-11-29T12:27"
+    },
+    "revision": {
+     "inicio": "2026-11-29T12:30",
+     "fin": "2026-11-29T12:31"
+    }
+   },
+   "rondas_revision": 1,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "1.ª revisión 4,0/4,0 sin graves; 11 menores aplicados (4 válvulas en el paso, asiento tras el retén, martillo deslizante, enlaces 14/15, cadenas). Falta 2.ª revisión y mirar a ojo la leva doble del VVA en «Cómo funciona».",
+   "notas_revision": {
+    "mecanica": 3.5,
+    "ux": 4.0
+   },
+   "notas_revisora": {
+    "mecanica": 4.5,
+    "ux": 4.5
+   }
+  },
+  "crypton-valvulas": {
+   "lamina": "crypton-valvulas",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T12:24",
+     "fin": "2026-11-29T12:29"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-29T16:21",
+     "fin": "2026-11-29T16:29"
+    },
+    "validacion": {
+     "inicio": "2026-11-29T16:29",
+     "fin": "2026-11-29T16:30"
+    },
+    "mediciones": {
+     "inicio": "2026-11-29T16:30",
+     "fin": "2026-11-29T16:49"
+    },
+    "revision": {
+     "inicio": "2026-11-29T16:51",
+     "fin": "2026-11-29T16:52"
+    }
+   },
+   "rondas_revision": 1,
+   "rondas_correccion": 0,
+   "errores_revisoras": 0,
+   "piezas_3d": 0,
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {
+    "1": 4.5,
+    "2": 4.5,
+    "3": 4.5,
+    "4": 4.5,
+    "5": 4.5,
+    "7": 4.5,
+    "promedio": 4.72
+   },
+   "pct_seguro": 100,
+   "pct_certeza_total": null,
+   "pendientes": 2,
+   "explicacion": "Remapeo desde nmax-fig3 preparado en la sesión anterior; 1.ª revisora 3,5 por el juego vástago-guía (se cambia la guía, p. 4-22); 2.ª 4,5/4,5. El reloj total incluye la preparación de la sesión 10.",
+   "notas_revision": {
+    "mecanica": 4.5,
+    "ux": 4.5
+   }
+  },
+  "bws-freno": {
+   "lamina": "bws-freno",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T16:03",
+     "fin": "2026-11-29T16:07"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-29T16:08",
+     "fin": "2026-11-29T16:08"
+    },
+    "validacion": {
+     "inicio": "2026-11-29T16:08",
+     "fin": "2026-11-29T16:11"
+    },
+    "mediciones": {
+     "inicio": "2026-11-29T16:11",
+     "fin": "2026-11-29T16:14"
+    },
+    "revision": {
+     "inicio": "2026-11-29T16:23",
+     "fin": "2026-11-29T16:23"
+    }
+   },
+   "rondas_revision": 1,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": 3,
+   "explicacion": "1.ª revisión 3,0/3,5: el cáliper no tiene pasador de pastillas (cuelgan del soporte) y el orden era el de la hermana Honda; purgador antes de los pistones. Corregido. 2.ª 3,5/4,5 por una frase del Cuándo (cambiar líquido al abrir la pinza), aplicada; la revisora dijo que con eso sube a 4,5.",
+   "notas_revision": {
+    "mecanica": 3.5,
+    "ux": 4.5
+   }
+  },
+  "sport100-clutch": {
+   "lamina": "sport100-clutch",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T16:03",
+     "fin": "2026-11-29T16:07"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-29T16:07",
+     "fin": "2026-11-29T16:08"
+    },
+    "validacion": {
+     "inicio": "2026-11-29T16:08",
+     "fin": "2026-11-29T16:14"
+    },
+    "mediciones": {
+     "inicio": "2026-11-29T16:14"
+    },
+    "revision": {
+     "inicio": "2026-11-29T16:21",
+     "fin": "2026-11-29T16:22"
+    }
+   },
+   "rondas_revision": 1,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "2.ª revisión 4,6/4,7 (bajo 4,8) solo por 4 menores de fuentes y orden de arandelas, ya corregidos; queda el pendiente de cantidades de discos (AHO 4 y 4) y torques del manual de servicio, que no está disponible.",
+   "notas_revision": {
+    "mecanica": 4.0,
+    "ux": 4.2
+   },
+   "notas_revisora": {
+    "mecanica": 4.6,
+    "ux": 4.7,
+    "revision": 2
+   }
+  },
+  "fz30-freno": {
+   "lamina": "fz30-freno",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T16:12",
+     "fin": "2026-11-29T16:24"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-29T16:24",
+     "fin": "2026-11-29T16:26"
+    },
+    "mediciones": {
+     "inicio": "2026-11-29T16:26",
+     "fin": "2026-11-29T16:28"
+    },
+    "revision": {
+     "inicio": "2026-11-29T16:41",
+     "fin": "2026-11-29T16:41"
+    },
+    "revision_espera": {
+     "inicio": "2026-11-29T19:02"
+    }
+   },
+   "rondas_revision": 1,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "",
+   "notas_revision": {
+    "mecanica": 4.5,
+    "ux": 4.5
+   }
+  },
+  "sport100-carburador": {
+   "lamina": "sport100-carburador",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T16:16",
+     "fin": "2026-11-29T16:25"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-29T16:25",
+     "fin": "2026-11-29T16:29"
+    },
+    "validacion": {
+     "inicio": "2026-11-29T16:29",
+     "fin": "2026-11-29T16:36"
+    },
+    "mediciones": {
+     "inicio": "2026-11-29T16:36"
+    },
+    "revision_espera": {
+     "inicio": "2026-11-29T19:18",
+     "fin": "2026-11-29T19:21"
+    },
+    "revision": {
+     "inicio": "2026-11-29T19:21",
+     "fin": "2026-11-29T20:09"
+    }
+   },
+   "rondas_revision": 1,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "Mecánica 4,5 (< 4,8 de la base) tras 5 revisiones: la 5.ª ya no dejó graves y sus 3 menores (resortes del tornillo del ralentí, fallas propias de las mangueras 21 y 35) quedaron aplicados. Lo que falta es dato de fábrica que no hay (chiclé de alta, vueltas del aire, nivel de la flota): en pendientes.",
+   "notas_revisora": {
+    "mecanica": 3.5,
+    "ux": 3.5,
+    "revision": 2
+   },
+   "notas_revision": {
+    "mecanica": 4.5,
+    "ux": 4.5
+   }
+  },
+  "libero-freno": {
+   "lamina": "libero-freno",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T16:27",
+     "fin": "2026-11-29T16:29"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-29T16:30",
+     "fin": "2026-11-29T16:30"
+    },
+    "mediciones": {
+     "inicio": "2026-11-29T16:31",
+     "fin": "2026-11-29T16:35"
+    },
+    "revision": {
+     "inicio": "2026-11-29T18:57",
+     "fin": "2026-11-29T16:50"
+    }
+   },
+   "rondas_revision": 1,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "",
+   "notas_revision": {
+    "mecanica": 4.5,
+    "ux": 4.5
+   }
+  },
+  "crypton-transmision": {
+   "lamina": "crypton-transmision",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T16:49",
+     "fin": "2026-11-29T16:58"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-29T16:58",
+     "fin": "2026-11-29T17:06"
+    },
+    "validacion": {
+     "inicio": "2026-11-29T17:06",
+     "fin": "2026-11-29T17:07"
+    },
+    "mediciones": {
+     "inicio": "2026-11-29T17:07",
+     "fin": "2026-11-29T18:50"
+    },
+    "revision": {
+     "inicio": "2026-11-29T19:23",
+     "fin": "2026-11-29T19:26"
+    }
+   },
+   "rondas_revision": 2,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "Sin hermana: arte y Cómo funciona propios. 1.ª revisora 3,5 por cómo entran 2.ª/3.ª/4.ª (corregido); falta la 2.ª revisión.",
+   "notas_revision": {
+    "mecanica": 4.5,
+    "ux": 4.5
+   }
+  },
+  "boxer-rueda-trasera": {
+   "lamina": "boxer-rueda-trasera",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T17:00",
+     "fin": "2026-11-29T17:05"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-29T17:05",
+     "fin": "2026-11-29T17:07"
+    },
+    "validacion": {
+     "inicio": "2026-11-29T17:07",
+     "fin": "2026-11-29T17:09"
+    },
+    "mediciones": {
+     "inicio": "2026-11-29T17:09",
+     "fin": "2026-11-29T17:13"
+    },
+    "revision": {
+     "inicio": "2026-11-29T17:19",
+     "fin": "2026-11-29T17:20"
+    }
+   },
+   "rondas_revision": 1,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {
+    "1": 4.5,
+    "2": 4.5,
+    "3": 4,
+    "4": 4.5,
+    "5": 4.5,
+    "7": 4.5,
+    "promedio": 4.93
+   },
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": 3,
+   "explicacion": "Mecánica 4,2 < 4,8 en la 2.ª revisión: quedaban 8 menores (rastros de la barra de torsión y el O-ring de la Crypton, conecta cruzados); todos aplicados después. La 1.ª (3,0) halló refs 9-12 y 25-27 cruzadas por el remapeo: corregidas. Sin 3.ª revisión por tope de contexto.",
+   "revision_1": {
+    "mecanica": 3.0,
+    "ux": 3.5,
+    "hallazgos": 15,
+    "graves": 10,
+    "causa": "refs 9-12 y 25-27 cruzadas por el remapeo desde la Crypton; corregidas en el script"
+   },
+   "revision_2": {
+    "mecanica": 4.2,
+    "ux": 4.4,
+    "hallazgos": 8,
+    "graves": 0,
+    "aplicados": "todos en el script"
+   },
+   "notas_revision": {
+    "mecanica": 4.2,
+    "ux": 4.4
+   }
+  },
+  "nmax-fig2": {
+   "lamina": "nmax-fig2",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T17:06",
+     "fin": "2026-11-29T18:55"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-29T18:55",
+     "fin": "2026-11-29T18:57"
+    },
+    "validacion": {
+     "inicio": "2026-11-29T18:57",
+     "fin": "2026-11-29T19:03"
+    },
+    "mediciones": {
+     "inicio": "2026-11-29T19:03",
+     "fin": "2026-11-29T19:06"
+    }
+   },
+   "rondas_revision": 0,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "",
+   "notas_revision": {
+    "mecanica": 3.5,
+    "ux": 4.5
+   },
+   "notas_revisora": {
+    "mecanica": 4.5,
+    "ux": 4.5
+   }
+  },
+  "boxer-rueda-delantera": {
+   "lamina": "boxer-rueda-delantera",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T17:10"
+    }
+   },
+   "rondas_revision": 0,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": ""
+  },
+  "discover-freno": {
+   "lamina": "discover-freno",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T17:15",
+     "fin": "2026-11-29T17:17"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-29T17:17",
+     "fin": "2026-11-29T17:22"
+    }
+   },
+   "rondas_revision": 0,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "",
+   "notas_revision": {
+    "mecanica": 4.6,
+    "ux": 4.6
+   }
+  },
+  "bws-fig10": {
+   "lamina": "bws-fig10",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T19:02"
+    }
+   },
+   "rondas_revision": 0,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": ""
+  },
+  "nmax-fig9": {
+   "lamina": "nmax-fig9",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T19:07",
+     "fin": "2026-11-29T19:42"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-29T19:42",
+     "fin": "2026-11-29T20:16"
+    }
+   },
+   "rondas_revision": 0,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "2.ª sesión: dibujo del soporte y tubo corregido; 2.ª revisión 3,5 por el sensor de oxígeno (catálogo fig. 37) que faltaba desconectar; confirmación 4,5/4,5 sin graves. Tiempo alto por CPU saturada y relevos.",
+   "notas_revision": {
+    "mecanica": 4.5,
+    "ux": 4.5
+   }
+  },
+  "crypton-cambio": {
+   "lamina": "crypton-cambio",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T19:10",
+     "fin": "2026-11-29T19:30"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-29T19:20",
+     "fin": "2026-11-29T19:32"
+    },
+    "validacion": {
+     "inicio": "2026-11-29T19:32",
+     "fin": "2026-11-29T19:47"
+    },
+    "mediciones": {
+     "inicio": "2026-11-29T19:47",
+     "fin": "2026-11-29T19:56"
+    },
+    "revision": {
+     "inicio": "2026-11-29T20:22",
+     "fin": "2026-11-29T21:22"
+    }
+   },
+   "rondas_revision": 1,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "",
+   "notas_revision": {
+    "mecanica": 4.6,
+    "ux": 4.5
+   }
+  },
+  "victory-freno": {
+   "lamina": "victory-freno",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T19:21",
+     "fin": "2026-11-29T19:25"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-29T19:25",
+     "fin": "2026-11-29T20:24"
+    },
+    "validacion": {
+     "inicio": "2026-11-29T20:25",
+     "fin": "2026-11-29T20:30"
+    },
+    "revision_espera": {
+     "inicio": "2026-11-29T20:30",
+     "fin": "2026-11-29T21:04"
+    },
+    "revision": {
+     "inicio": "2026-11-29T21:06",
+     "fin": "2026-11-29T21:27"
+    }
+   },
+   "rondas_revision": 1,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "",
+   "notas_revision": {
+    "mecanica": 4.7,
+    "ux": 4.7
+   }
+  },
+  "cr4-freno": {
+   "lamina": "cr4-freno",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T19:22",
+     "fin": "2026-11-29T19:22"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-29T19:22",
+     "fin": "2026-11-29T19:30"
+    },
+    "validacion": {
+     "inicio": "2026-11-29T19:30",
+     "fin": "2026-11-29T19:32"
+    },
+    "mediciones": {
+     "inicio": "2026-11-29T19:32",
+     "fin": "2026-11-29T19:39"
+    },
+    "revision": {
+     "inicio": "2026-11-29T20:16"
+    }
+   },
+   "rondas_revision": 0,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "",
+   "notas_revision": {
+    "mecanica": 4.5,
+    "ux": 4.7
+   }
+  },
+  "hunk-freno": {
+   "lamina": "hunk-freno",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T19:32",
+     "fin": "2026-11-29T19:40"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-29T20:06",
+     "fin": "2026-11-29T20:15"
+    },
+    "validacion": {
+     "inicio": "2026-11-29T20:15",
+     "fin": "2026-11-29T21:13"
+    },
+    "mediciones": {
+     "inicio": "2026-11-29T21:13",
+     "fin": "2026-11-29T21:21"
+    },
+    "revision": {
+     "inicio": "2026-11-30T03:12",
+     "fin": "2026-11-30T03:12"
+    }
+   },
+   "rondas_revision": 2,
+   "rondas_correccion": 0,
+   "errores_revisoras": 0,
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "",
+   "notas_revision": {
+    "mecanica": 4.6,
+    "ux": 4.5
+   }
+  },
+  "cr4-rueda-trasera": {
+   "lamina": "cr4-rueda-trasera",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T19:40",
+     "fin": "2026-11-29T19:42"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-29T19:43",
+     "fin": "2026-11-29T20:09"
+    },
+    "validacion": {
+     "inicio": "2026-11-29T20:09",
+     "fin": "2026-11-29T20:49"
+    },
+    "mediciones": {
+     "inicio": "2026-11-29T20:49"
+    }
+   },
+   "rondas_revision": 0,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "",
+   "notas_revision": {
+    "mecanica": 4.5,
+    "ux": 4.5
+   }
+  },
+  "ns200-freno": {
+   "lamina": "ns200-freno",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T19:44",
+     "fin": "2026-11-29T20:00"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-29T20:20",
+     "fin": "2026-11-29T20:25"
+    },
+    "validacion": {
+     "inicio": "2026-11-29T20:27",
+     "fin": "2026-11-29T20:45"
+    },
+    "mediciones": {
+     "inicio": "2026-11-29T20:45",
+     "fin": "2026-11-29T20:53"
+    }
+   },
+   "rondas_revision": 0,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "",
+   "notas_revision": {
+    "mecanica": 4.6,
+    "ux": 4.4
+   }
+  },
+  "cb125f-rueda-trasera": {
+   "lamina": "cb125f-rueda-trasera",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T19:20"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-29T21:27",
+     "fin": "2026-11-29T21:33"
+    },
+    "validacion": {
+     "inicio": "2026-11-29T21:33"
+    },
+    "mediciones": {
+     "inicio": "2026-11-30T03:17",
+     "fin": "2026-11-30T03:29"
+    }
+   },
+   "rondas_revision": 0,
+   "rondas_correccion": 0,
+   "errores_revisoras": 0,
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "",
+   "notas_revision": {
+    "mecanica": 4.7,
+    "ux": 4.7
+   }
+  },
+  "xtz150-freno": {
+   "lamina": "xtz150-freno",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T20:42",
+     "fin": "2026-11-29T20:40"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-29T20:41",
+     "fin": "2026-11-29T21:24"
+    },
+    "validacion": {
+     "inicio": "2026-11-29T21:30",
+     "fin": "2026-11-29T21:35"
+    }
+   },
+   "rondas_revision": 0,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "",
+   "notas_revision": {
+    "mecanica": 4.5,
+    "ux": 4.5
+   }
+  },
+  "victory-carburador": {
+   "lamina": "victory-carburador",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-30T01:33",
+     "fin": "2026-11-30T01:35"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-30T01:35",
+     "fin": "2026-11-30T01:43"
+    },
+    "validacion": {
+     "inicio": "2026-11-30T01:43",
+     "fin": "2026-11-30T01:44"
+    },
+    "mediciones": {
+     "inicio": "2026-11-30T01:44",
+     "fin": "2026-11-30T01:48"
+    },
+    "revision_espera": {
+     "inicio": "2026-11-30T03:12",
+     "fin": "2026-11-30T03:27"
+    },
+    "revision": {
+     "inicio": "2026-11-30T03:34",
+     "fin": "2026-11-30T03:35"
+    }
+   },
+   "rondas_revision": 2,
+   "rondas_correccion": 0,
+   "errores_revisoras": 19,
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {
+    "1": 4.5,
+    "2": 4.5,
+    "3": 4.5,
+    "4": 4.5,
+    "5": 4.5,
+    "7": 4.5,
+    "promedio": 4.6
+   },
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [
+    "número de chiclés y nivel de flota",
+    "37 grifo vs leva choke del catálogo: confirmar en moto",
+    "función del buje 22",
+    "tornillos de la taza sin fila",
+    "kit 1 aprox.",
+    "3.ª revisión"
+   ],
+   "explicacion": "Mecánica 4,5 (< 4,8 de la CVT) por datos que el manual del propietario no trae: número de chiclés, nivel de flota, función del buje 22 y la 37 (catálogo «leva choke») tomada como grifo por el plano y la p. 25; cinco revisiones (3,0 → 3,5 → 4,0 → 3,5 → 4,5/4,5 sin graves).",
+   "notas_revision": {
+    "mecanica": 4.5,
+    "ux": 4.5
+   }
+  },
+  "ns200-clutch": {
+   "lamina": "ns200-clutch",
+   "fecha": "2026-11-29",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-29T20:44",
+     "fin": "2026-11-29T20:59"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-29T20:59",
+     "fin": "2026-11-29T21:23"
+    },
+    "validacion": {
+     "inicio": "2026-11-29T21:24"
+    },
+    "revision_espera": {
+     "inicio": "2026-11-30T01:33",
+     "fin": "2026-11-30T01:37"
+    },
+    "revision": {
+     "inicio": "2026-11-30T01:37",
+     "fin": "2026-11-30T03:16"
+    }
+   },
+   "rondas_revision": 1,
+   "rondas_correccion": 0,
+   "errores_revisoras": 0,
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "Tres revisoras: 1.ª 3,5/3,8 y 2.ª 3,5/4,0 por rastros de la hermana Apache (antibrinco, pines, arandela 4 detrás de la campana); 3.ª 4,6/4,6 sin graves. Medición final 4,8 sin bloqueantes. Revisión tardó por regenerar con un script desfasado (pisa corto/certezaDe): no volver a correrlo.",
+   "notas_revision": {
+    "mecanica": 4.6,
+    "ux": 4.6
+   },
+   "errores_revoras": 0
+  },
+  "bws-cvt": {
+   "lamina": "bws-cvt",
+   "fecha": "2026-11-29",
+   "fases": {},
+   "rondas_revision": 0,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "",
+   "notas_revision": {
+    "mecanica": 4.6,
+    "ux": 4.6
+   }
+  },
+  "crypton-eje-cambio": {
+   "lamina": "crypton-eje-cambio",
+   "fecha": "2026-11-30",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-30T01:12",
+     "fin": "2026-11-30T01:21"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-30T01:21",
+     "fin": "2026-11-30T01:26"
+    },
+    "validacion": {
+     "inicio": "2026-11-30T01:26",
+     "fin": "2026-11-30T01:28"
+    },
+    "mediciones": {
+     "inicio": "2026-11-30T01:28",
+     "fin": "2026-11-30T01:38"
+    },
+    "revision": {
+     "inicio": "2026-11-30T03:07",
+     "fin": "2026-11-30T03:08"
+    }
+   },
+   "rondas_revision": 3,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": 3,
+   "explicacion": "Catálogo 9 min por leer el manual traducido a máquina (desembrague en p. 4-50); dos revisiones extra: la 1.ª bajó por datos (torque del pedal, desembrague con discos) y la 2.ª por la compuerta de una marca sin toque a 390. Final 4,6/4,5 sin graves, medición 4,8.",
+   "notas_revision": {
+    "mecanica": 4.6,
+    "ux": 4.5
+   }
+  },
+  "apache-freno": {
+   "lamina": "apache-freno",
+   "fecha": "2026-11-30",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-30T03:31",
+     "fin": "2026-11-30T03:45"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-30T03:45",
+     "fin": "2026-11-30T03:51"
+    },
+    "validacion": {
+     "inicio": "2026-11-30T03:51",
+     "fin": "2026-11-30T03:53"
+    },
+    "mediciones": {
+     "inicio": "2026-11-30T03:53",
+     "fin": "2026-11-30T04:01"
+    },
+    "revision": {
+     "inicio": "2026-11-30T04:01",
+     "fin": "2026-11-30T04:09"
+    }
+   },
+   "rondas_revision": 1,
+   "rondas_correccion": 0,
+   "errores_revisoras": {
+    "graves": 5,
+    "menores": 21,
+    "tras_revision": 0
+   },
+   "piezas_3d": 2,
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {
+    "6": 4.5,
+    "8": 4.7,
+    "9": 4.3,
+    "10": 5.0,
+    "11": 4.7,
+    "12": 4.8,
+    "promedio": 4.67
+   },
+   "pct_seguro": 90,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "Lámina de 43 números armada juntando dos hermanas (cáliper de hunk-freno y bomba de crypton-bomba-freno) en un lienzo; los restos heredados costaron 3 rondas de revisión. Pasó la meta de 10 min por el tamaño (43 números, 16 pasos).",
+   "notas_revision": {
+    "mecanica": 3.5,
+    "ux": 4.0
+   },
+   "revisora": {
+    "mecanica": 4.5,
+    "ux": 4.5,
+    "rondas": [
+     "3.5/4.0",
+     "4.0/4.5",
+     "4.5/4.5"
+    ]
+   }
+  },
+  "xtz150-bomba-freno": {
+   "lamina": "xtz150-bomba-freno",
+   "fecha": "2026-11-30",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-30T03:34",
+     "fin": "2026-11-30T03:37"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-30T03:37",
+     "fin": "2026-11-30T03:39"
+    },
+    "validacion": {
+     "inicio": "2026-11-30T03:39",
+     "fin": "2026-11-30T03:40"
+    },
+    "mediciones": {
+     "inicio": "2026-11-30T03:40",
+     "fin": "2026-11-30T03:45"
+    },
+    "revision": {
+     "inicio": "2026-11-30T04:00",
+     "fin": "2026-11-30T04:00"
+    }
+   },
+   "rondas_revision": 3,
+   "rondas_correccion": 0,
+   "errores_revisoras": {
+    "graves": 0,
+    "menores": 1
+   },
+   "piezas_3d": [
+    "2",
+    "3"
+   ],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {
+    "promedio": 4.61
+   },
+   "pct_seguro": 100,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "Tres revisoras (3,0/3,5 → 3,5/3,5 → 4,6/4,6): fichas nuevas heredaron síntomas de la hermana vía plantillas --hermana; orden del desarme de la Crypton abría el circuito para cambiar la manigueta.",
+   "notas_revision": {
+    "mecanica": 4.6,
+    "ux": 4.6
+   }
+  },
+  "nmax-fig25": {
+   "lamina": "nmax-fig25",
+   "fecha": "2026-11-30",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-30T03:57",
+     "fin": "2026-11-30T04:01"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-30T04:01",
+     "fin": "2026-11-30T04:07"
+    },
+    "validacion": {
+     "inicio": "2026-11-30T04:07",
+     "fin": "2026-11-30T04:09"
+    },
+    "mediciones": {
+     "inicio": "2026-11-30T04:10"
+    },
+    "revision_espera": {
+     "inicio": "2026-11-30T04:10",
+     "fin": "2026-11-30T04:20"
+    },
+    "revision": {
+     "inicio": "2026-11-30T04:20",
+     "fin": "2026-11-30T04:32"
+    }
+   },
+   "rondas_revision": 1,
+   "rondas_correccion": 0,
+   "errores_revisoras": 0,
+   "piezas_3d": 0,
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": 100,
+   "pct_certeza_total": null,
+   "pendientes": [
+    "torques del perno del manubrio y de los tornillos del cable (sin manual de servicio)"
+   ],
+   "explicacion": "Mecánica 4,5 < 4,8 de la base: lo que queda (torques) depende del manual de servicio, que no está en la carpeta. Cuatro rondas de revisión por el acceso al cable (puños antes de las cubiertas; asiento, baúl y tapas antes de soltar el cable). La 1.ª medición final falló por tiempo con la CPU saturada (cayó al modelo v1); la 2.ª APRUEBA 4,8.",
+   "notas_revision": {
+    "mecanica": 4.5,
+    "ux": 4.5
+   }
+  },
+  "xtz150-rueda-trasera": {
+   "lamina": "xtz150-rueda-trasera",
+   "fecha": "2026-11-30",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-30T04:01",
+     "fin": "2026-11-30T04:05"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-30T04:05",
+     "fin": "2026-11-30T04:06"
+    },
+    "validacion": {
+     "inicio": "2026-11-30T04:06",
+     "fin": "2026-11-30T04:09"
+    },
+    "mediciones": {
+     "inicio": "2026-11-30T04:09",
+     "fin": "2026-11-30T04:19"
+    },
+    "revision": {
+     "inicio": "2026-11-30T04:29",
+     "fin": "2026-11-30T04:29"
+    }
+   },
+   "rondas_revision": 3,
+   "rondas_correccion": 0,
+   "errores_revisoras": {
+    "graves": 0,
+    "menores": 2
+   },
+   "piezas_3d": [
+    "6"
+   ],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {
+    "promedio": 4.61
+   },
+   "pct_seguro": 100,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "Tres revisoras (3,0/3,5 → 4,2/4,5 → 4,6/4,5): hermana Crypton con rin de aleación, porta sprocket, cauchos y barra de torsión; quedaron textos heredados y el orden eje/cadena.",
+   "notas_revision": {
+    "mecanica": 4.6,
+    "ux": 4.5
+   }
+  },
+  "apache-rueda-trasera": {
+   "lamina": "apache-rueda-trasera",
+   "fecha": "2026-11-30",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-30T04:16",
+     "fin": "2026-11-30T04:25"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-30T04:25",
+     "fin": "2026-11-30T04:34"
+    },
+    "validacion": {
+     "inicio": "2026-11-30T04:34",
+     "fin": "2026-11-30T04:34"
+    },
+    "mediciones": {
+     "inicio": "2026-11-30T04:34",
+     "fin": "2026-11-30T04:51"
+    },
+    "revision_espera": {
+     "inicio": "2026-11-30T04:34",
+     "fin": "2026-11-30T04:51"
+    },
+    "revision": {
+     "inicio": "2026-11-30T04:45",
+     "fin": "2026-11-30T04:51"
+    }
+   },
+   "rondas_revision": 2,
+   "rondas_correccion": 0,
+   "errores_revisoras": {
+    "graves": 4,
+    "menores": 17,
+    "tras_revision": 0
+   },
+   "piezas_3d": 2,
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {
+    "6": 5,
+    "8": 5.0,
+    "9": 4.3,
+    "10": 5.0,
+    "11": 4.7,
+    "12": 4.8,
+    "promedio": 4.8
+   },
+   "pct_seguro": 93,
+   "pct_certeza_total": 21,
+   "pendientes": [
+    "torques (eje, disco, sprocket): manual de servicio",
+    "segundo retén 12 sin ubicar",
+    "función exacta de 25 y 28",
+    "contenido del kit 30",
+    "espesor mínimo del disco"
+   ],
+   "explicacion": "Remapeo desde cb125f-rueda-trasera (64 %) + disco, válvula y protector propios; rin de aleación de la biblioteca. La 1.ª revisora (3,0/3,5) corrigió el orden: el manual cuelga el porta sprocket con la cadena (p. 114). Pasó la meta por la lectura del plano y del manual sin índice y la espera de dos revisoras.",
+   "revisora": {
+    "mecanica": 4.5,
+    "ux": 4.5,
+    "rondas": [
+     "3.0/3.5",
+     "4.5/4.5"
+    ]
+   },
+   "notas_revision": {
+    "mecanica": 3.0,
+    "ux": 3.5
+   }
+  },
+  "sport100-freno": {
+   "lamina": "sport100-freno",
+   "fecha": "2026-11-30",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-30T04:27",
+     "fin": "2026-11-30T04:30"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-30T04:30",
+     "fin": "2026-11-30T04:44"
+    },
+    "validacion": {
+     "inicio": "2026-11-30T04:44",
+     "fin": "2026-11-30T04:47"
+    },
+    "mediciones": {
+     "inicio": "2026-11-30T04:47",
+     "fin": "2026-11-30T04:59"
+    }
+   },
+   "rondas_revision": 0,
+   "rondas_correccion": 0,
+   "errores_revisoras": 10,
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": 5,
+   "explicacion": "Mecánica 4,5 (< 4,8 de la CVT): sin manual de servicio no hay torques ni espesor mínimo del forro; arandela 10 y tornillo 22 ubicados por el plano. «Cómo funciona» de tambor dibujado nuevo (no había ninguno en el piloto). Dos revisiones: 4,0/4,5 → 4,5/4,6 sin graves.",
+   "notas_revision": {
+    "mecanica": 4.5,
+    "ux": 4.6
+   }
+  },
+  "xtz150-clutch": {
+   "lamina": "xtz150-clutch",
+   "fecha": "2026-11-30",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-30T04:30",
+     "fin": "2026-11-30T04:34"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-30T04:34",
+     "fin": "2026-11-30T04:34"
+    },
+    "validacion": {
+     "inicio": "2026-11-30T04:34",
+     "fin": "2026-11-30T04:38"
+    },
+    "mediciones": {
+     "inicio": "2026-11-30T04:38",
+     "fin": "2026-11-30T04:47"
+    },
+    "revision": {
+     "inicio": "2026-11-30T04:59",
+     "fin": "2026-11-30T05:00"
+    }
+   },
+   "rondas_revision": 2,
+   "rondas_correccion": 0,
+   "errores_revisoras": {
+    "graves": 0,
+    "menores": 0
+   },
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {
+    "promedio": 4.61
+   },
+   "pct_seguro": 100,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "Tres revisoras (3,0/3,0 → 4,5/3,5 → 4,5/4,5): hermana Crypton semiautomática (centrífugo y pedal); hubo que redibujar el «Cómo funciona» (palanca del lado opuesto, manigueta, 5+4 discos) y rehacer el orden (placa de empuje con el plato, cuña del primario).",
+   "notas_revision": {
+    "mecanica": 4.5,
+    "ux": 4.5
+   }
+  },
+  "nmax-fig27": {
+   "lamina": "nmax-fig27",
+   "fecha": "2026-11-30",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-30T04:51",
+     "fin": "2026-11-30T04:59"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-30T04:59",
+     "fin": "2026-11-30T05:11"
+    },
+    "validacion": {
+     "inicio": "2026-11-30T05:11",
+     "fin": "2026-11-30T05:13"
+    },
+    "mediciones": {
+     "inicio": "2026-11-30T05:13",
+     "fin": "2026-11-30T05:31"
+    },
+    "revision_espera": {
+     "inicio": "2026-11-30T05:13",
+     "fin": "2026-11-30T05:25"
+    },
+    "revision": {
+     "inicio": "2026-11-30T05:25",
+     "fin": "2026-11-30T05:31"
+    }
+   },
+   "rondas_revision": 1,
+   "rondas_correccion": 0,
+   "errores_revisoras": {
+    "graves": 7,
+    "menores": 8,
+    "tras_confirmacion": 0
+   },
+   "piezas_3d": 0,
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {
+    "1": 4,
+    "2": 4,
+    "3": 4,
+    "4": 4,
+    "5": 4,
+    "7": 4,
+    "6": 4.5,
+    "8": 5.0,
+    "9": 4.3,
+    "10": 5.0,
+    "11": 4.7,
+    "12": 4.8,
+    "promedio": 4.72
+   },
+   "pct_seguro": 100,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "58 números en 3 páginas: el catálogo y la lectura del manual (acceso a la pisadera, pág. 9-8/9-9) pasaron del doble; la 1.ª revisión dio 3,5 por el resorte del caballete central (punto muerto mal explicado) y dos cadenas con la pieza equivocada; confirmación 4,5/4,5 sin graves. Mecánica 4,5 < 4,8 de la base: torques sin manual de servicio y lados deducidos del plano.",
+   "notas_revision": {
+    "mecanica": 4.5,
+    "ux": 4.5
+   }
+  },
+  "nmax-fig30": {
+   "lamina": "nmax-fig30",
+   "fecha": "2026-11-30",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-30T04:31",
+     "fin": "2026-11-30T04:35"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-30T04:35",
+     "fin": "2026-11-30T04:38"
+    },
+    "validacion": {
+     "inicio": "2026-11-30T04:38",
+     "fin": "2026-11-30T04:39"
+    },
+    "revision_espera": {
+     "inicio": "2026-11-30T04:40",
+     "fin": "2026-11-30T04:47"
+    },
+    "revision": {
+     "inicio": "2026-11-30T04:47",
+     "fin": "2026-11-30T04:48"
+    }
+   },
+   "rondas_revision": 1,
+   "rondas_correccion": 0,
+   "errores_revisoras": 0,
+   "piezas_3d": 0,
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": 100,
+   "pct_certeza_total": null,
+   "pendientes": [
+    "torques del rotor y del estator, medidas de las bobinas y voltaje de carga (sin manual de servicio)"
+   ],
+   "explicacion": "Mecánica 4,6 < 4,8 de la base: torques, medidas de las bobinas y voltaje de carga dependen del manual de servicio, que no está en la carpeta.",
+   "notas_revision": {
+    "mecanica": 4.6,
+    "ux": 4.6
+   }
+  },
+  "apache-carburador": {
+   "lamina": "apache-carburador",
+   "fecha": "2026-11-30",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-30T04:56",
+     "fin": "2026-11-30T05:00"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-30T05:00",
+     "fin": "2026-11-30T05:13"
+    },
+    "validacion": {
+     "inicio": "2026-11-30T05:13",
+     "fin": "2026-11-30T05:19"
+    },
+    "mediciones": {
+     "inicio": "2026-11-30T05:19",
+     "fin": "2026-11-30T05:25"
+    },
+    "revision": {
+     "inicio": "2026-11-30T05:25",
+     "fin": "2026-11-30T05:30"
+    }
+   },
+   "rondas_revision": 2,
+   "rondas_correccion": 0,
+   "errores_revisoras": {
+    "integrada_1": 14,
+    "integrada_2": 1,
+    "graves": 0
+   },
+   "piezas_3d": [
+    "13",
+    "11",
+    "26"
+   ],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {
+    "1": 4.5,
+    "2": 4.5,
+    "3": 4.5,
+    "4": 4.6,
+    "5": 4.5,
+    "7": 4.5,
+    "6": 5,
+    "8": 4.7,
+    "9": 4.3,
+    "10": 5.0,
+    "11": 4.7,
+    "12": 4.8,
+    "promedio": 4.6
+   },
+   "pct_seguro": 95,
+   "pct_certeza_total": null,
+   "pendientes": [
+    "Boquereles, ranura del pin, vueltas de la aguja de aire y rpm del ralentí: manual de servicio de la versión con carburador",
+    "Ref. 36 repite el código del flotador: confirmar el de la taza con TVS",
+    "Función de 15, 16, 17, 41 y 51"
+   ],
+   "explicacion": "Pasó la meta de 10 min: CPU compartida (previa 5 min, --final ~5 min) y arte propio de vacío (diafragma, campana, mariposa y «Cómo funciona» nuevo); 1.ª revisión 4,4/4,3 con 14 menores de texto, 2.ª 4,7/4,6.",
+   "notas_revision": {
+    "mecanica": 4.7,
+    "ux": 4.6
+   }
+  },
+  "sport100-rueda-trasera": {
+   "lamina": "sport100-rueda-trasera",
+   "fecha": "2026-11-30",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-30T05:03",
+     "fin": "2026-11-30T05:03"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-30T05:03",
+     "fin": "2026-11-30T05:06"
+    },
+    "validacion": {
+     "inicio": "2026-11-30T05:06",
+     "fin": "2026-11-30T05:07"
+    },
+    "mediciones": {
+     "inicio": "2026-11-30T05:07",
+     "fin": "2026-11-30T05:33"
+    }
+   },
+   "rondas_revision": 0,
+   "rondas_correccion": 0,
+   "errores_revisoras": 20,
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": 4,
+   "explicacion": "Mecánica 4,5 (< 4,8 de la CVT): sin manual de servicio no hay torques; bujes 20 y 28, retenedor 15 y tuerca grande 30 ubicados por el plano. Tres revisiones: 3,5/3,5 (buje 8 de lado, tuerca 30 en el ajuste) → 3,5/4,5 → 4,5/4,5 sin graves.",
+   "notas_revision": {
+    "mecanica": 4.5,
+    "ux": 4.5
+   }
+  },
+  "xtz150-admision": {
+   "lamina": "xtz150-admision",
+   "fecha": "2026-11-30",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-30T05:11",
+     "fin": "2026-11-30T05:22"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-30T05:22",
+     "fin": "2026-11-30T05:32"
+    },
+    "validacion": {
+     "inicio": "2026-11-30T05:32",
+     "fin": "2026-11-30T05:34"
+    },
+    "mediciones": {
+     "inicio": "2026-11-30T05:34",
+     "fin": "2026-11-30T05:43"
+    },
+    "revision": {
+     "inicio": "2026-11-30T05:43",
+     "fin": "2026-11-30T05:44"
+    }
+   },
+   "rondas_revision": 1,
+   "rondas_correccion": 0,
+   "errores_revisoras": 0,
+   "piezas_3d": 2,
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": 100,
+   "pct_certeza_total": null,
+   "pendientes": 4,
+   "explicacion": "Una lámina sobre la fig. 6 con el cuerpo del acelerador de la fig. 7 como contexto con ficha (el motor no une dos figuras). Remapeo desde crypton-admision (59 %); 1.ª revisora 3,5/4,0 por el sello 18 heredado como sello del filtro (es el de la tapa).",
+   "notas_revision": {
+    "mecanica": 4.5,
+    "ux": 4.5
+   }
+  },
+  "cb125f-carburador": {
+   "lamina": "cb125f-carburador",
+   "fecha": "2026-11-30",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-30T05:31",
+     "fin": "2026-11-30T05:34"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-30T05:34",
+     "fin": "2026-11-30T05:46"
+    },
+    "validacion": {
+     "inicio": "2026-11-30T05:46",
+     "fin": "2026-11-30T05:48"
+    },
+    "mediciones": {
+     "inicio": "2026-11-30T05:48",
+     "fin": "2026-11-30T05:57"
+    },
+    "revision": {
+     "inicio": "2026-11-30T05:57",
+     "fin": "2026-11-30T06:12"
+    }
+   },
+   "rondas_revision": 2,
+   "rondas_correccion": 0,
+   "errores_revisoras": {
+    "integrada_1": 9,
+    "integrada_2": 7,
+    "graves": 0
+   },
+   "piezas_3d": [
+    "15",
+    "2",
+    "34"
+   ],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {
+    "1": 4.5,
+    "2": 4.5,
+    "3": 4.5,
+    "4": 4.5,
+    "5": 4.5,
+    "7": 4.5,
+    "6": 5,
+    "8": 4.7,
+    "9": 4.3,
+    "10": 5.0,
+    "11": 4.7,
+    "12": 4.8,
+    "promedio": 4.6
+   },
+   "pct_seguro": 94,
+   "pct_certeza_total": null,
+   "pendientes": [
+    "Nivel del flotador, vueltas del tornillo de mezcla y aprietes: manual de servicio",
+    "Plazo del ralentí: cuadro gráfico sin leer",
+    "Función del collar 21",
+    "Membrana del pistón 15 no se vende aparte: confirmar"
+   ],
+   "explicacion": "Pasó la meta de 10 min: CPU compartida (previa ~1 min, cada --final 4-5 min; dos --final cayeron por tiempo de espera y se midió con medir_lamina directo: APRUEBA 4,75) y arte propio nuevo (cebador, corte de aire, soporte, calentador y arnés; 15 de 34 piezas sin hermana). 1.ª revisora 3,5/4,0 (paso 1 no soltaba múltiple, ducto ni manguera del tanque; palanca del estrangulador «vuelve sola», contra el manual) → 2.ª 4,5/4,5 sin graves. pct_seguro 94 < 100: la función de las refs. 5, 9 y 21 se deduce del plano (el catálogo solo da «SCREW SET A», «VALVE SET, AIR CUT» y «COLLAR, SETTING»).",
+   "notas_revision": {
+    "mecanica": 4.5,
+    "ux": 4.5
+   }
+  },
+  "nmax-fig14": {
+   "lamina": "nmax-fig14",
+   "fecha": "2026-11-30",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-30T05:32",
+     "fin": "2026-11-30T05:40"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-30T05:40",
+     "fin": "2026-11-30T05:46"
+    },
+    "validacion": {
+     "inicio": "2026-11-30T05:46",
+     "fin": "2026-11-30T05:51"
+    },
+    "mediciones": {
+     "inicio": "2026-11-30T05:51",
+     "fin": "2026-11-30T05:58"
+    },
+    "revision": {
+     "inicio": "2026-11-30T05:58",
+     "fin": "2026-11-30T06:09"
+    }
+   },
+   "rondas_revision": 1,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "Pasó la meta de 10 min (26): sin hermana, 11 piezas de arte propias, dos vueltas de bloqueantes en Cómo funciona a 360 px y una revisión con graves de dibujo (cauchos y buje del soporte) que obligó a repetir --final.",
+   "notas_revision": {
+    "mecanica": 4.5,
+    "ux": 4.5
+   }
+  },
+  "victory-clutch": {
+   "lamina": "victory-clutch",
+   "fecha": "2026-11-30",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-30T05:36",
+     "fin": "2026-11-30T05:50"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-30T05:50",
+     "fin": "2026-11-30T05:56"
+    },
+    "validacion": {
+     "inicio": "2026-11-30T05:56",
+     "fin": "2026-11-30T06:17"
+    },
+    "mediciones": {
+     "inicio": "2026-11-30T06:18",
+     "fin": "2026-11-30T06:37"
+    },
+    "revision_espera": {
+     "inicio": "2026-11-30T06:19",
+     "fin": "2026-11-30T06:30"
+    },
+    "revision": {
+     "inicio": "2026-11-30T06:37",
+     "fin": "2026-11-30T06:38"
+    }
+   },
+   "rondas_revision": 2,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": "",
+   "notas_revision": {
+    "mecanica": 4.0,
+    "ux": 4.2
+   }
+  },
+  "nmax-fig15": {
+   "lamina": "nmax-fig15",
+   "fecha": "2026-11-30",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-30T06:17",
+     "fin": "2026-11-30T06:30"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-30T06:30",
+     "fin": "2026-11-30T06:37"
+    },
+    "validacion": {
+     "inicio": "2026-11-30T06:37",
+     "fin": "2026-11-30T06:38"
+    },
+    "mediciones": {
+     "inicio": "2026-11-30T06:38"
+    }
+   },
+   "rondas_revision": 0,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": ""
+  },
+  "hunk-rueda-trasera": {
+   "lamina": "hunk-rueda-trasera",
+   "fecha": "2026-11-30",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-11-30T06:28",
+     "fin": "2026-11-30T06:37"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-11-30T06:37"
+    }
+   },
+   "rondas_revision": 0,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [],
+   "explicacion": ""
   }
  },
  "creacion_meta_min": 10,

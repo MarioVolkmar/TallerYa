@@ -1,0 +1,119 @@
+{
+ "nota": {
+  "mecanica": 3.5,
+  "ux": 3.5
+ },
+ "hallazgos": [
+  {
+   "gravedad": "grave",
+   "lado": "mecanica",
+   "categoria": "desarme-orden",
+   "texto": "Paso 6 dice que el cuerpo sale de «los pasadores del soporte», pero el pasador 10 va atornillado al cuerpo (plano y fichas) y se va con él; solo el perno 11 queda en el soporte.",
+   "campo": "pasos.5.t",
+   "reemplazar": "El cuerpo del cáliper se desliza fuera de los pasadores del soporte.",
+   "por": "El cuerpo se desliza hasta separarse: sale con su pasador y deja el perno atornillado en el soporte."
+  },
+  {
+   "gravedad": "grave",
+   "lado": "ux",
+   "categoria": "dibujo",
+   "texto": "Paso 6 (pasos.5.m): se mueven cuerpo (3,6,4a-5b) y soporte (3b,8), pero 7, 10 y 16 (del cuerpo) y 11 (del soporte) quedan flotando donde estaban. En pasos.5.m dar a 7, 10 y 16 el delta del cuerpo [-88,-126] y a 11 el del soporte [187,-138]; los deltas son acumulativos: reajustar pasos.6.m y pasos.9.m para que salgan visibles y sin solaparse."
+  },
+  {
+   "gravedad": "grave",
+   "lado": "ux",
+   "categoria": "dibujo",
+   "texto": "18 (sostén, placa en x560 y250) se ve armado como una platina dorada suelta sobre el disco, lejos de los tornillos 17; en el plano va bajo las dos cabezas, en las orejas de la barra. Dibujarlo uniendo las dos cabezas de 17, con sus dos agujeros coincidiendo, y revisar su recorrido en el paso 1."
+  },
+  {
+   "gravedad": "grave",
+   "lado": "ux",
+   "categoria": "etiqueta",
+   "texto": "Armado, la píldora «Pastillas» apunta a una línea punteada al borde del cáliper: 13 está oculta y 9 y 14 no responden armadas (aviso de la medición). Anclarla a algo visible y tocable (el pasador 14 dibujado sólido o las pastillas asomando junto al disco) que abra el grupo."
+  },
+  {
+   "gravedad": "menor",
+   "lado": "mecanica",
+   "categoria": "sinonimo",
+   "texto": "Título del paso 5 quedó con el nombre viejo: «presilla» ya no es 9 (es el resorte; las presillas son las 15).",
+   "campo": "pasos.4.t",
+   "reemplazar": "Soporte y presilla de las pastillas.",
+   "por": "Resorte y soporte de las pastillas."
+  },
+  {
+   "gravedad": "menor",
+   "lado": "mecanica",
+   "categoria": "rastro-hermana",
+   "texto": "Ficha 12 (soporte) habla de «Resorte flojo»: resto del cruce 9↔12.",
+   "campo": "fichas.12.arrastra.0",
+   "reemplazar": "Resorte flojo",
+   "por": "Soporte flojo o mal puesto"
+  },
+  {
+   "gravedad": "menor",
+   "lado": "mecanica",
+   "categoria": "sinonimo",
+   "texto": "Ficha 9 (resorte) la llama «Presilla oxidada»; se confunde con las presillas 15.",
+   "campo": "fichas.9.arrastra.0",
+   "reemplazar": "Presilla oxidada",
+   "por": "Resorte oxidado"
+  },
+  {
+   "gravedad": "menor",
+   "lado": "mecanica",
+   "categoria": "otro",
+   "texto": "«conecta» cruzado: fichas.10.conecta trae 7 y 11 y le falta 8 (su guardapolvo); fichas.11.conecta trae 8 y le falta 7. Dejar 10 → [8,3,11] y 11 → [7,3,10]."
+  },
+  {
+   "gravedad": "menor",
+   "lado": "mecanica",
+   "categoria": "desarme-orden",
+   "texto": "Paso 7 no dice cómo salen: el pasador se desenrosca del cuerpo y el perno del soporte.",
+   "campo": "pasos.6.t",
+   "reemplazar": "Dejan que el cáliper flote. Si un caucho está roto o duro, va nuevo.",
+   "por": "Desenrosca el pasador del cuerpo y el perno del soporte, y saca los cauchos; rotos o duros, van nuevos."
+  },
+  {
+   "gravedad": "menor",
+   "lado": "mecanica",
+   "categoria": "seguridad",
+   "texto": "Paso 3 no avisa que al armar van las dos presillas, que sujetan el pasador.",
+   "campo": "pasos.2.t",
+   "reemplazar": "Si está oxidado o doblado, va nuevo.",
+   "por": "Si está oxidado o doblado, va nuevo. <b>Al armar:</b> no ruedes sin las dos presillas puestas."
+  },
+  {
+   "gravedad": "menor",
+   "lado": "mecanica",
+   "categoria": "sinonimo",
+   "texto": "«Tapón del pasador» contradice su ficha («aparte del pasador de las pastillas»); el catálogo solo dice TAPON. Renombrar a «Tapón del cuerpo» en nombres.16, fichas.16.nombre y donde se repita."
+  },
+  {
+   "gravedad": "menor",
+   "lado": "ux",
+   "categoria": "jerga",
+   "texto": "«Soporte de las pastillas (presilla del soporte)» es largo y revive la palabra «presilla». Dejar «Soporte de las pastillas» en nombres.12 y fichas.12.nombre."
+  },
+  {
+   "gravedad": "menor",
+   "lado": "ux",
+   "categoria": "dibujo",
+   "texto": "12 es un rectángulo liso de 20×10 (en el plano es una lámina doblada con pestañas) y no se reconoce al desarmar; darle su forma y ocultarlo bien armado."
+  },
+  {
+   "gravedad": "menor",
+   "lado": "ux",
+   "categoria": "dibujo",
+   "texto": "Paso 2 pone «manguera»: false: la manguera desaparece mientras el texto pide no soltarla (se suelta en el paso 8). Mantenerla dibujada, colgando del cáliper, hasta el paso 8."
+  },
+  {
+   "gravedad": "menor",
+   "lado": "mecanica",
+   "categoria": "desarme-orden",
+   "texto": "Paso 12 no tiene acción de retirar el disco, solo el armado.",
+   "campo": "pasos.11.t",
+   "reemplazar": "<b>Disco.</b> ",
+   "por": "<b>Disco.</b> Sale del cubo. "
+  }
+ ]
+}

@@ -60,13 +60,14 @@ def cortar(m):
     ALETA = [(0.00, 0.80), (0.30, 0.80), (0.46, 0.70), (0.42, 0.60), (0.32, 0.52), (0.15, 0.55), (0.02, 0.65)]
     TAPA = [(-0.55, 0.78), (-0.25, 0.73), (-0.05, 0.70), (0.02, 0.62), (-0.10, 0.56), (-0.40, 0.58), (-0.55, 0.68)]
     m.regla("asiento.asiento", Y([pol(ASIENTO), 0.15 - az, ny + 0.2]))
+    # (revisión 28-nov: la agarradera va ANTES del colín; detrás quedaba vacía y salía del color de la moto)
+    m.regla("oscuro.agarradera", Y([banda(x, -1.0, -0.55), banda(y, 0.86, 1.0), az - 0.09]))
     m.regla("pintura.colin", Y([pol(COLA), 0.18 - az]))
     m.regla("pintura.aleta_tanque", Y([pol(ALETA), az - 0.10]))
     m.regla("pintura.tanque", Y([pol(TANQUE), 0.17 - az]))
     m.regla("pintura.tapa_lateral", Y([pol(TAPA), az - 0.06]))
     m.regla("plastico.portaplaca", Y([-0.92 - x, banda(y, 0.35, 0.72), 0.18 - az]))
     m.regla("plastico.guardabarros_tras", Y([banda(rt, 0.30, Rt + 0.07), banda(x, -0.85, -0.45), banda(y, 0.50, 0.75), 0.10 - az]))
-    m.regla("oscuro.agarradera", Y([banda(x, -1.0, -0.55), banda(y, 0.86, 1.0), az - 0.09]))
 
     # --- Mecanica a la vista
     ESCAPE = [(-0.76, 0.48), (-0.70, 0.54), (-0.40, 0.48), (-0.10, 0.36), (0.12, 0.26), (0.15, 0.17), (-0.05, 0.18), (-0.35, 0.24), (-0.76, 0.38)]

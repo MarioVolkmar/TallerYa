@@ -199,7 +199,7 @@ FICHAS = {
         "Es una malla que atrapa partículas metálicas y suciedad del aceite antes de que lleguen al motor.",
         "Límpiala en cada cambio de aceite.",
         ["Mucho residuo metálico en la malla (avísale al taller)"],
-        ["Lávala con gasolina o limpiador y sécala antes de instalarla", "Revisa el O-ring de la tapa"],
+        ["Lávala con limpiador (si usas gasolina: motor frío, al aire libre y lejos de llamas) y sécala antes de instalarla", "Revisa el O-ring de la tapa"],
         "media"),
     "OIL PUMP ASSY": _f(
         "Hace circular el aceite por todo el motor para lubricarlo y enfriarlo.",
@@ -218,11 +218,11 @@ FICHAS = {
         ["Grietas que dejan entrar aire sin filtrar"], ["Revisa que su tapa cierre bien"], "facil"),
     "THROTTLE BODY ASSY": _f(
         "Controla cuánto aire entra al motor según cuánto aceleras.",
-        "Límpialo cada 10.000 km aprox. o si el ralentí está inestable.",
+        "Límpialo cada 10.000 km (orientativo) o si el ralentí está inestable.",
         ["Ralentí que sube y baja", "La moto se apaga al soltar el acelerador"], ["Usa limpiador específico para cuerpos de aceleración"], "taller"),
     "INJECTOR": _f(
         "Rocía la gasolina dentro del motor en la cantidad exacta.",
-        "Limpieza cada 10.000 a 15.000 km aprox. o si hay fallas.",
+        "Limpieza cada 10.000 a 15.000 km (orientativo) o si hay fallas.",
         ["Tirones", "Consumo alto", "Arranque difícil"], ["Tanquea en estaciones de confianza: la gasolina sucia lo tapa"], "taller"),
     "STEPPING MOTOR": _f(
         "Controla las revoluciones cuando la moto está en ralentí.", "No tiene cambio periódico.",
@@ -261,7 +261,7 @@ FICHAS = {
         ["Pérdida lenta de aire"], ["Mantén puesta su tapita"], "taller"),
     "BEARING": _f(
         "Es el rodamiento (balinera) que permite que la rueda gire suave sobre su eje.",
-        "Revisa el juego cada 10.000 km. Se cambia si suena o tiene juego.",
+        "Revisa el juego cada 10.000 km (orientativo). Se cambia si suena o tiene juego.",
         ["Ruido o zumbido que aumenta con la velocidad", "Juego al mover la rueda de lado a lado"],
         ["Evita lavar con agua a presión directo en los ejes"], "taller"),
 
@@ -293,16 +293,16 @@ FICHAS = {
         ["La moto se hunde mucho al frenar", "Queda más baja adelante"], ["Si llevas parrillero seguido, puede convenir un resorte más firme"], "taller"),
     "SHOCK ABSORBER": _f(
         "Es el amortiguador trasero: absorbe los golpes y controla que la moto no rebote.",
-        "Revísalo cada 20.000 km (fugas y rebote), o antes si rebota o bota aceite; dura entre 20.000 y 40.000 km según el uso.",
+        "Revísalo cada 20.000 km (orientativo; fugas y rebote), o antes si rebota o bota aceite; dura entre 20.000 y 40.000 km según el uso.",
         ["La moto rebota después de un hueco", "Aceite en el cuerpo del amortiguador", "Golpe seco al pasar resaltos"],
         ["Ajusta la precarga si llevas parrillero o carga", "Cambia los dos al tiempo si la moto tiene doble amortiguador"],
         "media"),
     "ARM, REAR": _f(
         "Es el basculante: une la rueda trasera con la moto y le permite subir y bajar.",
-        "Engrasa sus bujes cada 10.000 km aprox.", ["Juego al mover la rueda trasera de lado", "Ruidos en curvas"], ["Revisa los bujes si la moto se siente floja atrás"], "taller"),
+        "Engrasa sus bujes cada 10.000 km (orientativo).", ["Juego al mover la rueda trasera de lado", "Ruidos en curvas"], ["Revisa los bujes si la moto se siente floja atrás"], "taller"),
     "BEARING, STEERING": _f(
         "Son los rodamientos de la dirección: permiten girar el manubrio suave.",
-        "Revísalos y engrásalos cada 10.000 a 15.000 km.",
+        "Revísalos y engrásalos cada 10.000 a 15.000 km (orientativo).",
         ["La dirección se siente pesada o \"con puntos\"", "Golpe al frenar fuerte", "La moto se va de lado en recta"],
         ["Si al girar el manubrio se siente un punto duro en el centro, revísalos"], "taller"),
     "RACE, BALL": _f(

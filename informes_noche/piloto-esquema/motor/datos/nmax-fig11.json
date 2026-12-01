@@ -13,7 +13,7 @@
   "laminaAria": "Dibujo de la tapa de la transmisión de la NMAX 155, con su tapa exterior, el filtro de la correa y las espumas. Cada grupo abre sus piezas.",
   "introFunciona": "Cómo respira la transmisión: el aire entra por el filtro, enfría la correa y sale.",
   "introCadenas": "Un filtro sucio o una tapa mal cerrada se notan en la correa.",
-  "introCuando": "Lo que pide el manual para la caja de la correa, y cada cuánto."
+  "introCuando": "Manual y consejos de taller."
  },
  "pie": "TallerYa · piloto de esquema v2 · 16-nov-2026 · solo local",
  "encuadreArmado": [
@@ -901,6 +901,7 @@
    "nombre": "Tapa de la transmisión",
    "cat": "COVER, CRANKCASE 1 · 1 pieza",
    "que": "La tapa de aluminio que cierra la caja de la correa por el lado izquierdo. Adelante tiene la toma de aire redonda, frente al [[11|filtro]].",
+   "corto": "Protege la correa y las poleas del agua y la mugre y guía el aire que las enfría. Es la tapa de aluminio del lado izquierdo.",
    "sirve": "Protege la correa, el variador y el clutch del agua y la mugre, y guía el aire que los enfría.",
    "sintomas": [
     "Ves polvo negro de la correa saliendo por la junta.",
@@ -942,10 +943,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ok"
    },
@@ -956,6 +953,7 @@
    "nombre": "Empaque de la tapa",
    "cat": "GASKET, CRANKCASE COVER 1 · 1 pieza",
    "que": "El cordón que sella la tapa de aluminio contra el motor.",
+   "corto": "No deja entrar agua ni polvo a la caja donde va la correa. Es un cordón de caucho que sella la tapa contra el motor.",
    "sirve": "No deja entrar agua ni polvo a la caja de la correa.",
    "sintomas": [
     "Hay agua o barro dentro de la caja al abrirla.",
@@ -993,10 +991,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1011,6 +1005,7 @@
    "nombre": "Pasador de centrado",
    "cat": "PIN, DOWEL · 1 pieza",
    "que": "Un pasador corto que entra en el motor y en la [[1|tapa]].",
+   "corto": "Centra la tapa para que su empaque asiente parejo. Es un pasador corto que entra en el motor y en la tapa de la transmisión.",
    "sirve": "Centra la tapa para que el [[2|empaque]] asiente parejo.",
    "sintomas": [
     "La tapa no cierra pareja o un tornillo no entra derecho."
@@ -1039,10 +1034,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1057,6 +1048,7 @@
    "nombre": "Tornillos de la tapa",
    "cat": "BOLT, FLANGE DEEP RECESS · 10 piezas",
    "que": "Diez tornillos con pestaña alrededor de la [[1|tapa de aluminio]].",
+   "corto": "Sostienen la tapa de aluminio de la transmisión bien cerrada. Son los tornillos que la rodean, al lado izquierdo del motor de la moto scooter.",
    "sirve": "Mantienen la pieza firme y en su sitio, con la presión justa.",
    "sintomas": [
     "Ves la pieza floja o con juego.",
@@ -1093,12 +1085,8 @@
     ]
    ],
    "certezaDe": {
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap",
-    "que": "ok"
+    "cuando": "ap"
    },
    "codigo": "95E32-06035",
    "rodar": "pronto",
@@ -1111,6 +1099,7 @@
    "nombre": "Respiradero de la caja",
    "cat": "BREATHER · 1 pieza",
    "que": "Un tapón de caucho con boquilla arriba de la [[1|tapa]], donde va el [[6|tubo de drenaje]].",
+   "corto": "Deja salir el aire caliente y la humedad de la caja de la correa sin que entre mugre. Es un tapón con boquilla arriba de la tapa.",
    "sirve": "Deja respirar la caja de la correa: sale el aire caliente y la humedad sin que entre mugre.",
    "sintomas": [
     "El tubo de drenaje está suelto o el tapón se ve rajado."
@@ -1140,10 +1129,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1158,6 +1143,7 @@
    "nombre": "Tubo de drenaje de la caja",
    "cat": "PIPE, DRAIN · 1 pieza",
    "que": "El tubo corto que sale del [[5|respiradero]]. El manual lo llama tubo colector de la caja de la correa.",
+   "corto": "Deja salir el agua y la mugre de la caja de la correa. Es un tubo corto que sale del respiradero; si ves agua, revisa el filtro.",
    "sirve": "Deja salir el agua y la mugre que se juntan en la caja. Si ves agua en él, el [[11|filtro]] también se ensució.",
    "sintomas": [
     "Ves agua o barro acumulado dentro del tubo.",
@@ -1196,10 +1182,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ok",
     "cuando": "ap"
    },
@@ -1243,12 +1225,8 @@
     ]
    ],
    "certezaDe": {
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap",
-    "que": "ok"
+    "cuando": "ap"
    },
    "codigo": "90467-11106",
    "rodar": "sigue",
@@ -1261,6 +1239,7 @@
    "nombre": "Tapa exterior de la transmisión",
    "cat": "COVER, CRANKCASE 3 · 1 pieza",
    "que": "La tapa de plástico negro que va encima de la de aluminio, con la rejilla de entrada de aire adelante. El manual la llama tapa del filtro de aire de la caja de la correa.",
+   "corto": "Lleva el aire limpio hacia el filtro, cubre la tapa de aluminio y baja el ruido. Es la tapa de plástico negro de más afuera.",
    "sirve": "Lleva el aire limpio al [[11|filtro]], tapa la de aluminio y, con sus espumas, baja el ruido de la transmisión.",
    "sintomas": [
     "Vibra o suena al pasar huecos.",
@@ -1300,10 +1279,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ok"
    },
@@ -1346,10 +1321,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1392,10 +1363,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1410,6 +1377,7 @@
    "nombre": "Filtro de la correa",
    "cat": "ELEMENT 1 · 1 pieza",
    "que": "Una esponja redonda aceitada, entre la tapa exterior y la toma de aire de la [[1|tapa de aluminio]].",
+   "corto": "Limpia el aire que enfría la correa; sin él, el polvo la gasta junto con las poleas. Es una esponja redonda entre las dos tapas.",
    "sirve": "Limpia el aire que enfría la correa. El variador lo aspira con sus aspas: sin filtro, el polvo gasta la correa y las poleas.",
    "sintomas": [
     "La esponja se ve negra o tiesa.",
@@ -1454,10 +1422,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ok",
     "cuando": "ok"
    },
@@ -1528,6 +1492,7 @@
    "nombre": "Tornillos de la tapa exterior",
    "cat": "BOLT 1 · 6 piezas",
    "que": "Seis tornillos que sujetan la [[8|tapa exterior]] de plástico.",
+   "corto": "Sujetan la tapa de plástico de la transmisión para que no vibre ni se caiga. Son los tornillos que la sostienen por fuera, al lado izquierdo.",
    "sirve": "Mantienen la pieza firme y en su sitio, con la presión justa.",
    "sintomas": [
     "Ves la pieza floja o con juego.",
@@ -1560,12 +1525,8 @@
     ]
    ],
    "certezaDe": {
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap",
-    "que": "ok"
+    "cuando": "ap"
    },
    "codigo": "B63-E5481-00",
    "rodar": "pronto",
@@ -1606,10 +1567,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1652,10 +1609,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1698,10 +1651,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1744,10 +1693,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1790,10 +1735,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1836,10 +1777,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1882,10 +1819,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1928,10 +1861,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1974,10 +1903,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2020,10 +1945,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2066,10 +1987,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2136,25 +2053,33 @@
  ],
  "cuando": [
   {
-   "que": "Correa: cambiar",
-   "cuando": "Cada <b>18.000 km</b>.",
+   "que": "Cambiar correa",
+   "cuando": "<b>Cada 18.000 km</b>.",
    "fuente": "Manual del propietario Yamaha NM-X 2022 B6Y4 (B6Y-F8199-S0), Yamaha Motor Argentina, sección 'Correa trapezoidal' (indicador V-BELT); consultado el 14-nov-2026 <span class=\"esq-s-ok\">Seguro</span>",
-   "tarea": "correa-cvt"
+   "tarea": "correa-cvt",
+   "plazo": "Cada 18.000 km",
+   "detalle": ""
   },
   {
-   "que": "Filtro de la correa: limpiar y aceitar",
-   "cuando": "Cada <b>6.000 km</b>; cámbialo si está roto o muy sucio. Más seguido con polvo o lluvia.",
-   "fuente": "Manual del propietario Yamaha NM-X 2022 (B6Y-F8199-S0): cuadro de mantenimiento (pág. 9-4) y «Limpieza del elemento del filtro de aire de la caja de la correa trapezoidal» (págs. 9-18 y 9-19). <span class=\"esq-s-ok\">Seguro</span>"
+   "que": "Limpiar y aceitar filtro de la correa",
+   "cuando": "<b>Cada 6.000 km</b>. Antes con polvo o lluvia; cámbialo si está roto o muy sucio.",
+   "fuente": "Manual del propietario Yamaha NM-X 2022 (B6Y-F8199-S0): cuadro de mantenimiento (pág. 9-4) y «Limpieza del elemento del filtro de aire de la caja de la correa trapezoidal» (págs. 9-18 y 9-19). <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "Cada 6.000 km",
+   "detalle": "Antes con polvo o lluvia; cámbialo si está roto o muy sucio."
   },
   {
-   "que": "Tubo de drenaje de la caja: revisar y limpiar",
-   "cuando": "Con cada limpieza del filtro y después de aguaceros o de lavar la moto.",
-   "fuente": "Manual del propietario, «Limpieza del tubo colector de la caja de la correa trapezoidal» (pág. 9-18), sin intervalo fijo; la frecuencia es práctica de taller. <span class=\"esq-s-ap\">Aproximado</span>"
+   "que": "Limpiar tubo de drenaje de la caja",
+   "cuando": "<b>Con cada limpieza del filtro</b>. Y después de aguaceros o de lavar la moto.",
+   "fuente": "Manual del propietario, «Limpieza del tubo colector de la caja de la correa trapezoidal» (pág. 9-18), sin intervalo fijo; la frecuencia es práctica de taller. <span class=\"esq-s-ap\">Aproximado</span>",
+   "plazo": "Con cada limpieza del filtro",
+   "detalle": "Y después de aguaceros o de lavar la moto."
   },
   {
-   "que": "Empaque de la tapa de aluminio",
-   "cuando": "Nuevo cada vez que se abre la tapa (cambio de correa).",
-   "fuente": "Práctica de taller. <span class=\"esq-s-ap\">Aproximado</span>"
+   "que": "Cambiar empaque de la tapa",
+   "cuando": "<b>Cada vez que se abre la tapa</b>. Va nuevo.",
+   "fuente": "Práctica de taller. <span class=\"esq-s-ap\">Aproximado</span>",
+   "plazo": "Cada vez que se abre la tapa",
+   "detalle": "Va nuevo."
   }
  ],
  "sujeta": {

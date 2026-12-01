@@ -1,0 +1,2039 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · lámina 16",
+  "titulo": "Carburador · Bajaj Boxer CT100",
+  "aviso": "Prototipo local. Dibujos propios de TallerYa; números de la fig. 16 del catálogo Auteco (carburador PB-16, versión TEC, desde marzo de 2006). Las fig. 16A y 16B (Keihin) son de versiones anteriores."
+ },
+ "visor": {
+  "titulo": "Carburador: cortina, aguja, chiclés y flota",
+  "sub": "Fig. 16 · 19 números · dibujo TallerYa"
+ },
+ "textos": {
+  "pestanasAria": "Qué ver del carburador",
+  "laminaAria": "Dibujo de lado del carburador de la Boxer CT100: paso del aire, torre de la cortina, taza y tornillos de ajuste. Cada número abre la ficha de su pieza.",
+  "introFunciona": "Cómo mezcla el carburador la gasolina con el aire, en seis pasos: la flota guarda el nivel y la cortina con su aguja dosifican.",
+  "introCadenas": "Tres fallas que empiezan chiquitas y terminan en una moto que no prende, se apaga o huele a gasolina.",
+  "introCuando": "Qué revisar y cuándo, según el manual del propietario y la práctica de taller."
+ },
+ "pie": "TallerYa · piloto del esquema · carburador Boxer CT100 · 16-nov-2026 · solo local",
+ "encuadreArmado": [
+  195,
+  120,
+  500,
+  389
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "-6 0 482 760",
+  "vbEscritorio": "0 0 900 440",
+  "pasos": [
+   {
+    "t": "<b>1 · Abres la llave.</b> La gasolina baja del tanque y entra por la [[29A|aguja de corte]], abierta porque la [[30|flota]] está abajo. La taza se va llenando.",
+    "s": {
+     "acel": 0,
+     "nivel": 0.45,
+     "entra": true,
+     "aire": false,
+     "estado": "Llenando la taza"
+    }
+   },
+   {
+    "t": "<b>2 · Taza llena.</b> La flota sube con la gasolina y empuja la aguja contra su asiento: cierra la entrada. Así el nivel queda siempre igual, como el flotador de un tanque de agua.",
+    "s": {
+     "acel": 0,
+     "nivel": 1,
+     "aire": false,
+     "estado": "Nivel justo: entrada cerrada"
+    }
+   },
+   {
+    "t": "<b>3 · Ralentí.</b> La [[15|cortina]] está casi cerrada. El aire que pasa por debajo chupa gasolina por el [[24|boquerel de baja]]: poca, la justa para unas 1.300 rpm.",
+    "s": {
+     "acel": 0.08,
+     "nivel": 1,
+     "baja": true,
+     "estado": "Ralentí"
+    }
+   },
+   {
+    "t": "<b>4 · Aceleras.</b> El cable sube la cortina y con ella la [[9A|aguja]]. Entra más aire y la aguja, que es cónica, destapa más el [[26A|chiclé]]: sale más gasolina en la misma proporción.",
+    "s": {
+     "acel": 0.5,
+     "nivel": 0.9,
+     "baja": true,
+     "alta": true,
+     "entra": true,
+     "estado": "Media aceleración"
+    }
+   },
+   {
+    "t": "<b>5 · A fondo.</b> La cortina queda arriba y la aguja casi afuera: ahora manda el tamaño del chiclé. El nivel baja un poco, la flota cae y la aguja de corte abre para reponer.",
+    "s": {
+     "acel": 1,
+     "nivel": 0.78,
+     "alta": true,
+     "entra": true,
+     "estado": "A fondo"
+    }
+   },
+   {
+    "t": "<b>6 · Aguja de corte gastada.</b> Ya no sella: la gasolina sigue entrando con la taza llena, rebosa y moja el motor. Huele a gasolina, la bujía se ahoga y el consumo sube.",
+    "s": {
+     "acel": 0.08,
+     "nivel": 1.15,
+     "baja": true,
+     "entra": true,
+     "rebose": true,
+     "estado": "Rebose de gasolina"
+    }
+   }
+  ]
+ },
+ "fuentes": {
+  "seguro": [
+   "Números, nombres, cantidades y códigos de las 22 referencias: catálogo de partes Auteco Bajaj Boxer CT100, fig. 16 «Carburador (TEC-S1D)», columna TEC.",
+   "Kits del catálogo: ref. 4 (kit del carburador), ref. 5 (empaques), ref. 6 (flota y aguja) y ref. 22 (sensor completo)."
+  ],
+  "aproximado": [
+   "Vista de lado, con el paso del aire horizontal y la torre vertical: proporciones a ojo, sin lámina hermana. Qué piezas trae cada kit sale de las líneas del plano.",
+   "Ralentí 1.300 rpm y la tabla de limpieza: manual del propietario de la CT 100 BS VI de India (otra versión, con cebador automático).",
+   "Función del imán y el cable del sensor (13, 14): práctica de taller; el catálogo no la describe."
+  ],
+  "lista": [
+   "Catálogo de partes Auteco Bajaj Boxer CT100 (2017), fig. 16.",
+   "Manual del propietario Bajaj CT 100 BS VI."
+  ]
+ },
+ "comun": {
+  "atras": [
+   0.5,
+   -0.32
+  ],
+  "sombra": "url(#cbSombra)",
+  "colores": {
+   "acero": "url(#cbAcero)"
+  }
+ },
+ "lamina": "sport100-carburador",
+ "moto": "boxer-ct100",
+ "figura": 16,
+ "catalogo": "boxer-ct100",
+ "intervalos": "auteco_bajaj_boxer_ct_100",
+ "arte": "sport100-carburador",
+ "refsFigura": [
+  "1A",
+  "x2",
+  "x3",
+  "4",
+  "31",
+  "6",
+  "18",
+  "19",
+  "x9",
+  "26A",
+  "33",
+  "15",
+  "x13",
+  "x14",
+  "x15",
+  "3",
+  "4A",
+  "9A",
+  "24",
+  "29A",
+  "30",
+  "22"
+ ],
+ "nombres": {
+  "1A": "cuerpo del carburador",
+  "x2": "aislador del carburador",
+  "x3": "o-ring del aislador",
+  "31": "empaques de la taza y la tapa",
+  "18": "tornillo de la mezcla",
+  "19": "tornillo del ralentí",
+  "x9": "tornillos del carburador",
+  "26A": "chiclé de alta",
+  "33": "tornillos de la taza",
+  "15": "cortina",
+  "x13": "imán del sensor",
+  "x14": "cable del sensor",
+  "x15": "tornillo del imán",
+  "3": "tapa del carburador",
+  "4A": "resorte de la cortina",
+  "9A": "aguja de la cortina",
+  "24": "boquerel de baja",
+  "29A": "aguja de corte de la flota",
+  "30": "flota"
+ },
+ "ordenChips": [
+  "1A",
+  "x2",
+  "x3",
+  "31",
+  "18",
+  "19",
+  "x9",
+  "26A",
+  "33",
+  "15",
+  "x13",
+  "x14",
+  "x15",
+  "3",
+  "4A",
+  "9A",
+  "24",
+  "29A",
+  "30"
+ ],
+ "ocultas": [
+  "4A",
+  "15",
+  "9A",
+  "26A",
+  "24",
+  "30",
+  "29A"
+ ],
+ "piezas": [
+  {
+   "id": "x9",
+   "n": "x9",
+   "anc": [
+    302,
+    282
+   ],
+   "et": [
+    -12,
+    -40
+   ],
+   "vis": "arm",
+   "arte": "arteTornillo2",
+   "args": [
+    297,
+    282,
+    -1,
+    50,
+    76
+   ]
+  },
+  {
+   "id": "33",
+   "n": "33",
+   "anc": [
+    372,
+    402
+   ],
+   "et": [
+    -36,
+    22
+   ],
+   "vis": "arm",
+   "arte": "arteTornTaza2",
+   "args": [
+    372,
+    398,
+    116
+   ]
+  },
+  {
+   "id": "1A",
+   "n": "1A",
+   "anc": [
+    330,
+    300
+   ],
+   "et": [
+    14,
+    -64
+   ],
+   "vis": "arm",
+   "arte": "arteCuerpo",
+   "args": [
+    430,
+    320
+   ]
+  },
+  {
+   "id": "32",
+   "n": "1A",
+   "anc": [
+    474,
+    440
+   ],
+   "et": [
+    48,
+    12
+   ],
+   "vis": "arm",
+   "arte": "arteTaza",
+   "args": [
+    430,
+    425
+   ]
+  },
+  {
+   "id": "x2",
+   "n": "x2",
+   "anc": [
+    262,
+    300
+   ],
+   "et": [
+    -40,
+    -30
+   ],
+   "vis": "arm",
+   "arte": "arteAislador",
+   "args": [
+    262,
+    320
+   ]
+  },
+  {
+   "id": "x3",
+   "n": "x3",
+   "anc": [
+    278,
+    350
+   ],
+   "et": [
+    -30,
+    40
+   ],
+   "vis": "arm",
+   "arte": "arteOringLado",
+   "args": [
+    278,
+    320
+   ]
+  },
+  {
+   "id": "31",
+   "n": "31",
+   "anc": [
+    484,
+    390
+   ],
+   "et": [
+    40,
+    -12
+   ],
+   "vis": "arm",
+   "arte": "arteAnilloH",
+   "args": [
+    430,
+    390,
+    54
+   ]
+  },
+  {
+   "id": "4A",
+   "n": "4A",
+   "anc": [
+    446,
+    242
+   ],
+   "et": [
+    40,
+    0
+   ],
+   "vis": "exp",
+   "comun": "resorte",
+   "p": {
+    "x": 430,
+    "y": 242,
+    "r": 14,
+    "largo": 46,
+    "vueltas": 7,
+    "eje": "vertical"
+   },
+   "oculto": true
+  },
+  {
+   "id": "15",
+   "n": "15",
+   "anc": [
+    452,
+    285
+   ],
+   "et": [
+    40,
+    0
+   ],
+   "vis": "exp",
+   "arte": "arteCortina",
+   "args": [
+    430,
+    285
+   ]
+  },
+  {
+   "id": "9A",
+   "n": "9A",
+   "anc": [
+    432,
+    330
+   ],
+   "et": [
+    40,
+    0
+   ],
+   "vis": "exp",
+   "arte": "arteAguja",
+   "args": [
+    430,
+    330
+   ]
+  },
+  {
+   "id": "26A",
+   "n": "26A",
+   "anc": [
+    440,
+    380
+   ],
+   "et": [
+    48,
+    0
+   ],
+   "vis": "exp",
+   "arte": "arteChicle",
+   "args": [
+    430,
+    384
+   ]
+  },
+  {
+   "id": "24",
+   "n": "24",
+   "anc": [
+    458,
+    372
+   ],
+   "et": [
+    40,
+    -10
+   ],
+   "vis": "exp",
+   "arte": "arteBoquerel",
+   "args": [
+    454,
+    382
+   ]
+  },
+  {
+   "id": "30",
+   "n": "30",
+   "anc": [
+    474,
+    432
+   ],
+   "et": [
+    48,
+    -24
+   ],
+   "vis": "exp",
+   "arte": "arteFlota",
+   "args": [
+    430,
+    432
+   ]
+  },
+  {
+   "id": "29A",
+   "n": "29A",
+   "anc": [
+    404,
+    396
+   ],
+   "et": [
+    -40,
+    0
+   ],
+   "vis": "exp",
+   "arte": "arteAgujaFlota",
+   "args": [
+    408,
+    396
+   ]
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "anc": [
+    410,
+    190
+   ],
+   "et": [
+    -50,
+    -22
+   ],
+   "vis": "arm",
+   "arte": "arteTapa",
+   "args": [
+    430,
+    196
+   ]
+  },
+  {
+   "id": "18",
+   "n": "18",
+   "anc": [
+    354,
+    372
+   ],
+   "et": [
+    -40,
+    10
+   ],
+   "vis": "arm",
+   "arte": "arteTornillo",
+   "args": [
+    360,
+    372,
+    1,
+    36,
+    1
+   ]
+  },
+  {
+   "id": "19",
+   "n": "19",
+   "anc": [
+    506,
+    262
+   ],
+   "et": [
+    30,
+    -20
+   ],
+   "vis": "arm",
+   "arte": "arteTornillo",
+   "args": [
+    500,
+    262,
+    -1,
+    38,
+    1
+   ]
+  },
+  {
+   "id": "x14",
+   "n": "x14",
+   "anc": [
+    630,
+    375
+   ],
+   "et": [
+    30,
+    10
+   ],
+   "vis": "arm",
+   "arte": "arteCable",
+   "args": [
+    600,
+    350
+   ]
+  },
+  {
+   "id": "x13",
+   "n": "x13",
+   "anc": [
+    575,
+    294
+   ],
+   "et": [
+    0,
+    -34
+   ],
+   "vis": "arm",
+   "arte": "arteIman",
+   "args": [
+    575,
+    300
+   ]
+  },
+  {
+   "id": "x15",
+   "n": "x15",
+   "anc": [
+    606,
+    300
+   ],
+   "et": [
+    30,
+    -20
+   ],
+   "vis": "arm",
+   "arte": "arteTornillo",
+   "args": [
+    600,
+    300,
+    -1,
+    14,
+    0,
+    6
+   ]
+  }
+ ],
+ "pasos": [
+  {
+   "t": "<b>Antes.</b> Motor frío, llave de gasolina en OFF y sin chispas cerca. Afloja la [[3|tapa]] y saca con el cable la [[15|cortina]], el [[4A|resorte]] y la [[9A|aguja]], sin doblarla. Al armar, la cortina entra en su guía, el acelerador vuelve solo y nada gotea.",
+   "m": {
+    "3": [
+     -280,
+     -86
+    ],
+    "4A": [
+     -280,
+     -42
+    ],
+    "15": [
+     -275,
+     -9
+    ],
+    "9A": [
+     -285,
+     23
+    ]
+   }
+  },
+  {
+   "t": "<b>Carburador fuera.</b> Suelta la manguera de gasolina sobre un trapo (sin chispas), el ducto del filtro y el [[x14|conector del sensor]]. Quita los [[x9|tornillos]]: el [[x2|aislador]] y su [[x3|o-ring]] quedan en el motor. Al armar, que no gotee.",
+   "m": {
+    "x9": [
+     -40,
+     -110
+    ],
+    "x2": [
+     -55,
+     -1
+    ],
+    "x3": [
+     -36,
+     7
+    ],
+    "x13": [
+     80,
+     -30
+    ],
+    "x15": [
+     100,
+     -30
+    ],
+    "x14": [
+     93,
+     8
+    ]
+   }
+  },
+  {
+   "t": "<b>Taza.</b> Lejos de chispas, vacía la gasolina en un recipiente. Quita los [[33|tornillos]] y baja la taza con su [[31|empaque]]. Agua o mugre en el fondo explican que se apague. Al armar: empaque nuevo y que no gotee.",
+   "m": {
+    "33": [
+     0,
+     190
+    ],
+    "32": [
+     0,
+     120
+    ],
+    "31": [
+     0,
+     62
+    ]
+   }
+  },
+  {
+   "t": "<b>Flota y aguja de corte.</b> Saca el pasador y levanta la [[30|flota]] con la [[29A|aguja]] colgada. Mira la punta de la aguja: con un escalón o rayas no sella y la taza rebosa.",
+   "m": {
+    "30": [
+     187,
+     12
+    ],
+    "29A": [
+     212,
+     -50
+    ]
+   }
+  },
+  {
+   "t": "<b>Chiclés.</b> Desenrosca el [[26A|chiclé de alta]] y el [[24|boquerel de baja]] con un destornillador justo. Límpialos con limpiador y aire, nunca con alambre: agranda el orificio.",
+   "m": {
+    "26A": [
+     -90,
+     110
+    ],
+    "24": [
+     -150,
+     112
+    ]
+   }
+  },
+  {
+   "t": "<b>Ajuste.</b> Cierra el [[18|tornillo de la mezcla]] suave, sin forzar, contando las vueltas y anótalas antes de sacarlo. Al armar: mismas vueltas, empaques nuevos, sin fugas y ralentí a 1.300 rpm en caliente con el [[19|tornillo del ralentí]].",
+   "m": {
+    "18": [
+     -51,
+     10
+    ],
+    "19": [
+     60,
+     -10
+    ]
+   }
+  }
+ ],
+ "textoArmado": "<b>Armado, fuera de la moto.</b> El carburador visto de lado: el aire entra por la derecha y sale al motor por la izquierda. Lo de adentro (cortina, aguja, chiclés y flota) no se ve: elige «Transparente» o tócalo en la lista.",
+ "fichas": {
+  "1A": {
+   "nombre": "Cuerpo del carburador",
+   "cat": "Carburador (PB-16) · 1 pieza",
+   "que": "El bloque de aluminio del carburador: el paso del aire, la torre de la cortina y los conductos de gasolina. Abajo lleva la taza.",
+   "sirve": "Junta el aire que entra del filtro con la gasolina de la taza y le manda la mezcla al motor.",
+   "sintomas": [
+    "La moto no prende o se apaga en ralentí.",
+    "Huele a gasolina cerca del carburador.",
+    "Gotea gasolina por la taza."
+   ],
+   "fallas": [
+    [
+     "mugre",
+     "La gasolina vieja deja barniz y tapa los conductos finos."
+    ],
+    [
+     "golpe",
+     "Una caída tuerce la torre y la cortina se pega."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Casi siempre basta limpiarlo y cambiar empaques; si la torre está rayada o torcida, se cambia completo.",
+   "dif": "taller",
+   "cuando": "Límpialo cuando la moto prenda mal o cada vez que limpies la taza.",
+   "arrastra": [
+    "conductos tapados → el [[24|boquerel de baja]] no chupa y el ralentí se cae"
+   ],
+   "conecta": [
+    "15",
+    "26A",
+    "30"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo boxer-ct100, fig. 16."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "DU121009"
+  },
+  "x2": {
+   "nombre": "Aislador del carburador",
+   "cat": "Insulador Carburador · 1 pieza",
+   "que": "El acople de caucho y plástico entre el carburador y la culata.",
+   "sirve": "Sella el paso de la mezcla y aísla el carburador del calor del motor para que la gasolina no hierva.",
+   "sintomas": [
+    "El ralentí sube y baja solo.",
+    "Se oye un silbido de aire con el motor prendido.",
+    "Ves grietas en el caucho."
+   ],
+   "fallas": [
+    [
+     "calor",
+     "El calor del motor endurece y raja el caucho."
+    ],
+    [
+     "apriete",
+     "Los tornillos muy apretados lo deforman."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Rajado deja entrar aire falso: no se repara.",
+   "dif": "facil",
+   "cuando": "Revísalo cada vez que saques el carburador.",
+   "arrastra": [
+    "rajado → entra aire falso y la mezcla queda pobre"
+   ],
+   "conecta": [
+    "x3",
+    "x9",
+    "1A"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo boxer-ct100, fig. 16."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "DU101057"
+  },
+  "x3": {
+   "nombre": "O-ring del aislador",
+   "cat": "Anillo Retén Múltiple Admisión · 1 pieza",
+   "que": "El anillo de caucho entre el aislador y el carburador.",
+   "sirve": "Sella la unión para que no entre aire sin pasar por el carburador.",
+   "sintomas": [
+    "Ralentí inestable.",
+    "Silbido en la unión del carburador."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Se aplana y endurece con el calor."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Es barato y viene en el kit de empaques: va nuevo siempre que lo desarmes.",
+   "dif": "facil",
+   "cuando": "Cámbialo cada vez que saques el carburador.",
+   "arrastra": [
+    "aplanado → aire falso y mezcla pobre"
+   ],
+   "conecta": [
+    "x2",
+    "1A"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo boxer-ct100, fig. 16."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "39128321"
+  },
+  "31": {
+   "nombre": "Empaques de la taza y la tapa",
+   "cat": "Kit Empaques Carburador · 1 pieza",
+   "que": "Los empaques de caucho: el de la taza (el grande) y el o-ring de la tapa de la cortina. Vienen en el kit de empaques.",
+   "sirve": "Sellan la taza para que no gotee gasolina y la tapa para que no entre agua ni mugre a la cortina.",
+   "sintomas": [
+    "Gotea gasolina por la unión de la taza.",
+    "Huele a gasolina con la moto parada."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "La gasolina los hincha o los endurece."
+    ],
+    [
+     "mal armado",
+     "Si queda mordido al cerrar la taza, gotea desde el primer día."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Un empaque que gotea gasolina es riesgo de incendio: va nuevo siempre que abras la taza.",
+   "dif": "taller",
+   "cuando": "Cámbialos cada vez que abras la taza.",
+   "arrastra": [
+    "empaque duro → gotea gasolina sobre el motor caliente"
+   ],
+   "conecta": [
+    "33",
+    "1A"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo boxer-ct100, fig. 16."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "36DU1204"
+  },
+  "18": {
+   "nombre": "Tornillo de la mezcla",
+   "cat": "Tornillo Carburador · 1 pieza",
+   "que": "El tornillo pequeño con resorte en el costado del cuerpo: regula el aire del circuito de baja (el manual lo llama tornillo de aire).",
+   "sirve": "Regula cuánta mezcla pasa en ralentí: al cerrarlo o abrirlo cambias qué tan rica queda la mezcla con la cortina casi cerrada.",
+   "sintomas": [
+    "El ralentí queda inestable después de una limpieza.",
+    "La moto se apaga al soltar el acelerador."
+   ],
+   "fallas": [
+    [
+     "mal ajuste",
+     "Alguien lo movió sin contar vueltas."
+    ],
+    [
+     "golpe",
+     "Apretarlo a fondo daña la punta y su asiento."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sano se vuelve a usar; si la punta está marcada, se cambia.",
+   "dif": "taller",
+   "cuando": "Ajústalo solo si el ralentí queda mal después de limpiar el carburador.",
+   "arrastra": [
+    "mal ajustado → el ralentí se cae o el motor queda rico"
+   ],
+   "conecta": [
+    "19",
+    "24"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo boxer-ct100, fig. 16."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "36DU1202"
+  },
+  "19": {
+   "nombre": "Tornillo del ralentí",
+   "cat": "Tornillo Carburador · 1 pieza",
+   "que": "El tornillo con resorte de la torre, con la cabeza moleteada para girarlo con los dedos.",
+   "sirve": "Topa la cortina para que no cierre del todo: fija las vueltas del motor en ralentí.",
+   "sintomas": [
+    "El motor se apaga en los semáforos.",
+    "El ralentí queda muy acelerado."
+   ],
+   "fallas": [
+    [
+     "vibración",
+     "Se va aflojando y el ralentí baja."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sano se vuelve a usar; el resorte lo mantiene en su sitio.",
+   "dif": "facil",
+   "cuando": "Ajusta el ralentí a 1.300 rpm aprox. con el motor caliente.",
+   "arrastra": [
+    "muy bajo → la moto se apaga al frenar"
+   ],
+   "conecta": [
+    "15",
+    "18"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo boxer-ct100, fig. 16."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "36DU1203"
+  },
+  "x9": {
+   "nombre": "Tornillos del carburador",
+   "cat": "Tornillo Carburador · 2 piezas",
+   "que": "Los dos tornillos que pasan por la brida del carburador y lo sujetan al motor.",
+   "sirve": "Aprietan el carburador contra el aislador para que no entre aire.",
+   "sintomas": [
+    "Silbido de aire en la unión.",
+    "El carburador se mueve con la mano."
+   ],
+   "fallas": [
+    [
+     "vibración",
+     "Se aflojan."
+    ],
+    [
+     "apriete",
+     "Pasarse de fuerza raja la brida de aluminio."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sanos se vuelven a usar, apretados parejo y sin exceso.",
+   "dif": "facil",
+   "cuando": "Revísalos cuando saques el carburador.",
+   "arrastra": [
+    "flojos → aire falso y ralentí inestable"
+   ],
+   "conecta": [
+    "x2",
+    "x3",
+    "1A"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo boxer-ct100, fig. 16."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "39167504"
+  },
+  "26A": {
+   "nombre": "Chiclé de alta",
+   "cat": "Difusor · 1 pieza · también en el kit ref. 4 (kit del carburador, 36DU1206)",
+   "que": "El chiclé de bronce con su difusor, debajo de la torre: el difusor es el tubo con huecos por donde entra la aguja.",
+   "sirve": "Mide la gasolina que pasa con media y mucha aceleración: el orificio calibrado pone el tope.",
+   "sintomas": [
+    "No tiene fuerza arriba y no pasa de cierta velocidad.",
+    "Se apaga al abrir el acelerador de golpe."
+   ],
+   "fallas": [
+    [
+     "mugre",
+     "La gasolina vieja o con agua lo tapa."
+    ],
+    [
+     "mal limpiado",
+     "Un alambre agranda el orificio y la mezcla queda rica."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Tapado se limpia con limpiador y aire; agrandado o rayado se cambia por uno del mismo número.",
+   "dif": "taller",
+   "cuando": "Límpialo cada vez que limpies la taza.",
+   "arrastra": [
+    "tapado → sin fuerza al acelerar"
+   ],
+   "conecta": [
+    "9A",
+    "24",
+    "1A"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo boxer-ct100, fig. 16."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "DU121028",
+   "forma3d": {
+    "partes": [
+     {
+      "tipo": "torno",
+      "perfil": "@chicle10",
+      "color": "#d9a441"
+     }
+    ]
+   }
+  },
+  "33": {
+   "nombre": "Tornillos de la taza",
+   "cat": "Tornillos Taza Carburador · 2 piezas",
+   "que": "Los dos tornillos que sujetan la taza al cuerpo del carburador.",
+   "sirve": "Aprietan la taza contra su empaque.",
+   "sintomas": [
+    "Gotea gasolina por la taza."
+   ],
+   "fallas": [
+    [
+     "apriete",
+     "Pasarse de fuerza barre la rosca del aluminio."
+    ],
+    [
+     "edad",
+     "La cabeza se daña con el destornillador equivocado."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sanos se vuelven a usar con un destornillador justo y apriete parejo.",
+   "dif": "taller",
+   "cuando": "Revísalos cada vez que abras la taza.",
+   "arrastra": [
+    "flojos → la taza gotea gasolina"
+   ],
+   "conecta": [
+    "31",
+    "1A"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo boxer-ct100, fig. 16."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "DD121171"
+  },
+  "15": {
+   "nombre": "Cortina",
+   "cat": "Cortina Carburador · 1 pieza",
+   "que": "El cilindro metálico que sube y baja dentro de la torre, colgado del cable del acelerador.",
+   "sirve": "Abre y cierra el paso del aire: con ella dosificas la potencia. Lleva la aguja en el centro.",
+   "sintomas": [
+    "El acelerador se queda pegado o vuelve lento.",
+    "Ralentí alto que no baja."
+   ],
+   "fallas": [
+    [
+     "mugre",
+     "Barniz de gasolina vieja en la torre."
+    ],
+    [
+     "desgaste",
+     "Rayas por polvo que entra sin filtro."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Pegada se limpia; rayada o con juego se cambia.",
+   "dif": "facil",
+   "cuando": "Revísala si el acelerador no vuelve solo.",
+   "arrastra": [
+    "pegada → el acelerador no cierra: peligro al frenar"
+   ],
+   "conecta": [
+    "3",
+    "4A",
+    "9A"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo boxer-ct100, fig. 16."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "DU121017",
+   "forma3d": {
+    "partes": [
+     {
+      "tipo": "torno",
+      "perfil": "@cortina12",
+      "color": "acero"
+     }
+    ]
+   }
+  },
+  "x13": {
+   "nombre": "Imán del sensor",
+   "cat": "Imán Swiche Gato Lateral · 1 pieza · también en el kit ref. 22 (sensor completo, DD111046)",
+   "que": "El imán pequeño que va con el sensor de posición del acelerador. El catálogo lo llama «imán swiche gato lateral».",
+   "sirve": "Junto con el sensor y su cable, le dice al encendido qué tanto acelera la moto.",
+   "sintomas": [
+    "Testigo del motor prendido.",
+    "La moto falla a media aceleración."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "Se suelta o se rompe al desarmar."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Roto no se repara: se pide solo o con el sensor completo.",
+   "dif": "taller",
+   "cuando": "Revísalo si el testigo del motor prende (si tu versión lo trae) o la moto falla a media aceleración.",
+   "arrastra": [
+    "suelto → el encendido no sabe cuánto aceleras"
+   ],
+   "conecta": [
+    "x14",
+    "x15"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo boxer-ct100, fig. 16."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "DH121101"
+  },
+  "x14": {
+   "nombre": "Cable del sensor",
+   "cat": "Instalación Eléctrica Carburador · 1 pieza · también en el kit ref. 22 (sensor completo, DD111046)",
+   "que": "El cable con sus conectores que sale del sensor del carburador.",
+   "sirve": "Lleva la señal del sensor al encendido.",
+   "sintomas": [
+    "Testigo del motor prendido.",
+    "Falla al acelerar al pasar baches."
+   ],
+   "fallas": [
+    [
+     "vibración",
+     "El conector se suelta o se sulfata."
+    ],
+    [
+     "roce",
+     "El cable se pela contra el chasis."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Un conector sucio se limpia; un cable pelado se cambia.",
+   "dif": "taller",
+   "cuando": "Revísalo si el testigo del motor prende (si tu versión lo trae) o la moto falla al pasar baches.",
+   "arrastra": [
+    "conector sulfatado → la moto falla al acelerar"
+   ],
+   "conecta": [
+    "x13",
+    "x15"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo boxer-ct100, fig. 16."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "DH121102"
+  },
+  "x15": {
+   "nombre": "Tornillo del imán",
+   "cat": "Tornillo · 1 pieza · también en el kit ref. 22 (sensor completo, DD111046)",
+   "que": "El tornillo pequeño que fija el imán del sensor.",
+   "sirve": "Mantiene el imán en su sitio.",
+   "sintomas": [
+    "El imán se mueve."
+   ],
+   "fallas": [
+    [
+     "vibración",
+     "Se afloja."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sano se vuelve a usar.",
+   "dif": "taller",
+   "cuando": "Revísalo cuando cambies el sensor.",
+   "arrastra": [
+    "flojo → se mueve el [[x13|imán]]"
+   ],
+   "conecta": [
+    "x13"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo boxer-ct100, fig. 16."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "39106204"
+  },
+  "3": {
+   "nombre": "Tapa del carburador",
+   "cat": "Tapa Carburador · 1 pieza",
+   "que": "La tapa roscada de la torre, con el codo por donde entra el cable del acelerador.",
+   "sirve": "Cierra la torre y guía el cable hasta la cortina.",
+   "sintomas": [
+    "El acelerador se siente duro.",
+    "Entra agua a la torre al lavar la moto."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "El codo se parte."
+    ],
+    [
+     "roscas",
+     "Se barre si la enroscas torcida."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sana se vuelve a usar con su o-ring en buen estado.",
+   "dif": "facil",
+   "cuando": "Revísala cuando saques la cortina.",
+   "arrastra": [
+    "rosca torcida → entra agua y mugre"
+   ],
+   "conecta": [
+    "15",
+    "4A",
+    "31"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo boxer-ct100, fig. 16."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "DU121022"
+  },
+  "4A": {
+   "nombre": "Resorte de la cortina",
+   "cat": "Resorte Carburador · 1 pieza · también en el kit ref. 4 (kit del carburador, 36DU1206)",
+   "que": "El resorte largo entre la tapa y la cortina.",
+   "sirve": "Empuja la cortina abajo para que el acelerador cierre solo al soltarlo.",
+   "sintomas": [
+    "El acelerador no vuelve solo.",
+    "El ralentí queda alto."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Se cansa y pierde fuerza."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si el acelerador no vuelve solo, es un riesgo al frenar: se cambia.",
+   "dif": "facil",
+   "cuando": "Revísalo cuando saques la cortina.",
+   "arrastra": [
+    "cansado → la cortina no cierra"
+   ],
+   "conecta": [
+    "15",
+    "3"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo boxer-ct100, fig. 16."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "DU121021"
+  },
+  "9A": {
+   "nombre": "Aguja de la cortina",
+   "cat": "Aguja Cortina Carburador · 1 pieza · también en el kit ref. 4 (kit del carburador, 36DU1206)",
+   "que": "La aguja cónica que cuelga de la cortina y entra en el difusor. Arriba tiene ranuras para su seguro.",
+   "sirve": "Al subir con la cortina destapa más el difusor, encima del chiclé: así la gasolina crece con el aire a media aceleración.",
+   "sintomas": [
+    "La moto tironea a media aceleración.",
+    "Humo negro o consumo alto."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se gasta por el roce con el difusor."
+    ],
+    [
+     "golpe",
+     "Se dobla al sacarla."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Doblada o gastada no se repara: va nueva, con el seguro en la misma ranura.",
+   "dif": "facil",
+   "cuando": "Revísala cuando saques la cortina.",
+   "arrastra": [
+    "gastada → mezcla rica a media aceleración"
+   ],
+   "conecta": [
+    "15",
+    "26A"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo boxer-ct100, fig. 16."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "DU121018",
+   "forma3d": {
+    "partes": [
+     {
+      "tipo": "torno",
+      "perfil": "@aguja18",
+      "color": "acero"
+     }
+    ]
+   }
+  },
+  "24": {
+   "nombre": "Boquerel de baja",
+   "cat": "Boquerel de Baja · 1 pieza · también en el kit ref. 4 (kit del carburador, 36DU1206)",
+   "que": "El chiclé delgado de bronce, al lado del de alta.",
+   "sirve": "Mide la gasolina del ralentí y del primer toque del acelerador.",
+   "sintomas": [
+    "La moto no queda prendida en ralentí.",
+    "Prende solo con el cebador."
+   ],
+   "fallas": [
+    [
+     "mugre",
+     "Es el orificio más fino: se tapa primero con gasolina vieja."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se limpia con limpiador y aire; si no queda limpio, se cambia.",
+   "dif": "taller",
+   "cuando": "Límpialo cada vez que limpies la taza.",
+   "arrastra": [
+    "tapado → la moto se apaga en ralentí"
+   ],
+   "conecta": [
+    "18",
+    "26A"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo boxer-ct100, fig. 16."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "DU121013"
+  },
+  "29A": {
+   "nombre": "Aguja de corte de la flota",
+   "cat": "Aguja Flota Carburador · 1 pieza · también en el kit ref. 6 (flota y aguja, 36DU1205)",
+   "que": "La aguja pequeña con punta de caucho que cuelga de la flota: es la válvula que corta la entrada de gasolina.",
+   "sirve": "Cuando la taza se llena, la flota la empuja contra su asiento y cierra el paso de gasolina.",
+   "sintomas": [
+    "Gotea gasolina por el rebose.",
+    "La moto se ahoga y huele a gasolina.",
+    "Bujía negra."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "La punta se marca y deja de sellar."
+    ],
+    [
+     "mugre",
+     "Un grano de mugre la deja abierta."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Marcada no sella: va nueva, mejor junto con la flota (vienen en el mismo kit).",
+   "dif": "taller",
+   "cuando": "Revísala cada vez que abras la taza.",
+   "arrastra": [
+    "no sella → la taza rebosa y moja el motor"
+   ],
+   "conecta": [
+    "30",
+    "1A"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo boxer-ct100, fig. 16."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "DD121168"
+  },
+  "30": {
+   "nombre": "Flota",
+   "cat": "Flota Carburador · 1 pieza · también en el kit ref. 6 (flota y aguja, 36DU1205)",
+   "que": "Los dos flotadores de plástico unidos, dentro de la taza.",
+   "sirve": "Suben con la gasolina y cierran la aguja de corte: guardan el nivel siempre igual.",
+   "sintomas": [
+    "La taza rebosa.",
+    "La moto se ahoga, la bujía sale negra y el consumo sube."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "El plástico se raja y le entra gasolina: pesa más y no sube."
+    ],
+    [
+     "desgaste",
+     "El pasador gasta su bisagra."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Una flota con gasolina adentro no se repara: va nueva con su aguja.",
+   "dif": "taller",
+   "cuando": "Revísala cada vez que abras la taza: sacúdela, no debe sonar líquido adentro.",
+   "arrastra": [
+    "rajada → no sube, la aguja no cierra y la taza rebosa"
+   ],
+   "conecta": [
+    "29A",
+    "1A"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo boxer-ct100, fig. 16."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "DU121015"
+  }
+ },
+ "cadenas": [
+  {
+   "t": "Agua en la gasolina",
+   "p": [
+    [
+     "1A",
+     "El agua pesa más que la gasolina y se va al fondo de la taza."
+    ],
+    [
+     "24",
+     "Tapa primero el boquerel de baja, el más fino: el ralentí se cae."
+    ],
+    [
+     "26A",
+     "Si sigue, llega al chiclé de alta: la moto se apaga al acelerar."
+    ]
+   ]
+  },
+  {
+   "t": "Aguja de corte rayada",
+   "p": [
+    [
+     "29A",
+     "La punta se marca con los años y deja de sellar."
+    ],
+    [
+     "30",
+     "Aunque la flota suba y empuje, la aguja rayada no sella: la taza rebosa."
+    ],
+    [
+     "31",
+     "Si además el empaque de la taza está duro, la gasolina gotea sobre el motor caliente: riesgo de incendio."
+    ]
+   ]
+  },
+  {
+   "t": "Aislador rajado",
+   "p": [
+    [
+     "x2",
+     "El caucho del aislador se raja con el calor del motor."
+    ],
+    [
+     "x3",
+     "Aunque el o-ring esté nuevo, el aire entra por la grieta del aislador sin pasar por el carburador."
+    ],
+    [
+     "18",
+     "La mezcla queda pobre: el ralentí sube y baja y ningún ajuste del tornillo lo arregla."
+    ]
+   ]
+  }
+ ],
+ "cuando": [
+  {
+   "que": "Filtro aire",
+   "cuando": "El manual de la CT 100 de India (otra versión) dice cada <b>15.000 km</b>; con el polvo de la ciudad, límpialo antes y cámbialo si está roto o empapado.",
+   "fuente": "Owner's Manual Bajaj CT 100 / CT 110 BS VI, Bajaj Auto India, cuadro de mantenimiento; consultado el 14-nov-2026 <span class=\"esq-s-ap\">Aproximado</span>",
+   "tarea": "filtro-aire"
+  },
+  {
+   "que": "Bujía",
+   "cuando": "Límpiala y calibra cada <b>10.000 km</b> y cámbiala a los <b>30.000 km</b> (manual de la CT 100 de India, otra versión); antes, si la moto prende mal.",
+   "fuente": "Owner's Manual Bajaj CT 100 / CT 110 BS VI, Bajaj Auto India, cuadro de mantenimiento, fila 8 'Spark plug clean & check gap' (CL,A a los 10.000 y 20.000 km; R a los 30.000); consultado el 14-nov-2026 <span class=\"esq-s-ap\">Aproximado</span>",
+   "tarea": "bujia"
+  },
+  {
+   "que": "Limpiar la taza del carburador",
+   "cuando": "En los mantenimientos de la tabla del manual («Carburettor float chamber cleaning»). En taller, también cuando la moto prenda mal o se apague.",
+   "fuente": "Manual del propietario Bajaj CT 100 BS VI (India, otra versión), tabla de mantenimiento, p. 30. Los km de esa fila no se leen del texto. <span class=\"esq-s-ap\">Aprox.</span>"
+  },
+  {
+   "que": "Revisar el ralentí",
+   "cuando": "Con el motor caliente: <b>1.300 ± 100 rpm</b>.",
+   "fuente": "Manual del propietario Bajaj CT 100 BS VI (India, otra versión), p. 5. <span class=\"esq-s-ap\">Aprox.</span>"
+  }
+ ],
+ "sujeta": {
+  "3": [
+   "4A",
+   "15",
+   "9A"
+  ],
+  "x9": [
+   "1A"
+  ],
+  "33": [
+   "32",
+   "31"
+  ],
+  "x15": [
+   "x13"
+  ]
+ },
+ "v2": {
+  "grupos": [
+   {
+    "id": "tapa",
+    "nombre": "Tapa, cortina y aguja",
+    "corto": "Cortina",
+    "piezas": [
+     "3",
+     "4A",
+     "15",
+     "9A"
+    ],
+    "torn": [],
+    "pasos": [
+     0
+    ],
+    "marca": [
+     362,
+     204
+    ]
+   },
+   {
+    "id": "montaje",
+    "nombre": "Montaje al motor",
+    "corto": "Montaje",
+    "piezas": [
+     "x2",
+     "x3"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillos del carburador",
+      "corto": "Tornillos",
+      "ids": [
+       "x9"
+      ],
+      "cant": 2
+     }
+    ],
+    "pasos": [
+     1
+    ],
+    "marca": [
+     262,
+     374
+    ]
+   },
+   {
+    "id": "sensor",
+    "nombre": "Sensor del acelerador",
+    "corto": "Sensor",
+    "piezas": [
+     "x13",
+     "x14"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillo del imán",
+      "corto": "Tornillo",
+      "ids": [
+       "x15"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     1
+    ],
+    "marca": [
+     612,
+     332
+    ]
+   },
+   {
+    "id": "cuerpo",
+    "nombre": "Cuerpo y taza",
+    "corto": "Taza",
+    "piezas": [
+     "1A",
+     "32",
+     "31"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillos de la taza",
+      "corto": "Tornillos",
+      "ids": [
+       "33"
+      ],
+      "cant": 2
+     }
+    ],
+    "pasos": [
+     2
+    ],
+    "marca": [
+     392,
+     452
+    ]
+   },
+   {
+    "id": "flota",
+    "nombre": "Flota y aguja de corte",
+    "corto": "Flota",
+    "piezas": [
+     "30",
+     "29A"
+    ],
+    "torn": [],
+    "pasos": [
+     3
+    ],
+    "marca": [
+     470,
+     440
+    ]
+   },
+   {
+    "id": "chicles",
+    "nombre": "Chiclés",
+    "corto": "Chiclés",
+    "piezas": [
+     "26A",
+     "24"
+    ],
+    "torn": [],
+    "pasos": [
+     4
+    ],
+    "marca": [
+     404,
+     368
+    ]
+   },
+   {
+    "id": "ajuste",
+    "nombre": "Tornillos de ajuste",
+    "corto": "Ajuste",
+    "piezas": [
+     "18",
+     "19"
+    ],
+    "torn": [],
+    "pasos": [
+     5
+    ],
+    "marca": [
+     508,
+     262
+    ]
+   }
+  ],
+  "con3d": [
+   "15",
+   "9A",
+   "26A"
+  ],
+  "toqueExtra": [
+   "29A"
+  ],
+  "inicio": "Piezas del carburador"
+ },
+ "carcasas": [
+  {
+   "id": "1A",
+   "transparente": 0.3,
+   "rayosx": 0.2
+  },
+  {
+   "id": "32",
+   "transparente": 0.3,
+   "rayosx": 0.2
+  }
+ ],
+ "kits": {
+  "4": [
+   "26A",
+   "4A",
+   "9A",
+   "24"
+  ],
+  "6": [
+   "29A",
+   "30"
+  ],
+  "22": [
+   "x13",
+   "x14",
+   "x15"
+  ]
+ },
+ "perfiles": {
+  "cortina12": [
+   [
+    0,
+    0
+   ],
+   [
+    11,
+    0
+   ],
+   [
+    11,
+    30
+   ],
+   [
+    0,
+    30
+   ]
+  ],
+  "aguja18": [
+   [
+    0,
+    0
+   ],
+   [
+    0.4,
+    0
+   ],
+   [
+    1.6,
+    22
+   ],
+   [
+    1.6,
+    32
+   ],
+   [
+    0,
+    32
+   ]
+  ],
+  "chicle10": [
+   [
+    0,
+    0
+   ],
+   [
+    3.5,
+    0
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    7
+   ],
+   [
+    2.5,
+    7
+   ],
+   [
+    2.5,
+    22
+   ],
+   [
+    0,
+    22
+   ]
+  ]
+ },
+ "pendientes": [
+  "Número del chiclé de alta y del boquerel de baja, vueltas del tornillo de la mezcla y nivel de la flota: sin manual de servicio de la Boxer CT100.",
+  "Función exacta del imán 13 («imán swiche gato lateral» en el catálogo) y del cable 14: sin dato en el manual.",
+  "El o-ring de la tapa (parte del kit 5) no se dibuja aparte: lo nombra la ficha 5. La taza va dibujada aparte (número 1, parte del carburador completo); el plano no le da número propio, y por eso el grupo «Cuerpo y taza» lista el 1 dos veces.",
+  "El extractor de catálogo no reconoce la fig. 16 por el «(TEC-S1D)» del título; se agregó con un parser del scratchpad."
+ ],
+ "hermana": "boxer-carburador",
+ "remapeo": {
+  "desde": "boxer-carburador",
+  "mapa": {
+   "1": "1A",
+   "1t": "32",
+   "5": "31",
+   "7": "18",
+   "8": "19",
+   "10": "26A",
+   "11": "33",
+   "12": "15",
+   "16": "3",
+   "17": "4A",
+   "18": "9A",
+   "19": "24",
+   "20": "29A",
+   "21": "30",
+   "2": "x2",
+   "3": "x3",
+   "9": "x9",
+   "13": "x13",
+   "14": "x14",
+   "15": "x15"
+  }
+ }
+}

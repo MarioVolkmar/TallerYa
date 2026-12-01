@@ -841,8 +841,8 @@
     conectar3D();
     // El contenido del cajón (filas de color, catálogo de calcas, calcas de fábrica) no se arma aquí: los colores
     // guardados ya los pinta el visor, y armarlo al cargar (las miniaturas de calcas esperan a la tarjeta gráfica,
-    // ocupada compilando el 3D) congelaba la página de 2 a 10 s en un celular. Se arma al acercarse al botón,
-    // al abrir el cajón o cuando la página queda libre.
+    // ocupada compilando el 3D) congelaba la página de 2 a 10 s en un celular. Se arma solo al acercarse al botón
+    // o al abrir el cajón: la mayoría de las visitas no personaliza.
     cajonListo = false;
     $("p-guardar").disabled = true;
     $("p-deshacer").disabled = true;
@@ -852,9 +852,6 @@
     // Quien se acerca al botón probablemente va a abrir el cajón: las esferas empiezan a dibujarse desde ya
     const precalentarCajon = () => { prepararCajon(); quererAcabados(); };
     ["pointerenter", "focus", "touchstart"].forEach((ev) => abrir.addEventListener(ev, precalentarCajon, { once: true, passive: true }));
-    // Si nadie se acerca, se arma igual cuando la página quede libre (y la tarjeta gráfica ya terminó con el 3D)
-    const enReposo = (fn, ms) => (window.requestIdleCallback ? requestIdleCallback(fn, { timeout: ms }) : setTimeout(fn, 200));
-    setTimeout(() => enReposo(prepararCajon, 4000), 3000);
     if (location.hash === "#personalizar") mostrarCajon(true);
   }
 

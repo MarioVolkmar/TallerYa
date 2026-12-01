@@ -25,22 +25,22 @@
       <small>Pico y placa</small>
       <b>{% if not moto.placa %}Sin placa{% elif not pyp.regla %}Sin rotación{% elif pyp.hoy %}Hoy tienes{% elif manana_pyp %}Mañana tienes{% else %}Hoy libre{% endif %}</b>
       {% if pyp.regla and moto.placa %}<em>{{ pyp.regla.horario }}</em>{% endif %}
-      {% if not moto.placa %}<a href="{{ url_editar_moto }}" class="dm-hoy-accion">Agregar placa →</a>
-      {% else %}<a href="{{ moto.get_absolute_url }}#pico-placa" class="dm-hoy-accion">Ver semana →</a>{% endif %}
+      {% if not moto.placa %}<a href="{{ url_editar_moto }}" class="dm-hoy-accion enlace-accion">Agregar placa <span aria-hidden="true">→</span></a>
+      {% else %}<a href="{{ moto.get_absolute_url }}#pico-placa" class="dm-hoy-accion enlace-accion">Ver semana <span aria-hidden="true">→</span></a>{% endif %}
     </li>
     <li class="{% if al_dia %}dm-bien{% else %}dm-mal{% endif %}">
       <small>Mantenimiento</small>
       <b>{% if al_dia %}Al día{% else %}{{ plan.urgentes|length }} por hacer{% endif %}</b>
-      <a href="#plan" class="dm-hoy-accion">Ver agenda →</a>
+      <a href="#plan" class="dm-hoy-accion enlace-accion">Ver agenda <span aria-hidden="true">→</span></a>
     </li>
     {% for doc in documentos %}
     <li class="{% if doc.estado == 'vencido' or doc.estado == 'urgente' %}dm-mal{% elif doc.estado == 'pronto' or not doc.vence %}dm-ojo{% else %}dm-bien{% endif %}">
       <small>{% if doc.clave == "tecno" %}Técnico-mecánica{% else %}SOAT{% endif %}</small>
       <b>{% if not doc.vence %}Sin fecha{% elif doc.estado == "vencido" %}Vencido{% elif doc.dias <= 30 %}Vence en {{ doc.dias }} día{{ doc.dias|pluralize }}{% else %}Al día{% endif %}</b>
       {% if doc.vence %}<em>{{ doc.vence|date:"j M Y" }}</em>{% endif %}
-      {% if not doc.vence %}<a href="{{ url_editar_moto }}" class="dm-hoy-accion">Registrar fecha →</a>
-      {% elif doc.estado == "vencido" or doc.estado == "urgente" %}<a href="{{ moto.get_absolute_url }}#documentos" class="dm-hoy-accion">Renovar →</a>
-      {% else %}<a href="{{ moto.get_absolute_url }}#documentos" class="dm-hoy-accion">Ver →</a>{% endif %}
+      {% if not doc.vence %}<a href="{{ url_editar_moto }}" class="dm-hoy-accion enlace-accion">Registrar fecha <span aria-hidden="true">→</span></a>
+      {% elif doc.estado == "vencido" or doc.estado == "urgente" %}<a href="{{ moto.get_absolute_url }}#documentos" class="dm-hoy-accion enlace-accion">Renovar <span aria-hidden="true">→</span></a>
+      {% else %}<a href="{{ moto.get_absolute_url }}#documentos" class="dm-hoy-accion enlace-accion">Ver <span aria-hidden="true">→</span></a>{% endif %}
     </li>
     {% endfor %}
   </ul>
@@ -83,7 +83,7 @@
           </div>
           {% endfor %}
         </div>
-        <a href="{% url 'garaje:gastos' moto.pk %}" class="btn btn-borde dm-btn-sec dm-pie-btn">Ver gastos y consumo →</a>
+        <a href="{% url 'garaje:gastos' moto.pk %}" class="enlace-accion dm-pie-btn">Ver gastos y consumo <span aria-hidden="true">→</span></a>
       </section>
     </div>
 

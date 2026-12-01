@@ -1,26 +1,59 @@
 {% extends "base.html" %}
-{% load seo %}
+{% load cache seo static %}
 {% block title %}{{ seo_titulo }}{% endblock %}
 {% block seo %}{% seo titulo=seo_titulo descripcion=seo_desc %}{% endblock %}
 {% block content %}
-<div class="dp max-w-5xl mx-auto mt-8">
+<div class="dp max-w-6xl mx-auto mt-8">
   <p class="etiqueta">Por moto</p>
-  <h1 class="titulo text-4xl md:text-5xl mt-3">Fallas y mantenimiento <span class="text-lava">de tu moto</span></h1>
-  <p class="dp-texto">Qué es lo que más le pasa a cada una de estas {{ total }} motos y cada cuánto hay que hacerle cada mantenimiento.</p>
+  <h1 class="titulo text-3xl md:text-5xl mt-3">Fallas y mantenimiento <span class="text-lava">de tu moto</span></h1>
+  <p class="dp-intro">{{ total }} motos: fallas comunes y mantenimiento.</p>
 
+  {# Sin JavaScript quedan ocultos y se ven todas las motos #}
+  <div class="mi-buscar" data-mi-buscar role="search" hidden>
+    <label class="sr-only" for="mi-texto">Busca tu moto</label>
+    <div class="mi-campo">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" id="mi-texto" placeholder="Busca tu moto: NKD, Boxer, NMAX" autocomplete="off" enterkeyhint="search">
+      <button type="button" class="mi-borrar" data-mi-borrar aria-label="Borrar la búsqueda" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="dp-filtro mi-tipos" role="group" aria-label="Filtrar por tipo">
+      <button type="button" data-tipo="" aria-pressed="true">Todas</button>
+      {% for clave, nombre in tipos %}<button type="button" data-tipo="{{ clave }}" aria-pressed="false">{{ nombre }}</button>
+      {% endfor %}
+    </div>
+    <p class="sr-only" aria-live="polite" data-mi-cuenta></p>
+  </div>
+
+  {% cache 3600 motos_tarjetas llave "plegadas1" %}
+  {% include "garaje/motos_publico/_iconos_tipo.html" %}
   {% for marca, lista in marcas %}
-  <section class="dp-marca" aria-labelledby="mp-marca-{{ forloop.counter }}">
-    <h2 class="dp-marca-titulo" id="mp-marca-{{ forloop.counter }}">{{ marca }}</h2>
-    <ul class="dp-motos">
-      {% for l in lista %}<li><a href="{{ l.url_publica }}" class="dp-moto">{{ l.nombre }}<small>{{ l.cilindraje }} cc</small></a></li>{% endfor %}
+  <details class="dp-marca seccion-pleg mi-marca" data-mi-marca>
+    <summary class="seccion-resumen"><h2 class="dp-marca-titulo">{{ marca }}</h2><span class="seccion-dato mi-marca-n">{{ lista|length }} moto{{ lista|length|pluralize }}</span><span class="seccion-chevron" aria-hidden="true"></span></summary>
+    <ul class="mi-motos">
+      {% for l in lista %}<li data-tipo="{{ l.tipo }}" data-nombre="{{ marca }} {{ l.nombre }}">
+        <a href="{{ l.url_publica }}" class="mi-moto">
+          <svg class="mi-icono" viewBox="0 0 48 30" aria-hidden="true"><use href="#mi-{{ l.tipo }}"/></svg>
+          <span class="mi-texto"><span class="mi-nombre">{{ l.nombre }}</span>
+          <span class="mi-ficha">{{ l.cilindraje }} cc · {{ l.tipo_corto }}</span></span>
+          {% if "3D" in l.tiene %}<svg class="mi-extra" viewBox="0 0 24 24" role="img" aria-label="Con 3D"><title>Con modelo 3D</title><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/></svg>{% endif %}
+        </a>
+      </li>{% endfor %}
     </ul>
-  </section>
+  </details>
   {% endfor %}
+  {% endcache %}
+
+  <div class="mi-vacio" data-mi-vacio hidden>
+    {% include "parciales/vacio.html" with tam="chico" id="chispa-vacio-motos" %}
+    <p>No encontramos esa moto en las guías.</p>
+    <button type="button" class="btn btn-borde text-xs px-5 py-3" data-mi-limpiar>Ver todas las motos</button>
+  </div>
 
   <aside class="dp-cta mb-12">
-    <p><strong>¿Quieres que te avisemos?</strong> Agrega tu moto al garaje y te decimos qué toca según los kilómetros.</p>
+    <p><strong>¿Te avisamos?</strong> Agrega tu moto y te decimos qué toca.</p>
     <a href="{% url 'garaje:agregar' %}" class="btn btn-lava text-xs px-6 py-3">Agregar mi moto</a>
   </aside>
 </div>
+<script src="{% static 'garaje/js/motos-indice.js' %}" defer></script>
 {{ ld }}
 {% endblock %}

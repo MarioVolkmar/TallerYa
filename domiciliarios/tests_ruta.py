@@ -1,5 +1,7 @@
 """TallerYa Ruta integrado a la página: verificación de domiciliario (flujo, permisos, borrado, renovación), moto de
 trabajo, registro, avisos, cupones y bandera apagada."""
+from importlib import import_module
+from django.apps import apps
 import io
 import tempfile
 from datetime import timedelta
@@ -287,7 +289,7 @@ class MotoDeTrabajoTests(Base):
     def test_interruptor_y_plan_intensivo(self):
         self.perfil.delete()
         r = self.client.get(self.moto.get_absolute_url())
-        self.assertContains(r, "La uso para trabajar")
+        self.assertContains(r, 'id="uso-moto"')
         self.assertNotContains(r, "data-dm-ruta")
         self.assertFalse(getattr(calcular_plan(Moto.objects.get(pk=self.moto.pk)), "de_trabajo", False))
         self.client.post(reverse("domiciliarios:moto_trabajo", args=[self.moto.pk]), {"valor": "1"})
@@ -372,6 +374,57 @@ class RegistroEIntegracionTests(Base):
         self.assertTrue(nuevo)
 
 
+class UnSoloDatoTests(Base):
+    """«¿Cómo la usas?» y «La uso para trabajar» son el mismo dato: lo que se elige en un lado se ve en el otro."""
+
+    def _estado(self):
+        moto = Moto.objects.get(pk=self.moto.pk)
+        perfil = PerfilDomiciliario.objects.filter(motociclista=self.motero).first()
+        return moto.perfil_uso, perfil and perfil.moto_id, bool(getattr(calcular_plan(moto), "de_trabajo", False))
+
+    def _switch_del_garaje(self):
+        html = self.client.get(reverse("garaje:garaje") + "?lista=1").content.decode()
+        return 'role="switch" aria-checked="true"' in html
+
+    def test_elegirlo_en_la_ficha_prende_el_interruptor_y_ruta(self):
+        self.client.post(reverse("garaje:cambiar_uso", args=[self.moto.pk]), {"perfil_uso": "ciudad"})
+        self.assertEqual(self._estado(), ("ciudad", None, False))
+        self.assertFalse(self._switch_del_garaje())
+        self.client.post(reverse("garaje:cambiar_uso", args=[self.moto.pk]), {"perfil_uso": "trabajo"})
+        self.assertEqual(self._estado(), ("trabajo", self.moto.pk, True))
+        self.assertTrue(self._switch_del_garaje())
+
+    def test_el_interruptor_cambia_el_uso_de_la_ficha(self):
+        url = reverse("domiciliarios:moto_trabajo", args=[self.moto.pk])
+        self.client.post(url, {"valor": "0"})
+        self.assertEqual(self._estado(), ("", None, False))
+        self.client.post(url, {"valor": "1"})
+        self.assertEqual(self._estado(), ("trabajo", self.moto.pk, True))
+        self.assertContains(self.client.get(self.moto.get_absolute_url()), "Uso: <strong>Trabajo o domicilios</strong>")
+
+    def test_elegir_la_moto_en_ruta_la_marca_de_trabajo(self):
+        Moto.objects.filter(pk=self.moto.pk).update(perfil_uso="ciudad")
+        perfil = PerfilDomiciliario.objects.get(motociclista=self.motero)
+        perfil.moto = Moto.objects.get(pk=self.moto.pk)
+        perfil.save()
+        self.assertEqual(self._estado(), ("trabajo", self.moto.pk, True))
+
+    def test_ruta_pasa_a_otra_moto_de_trabajo(self):
+        otra = Moto.objects.create(motociclista=self.motero, linea=self.linea, modelo=2021, km_inicial=1, km_actual=1,
+                                   perfil_uso="trabajo")
+        self.client.post(reverse("garaje:cambiar_uso", args=[self.moto.pk]), {"perfil_uso": "carretera"})
+        self.assertEqual(PerfilDomiciliario.objects.get(motociclista=self.motero).moto_id, otra.pk)
+
+    def test_migracion_conserva_lo_elegido(self):
+        unificar = import_module("domiciliarios.migrations.0004_uso_trabajo_un_solo_dato").unificar
+        Moto.objects.filter(pk=self.moto.pk).update(perfil_uso="ciudad")
+        unificar(apps, None)
+        self.assertEqual(self._estado(), ("trabajo", self.moto.pk, True))
+        PerfilDomiciliario.objects.update(moto=None)
+        unificar(apps, None)
+        self.assertEqual(self._estado(), ("trabajo", self.moto.pk, True))
+
+
 @override_settings(DOMICILIARIOS_ACTIVO=False)
 class BanderaApagadaRutaTests(Base):
     def test_nada_de_ruta_aparece_ni_responde(self):
@@ -401,7 +454,7 @@ class AccionesSinDatosTests(Base):
     def test_mi_ruta_y_franja_sin_placa(self):
         Moto.objects.filter(pk=self.moto.pk).update(placa="", soat_vence=None)
         r = self.client.get(reverse("domiciliarios:panel"))
-        for texto in ("Agregar placa →", "Ver agenda →", "Registrar fecha →", "Verificarme", "Ver gastos y consumo →", "Ajustes"):
+        for texto in ("Agregar placa", "Ver agenda", "Registrar fecha", "Verificarme", "Ver gastos y consumo", "Ajustes"):
             self.assertContains(r, texto)
         r = self.client.get(self.moto.get_absolute_url())
         self.assertContains(r, "Agrega la placa para ver tu pico y placa")
@@ -475,7 +528,7 @@ class UsoTrabajoTests(Base):
         self.assertContains(r, "Plan con cambios más seguidos (~70 km/día)")
         self.assertContains(r, "Únete a TallerYa Ruta gratis")
         self.assertContains(r, reverse("domiciliarios:inicio"))
-        self.assertContains(r, "dm-trabajo-switch")
+        self.assertNotContains(r, "dm-trabajo-switch")  # un solo control: «¿Cómo la usas?»
         self.assertNotContains(r, "dm-invita")
         self.assertNotContains(r, "plan-nota-trabajo")
         self.assertNotContains(r, "data-dm-ruta")
@@ -492,5 +545,5 @@ class UsoTrabajoTests(Base):
         r = self.client.get(self.moto.get_absolute_url())
         self.assertNotContains(r, "Únete a TallerYa Ruta")
         self.assertNotContains(r, "Plan con cambios más seguidos")
-        self.assertContains(r, "¿La usas para trabajar?")
-        self.assertContains(r, "Actívalo y adelantamos los cambios de aceite y piezas")
+        self.assertNotContains(r, 'id="dm-trabajo"')
+        self.assertContains(r, "Uso: <strong>Ciudad, a diario</strong>")

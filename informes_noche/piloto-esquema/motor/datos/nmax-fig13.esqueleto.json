@@ -1,0 +1,931 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · lámina 13",
+  "titulo": "Transmission · nmax-bbe4",
+  "aviso": "Prototipo local. Dibujos propios."
+ },
+ "visor": {
+  "titulo": "Transmission",
+  "sub": "Lámina 13 · 12 piezas"
+ },
+ "textos": {
+  "pestanasAria": "Vistas de la lámina",
+  "laminaAria": "Dibujo de la lámina 13",
+  "introFunciona": "",
+  "introCadenas": "",
+  "introCuando": ""
+ },
+ "pie": "",
+ "encuadreArmado": [
+  0,
+  0,
+  900,
+  700
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 470 560",
+  "vbEscritorio": "0 0 900 320",
+  "pasos": []
+ },
+ "fuentes": {
+  "seguro": [],
+  "aproximado": [],
+  "lista": []
+ },
+ "comun": {
+  "atras": [
+   0.5,
+   -0.32
+  ],
+  "colores": {}
+ },
+ "lamina": "nmax-fig13",
+ "moto": "nmax-bbe4",
+ "figura": 13,
+ "catalogo": "nmax-bbe4",
+ "intervalos": "yamaha_nmax_155",
+ "arte": "nmax-fig13",
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12"
+ ],
+ "nombres": {
+  "1": "Main Axle Comp. (12T/56T)",
+  "2": "Rodamiento (main axle comp. (12t/56t))",
+  "3": "Axle, Drive",
+  "4": "Gear, 1St Wheel (35T)",
+  "5": "Seguro",
+  "6": "Rodamiento",
+  "7": "Rodamiento",
+  "8": "Retén (rodamiento)",
+  "9": "Gear, Primary Drive (16T)",
+  "10": "Rodamiento 2",
+  "11": "Retén (rodamiento 2)",
+  "12": "Rodamiento 2"
+ },
+ "ordenChips": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12"
+ ],
+ "ocultas": [],
+ "piezas": [
+  {
+   "id": "1",
+   "n": "1",
+   "anc": [
+    70,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "anc": [
+    130,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "rodamiento",
+   "p": {
+    "r": 18,
+    "ri": 9,
+    "x": 130,
+    "y": 90
+   }
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "anc": [
+    70,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "eje",
+   "p": {
+    "cabeza": 12,
+    "d": 14,
+    "largo": 160,
+    "x": 70,
+    "y": 145
+   }
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "anc": [
+    130,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "anc": [
+    70,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "seguro",
+   "p": {
+    "r": 12,
+    "x": 70,
+    "y": 200
+   }
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "anc": [
+    210,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "rodamiento",
+   "p": {
+    "r": 18,
+    "ri": 9,
+    "x": 210,
+    "y": 90
+   }
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "anc": [
+    270,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "rodamiento",
+   "p": {
+    "r": 18,
+    "ri": 9,
+    "x": 270,
+    "y": 90
+   }
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "anc": [
+    210,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "reten",
+   "p": {
+    "r": 18,
+    "ri": 10,
+    "x": 210,
+    "y": 145
+   }
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "anc": [
+    270,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "anc": [
+    350,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "rodamiento",
+   "p": {
+    "r": 18,
+    "ri": 9,
+    "x": 350,
+    "y": 90
+   }
+  },
+  {
+   "id": "11",
+   "n": "11",
+   "anc": [
+    410,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "reten",
+   "p": {
+    "r": 18,
+    "ri": 10,
+    "x": 410,
+    "y": 90
+   }
+  },
+  {
+   "id": "12",
+   "n": "12",
+   "anc": [
+    350,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "rodamiento",
+   "p": {
+    "r": 18,
+    "ri": 9,
+    "x": 350,
+    "y": 145
+   }
+  }
+ ],
+ "pasos": [
+  {
+   "t": "<b>Main Axle Comp. (12T/56T).</b> (texto del paso)",
+   "m": {
+    "1": [
+     0,
+     0
+    ],
+    "2": [
+     0,
+     0
+    ],
+    "3": [
+     0,
+     0
+    ],
+    "4": [
+     0,
+     0
+    ],
+    "5": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Rodamiento.</b> (texto del paso)",
+   "m": {
+    "6": [
+     0,
+     0
+    ],
+    "7": [
+     0,
+     0
+    ],
+    "8": [
+     0,
+     0
+    ],
+    "9": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Rodamiento 2.</b> (texto del paso)",
+   "m": {
+    "10": [
+     0,
+     0
+    ],
+    "11": [
+     0,
+     0
+    ],
+    "12": [
+     0,
+     0
+    ]
+   }
+  }
+ ],
+ "textoArmado": "",
+ "fichas": {
+  "1": {
+   "nombre": "Main Axle Comp. (12T/56T)",
+   "cat": "MAIN AXLE COMP. (12T/56T) · 1 pieza",
+   "que": "El conjunto del main Axle Comp. (12T/56T).",
+   "sirve": "(Escribe para qué sirve este conjunto en una o dos frases.)",
+   "sintomas": [
+    "(Señales propias de este conjunto.)"
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "(Por qué se daña.)"
+    ]
+   ],
+   "decision": "repara",
+   "porque": "(Qué se cambia por separado y cuándo va el conjunto completo.)",
+   "dif": "taller",
+   "cuando": "(Cuándo revisarlo.)",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "2DP-E7410-02"
+  },
+  "2": {
+   "nombre": "Rodamiento (main axle comp. (12t/56t))",
+   "cat": "BEARING · 2 piezas",
+   "que": "El rodamiento que sostiene el eje en el main Axle Comp. (12T/56T).",
+   "sirve": "Deja girar el eje suave y centrado, con poco roce.",
+   "sintomas": [
+    "Zumbido o ronquido que sube con la velocidad.",
+    "Juego o aspereza al girarlo con la mano."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Las bolas y las pistas se gastan con los kilómetros."
+    ],
+    [
+     "humedad",
+     "El agua lo oxida y lo vuelve áspero."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Un rodamiento áspero o con juego no se repara: va nuevo, montado a presión y derecho.",
+   "dif": "taller",
+   "cuando": "Gíralo con la mano cada vez que desarmes el main Axle Comp. (12T/56T).",
+   "arrastra": [
+    "Rodamiento con juego → el eje se descentra y gasta sellos y piezas vecinas."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "93306-302YU"
+  },
+  "3": {
+   "nombre": "Axle, Drive",
+   "cat": "AXLE, DRIVE · 1 pieza",
+   "que": "El conjunto del main Axle Comp. (12T/56T).",
+   "sirve": "(Escribe para qué sirve este conjunto en una o dos frases.)",
+   "sintomas": [
+    "(Señales propias de este conjunto.)"
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "(Por qué se daña.)"
+    ]
+   ],
+   "decision": "repara",
+   "porque": "(Qué se cambia por separado y cuándo va el conjunto completo.)",
+   "dif": "taller",
+   "cuando": "(Cuándo revisarlo.)",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "B6H-E7421-00"
+  },
+  "4": {
+   "nombre": "Gear, 1St Wheel (35T)",
+   "cat": "GEAR, 1ST WHEEL (35T) · 1 pieza",
+   "que": "El conjunto del main Axle Comp. (12T/56T).",
+   "sirve": "(Escribe para qué sirve este conjunto en una o dos frases.)",
+   "sintomas": [
+    "(Señales propias de este conjunto.)"
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "(Por qué se daña.)"
+    ]
+   ],
+   "decision": "repara",
+   "porque": "(Qué se cambia por separado y cuándo va el conjunto completo.)",
+   "dif": "taller",
+   "cuando": "(Cuándo revisarlo.)",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "2DP-E7211-01"
+  },
+  "5": {
+   "nombre": "Seguro",
+   "cat": "CIRCLIP · 1 pieza",
+   "que": "El seguro (anillo elástico) que traba el main Axle Comp. (12T/56T).",
+   "sirve": "Impide que la pieza se salga de su eje o de su alojamiento.",
+   "sintomas": [
+    "Está abierto, torcido o fuera de su canal."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se abre de más al sacarlo y ya no aprieta."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Cada vez que lo saques, va uno nuevo. Un seguro abierto puede soltarse andando.",
+   "dif": "taller",
+   "cuando": "Cámbialo cada vez que lo saques.",
+   "arrastra": [
+    "Seguro flojo → la pieza se sale de su sitio."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "99009-25400"
+  },
+  "6": {
+   "nombre": "Rodamiento",
+   "cat": "BEARING · 1 pieza",
+   "que": "El rodamiento que sostiene el eje en el rodamiento.",
+   "sirve": "Deja girar el eje suave y centrado, con poco roce.",
+   "sintomas": [
+    "Zumbido o ronquido que sube con la velocidad.",
+    "Juego o aspereza al girarlo con la mano."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Las bolas y las pistas se gastan con los kilómetros."
+    ],
+    [
+     "humedad",
+     "El agua lo oxida y lo vuelve áspero."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Un rodamiento áspero o con juego no se repara: va nuevo, montado a presión y derecho.",
+   "dif": "taller",
+   "cuando": "Gíralo con la mano cada vez que desarmes el rodamiento.",
+   "arrastra": [
+    "Rodamiento con juego → el eje se descentra y gasta sellos y piezas vecinas."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "93306-303YW"
+  },
+  "7": {
+   "nombre": "Rodamiento",
+   "cat": "BEARING · 1 pieza",
+   "que": "El rodamiento que sostiene el eje en el rodamiento.",
+   "sirve": "Deja girar el eje suave y centrado, con poco roce.",
+   "sintomas": [
+    "Zumbido o ronquido que sube con la velocidad.",
+    "Juego o aspereza al girarlo con la mano."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Las bolas y las pistas se gastan con los kilómetros."
+    ],
+    [
+     "humedad",
+     "El agua lo oxida y lo vuelve áspero."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Un rodamiento áspero o con juego no se repara: va nuevo, montado a presión y derecho.",
+   "dif": "taller",
+   "cuando": "Gíralo con la mano cada vez que desarmes el rodamiento.",
+   "arrastra": [
+    "Rodamiento con juego → el eje se descentra y gasta sellos y piezas vecinas."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "93306-255YA"
+  },
+  "8": {
+   "nombre": "Retén (rodamiento)",
+   "cat": "OIL SEAL · 1 pieza",
+   "que": "El retén que sella el eje en el rodamiento.",
+   "sirve": "Deja girar el eje sin que se escape el aceite ni entre mugre.",
+   "sintomas": [
+    "Hay aceite alrededor del eje.",
+    "El labio del retén está duro o cortado."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El labio se gasta con el roce del eje."
+    ],
+    [
+     "edad",
+     "El caucho se endurece y deja de abrazar el eje."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Un retén que gotea no se repara. Cada vez que lo sueltes, va uno nuevo. Se monta con la herramienta adecuada, derecho.",
+   "dif": "taller",
+   "cuando": "Cámbialo si gotea o cada vez que saques el eje.",
+   "arrastra": [
+    "Retén con fuga → baja el aceite y se dañan rodamientos y piezas cercanas."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "93102-32807"
+  },
+  "9": {
+   "nombre": "Gear, Primary Drive (16T)",
+   "cat": "GEAR, PRIMARY DRIVE (16T) · 1 pieza",
+   "que": "El conjunto del rodamiento.",
+   "sirve": "(Escribe para qué sirve este conjunto en una o dos frases.)",
+   "sintomas": [
+    "(Señales propias de este conjunto.)"
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "(Por qué se daña.)"
+    ]
+   ],
+   "decision": "repara",
+   "porque": "(Qué se cambia por separado y cuándo va el conjunto completo.)",
+   "dif": "taller",
+   "cuando": "(Cuándo revisarlo.)",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "B65-E6111-01"
+  },
+  "10": {
+   "nombre": "Rodamiento 2",
+   "cat": "BEARING · 1 pieza",
+   "que": "El rodamiento que sostiene el eje en el rodamiento.",
+   "sirve": "Deja girar el eje suave y centrado, con poco roce.",
+   "sintomas": [
+    "Zumbido o ronquido que sube con la velocidad.",
+    "Juego o aspereza al girarlo con la mano."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Las bolas y las pistas se gastan con los kilómetros."
+    ],
+    [
+     "humedad",
+     "El agua lo oxida y lo vuelve áspero."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Un rodamiento áspero o con juego no se repara: va nuevo, montado a presión y derecho.",
+   "dif": "taller",
+   "cuando": "Gíralo con la mano cada vez que desarmes el rodamiento.",
+   "arrastra": [
+    "Rodamiento con juego → el eje se descentra y gasta sellos y piezas vecinas."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "93306-204XR"
+  },
+  "11": {
+   "nombre": "Retén (rodamiento 2)",
+   "cat": "OIL SEAL · 1 pieza",
+   "que": "El retén que sella el eje en el rodamiento.",
+   "sirve": "Deja girar el eje sin que se escape el aceite ni entre mugre.",
+   "sintomas": [
+    "Hay aceite alrededor del eje.",
+    "El labio del retén está duro o cortado."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El labio se gasta con el roce del eje."
+    ],
+    [
+     "edad",
+     "El caucho se endurece y deja de abrazar el eje."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Un retén que gotea no se repara. Cada vez que lo sueltes, va uno nuevo. Se monta con la herramienta adecuada, derecho.",
+   "dif": "taller",
+   "cuando": "Cámbialo si gotea o cada vez que saques el eje.",
+   "arrastra": [
+    "Retén con fuga → baja el aceite y se dañan rodamientos y piezas cercanas."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "93102-20815"
+  },
+  "12": {
+   "nombre": "Rodamiento 2",
+   "cat": "BEARING · 1 pieza",
+   "que": "El rodamiento que sostiene el eje en el rodamiento.",
+   "sirve": "Deja girar el eje suave y centrado, con poco roce.",
+   "sintomas": [
+    "Zumbido o ronquido que sube con la velocidad.",
+    "Juego o aspereza al girarlo con la mano."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Las bolas y las pistas se gastan con los kilómetros."
+    ],
+    [
+     "humedad",
+     "El agua lo oxida y lo vuelve áspero."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Un rodamiento áspero o con juego no se repara: va nuevo, montado a presión y derecho.",
+   "dif": "taller",
+   "cuando": "Gíralo con la mano cada vez que desarmes el rodamiento.",
+   "arrastra": [
+    "Rodamiento con juego → el eje se descentra y gasta sellos y piezas vecinas."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "93306-351Y8"
+  }
+ },
+ "cadenas": [],
+ "cuando": [
+  {
+   "que": "Aceite caja",
+   "cuando": "Cada <b>12.000 km</b> o 1 años.",
+   "fuente": "Manual del propietario Yamaha NM-X 2022 B6Y4 (B6Y-F8199-S0), Yamaha Motor Argentina, cuadro general de mantenimiento (pág. 9-2 a 9-6; cada columna es 'X km o N meses'), fila 'Aceite de la transmisión final: cambiar'; consultado el 14-nov-2026 <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "aceite-caja"
+  }
+ ],
+ "sujeta": {},
+ "v2": {
+  "grupos": [
+   {
+    "id": "main-axle-comp",
+    "nombre": "Main Axle Comp. (12T/56T)",
+    "piezas": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "torn": [
+     {
+      "nombre": "Seguro",
+      "corto": "Seguro",
+      "ids": [
+       "5"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     0
+    ]
+   },
+   {
+    "id": "rodamiento",
+    "nombre": "Rodamiento",
+    "piezas": [
+     "6",
+     "7",
+     "8",
+     "9"
+    ],
+    "torn": [],
+    "pasos": [
+     1
+    ]
+   },
+   {
+    "id": "rodamiento-2",
+    "nombre": "Rodamiento 2",
+    "piezas": [
+     "10",
+     "11",
+     "12"
+    ],
+    "torn": [],
+    "pasos": [
+     2
+    ]
+   }
+  ],
+  "con3d": [],
+  "toqueExtra": [],
+  "inicio": "Piezas: transmission"
+ }
+}

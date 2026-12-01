@@ -47,6 +47,8 @@ function respaldo(texto) {
   const controles = contenedor.querySelector(".visor-controles");
   if (controles) controles.style.display = "none";
   if (!cargando) return;
+  cargando.classList.remove("visor-previa", "visor-silueta");
+  cargando.style.backgroundImage = "";
   cargando.classList.add("visor-respaldo");
   cargando.textContent = "";
   const img = document.createElement("img");
@@ -62,6 +64,7 @@ function respaldo(texto) {
 
 async function arrancar() {
   window.__moto3dEsperando = false;
+  window.__moto3dArranco = true; // (el 3D ya está en marcha: el aviso de "sin conexión" de la página no debe saltar)
   marcar("arranca");
   // La caché se lee mientras se prepara la escena (en paralelo, no antes). Si tarda más de 400 ms, se arma sin ella.
   const lecturaCache = Promise.race([prepararCache(datos), new Promise((r) => setTimeout(r, 400))]).then(() => marcar("cache"));
@@ -218,8 +221,10 @@ async function iniciar(lecturaCache = Promise.resolve()) {
   controles.addEventListener("start", () => { controles.autoRotate = false; });
 
   // ---------- Animación de la portada (carrusel del motero) ----------
-  // Entra rodando y frena (la suspensión delantera se hunde), destella el faro, una onda recorre el piso y el motor
-  // "acelera"; luego gira. Al cambiar de moto, la portada pide "salir": arranca con un caballito y se va.
+  // La moto aparece en su sitio con un fundido suave (medio segundo), un giro corto y casi sin cambiar de tamaño; destella
+  // el faro, una onda recorre el piso y el motor "acelera"; luego gira la cámara. Al cambiar de moto, la portada pide
+  // "salir": recoge el gato y se funde con un giro corto (primera versión, girando y creciendo desde cero: muy drástica). Las llantas NO giran (decisión del usuario, 30-nov-2026:
+  // el giro dañaba los modelos de Tripo); por eso ya no entra ni sale rodando.
   const anim = { fase: null, t0: 0, alTerminar: null };
   const baseX = moto.raiz.position.x;
   const luces = [moto.M.luz, moto.M.stop];
@@ -229,15 +234,7 @@ async function iniciar(lecturaCache = Promise.resolve()) {
   onda.position.y = 0.002;
   if (vitrina) escena.add(onda);
   const suave = (p) => p * p * (3 - 2 * p);
-  function girarRuedas(avance) {
-    for (const r of moto.ruedas) r.pivote.rotation.z -= avance / r.R;
-  }
-  // Al llegar, cada rueda rueda hasta quedar EXACTAMENTE en su ángulo 0 (pedido del usuario, 21-nov-2026): el giro sale de
-  // lo que falta por recorrer, así que frena con la moto y termina en su posición original, nunca torcida (en «salir» y en
-  // otra «entrar» ya no arrastra el ángulo de antes).
-  function ruedasHacia(falta) {
-    for (const r of moto.ruedas) r.pivote.rotation.z = falta / r.R;
-  }
+  const baseGiroY = moto.raiz.rotation.y, baseEscala = moto.raiz.scale.clone();
   const pataAbajo = new THREE.Quaternion();
   function moverPata(abajo) {      // 0 = recogida, 1 = puesta
     if (!moto.pata) return;
@@ -250,50 +247,46 @@ async function iniciar(lecturaCache = Promise.resolve()) {
     anim.alTerminar = alTerminar;
     controles.autoRotate = false;
   }
-  let xAnterior = baseX;
   function pasoAnimacion() {
     if (!anim.fase) return false;
     const t = (performance.now() - anim.t0) / 1000;
     const raiz = moto.raiz;
-    let x = baseX, giroZ = 0, y = 0, terminado = false;
+    let escala = 1, giroY = 0, y = 0, velo = 1, terminado = false;
     if (anim.fase === "entrar") {
-      const dur = 2.1;
-      const p = Math.min(1, t / dur);
-      x = baseX - 3.4 * Math.pow(1 - p, 3);                       // llega rápido y frena suave
-      if (p > 0.55) giroZ = -0.045 * Math.sin(Math.PI * (p - 0.55) / 0.45);   // se hunde adelante al frenar
+      const dur = 0.9;
+      const p = Math.min(1, t / dur), q = 1 - Math.pow(1 - p, 3);   // llega y se asienta suave
+      escala = 0.96 + 0.04 * q;
+      giroY = -0.3 * (1 - q);
+      velo = Math.min(1, t / 0.5);
       // Al llegar: faro que destella, onda en el piso y el motor acelerando (vibración leve)
       const tras = t - dur;
       const brillo = tras > 0 ? Math.max(0, 1 - tras / 0.9) : 0;
       luces[0].emissiveIntensity = baseLuces.luz + 2.6 * brillo;
       luces[1].emissiveIntensity = baseLuces.stop + 1.5 * brillo;
       onda.material.opacity = tras > 0 && tras < 1.3 ? 0.55 * (1 - tras / 1.3) : 0;
-      const escala = tras > 0 ? 0.6 + tras * 1.6 : 0.6;
-      onda.scale.set(escala, escala, 1);
+      const anillo = tras > 0 ? 0.6 + tras * 1.6 : 0.6;
+      onda.scale.set(anillo, anillo, 1);
       if (tras > 0.1 && tras < 0.9) y = 0.0025 * Math.sin(tras * 90) * (1 - tras / 0.9);
-      moverPata(suave(Math.min(1, Math.max(0, (tras - 0.15) / 0.45))));   // ya detenida, baja el gato
+      moverPata(suave(Math.min(1, Math.max(0, (tras - 0.15) / 0.45))));   // ya quieta, baja el gato
       terminado = tras > 1.4;
     } else if (anim.fase === "salir") {
-      // Primero recoge el gato (0,35 s) y luego arranca
-      const recoger = 0.35, dur = 1.3;
+      // Primero recoge el gato (0,35 s) y luego se va
+      const recoger = 0.35, dur = 0.45;
       moverPata(1 - suave(Math.min(1, t / recoger)));
-      const p = Math.max(0, Math.min(1, (t - recoger) / dur));
-      x = baseX + 4.2 * p * p * p;                                  // acelera
-      giroZ = 0.09 * Math.sin(Math.PI * Math.min(1, p * 1.6));     // caballito al arrancar
+      const p = Math.max(0, Math.min(1, (t - recoger) / dur)), q = suave(p);
+      escala = 1 - 0.03 * q;
+      giroY = 0.22 * q;
+      velo = 1 - q;
       luces[1].emissiveIntensity = baseLuces.stop;
       terminado = p >= 1;
     }
-    if (anim.fase === "entrar") ruedasHacia(baseX - x);
-    else girarRuedas(x - xAnterior);
-    xAnterior = x;
-    raiz.position.set(x, y, 0);
-    // El giro es sobre el centro de la moto: se sube lo que baja la rueda de apoyo (trasera en el caballito,
-    // delantera en la frenada) para que nunca se hunda en el piso.
-    raiz.rotation.z = giroZ;
-    raiz.position.y = y + Math.abs(giroZ) * 0.66;
+    raiz.position.set(baseX, y, 0);
+    raiz.rotation.y = baseGiroY + giroY;
+    raiz.scale.copy(baseEscala).multiplyScalar(escala);
+    renderer.domElement.style.opacity = velo;   // (aparece y se va fundiendo el lienzo: sin tocar materiales)
     renderer.shadowMap.needsUpdate = true;
     if (terminado) {
       const fin = anim.alTerminar;
-      if (anim.fase === "entrar") ruedasHacia(0);
       if (anim.fase === "entrar") controles.autoRotate = true;
       anim.fase = null;
       fin?.();
@@ -307,7 +300,7 @@ async function iniciar(lecturaCache = Promise.resolve()) {
     window.addEventListener("message", (e) => {
       if (e.origin !== window.location.origin) return;
       if (e.data === "salir") animar("salir", () => window.parent.postMessage("moto-fuera", window.location.origin));
-      if (e.data === "entrar") { xAnterior = baseX - 3.4; moverPata(0); animar("entrar"); }
+      if (e.data === "entrar") { moverPata(0); animar("entrar"); }
       // Modo noche del carrusel: la portada lo manda a todas las motos
       if (e.data === "noche" || e.data === "dia") { vivo.noche = e.data === "noche"; aplicarVivo(); }
     });
@@ -580,8 +573,59 @@ async function iniciar(lecturaCache = Promise.resolve()) {
   // Rayos X, piezas sin estado: no se dibujan (material.visible = false, sin call) pero siguen tocándose con el rayo
   // (Mesh.raycast no mira el material); de ellas solo se ven sus bordes, todos juntos en una sola malla de líneas.
   const invisible = new THREE.MeshBasicMaterial({ visible: false });
-  const bordes = { malla: null, clave: "", listos: false };
+  const bordes = { malla: null, clave: "", listos: false, calculando: false };
+  const aristasDe = (o) => (o.userData.aristas ??= new THREE.EdgesGeometry(o.geometry, 28).attributes.position.array);
+  // Las aristas de los modelos de Tripo cuestan varios segundos en un celular: solo se piden en Rayos X y se calculan
+  // en un trabajador aparte (aristas-worker.js); la malla de bordes se pone cuando están todas. Sin trabajador (o si
+  // falla), se calculan aquí por tandas, soltando la página entre una y otra.
+  async function calcularAristas(faltan) {
+    bordes.calculando = true;
+    try {
+      await aristasAparte(faltan);
+    } catch {
+      let desde = performance.now();
+      for (const o of faltan) {
+        aristasDe(o);
+        if (performance.now() - desde > 50) { await ceder(); desde = performance.now(); }
+      }
+    }
+    bordes.calculando = false;
+    aplicarModo();
+    pedirCuadro();
+  }
+  async function aristasAparte(faltan) {
+    const trabajador = new Worker(new URL("./moto3d/aristas-worker.js", import.meta.url));
+    try {
+      const mallas = [], envio = [];
+      let desde = performance.now();
+      for (const o of faltan) {
+        // (copia suelta: las posiciones de un GLB vienen cuantizadas o intercaladas, y los originales se siguen usando)
+        const pos = o.geometry.attributes.position, ind = o.geometry.index;
+        const P = new Float32Array(pos.count * 3);
+        for (let i = 0; i < pos.count; i++) { P[i * 3] = pos.getX(i); P[i * 3 + 1] = pos.getY(i); P[i * 3 + 2] = pos.getZ(i); }
+        const I = ind ? ind.array.slice() : null;
+        mallas.push({ P, I });
+        envio.push(P.buffer);
+        if (I) envio.push(I.buffer);
+        if (performance.now() - desde > 30) { await ceder(); desde = performance.now(); }
+      }
+      const listas = await new Promise((resolver, fallar) => {
+        trabajador.onmessage = (e) => resolver(e.data);
+        trabajador.onerror = fallar;
+        trabajador.postMessage({ mallas, angulo: 28 }, envio);
+      });
+      faltan.forEach((o, i) => { o.userData.aristas = listas[i]; });
+    } finally {
+      trabajador.terminate();
+    }
+  }
   function actualizarBordes(lista) {
+    const faltan = lista.filter((o) => !o.userData.aristas);
+    if (faltan.length) {
+      if (bordes.malla) bordes.malla.visible = false;
+      if (!bordes.calculando) calcularAristas(faltan);
+      return;
+    }
     const clave = lista.map((o) => o.id).join(",");
     if (bordes.clave === clave) { if (bordes.malla) bordes.malla.visible = lista.length > 0; return; }
     bordes.clave = clave;
@@ -590,7 +634,7 @@ async function iniciar(lecturaCache = Promise.resolve()) {
     moto.raiz.updateMatrixWorld(true);
     const aLocal = moto.raiz.matrixWorld.clone().invert(), m = new THREE.Matrix4(), v = new THREE.Vector3();
     // (las aristas de cada malla se calculan una vez y se guardan; aquí solo se llevan a la moto y se juntan)
-    const partes = lista.map((o) => (o.userData.aristas ??= new THREE.EdgesGeometry(o.geometry, 28).attributes.position.array));
+    const partes = lista.map(aristasDe);
     const P = new Float32Array(partes.reduce((n, a) => n + a.length, 0));
     let k = 0;
     lista.forEach((o, i) => {
@@ -1340,6 +1384,9 @@ async function iniciar(lecturaCache = Promise.resolve()) {
     // color de chasis elegido, ese
     moto.M.chasisVisto?.color.set(estilo.chasis || moto.M.chasisVisto.userData.fabrica);
     moto.M.asiento.color.set(estilo.asiento || COLOR_ASIENTO);
+    // (modelo con textura: el sillín y los rines dejan la textura de fábrica solo con un color elegido; glb.js lo lee)
+    moto.M.asiento.userData.elegido = !!estilo.asiento;
+    moto.M.rin.userData.elegido = !rinesDeFabrica;
     const rin = ["radios", "aleacion", "estrella"].includes(estilo.rin) ? estilo.rin : moto.rinFabrica;
     // (modelo completo: la rueda queda tal cual viene del GLB, sin estilos de rin; «Rines y detalles» solo le cambia el
     // color: de fábrica, el material del GLB; con un color elegido, el de los rines)
@@ -1959,11 +2006,39 @@ async function iniciar(lecturaCache = Promise.resolve()) {
   }
   // Las aristas de Rayos X, en cuanto la página quede libre
   const conAristas = () => { if (paginaCerrada) return; bordes.listos = true; aplicarModo(); pedirCuadro(); };
+  // Vista previa para la próxima visita: una foto pequeña del primer encuadre, ya con las líneas de Rayos X.
+  // La pinta moto3d-carga.js mientras se arma la moto. Se guarda solo en este navegador.
+  if (!vitrina && contenedor.closest(".moto-3d")) { // (solo la ficha de la moto)
+    const camaraPrevia = camara.clone();
+    let intentos = 0;
+    const guardar = () => {
+      if (paginaCerrada || modo !== "rayos") return;
+      if (!bordes.listos || bordes.calculando || anim.fase) { if (++intentos < 40) setTimeout(guardar, 1000); return; }
+      try {
+        renderer.render(escena, camaraPrevia);
+        const foto = document.createElement("canvas"), ancho = Math.min(720, renderer.domElement.width);
+        foto.width = ancho;
+        foto.height = Math.round(ancho * renderer.domElement.height / renderer.domElement.width);
+        foto.getContext("2d").drawImage(renderer.domElement, 0, 0, foto.width, foto.height);
+        renderer.render(escena, camara); // (en la misma tarea: en pantalla no se ve el cambio de cámara)
+        // (toBlob comprime sin frenar la página; toDataURL costaba medio segundo en un celular)
+        foto.toBlob((blob) => {
+          // (Safari no escribe WebP y devuelve un PNG: solo se guarda si es liviano)
+          if (!blob || blob.size > 150000) return;
+          const lector = new FileReader();
+          lector.onload = () => { try { localStorage.setItem("ty3d-previa:" + location.pathname, lector.result); } catch { /* sin espacio */ } };
+          lector.readAsDataURL(blob);
+        }, "image/webp", 0.7);
+      } catch { /* sin permiso: la próxima visita muestra la silueta */ }
+    };
+    setTimeout(guardar, 3000);
+  }
   if (window.requestIdleCallback) requestIdleCallback(conAristas, { timeout: 600 }); else setTimeout(conAristas, 200);
   cargando?.remove();
   document.getElementById("visor-ayuda").hidden = false;
   window.__moto3dListo = true;
   marcar("listo");
+  document.dispatchEvent(new CustomEvent("moto3d-pintado")); // (ya se ve: el despiece puede armarse sin atrasarlo)
   // Al salir de la página se libera la memoria de la tarjeta gráfica (geometrías, materiales, texturas y el
   // contexto WebGL). Si el navegador la guarda para volver con "atrás" (persisted), se deja intacta.
   addEventListener("pagehide", (evento) => {

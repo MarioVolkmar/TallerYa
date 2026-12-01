@@ -14,8 +14,18 @@
   // Módulos propios que importa moto3d.js (sin precarga se piden en cascada: uno, luego sus importados...).
   // Van sin huella de versión, igual que como los pide moto3d.js con su import relativo.
   var carpeta = modulo.replace(/moto3d(\.[0-9a-f]+)?\.js(\?.*)?$/, "moto3d/");
-  var propios = ["construir.js", "rasgos.js", "texturas.js", "geometria.js", "comun.js", "cache.js"].map(function (n) { return carpeta + n; });
+  var propios = ["construir.js", "rasgos.js", "texturas.js", "geometria.js", "comun.js", "cache.js", "glb.js"].map(function (n) { return carpeta + n; });
   var cargado = false;
+  // Vista previa mientras se arma la moto: la foto de la visita anterior (la guarda moto3d.js) reemplaza la
+  // silueta que trae la página. Va en el aviso de carga, así se va con él.
+  var aviso = document.getElementById("visor-cargando");
+  var previa = null;
+  try { previa = localStorage.getItem("ty3d-previa:" + location.pathname); } catch (e) {}
+  if (aviso && previa && previa.indexOf("data:image/") === 0) {
+    aviso.classList.remove("visor-silueta");
+    aviso.classList.add("visor-previa");
+    aviso.style.backgroundImage = 'url("' + previa + '")';
+  }
 
   function precargar(url, cruzado) {
     var l = document.createElement("link");
@@ -30,22 +40,16 @@
     m.src = modulo;
     document.body.appendChild(m);
   }
-  // El armado del 3D ocupa la página varios segundos en un celular: arranca cuando el esquema del despiece ya se
-  // pintó (o a los 2,5 s si tarda o no hay esquema), así el esquema no queda detrás. La descarga va adelantada.
-  function trasEsquema() {
-    var esquema = document.getElementById("despiece");
-    var hecho = false;
-    function seguir() {
-      if (hecho) return;
-      hecho = true;
-      if (obs) obs.disconnect();
-      requestAnimationFrame(function () { setTimeout(arrancar, 0); });
-    }
-    var obs = null;
-    if (!esquema || esquema.classList.contains("despiece-listo") || !("MutationObserver" in window)) return seguir();
-    obs = new MutationObserver(function () { if (esquema.classList.contains("despiece-listo") || esquema.classList.contains("despiece-fallo")) seguir(); });
-    obs.observe(esquema, { attributes: true, attributeFilter: ["class"] });
-    setTimeout(seguir, 2500);
+  // El 3D es lo primero que se ve en la ficha: arranca apenas la página terminó de leerse y se pintó un cuadro.
+  // (El esquema del despiece está más abajo y lo espera: ver despiece.js.)
+  function empezar() {
+    requestAnimationFrame(function () { setTimeout(arrancar, 0); });
+  }
+  function adelantarModelo() {
+    var datos;
+    try { datos = JSON.parse(document.getElementById("datos-moto").textContent); } catch (e) { return; }
+    // (el mismo módulo que importa moto3d.js; si falla, moto3d.js lo pide como siempre)
+    import(carpeta + "glb.js").then(function (m) { m.adelantarGlb(datos.linea); }).catch(function () {});
   }
   function cargar() {
     if (cargado) return;
@@ -54,8 +58,10 @@
     librerias.forEach(function (url) { precargar(url, false); });
     precargar(modulo, false);
     propios.forEach(function (url) { precargar(url, false); });
-    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", trasEsquema);
-    else trasEsquema();
+    // (con DOMContentLoaded ya está el bloque #datos-moto, que va más abajo en la plantilla)
+    function listo() { adelantarModelo(); empezar(); }
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", listo);
+    else listo();
   }
 
   var caja = visor.getBoundingClientRect();

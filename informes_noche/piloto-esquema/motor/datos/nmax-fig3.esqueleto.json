@@ -1,0 +1,1442 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · lámina 3",
+  "titulo": "Valve · nmax-bbe4",
+  "aviso": "Prototipo local. Dibujos propios."
+ },
+ "visor": {
+  "titulo": "Valve",
+  "sub": "Lámina 3 · 19 piezas"
+ },
+ "textos": {
+  "pestanasAria": "Vistas de la lámina",
+  "laminaAria": "Dibujo de la lámina 3",
+  "introFunciona": "",
+  "introCadenas": "",
+  "introCuando": ""
+ },
+ "pie": "",
+ "encuadreArmado": [
+  0,
+  0,
+  900,
+  700
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 470 560",
+  "vbEscritorio": "0 0 900 320",
+  "pasos": []
+ },
+ "fuentes": {
+  "seguro": [],
+  "aproximado": [],
+  "lista": []
+ },
+ "comun": {
+  "atras": [
+   0.5,
+   -0.32
+  ],
+  "colores": {}
+ },
+ "lamina": "nmax-fig3",
+ "moto": "nmax-bbe4",
+ "figura": 3,
+ "catalogo": "nmax-bbe4",
+ "intervalos": "yamaha_nmax_155",
+ "arte": "nmax-fig3",
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19"
+ ],
+ "nombres": {
+  "1": "Válvula de admisión",
+  "2": "Válvula de escape",
+  "3": "Sello",
+  "4": "Resorte (levas y válvulas)",
+  "5": "Lock, Valve Spring Retainer",
+  "6": "Retainer, Valve Spring",
+  "7": "Seat, Valve Spring",
+  "8": "Balancín (levas y válvulas)",
+  "9": "Tornillo (levas y válvulas)",
+  "10": "Tuerca (levas y válvulas)",
+  "11": "Resorte (levas y válvulas, otro)",
+  "12": "Placa (levas y válvulas)",
+  "13": "Balancín (levas y válvulas, otro)",
+  "14": "Tornillo (levas y válvulas, otro)",
+  "15": "Tuerca (levas y válvulas, otro)",
+  "16": "Shaft, Rocker",
+  "17": "Tornillo (levas y válvulas, otro)",
+  "18": "Placa (levas y válvulas, otro)",
+  "19": "Tornillo (levas y válvulas, otro)"
+ },
+ "ordenChips": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19"
+ ],
+ "ocultas": [],
+ "piezas": [
+  {
+   "id": "1",
+   "n": "1",
+   "anc": [
+    70,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "anc": [
+    130,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "anc": [
+    70,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "anc": [
+    130,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "resorte",
+   "p": {
+    "r": 9,
+    "largo": 36,
+    "x": 130,
+    "y": 145
+   }
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "anc": [
+    70,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "resorte",
+   "p": {
+    "r": 9,
+    "largo": 36,
+    "x": 70,
+    "y": 200
+   }
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "anc": [
+    130,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "resorte",
+   "p": {
+    "r": 9,
+    "largo": 36,
+    "x": 130,
+    "y": 200
+   }
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "anc": [
+    70,
+    255
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "resorte",
+   "p": {
+    "r": 9,
+    "largo": 36,
+    "x": 70,
+    "y": 255
+   }
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "anc": [
+    130,
+    255
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "anc": [
+    70,
+    310
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 10,
+    "largo": 40,
+    "d": 10,
+    "x": 70,
+    "y": 310
+   }
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "anc": [
+    130,
+    310
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tuerca",
+   "p": {
+    "r": 12,
+    "x": 130,
+    "y": 310
+   }
+  },
+  {
+   "id": "11",
+   "n": "11",
+   "anc": [
+    70,
+    365
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "resorte",
+   "p": {
+    "r": 9,
+    "largo": 36,
+    "x": 70,
+    "y": 365
+   }
+  },
+  {
+   "id": "12",
+   "n": "12",
+   "anc": [
+    130,
+    365
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "placa",
+   "p": {
+    "contorno": [
+     [
+      -24,
+      -16
+     ],
+     [
+      24,
+      -16
+     ],
+     [
+      24,
+      16
+     ],
+     [
+      -24,
+      16
+     ]
+    ],
+    "huecos": [
+     [
+      0,
+      0,
+      9
+     ]
+    ],
+    "x": 130,
+    "y": 365
+   }
+  },
+  {
+   "id": "13",
+   "n": "13",
+   "anc": [
+    70,
+    420
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "14",
+   "n": "14",
+   "anc": [
+    130,
+    420
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 10,
+    "largo": 40,
+    "d": 10,
+    "x": 130,
+    "y": 420
+   }
+  },
+  {
+   "id": "15",
+   "n": "15",
+   "anc": [
+    70,
+    475
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tuerca",
+   "p": {
+    "r": 12,
+    "x": 70,
+    "y": 475
+   }
+  },
+  {
+   "id": "16",
+   "n": "16",
+   "anc": [
+    130,
+    475
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "17",
+   "n": "17",
+   "anc": [
+    130,
+    530
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 10,
+    "largo": 40,
+    "d": 10,
+    "x": 130,
+    "y": 530
+   }
+  },
+  {
+   "id": "18",
+   "n": "18",
+   "anc": [
+    70,
+    530
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "placa",
+   "p": {
+    "contorno": [
+     [
+      -24,
+      -16
+     ],
+     [
+      24,
+      -16
+     ],
+     [
+      24,
+      16
+     ],
+     [
+      -24,
+      16
+     ]
+    ],
+    "huecos": [
+     [
+      0,
+      0,
+      9
+     ]
+    ],
+    "x": 70,
+    "y": 530
+   }
+  },
+  {
+   "id": "19",
+   "n": "19",
+   "anc": [
+    70,
+    585
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 10,
+    "largo": 40,
+    "d": 10,
+    "x": 70,
+    "y": 585
+   }
+  }
+ ],
+ "pasos": [
+  {
+   "t": "<b>Levas y válvulas.</b> (texto del paso)",
+   "m": {
+    "1": [
+     0,
+     0
+    ],
+    "2": [
+     0,
+     0
+    ],
+    "3": [
+     0,
+     0
+    ],
+    "4": [
+     0,
+     0
+    ],
+    "5": [
+     0,
+     0
+    ],
+    "6": [
+     0,
+     0
+    ],
+    "7": [
+     0,
+     0
+    ],
+    "8": [
+     0,
+     0
+    ],
+    "9": [
+     0,
+     0
+    ],
+    "10": [
+     0,
+     0
+    ],
+    "11": [
+     0,
+     0
+    ],
+    "12": [
+     0,
+     0
+    ],
+    "13": [
+     0,
+     0
+    ],
+    "14": [
+     0,
+     0
+    ],
+    "15": [
+     0,
+     0
+    ],
+    "16": [
+     0,
+     0
+    ],
+    "18": [
+     0,
+     0
+    ],
+    "17": [
+     0,
+     0
+    ],
+    "19": [
+     0,
+     0
+    ]
+   }
+  }
+ ],
+ "textoArmado": "",
+ "fichas": {
+  "1": {
+   "nombre": "Válvula de admisión",
+   "cat": "VALVE, INTAKE · 2 piezas",
+   "que": "El conjunto de las válvulas y resortes.",
+   "sirve": "(Escribe para qué sirve este conjunto en una o dos frases.)",
+   "sintomas": [
+    "(Señales propias de este conjunto.)"
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "(Por qué se daña.)"
+    ]
+   ],
+   "decision": "repara",
+   "porque": "(Qué se cambia por separado y cuándo va el conjunto completo.)",
+   "dif": "taller",
+   "cuando": "(Cuándo revisarlo.)",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "BK6-E2111-00"
+  },
+  "2": {
+   "nombre": "Válvula de escape",
+   "cat": "VALVE, EXHAUST · 2 piezas",
+   "que": "El conjunto de las válvulas y resortes.",
+   "sirve": "(Escribe para qué sirve este conjunto en una o dos frases.)",
+   "sintomas": [
+    "(Señales propias de este conjunto.)"
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "(Por qué se daña.)"
+    ]
+   ],
+   "decision": "repara",
+   "porque": "(Qué se cambia por separado y cuándo va el conjunto completo.)",
+   "dif": "taller",
+   "cuando": "(Cuándo revisarlo.)",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "B3F-E2121-00"
+  },
+  "3": {
+   "nombre": "Sello",
+   "cat": "SEAL, VALVE STEM · 4 piezas",
+   "que": "El sello de caucho que va en las válvulas y resortes.",
+   "sirve": "Cierra la unión contra el polvo, el agua y el aire.",
+   "sintomas": [
+    "Está rajado, duro o fuera de su canal.",
+    "Entra polvo o agua donde no debe."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se endurece y se raja con los años."
+    ],
+    [
+     "maluso",
+     "Se tuerce o se corta al montarlo mal."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "El caucho no se repara: si está duro, rajado o deformado, va nuevo.",
+   "dif": "facil",
+   "cuando": "Míralo cada vez que abras las válvulas y resortes y cámbialo si no está blando y entero.",
+   "arrastra": [
+    "Sello roto → entra polvo y desgasta lo de adentro."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "54P-E2119-00"
+  },
+  "4": {
+   "nombre": "Resorte (levas y válvulas)",
+   "cat": "SPRING, VALVE INNER · 4 piezas",
+   "que": "El resorte que va en las válvulas y resortes.",
+   "sirve": "Empuja la pieza a su posición y la regresa cuando sueltas.",
+   "sintomas": [
+    "La pieza no vuelve sola o vuelve despacio.",
+    "El resorte está más corto, oxidado o roto."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Con los años pierde fuerza (se vence)."
+    ],
+    [
+     "humedad",
+     "El óxido lo debilita y lo puede partir."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Un resorte vencido no recupera su fuerza: va nuevo.",
+   "dif": "taller",
+   "cuando": "Revísalo cada vez que desarmes las válvulas y resortes.",
+   "arrastra": [
+    "Resorte vencido → la pieza no regresa a su sitio."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "BB8-E2113-01"
+  },
+  "5": {
+   "nombre": "Lock, Valve Spring Retainer",
+   "cat": "LOCK, VALVE SPRING RETAINER · 8 piezas",
+   "que": "El resorte que va en las válvulas y resortes.",
+   "sirve": "Empuja la pieza a su posición y la regresa cuando sueltas.",
+   "sintomas": [
+    "La pieza no vuelve sola o vuelve despacio.",
+    "El resorte está más corto, oxidado o roto."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Con los años pierde fuerza (se vence)."
+    ],
+    [
+     "humedad",
+     "El óxido lo debilita y lo puede partir."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Un resorte vencido no recupera su fuerza: va nuevo.",
+   "dif": "taller",
+   "cuando": "Revísalo cada vez que desarmes las válvulas y resortes.",
+   "arrastra": [
+    "Resorte vencido → la pieza no regresa a su sitio."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "5TL-E2118-00"
+  },
+  "6": {
+   "nombre": "Retainer, Valve Spring",
+   "cat": "RETAINER, VALVE SPRING · 4 piezas",
+   "que": "El resorte que va en las válvulas y resortes.",
+   "sirve": "Empuja la pieza a su posición y la regresa cuando sueltas.",
+   "sintomas": [
+    "La pieza no vuelve sola o vuelve despacio.",
+    "El resorte está más corto, oxidado o roto."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Con los años pierde fuerza (se vence)."
+    ],
+    [
+     "humedad",
+     "El óxido lo debilita y lo puede partir."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Un resorte vencido no recupera su fuerza: va nuevo.",
+   "dif": "taller",
+   "cuando": "Revísalo cada vez que desarmes las válvulas y resortes.",
+   "arrastra": [
+    "Resorte vencido → la pieza no regresa a su sitio."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "2DP-E2117-00"
+  },
+  "7": {
+   "nombre": "Seat, Valve Spring",
+   "cat": "SEAT, VALVE SPRING 2 · 4 piezas",
+   "que": "El resorte que va en las válvulas y resortes.",
+   "sirve": "Empuja la pieza a su posición y la regresa cuando sueltas.",
+   "sintomas": [
+    "La pieza no vuelve sola o vuelve despacio.",
+    "El resorte está más corto, oxidado o roto."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Con los años pierde fuerza (se vence)."
+    ],
+    [
+     "humedad",
+     "El óxido lo debilita y lo puede partir."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Un resorte vencido no recupera su fuerza: va nuevo.",
+   "dif": "taller",
+   "cuando": "Revísalo cada vez que desarmes las válvulas y resortes.",
+   "arrastra": [
+    "Resorte vencido → la pieza no regresa a su sitio."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "50C-E2126-00"
+  },
+  "8": {
+   "nombre": "Balancín (levas y válvulas)",
+   "cat": "VALVE ROCKER ARM ASSY · 1 pieza",
+   "que": "El conjunto del balancín de admisión (VVA).",
+   "sirve": "(Escribe para qué sirve este conjunto en una o dos frases.)",
+   "sintomas": [
+    "(Señales propias de este conjunto.)"
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "(Por qué se daña.)"
+    ]
+   ],
+   "decision": "repara",
+   "porque": "(Qué se cambia por separado y cuándo va el conjunto completo.)",
+   "dif": "taller",
+   "cuando": "(Cuándo revisarlo.)",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "2DP-E2150-01"
+  },
+  "9": {
+   "nombre": "Tornillo (levas y válvulas)",
+   "cat": "SCREW, VALVE ADJUSTING · 2 piezas",
+   "que": "Los tornillos que sujetan el balancín de admisión (VVA).",
+   "sirve": "Mantienen la pieza firme y en su sitio, con la presión justa.",
+   "sintomas": [
+    "Ves la pieza floja o con juego.",
+    "Un tornillo tiene la cabeza redondeada o le falta."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Si se aprietan de más, la rosca se estira o se barre; si quedan flojos, la pieza vibra y se suelta."
+    ],
+    [
+     "humedad",
+     "El óxido los pega y la cabeza se daña al soltarlos."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si la rosca y la cabeza están sanas, se vuelven a poner. Si están barridos u oxidados, van nuevos. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
+   "dif": "facil",
+   "cuando": "Revísalos cuando desarmes el balancín de admisión (VVA). Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
+   "arrastra": [
+    "Tornillo flojo → la pieza vibra y se daña la rosca de su base."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "33S-E2159-01"
+  },
+  "10": {
+   "nombre": "Tuerca (levas y válvulas)",
+   "cat": "NUT · 2 piezas",
+   "que": "La tuerca que sujeta el balancín de admisión (VVA).",
+   "sirve": "Aprieta y deja fija la pieza sobre su eje o tornillo.",
+   "sintomas": [
+    "La pieza tiene juego.",
+    "La tuerca está redondeada o golpeada."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretada de más se estira la rosca; floja, se suelta con la vibración."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutiliza si la rosca está sana; si es autoblocante o está golpeada, va nueva. Al armar, va con el torque del manual de servicio.",
+   "dif": "taller",
+   "cuando": "Revísala cuando desarmes el balancín de admisión (VVA). Al armar, va con el torque del manual de servicio.",
+   "arrastra": [
+    "Tuerca floja → la pieza se suelta y golpea a las vecinas."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "90170-05803"
+  },
+  "11": {
+   "nombre": "Resorte (levas y válvulas, otro)",
+   "cat": "SPRING, COIL · 1 pieza",
+   "que": "El resorte que va en el balancín de admisión (VVA).",
+   "sirve": "Empuja la pieza a su posición y la regresa cuando sueltas.",
+   "sintomas": [
+    "La pieza no vuelve sola o vuelve despacio.",
+    "El resorte está más corto, oxidado o roto."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Con los años pierde fuerza (se vence)."
+    ],
+    [
+     "humedad",
+     "El óxido lo debilita y lo puede partir."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Un resorte vencido no recupera su fuerza: va nuevo.",
+   "dif": "taller",
+   "cuando": "Revísalo cada vez que desarmes el balancín de admisión (VVA).",
+   "arrastra": [
+    "Resorte vencido → la pieza no regresa a su sitio."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "BB8-E2226-00"
+  },
+  "12": {
+   "nombre": "Placa (levas y válvulas)",
+   "cat": "PLATE · 1 pieza",
+   "que": "El conjunto del balancín de admisión (VVA).",
+   "sirve": "(Escribe para qué sirve este conjunto en una o dos frases.)",
+   "sintomas": [
+    "(Señales propias de este conjunto.)"
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "(Por qué se daña.)"
+    ]
+   ],
+   "decision": "repara",
+   "porque": "(Qué se cambia por separado y cuándo va el conjunto completo.)",
+   "dif": "taller",
+   "cuando": "(Cuándo revisarlo.)",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "2DP-E2279-00"
+  },
+  "13": {
+   "nombre": "Balancín (levas y válvulas, otro)",
+   "cat": "VALVE ROCKER ARM ASSY 2 · 1 pieza",
+   "que": "El conjunto del balancín de escape.",
+   "sirve": "(Escribe para qué sirve este conjunto en una o dos frases.)",
+   "sintomas": [
+    "(Señales propias de este conjunto.)"
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "(Por qué se daña.)"
+    ]
+   ],
+   "decision": "repara",
+   "porque": "(Qué se cambia por separado y cuándo va el conjunto completo.)",
+   "dif": "taller",
+   "cuando": "(Cuándo revisarlo.)",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "B6H-E2160-01"
+  },
+  "14": {
+   "nombre": "Tornillo (levas y válvulas, otro)",
+   "cat": "SCREW, VALVE ADJUSTING · 2 piezas",
+   "que": "Los tornillos que sujetan el balancín de escape.",
+   "sirve": "Mantienen la pieza firme y en su sitio, con la presión justa.",
+   "sintomas": [
+    "Ves la pieza floja o con juego.",
+    "Un tornillo tiene la cabeza redondeada o le falta."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Si se aprietan de más, la rosca se estira o se barre; si quedan flojos, la pieza vibra y se suelta."
+    ],
+    [
+     "humedad",
+     "El óxido los pega y la cabeza se daña al soltarlos."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si la rosca y la cabeza están sanas, se vuelven a poner. Si están barridos u oxidados, van nuevos. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
+   "dif": "facil",
+   "cuando": "Revísalos cuando desarmes el balancín de escape. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
+   "arrastra": [
+    "Tornillo flojo → la pieza vibra y se daña la rosca de su base."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "33S-E2159-01"
+  },
+  "15": {
+   "nombre": "Tuerca (levas y válvulas, otro)",
+   "cat": "NUT · 2 piezas",
+   "que": "La tuerca que sujeta el balancín de escape.",
+   "sirve": "Aprieta y deja fija la pieza sobre su eje o tornillo.",
+   "sintomas": [
+    "La pieza tiene juego.",
+    "La tuerca está redondeada o golpeada."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretada de más se estira la rosca; floja, se suelta con la vibración."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutiliza si la rosca está sana; si es autoblocante o está golpeada, va nueva. Al armar, va con el torque del manual de servicio.",
+   "dif": "taller",
+   "cuando": "Revísala cuando desarmes el balancín de escape. Al armar, va con el torque del manual de servicio.",
+   "arrastra": [
+    "Tuerca floja → la pieza se suelta y golpea a las vecinas."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "90170-05803"
+  },
+  "16": {
+   "nombre": "Shaft, Rocker",
+   "cat": "SHAFT, ROCKER 2 · 2 piezas",
+   "que": "El conjunto del balancín de admisión (VVA).",
+   "sirve": "(Escribe para qué sirve este conjunto en una o dos frases.)",
+   "sintomas": [
+    "(Señales propias de este conjunto.)"
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "(Por qué se daña.)"
+    ]
+   ],
+   "decision": "repara",
+   "porque": "(Qué se cambia por separado y cuándo va el conjunto completo.)",
+   "dif": "taller",
+   "cuando": "(Cuándo revisarlo.)",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "B65-E2156-00"
+  },
+  "17": {
+   "nombre": "Tornillo (levas y válvulas, otro)",
+   "cat": "BOLT, HEXAGON SOCKET HEAD · 2 piezas",
+   "que": "Los tornillos que sujetan la placa de los ejes.",
+   "sirve": "Mantienen la pieza firme y en su sitio, con la presión justa.",
+   "sintomas": [
+    "Ves la pieza floja o con juego.",
+    "Un tornillo tiene la cabeza redondeada o le falta."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Si se aprietan de más, la rosca se estira o se barre; si quedan flojos, la pieza vibra y se suelta."
+    ],
+    [
+     "humedad",
+     "El óxido los pega y la cabeza se daña al soltarlos."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si la rosca y la cabeza están sanas, se vuelven a poner. Si están barridos u oxidados, van nuevos. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
+   "dif": "facil",
+   "cuando": "Revísalos cuando desarmes la placa de los ejes. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
+   "arrastra": [
+    "Tornillo flojo → la pieza vibra y se daña la rosca de su base."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "91312-05016"
+  },
+  "18": {
+   "nombre": "Placa (levas y válvulas, otro)",
+   "cat": "PLATE · 1 pieza",
+   "que": "El conjunto de la placa de los ejes.",
+   "sirve": "(Escribe para qué sirve este conjunto en una o dos frases.)",
+   "sintomas": [
+    "(Señales propias de este conjunto.)"
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "(Por qué se daña.)"
+    ]
+   ],
+   "decision": "repara",
+   "porque": "(Qué se cambia por separado y cuándo va el conjunto completo.)",
+   "dif": "taller",
+   "cuando": "(Cuándo revisarlo.)",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "2DP-E111F-00"
+  },
+  "19": {
+   "nombre": "Tornillo (levas y válvulas, otro)",
+   "cat": "BOLT, FLANGE DEEP RECESS · 1 pieza",
+   "que": "Los tornillos que sujetan la placa de los ejes.",
+   "sirve": "Mantienen la pieza firme y en su sitio, con la presión justa.",
+   "sintomas": [
+    "Ves la pieza floja o con juego.",
+    "Un tornillo tiene la cabeza redondeada o le falta."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Si se aprietan de más, la rosca se estira o se barre; si quedan flojos, la pieza vibra y se suelta."
+    ],
+    [
+     "humedad",
+     "El óxido los pega y la cabeza se daña al soltarlos."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si la rosca y la cabeza están sanas, se vuelven a poner. Si están barridos u oxidados, van nuevos. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
+   "dif": "facil",
+   "cuando": "Revísalos cuando desarmes la placa de los ejes. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
+   "arrastra": [
+    "Tornillo flojo → la pieza vibra y se daña la rosca de su base."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "95E32-06014"
+  }
+ },
+ "cadenas": [],
+ "cuando": [
+  {
+   "que": "Valvulas",
+   "cuando": "Cada <b>6.000 km</b> o 0 años.",
+   "fuente": "Manual del propietario Yamaha NM-X 2022 B6Y4 (B6Y-F8199-S0), Yamaha Motor Argentina, cuadro general de mantenimiento (pág. 9-2 a 9-6; cada columna es 'X km o N meses'), fila 'Holgura de las válvulas' (marca en todas las columnas); consultado el 14-nov-2026 <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "valvulas"
+  }
+ ],
+ "sujeta": {},
+ "v2": {
+  "grupos": [
+   {
+    "id": "placa",
+    "nombre": "Placa de los ejes",
+    "corto": "Placa",
+    "piezas": [
+     "18"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillos allen de la placa",
+      "corto": "Allen",
+      "ids": [
+       "17"
+      ],
+      "cant": 2
+     },
+     {
+      "nombre": "Tornillo de la placa",
+      "corto": "Tornillo",
+      "ids": [
+       "19"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     0
+    ]
+   },
+   {
+    "id": "bal-adm",
+    "nombre": "Balancín de admisión (VVA)",
+    "corto": "Bal. admisión",
+    "piezas": [
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "16"
+    ],
+    "torn": [],
+    "pasos": [
+     1
+    ]
+   },
+   {
+    "id": "bal-esc",
+    "nombre": "Balancín de escape",
+    "corto": "Bal. escape",
+    "piezas": [
+     "13",
+     "14",
+     "15"
+    ],
+    "torn": [],
+    "pasos": [
+     2
+    ]
+   },
+   {
+    "id": "valvulas",
+    "nombre": "Válvulas y resortes",
+    "corto": "Válvulas",
+    "piezas": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "torn": [],
+    "pasos": [
+     3
+    ]
+   }
+  ],
+  "con3d": [],
+  "toqueExtra": [],
+  "inicio": "Piezas: valve"
+ }
+}

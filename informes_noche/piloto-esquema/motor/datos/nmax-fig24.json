@@ -19,7 +19,7 @@
   "laminaAria": "Dibujo del freno trasero de la NMAX 155. Cada número abre la ficha de su pieza.",
   "introFunciona": "De la manigueta izquierda al disco trasero en siete pasos. El cáliper aparece cortado por la mitad, como si lo miraras desde arriba.",
   "introCadenas": "En un freno nada falla solo. Toca un número para ver la pieza en el dibujo.",
-  "introCuando": "Lo mismo que pide el plan de mantenimiento de TallerYa para esta moto."
+  "introCuando": "Manual y consejos de taller."
  },
  "pie": "TallerYa · piloto de esquema v2 · 16-nov-2026 · solo local",
  "refsFigura": [
@@ -707,6 +707,7 @@
    "nombre": "Disco de freno trasero",
    "cat": "DISK, REAR BRAKE 2 · 1 pieza",
    "que": "Una placa redonda de acero de unos 230 mm (aprox.), atornillada al rin trasero, con agujeros ovalados. Gira siempre con la rueda.",
+   "corto": "Gira con la rueda y las pastillas lo aprietan para detenerte. Es la placa redonda con huecos, atornillada al rin trasero; los huecos le ayudan a botar calor.",
    "sirve": "Es lo que aprietan las [[9|pastillas]]. Convierte el movimiento de la moto en calor y lo bota al aire; los huecos lo enfrían y sacan el agua y el polvo.",
    "fallas": [
     [
@@ -758,9 +759,6 @@
    ],
    "certezaDe": {
     "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -813,10 +811,6 @@
     "Tornillo flojo → el [[1|disco]] se mueve y suena al frenar."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -827,6 +821,7 @@
    "nombre": "Cáliper (cuerpo)",
    "cat": "CALIPER ASSY, REAR 2 · 1 conjunto completo",
    "que": "La «pinza» del freno: un cuerpo de aluminio con un cilindro adentro. En la NMAX es flotante y de un solo pistón.",
+   "corto": "Aprieta las pastillas contra el disco usando la presión del líquido. Es la «pinza» del freno que abraza el disco, con sus pistones por dentro.",
    "sirve": "Convierte la presión del [[liquido|líquido]] en fuerza sobre las [[9|pastillas]]. El [[4|pistón]] empuja una pastilla y el cuerpo se corre en sus pasadores para jalar la otra.",
    "fallas": [
     [
@@ -882,10 +877,6 @@
     "Cilindro oxidado → el [[4|pistón]] se pega y el freno queda arrastrando."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ok"
    },
@@ -896,6 +887,7 @@
    "nombre": "Pistón del cáliper",
    "cat": "PISTON ASSY, CALIPER · 1 pieza",
    "que": "Un cilindro metálico, hueco por delante, que vive dentro del [[3|cáliper]].",
+   "corto": "El líquido lo empuja por detrás y él aprieta la pastilla contra el disco. Es un cilindro metálico hueco que vive dentro del cáliper del freno.",
    "sirve": "El líquido lo empuja por detrás y él empuja la [[9|pastilla]]. Como es mucho más grande que el pistón de la bomba, multiplica la fuerza de tu mano.",
    "fallas": [
     [
@@ -939,10 +931,6 @@
     "Pistón sucio o picado → rompe el [[5|sello]] y el cáliper bota líquido."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -953,6 +941,7 @@
    "nombre": "Empaques del cáliper",
    "cat": "CALIPER SEAL KIT · 1 juego: sello del pistón + guardapolvo",
    "que": "Dos anillos de caucho: el sello del pistón (adentro) y el guardapolvo (afuera).",
+   "corto": "No dejan salir el líquido, protegen del mugre y ayudan a que el pistón regrese al soltar el freno. Son anillos de caucho dentro del cáliper.",
    "sirve": "El sello no deja salir el líquido y, al soltar el freno, jala el [[4|pistón]] de vuelta: se tuerce un poquito al frenar y regresa. El guardapolvo no deja entrar agua ni mugre.",
    "fallas": [
     [
@@ -999,10 +988,6 @@
     "Sello endurecido → el [[4|pistón]] no regresa y las pastillas rozan el disco."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ok"
    },
@@ -1013,6 +998,7 @@
    "nombre": "Guardapolvo de un pasador del cáliper",
    "cat": "BOOT, CALIPER · 1 pieza",
    "que": "Un fuelle de caucho entre el cuerpo del [[3|cáliper]] y uno de los pasadores del [[13|soporte]].",
+   "corto": "Protege un pasador del agua y la mugre para que el cáliper siga deslizando. Es un fuelle de caucho entre el cuerpo del cáliper y su soporte.",
    "sirve": "Protege el pasador para que el cáliper siga deslizándose (flotando) sin oxidarse.",
    "fallas": [
     [
@@ -1055,10 +1041,6 @@
     "Guardapolvo roto → entra agua, el pasador del [[13|soporte]] se oxida y el cáliper deja de flotar."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1103,10 +1085,6 @@
     "Guardapolvo roto → el pasador se oxida y el [[3|cáliper]] se traba."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1151,10 +1129,6 @@
     "Purgador tapado → no sale el aire y la manigueta queda esponjosa."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ok"
    },
@@ -1165,6 +1139,7 @@
    "nombre": "Pastillas de freno (juego)",
    "cat": "BRAKE PAD KIT · 1 juego (2 pastillas)",
    "que": "Dos placas de acero con un bloque de material de fricción pegado. Tienen una ranura en el centro que avisa el desgaste.",
+   "corto": "Rozan el disco para frenar la moto y se gastan para que él dure más. Son dos placas dentro del cáliper, con una ranura que avisa el desgaste.",
    "sirve": "Son las que rozan el [[1|disco]]. Se gastan a propósito para que el disco dure.",
    "fallas": [
     [
@@ -1216,10 +1191,6 @@
     "Pastillas untadas → frenas menos y toca cambiarlas."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ok",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ok"
    },
@@ -1262,10 +1233,6 @@
     "Grapa floja → el [[12|pasador]] se sale y las pastillas quedan sueltas."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1318,10 +1285,6 @@
     "Resorte flojo → las [[9|pastillas]] traquetean y se gastan en cuña."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1332,6 +1295,7 @@
    "nombre": "Pasador de las pastillas",
    "cat": "PIN, PAD · 1 pieza",
    "que": "Una varilla de acero que atraviesa el [[3|cáliper]] y las orejas de las [[9|pastillas]].",
+   "corto": "Sostiene las pastillas y las deja moverse hacia el disco y de regreso. Es una varillita de acero que atraviesa el cáliper y sus orejas.",
    "sirve": "Sostiene las pastillas y las deja deslizarse hacia el disco y de regreso.",
    "fallas": [
     [
@@ -1371,10 +1335,6 @@
     "Pasador oxidado → una pastilla queda pegada al [[1|disco]] y se calienta."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1385,6 +1345,7 @@
    "nombre": "Soporte del cáliper",
    "cat": "SUPT. BRKT. ASSY. · 1 conjunto, con sus pasadores deslizantes",
    "que": "Una pieza fundida que se atornilla a la caja de la transmisión final. En sus dos pasadores se desliza el cuerpo del [[3|cáliper]].",
+   "corto": "Aguanta la fuerza de la frenada y deja que el cáliper se mueva para apretar parejo. Es la pieza fundida atornillada a una barra, donde él desliza.",
    "sirve": "Aguanta la fuerza del frenado y deja flotar el cáliper para que las dos pastillas aprieten parejo.",
    "fallas": [
     [
@@ -1430,10 +1391,6 @@
     "Pasadores oxidados → el [[3|cáliper]] deja de flotar y una sola pastilla trabaja."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1480,10 +1437,6 @@
     "Lámina ausente → la [[9|pastilla]] vibra y chilla al frenar."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1498,6 +1451,7 @@
    "nombre": "Tornillos con pestaña del soporte",
    "cat": "BOLT, FLANGE · 2 piezas",
    "que": "Los dos tornillos con pestaña que fijan el [[13|soporte]] a las orejas de la caja de la transmisión final.",
+   "corto": "Aguantan toda la fuerza del frenado de atrás, así que son de seguridad. Son dos tornillos que fijan el soporte del cáliper a la caja de la transmisión.",
    "sirve": "Aguantan toda la fuerza del frenado de la rueda trasera. Son de seguridad.",
    "fallas": [
     [
@@ -1536,10 +1490,6 @@
     "Tornillo flojo → el [[13|soporte]] golpea al frenar y el cáliper puede morder el disco."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1588,10 +1538,6 @@
     "Manguera inflada → la manigueta se siente esponjosa y el [[3|cáliper]] recibe menos presión."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ok"
    }
@@ -1612,15 +1558,14 @@
     "2"
    ],
    "certeza": [],
-   "certezaDe": {
-    "que": "ok"
-   }
+   "certezaDe": {}
   },
   "liquido": {
    "ctx": true,
    "nombre": "Líquido de frenos DOT 4",
    "cat": "Lámina 26 · plan de TallerYa",
    "que": "El líquido que llena la bomba, la manguera y el [[3|cáliper]].",
+   "corto": "Lleva la presión desde la manigueta hasta el cáliper sin comprimirse. Es el líquido DOT 4 que llena la bomba, la manguera y la pinza.",
    "sirve": "No se deja comprimir: por eso pasa la fuerza de tu mano al cáliper al instante.",
    "fallas": [
     [
@@ -1659,9 +1604,6 @@
     "Líquido con agua → hierve antes y el [[4|pistón]] se oxida por dentro."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
     "fallas": "ok",
     "porque": "ap",
     "cuando": "ok"
@@ -1700,10 +1642,6 @@
     "Retenedor que bota aceite → [[1|disco]] y pastillas untados."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1814,36 +1752,48 @@
  ],
  "cuando": [
   {
-   "que": "Pastillas: revisar el desgaste",
-   "cuando": "Cada <b>6.000 km</b>. Cámbialas cuando la ranura indicadora casi desaparezca.",
-   "fuente": "Manual de Yamaha: revisarlas a los 1.000 km y luego cada 6.000 km. El plan general de TallerYa (tarea «Pastillas de freno traseras») dice 8.000 km; aquí manda el manual. <span class=\"esq-s-ok\">Seguro</span>"
+   "que": "Revisar pastillas",
+   "cuando": "<b>A los 1.000 km y luego cada 6.000 km</b>. Cámbialas cuando la ranura casi desaparezca.",
+   "fuente": "Manual de Yamaha: revisarlas a los 1.000 km y luego cada 6.000 km. El plan general de TallerYa (tarea «Pastillas de freno traseras») dice 8.000 km; aquí manda el manual. <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "A los 1.000 km y luego cada 6.000 km",
+   "detalle": "Cámbialas cuando la ranura casi desaparezca."
   },
   {
-   "que": "Líquido de frenos DOT 4: cambiar",
-   "cuando": "Cada <b>2 años</b>, ruede lo que ruede.",
+   "que": "Cambiar líquido de frenos DOT 4",
+   "cuando": "<b>Cada 2 años</b>. Aunque ruedes poco.",
    "fuente": "Plan de la NMAX en TallerYa = manual del propietario (cuadro de mantenimiento, p. 9-4). <span class=\"esq-s-ok\">Seguro</span>",
-   "tarea": "liquido-frenos"
+   "tarea": "liquido-frenos",
+   "plazo": "Cada 2 años",
+   "detalle": "Aunque ruedes poco."
   },
   {
-   "que": "Mangueras del freno: cambiar",
-   "cuando": "Cada <b>4 años</b>, y revisa grietas en cada servicio.",
-   "fuente": "Manual del propietario, p. 9-4. En TallerYa solo aparece como nota del líquido. <span class=\"esq-s-ok\">Seguro</span>"
+   "que": "Cambiar mangueras del freno",
+   "cuando": "<b>Cada 4 años</b>. Busca grietas en cada servicio.",
+   "fuente": "Manual del propietario, p. 9-4. En TallerYa solo aparece como nota del líquido. <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "Cada 4 años",
+   "detalle": "Busca grietas en cada servicio."
   },
   {
-   "que": "Disco: medir grosor y mirar si está torcido",
-   "cuando": "En cada cambio de pastillas.",
-   "fuente": "Ficha de TallerYa y práctica de taller. El grosor mínimo viene grabado en el disco («MIN TH»). <span class=\"esq-s-ap\">Sin cifra de fábrica</span>"
+   "que": "Medir disco",
+   "cuando": "<b>En cada cambio de pastillas</b>. Grosor y torcido; el mínimo está grabado en el disco (MIN TH).",
+   "fuente": "Ficha de TallerYa y práctica de taller. El grosor mínimo viene grabado en el disco («MIN TH»). <span class=\"esq-s-ap\">Sin cifra de fábrica</span>",
+   "plazo": "En cada cambio de pastillas",
+   "detalle": "Grosor y torcido; el mínimo está grabado en el disco (MIN TH)."
   },
   {
-   "que": "Cáliper, pasadores y guardapolvos: limpiar y revisar",
-   "cuando": "En cada cambio de pastillas.",
-   "fuente": "Fichas de TallerYa y práctica de taller (el manual no da intervalo para estas piezas). <span class=\"esq-s-ap\">Práctica de taller</span>"
+   "que": "Limpiar cáliper, pasadores y guardapolvos",
+   "cuando": "<b>En cada cambio de pastillas</b>.",
+   "fuente": "Fichas de TallerYa y práctica de taller (el manual no da intervalo para estas piezas). <span class=\"esq-s-ap\">Práctica de taller</span>",
+   "plazo": "En cada cambio de pastillas",
+   "detalle": ""
   },
   {
-   "que": "Empaques del cáliper, y también los de la bomba",
-   "cuando": "Cada <b>2 años, junto con el líquido</b>, o antes si hay fuga o el freno queda pegado.",
+   "que": "Cambiar sellos del cáliper y de la bomba",
+   "cuando": "<b>Cada 2 años</b>. Con el líquido, o antes si hay fuga o el freno queda pegado.",
    "fuente": "Manual del propietario: p. 9-7 («cada dos años cambie los componentes internos de las bombas de freno y de las pinzas») y p. 9-25 («Juntas de freno: cada 2 años»). La ficha de TallerYa no da intervalo (anotado para el equipo). <span class=\"esq-s-ok\">Seguro</span>",
-   "tarea": "liquido-frenos"
+   "tarea": "liquido-frenos",
+   "plazo": "Cada 2 años",
+   "detalle": "Con el líquido, o antes si hay fuga o el freno queda pegado."
   }
  ],
  "funciona": {

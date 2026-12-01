@@ -1,0 +1,925 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · lámina 6",
+  "titulo": "Clutch · tvs-sport100",
+  "aviso": "Prototipo local. Dibujos propios."
+ },
+ "visor": {
+  "titulo": "Clutch",
+  "sub": "Lámina 6 · 15 piezas"
+ },
+ "textos": {
+  "pestanasAria": "Vistas de la lámina",
+  "laminaAria": "Dibujo de la lámina 6",
+  "introFunciona": "",
+  "introCadenas": "",
+  "introCuando": ""
+ },
+ "pie": "",
+ "encuadreArmado": [
+  0,
+  0,
+  900,
+  700
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 470 560",
+  "vbEscritorio": "0 0 900 320",
+  "pasos": []
+ },
+ "fuentes": {
+  "seguro": [],
+  "aproximado": [],
+  "lista": []
+ },
+ "comun": {
+  "atras": [
+   0.5,
+   -0.32
+  ],
+  "colores": {}
+ },
+ "lamina": "sport100-clutch",
+ "moto": "tvs-sport100",
+ "figura": 6,
+ "catalogo": "tvs-sport100",
+ "intervalos": "tvs_sport_100",
+ "arte": "sport100-clutch",
+ "refsFigura": [
+  "1",
+  "2A",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7A",
+  "8A",
+  "10",
+  "10A",
+  "12A",
+  "13A",
+  "14A",
+  "15",
+  "16"
+ ],
+ "nombres": {
+  "1": "Empujador clutch completo",
+  "2A": "Tornillo m6x25",
+  "3": "Balinera 12x28x8",
+  "4": "Presionador clutch",
+  "5": "Tuerca clutch",
+  "6": "Arandela clutch",
+  "7A": "Resorte clutch",
+  "8A": "Portadiscos clutch",
+  "10": "Set disco separador clutch",
+  "10A": "Set discos clutch",
+  "12A": "Presionador discos clutch",
+  "13A": "Buje completo manzana",
+  "14A": "Manzana clutch",
+  "15": "Arandela seguridad",
+  "16": "Arandela piñón"
+ },
+ "ordenChips": [
+  "1",
+  "2A",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7A",
+  "8A",
+  "10",
+  "10A",
+  "12A",
+  "13A",
+  "14A",
+  "15",
+  "16"
+ ],
+ "ocultas": [],
+ "piezas": [
+  {
+   "id": "1",
+   "n": "1",
+   "anc": [
+    70,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "2A",
+   "n": "2A",
+   "anc": [
+    130,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 10,
+    "largo": 40,
+    "d": 10,
+    "x": 130,
+    "y": 90
+   }
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "anc": [
+    210,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "rodamiento",
+   "p": {
+    "r": 18,
+    "ri": 9,
+    "x": 210,
+    "y": 90
+   }
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "anc": [
+    270,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "anc": [
+    210,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tuerca",
+   "p": {
+    "r": 12,
+    "x": 210,
+    "y": 200
+   }
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "anc": [
+    270,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "arandela",
+   "p": {
+    "r": 12,
+    "ri": 6,
+    "x": 270,
+    "y": 200
+   }
+  },
+  {
+   "id": "7A",
+   "n": "7A",
+   "anc": [
+    210,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "resorte",
+   "p": {
+    "r": 9,
+    "largo": 36,
+    "x": 210,
+    "y": 145
+   }
+  },
+  {
+   "id": "8A",
+   "n": "8A",
+   "anc": [
+    270,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "anc": [
+    350,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "10A",
+   "n": "10A",
+   "anc": [
+    410,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "12A",
+   "n": "12A",
+   "anc": [
+    350,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "13A",
+   "n": "13A",
+   "anc": [
+    490,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "buje",
+   "p": {
+    "r": 9,
+    "ri": 5,
+    "largo": 18,
+    "x": 490,
+    "y": 90
+   }
+  },
+  {
+   "id": "14A",
+   "n": "14A",
+   "anc": [
+    630,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "15",
+   "n": "15",
+   "anc": [
+    690,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "arandela",
+   "p": {
+    "r": 12,
+    "ri": 6,
+    "x": 690,
+    "y": 90
+   }
+  },
+  {
+   "id": "16",
+   "n": "16",
+   "anc": [
+    630,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "arandela",
+   "p": {
+    "r": 12,
+    "ri": 6,
+    "x": 630,
+    "y": 145
+   }
+  }
+ ],
+ "pasos": [
+  {
+   "t": "<b>Empujador clutch completo.</b> (texto del paso)",
+   "m": {
+    "1": [
+     0,
+     0
+    ],
+    "2A": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Balinera 12x28x8.</b> (texto del paso)",
+   "m": {
+    "3": [
+     0,
+     0
+    ],
+    "4": [
+     0,
+     0
+    ],
+    "7A": [
+     0,
+     0
+    ],
+    "8A": [
+     0,
+     0
+    ],
+    "5": [
+     0,
+     0
+    ],
+    "6": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Set disco separador clutch.</b> (texto del paso)",
+   "m": {
+    "10": [
+     0,
+     0
+    ],
+    "10A": [
+     0,
+     0
+    ],
+    "12A": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Buje completo manzana.</b> (texto del paso)",
+   "m": {
+    "13A": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Manzana clutch.</b> (texto del paso)",
+   "m": {
+    "14A": [
+     0,
+     0
+    ],
+    "15": [
+     0,
+     0
+    ],
+    "16": [
+     0,
+     0
+    ]
+   }
+  }
+ ],
+ "textoArmado": "",
+ "fichas": {
+  "1": {
+   "nombre": "Empujador clutch completo",
+   "cat": "Empujador Clutch Completo · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-sport100, fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "N5070240"
+  },
+  "2A": {
+   "nombre": "Tornillo m6x25",
+   "cat": "Tornillo M6X25 · 4 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-sport100, fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "N2200500"
+  },
+  "3": {
+   "nombre": "Balinera 12x28x8",
+   "cat": "Balinera 12X28X8 · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-sport100, fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "N2200400"
+  },
+  "4": {
+   "nombre": "Presionador clutch",
+   "cat": "Presionador Clutch · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-sport100, fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "N2070360"
+  },
+  "5": {
+   "nombre": "Tuerca clutch",
+   "cat": "Tuerca Clutch · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-sport100, fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "N4200040"
+  },
+  "6": {
+   "nombre": "Arandela clutch",
+   "cat": "Arandela Clutch · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-sport100, fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "N5070110"
+  },
+  "7A": {
+   "nombre": "Resorte clutch",
+   "cat": "Resorte Clutch · 4 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-sport100, fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "N5070470"
+  },
+  "8A": {
+   "nombre": "Portadiscos clutch",
+   "cat": "Portadiscos Clutch · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-sport100, fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "N5070360"
+  },
+  "10": {
+   "nombre": "Set disco separador clutch",
+   "cat": "Set Disco Separador Clutch X3 · 4 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-sport100, fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "N2320640"
+  },
+  "10A": {
+   "nombre": "Set discos clutch",
+   "cat": "Set Discos Clutch X4 · 4 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-sport100, fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "N5322240"
+  },
+  "12A": {
+   "nombre": "Presionador discos clutch",
+   "cat": "Presionador Discos Clutch · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-sport100, fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "N5070390"
+  },
+  "13A": {
+   "nombre": "Buje completo manzana",
+   "cat": "Buje Completo Manzana · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-sport100, fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "N6080350"
+  },
+  "14A": {
+   "nombre": "Manzana clutch",
+   "cat": "Manzana Clutch · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-sport100, fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "N6080360"
+  },
+  "15": {
+   "nombre": "Arandela seguridad",
+   "cat": "Arandela Seguridad · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-sport100, fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "N8081130"
+  },
+  "16": {
+   "nombre": "Arandela piñón",
+   "cat": "Arandela Piñón · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-sport100, fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "N4080430"
+  }
+ },
+ "cadenas": [],
+ "cuando": [
+  {
+   "que": "Aceite",
+   "cuando": "Cada <b>5.000 km</b>.",
+   "fuente": "Manual de usuario TVS Sport 100 ELS, Auteco (V3, 15-ago-2025), https://media.autecomobility.com/recursos/pdf/manuales/tvs/despues_agosto/Manual%20de%20Usuario%20TVS%20Sport%20100%20ELS.pdf, cronograma de mantenimiento periódico (p. 35); consultado el 29-nov-2026 <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "aceite"
+  }
+ ],
+ "sujeta": {},
+ "v2": {
+  "grupos": [
+   {
+    "id": "empujador-clut",
+    "nombre": "Empujador clutch completo",
+    "piezas": [
+     "1"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillo m6x25s",
+      "corto": "Tornillo",
+      "ids": [
+       "2A"
+      ],
+      "cant": 4
+     }
+    ],
+    "pasos": [
+     0
+    ]
+   },
+   {
+    "id": "balinera-x-x",
+    "nombre": "Balinera 12x28x8",
+    "piezas": [
+     "3",
+     "4",
+     "7A",
+     "8A"
+    ],
+    "torn": [
+     {
+      "nombre": "Tuerca clutch",
+      "corto": "Tuerca",
+      "ids": [
+       "5"
+      ],
+      "cant": 1
+     },
+     {
+      "nombre": "Arandela clutch",
+      "corto": "Arandela",
+      "ids": [
+       "6"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     1
+    ]
+   },
+   {
+    "id": "set-disco-sepa",
+    "nombre": "Set disco separador clutch",
+    "piezas": [
+     "10",
+     "10A",
+     "12A"
+    ],
+    "torn": [],
+    "pasos": [
+     2
+    ]
+   },
+   {
+    "id": "buje-completo",
+    "nombre": "Buje completo manzana",
+    "piezas": [
+     "13A"
+    ],
+    "torn": [],
+    "pasos": [
+     3
+    ]
+   },
+   {
+    "id": "manzana-clutch",
+    "nombre": "Manzana clutch",
+    "piezas": [
+     "14A"
+    ],
+    "torn": [
+     {
+      "nombre": "Arandela seguridad",
+      "corto": "Arandela",
+      "ids": [
+       "15"
+      ],
+      "cant": 1
+     },
+     {
+      "nombre": "Arandela piñón",
+      "corto": "Arandela",
+      "ids": [
+       "16"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     4
+    ]
+   }
+  ],
+  "con3d": [],
+  "toqueExtra": [],
+  "inicio": "Piezas: clutch"
+ }
+}

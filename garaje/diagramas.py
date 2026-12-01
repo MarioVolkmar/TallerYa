@@ -1419,6 +1419,8 @@ _ORDEN_HERRAJES = [puesto for puesto, _, _ in HERRAJES]
 PASO = 56           # separación entre números (unidades del lienzo de 1000). En pantalla el dibujo se ve a ~0,7 px por unidad
                     # y un número de dos cifras mide ~30 × 25 px (~43 × 36 unidades): 56 deja aire entre uno y otro.
 PASO_ANCHO = 66      # en la franja, a lo ancho: deja lugar a la insignia ×N del número de al lado
+PASO_FRANJA = PASO  # en la franja, entre filas de números (igual que en el dibujo: en el celular no se montan)
+ANCHO_CASILLA = 78   # casilla mínima de la franja: ícono (48), un número y su nombre
 _PIE = 968          # línea del nombre del dibujo
 
 
@@ -1436,15 +1438,22 @@ def grupos_a_texto(grupos):
     return ",".join(f"{g}:{n}" for g, n in grupos)
 
 
+def _ancho_numeros(por_fila):
+    """Ancho de casilla para por_fila números lado a lado: un número (~43) con su aire y PASO_ANCHO por cada otro."""
+    return 62 + (por_fila - 1) * PASO_ANCHO
+
+
 def _columnas(grupos):
     """Disposición de la franja: [(centro, ancho, números por fila)] y filas necesarias.
 
     Cada grupo recibe un ancho según cuántos números lleva, buscando el menor número de filas que quepa a lo ancho
     (así un grupo con 20 tornillos no apila 10 filas en una columna angosta)."""
-    total = LADO - 60
-    minimo = min(110, total / len(grupos))
+    total = LADO - 50                       # las casillas (con su margen de 5) quedan alineadas con el rótulo de abajo
+    # Casilla mínima: lo justo para el ícono, un número y su nombre (en dos líneas si hace falta). Con un mínimo mayor
+    # (antes 110), nueve grupos llenaban el ancho y los grupos grandes quedaban de un número por fila: siete de alto.
+    minimo = min(ANCHO_CASILLA, total / len(grupos))
     for filas in range(1, 61):
-        anchos = [max(minimo, math.ceil(n / filas) * PASO_ANCHO + 16) for _, n in grupos]
+        anchos = [max(minimo, _ancho_numeros(math.ceil(n / filas))) for _, n in grupos]
         if sum(anchos) <= total:
             break
     extra = (total - sum(anchos)) / len(grupos)
@@ -1452,10 +1461,31 @@ def _columnas(grupos):
     x = (LADO - sum(anchos)) / 2
     columnas = []
     for (g, n), a in zip(grupos, anchos):
-        columnas.append((x + a / 2, a, max(1, int((a - 16) // PASO_ANCHO))))
+        columnas.append((x + a / 2, a, max(1, int((a - _ancho_numeros(1)) // PASO_ANCHO) + 1)))
         x += a
     filas = max(math.ceil(n / pf) for (_, n), (_, _, pf) in zip(grupos, columnas))
     return columnas, filas
+
+
+def _alto_nivel(filas):
+    """Alto de un nivel de casillas de la franja: nombre, ícono y sus filas de números."""
+    return 160 + (filas - 1) * PASO_FRANJA
+
+
+def _niveles(grupos):
+    """La franja en uno o dos niveles de casillas: [(grupos, columnas, filas)] de arriba abajo.
+
+    Con muchos grupos (11 o más) las casillas quedan tan angostas que cada una lleva un número por fila y la franja
+    crece hasta 9 filas. Si partirla en dos niveles (en el orden de HERRAJES) la deja más baja, se parte."""
+    columnas, filas = _columnas(grupos)
+    mejor, alto = [(grupos, columnas, filas)], _alto_nivel(filas)
+    if len(grupos) >= 6 and filas >= 3:
+        for k in range(2, len(grupos) - 1):
+            arriba, abajo = _columnas(grupos[:k]), _columnas(grupos[k:])
+            total = _alto_nivel(arriba[1]) + _alto_nivel(abajo[1]) + 8
+            if total < alto - 20:
+                mejor, alto = [(grupos[:k], *arriba), (grupos[k:], *abajo)], total
+    return mejor
 
 
 # ---------------------------------------------------------------------------
@@ -2688,7 +2718,7 @@ def _texto_rotulo(texto, maximo=74):
 
 @lru_cache(maxsize=512)
 
-def _rotulo_columna(texto, cx, ancho):
+def _rotulo_columna(texto, cx, ancho, y=928):
     """Nombre de una columna de la franja de tornillería, que nunca se sale de su casilla ni pisa a la vecina:
     se achica la letra y, si aun así no cabe, se parte en dos líneas por el espacio más cercano a la mitad."""
     base, minima, util = (14 if ancho >= 100 else 12), 10.5, ancho - 16
@@ -2702,8 +2732,8 @@ def _rotulo_columna(texto, cx, ancho):
     t = max(tam(lineas), 9)
     comun = f'text-anchor="middle" font-family="Barlow, Arial, sans-serif" font-size="{t:.1f}" font-weight="600" fill="#6f6857"'
     if len(lineas) == 1:
-        return f'<text x="{cx:.1f}" y="928" {comun}>{escape(texto)}</text>'
-    return (f'<text x="{cx:.1f}" y="{928 - t * .55:.1f}" {comun}>{escape(lineas[0])}'
+        return f'<text x="{cx:.1f}" y="{y}" {comun}>{escape(texto)}</text>'
+    return (f'<text x="{cx:.1f}" y="{y - t * .55:.1f}" {comun}>{escape(lineas[0])}'
             f'<tspan x="{cx:.1f}" dy="{t * 1.1:.1f}">{escape(lineas[1])}</tspan></text>')
 
 def dibujar_lamina(clave, grupos=None, usadas=None, titulo=None):
@@ -2720,27 +2750,29 @@ def dibujar_lamina(clave, grupos=None, usadas=None, titulo=None):
     cuerpo_f, casillas = "", {}
     alto = 940
     if grupos:
-        columnas, filas = _columnas(grupos)
-        y_icono, y_numeros = 884, 820                      # fila de íconos y primera fila de números (hacia arriba)
-        arriba = y_numeros - (filas - 1) * PASO - 36
-        alto = arriba - 12
         nombres = {g: n for g, n, _ in HERRAJES}
-        for (g, n), (cx, ancho, por_fila) in zip(grupos, columnas):
-            icono = P(g, _FIGURAS_HERRAJES[g]((0, 0, 0)), (0, 0, 0))
-            dibujo, _ = iso.componer([icono], [], LADO, margen=2, marco=(cx - 24, y_icono - 24, 48, 48))
-            cuerpo_f += (f'<rect x="{cx - ancho / 2 + 5:.1f}" y="{arriba:.1f}" width="{ancho - 10:.1f}" height="{944 - arriba:.1f}"'
-                         f' rx="12" fill="#f3eee2" stroke="#e4dccb" stroke-width="1.2"/>'
-                         f'<g class="pieza" data-puesto="{g}">{dibujo.split("<g class=\"guias\">")[0]}</g>'
-                         + _rotulo_columna(nombres[g], cx, ancho))
-            lugares = []
-            columnas_grupo = min(por_fila, n)
-            filas_grupo = math.ceil(n / columnas_grupo)
-            for i in range(n):
-                fila, col = divmod(i, columnas_grupo)
-                x = cx + (col - (columnas_grupo - 1) / 2) * PASO_ANCHO
-                y = y_numeros - (filas_grupo - 1 - fila) * PASO     # la última fila queda justo encima del ícono
-                lugares.append((round(x / LADO, 4), round(y / LADO, 4)))
-            casillas[g] = lugares
+        piso = 944                                          # borde de abajo del nivel (el de abajo va sobre el rótulo)
+        for grupos_nivel, columnas, filas in reversed(_niveles(grupos)):
+            y_icono, y_numeros = piso - 60, piso - 124      # ícono y primera fila de números (hacia arriba)
+            arriba = piso - _alto_nivel(filas)
+            for (g, n), (cx, ancho, por_fila) in zip(grupos_nivel, columnas):
+                icono = P(g, _FIGURAS_HERRAJES[g]((0, 0, 0)), (0, 0, 0))
+                dibujo, _ = iso.componer([icono], [], LADO, margen=2, marco=(cx - 24, y_icono - 24, 48, 48))
+                cuerpo_f += (f'<rect x="{cx - ancho / 2 + 5:.1f}" y="{arriba:.1f}" width="{ancho - 10:.1f}" height="{piso - arriba:.1f}"'
+                             f' rx="12" fill="#f3eee2" stroke="#e4dccb" stroke-width="1.2"/>'
+                             f'<g class="pieza" data-puesto="{g}">{dibujo.split("<g class=\"guias\">")[0]}</g>'
+                             + _rotulo_columna(nombres[g], cx, ancho, piso - 16))
+                lugares = []
+                columnas_grupo = min(por_fila, n)
+                filas_grupo = math.ceil(n / columnas_grupo)
+                for i in range(n):
+                    fila, col = divmod(i, columnas_grupo)
+                    x = cx + (col - (columnas_grupo - 1) / 2) * PASO_ANCHO
+                    y = y_numeros - (filas_grupo - 1 - fila) * PASO_FRANJA     # la última fila queda justo encima del ícono
+                    lugares.append((round(x / LADO, 4), round(y / LADO, 4)))
+                casillas[g] = lugares
+            piso = arriba - 8
+        alto = piso + 8 - 12
     piezas, lineas = funcion()
     # Las líneas de eje pueden ir atadas a una pieza: (puesto, línea). Sin ella, se van con la pieza.
     if usadas is not None:

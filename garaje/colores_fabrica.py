@@ -2,8 +2,8 @@
 
 Patrón simple: una lista por línea (se busca por nombre en "marca + línea", como el 3D) con (hex, nombre); el primero
 es el más común y es el color por defecto al registrar la moto si el usuario no elige otro. Las fuentes de cada lista
-están en informes_noche/3d-motos-nuevas.md. Las 33 líneas del catálogo tienen lista; una línea nueva sin lista usa la
-paleta general (models.COLORES).
+están en informes_noche/3d-motos-nuevas.md y catalogo-10-motos.md. Todas las líneas del catálogo tienen lista; una
+línea nueva sin lista usa la paleta general (models.COLORES).
 """
 import re
 
@@ -11,6 +11,17 @@ from .models import COLORES, COLORES_EXTRA
 
 COLORES_FABRICA = [
     # (orden: las reglas específicas antes que las generales; p. ej. Hunk 150 antes que Hunk, XTZ 150 antes que XTZ 125)
+    # ----- 10 líneas del 29-nov (fuentes en informes_noche/catalogo-10-motos.md) -----
+    (r"special\s*110", [("#1f4fa8", "Azul"), ("#8a9096", "Gris"), ("#1b1b1b", "Negro"), ("#3d6b3f", "Verde")]),
+    (r"\bsport\s*100", [("#1b1b1b", "Negro"), ("#1f4fa8", "Azul"), ("#8a9096", "Gris")]),
+    (r"victory\s*one", [("#1b1b1b", "Negro"), ("#1f4fa8", "Azul"), ("#eceeea", "Blanco"), ("#c62828", "Rojo")]),
+    (r"\bcb\s*110", [("#1b1b1b", "Negro"), ("#c62828", "Rojo"), ("#1f4fa8", "Azul"), ("#3d6b3f", "Verde")]),
+    (r"pulsar\s*ns\s*160", [("#1b1b1b", "Negro"), ("#1f4fa8", "Azul"), ("#8a9096", "Gris"), ("#c62828", "Rojo")]),
+    (r"\bbws", [("#1b1b1b", "Negro"), ("#1f4fa8", "Azul"), ("#c62828", "Rojo"), ("#e3c52f", "Amarillo"), ("#e8701a", "Naranja")]),
+    (r"hunk\s*160", [("#1b1b1b", "Negro"), ("#b5121b", "Negro y rojo"), ("#9ccc2e", "Negro y lima")]),
+    (r"\bfz\s*3", [("#1f4fa8", "Azul"), ("#8a9096", "Gris"), ("#1b1b1b", "Negro")]),
+    (r"libero", [("#1b1b1b", "Negro"), ("#1f4fa8", "Azul"), ("#c62828", "Rojo"), ("#eceeea", "Blanco")]),
+    (r"pulsar\s*180", [("#1b1b1b", "Negro"), ("#c62828", "Rojo"), ("#1f4fa8", "Azul"), ("#b9bec3", "Plata")]),
     # ----- 8 líneas nuevas -----
     (r"hunk\s*150", [("#1b1b1b", "Negro"), ("#b5121b", "Rojo")]),
     (r"hunk\s*125", [("#1b1b1b", "Negro"), ("#c8102e", "Rojo y gris"), ("#1f5fbf", "Azul y gris")]),
@@ -47,6 +58,7 @@ COLORES_FABRICA = [
     (r"\bfz\s*25", [("#24357a", "Azul y negro"), ("#2a2c2e", "Negro mate"), ("#3d5a3a", "Verde y negro")]),
     (r"crypton", [("#8a9096", "Gris"), ("#eeeeea", "Blanco"), ("#3d6b3f", "Verde"), ("#e3c52f", "Amarillo")]),
     (r"\bmt-?03", [("#9aa0a4", "Gris"), ("#24357a", "Azul"), ("#1b1b1b", "Negro")]),
+    (r"apache.*\b4v",[("#1b1b1b", "Negro"), ("#b5121b", "Rojo"), ("#eeeeea", "Blanco"), ("#8a9096", "Gris")]),
     (r"apache", [("#8a9096", "Gris"), ("#1f4fa8", "Azul"), ("#1b1b1b", "Negro")]),
     (r"duke", [("#eeeeea", "Blanco y naranja"), ("#1b1b1b", "Negro"), ("#3a3d40", "Gris grafito")]),
     (r"\brc\s*200", [("#1b1b1b", "Negro y naranja"), ("#3a3d40", "Gris grafito")]),

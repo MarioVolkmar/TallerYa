@@ -1,0 +1,7 @@
+{# Entrada a los esquemas interactivos (solo con el módulo prendido y si la línea tiene láminas); se ve sin sesión #}
+{% if url_funciona %}
+<a class="dp-funciona papel mt-6" href="{{ url_funciona }}">
+  <span><strong>Cómo funciona</strong><small>Esquemas paso a paso</small></span>
+  <span class="dp-funciona-ir enlace-accion">Ver <span aria-hidden="true">→</span></span>
+</a>
+{% endif %}

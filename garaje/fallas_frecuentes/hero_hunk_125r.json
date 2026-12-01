@@ -1,8 +1,8 @@
 {
   "linea": "Hero Hunk 125R",
   "tipo": "calle",
-  "revisado": "2026-11-18",
-  "nota": "Generado con manage.py esqueleto_fallas: alcance «tipo» con los datos del manual. Agregar fallas propias del modelo solo con fuente (skill fallas-modelo).",
+  "revisado": "2026-11-29",
+  "nota": "Las fallas del modelo salen de reseñas de dueños de la misma moto vendida en la India como Xtreme 125R. Las demás son las comunes en motos de su tipo (alcance «tipo»).",
   "fuentes": {
     "manual": {
       "nombre": "Manual de usuario Hero Hunk 125R (datos en garaje/intervalos/hero_hunk_125r.json)",
@@ -11,16 +11,70 @@
     "diagnostico": {
       "nombre": "Diagnóstico guiado de TallerYa (garaje/diagnostico.py): causas usuales por síntoma",
       "url": ""
+    },
+    "bikewale": {
+      "nombre": "Reseñas de dueños de la Hero Xtreme 125R, nombre en la India de la Hunk 125R (BikeWale)",
+      "url": "https://www.bikewale.com/hero-bikes/xtreme-125r/reviews/"
+    },
+    "nombre": {
+      "nombre": "Nota que identifica la Hunk 125R con la Xtreme 125R (Mundo Motor)",
+      "url": "https://mundomotor.bike/novedades/hero-hunk125r-extreme-la-125-que-esta-cambiando-las-reglas-del-juego/"
     }
   },
   "fallas": [
+    {
+      "clave": "fuga-aceite",
+      "titulo": "Fuga de aceite en el motor",
+      "sintoma": "Manchas bajo la moto o el motor húmedo de aceite.",
+      "causa": "Algunos dueños cuentan fugas de aceite. Puede ser un empaque, un retén o un tapón mal apretado.",
+      "gravedad": "cuidado",
+      "que_hacer": "Revisa el nivel en frío y pide que ubiquen la fuga; si está en garantía, hazla valer. Si el aceite cae en la llanta o el freno, o el nivel baja del mínimo, no la ruedes.",
+      "tareas": [
+        "aceite"
+      ],
+      "pieza": "aceite",
+      "diagnostico": {
+        "s": "fuga",
+        "que": "aceite"
+      },
+      "taller": "Mantenimiento general",
+      "domicilio": "Diagnóstico",
+      "alcance": "modelo",
+      "fuentes": [
+        "bikewale",
+        "nombre"
+      ]
+    },
+    {
+      "clave": "cambios-duros",
+      "titulo": "Cambios duros o con golpe",
+      "sintoma": "Los cambios entran duros o suenan fuerte al pasar de marcha.",
+      "causa": "Varios dueños la sienten así. El ajuste del clutch y el estado del aceite influyen.",
+      "gravedad": "molestia",
+      "que_hacer": "Revisa el juego de la manigueta del clutch y que el aceite esté al día. Si un cambio se sale o no entra, llévala al taller.",
+      "tareas": [
+        "aceite"
+      ],
+      "pieza": "motor",
+      "diagnostico": {
+        "s": "cambios",
+        "que": "duro"
+      },
+      "taller": "Mantenimiento general",
+      "domicilio": "Mantenimiento general",
+      "alcance": "modelo",
+      "fuentes": [
+        "bikewale",
+        "nombre"
+      ]
+    },
     {
       "clave": "arrastre-gastado",
       "titulo": "Traqueteo de la cadena o tirones al acelerar",
       "sintoma": "La cadena suena, cuelga o da golpecitos al soltar y dar acelerador.",
       "causa": "Kit de arrastre gastado por falta de lubricar y tensar; con lluvia, parrillero y lomas se gasta más rápido.",
       "gravedad": "cuidado",
-      "que_hacer": "Lubrica y tensa ya. Deja el juego de la cadena en 20–25 mm, como pide el manual. Si la corona tiene los dientes en punta, cambia el kit completo.",
+      "que_hacer": "Con el motor apagado, lubrica y tensa ya. Deja el juego de la cadena en 20–25 mm, como pide el manual. Si la corona tiene los dientes en punta, cambia el kit completo.",
       "tareas": [
         "cadena-lubricar",
         "kit-arrastre"
@@ -44,7 +98,7 @@
       "sintoma": "Tienes que pisar o apretar más para que frene, o chilla al frenar.",
       "causa": "Bandas gastadas o freno desajustado. En las bajadas de Medellín se gastan rápido.",
       "gravedad": "peligro",
-      "que_hacer": "Ajusta el freno y revisa el indicador de desgaste; si las bandas llegaron al límite, cámbialas ya.",
+      "que_hacer": "Ajusta el freno y revisa el indicador de desgaste; si las bandas llegaron al límite, cámbialas ya. Si sigue frenando poco o el pedal o la manigueta llegan al fondo, no la ruedes: llévala al taller.",
       "tareas": [
         "bandas-tras"
       ],

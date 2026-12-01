@@ -13,7 +13,7 @@
   "laminaAria": "Dibujo de las dos barras de la horquilla delantera de la CB 125F, vistas de frente: barra cromada, botella, tapón y retenes. Cada número abre la ficha de su pieza.",
   "introFunciona": "Cómo trabaja una barra en cinco pasos: el resorte sostiene la moto y el aceite frena el movimiento.",
   "introCadenas": "Tres fallas que empiezan chiquitas y terminan en una horquilla que rebota o bota aceite.",
-  "introCuando": "Qué revisar y cuándo, según el manual del propietario y la práctica de taller."
+  "introCuando": "Manual y consejos de taller."
  },
  "pie": "TallerYa · piloto del esquema · horquilla CB 125F · 16-nov-2026 · solo local",
  "encuadreArmado": [
@@ -520,7 +520,7 @@
  ],
  "pasos": [
   {
-   "t": "<b>Barra fuera de la moto.</b> Rueda delantera al aire con elevador bajo el chasis. Quita la rueda, la pinza y el guardabarros. Suelta la [[18|pinza de la manguera]] y afloja solo el perno de arriba de la tijera: el de abajo sigue apretado para soltar el tapón.",
+   "t": "<b>Barra fuera de la moto.</b> Rueda delantera al aire con elevador bajo el chasis. Quita la rueda, la pinza y el guardabarros. Suelta la [[18|pinza de la manguera]] y afloja el perno de la tijera de arriba; el de abajo sigue apretado y frena la barra.",
    "m": {
     "18": [
      -122,
@@ -533,7 +533,7 @@
    }
   },
   {
-   "t": "<b>Tapón.</b> Aflójalo con la barra todavía apretada en la tijera de abajo; después afloja ese perno, saca la barra y termina en una prensa con mordazas blandas. Al soltar las últimas roscas sujétalo: el resorte lo empuja. Al armar: [[17|o-ring]] nuevo.",
+   "t": "<b>Tapón.</b> Aflójalo unas vueltas; luego afloja el perno de la tijera de abajo, saca la barra y termina de soltarlo en una prensa con mordazas blandas. Sujétalo al final: el resorte lo empuja. Al armar: [[17|o-ring]] nuevo.",
    "m": {
     "13": [
      170,
@@ -555,7 +555,7 @@
    }
   },
   {
-   "t": "<b>Tornillo allen del fondo.</b> Suéltalo con la barra cerrada: si el [[8|asiento]] gira, vuelve a poner el resorte y el tapón para que lo frenen, o sujétalo con la herramienta de taller. Al armar: [[14|arandela]] nueva, traba roscas y torque del manual de servicio.",
+   "t": "<b>Tornillo allen del fondo.</b> Aflójalo. Si el [[8|asiento]] gira con él, pon un momento el resorte y el tapón para frenarlo, o sujétalo desde arriba con la herramienta de taller. Al armar: [[14|arandela]] nueva, traba roscas y torque del manual de servicio.",
    "m": {
     "12": [
      0,
@@ -610,7 +610,7 @@
    }
   },
   {
-   "t": "<b>Limpieza y la otra barra.</b> Lava todo, revisa que la barra esté recta y sin picaduras y repite en la derecha. Al armar: mismo aceite y nivel en las dos, barras a la misma altura, tijera con el torque del manual de servicio, eje a 59 N·m y prueba los frenos quieto antes de rodar.",
+   "t": "<b>Limpieza y la otra barra.</b> Lava todo, revisa que la barra esté recta y repite en la derecha. Al armar: mismo aceite y nivel en las dos, misma altura, tijera al torque del manual de servicio, eje a 59 N·m y prueba los frenos quieto antes de rodar.",
    "m": {
     "3b": [
      0,
@@ -633,6 +633,7 @@
    "nombre": "Resorte de la horquilla",
    "cat": "SPRING, FR. FORK · 2 piezas · también en el kit ref. 1 (barra derecha completa, 51400-KVC-A00) y en el kit ref. 10 (barra izquierda completa, 51500-KPN-A00)",
    "que": "Los resortes largos de acero, uno dentro de cada barra, entre el tapón y el amortiguador.",
+   "corto": "Aguanta el peso de la moto y el tuyo, y la sube de nuevo tras cada hueco. Es un resorte largo dentro de cada barra delantera.",
    "sirve": "Sostiene el peso de la moto y el tuyo, y la devuelve arriba después de cada bache.",
    "sintomas": [
     "La moto se hunde mucho al frenar.",
@@ -672,10 +673,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -685,6 +682,7 @@
    "nombre": "Barra cromada",
    "cat": "PIPE COMP., FR. FORK · 2 piezas · también en el kit ref. 1 (barra derecha completa, 51400-KVC-A00) y en el kit ref. 10 (barra izquierda completa, 51500-KPN-A00)",
    "que": "El tubo cromado que sube y baja dentro de la botella. Es la parte que ves brillante arriba de la rueda.",
+   "corto": "Sube y baja para suavizar los huecos; debe estar lisa y recta para que no gotee. Es el tubo brillante de la suspensión delantera, encima de la rueda.",
    "sirve": "Guía el recorrido y sella contra el retén: por eso tiene que estar liso y recto.",
    "sintomas": [
     "Ves puntos de óxido o rayas en el cromo.",
@@ -728,10 +726,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -741,6 +735,7 @@
    "nombre": "Resorte de rebote",
    "cat": "SPRING, REBOUND · 2 piezas · también en el kit ref. 1 (barra derecha completa, 51400-KVC-A00) y en el kit ref. 10 (barra izquierda completa, 51500-KPN-A00)",
    "que": "Los resortes cortos, uno en cada asiento del amortiguador, debajo de su cabeza.",
+   "corto": "Suaviza el final del recorrido hacia arriba para que la barra no golpee al estirarse. Es un resorte corto que va por dentro de cada barra delantera.",
    "sirve": "Frena el final del recorrido hacia arriba, para que la barra no golpee al extenderse de una.",
    "sintomas": [
     "Golpe seco al levantar la rueda o al salir de un hueco."
@@ -777,10 +772,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -828,10 +819,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -841,6 +828,7 @@
    "nombre": "Pieza de tope de aceite",
    "cat": "PIECE, OIL LOCK · 2 piezas · también en el kit ref. 1 (barra derecha completa, 51400-KVC-A00) y en el kit ref. 10 (barra izquierda completa, 51500-KPN-A00)",
    "que": "Las piezas de acero en forma de cono, una en cada barra, en la punta de abajo del asiento del amortiguador.",
+   "corto": "Hace de cojín al final del recorrido para que no golpee metal con metal. Es una pieza de acero en cono, en la parte baja de cada barra.",
    "sirve": "Al final del recorrido encierra el aceite y hace de cojín: la barra no golpea metal con metal.",
    "sintomas": [
     "Golpe seco al tocar fondo en un hueco."
@@ -873,10 +861,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -895,6 +879,7 @@
    "nombre": "Aro del pistón",
    "cat": "RING, PISTON · 2 piezas · también en el kit ref. 1 (barra derecha completa, 51400-KVC-A00) y en el kit ref. 10 (barra izquierda completa, 51500-KPN-A00)",
    "que": "Un anillo que rodea la cabeza del asiento del amortiguador y roza por dentro de la barra.",
+   "corto": "Obliga al aceite a pasar por los huecos, y así la suspensión frena los golpes. Es un anillo que rodea la cabeza de la pieza interna de la barra.",
    "sirve": "Obliga al aceite a pasar por los orificios del asiento: de ahí sale el frenado.",
    "sintomas": [
     "La horquilla rebota como si no tuviera aceite, aunque lo tenga."
@@ -927,10 +912,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -940,6 +921,7 @@
    "nombre": "Asiento del amortiguador",
    "cat": "PIPE, SEAT · 2 piezas · también en el kit ref. 1 (barra derecha completa, 51400-KVC-A00) y en el kit ref. 10 (barra izquierda completa, 51500-KPN-A00)",
    "que": "Un tubo de acero con orificios que va fijo al fondo de la botella; la barra se desliza alrededor.",
+   "corto": "Frena el golpe de la suspensión al hacer pasar el aceite por sus huecos. Es un tubo de acero fijo en el fondo de la parte baja de la barra.",
    "sirve": "El aceite pasa por sus orificios al subir y bajar la barra: ese paso estrecho frena el golpe.",
    "sintomas": [
     "La moto rebota varias veces tras un bache.",
@@ -979,10 +961,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1001,6 +979,7 @@
    "nombre": "Retén de la horquilla",
    "cat": "SEAL SET, FR. FORK · 2 piezas · también en el kit ref. 1 (barra derecha completa, 51400-KVC-A00) y en el kit ref. 10 (barra izquierda completa, 51500-KPN-A00)",
    "que": "El anillo de caucho con resorte que sella la barra en la boca de la botella.",
+   "corto": "No deja salir el aceite ni entrar mugre mientras la suspensión sube y baja. Es un sello de caucho con resorte en la boca de cada barra.",
    "sirve": "No deja salir el aceite ni entrar la mugre mientras la barra sube y baja.",
    "sintomas": [
     "Aceite en la barra o en el guardapolvo.",
@@ -1046,10 +1025,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1107,10 +1082,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1120,6 +1091,7 @@
    "nombre": "Tornillo allen del fondo",
    "cat": "BOLT, SOCKET, 8X30 · 2 piezas · también en el kit ref. 1 (barra derecha completa, 51400-KVC-A00) y en el kit ref. 10 (barra izquierda completa, 51500-KPN-A00)",
    "que": "El tornillo allen que entra por debajo de la botella y sujeta el asiento del amortiguador.",
+   "corto": "Mantiene la pieza interna de la suspensión unida a la parte baja de la barra. Es un tornillo allen que entra por debajo y la sujeta.",
    "sirve": "Une el amortiguador a la botella.",
    "sintomas": [
     "Gotea aceite por debajo de la botella."
@@ -1157,10 +1129,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1170,6 +1138,7 @@
    "nombre": "Tapón de la barra",
    "cat": "BOLT, FR. FORK · 2 piezas · también en el kit ref. 1 (barra derecha completa, 51400-KVC-A00) y en el kit ref. 10 (barra izquierda completa, 51500-KPN-A00)",
    "que": "El tapón roscado que cierra la barra por arriba.",
+   "corto": "Cierra la barra para guardar el aceite y sostiene el resorte por arriba. Es un tapón con rosca en la punta de cada barra delantera.",
    "sirve": "Cierra el aceite y sostiene el resorte por arriba.",
    "sintomas": [
     "Aceite en la parte de arriba de la barra."
@@ -1207,10 +1176,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1220,6 +1185,7 @@
    "nombre": "Arandela del allen",
    "cat": "WASHER, SPECIAL, 8MM · 2 piezas · también en el kit ref. 1 (barra derecha completa, 51400-KVC-A00) y en el kit ref. 10 (barra izquierda completa, 51500-KPN-A00)",
    "que": "La arandela que va bajo la cabeza del tornillo allen del fondo.",
+   "corto": "Sella el tornillo del fondo de la barra para que no gotee aceite. Es la arandela que va debajo de su cabeza, en la parte baja de la suspensión.",
    "sirve": "Sella el tornillo para que no gotee el aceite.",
    "sintomas": [
     "Gota por debajo de la botella."
@@ -1251,10 +1217,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1264,6 +1226,7 @@
    "nombre": "Seguro del retén",
    "cat": "RING, OIL SEAL STOPPER · 2 piezas · también en el kit ref. 1 (barra derecha completa, 51400-KVC-A00) y en el kit ref. 10 (barra izquierda completa, 51500-KPN-A00)",
    "que": "Un seguro de acero en la boca de la botella, encima del retén.",
+   "corto": "Mantiene el sello de la barra en su puesto para que no se salga. Es un seguro de acero puesto encima de él, en la boca de la parte baja.",
    "sirve": "Mantiene el retén en su lugar.",
    "sintomas": [
     "El retén se sale de su sitio."
@@ -1300,10 +1263,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1313,6 +1272,7 @@
    "nombre": "Guardapolvo",
    "cat": "SEAL, DUST · 2 piezas · también en el kit ref. 1 (barra derecha completa, 51400-KVC-A00) y en el kit ref. 10 (barra izquierda completa, 51500-KPN-A00)",
    "que": "Un capuchón de caucho que cubre la boca de la botella.",
+   "corto": "Limpia el tubo cromado y frena la mugre antes de que dañe el sello. Es un capuchón de caucho en la boca de la parte baja de la barra.",
    "sirve": "Limpia la barra y frena la mugre antes de que llegue al retén.",
    "sintomas": [
     "Está rajado o suelto.",
@@ -1350,10 +1310,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1363,6 +1319,7 @@
    "nombre": "O-ring del tapón",
    "cat": "O-RING, 22X2.8 · 2 piezas · también en el kit ref. 1 (barra derecha completa, 51400-KVC-A00) y en el kit ref. 10 (barra izquierda completa, 51500-KPN-A00)",
    "que": "El anillo de caucho delgado que sella el tapón de la barra.",
+   "corto": "Evita que salga aceite por la parte de arriba de la barra de la suspensión delantera. Es un anillo delgado de caucho puesto en su tapón.",
    "sirve": "Sella el tapón para que no salga aceite por arriba.",
    "sintomas": [
     "Aceite alrededor del tapón."
@@ -1394,10 +1351,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1407,6 +1360,7 @@
    "nombre": "Pinza de la manguera del freno",
    "cat": "CLAMPER B, FR. BRAKE HOSE · 1 pieza",
    "que": "Una pinza de plástico atornillada a la botella izquierda.",
+   "corto": "Sujeta la manguera del freno para que no roce la rueda ni se doble al girar. Es una pinza de plástico atornillada a la barra izquierda, abajo.",
    "sirve": "Sujeta la manguera del freno para que no roce la rueda ni se doble al girar.",
    "sintomas": [
     "La manguera cuelga o roza la llanta."
@@ -1443,10 +1397,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1487,10 +1437,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1552,19 +1498,25 @@
  ],
  "cuando": [
   {
-   "que": "Revisar la suspensión delantera",
-   "cuando": "En cada mantenimiento de la tabla del manual: que no haya aceite en las barras y que suba y baje suave.",
-   "fuente": "Manual del propietario CB125F, tabla de mantenimiento (fila «Suspensión»; la p. 81 a la que remite solo habla de la suspensión trasera). Los km de esa fila no se pudieron leer del texto. <span class=\"esq-s-ap\">Aprox.</span>"
+   "que": "Revisar suspensión delantera",
+   "cuando": "<b>En los servicios del manual</b>. Sin aceite en las barras y que suba y baje suave.",
+   "fuente": "Manual del propietario CB125F, tabla de mantenimiento (fila «Suspensión»; la p. 81 a la que remite solo habla de la suspensión trasera). Los km de esa fila no se pudieron leer del texto. <span class=\"esq-s-ap\">Aprox.</span>",
+   "plazo": "En los servicios del manual",
+   "detalle": "Sin aceite en las barras y que suba y baje suave."
   },
   {
-   "que": "Cambiar el aceite de la horquilla",
-   "cuando": "Sin dato en el manual del propietario. En taller se hace al cambiar los retenes o cada <b>20.000 km</b> aprox.",
-   "fuente": "Práctica de taller; cantidad y nivel en el manual de servicio. <span class=\"esq-s-ap\">Aprox.</span>"
+   "que": "Cambiar aceite de la horquilla",
+   "cuando": "<b>Cada 20.000 km aprox. o al cambiar retenes</b>. El manual del propietario no da el dato.",
+   "fuente": "Práctica de taller; cantidad y nivel en el manual de servicio. <span class=\"esq-s-ap\">Aprox.</span>",
+   "plazo": "Cada 20.000 km aprox. o al cambiar retenes",
+   "detalle": "El manual del propietario no da el dato."
   },
   {
    "que": "Cambiar retenes y guardapolvos",
-   "cuando": "Cuando veas aceite en la barra o en el guardapolvo, siempre en las dos barras.",
-   "fuente": "Práctica de taller. <span class=\"esq-s-ap\">Aprox.</span>"
+   "cuando": "<b>Si ves aceite en la barra o el guardapolvo</b>. Siempre en las dos barras.",
+   "fuente": "Práctica de taller. <span class=\"esq-s-ap\">Aprox.</span>",
+   "plazo": "Si ves aceite en la barra o el guardapolvo",
+   "detalle": "Siempre en las dos barras."
   }
  ],
  "sujeta": {

@@ -2,7 +2,7 @@
 <section class="papel pt-caja scroll-mt-24" id="{{ id_caja }}">
   <header class="pt-caja-cabeza">
     <h2 class="titulo text-xl">{{ titulo }}</h2>
-    <a href="{{ url_historial }}" class="pt-enlace">Historial{% if n_total %} ({{ n_total }}){% endif %}</a>
+    <a href="{{ url_historial }}" class="enlace-accion">Historial{% if n_total %} ({{ n_total }}){% endif %} <span aria-hidden="true">→</span></a>
   </header>
   <ul class="pt-citas">
     {% for t in tarjetas %}{% include "talleres/_solicitud.html" %}

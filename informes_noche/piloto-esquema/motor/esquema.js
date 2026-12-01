@@ -6,13 +6,112 @@
 (function(){
 "use strict";
 // [[n|texto]] → enlace sutil a la pieza n (ficha, «Cómo funciona», pasos, cadenas, «Cuándo» y textos de la página)
-const ENL=s=>String(s==null?"":s).replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g,(m,k,t)=>`<button type="button" class="esq-enl" data-k="${k}">${t}</button>`);
-// zoom del dibujo: + − y «ajustar» (vuelve al encuadre donde se ve todo); en v2 va en la fila de controles, junto a «Números»
-const ZOOM_HTML=`<div class="esq-zoom" role="group" aria-label="Zoom del dibujo">
-            <button type="button" class="esq-zoom-b" id="zMas" aria-label="Acercar el dibujo" title="Acercar">+</button>
-            <button type="button" class="esq-zoom-b" id="zMenos" aria-label="Alejar el dibujo" title="Alejar" disabled>−</button>
-            <button type="button" class="esq-zoom-b" id="zVer" aria-label="Ajustar: ver el dibujo completo" title="Ajustar: ver todo" disabled>⤢</button>
+const ENL=s=>String(s==null?"":s).replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g,(m,k,t)=>`<span role="button" tabindex="0" class="esq-enl esq-term" data-term="${k}" aria-haspopup="dialog">${t}</span>`);
+// iconos de la barra de controles (20×20, heredan el color del botón)
+const ICO=d=>`<svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+// textos que solo sirven con el catálogo en la mano («ref. 7», «(fig. 6)», «(otra lámina)», «lo dice Para pedirla»):
+// se quitan de lo que se lee. No toca las fuentes plegadas (certeza, fuentes) ni «cat», de donde sale el nombre de los kits.
+const NUMS="[A-Z]?-?\\d+[A-Z]?(?:-\\d+)?(?:\\s*(?:y|e|,)\\s*(?:la )?[A-Z]?-?\\d+[A-Z]?)*";
+const FIG="(?:figs?\\.|Figs?\\.|[Ll]ámina)\\s*"+NUMS;
+const LIMPIEZA=[[new RegExp("\\((?:refs?\\.\\s*\\d+[A-Z]?|"+FIG+")[,;]\\s*","g"),"("],[/\s*\((?:lámina|fig\.) del [^()]*\)/g,""],[/:\s*lo dice «Para pedirla»[^.]*/gi,""],[/\s*\((?:mira |ver )?«Para pedirla»\)/gi,""],
+  [new RegExp("\\s*\\((?:(?:en|de|ver|mira) (?:la )?)?(?:otra lámina|"+FIG+")\\)","gi"),""],
+  [new RegExp(",?\\s*que va en (?:otra lámina|la "+FIG+")","gi"),""],
+  [new RegExp(",\\s*"+FIG+"(?=,|\\)|\\s*<|\\.|$)","g"),""],
+  [/\s*\((?:en )?(?:el )?(?:kit )?refs?\.\s*[\dA-Z, y]+\)/g,""],[/,?\s*\brefs?\.\s*\d+[A-Z]?(?:\s*(?:y|,)\s*\d+[A-Z]?)*/g,""],
+  [new RegExp("\\s+(?:de|en) la "+FIG,"g"),""],[/\s+(?:de|en) otra lámina/g,""]];
+const limpio=s=>LIMPIEZA.reduce((t,[re,por])=>t.replace(re,por),s);
+const SIN_LIMPIAR=new Set(["cat","certeza","certezaDe","fuentes","pendientes","kits","codigo"]);
+function limpiarDatos(o){for(const k in o){if(SIN_LIMPIAR.has(k))continue;const v=o[k];
+  if(typeof v==="string")o[k]=limpio(v);else if(v&&typeof v==="object")limpiarDatos(v)}return o}
+// rótulos del dibujo: «(otra lámina)» sobra
+function limpiarRotulos(raiz){raiz.querySelectorAll("svg text, svg tspan, svg title").forEach(t=>t.childNodes.forEach(n=>{
+  if(n.nodeType===3&&/otra lámina/i.test(n.nodeValue))n.nodeValue=n.nodeValue.replace(/\s*\(?otra lámina\)?/gi,"")}))}
+// Rótulos de contexto (piezas que no son de esta lámina): con nombre de motero; si la moto tiene la lámina de esa pieza son
+// un enlace gris con flechita (P3_CFG.laminas = {slug: url}); si no, quedan en gris tenue. [patrón, nombre, láminas posibles]
+const CTX_ROTULOS=[
+  [/^Barra (derecha|izquierda)$/,"Barra de la suspensión",["horquilla-delantera","horquilla-y-direccion"]],
+  [/^Disco\b/,"Disco",["rueda-delantera"]],
+  [/^Manguera$/,"Manguera del freno",["bomba-del-freno-delantero","bombas-de-freno"]],
+  [/^al pedal \(CBS\)$|^al pedal$/,"Al pedal del freno",["freno-trasero"]],
+  [/^Al cáliper( delantero)?$/,"Al cáliper delantero",["freno-delantero"]],
+  [/^Al cáliper trasero/,"Al cáliper trasero",["freno-trasero"]],
+  [/^Cárter y|^Cárter\b/,null,["carter","carter-y-tapones-del-aceite"]],
+  [/^Perno de drenaje/,"Tapón del aceite",["carter-y-tapones-del-aceite","bomba-de-aceite-filtro-y-drenaje"]],
+  [/^Culata\b/,"Culata",["culata-y-cilindro","cilindro-culata-y-bujia","culata"]],
+  [/^Cilindro$/,null,["culata-y-cilindro","cilindro-culata-y-bujia"]],
+  [/^Cigüeñal\b/,"Cigüeñal",["ciguenal-y-piston"]],
+  [/^Árbol de levas$/,null,["arbol-de-levas-y-cadena"]],
+  [/^Admisión$/,"Admisión",["admision-y-filtro-de-aire"]],
+  [/^Escape$/,null,["escape"]],
+  [/^Bomba de agua\b/,"Bomba de agua",["bomba-de-agua"]],
+  [/^Eje (primario|secundario)\b/,null,["transmision-caja-de-4-marchas"]],
+  [/^Tapa de la CVT/,"Tapa de la transmisión",["tapa-de-la-transmision"]],
+  [/^Transmisión final$/,null,["transmision-final"]]];
+const SVGNS="http://www.w3.org/2000/svg";
+function rotulosContexto(raiz,alEncajar){
+  const cfg=window.P3_CFG||{}, laminas=cfg.laminas||{}, ventana=/[?&]ventana=1/.test(location.search);
+  raiz.querySelectorAll("svg .esq-ctx-txt, svg .esq-ctx-et").forEach(t=>{
+    const antes=t.textContent.trim();
+    // la referencia al catálogo («(fig. 29)», «(lámina 26)») no le dice nada al motero
+    if(!antes||/^\([^)]*(fig\.|lámina|figura)[^)]*\)$/i.test(antes)){t.remove();return}
+    const sin=antes.replace(/\s*\((?:fig\.|lám\.|lámina|otra figura|otra lámina)[^)]*\)/gi,"").trim();
+    const r=CTX_ROTULOS.find(([p])=>p.test(sin)), nombre=r&&r[1]||sin;
+    t.textContent=nombre;t.removeAttribute("fill");t.classList.add("esq-ctx-nota");
+    const slug=r&&r[2].find(s=>laminas[s]&&s!==cfg.lamina);
+    if(!slug)return;
+    const a=document.createElementNS(SVGNS,"a");
+    a.setAttribute("href",laminas[slug]+(ventana?"?ventana=1":""));a.setAttribute("class","esq-ctx-link");
+    a.setAttribute("aria-label",`${nombre}: ver su lámina`);
+    t.textContent=nombre+" ›";t.replaceWith(a);a.appendChild(t)});
+  // a una capa propia encima de las piezas (si no, el dibujo les tapa letras); cada uno conserva su sitio
+  const capa=document.createElementNS(SVGNS,"g"), base=raiz.querySelector("#capas");capa.setAttribute("class","esq-ctx-capa");base.appendChild(capa);
+  raiz.querySelectorAll(".esq-ctx-nota").forEach(t=>{const e=t.closest(".esq-ctx-link")||t, de=e.parentNode.getScreenCTM(), a=base.getScreenCTM();
+    if(de&&a){const m=a.inverse().multiply(de), g=document.createElementNS(SVGNS,"g");g.setAttribute("transform",`matrix(${m.a} ${m.b} ${m.c} ${m.d} ${m.e} ${m.f})`);g.appendChild(e);capa.appendChild(g)}});
+  // al cambiar el ancho, y otra vez cuando el encuadre ya quedó quieto
+  let luego=0;const encajar=()=>{encajarContexto(raiz);alEncajar()};
+  new ResizeObserver(()=>{requestAnimationFrame(encajar);clearTimeout(luego);luego=setTimeout(encajar,600)}).observe(raiz);
+}
+// Con cualquier ancho: letra de al menos 11 px en pantalla, dentro del dibujo y sin pisarse; el enlace, con 44 px de toque
+function encajarContexto(svg){
+  const caja=svg.getBoundingClientRect(), vb=svg.viewBox.baseVal;if(!caja.width||!vb.width)return;
+  const k=Math.max(vb.width/caja.width,vb.height/caja.height), puestas=[];
+  svg.querySelectorAll(".esq-ctx-nota").forEach(t=>{
+    t.removeAttribute("transform");t.style.fontSize=Math.max(14,11*k)+"px";
+    const r=t.getBoundingClientRect(), m=t.getScreenCTM();if(!r.width||!m)return;
+    let x=Math.max(caja.left+6,Math.min(r.left,caja.right-6-r.width)), y=Math.max(caja.top+4,Math.min(r.top,caja.bottom-4-r.height));
+    for(let o;(o=puestas.find(o=>x<o.x+o.w+8&&o.x<x+r.width+8&&y<o.y+o.h+4&&o.y<y+r.height+4));)y=o.y+o.h+4;
+    puestas.push({x,y,w:r.width,h:r.height});
+    if(Math.abs(x-r.left)>.5||Math.abs(y-r.top)>.5)t.setAttribute("transform",`translate(${(x-r.left)/m.a} ${(y-r.top)/m.d})`);
+    const a=t.closest(".esq-ctx-link");if(!a)return;
+    let z=a.querySelector("rect");if(!z){z=document.createElementNS(SVGNS,"rect");z.setAttribute("fill","none");z.setAttribute("pointer-events","all");a.insertBefore(z,t)}
+    const b=t.getBBox(), alto=Math.max(b.height,44*k);
+    [["x",b.x-6],["y",b.y+b.height/2-alto/2],["width",b.width+12],["height",alto],["transform",t.getAttribute("transform")||""]].forEach(([n,v])=>z.setAttribute(n,v))});
+}
+// zoom del dibujo: + − y «ajustar» (vuelve al encuadre donde se ve todo); en v2 va en la fila de controles
+const ZOOM_HTML=`<div class="esq-zoom esq-controles" role="group" aria-label="Controles del dibujo">
+            <!--trans-->
+            <button type="button" class="esq-zoom-b" id="zMas" aria-label="Acercar el dibujo" title="Acercar">${ICO('<path d="M10 4.5v11M4.5 10h11"/>')}</button>
+            <button type="button" class="esq-zoom-b" id="zMenos" aria-label="Alejar el dibujo" title="Alejar" disabled>${ICO('<path d="M4.5 10h11"/>')}</button>
+            <button type="button" class="esq-zoom-b" id="zPant" aria-pressed="false" aria-label="Pantalla completa" title="Pantalla completa">${ICO('<path d="M3.5 7.5v-4h4M12.5 3.5h4v4M16.5 12.5v4h-4M7.5 16.5h-4v-4"/>')}</button>
+            <button type="button" id="zVer" hidden disabled>Ver todo</button>
           </div>`;
+// «Cuándo»: una fila por tarea con el plazo destacado, de dónde sale en una insignia y una línea de detalle.
+// El plazo sale de «plazo» (y «detalle») si el dato los trae; si no, de la frase: lo marcado en <b> o «en cada servicio».
+function filaPlan(r){
+  const may=t=>t.replace(/^((?:<[^>]+>)*)([a-záéíóúñ])/,(m,e,c)=>e+c.toUpperCase());
+  const todo=String(r.cuando||"").trim();
+  let plazo=r.plazo||"", det=r.detalle!=null?r.detalle:todo;
+  if(!plazo){const b=todo.match(/(\bcada\s+)?<b>(.*?)<\/b>/i), m=b||todo.match(/\b(antes de cada salida|en cada (?:[^,;.:(<]|[.,](?=\d))+|cada (?:[^,;.:(<]|[.,](?=\d))+)/i);
+    if(m){plazo=may(b?(b[1]||"")+b[2]:m[1].trim());
+      if(m.index===0)det=may(todo.slice(m[0].length).replace(/^[\s,;.:]+/,""))}}
+  const seguro=/esq-s-ok/.test(r.fuente||""), c=CERT_PLAN[seguro?"ok":"ap"];
+  return `<li class="esq-plan-item"><p class="esq-plan-que">${ENL(r.que)}</p><p class="esq-plan-plazo">${plazo?`<strong>${plazo}</strong>`:""}<span role="button" tabindex="0" class="esq-cert esq-cert-${seguro?"ok":"ap"}" aria-expanded="false">${c[0]}</span><span class="esq-cert-def" hidden>${c[1]}</span></p>${det?`<p class="esq-plan-det">${ENL(det)}</p>`:""}</li>`}
+const DATO_TALLER="Dato de taller: confírmalo en el manual de tu moto.";
+const CERT_PLAN={ok:["✓&nbsp;manual","Sale del manual o del plan de mantenimiento de la moto."],ap:["≈&nbsp;aprox.",DATO_TALLER]};
+// las fuentes de cada plazo van abajo, en «De dónde sale la información»; un «Práctica de taller» a secas no se repite (ya lo dice la marca)
+const fuentesPlan=D=>(D.cuando||[]).map(r=>[r.que,String(r.fuente||"").replace(/\s*<span class="esq-s-(ok|ap)">[^<]*<\/span>/g,"")])
+  .filter(([,f])=>!/^\s*Práctica de taller(?: \(aprox\.\))?\.?\s*$/.test(f)).map(([q,f])=>`<li><b>${textoSinMarcas(q)}:</b> ${f}</li>`).join("");
+const textoSinMarcas=s=>String(s).replace(/\[\[[^|\]]+\|([^\]]+)\]\]/g,"$1").replace(/:.*$/,"");
 function PLANTILLA(D,A){return `<div class="esq-envoltura">
   <header class="esq-cabeza">
     <div class="esq-cinta">${D.cabeza.cinta}</div>
@@ -38,6 +137,10 @@ function PLANTILLA(D,A){return `<div class="esq-envoltura">
       <!-- Piezas: armado y despiece -->
       <div class="esq-panel" id="p-piezas" role="tabpanel" aria-labelledby="t-piezas">
         <div class="esq-lienzo">
+          ${D.v2?`<div class="esq-seg" id="v2Seg" role="group" aria-label="Vista del dibujo" hidden>
+            <button type="button" id="v2Volver" aria-pressed="true">General</button>
+            <button type="button" id="v2Grupo" aria-pressed="false"></button>
+          </div>`:""}
           <svg id="lamina" viewBox="0 0 900 700" role="group" aria-label="${D.textos.laminaAria}">
             <defs id="defs"></defs>
             <rect x="-300" y="-300" width="1500" height="1300" fill="url(#gFondo)" aria-hidden="true"/>
@@ -45,7 +148,6 @@ function PLANTILLA(D,A){return `<div class="esq-envoltura">
           </svg>
         </div>
         ${D.v2?`<div class="esq-v2-barra">
-          <button type="button" class="esq-btn esq-v2-volver" id="v2Volver" hidden>‹ Vista general</button>
           <p class="esq-v2-tit" id="v2Titulo">Toca un grupo del dibujo</p>
           ${Object.keys(D.v2.lados||{}).length>1?`<div class="esq-visor-modo esq-v2-lado" role="group" aria-label="${D.v2.ladoAria||"Lado"}">
             ${Object.entries(D.v2.lados).map(([l,t])=>`<button type="button" data-lado="${l}" aria-pressed="${l===(D.v2.lado||Object.keys(D.v2.lados)[0])}">${t}</button>`).join("")}
@@ -58,15 +160,15 @@ function PLANTILLA(D,A){return `<div class="esq-envoltura">
             <button type="button" id="vTrans" aria-pressed="false">Transparente</button>
           </div>
           <p class="esq-pista" id="pista" aria-hidden="true">👆 Toca una pieza</p>
-          ${D.v2?"":ZOOM_HTML}
         </div>
         <div class="esq-herr">
-          <button type="button" class="esq-btn esq-btn-lava" id="bTodo">Desarmar</button>
-          <button type="button" class="esq-boton-paso" id="bAtras" aria-label="Paso anterior">◀</button>
-          <button type="button" class="esq-boton-paso" id="bAdel" aria-label="Paso siguiente">▶</button>
-          <button type="button" class="esq-interruptor" id="iNum" aria-pressed="false">Números</button>
-          ${D.v2&&(D.carcasas||[]).length?`<button type="button" class="esq-interruptor esq-i-trans" id="iTrans" aria-pressed="false" aria-label="Transparente: ver por dentro" title="Transparente: carcasas y tapas translúcidas para ver lo de adentro"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><rect x="2.5" y="4.5" width="15" height="11" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="3 2"/><circle cx="10" cy="10" r="3" fill="currentColor"/></svg><span class="esq-i-txt">Transparente</span></button>`:""}
-          ${D.v2?ZOOM_HTML:""}
+          <button type="button" class="esq-todo esq-principal" id="bTodo">Desarmar</button>
+          <div class="esq-pasos" role="group" aria-label="Paso a paso">
+            <button type="button" id="bAtras" aria-label="Paso anterior" title="Paso anterior">${ICO('<path d="M12 4.5 6.5 10l5.5 5.5"/>')}</button>
+            <span class="esq-cuenta" id="cuentaPaso"></span>
+            <button type="button" id="bAdel" aria-label="Paso siguiente" title="Paso siguiente">${ICO('<path d="M8 4.5 13.5 10 8 15.5"/>')}</button>
+          </div>
+          ${ZOOM_HTML.replace("<!--trans-->",D.v2&&(D.carcasas||[]).length?`<button type="button" class="esq-zoom-b" id="iTrans" aria-pressed="false" aria-label="Piezas transparentes" title="Transparente: ver lo de adentro">${ICO('<path d="M10 3 2.5 7 10 11l7.5-4zM3.5 10.5 10 14l6.5-3.5M3.5 14 10 17.5 16.5 14"/>')}</button>`:"")}
         </div>
         <p class="esq-paso" id="textoPaso" aria-live="polite">${ENL(D.textoArmado)}</p>
         <div class="esq-fichas-chips" id="chips" role="group" aria-label="Piezas de la lámina"${D.v2?" hidden":""}></div>
@@ -80,28 +182,26 @@ function PLANTILLA(D,A){return `<div class="esq-envoltura">
       ${A.funciona.svg}
       </div>
       <div class="esq-herr">
-        <button type="button" class="esq-btn esq-btn-lava" id="fnPlay">▶ Reproducir</button>
-        <button type="button" class="esq-boton-paso" id="fnAtras" aria-label="Paso anterior">◀</button>
-        <button type="button" class="esq-boton-paso" id="fnAdel" aria-label="Paso siguiente">▶</button>
+        <button type="button" class="esq-todo esq-principal" id="fnPlay">▶ Reproducir</button>
+        <div class="esq-pasos" role="group" aria-label="Paso a paso">
+          <button type="button" id="fnAtras" aria-label="Paso anterior" title="Paso anterior">${ICO('<path d="M12 4.5 6.5 10l5.5 5.5"/>')}</button>
+          <span class="esq-cuenta" id="fnCuenta"></span>
+          <button type="button" id="fnAdel" aria-label="Paso siguiente" title="Paso siguiente">${ICO('<path d="M8 4.5 13.5 10 8 15.5"/>')}</button>
+        </div>
       </div>
       <p class="esq-texto" id="fnTexto" aria-live="polite"></p>
       </div>
 
       <!-- Si falla, qué arrastra -->
       <div class="esq-panel" id="p-cadenas" role="tabpanel" aria-labelledby="t-cadenas" hidden>
-        <p class="esq-intro">${ENL(D.textos.introCadenas)}</p>
+        <p class="esq-intro">${ENL(String(D.textos.introCadenas||"").replace(/\s*Toca un número[^.]*\./,""))}</p>
         <div class="esq-cadenas" id="listaCadenas"></div>
       </div>
 
       <!-- Cuándo revisar y cambiar -->
       <div class="esq-panel" id="p-plan" role="tabpanel" aria-labelledby="t-plan" hidden>
         <p class="esq-intro">${ENL(D.textos.introCuando)}</p>
-    <div class="esq-tabla">
-      <table>
-        <thead><tr><th>Qué</th><th>Cuándo</th><th>De dónde sale</th></tr></thead>
-        <tbody>${D.cuando.map(r=>`<tr><td>${ENL(r.que)}</td><td>${ENL(r.cuando)}</td><td>${ENL(r.fuente)}</td></tr>`).join("\n")}</tbody>
-      </table>
-    </div>
+    <ul class="esq-plan">${D.cuando.map(filaPlan).join("")}</ul>
       </div>
     </div>
     <aside class="esq-papel esq-fpieza" id="ficha" aria-label="Ficha de la pieza">
@@ -122,6 +222,8 @@ function PLANTILLA(D,A){return `<div class="esq-envoltura">
       </div>
     </div>
     <div class="esq-tarjeta" style="padding:12px 18px;margin-top:14px">
+      <h3>Plazos de «Cuándo»</h3>
+      <ul>${fuentesPlan(D)}</ul>
       <h3>Fuentes</h3>
       <ul class="esq-fuentes">${D.fuentes.lista.map(x=>`<li>${x}</li>`).join("\n")}</ul>
     </div>
@@ -141,6 +243,7 @@ ${D.v2?`<div class="esq-hoja2" id="hoja2" role="region" aria-label="Pieza elegid
 </div>`:""}
 </div>`;}
 window.Esquema={iniciar(D,A){
+limpiarDatos(D);
 const montaje=document.getElementById("esquema");montaje.outerHTML=PLANTILLA(D,A);
 document.getElementById("defs").innerHTML=A.defs;if(A.montar)A.montar();
 // carcasas: en Transparente se aclaran (y no se tocan) para ver lo de adentro; en rayos X (pieza oculta elegida) se aclaran más
@@ -176,6 +279,8 @@ PIEZAS.forEach(p=>{
 capas.innerHTML=html;
 // contexto (piezas de otras láminas): «alFrente» se pasa encima de todo, «alFinal» se agrega al final
 (D.contexto||[]).forEach(c=>{if(c.alFrente)capas.appendChild(capas.querySelector("."+c.clase));if(c.alFinal)capas.insertAdjacentHTML("beforeend",A[c.arte]())});
+// los rótulos de grupo se vuelven a ubicar contando con el tamaño final de estos
+rotulosContexto(capas.ownerSVGElement,()=>{if(V2H.recolocar)V2H.recolocar()});
 
 /* ============================================================
    Fichas de cada pieza
@@ -213,6 +318,7 @@ const PESTANAS=[...document.querySelectorAll('.esq-pestanas [role="tab"]')];
 function activarPestana(tab,enfocar){
   PESTANAS.forEach(t=>{const si=t===tab;t.setAttribute("aria-selected",si);t.tabIndex=si?0:-1;
     document.getElementById(t.getAttribute("aria-controls")).hidden=!si});
+  if(tab.id==="t-piezas"&&V2H.alVolver)V2H.alVolver();
   if(enfocar)tab.focus();
   if(tab.id==="t-piezas")setTimeout(escalarEtiquetas,0);
   const env=document.querySelector(".esq-envoltura");if(env)env.dataset.tab=tab.id.slice(2);
@@ -407,6 +513,8 @@ svg.addEventListener("click",e=>{if(anularClic){e.stopPropagation();e.preventDef
 
 /* ---------- despiece paso a paso ---------- */
 let paso=0, temporizador=null;
+// contador entre ◀ ▶: con todo armado dice cuántos pasos hay
+const contar=(k,n)=>{document.getElementById("cuentaPaso").textContent=k?`Paso ${k}/${n}`:`${n} ${n===1?"paso":"pasos"}`};
 function aplicar(k){
   const antes=paso;
   paso=k;
@@ -423,6 +531,7 @@ function aplicar(k){
   document.getElementById("textoPaso").innerHTML=ENL(k===0?TXT_ARMADO:PASOS[k-1].t);
   document.getElementById("bAtras").disabled=k===0;
   document.getElementById("bAdel").disabled=k===PASOS.length;
+  contar(k,PASOS.length);
   document.getElementById("bTodo").textContent=k===PASOS.length?"Armar":(temporizador?"Pausa":"Desarmar");
   escalarEtiquetas();
 }
@@ -461,7 +570,6 @@ function focoNumeros(){const abiertos=svg.classList.contains("esq-explotado")||s
     b.setAttribute("tabindex",oculto||repetido?"-1":"0");
     if(repetido)b.setAttribute("aria-hidden","true");else b.removeAttribute("aria-hidden")})}
 function interruptor(id,clase){const b=document.getElementById(id);b.addEventListener("click",()=>{const on=b.getAttribute("aria-pressed")!=="true";b.setAttribute("aria-pressed",on);svg.classList.toggle(clase,on);if(clase==="esq-transparente")svg.classList.remove("esq-rayosx");focoNumeros()})}
-interruptor("iNum","esq-numeros");
 /* Versión del dibujo: Normal o Transparente. Vale en armado y en despiece, se mantiene al cambiar de pestaña y se recuerda en este navegador. */
 const vNormal=document.getElementById("vNormal"), vTrans=document.getElementById("vTrans");
 function ponerVista(trans,guardar){
@@ -471,7 +579,7 @@ function ponerVista(trans,guardar){
 }
 vNormal.addEventListener("click",()=>ponerVista(false,true));
 vTrans.addEventListener("click",()=>ponerVista(true,true));
-// v2: el interruptor chico «Transparente» (junto a «Números») hace lo mismo en la vista general y dentro de los grupos
+// v2: el interruptor chico «Transparente» hace lo mismo en la vista general y dentro de los grupos
 if(document.getElementById("iTrans"))document.getElementById("iTrans").addEventListener("click",()=>{ponerVista(!svg.classList.contains("esq-transparente"),true);if(V2H.marcas)V2H.marcas()});
 try{if(localStorage.getItem("esqVista")==="t")ponerVista(true,false)}catch(e){}
 aplicar(0);
@@ -485,7 +593,7 @@ function fnAplicar(i){
   fnPaso=i;const s=FN[i].s;
   A.funciona.aplicar(s,$);
   $("fnTexto").innerHTML=ENL(FN[i].t);
-  $("fnAtras").disabled=i===0;$("fnAdel").disabled=i===FN.length-1;
+  $("fnAtras").disabled=i===0;$("fnAdel").disabled=i===FN.length-1;$("fnCuenta").textContent=`Paso ${i+1}/${FN.length}`;
 }
 // v11: el texto de «Cómo funciona» toma el alto del paso más largo, para que ◀ ▶ no salten al cambiar de paso.
 // Se mide de nuevo cuando cambia el ancho (giro del celular, pestaña que se abre).
@@ -497,7 +605,7 @@ if(window.ResizeObserver&&$("fnTexto"))new ResizeObserver(()=>requestAnimationFr
 function fnParar(){clearInterval(fnTimer);fnTimer=null;$("fnPlay").textContent="▶ Reproducir"}
 $("fnPlay").addEventListener("click",()=>{
   if(fnTimer){fnParar();return}
-  fnAplicar(0);$("fnPlay").textContent="Pausa";
+  fnAplicar(0);$("fnPlay").textContent="❚❚ Pausa";
   fnTimer=setInterval(()=>{if(fnPaso>=FN.length-1){fnParar();return}fnAplicar(fnPaso+1)},3600);
 });
 $("fnAtras").addEventListener("click",()=>{fnParar();if(fnPaso>0)fnAplicar(fnPaso-1)});
@@ -512,7 +620,10 @@ fnAplicar(0);
 /* ============================================================
    Cadenas de falla
    ============================================================ */
-$("listaCadenas").innerHTML=CADENAS.map(c=>`<div class="esq-tarjeta esq-cadena"><h3>${ENL(c.t)}</h3><ol>${c.p.map(([k,t])=>`<li>${boton(k)} ${ENL(t)}</li>`).join("")}</ol></div>`).join("");
+// tras «Pieza:» la frase sigue en minúscula (las siglas se respetan)
+const nombreCorto=k=>FICHAS[k]&&FICHAS[k].nombreCorto||nombreDe(k).replace(/\s*\((?!(?:izquierd|derech|delanter|traser))[^()]*\)/gi,"");
+const trasDosPuntos=t=>String(t).replace(/^[A-ZÁÉÍÓÚÑ](?=[a-záéíóúñ ])/,c=>c.toLowerCase());
+$("listaCadenas").innerHTML=CADENAS.map(c=>`<div class="esq-tarjeta esq-cadena"><h3>${ENL(c.t)}</h3><ol>${c.p.map(([k,t])=>`<li><p>${ENL(`[[${k}|${nombreCorto(k)}]]`)}: ${ENL(trasDosPuntos(t))}</p></li>`).join("")}</ol></div>`).join("");
 /* ============================================================
    v2: subconjuntos con nombre, lado Delantera | Trasera, tornillería por punto, lista plegable y ficha nueva
    ============================================================ */
@@ -557,12 +668,61 @@ const guiasG=$("guiasG");
 GR.forEach(g=>g.torn.forEach(t=>{const p=PIEZAS.find(p=>p.id===t.ids[0]),m=pzEl(p.id).querySelector(`.esq-marca-t[data-k="${t.k}"]`);if(m){m.dataset.ax=p.anc[0];m.dataset.ay=p.anc[1]}}));
 
 const offPz=el=>{const g=el.closest(".esq-pz"),m=g&&/translate\(([-\d.]+)px,\s*([-\d.]+)px\)/.exec(g.style.transform||"");return m?[+m[1],+m[2]]:[0,0]};
-V2H.marcas=()=>{const rr=svg.getBoundingClientRect();if(!rr.width)return;const sm=Math.max(vbActual[2]/rr.width,vbActual[3]/rr.height), [v0,v1,vw,vh]=vbActual, numeros=svg.classList.contains("esq-numeros");
+// Rótulos de grupo: van al espacio libre más cercano a su grupo, con una guía fina. La «ocupación» es una rejilla con lo que
+// está dibujado (se calcula una vez por lado y vista, en coordenadas del dibujo y con las piezas armadas).
+const OCU={};
+function ocupacion(){const clave=lado+(svg.classList.contains("esq-transparente")?"t":"");if(OCU[clave])return OCU[clave];
+  const [a,b,w,h]=VB_ARM.map(Number), c=w/130, x0=a-w*.3, y0=b-h*.3, nx=Math.ceil(w*1.6/c), ny=Math.ceil(h*1.6/c);
+  const peso=new Float32Array(nx*ny), pts={}, inv=capas.getCTM().inverse(), otroLado="esq-lado-"+(lado==="del"?"tra":"del");
+  capas.querySelectorAll("path,rect,circle,ellipse,polygon,line,polyline,text,use,image").forEach(e=>{
+    if(e.closest(".esq-marca,.esq-et,#guiasG,defs,clipPath,mask,pattern")||e.classList.contains("esq-toque-pz")||e.classList.contains("esq-toque"))return;
+    const pz=e.closest(".esq-pz"), g=pz&&!pz.classList.contains(otroLado)?pz.dataset.g:null;
+    let op=1;for(let x=e;x&&x!==capas;x=x.parentElement){const cs=getComputedStyle(x);if(cs.display==="none"||cs.visibility==="hidden")return;if(x!==pz)op*=+cs.opacity}
+    if(op<.1)return;
+    let bb;try{bb=e.getBBox()}catch(_){return}
+    const m=pz?inv.multiply(pz.parentNode.getCTM()).multiply(pz.getCTM().inverse().multiply(e.getCTM())):inv.multiply(e.getCTM()), mi=m.inverse();
+    const cs=getComputedStyle(e), conF=!/^(none|transparent)$/.test(cs.fill)&&cs.fillOpacity!=="0", conT=cs.stroke!=="none"&&cs.strokeOpacity!=="0", p=g||e.classList.contains("esq-ctx-nota")?1:.35;
+    const marca=(i,j)=>{if(i<0||j<0||i>=nx||j>=ny)return;const n=j*nx+i;if(peso[n]<p)peso[n]=p;if(g)(pts[g]||(pts[g]=new Map())).set(n,[x0+(i+.5)*c,y0+(j+.5)*c])};
+    const geo=typeof e.isPointInFill==="function";
+    if(geo&&conT&&!conF){let L=0;try{L=e.getTotalLength()}catch(_){}for(let d=0;d<=L;d+=c/2){const q=e.getPointAtLength(d).matrixTransform(m);marca(Math.floor((q.x-x0)/c),Math.floor((q.y-y0)/c))}return}
+    if(geo&&!conF)return;
+    const E=[[bb.x,bb.y],[bb.x+bb.width,bb.y],[bb.x,bb.y+bb.height],[bb.x+bb.width,bb.y+bb.height]].map(([x,y])=>new DOMPoint(x,y).matrixTransform(m));
+    const i0=Math.max(0,Math.floor((Math.min(...E.map(q=>q.x))-x0)/c)),i1=Math.min(nx-1,Math.floor((Math.max(...E.map(q=>q.x))-x0)/c));
+    const j0=Math.max(0,Math.floor((Math.min(...E.map(q=>q.y))-y0)/c)),j1=Math.min(ny-1,Math.floor((Math.max(...E.map(q=>q.y))-y0)/c));
+    for(let j=j0;j<=j1;j++)for(let i=i0;i<=i1;i++){if(geo&&!e.isPointInFill(new DOMPoint(x0+(i+.5)*c,y0+(j+.5)*c).matrixTransform(mi)))continue;marca(i,j)}});
+  const S=new Float64Array((nx+1)*(ny+1)), W=nx+1;
+  for(let j=0;j<ny;j++)for(let i=0;i<nx;i++)S[(j+1)*W+i+1]=peso[j*nx+i]+S[j*W+i+1]+S[(j+1)*W+i]-S[j*W+i];
+  const ent=(v,max)=>Math.min(max,Math.max(0,Math.round(v)));
+  // parte (0 a 1) de una caja que cae sobre el dibujo
+  const tapa=(l,t,r,d)=>{const i0=ent((l-x0)/c,nx),i1=ent((r-x0)/c,nx),j0=ent((t-y0)/c,ny),j1=ent((d-y0)/c,ny),A=(i1-i0)*(j1-j0);
+    return A?(S[j1*W+i1]-S[j0*W+i1]-S[j1*W+i0]+S[j0*W+i0])/A:0};
+  const grupos={};Object.entries(pts).forEach(([g,m])=>{const L=[...m.values()],salto=Math.max(1,Math.ceil(L.length/90));grupos[g]=L.filter((_,i)=>i%salto===0)});
+  return OCU[clave]={tapa,grupos}}
+function colocarRotulos(cajas,sm,[v0,v1,vw,vh]){const O=ocupacion(), puestas=[], inv=capas.getScreenCTM().inverse();
+  // los rótulos de contexto son intocables: un rótulo de grupo no se les monta
+  const notas=[...svg.querySelectorAll(".esq-ctx-nota")].map(e=>{const r=e.getBoundingClientRect(),a=new DOMPoint(r.left,r.top).matrixTransform(inv),b=new DOMPoint(r.right,r.bottom).matrixTransform(inv);return [a.x,a.y,b.x,b.y]});
+  // punto del grupo más cercano a la caja del rótulo, y a qué distancia queda
+  const cerca=(L,x,y,hw,hh)=>{let m=1e9,q=L[0];for(const p of L){const d=Math.hypot(Math.max(Math.abs(p[0]-x)-hw,0),Math.max(Math.abs(p[1]-y)-hh,0));if(d<m){m=d;q=p}}return [m,q]};
+  const propios=c=>O.grupos[c.m.dataset.g]||[[c.x,c.y]];
+  cajas.slice().sort((a,b)=>propios(a).length-propios(b).length).forEach(c=>{const L=propios(c),salto=7*sm,ajenos=cajas.filter(o=>o!==c).map(propios);
+    let mejor=null,mn=1e18;
+    for(let y=v1+23*sm;y<=v1+vh-23*sm+.1;y+=salto)for(let x=v0+c.hw+4*sm;x<=v0+vw-c.hw-4*sm+.1;x+=salto){
+      let v=O.tapa(x-c.hw-5*sm,y-c.hh-5*sm,x+c.hw+5*sm,y+c.hh+5*sm)*2500;
+      for(const p of puestas)if(Math.abs(p.cx-x)<p.hw+c.hw+6*sm&&Math.abs(p.cy-y)<40*sm)v+=1e6;
+      for(const [l,t,r,d] of notas)if(x+c.hw+2*sm>l&&x-c.hw-2*sm<r&&y+c.hh+2*sm>t&&y-c.hh-2*sm<d)v+=1e5;
+      if(v>=mn)continue;
+      const [d,q]=cerca(L,x,y,c.hw,c.hh);v+=d/sm*3;if(v>=mn)continue;
+      // la guía no cruza otro rótulo ni mucho dibujo, y el rótulo no queda más cerca de un grupo ajeno que del suyo
+      for(let t=.15;t<1;t+=.14){const gx=x+(q[0]-x)*t,gy=y+(q[1]-y)*t;for(const p of puestas)if(Math.abs(p.cx-gx)<p.hw&&Math.abs(p.cy-gy)<p.hh)v+=400;if(d>20*sm)v+=O.tapa(gx-4*sm,gy-4*sm,gx+4*sm,gy+4*sm)*12}
+      for(const A of ajenos){const da=cerca(A,x,y,c.hw,c.hh)[0];if(da<d+12*sm)v+=(d+12*sm-da)/sm*4}
+      if(v<mn){mn=v;mejor=[x,y]}}
+    if(mejor)[c.cx,c.cy]=mejor;[c.ax,c.ay]=cerca(L,c.cx,c.cy,c.hw,c.hh)[1];puestas.push(c)})}
+V2H.recolocar=()=>{for(const k in OCU)delete OCU[k];V2H.marcas()};
+V2H.marcas=()=>{const rr=svg.getBoundingClientRect();if(!rr.width)return;const sm=Math.max(vbActual[2]/rr.width,vbActual[3]/rr.height), [v0,v1,vw,vh]=vbActual;
   // tornillería que ya salió en el desarme: su píldora se esconde (la pieza ya se ve y se toca sola) y no tapa a las vecinas
   svg.querySelectorAll(".esq-marca-t").forEach(m=>{m.style.display=grupo&&m.closest(".esq-pz").classList.contains("esq-fuera")?"none":""});
-  svg.classList.toggle("esq-marcas-min",numeros&&!grupo);
-  const vis=[...svg.querySelectorAll(grupo?".esq-pz.esq-engr .esq-marca-t":".esq-marca-g.esq-lado-"+lado)].filter(m=>!(grupo&&numeros)&&!(!grupo&&gPaso>0)&&m.style.display!=="none");
-  const red=grupo?.85:numeros?.8:1;   // tornillería y modo «Números»: píldoras más chicas
+  const vis=[...svg.querySelectorAll(grupo?".esq-pz.esq-engr .esq-marca-t":".esq-marca-g.esq-lado-"+lado)].filter(m=>!(!grupo&&gPaso>0)&&m.style.display!=="none");
+  const red=grupo?.85:1;   // tornillería: píldoras más chicas
   const cajas=vis.map(m=>{const o=m.classList.contains("esq-marca-t")?offPz(m):[0,0],x=+m.dataset.x,y=+m.dataset.y,hw=+m.dataset.w/2*sm*red,hh=13*sm*red;
     let cx=x+o[0],cy=y+o[1];cx=Math.min(Math.max(cx,v0+hw+4*sm),v0+vw-hw-4*sm);cy=Math.min(Math.max(cy,v1+23*sm),v1+vh-23*sm);   /* el área de toque (46 px) entera dentro del lienzo, no solo la píldora */return {m,o,x,y,hw,hh,cx,cy}});
   cajas.sort((a,b)=>a.cy-b.cy);
@@ -570,7 +730,7 @@ V2H.marcas=()=>{const rr=svg.getBoundingClientRect();if(!rr.width)return;const s
     const sx=a.hw+b.hw-Math.abs(a.cx-b.cx), sy=a.hh+b.hh-Math.abs(a.cy-b.cy);if(sx<=0||sy<=0)continue;
     const m=2*sm, der=b.cx>=a.cx, hx=der?b.cx+sx+m:b.cx-sx-m;   // primero al lado (hay sitio en la mitad atenuada), si no abajo o arriba
     if(hx-b.hw>=v0&&hx+b.hw<=v0+vw)b.cx=hx;else if(b.cy+sy+m<=v1+vh-b.hh)b.cy+=sy+m;else if(a.cy-sy-m>=v1+a.hh)a.cy-=sy+m;else{const d=der?1:-1;b.cx+=d*sx/2;a.cx-=d*sx/2}}
-  // reubicar: la tornillería (vista de grupo) va a la zona libre más cercana a su punto; en «Números», ninguna píldora encima de un número
+  // reubicar: la tornillería (vista de grupo) va a la zona libre más cercana a su punto
   const ocupa=(c,x,y,B)=>{let A=0;B.forEach(b=>{const ox=Math.min(x+c.hw,b[2])-Math.max(x-c.hw,b[0]),oy=Math.min(y+c.hh,b[3])-Math.max(y-c.hh,b[1]);if(ox>0&&oy>0)A+=ox*oy});return A};
   const enVB=(c,x,y)=>[Math.min(Math.max(x,v0+c.hw+4*sm),v0+vw-c.hw-4*sm),Math.min(Math.max(y,v1+23*sm),v1+vh-23*sm)];
   const reubicar=(obst,peso,pend)=>{const hechas=[];cajas.forEach(c=>{
@@ -579,26 +739,17 @@ V2H.marcas=()=>{const rr=svg.getBoundingClientRect();if(!rr.width)return;const s
       let mejor=[c.cx,c.cy],mn=nota(c.cx,c.cy);
       if(mn>0)for(const r of [1,2,3,4,5,6,8,10,13,17])for(let a=0;a<16;a++){const [x,y]=enVB(c,ax+Math.cos(a*Math.PI/8)*r*20*sm,ay+Math.sin(a*Math.PI/8)*r*20*sm),v=nota(x,y);if(v<mn-.01){mn=v;mejor=[x,y]}}
       [c.cx,c.cy]=mejor;hechas.push(c)})};
-  const M=capas.getScreenCTM().inverse(),aVB=(x,y)=>{const p=new DOMPoint(x,y).matrixTransform(M);return [p.x,p.y]};
-  const visible=e=>{const r=e.getBoundingClientRect();if(!r.width)return false;for(let x=e;x&&x!==svg;x=x.parentElement){const c=getComputedStyle(x);if(c.display==="none"||c.visibility==="hidden"||+c.opacity<.15)return false}return true};
   if(grupo&&cajas.length){const s=sumaG(grupo,gPaso),B=[];
     T_INFO.forEach(t=>{if(!t.el.classList.contains("esq-engr"))return;const d=s[t.id]||[0,0];(t.racimos||t.zonas.slice(0,1)).forEach(z=>B.push([z.cx-z.w/2+d[0],z.cy-z.h/2+d[1],z.cx+z.w/2+d[0],z.cy+z.h/2+d[1]]))});
     cajas.forEach(c=>{c.ax=+c.m.dataset.ax+c.o[0];c.ay=+c.m.dataset.ay+c.o[1]});reubicar(B,1,.5)}
-  else if(numeros&&cajas.length){const N=[...svg.querySelectorAll(".esq-et .esq-disco")].filter(visible).map(e=>{const r=e.getBoundingClientRect(),a=aVB(r.left,r.top),b=aVB(r.right,r.bottom);return [a[0]-3*sm,a[1]-3*sm,b[0]+3*sm,b[1]+3*sm]});
-    reubicar(N,50,.3)}
+  else if(!grupo&&cajas.length)colocarRotulos(cajas,sm,vbActual.map(Number));
   cajas.forEach(c=>c.m.setAttribute("transform",`translate(${f(c.cx-c.o[0]-c.x)} ${f(c.cy-c.o[1]-c.y)}) translate(${c.x} ${c.y}) scale(${Math.ceil(sm*1000)/1000}) translate(${-c.x} ${-c.y})`));
-  // líneas guía: de la tornillería a su punto; de la píldora de grupo a su capa cuando la píldora no queda encima de ella (puesta a mano o apartada)
-  guiasG.innerHTML="";clearTimeout(V2H.tGuias);
+  // líneas guía: de la tornillería a su punto y del rótulo de grupo a su pieza
+  guiasG.innerHTML="";
   const linea=(c,ax,ay)=>{const dx=ax-c.cx,dy=ay-c.cy,L=Math.hypot(dx,dy);if(L<6*sm)return "";const t=Math.min(1,Math.min(c.hw/Math.abs(dx||1e-9),c.hh/Math.abs(dy||1e-9)));if(L*(1-t)<8*sm)return "";
     return `<line class="esq-guia" x1="${f(c.cx+dx*t)}" y1="${f(c.cy+dy*t)}" x2="${f(ax)}" y2="${f(ay)}"/><circle class="esq-guia-p" cx="${f(ax)}" cy="${f(ay)}" r="${f(2.2*sm)}"/>`};
   if(grupo)guiasG.innerHTML=cajas.map(c=>Math.hypot(c.ax-c.cx,c.ay-c.cy)>16*sm?linea(c,c.ax,c.ay):"").join("");
-  else if(gPaso===0&&cajas.length)V2H.tGuias=setTimeout(()=>{   // se mide cuando el encuadre deja de moverse
-    const M2=capas.getScreenCTM();if(!M2||!svg.getBoundingClientRect().width)return;const aPant=(x,y)=>{const p=new DOMPoint(x,y).matrixTransform(M2);return [p.x,p.y]};
-    const capaEn=(x,y)=>{const [sx,sy]=aPant(x,y);for(const e of document.elementsFromPoint(sx,sy)){if(e.closest(".esq-marca")||e.closest("#guiasG"))continue;const p=e.closest("#capas .esq-pz");if(p&&e.closest(".esq-arte"))return p.dataset.g||"";if(e===svg)return null}return null};
-    guiasG.innerHTML=cajas.map(c=>{const g=G_ID[c.m.dataset.g];if(!g||[[0,0],[-.6,0],[.6,0],[0,-.6],[0,.6]].some(([u,v])=>capaEn(c.cx+u*c.hw,c.cy+v*c.hh)===g.id))return "";
-      let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;g.piezas.forEach(i=>{const el=pzEl(i);if(!el)return;const b=el.querySelector(".esq-arte").getBBox();x0=Math.min(x0,b.x);y0=Math.min(y0,b.y);x1=Math.max(x1,b.x+b.width);y1=Math.max(y1,b.y+b.height)});
-      let mejor=null,dm=1e9;for(let i=0;i<=10;i++)for(let j=0;j<=10;j++){const x=x0+(x1-x0)*i/10,y=y0+(y1-y0)*j/10,d=Math.hypot(x-c.cx,y-c.cy);if(d<dm&&capaEn(x,y)===g.id){dm=d;mejor=[x,y]}}
-      return mejor&&dm>14*sm?linea(c,mejor[0],mejor[1]):""}).join("")},160);
+  else guiasG.innerHTML=cajas.map(c=>linea(c,c.ax,c.ay)).join("");
   svg.querySelectorAll(".esq-toque-pz:not(.esq-toque-auto)").forEach(c=>{const g=c.closest(".esq-pz");c.setAttribute("r",grupo&&g.classList.contains("esq-engr")?f(Math.max(+c.dataset.r,15*sm)):0)});
   if(V2H.toquesAuto)V2H.toquesAuto(sm)};
 // piezas chicas (abrazaderas, arandelas de los soportes): un círculo invisible les da al menos 32 px de toque
@@ -678,7 +829,6 @@ V2H.toquesAuto=sm=>{const s=grupo?sumaG(grupo,gPaso):{}, act=grupo?T_INFO.filter
   V2H.orden.forEach((orig,pa)=>{const u=orig.map(e=>e.classList&&e.classList.contains("esq-pz")).lastIndexOf(true),mias=sube.filter(e=>orig.includes(e));
     const quiero=orig.slice(0,u+1).filter(e=>!mias.includes(e)).concat(mias,orig.slice(u+1));   // antes de guiasG/marcasG
     const hoy=[...pa.children].filter(e=>orig.includes(e));if(hoy.some((e,i)=>e!==quiero[i]))quiero.forEach(e=>pa.appendChild(e))})};
-$("iNum").addEventListener("click",()=>V2H.marcas());
 
 /* ---------- encuadre y desarme del grupo ---------- */
 function sumaG(g,k){const s={},ids=new Set(idsDe(g));
@@ -692,6 +842,8 @@ function encuadreGrupo(g,k=g.pasos.length){let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;
   if(w/h<asp){const nw=h*asp;x0-=(nw-w)/2;w=nw}else{const nh=w/asp;y0-=(nh-h)/2;h=nh}
   return [x0,y0,w,h].map(f)}
 let TODO=[], VB_T=null;
+// «Ir a la pieza» desde la tarjeta de un término: pila de fichas de origen para volver
+const PILA=[];let enSalto=false, fichaK=null;
 const pasosLado=()=>{const u=new Set(GR.filter(g=>g.lado===lado).flatMap(g=>g.pasos));return PASOS.map((_,i)=>i).filter(i=>u.has(i))};
 const grupoDePaso=i=>GR.find(g=>g.lado===lado&&g.pasos.includes(i));
 // «Desarmar todo» en la vista general: el paso 1 (SEP) separa los grupos como bloques, cada uno en su dirección y lejos de los
@@ -740,15 +892,15 @@ function aplicarG(k){const antes=gPaso;if(!grupo&&!k)TODO=[SEP,...pasosLado()];g
   PIEZAS.forEach(p=>{const el=pzEl(p.id),d=s[p.id]||[0,0];el.style.transform=`translate(${d[0]}px,${d[1]}px)`;const e=sd[p.id]||[0,0];el.classList.toggle("esq-fuera",e[0]!==0||e[1]!==0)});
   svg.classList.toggle("esq-explotado",k>0);focoNumeros();
   const n=nPasos();
-  bTodo.hidden=bAtras.hidden=bAdel.hidden=!n;bAtras.disabled=k===0;bAdel.disabled=k===n;
+  bTodo.hidden=bAtras.parentNode.hidden=!n;bAtras.disabled=k===0;bAdel.disabled=k===n;contar(k,n);
   bAtras.setAttribute("aria-label",grupo?"Paso anterior":"Grupo anterior");bAdel.setAttribute("aria-label",grupo?"Paso siguiente":"Grupo siguiente");
-  if(!grupo)bTodo.textContent=k===n?"Armar todo":(tempG?"Pausa":"Desarmar todo");
-  if(grupo){bTodo.textContent=k===n?"Armar":(tempG?"Pausa":"Desarmar");
+  bTodo.textContent=k===n?"Armar":(tempG?"Pausa":"Desarmar");
+  if(grupo){
     textoPaso.innerHTML=k===0?`<b>${gTxt(grupo)}.</b> Toca una pieza para ver su ficha, o «Desarmar» para ver lo de adentro.`
       :`<span class="esq-v2-pason">Paso ${k} de ${n}</span> ${ENL(PASOS[grupo.pasos[k-1]].t)}`}
   else if(k>0&&TODO[k-1]===SEP)textoPaso.innerHTML=`<span class="esq-v2-pason">Paso 1 de ${n}</span> <b>Se separan los grupos.</b> Cada uno se aparta de los demás; luego sus piezas se abren dentro de su zona.`;
   else if(k>0){const g=grupoDePaso(TODO[k-1]);textoPaso.innerHTML=`<span class="esq-v2-pason">Paso ${k} de ${n}${g?" · "+gTxt(g):""}</span> ${ENL(PASOS[TODO[k-1]].t)}`}
-  else textoPaso.innerHTML=`Toca un grupo para acercarte, o «Desarmar todo» para ver el sistema abierto.${VARIOS?` Cambia de lado con <b>${Object.values(LADOS).join(" | ")}</b>.`:""}`;
+  else textoPaso.innerHTML=`Toca un grupo para acercarte, o «Desarmar» para ver el sistema abierto.${VARIOS?` Cambia de lado con <b>${Object.values(LADOS).join(" | ")}</b>.`:""}`;
   escalarEtiquetas()}
 function pararG(){clearInterval(tempG);tempG=null}
 bTodo.addEventListener("click",()=>{const n=nPasos();
@@ -758,39 +910,47 @@ bTodo.addEventListener("click",()=>{const n=nPasos();
 bAtras.addEventListener("click",()=>{pararG();if(gPaso>0)aplicarG(grupo?gPaso-1:Math.max(...cortes().filter(c=>c<gPaso)))});
 bAdel.addEventListener("click",()=>{pararG();if(gPaso<nPasos())aplicarG(grupo?gPaso+1:Math.min(...cortes().filter(c=>c>gPaso)))});
 
-const volver=$("v2Volver"), titulo=$("v2Titulo"), BL=[...document.querySelectorAll(".esq-v2-lado [data-lado]")];
+const volver=$("v2Volver"), segG=$("v2Grupo"), titulo=$("v2Titulo"), BL=[...document.querySelectorAll(".esq-v2-lado [data-lado]")];
 function quitarSel(){seleccion=null;document.querySelectorAll(".esq-pz.esq-sel").forEach(x=>x.classList.remove("esq-sel"));svg.classList.remove("esq-haysel")}
-function entrarGrupo(g){pararG();grupo=g;V2H.tocado=true;const ids=new Set(idsDe(g));
+// interruptor «General | grupo» sobre el dibujo: aparece al entrar al primer grupo y recuerda el último para volver a él
+let gUlt=null;
+function pintarSeg(){if(grupo)gUlt=grupo;
+  const g=gUlt&&(gUlt.lado===lado?gUlt:GR.find(x=>x.lado===lado&&x.nombre===gUlt.nombre));
+  $("v2Seg").hidden=!g;volver.setAttribute("aria-pressed",!grupo);segG.setAttribute("aria-pressed",!!grupo);
+  if(g){segG.textContent=g.nombre;segG.title=gTxt(g," · ");segG.dataset.ir=g.id}}
+function entrarGrupo(g){pararG();grupo=g;const ids=new Set(idsDe(g));
   document.querySelectorAll("#capas .esq-pz").forEach(el=>el.classList.toggle("esq-engr",ids.has(el.id.slice(3))));
   svg.classList.add("esq-engrupo");gPaso=0;VB_G=encuadreGrupo(g,0);zoom=1;aplicarG(0);encuadrar(VB_G);estadoZoom();
-  volver.hidden=false;titulo.textContent=gTxt(g," · ");
+  pintarSeg();titulo.textContent=gTxt(g," · ");
   quitarSel();refrescarLista();pintarInicio();requestAnimationFrame(medirAlto)}   // ronda 7: la fila de controles cambia («‹ Vista general»): «Desarmar» no queda bajo el borde
 function salirGrupo(){pararG();grupo=null;document.querySelectorAll(".esq-pz.esq-engr").forEach(el=>el.classList.remove("esq-engr"));
   svg.classList.remove("esq-engrupo");zoom=1;aplicarG(0);encuadrar(VB_ARM);estadoZoom();
-  volver.hidden=true;titulo.textContent="Toca un grupo del dibujo";quitarSel();refrescarLista();pintarInicio();cerrarHoja2();requestAnimationFrame(medirAlto)}
+  pintarSeg();titulo.textContent="Toca un grupo del dibujo";quitarSel();refrescarLista();pintarInicio();cerrarHoja2();requestAnimationFrame(medirAlto)}
 function ponerLado(l,interno){const k=seleccion&&!interno?contraparte(seleccion):null;lado=l;
   Object.keys(LADOS).forEach(x=>svg.classList.toggle("esq-l-"+x,x===l));
   BL.forEach(b=>b.setAttribute("aria-pressed",b.dataset.lado===l));
   if(V2H.marcas)V2H.marcas();
   if(interno)return;
-  if(grupo){const h=GR.find(x=>x.lado===l&&x.nombre===grupo.nombre);if(h)entrarGrupo(h);else salirGrupo()}else{pararG();aplicarG(0);refrescarLista();pintarInicio()}
+  if(grupo){const h=GR.find(x=>x.lado===l&&x.nombre===grupo.nombre);if(h)entrarGrupo(h);else salirGrupo()}else{pararG();aplicarG(0);pintarSeg();refrescarLista();pintarInicio()}
   if(k)seleccionar(k)}
-volver.addEventListener("click",salirGrupo);
+volver.addEventListener("click",()=>{if(grupo)salirGrupo()});
+segG&&segG.addEventListener("click",()=>{const g=GR.find(x=>x.id===segG.dataset.ir);if(g&&grupo!==g)entrarGrupo(g)});
 BL.forEach(b=>b.addEventListener("click",()=>{if(lado!==b.dataset.lado)ponerLado(b.dataset.lado)}));
 
 /* ---------- selección ---------- */
+let pendiente=null;   // pieza elegida con el dibujo oculto (sin tamaño no se puede encuadrar)
+V2H.alVolver=()=>{const k=pendiente;pendiente=null;if(k!=null)setTimeout(()=>{if(seleccion===k)seleccionar(k)},0)};
 V2H.sel=(k,desplazar)=>{
   if(desplazar&&k!=null)activarPestana(document.getElementById("t-piezas"));   // antes de medir: con la pestaña oculta el dibujo no tiene tamaño
   if(k==null){quitarSel();pintarInicio();marcarLista();cerrarHoja2();return}
-  V2H.tocado=true;
-  const g=grupoDe(k);
-  if(g&&g.lado!==lado)ponerLado(g.lado,true);
-  if(g&&grupo!==g)entrarGrupo(g);
+  const oculto=$("p-piezas").hidden, g=grupoDe(k);pendiente=oculto?k:null;
+  if(!oculto&&g&&g.lado!==lado)ponerLado(g.lado,true);
+  if(!oculto&&g&&grupo!==g)entrarGrupo(g);
   seleccion=k;
   const ids=V2T[k]?V2T[k].ids:PIEZAS.filter(p=>p.n===k).map(p=>p.id);
   document.querySelectorAll(".esq-pz").forEach(el=>el.classList.toggle("esq-sel",ids.includes(el.id.slice(3))));
   svg.classList.toggle("esq-haysel",ids.length>0);
-  if(g&&!V2T[k]&&OCULTAS.includes(k)&&gPaso<g.pasos.length)aplicarG(g.pasos.length);   // pieza de adentro: se desarma el grupo para verla
+  if(!oculto&&g&&!V2T[k]&&OCULTAS.includes(k)&&gPaso<g.pasos.length)aplicarG(g.pasos.length);   // pieza de adentro: se desarma el grupo para verla
   pintarFicha(k);mostrarHoja(k);marcarLista();
   if(desplazar)centrarDibujo();
 };
@@ -820,12 +980,12 @@ const FILTRO_HTML=`<div class="esq-filtro" hidden><span class="esq-filtro-t"></s
 ["p-cadenas","p-plan"].forEach(id=>{const p=$(id),i=p.querySelector(".esq-intro");(i||p.firstChild).insertAdjacentHTML(i?"afterend":"beforebegin",FILTRO_HTML)});
 const ksDe=f=>f.k?[f.k].concat(V2T[f.k]?V2T[f.k].ids.map(i=>(PIEZAS.find(p=>p.id===i)||{}).n):[]):f.g.ks.concat(f.g.torn.map(t=>t.k));
 function pintarFiltro(){
-  [["p-cadenas",".esq-cadena","Esta pieza no tiene cadenas de falla propias."],["p-plan","tbody tr","Esta pieza no tiene una fila propia: sigue el plan de su grupo."]].forEach(([id,sel,nada])=>{
+  [["p-cadenas",".esq-cadena","Esta pieza no tiene cadenas de falla propias."],["p-plan",".esq-plan-item","Esta pieza no tiene una fila propia: sigue el plan de su grupo."]].forEach(([id,sel,nada])=>{
     const p=$(id),bar=p.querySelector(".esq-filtro"),vac=p.querySelector(".esq-filtro-nada"),ks=filtro?ksDe(filtro):null;let n=0;
     // «Cuándo» casi no lleva enlaces: también vale la primera palabra del nombre de la pieza (sin plural), p. ej. «Pastilla…» → «Pastillas: revisar»
     const raiz=k=>{const w=sinTilde(nombreDe(k)).split(/[^a-zñ]+/).find(x=>x.length>2)||"";return w.replace(/(es|s)$/,"")};
     const raices=ks&&id==="p-plan"?[...new Set(ks.filter(Boolean).map(raiz))].filter(x=>x.length>2):[];
-    p.querySelectorAll(sel).forEach(el=>{const si=!ks||[...el.querySelectorAll("button[data-k]")].some(b=>ks.includes(b.dataset.k))||raices.some(r=>new RegExp("(^|[^a-z])"+r).test(sinTilde(el.cells?el.cells[0].textContent:el.textContent)));el.hidden=!si;if(si)n++});
+    p.querySelectorAll(sel).forEach(el=>{const si=!ks||[...el.querySelectorAll("button[data-k],[data-term]")].some(b=>ks.includes(b.dataset.k||b.dataset.term))||raices.some(r=>new RegExp("(^|[^a-z])"+r).test(sinTilde((el.querySelector(".esq-plan-que")||el).textContent)));el.hidden=!si;if(si)n++});
     bar.hidden=!filtro;vac.hidden=!filtro||n>0;vac.textContent=nada;
     if(filtro)bar.querySelector(".esq-filtro-t").innerHTML=`Solo: <b>${filtro.k?nombreDe(filtro.k):filtro.g.nombre}</b>`})}
 function filtrar(f){filtro=f;pintarFiltro()}
@@ -864,19 +1024,19 @@ const semaforo=F=>RODAR[F.rodar]?`<p class="esq-v2-rodar esq-r-${F.rodar}"><span
 const hazlo=F=>F.dif==="facil"&&F.hazlo?`<p class="esq-v2-hazlo">Necesitas: ${F.hazlo.herr} · unos ${F.hazlo.min} min (aprox.)</p>`:"";
 // glosario: los primeros de garaje/despiece_glosario.py (ayudas); los marcados «+» son nuevos, para revisar
 const GLOSARIO=[
-  [/c[áa]liper/i,"Sostiene las pastillas y las empuja contra el disco cuando frenas."],
-  [/diafragma/i,"Evita que entre humedad al líquido de frenos."],
-  [/rodillos/i,"Hacen que el variador cambie de relación."],
-  [/zapatas/i,"Hacen que la moto arranque suave."],
-  [/tamiz|malla del aceite/i,"Atrapa partículas del aceite. Se limpia en cada cambio de aceite."],
-  [/ret[ée]n(es)?\b|retenedor/i,"Evita que se salga el aceite."],
-  [/purga(r|do)?\b/i,"+Sacar el aire del circuito por el purgador, hasta que salga solo líquido."],
-  [/DOT ?4/,"+El tipo de líquido de frenos que pide la moto. Absorbe agua con el tiempo: por eso se cambia cada 2 años."],
-  [/holgura/i,"+El espacio pequeño que debe quedar entre dos piezas para que trabajen bien. Se mide con calibrador de láminas."],
-  [/(?<!(resortes?|leva) de (la )?)torque\b/i,"+La fuerza exacta con la que se aprieta un tornillo. Se da con llave de torque."],
-  [/ralent[íi]/i,"+Las vueltas del motor en mínimo, sin acelerar."],
-  [/junta t[óo]rica|o-ring/i,"+Anillo de caucho que sella la unión entre dos piezas."],
-  [/manigueta/i,"+La palanca del freno que aprietas con la mano."]];
+  [/c[áa]liper/i,"Es la «pinza» que aprieta las pastillas contra el disco cuando frenas. La encuentras abrazando el disco, pegada a la rueda que ese freno detiene."],
+  [/diafragma/i,"Evita que la humedad del aire entre al líquido de frenos y lo dañe. Es un caucho que va dentro del depósito de la bomba, justo debajo de la tapa."],
+  [/rodillos/i,"Con las vueltas del motor se abren hacia afuera y hacen que la moto automática cambie sola de relación. Van dentro del variador, al lado de la correa."],
+  [/zapatas/i,"Al acelerar se abren y agarran la campana, para que la moto arranque suave y sin tirones. Trabajan por dentro de ese tambor, en el clutch automático."],
+  [/tamiz|malla del aceite/i,"Es una mallita que atrapa las partículas gruesas del aceite antes de que sigan circulando por el motor. Conviene limpiarla en cada cambio de aceite."],
+  [/ret[ée]n(es)?\b|retenedor/i,"Es un sello de caucho que no deja salir el aceite ni entrar mugre. Va donde una pieza que se mueve atraviesa una tapa, una carcasa o un tubo."],
+  [/purga(r|do)?\b/i,"+Es sacarle el aire al circuito de frenos por el purgador, un tornillito del cáliper, hasta que salga solo líquido y la manigueta vuelva a sentirse firme."],
+  [/DOT ?4/,"+Es el tipo de líquido de frenos que pide la moto, y pasa la fuerza de tu mano a las pastillas. Atrapa agua con el tiempo: cámbialo cada 2 años."],
+  [/holgura/i,"+Es el espacio pequeñito que debe quedar entre dos piezas para que trabajen bien, sin golpearse ni quedar apretadas. En el taller se mide con calibrador de láminas."],
+  [/(?<!(resortes?|leva) de (la )?)torque\b/i,"+Es la fuerza exacta con la que se debe apretar un tornillo, para que no se afloje ni se dañe la rosca. Se da con una llave de torque."],
+  [/ralent[íi]/i,"+Es el mínimo del motor: las vueltas que sostiene cuando estás quieto y no aceleras, como en un semáforo. Si queda muy bajo, la moto se apaga."],
+  [/junta t[óo]rica|o-ring/i,"+Es un anillo de caucho que sella la unión entre dos piezas para que no se escape líquido ni entre aire. Si está aplastado o cortado, se cambia."],
+  [/manigueta/i,"+Es la palanca que aprietas con la mano en el manubrio, junto al puño. Con ella accionas el freno o, en las motos con cambios, también el clutch."]];
 function glosar(raiz,propio){let n=0;const usados=new Set(),prop=sinTilde(propio||"");
   const nodos=[];const w=document.createTreeWalker(raiz,NodeFilter.SHOW_TEXT,{acceptNode:x=>x.parentElement.closest("button,h3,h4,summary,.esq-glos-def,.esq-v2-pedir,.esq-v2-hazlo,.esq-v2-rodar")?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
   while(w.nextNode())nodos.push(w.currentNode);
@@ -884,76 +1044,125 @@ function glosar(raiz,propio){let n=0;const usados=new Set(),prop=sinTilde(propio
     for(const [re,def] of GLOSARIO){if(usados.has(re))continue;const m=nd.textContent.match(re);if(!m)continue;
       if(prop.includes(sinTilde(m[0])))continue;   // la pieza no se define a sí misma
       usados.add(re);n++;const r=document.createRange();r.setStart(nd,m.index);r.setEnd(nd,m.index+m[0].length);
-      const b=document.createElement("button");b.type="button";b.className="esq-glos";b.setAttribute("aria-expanded","false");b.textContent=m[0];
-      // la definición va al final del renglón (párrafo o ítem), para no cortar la frase
-      const d=document.createElement("span");d.className="esq-glos-def";d.hidden=true;d.id="glos-"+n;d.textContent=m[0][0].toUpperCase()+m[0].slice(1)+": "+def.replace(/^\+/,"");b.setAttribute("aria-controls",d.id);
-      const blk=nd.parentElement.closest("p,li")||nd.parentElement;r.deleteContents();r.insertNode(b);blk.appendChild(d);break}}}
+      const b=document.createElement("span");b.setAttribute("role","button");b.tabIndex=0;b.className="esq-glos";b.setAttribute("aria-expanded","false");b.textContent=m[0];
+      b.classList.add("esq-term");b.setAttribute("aria-haspopup","dialog");b.dataset.def=m[0][0].toUpperCase()+m[0].slice(1)+": "+def.replace(/^\+/,"");b.removeAttribute("aria-expanded");
+      r.deleteContents();r.insertNode(b);break}}}
 // kits de venta (D.kits = {"ref": [refs que trae]}): sin dibujo; el nombre sale del «cat» de las piezas («… kit ref. 1 (clutch completo, código)»)
 const KITS=(()=>{const k=D.kits||{};return Array.isArray(k)?Object.fromEntries(k.map(r=>[String(r),[]])):Object.fromEntries(Object.entries(k).map(([r,v])=>[String(r),v.map(String)]))})();
 const nombreKit=r=>{for(const F of Object.values(FICHAS)){const m=String(F.cat||"").match(new RegExp("kit ref\\. "+r+" \\(([^,)]+)"));if(m)return m[1]}return "kit ref. "+r};
-const kitLinea=k=>{const rs=Object.keys(KITS).filter(r=>KITS[r].includes(String(k)));return rs.length?`<p class="esq-v2-kit">Se vende en kit: ${rs.map(r=>`${nombreKit(r)} (ref. ${r})`).join(" · ")}</p>`:""};
-const kitsInicio=()=>{const rs=Object.keys(KITS);return rs.length?`<p class="esq-v2-kit">Se vende en kit: ${rs.map(r=>`${nombreKit(r)} (ref. ${r}${KITS[r].length?`, ${KITS[r].length} piezas`:""})`).join(" · ")}. Lo dice «Para pedirla» en cada pieza.</p>`:""};
-const ULT="esq-ultima:"+(D.lamina||D.arte);
-const guardarUlt=k=>{try{localStorage.setItem(ULT,k)}catch(_){}};
-const leerUlt=()=>{try{return localStorage.getItem(ULT)}catch(_){return null}};
+const kitLinea=k=>{const rs=Object.keys(KITS).filter(r=>KITS[r].includes(String(k)));if(!rs.length)return"";
+  const ns=[...new Set(rs.map(nombreKit).filter(n=>!/^kit ref\./.test(n)))];return `<p class="esq-v2-kit">${ns.length?`También viene en el kit: ${ns.join(" · ")}`:"También viene dentro de un kit."}</p>`};
 const QUIEN={facil:"Lo puedes hacer tú",media:"Mejor en el taller",taller:"Mejor en el taller"};
 const sec=(t,c,cl)=>c?`<section class="esq-v2-sec${cl?" "+cl:""}"><h4>${t}</h4>${c}</section>`:"";
-const CERT={ok:["✓ manual","Sale del catálogo de partes o del manual de servicio de la moto."],ap:["≈ aprox.","Práctica de taller: es lo normal, pero puede variar en tu moto."]};
+const CERT={ok:["✓ manual","Sale del catálogo de partes o del manual de servicio de la moto."],ap:["≈ aprox.",DATO_TALLER]};
+// Regla de la marca: va solo donde el dato la amerita. En «porque» (decisión) y «cuando» (plazos y recomendaciones) siempre;
+// en los demás campos (qué es, para qué sirve, señales, fallas) solo en la frase que trae una medida, torque, cantidad con unidad, capacidad o plazo.
+const CERT_SIEMPRE=new Set(["porque","cuando"]);
+const MEDIDA=/(?:\d[\d.,]*\s*(?:km|mm|cm³|cm|cc|ml|L|litros?|N·m|Nm|kgf|psi|kPa|°C|rpm|V|voltios|A|W|Ω|ohmios|meses|mes|años?|días?|horas?|minutos?|segundos?|dientes|eslabones|gramos|g|%)(?![A-Za-zÁÉÍÓÚáéíóúñÑ])|\d\s*×\s*\d|\d+\/\d+-\d+|\d\.\d\d-\d\d)/;
+const llevaCert=(campo,t)=>CERT_SIEMPRE.has(campo)||MEDIDA.test(String(t).replace(/\[\[[^|\]]+\|([^\]]+)\]\]/g,"$1"));
 // marca chica de certeza al final del dato; al tocarla, una línea explica de dónde sale
-const cm=(F,campo)=>{const s=F.certezaDe&&F.certezaDe[campo];return CERT[s]?` <button type="button" class="esq-cert esq-cert-${s}" aria-expanded="false">${CERT[s][0]}</button><span class="esq-cert-def" hidden>${CERT[s][1]}</span>`:""};
-const pc=(F,campo,t)=>t?`<p>${enl(t)}${cm(F,campo)}</p>`:"";
-const ulc=(F,campo,a)=>a&&a.length?`<ul>${a.map((x,i)=>`<li>${enl(x)}${i===a.length-1?cm(F,campo):""}</li>`).join("")}</ul>`:"";
+const cm=(F,campo,t)=>{const s=F.certezaDe&&F.certezaDe[campo];return CERT[s]&&llevaCert(campo,t)?`&nbsp;<span role="button" tabindex="0" class="esq-cert esq-cert-${s}" aria-expanded="false">${CERT[s][0].replace(" ","&nbsp;")}</span><span class="esq-cert-def" hidden>${CERT[s][1]}</span>`:""};
+const pc=(F,campo,t)=>t?`<p>${enl(t)}${cm(F,campo,t)}</p>`:"";
+const ulc=(F,campo,a)=>a&&a.length?`<ul>${a.map(x=>`<li>${enl(x)}${cm(F,campo,x)}</li>`).join("")}</ul>`:"";
 const ul=a=>a&&a.length?`<ul>${a.map(x=>`<li>${enl(x)}</li>`).join("")}</ul>`:"";
 const DECISION={repara:['esq-d-repara','Se repara'],reutiliza:['esq-d-repara','Se reutiliza'],cambia:['esq-d-cambia','Se cambia']};
 const etDecision=F=>F.decision&&DECISION[F.decision]?`<span class="esq-decision ${DECISION[F.decision][0]}">${DECISION[F.decision][1]}</span>`:"";
-const acciones=F=>`<p class="esq-v2-pedir">Para pedirla: ${F.cat.split(" · ")[0]}${F.codigo?" · "+F.codigo:""}<span class="esq-v2-acc"><a class="esq-v2-a" href="#pedir-repuesto" data-codigo="${F.codigo||""}"><span aria-hidden="true">🛒</span> Pedir repuesto</a><a class="esq-v2-a" href="#talleres"><span aria-hidden="true">🔧</span> Talleres</a></span></p>`;
+// el nombre para pedirla es el del catálogo de partes, salvo cuando «cat» solo dice en qué otra lámina sale
+const paraPedir=F=>{const n=limpio(String(F.cat).split(" · ")[0].replace(/^Fig\. [A-Z]?-?\d+ del catálogo:\s*/i,""));return /^(otra )?(lámina|fig\.)/i.test(n)||!n?"":`Para pedirla: ${n}${F.codigo?" · "+F.codigo:""}`};
+const deCatalogo=(F,k)=>{const p=F.ctx||!F.cat?"":paraPedir(F);return (p?`<p class="esq-v2-pedir">${p}</p>`:"")+(k==null||F.ctx?"":kitLinea(k))};
+const pedirBtn=F=>window.P3_CFG&&P3_CFG.pedir&&!F.ctx&&F.cat?`<a class="esq-v2-a" href="#pedir-repuesto" data-codigo="${F.codigo||""}"><span aria-hidden="true">🛒</span> Pedir repuesto</a>`:"";
+const finFicha=pedir=>`<div class="esq-v2-fin">${pedir}<a class="esq-btn esq-btn-lava esq-v2-taller esq-a-talleres" href="#talleres">Buscar taller para esto</a></div>`;
+const plegado=c=>c?`<details class="esq-v2-fuentes"><summary><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path d="M2 3.2c2-.9 4-.9 6 .4 2-1.3 4-1.3 6-.4v9.6c-2-.9-4-.9-6 .4-2-1.3-4-1.3-6-.4z M8 3.6v9.6" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>Catálogo y fuentes</summary>${c}</details>`:"";
 const v3d=nombre=>window.Esquema3D?`<div class="esq-v3d"><div class="esq-v3d-lienzo" role="img" aria-label="Modelo 3D de ${nombre}"></div><div class="esq-v3d-barra"><button type="button" class="esq-v3d-ant" aria-label="Girar a la vista anterior">◀</button><span class="esq-v3d-estado" aria-live="polite">Cargando el modelo 3D…</span><button type="button" class="esq-v3d-sig" aria-label="Girar a la vista siguiente">▶</button></div></div>`:"";
 function montar3d(forma,nombre){if(!window.Esquema3D)return;const v=fichaEl.querySelector(".esq-v3d");if(v&&forma)Esquema3D.montar(v,forma,nombre);else Esquema3D.soltar()}
 function cabecera(k,nombre,g){const o=orden();let i=o.indexOf(k);
   if(i<0){const t=Object.values(V2T).find(t=>t.ids.some(id=>PIEZAS.find(p=>p.id===id).n===k));if(t)i=o.indexOf(t.k)}   // pieza de una tornillería: sus flechas son las de su punto
   const ant=i>0?o[i-1]:null,sig=i>=0&&i<o.length-1?o[i+1]:null;
-  return `<div class="esq-v2-nav"><button type="button" class="esq-v2-flecha"${ant?` data-k="${ant}" aria-label="Anterior: ${nombreDe(ant)}"`:" disabled"}>‹ anterior</button><button type="button" class="esq-v2-alista">lista</button><button type="button" class="esq-v2-flecha"${sig?` data-k="${sig}" aria-label="Siguiente: ${nombreDe(sig)}"`:" disabled"}>siguiente ›</button></div>
+  return `<div class="esq-v2-nav"><button type="button" class="esq-v2-flecha"${ant?` data-k="${ant}" aria-label="Anterior: ${nombreDe(ant)}"`:" disabled"}>‹ Anterior</button><button type="button" class="esq-v2-alista">Lista</button><button type="button" class="esq-v2-flecha"${sig?` data-k="${sig}" aria-label="Siguiente: ${nombreDe(sig)}"`:" disabled"}>Siguiente ›</button></div>
   <div class="esq-cab"><div><h3 tabindex="-1">${nombre}</h3><div class="esq-v2-sub">${g?gTxt(g," · "):""}${V2T[k]?"":`<span class="esq-v2-num"> · n.º ${k}</span>`}</div></div></div>`}
 function pintarInicio(){
+  if(!enSalto){PILA.length=0;fichaK=null}
   const conj=grupo&&V2.conjunto3d&&V2.conjunto3d[grupo.id.split("-")[0]];
   fichaEl.innerHTML=`<div class="esq-v2-inicio"><h3 tabindex="-1">${grupo?gTxt(grupo," · "):LADO_TXT[lado]?`Piezas del ${LADO_TXT[lado]}`:(V2.inicio||"Piezas de la lámina")}</h3>
     ${conj?`<p class="esq-v2-sub">${conj.titulo}: gírala con las flechas.</p>${v3d(conj.titulo)}`:""}
     <p class="esq-vacia">${grupo?"Toca una pieza del dibujo o de la lista.":"Toca un grupo del dibujo o una pieza de la lista."}</p>
-    ${(()=>{const u=!grupo&&V2H.tocado&&leerUlt();   /* ronda 9: solo después de elegir una pieza o un grupo en esta visita */return u&&(FICHAS[u]||V2T[u])?`<p class="esq-v2-seguir">Seguir con: <button type="button" class="esq-enl" data-k="${u}">${nombreDe(u)}</button></p>`:""})()}
-    ${grupo?"":kitsInicio()}<div class="esq-ficha-lista">${listaHTML()}</div></div>`;
+    <div class="esq-ficha-lista">${listaHTML()}</div></div>`;
   montar3d(conj?{partes:conj.partes}:null,conj&&conj.titulo);marcarLista();
   if(innerWidth>=960){const d=fichaEl.querySelector(".esq-v2-grupo[open]");fichaEl.scrollTop=d?Math.max(0,d.getBoundingClientRect().top-fichaEl.getBoundingClientRect().top+fichaEl.scrollTop-56):0}}
 function pintarTorn(k){const t=V2T[k], ns=[...new Set(t.ids.map(i=>PIEZAS.find(p=>p.id===i).n))];
   fichaEl.innerHTML=cabecera(k,`${t.nombre} (${t.cant})`,t.g)+`<p class="esq-v2-intro">Lo que sujeta este punto. Sale junto al desarmar.</p>`+
-    ns.map(n=>{const F=FICHAS[n];return `<section class="esq-v2-tpieza"><h4>${F.nombre}</h4><p>${enl(F.que)}</p><p>${etDecision(F)} <span class="esq-v2-quien">${QUIEN[F.dif]||""}</span></p><p>${enl(F.porque)}</p><p>${enl(F.cuando)}</p>${acciones(F)}${kitLinea(n)}<button type="button" class="esq-v2-completa" data-k="${n}">Ver ficha completa ›</button></section>`}).join("");
+    ns.map(n=>{const F=FICHAS[n];return `<section class="esq-v2-tpieza"><h4>${F.nombre}</h4><p>${enl(F.que)}</p><p>${etDecision(F)} <span class="esq-v2-quien">${QUIEN[F.dif]||""}</span></p><p>${enl(F.porque)}</p><p>${enl(F.cuando)}</p>${pedirBtn(F)}${plegado(deCatalogo(F,n))}<button type="button" class="esq-v2-completa" data-k="${n}">Ver ficha completa ›</button></section>`}).join("")+finFicha("");
   montar3d(null)}
 V2H.ficha=k=>{
+  if(!enSalto&&k!==fichaK)PILA.length=0;   // se llegó por otro medio (lista, flechas, dibujo): sin «Volver»
+  enSalto=false;fichaK=k;
+  pintarV2(k);
+  const barra=fichaEl.querySelector(".esq-v2-nav");
+  if(PILA.length&&barra)barra.insertAdjacentHTML("afterend",`<button type="button" class="esq-v2-atras">‹ Volver a ${nombreDe(PILA[PILA.length-1])}</button>`)};
+function pintarV2(k){
   if(k==null){pintarInicio();return}
   if(V2T[k]){pintarTorn(k);return}
   const F=FICHAS[k];if(!F){fichaEl.innerHTML='<p class="esq-vacia">Sin ficha.</p>';return}
-  const fallas=(F.fallas||[]).length?`<ul class="esq-v2-fallas">${F.fallas.map(([c,t],i)=>`<li><button type="button" class="esq-causa esq-c-${c}" aria-expanded="false"><span aria-hidden="true">${ICONO[c]}</span> ${CAUSA[c]}</button> ${enl(t)}${i===F.fallas.length-1?cm(F,"fallas"):""}<span class="esq-causa-def" hidden>${CAUSA[c]}: ${CAUSA_DEF[c]}.</span></li>`).join("")}</ul>`:"";
+  const fallas=(F.fallas||[]).length?`<ul class="esq-v2-fallas">${F.fallas.map(([c,t],i)=>`<li><button type="button" class="esq-causa esq-c-${c}" aria-expanded="false"><span aria-hidden="true">${ICONO[c]}</span> ${CAUSA[c]}</button> ${enl(t)}${cm(F,"fallas",t)}<span class="esq-causa-def" hidden>${CAUSA[c]}: ${CAUSA_DEF[c]}.</span></li>`).join("")}</ul>`:"";
   const dec=F.decision?`<p>${etDecision(F)} <span class="esq-v2-quien">${QUIEN[F.dif]||""}</span></p>${hazlo(F)}${pc(F,"porque",F.porque||F.compra||"")}`:"";
-  const cuando=F.cuando?`${pc(F,"cuando",F.cuando)}${F.ctx||!F.cat?"":acciones(F)}${kitLinea(k)}`:"";
-  const rel=(F.conecta||[]).length?`<div class="esq-v2-chips">${F.conecta.map(c=>`<button type="button" class="esq-v2-chip" data-k="${c}" title="${nombreDe(c)}" aria-label="${nombreDe(c)}"><span>${(FICHAS[c]&&FICHAS[c].corto)||nombreDe(c)}</span></button>`).join("")}</div>`:"";
+  const cuando=F.cuando?`${pc(F,"cuando",F.cuando)}`:"";
+  const rel=(F.conecta||[]).length?`<ul class="esq-v2-rel">${F.conecta.map(c=>`<li>${ENL(`[[${c}|${nombreDe(c)}]]`)}</li>`).join("")}</ul>`:"";
   const arr=F.arrastra||(F.efectos||[]).map(([o,t])=>`[[${o}|${nombreDe(o)}]] → ${t}`);
-  const cert=(F.certeza||[]).length?`<details class="esq-v2-fuentes"><summary><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path d="M2 3.2c2-.9 4-.9 6 .4 2-1.3 4-1.3 6-.4v9.6c-2-.9-4-.9-6 .4-2-1.3-4-1.3-6-.4z M8 3.6v9.6" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>Fuentes</summary><div class="esq-certeza">${F.certeza.map(([s,t])=>`<div><span class="${s==='ok'?'esq-s-ok':'esq-s-ap'}">${s==='ok'?'Seguro':'Aproximado'}:</span> ${t}</div>`).join("")}</div></details>`:"";
+  const cert=(F.certeza||[]).length?`<div class="esq-certeza">${F.certeza.map(([s,t])=>`<div><span class="${s==='ok'?'esq-s-ok':'esq-s-ap'}">${s==='ok'?'Seguro':'Aproximado'}:</span> ${t}</div>`).join("")}</div>`:"";
   const con3d=F.forma3d&&(V2.con3d||[]).includes(k);
   fichaEl.innerHTML=cabecera(k,F.nombre,grupoDe(k))+(con3d?v3d(F.nombre):"")+
     `<div class="esq-v2-cuerpo">`+semaforo(F)+sec("Qué es",pc(F,"que",F.que),"esq-o-que")+sec("Para qué sirve",pc(F,"sirve",F.sirve),"esq-o-sirve")+sec("Señales de que falla",ulc(F,"sintomas",F.sintomas),"esq-o-senal")+
     sec("Por qué falla",fallas,"esq-o-falla")+sec("¿Se repara o se cambia?",dec,"esq-o-dec")+sec("Cuándo revisarla o cambiarla",cuando,"esq-o-cuando")+`</div>`+
-    `<details class="esq-v2-mas"${innerWidth>=960?" open":""}><summary>Piezas relacionadas y qué arrastra si falla</summary>${sec("Piezas relacionadas",rel)}${sec("Si falla, qué arrastra",arr.length?`<ul class="esq-v2-arrastra">${arr.map(x=>`<li>${enl(x)}</li>`).join("")}</ul>`:"")}</details>${cert}`;
-  glosar(fichaEl.querySelector(".esq-v2-cuerpo"),F.nombre);guardarUlt(k);
-  montar3d(con3d?F.forma3d:null,F.nombre);fichaEl.scrollTop=0};
+    `<details class="esq-v2-mas"${innerWidth>=960?" open":""}><summary>Piezas relacionadas y qué arrastra si falla</summary>${sec("Piezas relacionadas",rel)}${sec("Si falla, qué arrastra",arr.length?`<ul class="esq-v2-arrastra">${arr.map(x=>{const[c,...r]=String(x).split("→");return r.length?`<li><b class="esq-v2-causa">${enl(c.trim())}</b><span>→ ${enl(r.join("→").trim())}</span></li>`:`<li>${enl(x)}</li>`}).join("")}</ul>`:"")}</details>${plegado(deCatalogo(F,k)+cert)}${finFicha(pedirBtn(F))}`;
+  glosar(fichaEl.querySelector(".esq-v2-cuerpo"),F.nombre);
+  montar3d(con3d?F.forma3d:null,F.nombre);fichaEl.scrollTop=0}
+// celular: la ficha a la que se saltó empieza a la vista
+const verFicha=()=>setTimeout(()=>{if(innerWidth>=960)return;const t=fichaEl.getBoundingClientRect().top;if(t<0||t>innerHeight/3)fichaEl.scrollIntoView({block:"start"})},60);
 document.addEventListener("click",e=>{
   const ce=e.target.closest(".esq-cert[aria-expanded]");
   if(ce){const d=ce.nextElementSibling,on=ce.getAttribute("aria-expanded")!=="true";ce.setAttribute("aria-expanded",on);d.hidden=!on;return}
-  const gl=e.target.closest(".esq-glos");
-  if(gl){const d=document.getElementById(gl.getAttribute("aria-controls")),on=gl.getAttribute("aria-expanded")!=="true";gl.setAttribute("aria-expanded",on);d.hidden=!on;return}
   const c=e.target.closest(".esq-causa[aria-expanded]");
   if(c){const d=c.parentElement.querySelector(".esq-causa-def"),on=c.getAttribute("aria-expanded")!=="true";c.setAttribute("aria-expanded",on);d.hidden=!on;return}
-  if(e.target.closest(".esq-v2-alista")){seleccionar(null);if(innerWidth<960)$("v2Lista").scrollIntoView({behavior:REDUCIDO_SEL()?"auto":"smooth",block:"start"})}
-  if(e.target.closest('a[href="#pedir-repuesto"],a[href="#talleres"]'))e.preventDefault();
+  if(e.target.closest(".esq-v2-atras")){const k=PILA.pop();enSalto=true;seleccionar(k);enSalto=false;verFicha();const h=fichaEl.querySelector("h3");if(h)h.focus({preventScroll:true});return}
+  if(e.target.closest(".esq-v2-alista")){seleccionar(null);if(innerWidth<960){const l=$("v2Lista");(l.offsetParent?l:fichaEl).scrollIntoView({behavior:REDUCIDO_SEL()?"auto":"smooth",block:"start"})}}
+  if(e.target.closest('a[href="#pedir-repuesto"],a[href="#talleres"]'))e.preventDefault();   // «Talleres»: el sitio le pone su dirección y abre su lista
 });
+
+V2H.salto=(origen,k)=>{if(!origen||!(fichaEl.contains(origen)||origen.closest("#p-cadenas,#p-funciona,#p-plan"))||fichaK==null||fichaK===k)return;PILA.push(fichaK);enSalto=true;setTimeout(()=>enSalto=false,0);if(!origen.closest("#p-cadenas,#p-funciona,#p-plan"))verFicha()};
+document.addEventListener("keydown",e=>{const c=(e.key==="Enter"||e.key===" ")&&e.target.closest&&e.target.closest("span.esq-cert,span.esq-term");if(c){e.preventDefault();c.click()}});
+
+// celular: al elegir en el panel (lista, flechas, relacionadas) la ficha nueva empieza a la vista, no a media lectura
+document.addEventListener("click",e=>{if(innerWidth>=960||!e.target.closest("#ficha [data-k]")||e.target.closest(".esq-hoja2"))return;
+  setTimeout(()=>{if(fichaEl.getBoundingClientRect().top<0)fichaEl.scrollIntoView({block:"start"})},0)},true);
+
+/* ---------- términos: tarjeta flotante con la definición; solo «Ir a la pieza» navega ---------- */
+{let card=null,origen=null;
+ const cerrar=foco=>{if(!card)return;card.remove();card=null;if(origen){origen.removeAttribute("aria-expanded");if(foco)origen.focus({preventScroll:true})}origen=null};
+ const abrir=(b,teclado)=>{cerrar();origen=b;const k=b.dataset.term,F=k!=null&&FICHAS[k];
+  let titulo=b.textContent,def=b.dataset.def||"";
+  if(k!=null){titulo=F||V2T[k]?nombreDe(k):titulo;def=textoPlano(F?F.corto||F.que:"Lo que sujeta este punto. Sale junto al desarmar.")}
+  else{const i=def.indexOf(": ");titulo=def.slice(0,i);def=def.slice(i+2)}
+  card=document.createElement("div");card.className="esq-defin";card.setAttribute("role","dialog");card.setAttribute("aria-label",titulo);
+  card.innerHTML=`<div class="esq-defin-cab"><b></b><button type="button" class="esq-defin-x" aria-label="Cerrar">✕</button></div><p></p>${k!=null&&(F||V2T[k])?`<button type="button" class="esq-defin-ir" data-k="${k}">Ir a la pieza ›</button>`:""}`;
+  card.querySelector("b").textContent=titulo;card.querySelector("p").textContent=def;
+  (b.closest("dialog")||b.closest(".esq-sitio")||document.body).appendChild(card);b.setAttribute("aria-expanded","true");
+  // junto al término: debajo si cabe, si no encima, siempre dentro de la pantalla
+  const r=b.getBoundingClientRect(),w=card.offsetWidth,h=card.offsetHeight,ancho=document.documentElement.clientWidth;
+  card.style.left=Math.max(8,Math.min(ancho-w-8,r.left+r.width/2-w/2))+"px";
+  card.style.top=(r.bottom+8+h<innerHeight?r.bottom+8:Math.max(8,r.top-h-8))+"px";
+  card.tabIndex=-1;(teclado?card.querySelector(".esq-defin-x"):card).focus({preventScroll:true})};
+ document.addEventListener("click",e=>{
+  const b=e.target.closest(".esq-term");
+  if(b){e.preventDefault();e.stopImmediatePropagation();if(origen===b)cerrar();else abrir(b,!e.detail);return}
+  if(!card)return;
+  if(e.target.closest(".esq-defin-x")){e.stopImmediatePropagation();cerrar(!e.detail)}   // con ratón o dedo, el foco no vuelve (dejaba un aro)
+  else if(e.target.closest(".esq-defin-ir")){if(V2H.salto)V2H.salto(origen,e.target.closest(".esq-defin-ir").dataset.k);setTimeout(()=>cerrar(),0)}   // navega el data-k, como cualquier pieza
+  else if(card.contains(e.target))e.stopImmediatePropagation();
+  else{e.preventDefault();e.stopImmediatePropagation();cerrar()}                                // tocar fuera solo cierra
+ },true);
+ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&card){e.stopImmediatePropagation();cerrar(true)}},true);
+ addEventListener("scroll",e=>{if(card&&!card.contains(e.target))cerrar()},{capture:true,passive:true});
+ let anchoCard=innerWidth;addEventListener("resize",()=>{if(innerWidth!==anchoCard){anchoCard=innerWidth;cerrar()}})}
 
 /* ---------- dibujo: tocar grupos y piezas, nombre al pasar ---------- */
 const tip=document.createElement("div");tip.className="esq-v2-nombre";tip.hidden=true;tip.setAttribute("aria-hidden","true");lienzoEl.appendChild(tip);
@@ -981,8 +1190,6 @@ svg.addEventListener("click",e=>{
   if(e.pointerType&&e.pointerType!=="mouse"&&q){mostrarTip(q.t,e.clientX,e.clientY);clearTimeout(tipT);tipT=setTimeout(()=>tip.hidden=true,1800)}
 });
 svg.addEventListener("keydown",e=>{const m=e.target.closest(".esq-marca");if(m&&(e.key==="Enter"||e.key===" ")){e.preventDefault();m.dispatchEvent(new MouseEvent("click",{bubbles:true}))}});
-// «Números»: también muestra los números en la lista y en la ficha
-$("iNum").addEventListener("click",()=>document.querySelector(".esq-envoltura").classList.toggle("esq-v2-numeros",$("iNum").getAttribute("aria-pressed")==="true"));
 /* ---------- celular: hoja inferior ---------- */
 const h2=$("hoja2"), h2Cab=$("h2Cab"), h2Ver=$("h2Ver"), h2Cuerpo=$("h2Cuerpo"), lugarFicha=document.createComment("ficha");
 let h2Abierta=false;
@@ -1011,8 +1218,30 @@ h2Cab.addEventListener("pointerup",e=>{if(h2y==null)return;const d=e.clientY-h2y
 h2Cab.addEventListener("pointercancel",()=>{h2y=null;h2.style.transform=""});
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&h2Abierta)bajarHoja2()});
 addEventListener("resize",()=>{if(innerWidth>=960)cerrarHoja2()});
+/* ---------- celular: barra de pasos (◀ texto ▶) pegada bajo el dibujo fijo, para ver la animación mientras se lee ---------- */
+{const mq=matchMedia("(max-width:700px)"),bar=document.createElement("div"),tp=$("textoPaso"),pg=$("bAtras").parentNode,bt=$("bTodo");
+ const lA=document.createComment("pasos"),lT=document.createComment("textoPaso"),lB=document.createComment("bTodo");
+ if(tp&&pg&&bt&&lienzoEl){bar.className="esq-pasobar";pg.before(lA);tp.before(lT);bt.before(lB);
+  // en el celular, «Vista» va junto a la acción principal y el zoom en un renglón propio (abajo quedarían tapados por el dibujo fijo)
+  const extras=[lienzoEl.parentNode.querySelector(".esq-vista"),lienzoEl.parentNode.querySelector(".esq-zoom")],lugares=extras.map(x=>{if(!x)return null;const c=document.createComment("ver");x.before(c);return c});
+  const mover=()=>{if(mq.matches){lienzoEl.after(bar);bar.append(...[bt,extras[0],pg,tp,extras[1]].filter(Boolean))}
+    else{lA.after(pg);lT.after(tp);lB.after(bt);extras.forEach((x,i)=>x&&lugares[i].after(x));bar.remove()}};
+  tp.addEventListener("click",e=>{if(mq.matches&&!e.target.closest("a,button"))bar.classList.toggle("esq-pasobar-abierta")});
+  mq.addEventListener("change",mover);mover()}}
 aplicarG(0);refrescarLista();pintarInicio();
 }
+
+limpiarRotulos(document.querySelector(".esq-envoltura"));
+// «Pantalla completa»: el dibujo y sus controles ocupan la ventana (sirve también en iPhone, que no tiene la del navegador)
+{const b=document.getElementById("zPant"),p=document.getElementById("p-piezas");
+ if(b&&p){const poner=on=>{p.classList.toggle("esq-completa",on);document.documentElement.classList.toggle("esq-hay-completa",on);b.setAttribute("aria-pressed",String(on));
+    const t=on?"Salir de pantalla completa":"Pantalla completa";b.setAttribute("aria-label",t);b.title=t;
+    b.querySelector("path").setAttribute("d",on?"M7.5 3.5v4h-4M16.5 7.5h-4v-4M12.5 16.5v-4h4M3.5 12.5h4v4":"M3.5 7.5v-4h4M12.5 3.5h4v4M16.5 12.5v4h-4M7.5 16.5h-4v-4");
+    escalarEtiquetas()};
+  b.addEventListener("click",()=>poner(!p.classList.contains("esq-completa")));
+  document.addEventListener("keydown",e=>{if(e.key==="Escape"&&p.classList.contains("esq-completa")){e.stopImmediatePropagation();poner(false);b.focus()}},true);
+  // cambiar de pestaña saca de la pantalla completa
+  document.querySelectorAll('.esq-pestanas [role="tab"]').forEach(t=>t.addEventListener("click",()=>poner(false)))}}
 
 // para las pruebas en el navegador (medir toques sin esperar animaciones)
 window.__esq={aplicar,ponerVista,escalarEtiquetas,VB_ARM,get VB_EXP(){return VB_EXP},fijarVB(vb){cancelAnimationFrame(vbAnim);vbActual=vb.slice();svg.setAttribute("viewBox",vb.join(" "));escalarEtiquetas()}};

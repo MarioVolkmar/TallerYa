@@ -1,0 +1,753 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · lámina 21",
+  "titulo": "Front wheel · nmax-bbe4",
+  "aviso": "Prototipo local. Dibujos propios."
+ },
+ "visor": {
+  "titulo": "Front wheel",
+  "sub": "Lámina 21 · 12 piezas"
+ },
+ "textos": {
+  "pestanasAria": "Vistas de la lámina",
+  "laminaAria": "Dibujo de la lámina 21",
+  "introFunciona": "",
+  "introCadenas": "",
+  "introCuando": ""
+ },
+ "pie": "",
+ "encuadreArmado": [
+  0,
+  0,
+  900,
+  700
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 470 560",
+  "vbEscritorio": "0 0 900 320",
+  "pasos": []
+ },
+ "fuentes": {
+  "seguro": [],
+  "aproximado": [],
+  "lista": []
+ },
+ "comun": {
+  "atras": [
+   0.5,
+   -0.32
+  ],
+  "colores": {}
+ },
+ "lamina": "nmax-fig21",
+ "moto": "nmax-bbe4",
+ "figura": 21,
+ "catalogo": "nmax-bbe4",
+ "intervalos": "yamaha_nmax_155",
+ "arte": "nmax-fig21",
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12"
+ ],
+ "nombres": {
+  "1": "Cast Wheel, Front",
+  "2": "Buje (rueda)",
+  "3": "Retén",
+  "4": "Rodamiento",
+  "5": "Rotor, Sensor",
+  "6": "Tornillo",
+  "7": "Tire (110/70-13M/C 48P)",
+  "8": "Valve, Rim",
+  "9": "Buje (rueda, otro)",
+  "10": "Axle, Wheel",
+  "11": "Tuerca",
+  "12": "Arandela"
+ },
+ "ordenChips": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12"
+ ],
+ "ocultas": [],
+ "piezas": [
+  {
+   "id": "1",
+   "n": "1",
+   "anc": [
+    70,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm",
+   "comun": "rin",
+   "p": {
+    "r": 110,
+    "ri": 26,
+    "x": 70,
+    "y": 90
+   }
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "anc": [
+    70,
+    255
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "buje",
+   "p": {
+    "r": 9,
+    "ri": 5,
+    "largo": 18,
+    "x": 70,
+    "y": 255
+   }
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "anc": [
+    130,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "reten",
+   "p": {
+    "r": 18,
+    "ri": 10,
+    "x": 130,
+    "y": 90
+   }
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "anc": [
+    70,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "rodamiento",
+   "p": {
+    "r": 18,
+    "ri": 9,
+    "x": 70,
+    "y": 145
+   }
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "anc": [
+    130,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "anc": [
+    130,
+    255
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 10,
+    "largo": 40,
+    "d": 10,
+    "x": 130,
+    "y": 255
+   }
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "anc": [
+    70,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm",
+   "comun": "llanta",
+   "p": {
+    "r": 140,
+    "ri": 112,
+    "x": 70,
+    "y": 200
+   }
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "anc": [
+    130,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "anc": [
+    70,
+    310
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "buje",
+   "p": {
+    "r": 9,
+    "ri": 5,
+    "largo": 18,
+    "x": 70,
+    "y": 310
+   }
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "anc": [
+    210,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "eje",
+   "p": {
+    "cabeza": 12,
+    "d": 14,
+    "largo": 160,
+    "x": 210,
+    "y": 90
+   }
+  },
+  {
+   "id": "11",
+   "n": "11",
+   "anc": [
+    270,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tuerca",
+   "p": {
+    "r": 12,
+    "x": 270,
+    "y": 90
+   }
+  },
+  {
+   "id": "12",
+   "n": "12",
+   "anc": [
+    210,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "arandela",
+   "p": {
+    "r": 12,
+    "ri": 6,
+    "x": 210,
+    "y": 145
+   }
+  }
+ ],
+ "pasos": [
+  {
+   "t": "<b>Rueda.</b> (texto del paso)",
+   "m": {
+    "1": [
+     0,
+     0
+    ],
+    "3": [
+     0,
+     0
+    ],
+    "4": [
+     0,
+     0
+    ],
+    "5": [
+     0,
+     0
+    ],
+    "7": [
+     0,
+     0
+    ],
+    "8": [
+     0,
+     0
+    ],
+    "2": [
+     0,
+     0
+    ],
+    "6": [
+     0,
+     0
+    ],
+    "9": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Eje y tensores.</b> (texto del paso)",
+   "m": {
+    "10": [
+     0,
+     0
+    ],
+    "11": [
+     0,
+     0
+    ],
+    "12": [
+     0,
+     0
+    ]
+   }
+  }
+ ],
+ "textoArmado": "",
+ "fichas": {
+  "1": {
+   "nombre": "Cast Wheel, Front",
+   "cat": "CAST WHEEL, FRONT · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 21."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "B6H-F5168-00-33"
+  },
+  "2": {
+   "nombre": "Buje (rueda)",
+   "cat": "COLLAR · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 21."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "90387-10839"
+  },
+  "3": {
+   "nombre": "Retén",
+   "cat": "OIL SEAL · 2 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 21."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "93106-20816"
+  },
+  "4": {
+   "nombre": "Rodamiento",
+   "cat": "BEARING · 2 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 21."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "93306-300YN"
+  },
+  "5": {
+   "nombre": "Rotor, Sensor",
+   "cat": "ROTOR, SENSOR · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 21."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "2DP-F517G-00"
+  },
+  "6": {
+   "nombre": "Tornillo",
+   "cat": "SCREW · 3 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 21."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "90149-05030"
+  },
+  "7": {
+   "nombre": "Tire (110/70-13M/C 48P)",
+   "cat": "TIRE (110/70-13M/C 48P) · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 21."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "94111-13803"
+  },
+  "8": {
+   "nombre": "Valve, Rim",
+   "cat": "VALVE, RIM · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 21."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "93900-00824"
+  },
+  "9": {
+   "nombre": "Buje (rueda, otro)",
+   "cat": "COLLAR · 2 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 21."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "90387-10277"
+  },
+  "10": {
+   "nombre": "Axle, Wheel",
+   "cat": "AXLE, WHEEL · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 21."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "2DP-F5181-10"
+  },
+  "11": {
+   "nombre": "Tuerca",
+   "cat": "NUT, SELF-LOCKING · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 21."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "90185-10012"
+  },
+  "12": {
+   "nombre": "Arandela",
+   "cat": "WASHER, PLATE · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 21."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "90201-10831"
+  }
+ },
+ "cadenas": [],
+ "cuando": [],
+ "sujeta": {},
+ "v2": {
+  "grupos": [
+   {
+    "id": "rueda",
+    "nombre": "Rueda",
+    "piezas": [
+     "1",
+     "3",
+     "4",
+     "5",
+     "7",
+     "8"
+    ],
+    "torn": [
+     {
+      "nombre": "Buje",
+      "corto": "Buje",
+      "ids": [
+       "2"
+      ],
+      "cant": 1
+     },
+     {
+      "nombre": "Tornillos",
+      "corto": "Tornillos",
+      "ids": [
+       "6"
+      ],
+      "cant": 3
+     },
+     {
+      "nombre": "Bujes",
+      "corto": "Bujes",
+      "ids": [
+       "9"
+      ],
+      "cant": 2
+     }
+    ],
+    "pasos": [
+     0
+    ]
+   },
+   {
+    "id": "eje",
+    "nombre": "Eje y tensores",
+    "piezas": [
+     "10"
+    ],
+    "torn": [
+     {
+      "nombre": "Tuerca",
+      "corto": "Tuerca",
+      "ids": [
+       "11"
+      ],
+      "cant": 1
+     },
+     {
+      "nombre": "Arandela",
+      "corto": "Arandela",
+      "ids": [
+       "12"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     1
+    ]
+   }
+  ],
+  "con3d": [],
+  "toqueExtra": [],
+  "inicio": "Piezas: front wheel"
+ }
+}

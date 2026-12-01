@@ -21,3 +21,11 @@
 ## Rueda que cabecea al girar (Aerox, 21-nov-2026)
 - Un pedazo de guardabarros venía dentro de la llanta delantera de Tripo: el ajuste del eje (15 % de puntos más lejanos) se corrió 9 mm hacia arriba, el rin cortado por cilindro quedaba «redondo» alrededor del eje malo (el chequeo del rin no lo veía) y el pedazo giraba con la rueda. Arreglo: eje por ajuste robusto del borde por sectores, restos fuera del radio a un nodo fijo, chequeo de redondez de la llanta alrededor del pivote.
 - `capturar.py`: con luces de noche la caja de la moto incluía halos y conos y la cámara se corría; ahora en modelo completo la caja sale solo de las mallas del GLB.
+
+## Tripo de una malla, 15 motos (28-nov-2026)
+- **Insumo despiezado por nosotros**: `moto-3d-tripo/referencia/una-malla.md`. Si se re-despieza, los números de parte cambian: `vuelta.sh` renumera esta ficha por «regla».
+- **Rines de rayos o de brazos** (Best, DR, XR, Duke): `revisar.py` los da como «no de revolución» aunque giren bien. La ficha lleva `rines_rayos` y `revisar-3d/revisar_tanda.py` los separa como probable falso. Mirarlos girando antes de descartarlo (el aro delantero de la Best sí tiene un hueco de 15°).
+- **Rin dejado fijo** porque a Tripo le falta un pedazo del aro (Wave trasero): `revisar.py` dice «falta llanta o rin marcados»; es esperado.
+- **Color del rin**: `forzar` no aplica a las ruedas; el de fábrica sale de `moto3d/rasgos.js` (`rinColor` de la línea) cuando Personalizar está en «De fábrica» (RC 200 y Duke: naranja).
+- **Faro sin `recorte`** en las 15: la mica sale como bloque blanco plano. Es arreglo permitido (luces) pero pide la foto de frente: ~10 min por moto.
+- **Chasis de color** (trellis naranja de la Duke): el chasis de Tripo es una parte con el «resto»; no hay acabado naranja en el GLB. Lo decide el usuario (zona en etiquetas + acabado nuevo).

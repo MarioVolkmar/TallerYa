@@ -1,0 +1,1358 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · lámina 5",
+  "titulo": "Bomba de agua · Yamaha NMAX 155",
+  "aviso": "Prototipo local. Dibujos propios de TallerYa; números de la lámina 5 del catálogo de partes (NMAX BBE4)."
+ },
+ "visor": {
+  "titulo": "Bomba de agua",
+  "sub": "Lámina 5 · 14 piezas"
+ },
+ "textos": {
+  "pestanasAria": "Qué ver de la bomba de agua",
+  "laminaAria": "Dibujo simplificado de la caja de la bomba pegada a la culata, su tapa con la boca del radiador y, desarmados, el eje con rotor, el sello, los rodamientos y el seguro de la NMAX 155.",
+  "introFunciona": "El árbol de levas mueve la bomba; el rotor empuja el refrigerante del radiador hacia el cilindro.",
+  "introCadenas": "Casi siempre empieza con refrigerante viejo o agua de la llave, y termina en el sello.",
+  "introCuando": "Manual y consejos de taller."
+ },
+ "pie": "Esquema pedagógico de TallerYa. Torques y medidas: manual de servicio Yamaha.",
+ "encuadreArmado": [
+  200,
+  80,
+  600,
+  466.7
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 470 700",
+  "vbEscritorio": "0 0 900 440",
+  "pasos": [
+   {
+    "t": "<b>1 · Motor apagado.</b> La bomba no tiene motor propio: su [[5|eje]] encaja en la punta del árbol de levas (fig. 4). Con el motor quieto, nada se mueve.",
+    "s": {
+     "rpm": 0
+    }
+   },
+   {
+    "t": "<b>2 · Ralentí.</b> El árbol de levas gira a la mitad que el cigüeñal, y la bomba igual: el [[5|rotor]] mueve poco refrigerante, lo justo para el motor en reposo.",
+    "s": {
+     "rpm": 1700
+    }
+   },
+   {
+    "t": "<b>3 · Acelerando.</b> Más rpm, más caudal; con el motor caliente y el termostato abierto, el refrigerante frío del radiador entra al centro del [[5|rotor]], las aspas lo tiran hacia el borde y la [[4|caja]] lo manda al cilindro.",
+    "s": {
+     "rpm": 7000
+    }
+   },
+   {
+    "t": "<b>4 · El sello y los rodamientos.</b> Los dos [[7|rodamientos]] sostienen el eje y el [[2|sello]] separa el refrigerante del lado del aceite. Sello sano = caja seca por fuera.",
+    "s": {
+     "rpm": 4000
+    }
+   },
+   {
+    "t": "<b>5 · Cuando el sello pasa.</b> El refrigerante gotea por la caja o se mezcla con el aceite (lechoso). Va [[2|sello]] nuevo y se revisan los [[7|rodamientos]]. Usa refrigerante: el agua destilada es solo de emergencia y se cambia pronto.",
+    "s": {
+     "rpm": 4000,
+     "fuga": 1
+    }
+   }
+  ]
+ },
+ "fuentes": {
+  "seguro": [
+   "Números, nombres, cantidades y códigos: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 5 «Water pump».",
+   "Refrigerante cada 24.000 km o 24 meses y nivel antes de cada uso: manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), págs. 9-15 a 9-17 y cuadro de mantenimiento."
+  ],
+  "aproximado": [
+   "Dibujo simplificado de lado (lado de la moto sin comprobar), con el eje hacia el lector: el eje, el sello, los rodamientos y el seguro solo se ven desarmados.",
+   "Bomba movida por la punta del árbol de levas, orden del desarme, cuál tornillo es el de drenaje y dónde va el o-ring chico: plano y práctica de taller (no hay manual de servicio de la NMAX en la carpeta).",
+   "Rpm de ralentí y de aceleración en «Cómo funciona»: aprox. Torques: sin dato (manual de servicio).",
+   "Fallas, síntomas y decisiones: práctica de taller."
+  ],
+  "lista": [
+   "Catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 5.",
+   "Manual del propietario Yamaha NMAX 155 (B6Y4, 2022)."
+  ]
+ },
+ "comun": {
+  "atras": [
+   0.5,
+   -0.32
+  ],
+  "sombra": "url(#r5Sombra)",
+  "colores": {
+   "acero": "url(#r5Acero)",
+   "cromo": "url(#r5Acero)",
+   "rosca": "url(#r5AlumOsc)",
+   "plast": "url(#r5Plast)"
+  }
+ },
+ "lamina": "nmax-fig5",
+ "moto": "nmax-bbe4",
+ "figura": 5,
+ "catalogo": "nmax-bbe4",
+ "intervalos": "yamaha_nmax_155",
+ "arte": "nmax-fig5",
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14"
+ ],
+ "nombres": {
+  "1": "Tapa de la bomba",
+  "2": "Sello de la bomba",
+  "3": "O-ring de la tapa",
+  "4": "Caja de la bomba",
+  "5": "Eje con rotor",
+  "6": "Seguro del eje",
+  "7": "Rodamientos del eje",
+  "8": "Tornillos de la tapa",
+  "9": "Arandela del drenaje",
+  "10": "Pasadores guía",
+  "11": "O-ring grande de la caja",
+  "12": "Tornillo corto de la caja",
+  "13": "Tornillos largos de la tapa y la caja",
+  "14": "O-ring chico de la caja"
+ },
+ "ordenChips": [
+  "1",
+  "3",
+  "8",
+  "9",
+  "4",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "5",
+  "2",
+  "7",
+  "6"
+ ],
+ "ocultas": [
+  "2",
+  "3",
+  "5",
+  "6",
+  "7",
+  "9",
+  "10",
+  "11",
+  "14"
+ ],
+ "piezas": [
+  {
+   "id": "4",
+   "n": "4",
+   "arte": "arteCaja",
+   "anc": [
+    600,
+    300
+   ],
+   "et": [
+    56,
+    0
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "11",
+   "n": "11",
+   "comun": "oring",
+   "p": {
+    "r": 40,
+    "g": 3,
+    "x": 470,
+    "y": 360
+   },
+   "anc": [
+    470,
+    360
+   ],
+   "et": [
+    0,
+    -26
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "14",
+   "n": "14",
+   "comun": "oring",
+   "p": {
+    "r": 13,
+    "g": 2.5,
+    "x": 382,
+    "y": 190
+   },
+   "anc": [
+    382,
+    190
+   ],
+   "et": [
+    0,
+    -26
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "comun": "pasador",
+   "p": {
+    "r": 5,
+    "largo": 14,
+    "copias": [
+     [
+      0,
+      0
+     ],
+     [
+      260,
+      0
+     ]
+    ],
+    "x": 340,
+    "y": 492
+   },
+   "anc": [
+    340,
+    492
+   ],
+   "et": [
+    0,
+    -26
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "comun": "rodamiento",
+   "p": {
+    "r": 22,
+    "ri": 8,
+    "ancho": 8,
+    "copias": [
+     [
+      0,
+      0
+     ],
+     [
+      34,
+      -22
+     ]
+    ],
+    "x": 470,
+    "y": 360
+   },
+   "anc": [
+    470,
+    360
+   ],
+   "et": [
+    0,
+    -26
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "comun": "seguro",
+   "p": {
+    "r": 10,
+    "x": 470,
+    "y": 360
+   },
+   "anc": [
+    470,
+    360
+   ],
+   "et": [
+    0,
+    -26
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "comun": "reten",
+   "p": {
+    "r": 24,
+    "ri": 8,
+    "ancho": 7,
+    "x": 470,
+    "y": 360
+   },
+   "anc": [
+    470,
+    360
+   ],
+   "et": [
+    0,
+    -26
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "arte": "arteRotor",
+   "anc": [
+    470,
+    360
+   ],
+   "et": [
+    0,
+    -66
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "comun": "oring",
+   "p": {
+    "r": 96,
+    "g": 3.5,
+    "x": 470,
+    "y": 360
+   },
+   "anc": [
+    470,
+    360
+   ],
+   "et": [
+    0,
+    -26
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "1",
+   "n": "1",
+   "arte": "arteTapa",
+   "anc": [
+    430,
+    330
+   ],
+   "et": [
+    -70,
+    40
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "comun": "arandela",
+   "p": {
+    "r": 11,
+    "ri": 6,
+    "e": 2,
+    "x": 470,
+    "y": 242
+   },
+   "anc": [
+    470,
+    242
+   ],
+   "et": [
+    0,
+    -26
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 8,
+    "brida": 11,
+    "largo": 20,
+    "d": 6,
+    "copias": [
+     [
+      0,
+      0
+     ],
+     [
+      -98,
+      52
+     ],
+     [
+      98,
+      52
+     ]
+    ],
+    "x": 470,
+    "y": 242
+   },
+   "anc": [
+    470,
+    242
+   ],
+   "et": [
+    0,
+    -40
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "12",
+   "n": "12",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 8,
+    "brida": 11,
+    "largo": 25,
+    "d": 6,
+    "x": 574,
+    "y": 206
+   },
+   "anc": [
+    574,
+    206
+   ],
+   "et": [
+    44,
+    -18
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "13",
+   "n": "13",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 8,
+    "brida": 11,
+    "largo": 45,
+    "d": 6,
+    "copias": [
+     [
+      0,
+      0
+     ],
+     [
+      260,
+      0
+     ]
+    ],
+    "x": 340,
+    "y": 492
+   },
+   "anc": [
+    340,
+    492
+   ],
+   "et": [
+    -40,
+    22
+   ],
+   "vis": "arm"
+  }
+ ],
+ "pasos": [
+  {
+   "m": {
+    "8": [
+     -300,
+     190
+    ],
+    "9": [
+     -250,
+     110
+    ],
+    "1": [
+     -280,
+     170
+    ],
+    "3": [
+     -40,
+     250
+    ],
+    "13": [
+     -8,
+     120
+    ]
+   },
+   "t": "<b>Drenaje y tapa.</b> <b>Motor frío.</b> Abre el tapón del radiador y, sobre un recipiente, quita el [[8|tornillo]] de drenaje y su [[9|arandela]]. Suelta la manguera (fig. 6), los otros dos [[8|tornillos]], los dos [[13|largos]] y la [[1|tapa]] con su [[3|o-ring]]. Arandela y o-ring nuevos."
+  },
+  {
+   "m": {
+    "4": [
+     60,
+     -40
+    ],
+    "12": [
+     60,
+     -150
+    ],
+    "10": [
+     8,
+     170
+    ],
+    "11": [
+     -250,
+     -200
+    ],
+    "14": [
+     -230,
+     -130
+    ]
+   },
+   "t": "<b>Caja (taller).</b> Quita el [[12|tornillo corto]] y saca la [[4|caja]] derecho, sin palanca: el eje se suelta del árbol de levas. Salen los [[10|pasadores]] y los o-rings [[11|grande]] y [[14|chico]] (nuevos). Gira el eje: si raspa o juega, paso 3. Al armar, que encaje sin forzar."
+  },
+  {
+   "m": {
+    "5": [
+     260,
+     190
+    ],
+    "2": [
+     270,
+     60
+    ],
+    "7": [
+     290,
+     -140
+    ],
+    "6": [
+     340,
+     -230
+    ]
+   },
+   "t": "<b>Eje y sello (taller, prensa).</b> Quita el [[6|seguro]] de la punta del eje y saca el [[5|eje con rotor]] por el lado del rotor; luego a prensa los [[7|rodamientos]] y el [[2|sello]]. Al armar: sello nuevo, rodamientos derechos, el eje y al final el seguro en su ranura."
+  }
+ ],
+ "textoArmado": "Armado: la bomba va pegada al costado de la culata; la punta del árbol de levas mueve su eje y el rotor empuja el refrigerante que llega del radiador hacia el cilindro.",
+ "fichas": {
+  "1": {
+   "nombre": "Tapa de la bomba",
+   "cat": "COVER, HOUSING · 1 pieza",
+   "que": "El plato de aluminio que cierra la bomba por fuera, con la boca donde entra la manguera que viene del radiador y el tornillo de drenaje con su [[9|arandela]]; la sujetan tres tornillos y los dos [[13|largos]] de la caja.",
+   "corto": "Cierra la bomba y lleva el refrigerante frío hasta las aspas. Es el plato de aluminio de afuera, donde llega la manguera del radiador y está el tornillo de drenaje.",
+   "sirve": "Forma la cámara donde gira el [[5|rotor]] y lleva el refrigerante frío a su centro.",
+   "sintomas": [
+    "Gotea por el borde de la tapa.",
+    "Gotea por el tornillo de drenaje."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El o-ring se endurece y deja de sellar."
+    ],
+    [
+     "humedad",
+     "Agua sola, sin refrigerante, la corroe por dentro con el tiempo."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sana se vuelve a usar con [[3|o-ring]] nuevo; corroída o rajada, nueva. Al armar: tornillos parejos al torque del manual de servicio.",
+   "dif": "facil",
+   "cuando": "Cambio del refrigerante cada 24.000 km o 24 meses; nivel del depósito antes de rodar, en frío.",
+   "arrastra": [
+    "Tapa que rezuma → baja el nivel → el motor se recalienta."
+   ],
+   "conecta": [
+    "3",
+    "8",
+    "9",
+    "13",
+    "5"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 5."
+    ],
+    [
+     "ok",
+     "Refrigerante cada 24.000 km o 24 meses y nivel antes de cada uso: manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), págs. 9-15 a 9-17 y cuadro de mantenimiento."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ok"
+   },
+   "codigo": "B6H-E2422-00"
+  },
+  "2": {
+   "nombre": "Sello de la bomba",
+   "cat": "SEAL · 1 pieza",
+   "que": "El sello mecánico que va metido a presión en la [[4|caja]], alrededor del eje del [[5|rotor]].",
+   "corto": "Separa el refrigerante del lado donde están el aceite y los rodamientos, para que no se mezclen. Es un sello metido en la caja, alrededor del eje.",
+   "sirve": "Separa el refrigerante de la cámara del lado del aceite y de los [[7|rodamientos]].",
+   "sintomas": [
+    "Gota de refrigerante debajo de la caja.",
+    "Aceite lechoso o color café con leche.",
+    "Baja el nivel del depósito sin fuga a la vista."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Las caras del sello se gastan con los kilómetros."
+    ],
+    [
+     "humedad",
+     "Refrigerante viejo o agua dura deja sarro que raya el sello."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si gotea va nuevo, y siempre que saques el eje: no se repara. Se monta a prensa y derecho.",
+   "dif": "taller",
+   "cuando": "Mira si gotea en la revisión de cada 6.000 km o 6 meses; va nuevo si gotea o cuando saques el eje, y se mira con cada cambio de refrigerante (24.000 km o 2 años).",
+   "arrastra": [
+    "Sello que pasa → refrigerante al lado del aceite → aceite lechoso → desgaste del motor."
+   ],
+   "conecta": [
+    "5",
+    "4",
+    "7"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 5."
+    ],
+    [
+     "ap",
+     "Si el sello pasa, el refrigerante puede llegar al aceite o gotear por la caja: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "B6H-E2223-00"
+  },
+  "3": {
+   "nombre": "O-ring de la tapa",
+   "cat": "O-RING · 1 pieza",
+   "que": "El anillo de caucho grande que sella la unión de la [[1|tapa]] con la [[4|caja]].",
+   "corto": "No deja salir refrigerante por el borde de la tapa de la bomba. Es el anillo de caucho grande entre la tapa y la caja.",
+   "sirve": "No deja salir refrigerante por el borde de la tapa.",
+   "sintomas": [
+    "Gotea por el borde de la tapa."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Se endurece con el calor."
+    ],
+    [
+     "maluso",
+     "Se pellizca si se monta seco o torcido."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Cada vez que abras la tapa va nuevo.",
+   "dif": "facil",
+   "cuando": "Cuando abras la tapa.",
+   "arrastra": [
+    "O-ring duro → gotea → baja el nivel."
+   ],
+   "conecta": [
+    "1",
+    "4"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 5."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "B6H-E2439-00"
+  },
+  "4": {
+   "nombre": "Caja de la bomba",
+   "cat": "COVER, CYLINDER HEAD SIDE 3 · 1 pieza",
+   "que": "La pieza de aluminio que va pegada al costado de la culata y aloja el eje, el sello y los rodamientos; por la boca del [[14|o-ring chico]] manda el refrigerante al motor.",
+   "corto": "Sostiene derecho el eje de la bomba y guía el refrigerante hacia el motor. Es la pieza de aluminio pegada a un costado de la culata.",
+   "sirve": "Sostiene el eje alineado con el árbol de levas y guía el refrigerante del [[5|rotor]] al motor.",
+   "sintomas": [
+    "Fuga entre la caja y la culata.",
+    "Gota bajo la bomba."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Los o-rings de su unión se endurecen."
+    ],
+    [
+     "maluso",
+     "Sacarla con palanca rompe el borde o las orejas."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sana se vuelve a usar con o-rings nuevos; rajada o con el asiento del sello gastado, nueva.",
+   "dif": "taller",
+   "cuando": "Cuando cambies el sello o los rodamientos.",
+   "arrastra": [
+    "Caja rajada → fuga → el motor se recalienta."
+   ],
+   "conecta": [
+    "11",
+    "14",
+    "10",
+    "12",
+    "13",
+    "2"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 5."
+    ],
+    [
+     "ap",
+     "Bomba movida por la punta del árbol de levas, en el costado de la culata: disposición del plano (caja «cylinder head side cover 3») y de la fig. 4; sin manual de servicio."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "B6H-E1185-00"
+  },
+  "5": {
+   "nombre": "Eje con rotor",
+   "cat": "IMPELLER SHAFT ASSY · 1 pieza",
+   "que": "El eje de acero con el rotor de aspas curvas en la punta; la otra punta encaja en el árbol de levas (fig. 4).",
+   "corto": "Empuja el refrigerante para que circule y el motor no se recaliente. Es un eje con aspas en la punta, que gira movido por el árbol de levas.",
+   "sirve": "Gira con el árbol de levas, a la mitad de las rpm del motor, y empuja el refrigerante del centro hacia el borde y al cilindro.",
+   "sintomas": [
+    "El motor se recalienta aunque el nivel esté bien.",
+    "Ruido o zumbido en la bomba."
+   ],
+   "fallas": [
+    [
+     "humedad",
+     "Agua sola, sin refrigerante, corroe las aspas; si es dura, deja sarro."
+    ],
+    [
+     "desgaste",
+     "El eje se gasta donde trabaja el sello."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Con aspas comidas o el eje rayado donde trabaja el sello va nuevo; sano se vuelve a usar, siempre con sello nuevo.",
+   "dif": "taller",
+   "cuando": "Cuando cambies el sello o los rodamientos.",
+   "arrastra": [
+    "Aspas comidas → mueve poco refrigerante → el motor se recalienta."
+   ],
+   "conecta": [
+    "2",
+    "7",
+    "6",
+    "4"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 5."
+    ],
+    [
+     "ap",
+     "Bomba movida por la punta del árbol de levas, en el costado de la culata: disposición del plano (caja «cylinder head side cover 3») y de la fig. 4; sin manual de servicio."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "B6H-E2450-00"
+  },
+  "6": {
+   "nombre": "Seguro del eje",
+   "cat": "CIRCLIP · 1 pieza",
+   "que": "El anillo de acero abierto que va en la ranura de la punta del [[5|eje]], del lado de la culata, detrás de los [[7|rodamientos]].",
+   "corto": "Traba el eje de la bomba para que no se corra hacia adelante. Es un anillo de acero abierto en la punta del eje que mira a la culata.",
+   "sirve": "Traba el [[5|eje]] contra los [[7|rodamientos]] para que no se corra hacia el rotor.",
+   "sintomas": [
+    "Ruido o juego del eje."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se deforma si se saca o se pone sin la pinza adecuada."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Va nuevo cada vez que saques el eje: al abrirlo pierde presión en la ranura. Se pone con pinza de seguros y bien metido en toda la ranura del eje.",
+   "dif": "taller",
+   "cuando": "Cuando saques el eje.",
+   "arrastra": [
+    "Seguro fuera de su ranura → el eje se corre → daña el sello."
+   ],
+   "conecta": [
+    "5",
+    "7"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 5."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "99009-08400"
+  },
+  "7": {
+   "nombre": "Rodamientos del eje",
+   "cat": "BEARING · 2 piezas",
+   "que": "Los dos rodamientos de bolas que sostienen el eje del [[5|rotor]] dentro de la [[4|caja]], entre el [[2|sello]] y el [[6|seguro]].",
+   "corto": "Dejan que el eje de la bomba gire suave y centrado. Son dos rodamientos de bolas que lo sostienen dentro de la caja, antes de llegar al seguro.",
+   "sirve": "Dejan girar el eje suave y centrado.",
+   "sintomas": [
+    "Zumbido que sube con las rpm.",
+    "Juego del rotor al moverlo con la mano."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Las bolas y las pistas se gastan con los kilómetros."
+    ],
+    [
+     "humedad",
+     "Si el sello pasa, el refrigerante los oxida."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Ásperos o con juego van nuevos, los dos, a prensa y derechos, con sello nuevo.",
+   "dif": "taller",
+   "cuando": "Gíralos con la mano cuando saques la caja.",
+   "arrastra": [
+    "Rodamiento con juego → el eje se descentra → daña el sello → gotea."
+   ],
+   "conecta": [
+    "5",
+    "6",
+    "2"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 5."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "93300-608X0"
+  },
+  "8": {
+   "nombre": "Tornillos de la tapa",
+   "cat": "BOLT, FLANGE · 3 piezas",
+   "que": "Los tres tornillos con brida que sujetan la [[1|tapa]] a la caja; el que lleva la [[9|arandela]] es el de drenaje.",
+   "corto": "Cierran parejo la tapa de la bomba contra su anillo de caucho; uno de ellos, con arandela, sirve para vaciar el refrigerante. Van de la tapa a la caja.",
+   "sirve": "Aprietan la tapa contra su o-ring; el de la arandela deja vaciar el refrigerante.",
+   "sintomas": [
+    "Gotea por la tapa o por el drenaje."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretados de más se barre la rosca del aluminio."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sanos se vuelven a usar. Al armar: parejos, alternando entre ellos y al torque del manual de servicio.",
+   "dif": "facil",
+   "cuando": "El de drenaje, al cambiar el refrigerante; los tres, cuando abras la tapa.",
+   "arrastra": [
+    "Rosca barrida → la tapa no aprieta → gotea."
+   ],
+   "conecta": [
+    "1",
+    "9",
+    "3"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 5."
+    ],
+    [
+     "ap",
+     "Cuál de los tres es el de drenaje: plano (el que lleva la arandela 9; en el plano está en la oreja de arriba de la tapa); práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "95027-06020"
+  },
+  "9": {
+   "nombre": "Arandela del drenaje",
+   "cat": "GASKET · 1 pieza",
+   "que": "La arandela de sello que va bajo el [[8|tornillo]] de drenaje.",
+   "corto": "Sella el tornillo con el que se vacía la bomba, para que no gotee refrigerante. Es la arandela que va debajo de ese tornillo y conviene ponerla nueva.",
+   "sirve": "Sella el tornillo de drenaje para que no gotee.",
+   "sintomas": [
+    "Gota en el tornillo de drenaje."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Se aplasta al apretar y ya no vuelve a sellar igual."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Va nueva cada vez que abras el drenaje.",
+   "dif": "facil",
+   "cuando": "Cuando cambies el refrigerante.",
+   "arrastra": [
+    "Arandela vieja → gotea → baja el nivel."
+   ],
+   "conecta": [
+    "8",
+    "1"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 5."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "90430-06803"
+  },
+  "10": {
+   "nombre": "Pasadores guía",
+   "cat": "PIN, DOWEL · 2 piezas",
+   "que": "Los dos pasadores huecos que centran la [[4|caja]] sobre la culata.",
+   "corto": "Centran la caja de la bomba para que el eje entre derecho en el árbol de levas. Son dos pasadores huecos entre la caja y la culata.",
+   "sirve": "Alinean la caja para que el eje entre derecho en el árbol de levas.",
+   "sintomas": [
+    "Fuga en la unión de la caja.",
+    "La caja no asienta pareja."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se pierden o se caen al motor al desarmar."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sanos se vuelven a usar; si salen golpeados, nuevos. Que no falte ninguno al armar.",
+   "dif": "taller",
+   "cuando": "Cuando saques la caja.",
+   "arrastra": [
+    "Pasador olvidado → caja torcida → el eje roza → daña el sello."
+   ],
+   "conecta": [
+    "4",
+    "11"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 5."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "99530-08012"
+  },
+  "11": {
+   "nombre": "O-ring grande de la caja",
+   "cat": "O-RING · 1 pieza",
+   "que": "El anillo de caucho grande que sella la unión de la [[4|caja]] con la culata, alrededor del eje.",
+   "corto": "No deja salir aceite por donde la bomba se junta con el motor. Es el anillo de caucho grande entre la caja y la culata, alrededor del eje.",
+   "sirve": "No deja salir aceite por esa unión.",
+   "sintomas": [
+    "Rezuma aceite entre la caja y la culata."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Se endurece con el calor del motor."
+    ],
+    [
+     "maluso",
+     "Se pellizca si se monta seco o torcido."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Cada vez que saques la caja va nuevo, untado con aceite.",
+   "dif": "taller",
+   "cuando": "Cuando saques la caja.",
+   "arrastra": [
+    "O-ring duro → rezuma aceite → baja el nivel del aceite."
+   ],
+   "conecta": [
+    "4",
+    "14"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 5."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "93210-39803"
+  },
+  "12": {
+   "nombre": "Tornillo corto de la caja",
+   "cat": "BOLT, FLANGE DEEP RECESS · 1 pieza",
+   "que": "El tornillo con brida de la oreja de arriba de la [[4|caja]].",
+   "corto": "Aprieta la caja de la bomba contra la culata para que no se mueva ni gotee. Es el tornillo que va en la oreja de arriba de la caja.",
+   "sirve": "Aprieta la caja contra la culata.",
+   "sintomas": [
+    "Fuga en la unión de la caja."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretado de más se barre la rosca de la culata."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sano se vuelve a usar. Al armar: al torque del manual de servicio y no lo cambies de hueco con los largos de la tapa.",
+   "dif": "taller",
+   "cuando": "Cuando saques la caja.",
+   "arrastra": [
+    "Tornillo largo en el hueco corto → toca fondo → la caja queda floja."
+   ],
+   "conecta": [
+    "4",
+    "13"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 5."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "95E32-06025"
+  },
+  "13": {
+   "nombre": "Tornillos largos de la tapa y la caja",
+   "cat": "BOLT, FLANGE DEEP RECESS · 2 piezas",
+   "que": "Los dos tornillos con brida que cruzan las orejas de abajo de la [[1|tapa]] y la [[4|caja]] hasta la culata: sujetan las dos.",
+   "corto": "Sostienen a la vez la tapa y la caja de la bomba contra la culata. Son dos tornillos largos que atraviesan las orejas de abajo.",
+   "sirve": "Aprietan la tapa y la caja contra la culata.",
+   "sintomas": [
+    "Fuga en la unión de la caja."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretados de más se barre la rosca de la culata."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sanos se vuelven a usar. Al armar: parejos y al torque del manual de servicio.",
+   "dif": "facil",
+   "cuando": "Cuando abras la tapa o saques la caja.",
+   "arrastra": [
+    "Tornillo flojo → la caja no asienta → fuga."
+   ],
+   "conecta": [
+    "4",
+    "1",
+    "12"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 5."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "95E32-06045"
+  },
+  "14": {
+   "nombre": "O-ring chico de la caja",
+   "cat": "O-RING · 1 pieza",
+   "que": "El anillo de caucho chico de la salida de la [[4|caja]] hacia el cilindro.",
+   "corto": "Evita que se escape refrigerante por donde pasa de la bomba al motor. Es el anillo de caucho pequeño, en la salida de la caja hacia el cilindro.",
+   "sirve": "Sella el paso del refrigerante de la bomba al motor.",
+   "sintomas": [
+    "Gota de refrigerante entre la caja y el motor."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Se endurece con el calor."
+    ],
+    [
+     "maluso",
+     "Se pellizca si se monta seco o torcido."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Cada vez que saques la caja va nuevo.",
+   "dif": "taller",
+   "cuando": "Cuando saques la caja.",
+   "arrastra": [
+    "O-ring duro → gotea → baja el nivel."
+   ],
+   "conecta": [
+    "4",
+    "11"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 5."
+    ],
+    [
+     "ap",
+     "Ubicación del o-ring chico (salida de la caja al cilindro): plano; sin manual de servicio."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "93210-19809"
+  }
+ },
+ "cadenas": [
+  {
+   "t": "Agua en vez de refrigerante",
+   "p": [
+    [
+     "5",
+     "Sin refrigerante, el agua corroe las aspas del rotor y deja sarro."
+    ],
+    [
+     "2",
+     "El sarro raya las caras del sello."
+    ],
+    [
+     "4",
+     "Gotea por la caja y baja el nivel: el motor se recalienta."
+    ]
+   ]
+  },
+  {
+   "t": "Sello que pasa",
+   "p": [
+    [
+     "2",
+     "El sello gastado deja pasar refrigerante."
+    ],
+    [
+     "7",
+     "El agua llega a los rodamientos y los oxida."
+    ],
+    [
+     "5",
+     "El eje juega, zumba y la fuga crece."
+    ]
+   ]
+  },
+  {
+   "t": "Caja sacada a palanca",
+   "p": [
+    [
+     "4",
+     "La palanca marca el borde de la caja."
+    ],
+    [
+     "11",
+     "El o-ring no asienta y rezuma."
+    ],
+    [
+     "10",
+     "La palanca también golpea los pasadores: la caja no centra y ni el o-ring nuevo sella."
+    ]
+   ]
+  }
+ ],
+ "cuando": [
+  {
+   "que": "Cambiar refrigerante",
+   "cuando": "<b>Cada 24.000 km o 24 meses</b>. En el taller, con arandela de drenaje nueva.",
+   "fuente": "Manual del propietario Yamaha NM-X 2022 B6Y4 (B6Y-F8199-S0), Yamaha Motor Argentina, cuadro general de mantenimiento (pág. 9-2 a 9-6; cada columna es 'X km o N meses'), fila 'Cambiar refrigerante' (marca en 24.000 km o 24 meses); consultado el 14-nov-2026 <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "refrigerante",
+   "plazo": "Cada 24.000 km o 24 meses",
+   "detalle": "En el taller, con arandela de drenaje nueva."
+  },
+  {
+   "que": "Revisar nivel del depósito",
+   "cuando": "<b>Antes de cada uso</b>. Con el motor frío.",
+   "fuente": "manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), págs. 9-15 y 9-16 <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "Antes de cada uso",
+   "detalle": "Con el motor frío."
+  },
+  {
+   "que": "Revisar fugas de la bomba",
+   "cuando": "<b>Cada 6.000 km o 6 meses</b>. Gotas bajo la bomba o aceite lechoso.",
+   "fuente": "Manual del propietario B6Y4 2022, pág. 9-6, fila 22 (revisar el sistema de refrigeración cada 6.000 km o 6 meses); mirar la bomba en esa revisión: práctica de taller <span class=\"esq-s-ap\">Aproximado</span>",
+   "plazo": "Cada 6.000 km o 6 meses",
+   "detalle": "Gotas bajo la bomba o aceite lechoso."
+  }
+ ],
+ "sujeta": {
+  "8": [
+   "1",
+   "9"
+  ],
+  "1": [
+   "3"
+  ],
+  "12": [
+   "4"
+  ],
+  "13": [
+   "1",
+   "4"
+  ],
+  "4": [
+   "10",
+   "11",
+   "14",
+   "5"
+  ],
+  "6": [
+   "5"
+  ],
+  "5": [
+   "2",
+   "7"
+  ]
+ },
+ "v2": {
+  "grupos": [
+   {
+    "id": "tapa",
+    "nombre": "Tapa y drenaje",
+    "corto": "Tapa",
+    "piezas": [
+     "1",
+     "3",
+     "9"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillos de la tapa",
+      "corto": "Tornillos",
+      "ids": [
+       "8"
+      ],
+      "cant": 3
+     },
+     {
+      "nombre": "Tornillos largos de la tapa y la caja",
+      "corto": "Tornillos largos",
+      "ids": [
+       "13"
+      ],
+      "cant": 2
+     }
+    ],
+    "pasos": [
+     0
+    ],
+    "marca": [
+     470,
+     420
+    ]
+   },
+   {
+    "id": "caja",
+    "nombre": "Caja, eje y sello",
+    "corto": "Caja",
+    "piezas": [
+     "4",
+     "10",
+     "11",
+     "14",
+     "5",
+     "2",
+     "7",
+     "6"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillo corto de la caja",
+      "corto": "Tornillo",
+      "ids": [
+       "12"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     1,
+     2
+    ],
+    "marca": [
+     600,
+     300
+    ]
+   }
+  ],
+  "con3d": [],
+  "toqueExtra": [],
+  "inicio": "Piezas de la bomba"
+ },
+ "contexto": [
+  {
+   "arte": "arteCtx",
+   "alPrincipio": true
+  }
+ ],
+ "pendientes": [
+  "Torques de los tornillos de la tapa, de la caja y del drenaje: no hay manual de servicio de la NMAX.",
+  "Cómo encaja el eje en el árbol de levas, hacia dónde sale el eje a prensa y si la caja tiene agujero testigo: confirmar con el manual de servicio.",
+  "3D: ninguno por ahora (el rotor sería candidato a `torno`)."
+ ]
+}

@@ -48,7 +48,7 @@
   "laminaAria": "Dibujo del freno delantero de la AKT NKD 125. Cada número abre la ficha de su pieza.",
   "introFunciona": "De la mano al disco en siete pasos. El cáliper aparece cortado por la mitad, como si lo miraras desde arriba.",
   "introCadenas": "En un freno nada falla solo. Toca un número para ver la pieza en el dibujo.",
-  "introCuando": "El manual del propietario de la NKD está escaneado: estos plazos son de práctica de taller hasta confirmarlos."
+  "introCuando": "Plazos aproximados: manual por confirmar."
  },
  "pie": "Dibujos propios de TallerYa a partir del catálogo de partes AKT NKD 125 2025 (fig. F-5). Datos sin fuente marcados como aproximados.",
  "encuadreArmado": [
@@ -301,6 +301,7 @@
   "1": [
    "2",
    "3",
+   "4",
    "5",
    "6",
    "7",
@@ -323,7 +324,7 @@
   "6": "Pastillas",
   "7": "Cáliper",
   "8": "Tornillos de unión",
-  "9": "Cable del CBS"
+  "9": "Cable del freno combinado"
  },
  "ordenChips": [
   "2",
@@ -344,16 +345,7 @@
      40
     ]
    },
-   "t": "<b>Cable del pedal.</b> Afloja la tuerca de ajuste en el pedal y suelta el cable de la palanca de abajo de la [[2|bomba]]. Anota por dónde pasa en el chasis. Al armar, déjalo con holgura: la rueda de adelante debe girar libre."
-  },
-  {
-   "m": {
-    "8b": [
-     70,
-     -50
-    ]
-   },
-   "t": "<b>Unión en el cáliper.</b> Trapo sobre la pintura y saca el líquido del depósito con una jeringa. Afloja la unión, sácala con sus dos arandelas de cobre (van nuevas) y que no gotee en pastillas ni disco."
+   "t": "<b>Cable del freno combinado.</b> Afloja la tuerca de ajuste en el pedal y suelta el cable de la palanca de abajo de la [[2|bomba]]. Solo si cambias la bomba o el cable; anota por dónde pasa. Al armar, ajústalo al final, ya purgado: con holgura y la rueda libre."
   },
   {
    "m": {
@@ -370,7 +362,7 @@
      40
     ]
    },
-   "t": "<b>Cáliper.</b> Saca los dos tornillos que lo sujetan a la barra y sácalo del disco. Si solo cambias pastillas (sin soltar la manguera), no aprietes la manigueta con el cáliper fuera: sacarías el pistón."
+   "t": "<b>Cáliper.</b> Saca sus dos tornillos y sácalo del disco sin soltar la manguera. Fuera, no aprietes la manigueta ni el pedal: saldría el pistón. Al armar, torque del manual de servicio AKT; purga si soltaste la manguera y bombea hasta que quede firme."
   },
   {
    "m": {
@@ -383,7 +375,16 @@
      165
     ]
    },
-   "t": "<b>Pastillas.</b> Saca el pasador y las dos pastillas. Se cambian siempre por pares; limpia el pistón antes de empujarlo para que entren las nuevas."
+   "t": "<b>Pastillas.</b> Saca el pasador y las dos pastillas. Se cambian siempre por pares; limpia el pistón y empújalo despacio, sin que rebose el depósito, para que entren las nuevas. Al armar, pon el pasador; se bombea con el cáliper ya montado."
+  },
+  {
+   "m": {
+    "8b": [
+     70,
+     -50
+    ]
+   },
+   "t": "<b>Unión en el cáliper.</b> Solo si cambias la manguera o el cáliper; si es el cáliper, aflójala antes del paso 2. Trapo sobre la pintura; vacía el depósito con una jeringa. Sácala sin que gotee en el disco, con sus dos arandelas de cobre (van nuevas)."
   },
   {
    "m": {
@@ -392,7 +393,7 @@
      -40
     ]
    },
-   "t": "<b>Unión en la bomba.</b> Con el depósito vacío y el trapo puesto, afloja la unión de arriba y saca sus dos arandelas."
+   "t": "<b>Unión en la bomba.</b> Solo si cambias la manguera o la bomba. Si te saltaste el paso 4, pon el trapo y vacía el depósito con una jeringa. Afloja la unión de arriba y saca sus dos arandelas de cobre (van nuevas)."
   },
   {
    "m": {
@@ -401,7 +402,7 @@
      60
     ]
    },
-   "t": "<b>Manguera.</b> Sácala de sus guías sin doblarla. Si tiene grietas o se infla, va nueva."
+   "t": "<b>Manguera.</b> Solo si la cambias, con las dos uniones sueltas; si cambias solo la bomba o el cáliper, se queda puesta. Sácala de sus guías sin doblarla. Con grietas o inflada, va nueva. Al armar, por sus guías, sin que roce al girar el manubrio."
   },
   {
    "m": {
@@ -410,7 +411,7 @@
      80
     ]
    },
-   "t": "<b>Interruptor del freno.</b> Desconecta sus cables y sácalo de debajo de la manigueta."
+   "t": "<b>Interruptor del freno.</b> Desconecta sus cables y sácalo de debajo de la manigueta. Sale sin soltar la manguera ni vaciar el depósito. Al armar, aprieta la manigueta y mira que prenda la luz de freno de atrás."
   },
   {
    "m": {
@@ -419,7 +420,7 @@
      -60
     ]
    },
-   "t": "<b>Manigueta.</b> Saca el perno del pivote y la manigueta. Al armar: grasa en el pivote y que regrese sola."
+   "t": "<b>Manigueta.</b> Saca el perno del pivote y la manigueta; no hace falta soltar la manguera. Al armar: grasa en el pivote y que regrese sola."
   },
   {
    "m": {
@@ -428,7 +429,7 @@
      -70
     ]
    },
-   "t": "<b>Bomba.</b> Afloja la abrazadera y saca la bomba. Al armar: depósito nivelado, líquido nuevo, purgar y probar los frenos con la moto quieta antes de rodar."
+   "t": "<b>Bomba.</b> Con el cable y la unión ya sueltos, afloja la abrazadera y saca la bomba. Al armar: depósito nivelado. Llena con líquido nuevo y purga cuando la manguera y el cáliper estén puestos; antes de rodar, hay que probar los frenos con la moto quieta."
   }
  ],
  "v2": {
@@ -450,8 +451,8 @@
    },
    {
     "id": "cable",
-    "nombre": "Cable del pedal (CBS)",
-    "corto": "Cable CBS",
+    "nombre": "Cable del freno combinado",
+    "corto": "Cable combinado",
     "piezas": [
      "9"
     ],
@@ -478,7 +479,7 @@
      }
     ],
     "pasos": [
-     1,
+     3,
      4,
      5
     ]
@@ -494,8 +495,8 @@
     ],
     "torn": [],
     "pasos": [
-     2,
-     3
+     1,
+     2
     ]
    }
   ],
@@ -510,6 +511,7 @@
    "nombre": "Bomba del freno",
    "cat": "Bomba Freno Delantero 125NKD CBS · 1 pieza · también en el kit ref. 1 (Sistema De Freno Delantero Cto 125NKD CBS, 291410316-0001)",
    "que": "El cilindro del freno en el manubrio: un cuerpo de aluminio con su depósito de líquido arriba y un pistón pequeño adentro. Esta trae abajo una palanca para el [[9|cable]] del pedal.",
+   "corto": "Convierte la fuerza de tu mano en presión que empuja el líquido hasta el cáliper. Va en el manubrio, junto a la manigueta, con su depósito encima.",
    "sirve": "Cuando aprietas la [[3|manigueta]], su pistón empuja el [[liquido|líquido]] por la [[5|manguera]] hasta el [[7|cáliper]].",
    "sintomas": [
     "La manigueta se siente esponjosa o llega hasta el puño.",
@@ -533,7 +535,7 @@
    "decision": "cambia",
    "porque": "El catálogo la vende entera, sin juego de reparación aparte. Si pierde líquido o la manigueta se va al fondo, va completa y después se purga. Pide la de freno combinado: la normal no trae la palanca del cable.",
    "dif": "taller",
-   "cuando": "Mira el nivel del depósito en cada servicio. Revisa sus copas cada 2 años, con el cambio del líquido (aprox.), o antes si hay fuga.",
+   "cuando": "Mira el nivel del depósito en cada servicio. Cada 2 años, con el cambio del líquido (aprox.), mira que no fugue y que la manigueta quede firme.",
    "arrastra": [
     "Copas gastadas → la manigueta se va al fondo y el [[7|cáliper]] no recibe presión.",
     "Fuga en la tapa → el [[liquido|líquido]] daña la pintura del tanque o el tablero."
@@ -557,10 +559,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ap",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ok",
     "cuando": "ap"
    },
@@ -570,6 +568,7 @@
    "nombre": "Manigueta del freno",
    "cat": "Manigueta Freno 125NKD CBS · 1 pieza · también en el kit ref. 1 (Sistema De Freno Delantero Cto 125NKD CBS, 291410316-0001)",
    "que": "La palanca de aluminio delante del puño derecho. Gira en un perno y su nariz empuja el pistón de la [[2|bomba]].",
+   "corto": "Es la palanca que aprietas para frenar; multiplica la fuerza de tus dedos y la lleva a la bomba. Va en el manubrio, delante del puño derecho.",
    "sirve": "Multiplica la fuerza de tus dedos y la lleva a la bomba. Al soltarla, un resorte de la bomba la regresa.",
    "sintomas": [
     "Queda dura o no regresa sola.",
@@ -609,10 +608,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -620,7 +615,7 @@
   },
   "4": {
    "nombre": "Interruptor del freno",
-   "cat": "Switch Freno Del 110S/125R · 1 pieza",
+   "cat": "Switch Freno Del 110S/125R · 1 pieza · también en el kit ref. 1 (Sistema De Freno Delantero Cto 125NKD CBS, 291410316-0001)",
    "que": "Un pulsador pequeño debajo de la [[3|manigueta]], con sus cables eléctricos.",
    "sirve": "Prende la luz de freno de atrás cuando aprietas la manigueta.",
    "sintomas": [
@@ -655,10 +650,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -668,6 +659,7 @@
    "nombre": "Manguera del freno",
    "cat": "Manguera Freno Delantera 125SL/NKD/NKD CBS · 1 pieza · también en el kit ref. 1 (Sistema De Freno Delantero Cto 125NKD CBS, 291410316-0001)",
    "que": "El tubo de caucho reforzado que va de la [[2|bomba]] al [[7|cáliper]]. Cada punta lleva un ojo con su [[8|tornillo de unión]].",
+   "corto": "Lleva la presión del líquido desde la bomba hasta el cáliper sin inflarse. Es el tubo de caucho reforzado que recorre la moto hasta la rueda.",
    "sirve": "Lleva la presión del [[liquido|líquido]] hasta el cáliper sin inflarse.",
    "sintomas": [
     "La manigueta se siente esponjosa.",
@@ -687,7 +679,7 @@
    "decision": "cambia",
    "porque": "El caucho no se repara: si está agrietada o inflada, va nueva, con arandelas nuevas en las dos uniones, y después se purga.",
    "dif": "taller",
-   "cuando": "Revísala en cada servicio y cada 2 años, con el cambio del líquido; cámbiala cada 4 años (aprox.: práctica de taller).",
+   "cuando": "Revísala en cada servicio y cámbiala cada 4 años (aprox.: práctica de taller).",
    "arrastra": [
     "Manguera inflada → la manigueta se siente esponjosa y el [[7|cáliper]] recibe menos presión."
    ],
@@ -707,10 +699,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -720,6 +708,7 @@
    "nombre": "Pastillas de freno (juego)",
    "cat": "Jgo Pastillas Freno Delantero 110S/125 · 1 pieza · también en el kit ref. 1 (Sistema De Freno Delantero Cto 125NKD CBS, 291410316-0001)",
    "que": "Dos placas de acero con un bloque de material de fricción pegado. Van dentro del [[7|cáliper]], una a cada lado del [[disco|disco]].",
+   "corto": "Rozan el disco para frenar la moto y se gastan para que él dure más. Son dos placas dentro del cáliper, con una ranura que avisa el desgaste.",
    "sirve": "Son las que rozan el disco. Se gastan a propósito para que el disco dure.",
    "sintomas": [
     "Les queda poco material o la ranura casi no se ve.",
@@ -764,10 +753,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -776,7 +761,8 @@
   "7": {
    "nombre": "Cáliper (completo)",
    "cat": "Caliper Delantero Completo NKD · 1 pieza · también en el kit ref. 1 (Sistema De Freno Delantero Cto 125NKD CBS, 291410316-0001)",
-   "que": "La «pinza» del freno: un cuerpo de aluminio con un pistón adentro, su soporte y el purgador. El catálogo lo vende completo.",
+   "que": "La «pinza» del freno: un cuerpo de aluminio con un pistón adentro, su soporte, el pasador de las pastillas y el purgador. El catálogo lo vende completo.",
+   "corto": "Aprieta las pastillas contra el disco cuando frenas. Es la «pinza» que abraza el disco de la rueda delantera, atornillada a una barra de la suspensión.",
    "sirve": "Convierte la presión del [[liquido|líquido]] en fuerza sobre las [[6|pastillas]], que aprietan el [[disco|disco]].",
    "sintomas": [
     "La rueda queda frenada o caliente después de rodar.",
@@ -801,7 +787,7 @@
    "decision": "repara",
    "porque": "Se limpia, se engrasan los pasadores y se le cambia el líquido. Si el pistón está picado o hay fuga, el catálogo solo trae el cáliper completo.",
    "dif": "taller",
-   "cuando": "Límpialo en cada cambio de pastillas y revisa sus sellos cada 2 años, con el cambio del líquido (aprox.).",
+   "cuando": "Límpialo en cada cambio de pastillas. Al cambiar el líquido, mira si fuga o si el pistón no regresa: los sellos no se venden aparte.",
    "arrastra": [
     "Pistón pegado → una pastilla roza siempre y el [[disco|disco]] se recalienta.",
     "Fuga en el cáliper → líquido en las [[6|pastillas]]: toca cambiarlas."
@@ -824,10 +810,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ok",
     "cuando": "ap"
    },
@@ -837,6 +819,7 @@
    "nombre": "Tornillos de unión de la manguera",
    "cat": "Tornillo Conexion Manguera Freno · 2 piezas · también en el kit ref. 1 (Sistema De Freno Delantero Cto 125NKD CBS, 291410316-0001)",
    "que": "Dos tornillos huecos, uno en cada punta de la [[5|manguera]]. El líquido pasa por un agujero en su centro.",
+   "corto": "Sujetan las puntas de la manguera a la bomba y al cáliper, dejando pasar el líquido por dentro. Son tornillos huecos, con arandelas de cobre para sellar.",
    "sirve": "Sujetan el ojo de la manguera a la [[2|bomba]] y al [[7|cáliper]], con una arandela de cobre a cada lado que sella.",
    "sintomas": [
     "Humedad o costra de líquido alrededor de la unión.",
@@ -875,10 +858,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -888,6 +867,7 @@
    "nombre": "Cable del freno combinado (CBS)",
    "cat": "Cable Freno 125NKD CBS · 1 pieza",
    "que": "Un cable de acero con funda, de 127 cm, que va del pedal del freno trasero a la palanca de abajo de la [[2|bomba]].",
+   "corto": "Reparte parte del frenado a la rueda delantera cuando pisas el pedal de atrás. Es un cable que va del pedal hasta la bomba, en el manubrio.",
    "sirve": "Cuando pisas el pedal, jala la palanca de abajo de la bomba y frena también un poco adelante: así la moto frena con las dos ruedas.",
    "sintomas": [
     "Al pisar el pedal, la rueda de adelante no frena nada.",
@@ -935,9 +915,6 @@
    ],
    "certezaDe": {
     "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -948,6 +925,7 @@
    "nombre": "Líquido de frenos DOT 3 o DOT 4",
    "cat": "Otra lámina · líquido del sistema",
    "que": "El líquido que llena la bomba, la manguera y el [[7|cáliper]].",
+   "corto": "Pasa la fuerza de tu mano hasta las pastillas al instante, porque no se comprime. Llena la bomba, la manguera y el cáliper, y se cambia periódicamente.",
    "sirve": "No se deja comprimir: por eso pasa la fuerza de tu mano al cáliper al instante.",
    "fallas": [
     [
@@ -982,9 +960,6 @@
     "Líquido con agua → hierve antes y el pistón del [[7|cáliper]] se oxida por dentro."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
     "fallas": "ok",
     "porque": "ap",
     "cuando": "ap"
@@ -996,6 +971,7 @@
    "cat": "Fig. F-6 (rueda delantera)",
    "codigo": "",
    "que": "El plato de acero atornillado a la rueda delantera. Las [[6|pastillas]] lo aprietan por los dos lados.",
+   "corto": "Gira con la rueda y las pastillas lo aprietan para frenar, soltando calor. Es el disco de acero atornillado al centro de la rueda delantera.",
    "sirve": "Gira con la rueda; al apretarlo, el movimiento se vuelve calor y la moto frena.",
    "sintomas": [
     "Rayas profundas en la cara.",
@@ -1029,10 +1005,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1065,10 +1037,6 @@
     "Retenedor que bota aceite → [[disco|disco]] y [[6|pastillas]] untados."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1091,7 +1059,7 @@
     }
    },
    {
-    "t": "<b>2 · Aprietas la manigueta derecha.</b> Es una palanca: con poco esfuerzo empuja un pistón pequeño dentro de la bomba. Si pisas el pedal, el cable del freno combinado jala la misma bomba.",
+    "t": "<b>2 · Aprietas la manigueta derecha.</b> Es una palanca: con poco esfuerzo empuja un pistón pequeño dentro de la bomba. Con el pedal, el cable del freno combinado jala la palanca de abajo de la bomba y también empuja ese pistón.",
     "s": {
      "lever": -4,
      "mp": 22,
@@ -1204,7 +1172,7 @@
    ]
   },
   {
-   "t": "Cable del CBS muy tenso",
+   "t": "Cable del freno combinado muy tenso",
    "p": [
     [
      "9",
@@ -1244,24 +1212,32 @@
  ],
  "cuando": [
   {
-   "que": "Pastillas: revisar el desgaste",
-   "cuando": "En cada servicio; cámbialas con cerca de 1 mm de material.",
-   "fuente": "Práctica de taller; confirmar en el manual del propietario NKD. <span class=\"esq-s-ap\">Práctica de taller</span>"
+   "que": "Revisar pastillas",
+   "cuando": "<b>En cada servicio</b>. Cámbialas con cerca de 1 mm de material.",
+   "fuente": "Práctica de taller; límite exacto en el manual de servicio AKT. <span class=\"esq-s-ap\">Práctica de taller</span>",
+   "plazo": "En cada servicio",
+   "detalle": "Cámbialas con cerca de 1 mm de material."
   },
   {
-   "que": "Líquido de frenos: cambiar",
-   "cuando": "Cada <b>2 años</b>, ruede lo que ruede.",
-   "fuente": "Práctica de taller (plazo usual de las marcas); confirmar en el manual del propietario NKD. <span class=\"esq-s-ap\">Práctica de taller</span>"
+   "que": "Cambiar líquido de frenos",
+   "cuando": "<b>Cada 2 años</b>. Aunque ruedes poco.",
+   "fuente": "Práctica de taller (plazo usual de las marcas); confirmar en el manual del propietario NKD. <span class=\"esq-s-ap\">Práctica de taller</span>",
+   "plazo": "Cada 2 años",
+   "detalle": "Aunque ruedes poco."
   },
   {
-   "que": "Manguera del freno: revisar y cambiar",
-   "cuando": "Revísala en cada servicio; cámbiala cada <b>4 años</b>.",
-   "fuente": "Práctica de taller. <span class=\"esq-s-ap\">Práctica de taller</span>"
+   "que": "Revisar y cambiar manguera del freno",
+   "cuando": "<b>En cada servicio</b>. Cámbiala cada 4 años.",
+   "fuente": "Práctica de taller. <span class=\"esq-s-ap\">Práctica de taller</span>",
+   "plazo": "En cada servicio",
+   "detalle": "Cámbiala cada 4 años."
   },
   {
-   "que": "Cable del freno combinado: revisar el ajuste",
-   "cuando": "Cada vez que ajustes el freno de atrás.",
-   "fuente": "Práctica de taller; ajuste exacto en el manual de servicio AKT. <span class=\"esq-s-ap\">Práctica de taller</span>"
+   "que": "Revisar cable del freno combinado",
+   "cuando": "<b>Al ajustar el freno trasero</b>. El ajuste exacto está en el manual de servicio.",
+   "fuente": "Práctica de taller; ajuste exacto en el manual de servicio AKT. <span class=\"esq-s-ap\">Práctica de taller</span>",
+   "plazo": "Al ajustar el freno trasero",
+   "detalle": "El ajuste exacto está en el manual de servicio."
   }
  ],
  "fuentes": {
@@ -1272,7 +1248,7 @@
   "aproximado": [
    "Vista desde el lado derecho: bomba arriba en el manubrio y cáliper abajo en la barra; proporciones a ojo.",
    "Cáliper, pastillas y disco adaptados de otras láminas de freno de TallerYa (cáliper flotante y bomba de manubrio).",
-   "Contenido del kit ref. 1: por el plano (la llave abarca bomba, manguera y cáliper).",
+   "Contenido del kit ref. 1: por el plano (el recuadro de la ref. 1 encierra las refs. 2 a 8, interruptor incluido).",
    "Orden del desarme, fallas, síntomas y plazos: práctica de taller."
   ],
   "lista": [
@@ -1283,7 +1259,6 @@
  "pendientes": [
   "Torques de los tornillos de unión y del cáliper: sin dato; confirmar con el manual de servicio AKT.",
   "Tipo de líquido (DOT 3 o DOT 4) y plazos de cambio: el manual del propietario está escaneado; no hay tareas de freno en garaje/intervalos/akt_nkd_125.json.",
-  "Contenido exacto del kit ref. 1 y si trae el interruptor: confirmar con AKT.",
   "Ajuste del cable del CBS: confirmar en el manual de servicio.",
   "Sin 3D propio para bomba y cáliper (solo el tornillo de unión, de la biblioteca)."
  ]

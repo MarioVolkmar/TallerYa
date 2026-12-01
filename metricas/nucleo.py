@@ -35,6 +35,10 @@ EVENTOS = {
     "emergencias": "Emergencias usado",
     "plus_solicitado": "Plus solicitado",
     "plus_activado": "Plus activado",
+    "diag_libre_busqueda": "«Describe la falla»: búsqueda",
+    "diag_libre_clic": "«Describe la falla»: clic a la ficha o al taller",
+    "diag_libre_ia": "«Describe la falla»: explicación de la IA",
+    "diag_arbol": "Diagnóstico por el árbol guiado: resultado o paso al taller",
 }
 NAVEGADOR = {"pieza_vista", "visor_3d"}
 

@@ -1,0 +1,17 @@
+  <div class="esq-sitio">
+    {# Silueta del visor y la lista con su alto: sin ella «Más esquemas» y el pie suben mientras carga y parece otra página #}
+    <div id="esquema"><div class="dp-esq-espera"><div><p class="dp-esq-cargando" role="status">Cargando el esquema…</p></div><div aria-hidden="true"></div></div></div>
+  </div>
+  <noscript><p class="dp-intro">El esquema interactivo necesita JavaScript. {{ lam.intro }}</p></noscript>
+  {# «Talleres» de la ficha (esquema_sitio.js la abre; en la ventana del despiece los enlaces salen a la página completa) #}
+  <dialog id="esq-talleres" class="dialogo-eliminar dialogo-registrar dx-falla" aria-labelledby="esq-talleres-titulo">
+    <div class="dx-cuerpo">
+      <div class="dx-cabeza">
+        <h2 class="titulo text-2xl" id="esq-talleres-titulo">Talleres que trabajan {{ linea.marca }}</h2>
+        <button type="button" class="dx-cerrar" aria-label="Cerrar">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      {% include "garaje/motos_publico/_talleres_marca.html" with sin_titulo=True %}
+    </div>
+  </dialog>

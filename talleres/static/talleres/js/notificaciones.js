@@ -53,7 +53,7 @@
         textos.append(el("span", "notif-titulo", n.titulo));
         if (n.texto) textos.append(el("span", "notif-texto", n.texto));
         textos.append(el("span", "notif-hace", `hace ${n.hace}`));
-        if (n.accion) textos.append(el("span", "notif-accion", `${n.accion} →`));
+        if (n.accion) textos.append(el("span", "notif-accion enlace-accion", `${n.accion} →`));
         a.append(icono, textos);
         if (!n.leida) a.append(el("span", "notif-punto"));
         lista.appendChild(a);

@@ -1,0 +1,179 @@
+{
+  "marca": "Yamaha",
+  "linea": "BWS 125",
+  "version": "BA54",
+  "anio": 2018,
+  "formato": "yamaha",
+  "fuente": "Catálogo de repuestos Yamaha Colombia BWS 125 FI (YW125FI) BA54 2018, motoblu.co «YW125 BWS» (PDF local)",
+  "variante": "BWS FI",
+  "especificaciones": {
+    "freno_delantero": "disco",
+    "freno_trasero": "disco"
+  },
+  "notas": "El catálogo colombiano (BA54 2018 y BWS X BA45 2020) trae disco atrás (fig. 21: disco, caliper y pastillas; fig. 23: dos bombas en el manillar). La BWS X BA45 comparte motor, frenos y CVT; no se importa aparte.",
+  "laminas": [
+    {
+      "figura": 10,
+      "titulo_es": "Variador, correa y clutch",
+      "pieza": "correa",
+      "diagrama": "cvt",
+      "reglas": {
+        "SPRING, CLUTCH WEIGHT": null,
+        "V-BELT": "correa-cvt",
+        "WEIGHT": "correa-cvt"
+      }
+    },
+    {
+      "figura": 8,
+      "titulo_es": "Cárter, tapa de la transmisión y tapones",
+      "pieza": "aceite",
+      "diagrama": "carcasa",
+      "reglas": {
+        "ELEMENT, AIR CLEANER": "correa-cvt",
+        "PLUG, STRAIGHT SCREW": "aceite-caja",
+        "PLUG, OIL LEVEL": null,
+        "PLUG, OIL": null
+      },
+      "descripciones": {
+        "5ML-E5407-00": "ELEMENT, AIR CLEANER (CVT)"
+      }
+    },
+    {
+      "figura": 11,
+      "titulo_es": "Transmisión final",
+      "pieza": "correa",
+      "diagrama": "caja_secundaria",
+      "reglas": {}
+    },
+    {
+      "figura": 20,
+      "titulo_es": "Freno delantero",
+      "pieza": "freno_del",
+      "diagrama": "freno_disco",
+      "reglas": {
+        "BRAKE PAD KIT": "pastillas-del"
+      }
+    },
+    {
+      "figura": 23,
+      "titulo_es": "Bombas de freno y líquido",
+      "pieza": "freno_del",
+      "diagrama": "bomba_freno",
+      "reglas": {
+        "PLATE, DIAPHRAGM": null,
+        "DIAPHRAGM, RESERVOIR": "liquido-frenos"
+      }
+    },
+    {
+      "figura": 21,
+      "titulo_es": "Rueda trasera y freno de disco",
+      "pieza": "llanta_tras",
+      "diagrama": "freno_trasero",
+      "reglas": {
+        "VALVE, RIM": null,
+        "TIRE": "llanta-tras",
+        "BRAKE PAD KIT": "pastillas-tras"
+      }
+    },
+    {
+      "figura": 19,
+      "titulo_es": "Rueda delantera",
+      "pieza": "llanta_del",
+      "diagrama": "rueda",
+      "reglas": {
+        "VALVE, RIM": null,
+        "TIRE": "llanta-del"
+      }
+    },
+    {
+      "figura": 5,
+      "titulo_es": "Bomba de aceite, colador y drenaje",
+      "pieza": "aceite",
+      "diagrama": "aceite",
+      "reglas": {
+        "STRAINER, OIL": "aceite",
+        "PLUG, DRAIN": "aceite"
+      }
+    },
+    {
+      "figura": 6,
+      "titulo_es": "Admisión, inyección y filtro de aire",
+      "pieza": "filtro_aire",
+      "diagrama": "admision",
+      "reglas": {
+        "AIR CLEANER ASSY": null,
+        "ELEMENT, AIR CLEANER 2": null,
+        "ELEMENT, AIR CLEANER": "filtro-aire"
+      }
+    },
+    {
+      "figura": 1,
+      "titulo_es": "Culata, cilindro y bujía",
+      "pieza": "bujia",
+      "diagrama": "culata",
+      "reglas": {
+        "PLUG, SPARK": "bujia"
+      }
+    },
+    {
+      "figura": 3,
+      "titulo_es": "Válvulas y distribución",
+      "pieza": "motor",
+      "diagrama": "valvulas",
+      "reglas": {
+        "VALVE, INTAKE": "valvulas",
+        "VALVE, EXHAUST": "valvulas"
+      }
+    },
+    {
+      "figura": 2,
+      "titulo_es": "Pistón, biela y cigüeñal",
+      "pieza": "motor",
+      "diagrama": "cilindro_piston",
+      "reglas": {}
+    },
+    {
+      "figura": 7,
+      "titulo_es": "Escape y silenciador",
+      "pieza": "motor",
+      "diagrama": "escape",
+      "reglas": {}
+    },
+    {
+      "figura": 27,
+      "titulo_es": "Magneto (generador)",
+      "pieza": "motor",
+      "diagrama": "encendido",
+      "reglas": {}
+    },
+    {
+      "figura": 16,
+      "titulo_es": "Suspensión delantera",
+      "pieza": "suspension_del",
+      "diagrama": "suspension_delantera",
+      "reglas": {
+        "OIL SEAL": "suspension-del"
+      }
+    },
+    {
+      "figura": 15,
+      "titulo_es": "Basculante y amortiguador",
+      "pieza": "suspension_tras",
+      "diagrama": "amortiguadores",
+      "reglas": {
+        "OIL SEAL": null,
+        "BUSH": null,
+        "SHOCK ABSORBER": "suspension-tras"
+      }
+    },
+    {
+      "figura": 34,
+      "titulo_es": "Sistema eléctrico y batería",
+      "pieza": "bateria",
+      "diagrama": "electrico",
+      "reglas": {
+        "BATTERY ASSY": "bateria"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% load static seo %}
+{% block title %}{{ lam.titulo }} de la {{ moto }}: esquema interactivo · TallerYa{% endblock %}
+{% block seo %}{% with t=lam.titulo|add:" de la "|add:moto|add:": esquema interactivo · TallerYa" %}{% seo titulo=t descripcion=seo_desc %}{% endwith %}{% endblock %}
+{% block content %}
+{# Esquema pedagógico (garaje/esquemas.py): el motor de láminas pinta todo dentro de .esq-sitio, con su CSS acotado #}
+{% include "garaje/despiece_publico/_esquema_estilos.html" %}
+{% include "parciales/volver.html" with url=volver.url texto=volver.texto clase="mt-6 md:mt-8" %}
+<div class="dp dp-esq max-w-6xl mx-auto mt-4 md:mt-6">
+  <h1 class="titulo text-2xl md:text-4xl mt-1">{{ lam.titulo }} <span class="text-lava">de la {{ moto }}</span></h1>
+
+  {% include "garaje/despiece_publico/_esquema_motor.html" %}
+  {% if otros %}
+  <section class="dp-como" aria-labelledby="dp-mas-esq">
+    <h2 class="titulo text-xl md:text-2xl" id="dp-mas-esq">Más esquemas</h2>
+    <ul class="dp-cf-lista">{% for e in otros %}{% include "garaje/despiece_publico/_esquema_tarjeta.html" %}{% endfor %}</ul>
+    {% if hay_mas %}<p class="dp-cf-mas"><a class="dp-moto" href="{{ linea_url }}#como-funciona">Ver todos los esquemas <span aria-hidden="true">›</span></a></p>{% endif %}
+  </section>
+  {% endif %}
+</div>
+{% include "garaje/despiece_publico/_esquema_scripts.html" %}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Despiece","item":"{{ request.scheme }}://{{ request.get_host }}{% url 'garaje:despiece_indice' %}"},{"@type":"ListItem","position":2,"name":"{{ moto|escapejs }}","item":"{{ request.scheme }}://{{ request.get_host }}{{ linea_url }}"},{"@type":"ListItem","position":3,"name":"{{ lam.titulo|escapejs }}"}]}</script>
+{% endblock %}

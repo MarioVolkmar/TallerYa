@@ -46,7 +46,7 @@ CORTOS = {
     "fotos de trabajos que hayas hecho": "fotos de trabajos", "en qué eres bueno y cómo trabajas": "especialidades",
     "precios de referencia por servicio": "precios", "una o dos referencias": "referencias",
     "garantía o cómo trabajan": "garantía", "marcas que atiendes": "marcas", "quiénes atienden": "equipo",
-    "precios por servicio": "precios", "rango de precios": "rango de precios",
+    "precios por servicio": "precios",
 }
 
 

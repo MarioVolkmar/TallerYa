@@ -1,0 +1,23 @@
+rueda tras: eje [-0.6679, 0.2908] R 0.291  restos fuera del nodo que gira: 0 tri (fijo)
+rueda del: disco de revolución 0.64 -> gira
+rueda del: eje [0.6673, 0.2827] R 0.278  restos fuera del nodo que gira: 0 tri (fijo)
+  recorte mica: y = 0.273·z + 0.868 (36/44 columnas); contorno no; huecos a mica 0 tri
+C:\dev\TallerYa\garaje/static/garaje/modelos/gixxer150_tripo1.glb: 1.121 MB, 82149 tri, 35 nodos
+C:\dev\TallerYa\garaje/static/garaje/modelos/gixxer150_tripo1.glb: 0.977 MB, 70217 tri, 35 nodos
+escala 1.0035 ejes {'tras': [-0.6679, 0.2908], 'del': [0.6673, 0.2827]} nodos 35
+rueda del: talón llanta r=0.236  pestaña rin r=0.236  hueco -1 mm  rin descentrado 0.2 mm
+rueda del: borde de la llanta 0.274-0.278 (redondez 4.8 mm)  vértices fuera del radio 0
+rueda del: eje real inclinado 0.55° respecto a z
+rueda del: caucho.llanta_del de revolución 0.66
+rueda del: rin.rin_del de revolución 0.84
+rueda del: metal.disco_del de revolución 0.69
+rueda tras: talón llanta r=0.246  pestaña rin r=0.247  hueco -1 mm  rin descentrado 0.5 mm
+rueda tras: borde de la llanta 0.277-0.292 (redondez 14.6 mm)  vértices fuera del radio 0
+rueda tras: eje real inclinado 0.58° respecto a z
+rueda tras: caucho.llanta_tras de revolución 0.81
+rueda tras: rin.rin_tras de revolución 0.76
+gltf-transform validate: sin errores
+gixxer150_tripo1.glb: 0.98 MB, 70217 triángulos, 35 nodos, luces {'faro': 2, 'stop': 1, 'direccional': 4}
+FALLA: rueda tras: la llanta no es redonda alrededor del pivote (15 mm): pivote descentrado o restos pegados
+REVISIÓN CON 1 FALLAS
+resumen: C:\dev\TallerYa\informes_noche/3d-tripo-entero/gixxer150\resumen.png | revisión: CON FALLAS

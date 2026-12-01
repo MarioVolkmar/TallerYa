@@ -50,13 +50,31 @@ MODULOS = [
     Modulo("cotizador_activo", "Cotizador de repuestos", "Piloto del cotizador de repuestos.", _bandera("COTIZADOR_ACTIVO")),
     Modulo("fallas_activo", "Fallas frecuentes", "Sección «Lo que más les pasa a las…» en la página de cada moto.",
            _bandera("FALLAS_FRECUENTES_ACTIVO")),
+    Modulo("esquemas_activo", "Esquemas interactivos del despiece",
+           "Láminas del esquema pedagógico (armado, cómo funciona, si falla). Prendido: salen en el despiece público de cada moto (por ejemplo /despiece/yamaha-nmax-155/) y en el visor del garaje. Apagado: no se ven ni se enlazan.",
+           _bandera("ESQUEMAS_ACTIVO")),
+    Modulo("pedir_repuestos_activo", "Pedir repuestos",
+           "Botón «Pedir repuesto» en las láminas y el despiece. Prender solo cuando haya un proveedor que reciba los pedidos. Apagado: el botón no aparece.",
+           lambda: False),
+    Modulo("diagnostico_semantico_activo", "Buscador semántico de «Describe la falla»",
+           "Cuadro de texto libre del diagnóstico con embeddings (multilingual-e5-small): en el navegador con Transformers.js si el equipo puede (descarga única ~120 MB, solo sin datos móviles) y, si no, en el servidor. Apagado: sin búsqueda semántica (si la IA también está apagada, no hay cuadro y queda el árbol guiado).",
+           lambda: False),
+    Modulo("diagnostico_ia_activo", "Diagnóstico con IA local (fase 2 de «Describe la falla»)",
+           "Para usuarios registrados: un modelo local (Ollama) elige y explica entre las causas que ya encontró el buscador. Necesita Ollama prendido en el servidor; si tarda más de ~8 s queda el buscador solo. Apagado: no se llama al modelo.",
+           lambda: False),
+    Modulo("diagnostico_nube_activo", "Diagnóstico con IA en la nube (Ollama Cloud, proveedor externo)",
+           "Para usuarios registrados: un modelo en la nube elige y explica entre las causas que ya encontró el buscador. El texto de la falla se envía a un proveedor externo (Ollama). Necesita OLLAMA_API_KEY en el .env; con llave va antes que la IA local. Sin llave o si falla queda el buscador solo. Apagado: no se envía nada.",
+           lambda: False),
 ]
 # Ajustes de presentación (no son módulos: no tienen rutas que apagar). Aparecen aparte en Configuración.
 PRESENTACION = [
     Modulo("cifras_directorio", "Mostrar cifras en el directorio",
            "Caja con el total de talleres, verificados y con cupón en el encabezado «Talleres de confianza».", lambda: False),
     Modulo("precio_tipico", "Mostrar precio típico por servicio",
-           "Nota en el directorio con el precio típico de un servicio en Medellín (con 3 talleres o más) y la referencia en «Mis precios». Apagado: no se muestra ni se calcula.",
+           "Nota en el directorio con el precio típico de un servicio en Medellín (con 3 talleres o más) y la referencia en «Mis precios». También muestra el $ a $$$ en las tarjetas y el orden «Menor precio». Apagado: no se muestra ni se calcula.",
+           lambda: False),
+    Modulo("plan_aprende", "Plan de mantenimiento que aprende de los servicios reales",
+           "En el plan y los recordatorios: «según N motos como la tuya, te toca en ~800 km», con el intervalo del manual al lado. Sale de servicios verificados con PIN (anónimos, grupos de 5 motos o más); lo calcula a diario el comando calcular_intervalos_reales. Apagado: no se muestra.",
            lambda: False),
 ]
 POR_CLAVE = {m.clave: m for m in MODULOS + PRESENTACION}

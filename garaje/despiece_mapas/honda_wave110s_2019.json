@@ -3,109 +3,228 @@
   "linea": "Wave 110S",
   "version": "AFS110 (13K92H0)",
   "anio": 2019,
+  "formato": "honda",
   "fuente": "https://motorared.netlify.app/src/pdf/WAVE110S.pdf",
+  "variante": "Freno delantero de disco con CBS y rines de lujo",
+  "especificaciones": {
+    "freno_delantero": "disco",
+    "freno_trasero": "tambor"
+  },
   "laminas": [
     {
-      "figura": "F-13",
-      "titulo_es": "Freno delantero de tambor",
+      "figura": "F-12",
+      "titulo_es": "Caliper del freno delantero y pastillas",
       "pieza": "freno_del",
+      "diagrama": "freno_disco",
       "reglas": {
-        "SHOE SET, BRAKE": "bandas-del"
-      },
-      "diagrama": ""
+        "PAD SET": "pastillas-del"
+      }
+    },
+    {
+      "figura": "F-5",
+      "titulo_es": "Bomba del freno delantero",
+      "pieza": "freno_del",
+      "diagrama": "bomba_freno",
+      "reglas": {
+        "CAP, MASTER CYLINDER": null,
+        "PLATE, DIAPHRAGM": null,
+        "DIAPHRAGM": "liquido-frenos"
+      }
     },
     {
       "figura": "F-18",
       "titulo_es": "Freno trasero de tambor",
       "pieza": "freno_tras",
+      "diagrama": "freno_tambor",
       "reglas": {
-        "SHOE SET, BRAKE": "bandas-tras"
-      },
-      "diagrama": ""
+        "SHOE SET, BRAKE": "bandas-tras",
+        "ADJUSTER, R. CHAIN": "cadena-lubricar",
+        "ADJUSTER, CHAIN": "cadena-lubricar",
+        "ADJUSTER,CHAIN": "cadena-lubricar",
+        "BOLT, CHAIN ADJUST": "cadena-lubricar",
+        "NUT, CHAIN ADJUST": "cadena-lubricar"
+      }
     },
     {
-      "figura": "F-19",
+      "figura": "F-19-30",
       "titulo_es": "Rueda trasera y corona",
       "pieza": "llanta_tras",
+      "diagrama": "rueda_tambor",
       "reglas": {
-        "TIRE": "llanta-tras",
-        "SPROCKET, FINAL DRIVEN": "kit-arrastre"
-      },
-      "diagrama": "rueda"
+        "TIRE, RR": "llanta-tras",
+        "SPROCKET, FINAL DRIVEN": "kit-arrastre",
+        "SPROCKET COMP., FINAL DRIVEN": "kit-arrastre",
+        "ADJUSTER, R. CHAIN": "cadena-lubricar",
+        "ADJUSTER, CHAIN": "cadena-lubricar",
+        "ADJUSTER,CHAIN": "cadena-lubricar",
+        "BOLT, CHAIN ADJUST": "cadena-lubricar",
+        "NUT, CHAIN ADJUST": "cadena-lubricar"
+      }
+    },
+    {
+      "figura": "F-32",
+      "titulo_es": "Basculante, cadena y cárter de cadena",
+      "pieza": "suspension_tras",
+      "diagrama": "amortiguadores",
+      "reglas": {
+        "CHAIN, DRIVE": "kit-arrastre",
+        "JOINT, DRIVE CHAIN": "kit-arrastre",
+        "ADJUSTER, R. CHAIN": "cadena-lubricar",
+        "ADJUSTER, CHAIN": "cadena-lubricar",
+        "ADJUSTER,CHAIN": "cadena-lubricar",
+        "BOLT, CHAIN ADJUST": "cadena-lubricar",
+        "NUT, CHAIN ADJUST": "cadena-lubricar"
+      }
     },
     {
       "figura": "E-17",
       "titulo_es": "Transmisión y piñón de salida",
       "pieza": "cadena",
+      "diagrama": "transmision",
       "reglas": {
         "SPROCKET, DRIVE": "kit-arrastre"
-      },
-      "diagrama": ""
+      }
     },
     {
       "figura": "E-14",
       "titulo_es": "Bomba de aceite y malla",
       "pieza": "aceite",
+      "diagrama": "aceite",
       "reglas": {
         "SCREEN, OIL FILTER": "aceite"
-      },
-      "diagrama": "aceite"
+      }
     },
     {
       "figura": "E-15",
       "titulo_es": "Cárter y tapón de drenaje",
       "pieza": "aceite",
+      "diagrama": "carcasa",
       "reglas": {
         "BOLT, DRAIN PLUG": "aceite"
-      },
-      "diagrama": ""
+      }
+    },
+    {
+      "figura": "E-6",
+      "titulo_es": "Tapa derecha del cárter",
+      "pieza": "aceite",
+      "diagrama": "carcasa",
+      "reglas": {}
     },
     {
       "figura": "F-25",
       "titulo_es": "Filtro de aire",
       "pieza": "filtro_aire",
+      "diagrama": "admision",
       "reglas": {
-        "ELEMENT, AIR CLEANER": "filtro-aire",
-        "ELEMENT COMP., AIR CLEANER": "filtro-aire"
-      },
-      "diagrama": "admision"
+        "ELEMENT COMP., AIR CLEANER": "filtro-aire",
+        "ELEMENT, AIR CLEANER": "filtro-aire"
+      }
+    },
+    {
+      "figura": "E-22",
+      "titulo_es": "Carburador",
+      "pieza": "motor",
+      "diagrama": "carburador",
+      "reglas": {}
     },
     {
       "figura": "E-2",
       "titulo_es": "Culata y bujía",
       "pieza": "bujia",
+      "diagrama": "culata",
       "reglas": {
         "PLUG, SPARK": "bujia"
-      },
-      "diagrama": "culata"
+      }
     },
     {
       "figura": "E-3",
       "titulo_es": "Árbol de levas y válvulas",
       "pieza": "motor",
+      "diagrama": "valvulas",
       "reglas": {
         "VALVE, IN.": "valvulas",
         "VALVE, EX.": "valvulas"
-      },
-      "diagrama": "valvulas"
+      }
     },
     {
-      "figura": "F-14",
-      "titulo_es": "Rueda delantera",
+      "figura": "E-4",
+      "titulo_es": "Cadenilla de distribución y tensor",
+      "pieza": "motor",
+      "diagrama": "distribucion",
+      "reglas": {}
+    },
+    {
+      "figura": "E-5",
+      "titulo_es": "Cilindro",
+      "pieza": "motor",
+      "diagrama": "cilindro_piston",
+      "reglas": {}
+    },
+    {
+      "figura": "E-16",
+      "titulo_es": "Cigüeñal y pistón",
+      "pieza": "motor",
+      "diagrama": "cilindro_piston",
+      "reglas": {}
+    },
+    {
+      "figura": "E-8",
+      "titulo_es": "Clutch",
+      "pieza": "motor",
+      "diagrama": "clutch",
+      "reglas": {}
+    },
+    {
+      "figura": "F-14-40",
+      "titulo_es": "Rueda delantera y disco",
       "pieza": "llanta_del",
+      "diagrama": "rueda",
       "reglas": {
-        "TIRE": "llanta-del"
-      },
-      "diagrama": "rueda"
+        "TIRE, FR": "llanta-del"
+      }
     },
     {
       "figura": "F-11",
       "titulo_es": "Suspensión delantera",
       "pieza": "suspension_del",
+      "diagrama": "suspension_delantera",
       "reglas": {
+        "SPRING, FR. FORK": "suspension-del",
         "SPRING, FRONT FORK": "suspension-del"
-      },
-      "diagrama": "suspension_delantera"
+      }
+    },
+    {
+      "figura": "F-33",
+      "titulo_es": "Amortiguadores traseros",
+      "pieza": "suspension_tras",
+      "diagrama": "amortiguadores",
+      "reglas": {
+        "CUSHION ASSY": "suspension-tras"
+      }
+    },
+    {
+      "figura": "F-37",
+      "titulo_es": "Batería",
+      "pieza": "bateria",
+      "diagrama": "electrico",
+      "reglas": {
+        "BATTERY(": "bateria"
+      }
+    },
+    {
+      "figura": "E-11",
+      "titulo_es": "Generador (magneto)",
+      "pieza": "bateria",
+      "diagrama": "encendido",
+      "reglas": {}
+    },
+    {
+      "figura": "F-27",
+      "titulo_es": "Escape y silenciador",
+      "pieza": "motor",
+      "diagrama": "escape",
+      "reglas": {}
     }
-  ]
+  ],
+  "notas": "Versión de Colombia según el catálogo (código CO solo en la de disco: F-5, F-12, F-14-40, F-19-30) y fichas colombianas (Revista Turbo; Galgo Colombia CO2952). La versión de tambor y rayos (F-13, F-14-10, F-19-10; mercados AG, LA, PE, DK) queda como variante sin importar: para cargarla, un mapa aparte con esas figuras."
 }

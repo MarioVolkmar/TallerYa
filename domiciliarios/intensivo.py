@@ -61,7 +61,7 @@ def perfil_de_trabajo(moto):
     """El perfil de domiciliario si esta moto es «la uso para trabajar» (y la bandera está prendida); si no, None."""
     from .bandera import activo
     from .models import PerfilDomiciliario
-    if not activo() or not getattr(moto, "pk", None):
+    if not activo() or not getattr(moto, "pk", None) or moto.perfil_uso != "trabajo":
         return None
     cache = getattr(moto, "_perfil_trabajo", False)
     if cache is False:

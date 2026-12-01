@@ -13,7 +13,7 @@
   "laminaAria": "Dibujo del clutch slipper de la AKT NKD 125 en el eje de la caja: corona, discos, portadiscos, presionador, resortes y el empujador. Cada número abre la ficha de su pieza.",
   "introFunciona": "Del ralentí a una rebajada brusca en seis pasos. A la izquierda, el clutch cortado; a la derecha, el cigüeñal moviendo la corona, el eje de la caja adentro y cuánto aprietas la palanca.",
   "introCadenas": "En el clutch una pieza mal cuidada carga a las demás. Toca un número para ver la pieza en el dibujo.",
-  "introCuando": "Lo que pide el manual del propietario de AKT para el aceite que baña el clutch, y lo que se revisa por síntoma."
+  "introCuando": "Manual y consejos de taller."
  },
  "pie": "Dibujo propio de TallerYa a partir del catálogo de partes AKT de la NKD 125 CBS 2025 (fig. E-4). Prototipo local.",
  "encuadreArmado": [
@@ -88,7 +88,7 @@
     }
    },
    {
-    "t": "<b>6 · Rebajas de golpe.</b> La rueda empuja al motor: las rampas separan un poco el presionador y los discos patinan a propósito. Así la rueda trasera no brinca. Con palanca y cable bien ajustados.",
+    "t": "<b>6 · Rebajas de golpe.</b> La rueda empuja al motor: las rampas separan un poco el presionador y los discos patinan a propósito. Así la rueda trasera no brinca. Si el cable no tiene juego libre, el clutch patina siempre, no solo al rebajar.",
     "s": {
      "palanca": 0,
      "rampa": 0.35,
@@ -111,7 +111,7 @@
    "Proporciones, vista y orden del dibujo: tomados de las fotos del catálogo, en vista caballera con el eje de la caja hacia ti.",
    "Orden interno (presionador adentro, portadiscos afuera) y cómo actúan las rampas del slipper: deducido de las fotos del catálogo y de la práctica de taller.",
    "Torques, largo libre de los resortes, espesor de los discos y juego libre de la palanca: no están en lo leído del manual; van como «manual de servicio» o «sin dato».",
-   "Vista de la lámina: de frente y de tres cuartos (caballera), como el clutch de la Boxer, para que se vea la pila de discos."
+   "Vista de la lámina: de frente y de tres cuartos (caballera), para que se vea la pila de discos."
   ],
   "lista": [
    "Catálogo de partes AKT NKD 125 CBS 2025 (manual_despiece/akt-nkd-125, solo local).",
@@ -547,8 +547,8 @@
     383
    ],
    "et": [
-    -30,
-    40
+    -40,
+    48
    ],
    "vis": "exp",
    "oculto": true
@@ -1174,7 +1174,7 @@
    }
   },
   {
-   "t": "<b>Portadiscos y discos.</b> Saca el [[3|portadiscos]], los [[5|discos de fricción]], los [[6|separadores]] y el [[4|presionador]]. Anota el orden. Al armar: discos de fricción remojados en aceite del motor.",
+   "t": "<b>Portadiscos y discos.</b> Saca el [[3|portadiscos]], los [[5|discos de fricción]], los [[6|separadores]] y el [[4|presionador]]. Anota el orden. Al armar: discos remojados en aceite del motor y las torres del presionador por las ventanas del portadiscos.",
    "m": {
     "3": [
      169,
@@ -1208,12 +1208,13 @@
  "fichas": {
   "2": {
    "nombre": "Corona del clutch",
-   "cat": "Manza Clutch Slipper 125NKD · 1 pieza (73 dientes; el catálogo anota «6 resortes») · también en el kit ref. 1 (clutch completo, 500280465-0001)",
+   "cat": "Manza Clutch Slipper 125NKD · 1 pieza (73 dientes; la nota del catálogo dice «6 resortes», pero el juego de resortes trae 3) · también en el kit ref. 1 (clutch completo, 500280465-0001)",
    "codigo": "190330141-0001",
    "que": "La canasta exterior del clutch, con una corona de 73 dientes atrás.",
+   "corto": "El motor la hace girar siempre y ella arrastra los discos del clutch. Es la canasta de afuera, con una rueda dentada grande por detrás.",
    "sirve": "El piñón del cigüeñal la mueve siempre que el motor gira; sus ventanas arrastran los [[5|discos de fricción]].",
    "sintomas": [
-    "Ruido de matraca con el clutch suelto.",
+    "Ruido de matraca en ralentí, que cambia al apretar la palanca.",
     "Los cambios entran duro: los discos se traban."
    ],
    "fallas": [
@@ -1249,9 +1250,6 @@
    ],
    "certezaDe": {
     "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1287,7 +1285,8 @@
    "cat": "Portadiscos Slipper CGR · 1 pieza · también en el kit ref. 1 (clutch completo, 500280465-0001) · también en el kit ref. 15 (centro slipper armado, PrensCluSliCGR)",
    "codigo": "PORTA_SLIP_CGR",
    "que": "El centro del clutch: va con estrías en el eje de la caja y tiene tres ventanas ovaladas.",
-   "sirve": "Recibe la fuerza de los [[6|separadores]] y la pasa al eje de la caja. Lo sujetan el [[13|seguro]] y la [[12|arandela]].",
+   "corto": "Pasa la fuerza de los discos del clutch al eje de la caja. Es la pieza del centro, montada en ese eje y sujeta con arandela y seguro.",
+   "sirve": "Recibe la fuerza de los [[6|separadores]] y la pasa al eje de la caja. En él se apoyan los [[8|resortes]] y por sus ventanas pasan las torres del [[4|presionador]]. Lo sujetan el [[13|seguro]] y la [[12|arandela]].",
    "sintomas": [
     "Golpeteo o clutch que no suelta parejo."
    ],
@@ -1308,7 +1307,8 @@
     "6",
     "4",
     "13",
-    "12"
+    "12",
+    "8"
    ],
    "certeza": [
     [
@@ -1321,10 +1321,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1333,8 +1329,9 @@
    "nombre": "Presionador (rampas del slipper)",
    "cat": "Presionador Clutch Slip CGR · 1 pieza · también en el kit ref. 1 (clutch completo, 500280465-0001) · también en el kit ref. 15 (centro slipper armado, PrensCluSliCGR)",
    "codigo": "PRES_CLUTCH_SL",
-   "que": "El plato que aprieta los discos. Tiene tres torres para los tornillos y rampas que lo encaran con el [[3|portadiscos]].",
-   "sirve": "Los [[8|resortes]] lo aprietan contra los discos. Al rebajar de golpe, las rampas lo separan un poco: el clutch patina y la rueda trasera no salta.",
+   "que": "El plato que aprieta los discos. Tiene tres torres para los tornillos y rampas que se apoyan contra las del [[3|portadiscos]].",
+   "corto": "Aprieta los discos y, si reduces de golpe, deja patinar un poco el clutch para que la rueda no se bloquee. Es el plato que cierra el paquete.",
+   "sirve": "Los [[8|resortes]], por medio de la portabalinera y los [[14|tornillos]], lo tiran contra los discos. Al rebajar de golpe, las rampas lo separan un poco: el clutch patina y la rueda trasera no salta.",
    "sintomas": [
     "La rueda trasera brinca al rebajar de golpe.",
     "Patina con discos y resortes buenos."
@@ -1372,10 +1369,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1420,6 +1413,7 @@
    "cat": "Jgo Discos Clutch 125 x 6 · 1 juego (6 discos) · también en el kit ref. 1 (clutch completo, 500280465-0001) · también en el kit ref. 7 (juego de discos slipper, JGO_DIS_SLIP_CG)",
    "codigo": "1904500PP-0001x6",
    "que": "Discos de acero con material de fricción y orejas que entran en la [[2|corona]].",
+   "corto": "Se aprietan contra los discos lisos y así pasan la fuerza del motor hacia la rueda. Van dentro del clutch, con orejas que encajan en la canasta; se gastan con el uso.",
    "sirve": "Al apretarse contra los [[6|separadores]] unen la corona con el eje de la caja.",
    "sintomas": [
     "El clutch patina en subida o con pasajero.",
@@ -1440,7 +1434,7 @@
     ]
    ],
    "decision": "cambia",
-   "porque": "Se cambian todos juntos cuando están delgados o vitrificados (espesor mínimo: manual de servicio). Si tu clutch es slipper, el catálogo vende también un juego de discos slipper (mira «Para pedirla»).",
+   "porque": "Se cambian todos juntos cuando están delgados o vitrificados (espesor mínimo: manual de servicio). El catálogo vende también un juego de discos y separadores slipper (mira «Para pedirla»): pide el que lleva tu moto.",
    "dif": "taller",
    "cuando": "Revísalos cuando patine; al armar, remójalos en aceite del motor.",
    "arrastra": [
@@ -1462,10 +1456,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1475,6 +1465,7 @@
    "cat": "Jgo Separad Clutch x4 125S · 1 juego (4 separadores) · también en el kit ref. 1 (clutch completo, 500280465-0001) · también en el kit ref. 7 (juego de discos slipper, JGO_DIS_SLIP_CG)",
    "codigo": "22215-0125S-0000",
    "que": "Discos de acero lisos con dientes por dentro que entran en el [[3|portadiscos]].",
+   "corto": "Van intercalados entre los discos que agarran y mueven el eje de la caja. Son discos de acero lisos, con dientes por dentro, dentro del clutch.",
    "sirve": "Van entre los [[5|discos de fricción]] y giran con el eje de la caja.",
    "sintomas": [
     "El clutch arrastra: la moto se mueve con la palanca apretada."
@@ -1507,10 +1498,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1520,6 +1507,7 @@
    "cat": "Resorte Clutch 125S · 3 piezas · también en el kit ref. 1 (clutch completo, 500280465-0001)",
    "codigo": "190550001-0001",
    "que": "Tres resortes de espiral entre el [[3|portadiscos]] y la [[9|portabalinera]].",
+   "corto": "Mantienen apretados los discos para que el clutch no patine al acelerar. Son resortes en espiral del clutch, que tú comprimes un poco más cuando aprietas la palanca.",
    "sirve": "Dan la fuerza que aprieta los discos. Al apretar la palanca los comprimes un poco más.",
    "sintomas": [
     "Patina con discos buenos.",
@@ -1545,7 +1533,8 @@
    "conecta": [
     "9",
     "14",
-    "4"
+    "4",
+    "3"
    ],
    "certeza": [
     [
@@ -1558,10 +1547,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1571,7 +1556,8 @@
    "cat": "Portabalinera Sliper Clutch · 1 pieza · también en el kit ref. 1 (clutch completo, 500280465-0001) · también en el kit ref. 15 (centro slipper armado, PrensCluSliCGR)",
    "codigo": "sin código en el catálogo (pedir por la descripción)",
    "que": "La placa triangular de afuera: lleva la [[11|balinera]] en el centro y los tres [[14|tornillos]].",
-   "sirve": "Recibe el empuje del [[10|empujador]] y lo pasa al [[4|presionador]] para soltar los discos.",
+   "corto": "Recibe el empuje y lo pasa a la pieza que suelta los discos del clutch. Es la placa triangular de afuera, con la balinera en la mitad.",
+   "sirve": "Los [[8|resortes]] la empujan hacia afuera y, con los [[14|tornillos]], tira del presionador. Al apretar la palanca, el [[10|empujador]] la empuja hacia adentro y suelta los discos.",
    "sintomas": [
     "Clutch que no suelta parejo."
    ],
@@ -1605,10 +1591,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1618,6 +1600,7 @@
    "cat": "Empujador Clutch 125CGR/200Sm · 1 pieza · también en el kit ref. 1 (clutch completo, 500280465-0001)",
    "codigo": "190730007-0001",
    "que": "Una varilla corta con un collar, en el centro de la [[11|balinera]].",
+   "corto": "Pasa el movimiento de la leva al centro del clutch cuando aprietas la palanca. Es una varillita corta con un collar, metida en el centro de la balinera.",
    "sirve": "La leva de la tapa lo empuja cuando aprietas la palanca, y él empuja la [[9|portabalinera]].",
    "sintomas": [
     "Palanca dura o clutch que no suelta del todo."
@@ -1650,10 +1633,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1663,6 +1642,7 @@
    "cat": "Balinera 16003/P6 125CGR · 1 pieza (16003) · también en el kit ref. 1 (clutch completo, 500280465-0001)",
    "codigo": "380630267-0001",
    "que": "Una balinera 16003 en el centro de la [[9|portabalinera]].",
+   "corto": "Permite que su soporte gire mientras el empujador lo empuja sin girar, al apretar la palanca. Es una balinera que va en el centro de ese soporte, en el clutch.",
    "sirve": "Deja girar la portabalinera mientras el [[10|empujador]] la empuja quieto.",
    "sintomas": [
     "Chillido al apretar la palanca."
@@ -1695,10 +1675,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1708,7 +1684,8 @@
    "cat": "Arandela Presionador 125CGR · 1 pieza · también en el kit ref. 1 (clutch completo, 500280465-0001)",
    "codigo": "380500001-0001",
    "que": "Una arandela con estrías por dentro, entre el [[3|portadiscos]] y el [[13|seguro]].",
-   "sirve": "Reparte el apriete del seguro sobre el portadiscos.",
+   "corto": "Reparte el apriete del seguro para que el portadiscos del clutch quede firme. Es una arandela con estrías por dentro que va entre esas dos piezas.",
+   "sirve": "Hace de tope plano entre el seguro y el portadiscos y reparte el empuje sobre el seguro.",
    "sintomas": [
     "Juego del portadiscos en el eje."
    ],
@@ -1740,10 +1717,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1752,10 +1725,11 @@
    "nombre": "Seguro del portadiscos",
    "cat": "Pin Prensa Clutch 125CGR · 1 pieza · también en el kit ref. 1 (clutch completo, 500280465-0001)",
    "codigo": "380550014-0001",
-   "que": "El anillo elástico que traba el [[3|portadiscos]] en el eje de la caja. El catálogo lo llama «pin», pero en la foto es un seguro.",
+   "que": "El anillo elástico que traba el [[3|portadiscos]] en el eje de la caja. En el catálogo figura con otro nombre (mira «Para pedirla»), pero en la foto es un seguro.",
+   "corto": "Impide que el centro del clutch se salga del eje de la caja. Es un anillo elástico que lo traba ahí, aunque el catálogo lo llame pin.",
    "sirve": "Impide que el portadiscos se salga del eje.",
    "sintomas": [
-    "Está abierto, torcido o fuera de su canal."
+    "Ruido metálico dentro del clutch; al abrir, el seguro está abierto o fuera de su canal."
    ],
    "fallas": [
     [
@@ -1785,10 +1759,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ap",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1797,8 +1767,9 @@
    "nombre": "Tornillos de la portabalinera",
    "cat": "Tornillo Prensa Clutch 6x25 125 · 3 piezas (6 × 25) · también en el kit ref. 1 (clutch completo, 500280465-0001) · también en el kit ref. 15 (centro slipper armado, PrensCluSliCGR)",
    "codigo": "sin código en el catálogo (pedir por la descripción)",
-   "que": "Tres tornillos de 6 × 25 (medida del catálogo) que pasan por la [[9|portabalinera]] y los [[8|resortes]].",
-   "sirve": "Sujetan los resortes con la presión justa.",
+   "que": "Tres tornillos de 6 × 25 (medida del catálogo) que pasan por la [[9|portabalinera]] y los [[8|resortes]] y se enroscan en las torres del [[4|presionador]].",
+   "corto": "Aprietan los resortes del clutch con la presión justa. Son los tornillos que pasan por la placa triangular de afuera y por dentro de cada resorte.",
+   "sirve": "Unen la portabalinera con el presionador: así los resortes, apoyados en el portadiscos, tiran del presionador contra los discos.",
    "sintomas": [
     "Un tornillo flojo o con la cabeza redondeada."
    ],
@@ -1811,13 +1782,14 @@
    "decision": "reutiliza",
    "porque": "Si la rosca y la cabeza están sanas, se vuelven a poner. Al armar, en cruz y con el torque del manual de servicio: no a ojo.",
    "dif": "taller",
-   "cuando": "Revísalos cuando abras el clutch. Al armar, en cruz y con el torque del manual de servicio.",
+   "cuando": "Revísalos cada vez que abras el clutch.",
    "arrastra": [
-    "Tornillo flojo → un [[8|resorte]] aprieta menos y el clutch patina de un lado."
+    "Tornillo flojo → uno de los [[8|resortes]] aprieta menos y el clutch patina de un lado."
    ],
    "conecta": [
     "9",
-    "8"
+    "8",
+    "4"
    ],
    "certeza": [
     [
@@ -1831,9 +1803,6 @@
    ],
    "certezaDe": {
     "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1902,20 +1871,26 @@
  ],
  "cuando": [
   {
-   "que": "Cambiar el aceite del motor (baña el clutch)",
-   "cuando": "<b>SAE 20W-50</b>, API SN o superior, <b>JASO MA2</b> (para motos con clutch en aceite). Intervalo por km: el manual no lo trae; rige el plan general (aprox.).",
-   "fuente": "Manual del propietario AKT NKD 125 (versión anterior, escaneado), pp. 43-44: especificación. <span class=\"esq-s-ok\">Seguro</span>",
-   "tarea": "aceite"
+   "que": "Cambiar aceite del motor",
+   "cuando": "<b>Según el plan de tu moto (km aproximados)</b>. Baña el clutch: SAE 20W-50, API SN o superior, JASO MA2.",
+   "fuente": "Manual del propietario AKT NKD 125 (versión anterior, escaneado), pp. 43-44 (impresas 41-42): cada 2.000 a 2.500 km y SAE 20W50. <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "aceite",
+   "plazo": "Según el plan de tu moto (km aproximados)",
+   "detalle": "Baña el clutch: SAE 20W-50, API SN o superior, JASO MA2."
   },
   {
-   "que": "Revisar el juego libre de la palanca",
-   "cuando": "Cada vez que el clutch patine o arrastre, y en cada cambio de aceite. Medida: sin dato en el manual leído (aprox.).",
-   "fuente": "Práctica de taller; el manual escaneado no se leyó en esta parte. <span class=\"esq-s-ap\">Aproximado</span>"
+   "que": "Revisar juego de la palanca del clutch",
+   "cuando": "<b>En cada cambio de aceite</b>. O antes, si el clutch patina o arrastra.",
+   "fuente": "Práctica de taller; el manual escaneado no se leyó en esta parte. <span class=\"esq-s-ap\">Aproximado</span>",
+   "plazo": "En cada cambio de aceite",
+   "detalle": "O antes, si el clutch patina o arrastra."
   },
   {
    "que": "Revisar discos, resortes y rampas",
-   "cuando": "Cuando patine con el juego libre bien ajustado, o la rueda trasera brinque al rebajar.",
-   "fuente": "Práctica de taller. <span class=\"esq-s-ap\">Aproximado</span>"
+   "cuando": "<b>Si patina con el juego bien ajustado</b>. O si la rueda trasera brinca al rebajar.",
+   "fuente": "Práctica de taller. <span class=\"esq-s-ap\">Aproximado</span>",
+   "plazo": "Si patina con el juego bien ajustado",
+   "detalle": "O si la rueda trasera brinca al rebajar."
   }
  ],
  "sujeta": {
@@ -2105,7 +2080,8 @@
   "Torque de los tornillos de la portabalinera, largo libre de los resortes, espesor mínimo de los discos y juego libre de la palanca: manual de servicio.",
   "garaje/intervalos/akt_nkd_125.json no tiene tarea de clutch y la de aceite va sin km: las filas de «Cuándo» del clutch van sin «tarea».",
   "Ref. 9 y ref. 14 no traen código en el catálogo.",
-  "Los kits (refs. 1, 7 y 15) van en «kits», sin dibujo: falta un aviso propio en el panel de la derecha (propuesta para el motor)."
+  "Los kits (refs. 1, 7 y 15) van en «kits», sin dibujo: falta un aviso propio en el panel de la derecha (propuesta para el motor).",
+  "Aceite: el manual del propietario (p. 43, impresa 41) dice cada 2.000 a 2.500 km; garaje/intervalos/akt_nkd_125.json lo tiene sin km (llenarlo allí)."
  ],
  "kits": {
   "1": [

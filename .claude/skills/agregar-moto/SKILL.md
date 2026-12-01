@@ -45,7 +45,7 @@ P .claude/skills/agregar-moto/auditar.py <palabra>      # qué tiene ya la líne
 - Copia el formato de `garaje/intervalos/_ejemplo.json` (o de una moto de la misma marca). Por tarea: `km`, `dias` (null = el general; 0 = sin límite), `fuente` (documento, página, fecha de consulta), `especificacion` (aceite, bujía, holgura) y `notas`.
 - Manual **del modelo exacto**: cifras tal cual. **Sin manual**: el de la hermana más cercana (misma marca y motor), cada tarea con `"aproximado": true` y la fuente diciendo de dónde salió; anótalo en el informe como pendiente.
 - Cuadros con marcas en imagen (Yamaha, Honda): leerlos por coordenadas o en el visor de PDF del navegador; el `Read` de PDF no renderiza.
-- Decisión vigente: la lubricación de la cadena va a 600 km en todas las líneas (el manual se cita en `notas`).
+- **El manual siempre manda y nunca se alarga:** si pide la cadena cada 500 km, va 500. Los 600 km del plan general solo se usan donde el manual no da cifra o da una más larga (`"aproximado": true`).
 - Prueba: `P manage.py test garaje.tests_avisos.ArchivosIntervalosTests -v 1` (valida todos los archivos de `garaje/intervalos/`).
 
 ### 3. Fallas frecuentes (10 min)

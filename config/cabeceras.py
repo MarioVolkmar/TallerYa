@@ -12,12 +12,15 @@ from django.conf import settings
 
 CSP = "; ".join([
     "default-src 'self'",
-    "script-src 'self' 'unsafe-inline'",
+    # 'wasm-unsafe-eval': el buscador semántico de «Describe la falla» compila el wasm de onnxruntime (Transformers.js,
+    # servido desde garaje/static/garaje/vendor/transformers/); no habilita eval() de JavaScript.
+    "script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'",
     "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
     "font-src 'self' https://fonts.gstatic.com data:",
     "img-src 'self' data: blob: https:",
     "media-src 'self' blob:",
-    "connect-src 'self'",
+    # Hugging Face: el modelo multilingual-e5-small del buscador semántico (se baja una vez y queda en la caché del navegador)
+    "connect-src 'self' https://huggingface.co https://*.huggingface.co https://*.hf.co",
     "worker-src 'self' blob:",
     "manifest-src 'self'",
     "frame-src 'self' https://www.google.com",  # 'self': el visor 3D de la moto va en un iframe en portada y bienvenida

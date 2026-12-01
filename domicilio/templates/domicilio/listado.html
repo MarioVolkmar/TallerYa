@@ -19,8 +19,6 @@
   </header>
   {% include "domiciliarios/_varado.html" %}
 
-  {% include "domicilio/_aviso.html" with clase="mt-6" %}
-
   <form method="get" class="dir-form" role="search" id="dir-form">
     <div class="bb">
       <label class="bb-campo bb-q"><span class="sr-only">Qué necesitas</span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
@@ -98,6 +96,7 @@
           {% if pagina.has_next %}<a href="?{{ qs_pagina }}{% if qs_pagina %}&amp;{% endif %}pagina={{ pagina.next_page_number }}" rel="next" class="pag-paso">Siguiente →</a>{% else %}<span class="pag-paso deshabilitado">Siguiente →</span>{% endif %}
         </nav>
         {% endif %}
+        {% include "domicilio/_aviso.html" %}
       </div>
     </div>
   </form>

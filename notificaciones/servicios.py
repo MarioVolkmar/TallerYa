@@ -74,7 +74,7 @@ def generar_para(usuario):
             plural = "s" if n != 1 else ""
             # Moto de trabajo (TallerYa Ruta): el domiciliario piensa en días, no en km
             nombres = ([f"{t.tarea.nombre} ({'toca ya' if t.estado == 'vencido' else _en_dias(t.dias_para)})" for t in tareas] if getattr(plan, "de_trabajo", False)
-                       else [t.tarea.nombre for t in tareas])
+                       else [_con_prediccion(t) for t in tareas])
             notificar(
                 usuario, f"plan:{moto.pk}:{estado}:{firma}",
                 f"{titulo}: {n} mantenimiento{plural} de tu {moto}",
@@ -96,6 +96,12 @@ def generar_para(usuario):
         from garaje.avisos import avisos_documentos
         for a in avisos_documentos(moto, hoy):
             notificar(usuario, a["clave"], a["titulo"], a["texto"], a["url"], Notificacion.Tipo.DOCUMENTO)
+
+
+def _con_prediccion(t):
+    """«Kit de arrastre (~800 km según 7 motos como la tuya)» si el plan que aprende tiene datos; si no, el nombre."""
+    pred = getattr(t, "prediccion", None)
+    return f"{t.tarea.nombre} ({pred.texto_corto})" if pred else t.tarea.nombre
 
 
 def generar_si_toca(request):

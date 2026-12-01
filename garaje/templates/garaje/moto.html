@@ -28,7 +28,8 @@
   <section class="papel p-3 lg:col-span-2 moto-3d" aria-label="Modelo 3D de tu moto">
     <div class="visor" id="visor">
       <noscript><div class="visor-aviso">Activa JavaScript para ver el modelo 3D de tu moto.</div></noscript>
-      <div class="visor-aviso" id="visor-cargando">Armando tu moto…</div>
+      {# Mientras se arma el 3D: la silueta (primera visita) o la foto de la visita anterior (moto3d-carga.js) #}
+      <div class="visor-aviso visor-silueta" id="visor-cargando">{% if datos_3d.specs.tipo == "scooter" %}{% include "garaje/_silueta_scooter.html" %}{% else %}{% include "garaje/_silueta_moto.html" %}{% endif %}<span>Armando tu moto…</span></div>
       <div class="visor-controles">
         <div class="visor-modo" role="group" aria-label="Vista del modelo">
           <button type="button" data-modo="rayos" aria-pressed="true">Rayos X</button>
@@ -163,6 +164,23 @@
         <button class="btn btn-lava px-4 py-3 text-xs shrink-0">Actualizar</button>
       </form>
       <p class="km-aviso" id="km-aviso" aria-live="polite">Actualízalo cada semana y te avisamos a tiempo.</p>
+
+      {# El uso de la moto (incluye «para trabajar», el mismo dato de TallerYa Ruta): ajusta el ritmo y los intervalos #}
+      <details class="uso-moto" id="uso-moto">
+        <summary>
+          <span class="uso-moto-dato">{% if moto.perfil_uso %}Uso: <strong>{{ moto.get_perfil_uso_display }}</strong>{% else %}¿Cómo la usas?{% endif %}</span>
+          <span class="uso-moto-cambiar">{% if moto.perfil_uso %}Cambiar{% else %}Elegir{% endif %}</span>
+        </summary>
+        <form method="post" action="{% url 'garaje:cambiar_uso' moto.pk %}" class="uso-moto-form">{% csrf_token %}
+          <label for="campo-uso" class="sr-only">¿Cómo la usas?</label>
+          <select name="perfil_uso" id="campo-uso" class="campo uso-moto-campo">
+            {% if not moto.perfil_uso %}<option value="" selected disabled>Elige una opción</option>{% endif %}
+            {% for valor, nombre in usos_moto %}<option value="{{ valor }}"{% if valor == moto.perfil_uso %} selected{% endif %}>{{ nombre }}</option>{% endfor %}
+          </select>
+          <button type="submit" class="boton-seccion uso-moto-guardar">Guardar</button>
+          <p class="uso-moto-ayuda">Con esto ajustamos cada cuánto te toca cada cambio.</p>
+        </form>
+      </details>
     </section>
   </aside>
 </div>
@@ -411,7 +429,7 @@
 {% if piezas_despiece %}
 <!-- Despiece interactivo -->
 <section id="despiece" class="mt-10 scroll-mt-24 despiece-cargando" data-plegable
-         data-datos="{% url 'garaje:despiece_json' moto.pk %}" data-piezas="{{ piezas_despiece|join:',' }}">
+         data-datos="{% url 'garaje:despiece_json' moto.pk %}" data-piezas="{{ piezas_despiece|join:',' }}"{% if pedir_repuestos_activo %} data-pedir="1"{% endif %}>
   <div class="flex flex-wrap items-end justify-between gap-3">
     <div>
       <h2 class="titulo text-2xl md:text-3xl"><button type="button" class="seccion-boton" aria-expanded="true" aria-controls="despiece-cuerpo"><span class="numero">00</span>Piezas y repuestos<span class="seccion-flecha" aria-hidden="true"></span></button></h2>
@@ -435,6 +453,7 @@
       </div>
       <div class="sistemas-lista" id="sistemas"></div>
       <div class="esq-sistemas" aria-hidden="true"><span class="esq-fila"><i class="esq esq-circulo"></i><span class="esq-textos"><i class="esq esq-barra"></i><i class="esq esq-barra esq-corta"></i></span></span><span class="esq-fila"><i class="esq esq-circulo"></i><span class="esq-textos"><i class="esq esq-barra"></i><i class="esq esq-barra esq-corta"></i></span></span><span class="esq-fila"><i class="esq esq-circulo"></i><span class="esq-textos"><i class="esq esq-barra"></i><i class="esq esq-barra esq-corta"></i></span></span><span class="esq-fila"><i class="esq esq-circulo"></i><span class="esq-textos"><i class="esq esq-barra"></i><i class="esq esq-barra esq-corta"></i></span></span><span class="esq-fila"><i class="esq esq-circulo"></i><span class="esq-textos"><i class="esq esq-barra"></i><i class="esq esq-barra esq-corta"></i></span></span><span class="esq-fila"><i class="esq esq-circulo"></i><span class="esq-textos"><i class="esq esq-barra"></i><i class="esq esq-barra esq-corta"></i></span></span></div>
+      {% if url_funciona %}<a class="sistemas-esquemas enlace-accion" href="{{ url_funciona }}">Todos los esquemas ({{ n_esquemas }}) <span aria-hidden="true">→</span></a>{% endif %}
     </nav>
 
     <div class="despiece-visor papel">
@@ -492,7 +511,8 @@
   </div>
   </div>
 </section>
-<script src="{% static 'garaje/js/despiece.js' %}?v=20261118-b" defer></script>
+<script src="{% static 'garaje/js/esquema-abrir.js' %}" defer></script>
+<script src="{% static 'garaje/js/despiece.js' %}?v=20261130" defer></script>
 <script src="{% static 'metricas/metricas.js' %}" defer></script>
 {% endif %}
 
@@ -541,7 +561,7 @@
     {% else %}
     <div class="vacio-izq mt-3">{% include "parciales/vacio.html" with tam="chico" id="chispa-vacio-hoja" %}<p class="text-sm text-suave">Aún no hay servicios en la hoja de vida. Cada mantenimiento que registres queda aquí, y si lo hace un taller de TallerYa, verificado.</p></div>
     {% endif %}
-    <a href="{% url 'garaje:hoja_vida' moto.pk %}" class="historial-ver">Ver hoja de vida <span aria-hidden="true">→</span></a>
+    <a href="{% url 'garaje:hoja_vida' moto.pk %}" class="historial-ver enlace-accion">Ver hoja de vida <span aria-hidden="true">→</span></a>
   </div>
   <!-- Gastos: lo del mes y los últimos meses -->
   <div class="papel p-6 historial-tarjeta">
@@ -571,7 +591,7 @@
     {% else %}
     <div class="vacio-izq mt-3">{% include "parciales/vacio.html" with tam="chico" id="chispa-vacio-gastos" %}<p class="text-sm text-suave">Aún no hay gastos. Anota tanqueadas, repuestos y servicios para ver en qué se te va la plata.</p></div>
     {% endif %}
-    <a href="{% url 'garaje:gastos' moto.pk %}" class="historial-ver">Ver gastos y consumo <span aria-hidden="true">→</span></a>
+    <a href="{% url 'garaje:gastos' moto.pk %}" class="historial-ver enlace-accion">Ver gastos y consumo <span aria-hidden="true">→</span></a>
   </div>
   <div class="papel p-6 historial-tarjeta">
     <div class="flex flex-wrap items-center justify-between gap-3">
@@ -620,7 +640,8 @@
   // en vez de quedarse "armando".
   setTimeout(function () {
     var aviso = document.getElementById("visor-cargando");
-    if (!aviso || window.__moto3dListo || window.__moto3dEsperando) return;
+    // (si el 3D ya arrancó pero va lento, se sigue esperando: sus propios errores los avisa moto3d.js)
+    if (!aviso || window.__moto3dListo || window.__moto3dEsperando || window.__moto3dArranco) return;
     var tipo = "";
     try { tipo = JSON.parse(document.getElementById("datos-moto").textContent).specs.tipo; } catch (e) {}
     var img = document.createElement("img");
@@ -629,6 +650,8 @@
     var texto = document.createElement("p");
     texto.textContent = "No pudimos cargar el modelo 3D. Revisa tu conexión; el plan sigue disponible abajo.";
     aviso.textContent = "";
+    aviso.style.backgroundImage = "";
+    aviso.classList.remove("visor-previa", "visor-silueta");
     aviso.classList.add("visor-respaldo");
     aviso.append(img, texto);
     var ayuda = document.getElementById("visor-ayuda");

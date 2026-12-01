@@ -1,0 +1,74 @@
+{# Ventana «Hacer el diagnóstico» de una falla: lo esencial sin salir de la página (dx-falla.js la abre; sin JS, el botón lleva al diagnóstico) #}
+<dialog id="dx-falla" class="dialogo-eliminar dialogo-registrar dx-falla" aria-labelledby="dx-falla-titulo">
+  <div class="dx-cuerpo">
+    <div class="dx-cabeza">
+      <div>
+        <p class="etiqueta">Diagnóstico · {{ moto }}</p>
+        <h2 class="titulo text-2xl mt-1" id="dx-falla-titulo">{{ f.titulo }}</h2>
+      </div>
+      <button type="button" class="dx-cerrar" data-cierra-dialogo aria-label="Cerrar">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+
+    <div class="dx-vista" data-dx-vista="resumen">
+    <div class="dx-rodar dx-rodar-{{ rodar.0 }}">
+      <span class="dx-semaforo" aria-hidden="true"></span>
+      <p><strong>{{ rodar.1 }}</strong>{{ rodar.2 }}</p>
+    </div>
+
+    <section class="dx-bloque">
+      <h3 class="dp-marca-titulo">Qué revisar</h3>
+      <p class="dp-texto">{{ f.que_hacer }}</p>
+      <p class="dx-causa"><strong>Causa usual:</strong> {{ f.causa }}</p>
+    </section>
+
+    {% if lamina %}
+    <a class="dx-enlace dx-lamina enlace-accion" href="{{ url_funciona }}">
+      {% if lamina_mini %}<img src="{{ lamina_mini }}" alt="" width="32" height="32" loading="lazy">{% else %}<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>{% endif %}
+      <span>Ver cómo funciona: {{ lamina.titulo }} <span aria-hidden="true">→</span></span>
+    </a>
+    {% endif %}
+
+    {% include "garaje/motos_publico/_talleres_marca.html" %}
+    </div>
+
+    {% if causas %}
+    <div class="dx-vista" data-dx-vista="completo" hidden>
+      <button type="button" class="volver" data-dx-ir="resumen">
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+        Volver
+      </button>
+      {% if causas.probables %}
+      <section class="dx-bloque">
+        <h3 class="dp-marca-titulo">Lo más probable</h3>
+        {% for c in causas.probables %}<div class="dx-opcion dx-opcion-probable"><p class="dx-opcion-titulo">{{ c.causa }}</p>{% include "garaje/motos_publico/_dx_causa.html" %}</div>{% endfor %}
+      </section>
+      {% endif %}
+      {% if causas.otras %}
+      <section class="dx-bloque">
+        <h3 class="dp-marca-titulo">Otras causas de «{{ causas.sintoma }}»</h3>
+        {% for c in causas.otras %}<details class="dx-opcion"><summary><span>{{ c.causa }}</span><span class="seccion-chevron" aria-hidden="true"></span></summary>{% include "garaje/motos_publico/_dx_causa.html" %}<p class="dx-urgencia"><strong>{{ c.urgencia_info.texto }}.</strong> {{ c.urgencia_info.detalle }}</p></details>{% endfor %}
+      </section>
+      {% endif %}
+    </div>
+    {% endif %}
+
+    {% if libre_activo %}
+    <div class="dx-vista" data-dx-vista="describe" hidden>
+      <button type="button" class="volver" data-dx-ir="resumen">
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+        Volver
+      </button>
+      {% include "garaje/_diag_libre.html" with base=url_diagnostico_base compacto=True %}
+    </div>
+    {% endif %}
+
+    {% if libre_activo or causas %}
+    <div class="dx-pie">
+      {% if libre_activo %}<button type="button" class="btn btn-lava text-xs px-6 py-3" data-dx-ir="describe">Describe la falla</button>{% endif %}
+      {% if causas %}<button type="button" class="btn {% if libre_activo %}btn-borde{% else %}btn-lava{% endif %} text-xs px-6 py-3" data-dx-ir="completo">Diagnóstico completo</button>{% endif %}
+    </div>
+    {% endif %}
+  </div>
+</dialog>

@@ -16,6 +16,7 @@ from django.db import transaction
 from django.db.models import Count, Max, Q
 from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
+from django.utils.text import slugify
 from django.utils import timezone
 from django.views.decorators.http import require_POST
 
@@ -26,6 +27,7 @@ from django.core.exceptions import ValidationError
 
 from metricas.nucleo import registrar_evento
 
+from . import esquemas
 from . import hoja_vida, intervalos
 from .gastos import resumen as resumen_gastos
 from .forms import LecturaForm, MantenimientoForm, MotoForm, validar_documento
@@ -160,7 +162,7 @@ def editar(request, pk):
 @con_motociclista
 @require_POST
 def cambiar_uso(request, pk):
-    """Cambia «¿Cómo la usas?» desde la agenda de la ficha. El plan se calcula al vuelo con el uso: no hay que recalcular nada."""
+    """Cambia «¿Cómo la usas?» desde el tablero de la ficha. El plan se calcula al vuelo con el uso: no hay que recalcular nada."""
     moto = _moto_de(request, pk)   # solo sus motos (sin IDOR)
     valor = request.POST.get("perfil_uso", "")
     opciones = dict(Moto._meta.get_field("perfil_uso").choices)
@@ -170,7 +172,7 @@ def cambiar_uso(request, pk):
         moto.perfil_uso = valor
         moto.save(update_fields=["perfil_uso"])
         messages.success(request, f"Listo: tu plan ahora es para «{opciones[valor].lower()}».")
-    return redirect(f"{moto.get_absolute_url()}#plan")
+    return redirect(f"{moto.get_absolute_url()}#uso-moto")
 
 
 @con_motociclista
@@ -701,6 +703,8 @@ def detalle(request, pk):
         "pyp": pico_placa.resumen(moto),
         "otras_motos": request.motociclista.motos.exclude(pk=moto.pk),
         "despiece": despiece,
+        "url_funciona": esquemas.url_moto(despiece.linea) if despiece else "",
+        "n_esquemas": len(esquemas.de_linea(despiece.linea)) if despiece else 0,
         # Las láminas pesan cientos de KB: el visor las pide aparte (despiece_json) para no frenar la página ni el 3D.
         "piezas_despiece": (piezas_despiece := sorted(set(despiece.laminas.values_list("pieza", flat=True))) if despiece else []),
         # Piloto «Tips y fallas frecuentes» (None con FALLAS_FRECUENTES_ACTIVO apagado)
@@ -722,7 +726,13 @@ def despiece_json(request, pk):
         respuesta = JsonResponse({"guias": {str(p["id"]): p["guia"] for l in datos["laminas"] for p in l["partes"] if p.get("guia")}})
     else:
         registrar_evento(request, "despiece_abierto")
+        # Láminas con esquema interactivo publicado (garaje/esquemas.py): el visor muestra «Ver cómo funciona»
+        interactivas = esquemas.de_linea(despiece.linea)
+        linea_slug = slugify(str(despiece.linea))
         for lamina in datos["laminas"]:
+            e = esquemas.de_figura(despiece.linea, lamina["figura"], lamina.get("codigo"), interactivas)
+            if e:
+                lamina["esquema"] = reverse("garaje:despiece_esquema", args=[linea_slug, e["slug"]])
             for parte in lamina["partes"]:
                 if parte.get("guia"):
                     parte["guia"] = 1  # marca: la guía existe y llega con ?guias=1
@@ -792,16 +802,42 @@ def _base_sobremedida(descripcion):
     return re.sub(r"\s+", " ", re.sub(r"(?i)\b(std|standard|est[aá]ndar|\d[.,]\d{2})\b", " ", sin_modelo)).strip().lower()
 
 
+_CODIGO_MODELO = re.compile(r"(?=.*[A-Z])(?=.*\d)[A-Z0-9]{4,}")
+_MEDIDA = re.compile(r"\d+([.,]\d+)?X\d|^M\d|^\d+([.,]\d+)?(MM|CC|V|W|AH|T|D|L)$")
+
+
+def _otro_modelo(a, b):
+    """'Ventilador ANA125', 'Ventilador ANA150' → 'ANA150': mismo nombre y solo cambia el código del motor o modelo.
+    None si cambia otra cosa (una medida, otra palabra)."""
+    pa, pb = (a or "").upper().split(), (b or "").upper().split()
+    if len(pa) != len(pb) or len(pa) < 2:
+        return None
+    distintas = [(x, y) for x, y in zip(pa, pb) if x != y]
+    if len(distintas) != 1:
+        return None
+    x, y = distintas[0]
+    if all(_CODIGO_MODELO.fullmatch(t) and not _MEDIDA.search(t) for t in (x, y)):
+        return (b or "").split()[pb.index(y)]
+    return None
+
+
 def _unir_variantes(partes):
     """Une las filas que no son una pieza aparte, sino otra referencia de la anterior con el mismo número.
 
     Son las filas sin descripción ("- -", códigos de otras versiones de la moto) y las que solo dicen
-    "x Desde Modelo". Devuelve (piezas, {pk: [{"codigo", "nota"}]}).
+    "x Desde Modelo", las de otro código de motor ("Ventilador ANA150" tras "Ventilador ANA125") y las que repiten
+    número y nombre con otro código (otra versión o año: saldrían dos veces iguales en la lista).
+    Devuelve (piezas, {pk: [{"codigo", "nota"}]}).
     """
-    piezas, alternos = [], {}
+    piezas, alternos, vistas = [], {}, {}
     for p in partes:
         desc = (p.descripcion or "").strip()
         previa = piezas[-1] if piezas else None
+        igual = vistas.get((p.ref, desc.lower())) if desc and not _SIN_DESCRIPCION.fullmatch(desc) else None
+        if igual is not None:
+            if p.codigo != igual.codigo and all(a["codigo"] != p.codigo for a in alternos.get(igual.pk, [])):
+                alternos.setdefault(igual.pk, []).append({"codigo": p.codigo, "nota": "otra referencia"})
+            continue
         if previa is not None and previa.ref == p.ref and _base_sobremedida(previa.descripcion) == _base_sobremedida(desc) \
                 and _base_sobremedida(desc) != desc.lower():
             # Misma pieza en otra sobremedida ("Kit Piston 0.25" después de "Kit Piston Std"): otra referencia
@@ -816,7 +852,13 @@ def _unir_variantes(partes):
             nota = re.sub(r"(?i)^x\s*", "", desc) if _SOLO_MODELO.match(desc) else "otra versión"
             alternos.setdefault(previa.pk, []).append({"codigo": p.codigo, "nota": f"{nota} {anio}" if anio else nota})
             continue
+        otra = _otro_modelo(previa.descripcion, desc) if previa is not None and previa.ref == p.ref else None
+        if otra:
+            # La misma pieza para otra versión del motor ("Ventilador ANA125" y "Ventilador ANA150"): una sola en la lista
+            alternos.setdefault(previa.pk, []).append({"codigo": p.codigo, "nota": f"versión {otra}"})
+            continue
         piezas.append(p)
+        vistas.setdefault((p.ref, desc.lower()), p)
     return piezas, alternos
 
 
@@ -1345,7 +1387,7 @@ def _laminas_base(despiece, sistemas=None):
             # Rótulo del dibujo: el sistema y la moto (como en el pie de un plano técnico)
             rotulo = f"{vista_nombre} · {despiece.linea}"[:90]
             laminas.append({
-                "id": vista_id, "figura": lamina.figura, "nombre": vista_nombre, "pieza": pieza_vista, "diagrama": lamina.diagrama, "moto": str(despiece.linea),
+                "id": vista_id, "figura": lamina.figura, "codigo": esquemas.codigo_figura(lamina.titulo), "nombre": vista_nombre, "pieza": pieza_vista, "diagrama": lamina.diagrama, "moto": str(despiece.linea),
                 "sistema": sistema, "subgrupo": subgrupo,
                 "imagen": (f'{reverse("garaje:diagrama", args=[clave])}?h={diagramas.grupos_a_texto(grupos)}'
                            f'&v={diagramas.version(clave, grupos, usadas, rotulo)}&p={diagramas.usadas_a_texto(usadas)}'

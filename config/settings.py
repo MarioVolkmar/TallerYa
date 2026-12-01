@@ -161,6 +161,9 @@ VAPID_SUBJECT = os.environ.get("VAPID_SUBJECT", "mailto:hola@tallerya.co")
 
 GOOGLE_CLIENT_ID = os.environ.get("GOOGLE_CLIENT_ID", "")
 GOOGLE_CLIENT_SECRET = os.environ.get("GOOGLE_CLIENT_SECRET", "")
+# «Describe la falla» con IA en la nube (apagada en la consola por defecto). La llave solo va en el .env.
+OLLAMA_API_KEY = os.environ.get("OLLAMA_API_KEY", "")
+DIAGNOSTICO_NUBE_MODELO = os.environ.get("DIAGNOSTICO_NUBE_MODELO", "gemma4:31b")
 STORAGES = {
     "default": {"BACKEND": "django.core.files.storage.FileSystemStorage"},
     "staticfiles": {
@@ -168,6 +171,13 @@ STORAGES = {
         else "talleres.estaticos.EstaticosComprimidos",   # WhiteNoise (hash + .gz/.br) y CSS minificado
     },
 }
+
+# Los modelos 3D (~1 MB) se piden con ?v=N, que cambia con cada versión (moto3d/glb.js): el celular los guarda un mes
+# en vez de volver a preguntar por ellos (o bajarlos de nuevo tras cada despliegue).
+def WHITENOISE_ADD_HEADERS_FUNCTION(headers, path, url):
+    if "/garaje/modelos/" in url and url.endswith(".glb"):
+        headers["Cache-Control"] = "public, max-age=2592000"
+
 
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 

@@ -7,7 +7,7 @@
   <p class="etiqueta">Mi taller</p>
   <div class="flex flex-wrap items-end justify-between gap-3 mt-3">
     <h1 class="titulo text-4xl md:text-5xl">Tu <span class="text-lava">perfil</span></h1>
-    {% if taller.activo %}<a href="{{ taller.get_absolute_url }}" class="boton-seccion" target="_blank" rel="noopener">Ver cómo lo ven los moteros →</a>{% endif %}
+    {% if taller.activo %}<a href="{{ taller.get_absolute_url }}" class="enlace-accion" target="_blank" rel="noopener">Ver cómo lo ven los moteros <span aria-hidden="true">→</span></a>{% endif %}
   </div>
   <p class="text-suave mt-2">Un perfil completo, con fotos de tu local y tus trabajos, genera más confianza y más citas.</p>
   {% if mecanicos_activo %}<p class="text-sm mt-2">🛵 ¿También atiendes a domicilio? <a href="{% url 'domicilio:mi_taller' %}" class="boton-texto">Actívalo aquí</a> y sales en Mecánicos a domicilio.</p>{% endif %}

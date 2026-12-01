@@ -44,7 +44,7 @@
 <div class="ih-rejilla">
   <!-- Agenda por días -->
   <section class="papel pt-caja">
-    <header class="pt-caja-cabeza"><h2 class="titulo text-2xl">Agenda</h2><a href="{% url 'talleres:panel' %}#citas" class="pt-enlace">Gestionar citas</a></header>
+    <header class="pt-caja-cabeza"><h2 class="titulo text-2xl">Agenda</h2><a href="{% url 'talleres:panel' %}#citas" class="enlace-accion">Gestionar citas <span aria-hidden="true">→</span></a></header>
     {% for clave, titulo, citas in agenda %}
     <div class="ih-dia ih-dia-{{ clave }}">
       <p class="ih-dia-titulo">{{ titulo }} <span>{{ citas|length }}</span></p>
@@ -95,7 +95,7 @@
 
 {% if foro_activo %}
     <section class="papel pt-caja">
-      <header class="pt-caja-cabeza"><h2 class="titulo text-xl">Preguntas para ti</h2><a href="{% url 'foro:lista' %}" class="pt-enlace">Ir al foro</a></header>
+      <header class="pt-caja-cabeza"><h2 class="titulo text-xl">Preguntas para ti</h2><a href="{% url 'foro:lista' %}" class="enlace-accion">Ir al foro <span aria-hidden="true">→</span></a></header>
       <ul class="pt-foro">
         {% for p in preguntas %}<li><a href="{{ p.get_absolute_url }}"><span>{{ p.titulo }}</span><small>{% if p.n_respuestas %}{{ p.n_respuestas }} respuesta{{ p.n_respuestas|pluralize }}{% else %}Sin respuestas · responde con tu insignia de taller{% endif %}</small></a></li>
         {% empty %}<li class="pt-vacio-chico">No hay preguntas nuevas sobre las marcas que atiendes.</li>{% endfor %}

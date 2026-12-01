@@ -28,7 +28,7 @@
   "vbEscritorio": "0 0 900 320",
   "pasos": [
    {
-    "t": "<b>1 · Reposo.</b> El resorte de cada amortiguador sostiene el peso de la moto y del piloto. La precarga viene en la posición 2 de 5; la subes si llevas parrillero o carga.",
+    "t": "<b>1 · Reposo.</b> El resorte de cada amortiguador sostiene el peso de la moto y del piloto. La precarga (cuánto viene apretado el resorte) viene en la posición 2 de 5; súbela si llevas parrillero o carga, igual en los dos y sin saltar de 1 a 5.",
     "s": {
      "rec": 0,
      "aceite": "quieto",
@@ -76,7 +76,7 @@
     }
    },
    {
-    "t": "<b>5 · La cadena cambia con la tijera.</b> Al subir la tijera, la cadena se tensa. Por eso se mide la holgura con la moto quieta: 25-35 mm. Si pasa de 50 mm, no ruedes.",
+    "t": "<b>5 · La cadena cambia con la tijera.</b> Al subir la tijera, la cadena se tensa. Por eso se le deja holgura: 25-35 mm, medida en el gato central. Si pasa de 50 mm, no ruedes.",
     "s": {
      "rec": 40,
      "aceite": "quieto",
@@ -88,7 +88,7 @@
     }
    },
    {
-    "t": "<b>6 · Bujes gastados o amortiguador vencido.</b> El eje de la tijera baila: la rueda se tuerce en las curvas. Si el amortiguador bota aceite, la moto rebota en cada bache.",
+    "t": "<b>6 · Bujes gastados o amortiguador vencido.</b> La tijera baila en su eje: la rueda se tuerce en las curvas. Si el amortiguador bota aceite, la moto rebota en cada bache.",
     "s": {
      "rec": 20,
      "aceite": "rapido",
@@ -652,7 +652,7 @@
    }
   },
   {
-   "t": "<b>Brazo del freno.</b> Quita el [[14|pasador]], la [[11|tuerca]] y las arandelas, y saca el [[10|tornillo]] y el [[4|brazo]]. Al armar: pasador nuevo, con las puntas dobladas. Sin él, el brazo se suelta y el freno se traba.",
+   "t": "<b>Brazo del freno.</b> En la tijera, quita el [[14|pasador]], la [[11|tuerca]] y las arandelas, y saca el [[10|tornillo]] y el [[4|brazo]]. Al armar: pasador nuevo, con las puntas dobladas. Sin él, el brazo se suelta y el freno se traba.",
    "m": {
     "14": [
      -181,
@@ -681,7 +681,7 @@
    }
   },
   {
-   "t": "<b>Tijera.</b> Soporta la tijera y quita los pernos de abajo de los amortiguadores (fig. F-23). Afloja la [[9|tuerca]], saca el [[5|eje de la tijera]] y baja la [[7|tijera]]. Al armar: eje con grasa y torque del manual de servicio.",
+   "t": "<b>Tijera.</b> Soporta la tijera y quita los pernos de abajo de los amortiguadores (fig. F-23). Quita la [[9|tuerca]], saca el [[5|eje de la tijera]] y baja la [[7|tijera]]. Al armar: eje con grasa y torque del manual de servicio.",
    "m": {
     "9": [
      -80,
@@ -768,7 +768,7 @@
    "sintomas": [
     "Tirones o golpes al acelerar y soltar.",
     "Ruido metálico, peor si está seca.",
-    "Holgura de más de 35 mm aunque la ajustes."
+    "Los tensores llegan al tope y la holgura sigue pasando de 35 mm."
    ],
    "fallas": [
     [
@@ -783,7 +783,7 @@
    "decision": "cambia",
    "porque": "Estirada no se recupera: se cambia junto con el piñón y la corona, porque una cadena nueva en dientes gastados se estira rápido.",
    "dif": "facil",
-   "cuando": "Lubrícala cada 600 km y mide la holgura: 25-35 mm a mitad de camino. No ruedes si pasa de 50 mm.",
+   "cuando": "Lubrícala cada 600 km y mide la holgura: 25-35 mm en el tramo de abajo, entre piñón y corona. No ruedes si pasa de 50 mm.",
    "arrastra": [
     "Cadena floja → canal en el [[6|deslizador]] y latigazos al [[1|guardacadena]]."
    ],
@@ -908,7 +908,7 @@
   "5": {
    "nombre": "Eje de la tijera",
    "cat": "BOLT, SWINGARM PIVOT · 1 pieza",
-   "que": "El perno largo que atraviesa la tijera y el chasis: la tijera gira sobre él.",
+   "que": "El perno largo que atraviesa la tijera y el chasis: la tijera gira sobre él, en unos bujes (casquillos) metidos en ella.",
    "sirve": "Une la [[7|tijera]] al chasis y es el centro donde gira cuando la rueda sube y baja.",
    "sintomas": [
     "La rueda se mueve de lado a lado con la moto en el gato.",
@@ -1208,7 +1208,7 @@
   "10": {
    "nombre": "Tornillo del brazo del freno",
    "cat": "BOLT A, BRAKE STOPPER ARM · 1 pieza",
-   "que": "El tornillo especial que une el [[4|brazo del freno]] a su soporte.",
+   "que": "El tornillo especial que une el [[4|brazo del freno]] a la [[7|tijera]].",
    "sirve": "Es el punto de giro del brazo; tiene un hueco para el [[14|pasador]].",
    "sintomas": [
     "Brazo con juego en su unión."
@@ -1325,7 +1325,7 @@
   "13": {
    "nombre": "Arandela de presión del brazo",
    "cat": "WASHER, SPRING, 10MM · 1 pieza",
-   "que": "La arandela partida de presión que va con la [[11|tuerca]] del brazo del freno.",
+   "que": "La arandela partida de presión de 10 mm del [[10|tornillo]] del brazo del freno.",
    "sirve": "Hace de resorte para que la tuerca no se afloje.",
    "sintomas": [
     "Arandela aplastada, sin la abertura en espiral."
@@ -1430,7 +1430,7 @@
    "p": [
     [
      "5",
-     "El eje se oxida dentro de los bujes de la tijera."
+     "Sin grasa, el eje se oxida y gasta los bujes de la tijera."
     ],
     [
      "7",

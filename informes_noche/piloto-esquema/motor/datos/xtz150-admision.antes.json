@@ -1,0 +1,3082 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · XTZ 150 · fig. 6",
+  "titulo": "Admisión e inyector · XTZ 150",
+  "aviso": "Prototipo local. Dibujos propios; números de la figura 6 del catálogo XTZ150 (BBL1). El cuerpo del acelerador es de la figura 7 y se ve como contexto, con su ficha."
+ },
+ "visor": {
+  "titulo": "Admisión e inyector",
+  "sub": "Figura 6 · 30 números"
+ },
+ "textos": {
+  "pestanasAria": "Vistas de la lámina",
+  "laminaAria": "Dibujo de la admisión de la XTZ 150: caja y filtro de aire, unión con resonador, cuerpo del acelerador como contexto, junta, inyector, múltiple y tobera. Cada número abre la ficha de su pieza.",
+  "introFunciona": "Sigue el aire desde el ducto hasta el cilindro.",
+  "introCadenas": "Una falla pequeña en la admisión se nota en toda la moto.",
+  "introCuando": "Plazos del manual de tu moto.",
+  "laminaTit": "Admisión de la XTZ 150"
+ },
+ "pie": "TallerYa · piloto de esquema · 30-nov-2026 · solo local",
+ "encuadreArmado": [
+  30,
+  -110,
+  880,
+  684.4
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 480 840",
+  "vbEscritorio": "0 0 900 440",
+  "pasos": [
+   {
+    "t": "<b>1 · Moto apagada.</b> Nada se mueve: la [[cuerpo|mariposa]] está cerrada, el inyector no abre y la válvula y el pistón están quietos. En el tablero, 0 rpm y todo en 0 %.",
+    "s": {
+     "rpm": 0,
+     "acel": 0,
+     "aire": 0,
+     "gas": 0,
+     "ralenti": false,
+     "inyecta": false
+    }
+   },
+   {
+    "t": "<b>2 · Ralentí.</b> La mariposa sigue cerrada. El tornillo de aire del cuerpo deja abierto un paso chico al lado: entra poco aire (aprox. 8 %). El inyector da pulsos cortos y el motor queda en ralentí (las rpm exactas, en el manual de servicio).",
+    "s": {
+     "rpm": 1500,
+     "acel": 0,
+     "aire": 0.08,
+     "gas": 0.08,
+     "ralenti": true,
+     "inyecta": true
+    }
+   },
+   {
+    "t": "<b>3 · Aceleras a medias.</b> El cable gira la mariposa: de frente ves que el disco deja un hueco grande. Entra más aire, el computador lo mide y deja el inyector abierto más tiempo: el cono de gasolina crece y suben las rpm.",
+    "s": {
+     "rpm": 4500,
+     "acel": 0.5,
+     "aire": 0.5,
+     "gas": 0.5,
+     "ralenti": false,
+     "inyecta": true
+    }
+   },
+   {
+    "t": "<b>4 · A fondo.</b> La mariposa queda casi horizontal y pasa todo el aire que deja el filtro. Aire y gasolina suben juntos, en la misma proporción: así la mezcla quema bien. Más mezcla en cada vuelta, más fuerza.",
+    "s": {
+     "rpm": 7500,
+     "acel": 1,
+     "aire": 1,
+     "gas": 1,
+     "ralenti": false,
+     "inyecta": true
+    }
+   },
+   {
+    "t": "<b>5 · El filtro trabaja.</b> El aire atraviesa los pliegues del [[16|filtro]] y el polvo se queda del lado de afuera. Al motor solo llega aire limpio; el polvo que pasara rayaría el cilindro y los anillos.",
+    "s": {
+     "rpm": 7500,
+     "acel": 1,
+     "aire": 1,
+     "gas": 1,
+     "ralenti": false,
+     "inyecta": true,
+     "polvo": true,
+     "sucio": 0.3
+    }
+   },
+   {
+    "t": "<b>6 · Filtro tapado.</b> Aceleras a fondo pero por el filtro lleno de mugre pasa poco aire. El computador manda menos gasolina para ese poco aire: menos rpm y menos fuerza; en el día a día tienes que acelerar más para andar igual. Cámbialo a tiempo.",
+    "s": {
+     "rpm": 4800,
+     "acel": 1,
+     "aire": 0.4,
+     "gas": 0.4,
+     "ralenti": false,
+     "inyecta": true,
+     "polvo": true,
+     "sucio": 1
+    }
+   },
+   {
+    "t": "<b>7 · Sueltas el acelerador.</b> El resorte cierra la mariposa sola y la moto vuelve al ralentí. Si la mariposa o el cable se quedan pegados, la moto sigue acelerada: no la uses hasta revisarla.",
+    "s": {
+     "rpm": 1500,
+     "acel": 0,
+     "aire": 0.08,
+     "gas": 0.08,
+     "ralenti": true,
+     "inyecta": true
+    }
+   }
+  ]
+ },
+ "fuentes": {
+  "seguro": [
+   "Catálogo de partes XTZ150 BBL1 (Colombia, 2019), fig. 6 «Admisión 1» (pp. 14-15): números, nombres, cantidades y códigos; fig. 7 «Admisión 2» (p. 16): cuerpo del acelerador.",
+   "Filtro: limpiar cada 3.000 km y cambiar cada 6.000 km; tubo de drenaje en cada servicio: manual del propietario XTZ150 (Incolmotos, rev. may-2025), cuadro general de mantenimiento pp. 6-4 a 6-6."
+  ],
+  "aproximado": [
+   "Forma de las piezas: dibujos propios de TallerYa, no a escala (parten de la admisión de otra moto con inyección).",
+   "Lugar de la tobera, el empaque del inyector y las bandas: plano de la fig. 6; el resonador, el conducto y el respiradero, dibujados en un lugar aproximado.",
+   "Funcionamiento, fallas y orden del desarme: práctica de taller; las rpm del «Cómo funciona» son aproximadas."
+  ],
+  "lista": [
+   "Catálogo de partes XTZ150 BBL1 (2019). Copia local.",
+   "Manual del propietario y garantía XTZ150 (Incolmotos, rev. may-2025). Copia local."
+  ]
+ },
+ "comun": {
+  "atras": [
+   0.5,
+   -0.8
+  ],
+  "sombra": "url(#a8Sombra)",
+  "colores": {
+   "acero": "url(#a8Acero)",
+   "cromo": "url(#a8Acero)",
+   "plastNegro": "url(#a8Plast)",
+   "fibra": "#7a6a52"
+  }
+ },
+ "lamina": "xtz150-admision",
+ "moto": "xtz150-bbl1",
+ "figura": 6,
+ "catalogo": "xtz150-bbl1",
+ "intervalos": "yamaha_xtz_150",
+ "arte": "xtz150-admision",
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30"
+ ],
+ "nombres": {
+  "13": "Caja del filtro",
+  "21": "Manguera de drenaje",
+  "22": "Grapa de la manguera de drenaje",
+  "18": "Sello de la tapa",
+  "16": "Filtro de aire",
+  "25": "Tornillos de la caja",
+  "15": "Tapa de la caja del filtro",
+  "23": "Tornillos de la tapa",
+  "17": "Unión de la caja al cuerpo",
+  "10": "Abrazadera de la unión",
+  "4": "O-ring del múltiple",
+  "2": "Múltiple de admisión",
+  "3": "Pernos del múltiple",
+  "6": "O-ring del inyector",
+  "5": "Inyector",
+  "30": "Tubo de combustible",
+  "8": "Perno del inyector",
+  "1": "Tobera",
+  "7": "Empaque del asiento del inyector",
+  "9": "Junta del múltiple al cuerpo",
+  "11": "Bandas de la junta",
+  "14": "Tuercas de la caja",
+  "19": "Resonador",
+  "20": "Presilla del resonador",
+  "24": "Conducto de entrada",
+  "26": "Tubo respiradero",
+  "27": "Presilla del respiradero (caja)",
+  "28": "Presilla del respiradero (motor)",
+  "29": "Tuerca de resorte",
+  "cuerpo": "Cuerpo del acelerador"
+ },
+ "ordenChips": [],
+ "ocultas": [],
+ "piezas": [
+  {
+   "id": "13",
+   "n": "13",
+   "comun": "caja",
+   "p": {
+    "x": 650,
+    "y": 320,
+    "w": 420,
+    "h": 196,
+    "rx": 40,
+    "prof": 30,
+    "cara": "url(#a8Caja)"
+   },
+   "anc": [
+    790,
+    250
+   ],
+   "et": [
+    0,
+    -42
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "21",
+   "n": "21",
+   "comun": "manguera",
+   "p": {
+    "x": 832,
+    "y": 226,
+    "puntos": [
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      -34
+     ]
+    ],
+    "g": 16
+   },
+   "anc": [
+    836,
+    210
+   ],
+   "et": [
+    22,
+    -14
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "22",
+   "n": "22",
+   "comun": "abrazadera",
+   "p": {
+    "x": 832,
+    "y": 228,
+    "r": 8,
+    "giro": 0
+   },
+   "anc": [
+    832,
+    228
+   ],
+   "et": [
+    26,
+    8
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "18",
+   "n": "18",
+   "arte": "arteSellos",
+   "anc": [
+    505,
+    340
+   ],
+   "et": [
+    -22,
+    0
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "16",
+   "n": "16",
+   "arte": "arteFiltro",
+   "anc": [
+    650,
+    360
+   ],
+   "et": [
+    0,
+    0
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "25",
+   "n": "25",
+   "comun": "tornillo",
+   "p": {
+    "x": 884,
+    "y": 280,
+    "cabeza": 7,
+    "largo": 24,
+    "d": 6,
+    "brida": 9,
+    "copias": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      96
+     ]
+    ]
+   },
+   "anc": [
+    884,
+    280
+   ],
+   "et": [
+    0,
+    -22
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "15",
+   "n": "15",
+   "comun": "caja",
+   "p": {
+    "x": 640,
+    "y": 372,
+    "w": 400,
+    "h": 146,
+    "rx": 34,
+    "prof": 20,
+    "tapa": 12,
+    "cara": "url(#a8Tapa)"
+   },
+   "anc": [
+    700,
+    400
+   ],
+   "et": [
+    0,
+    0
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "23",
+   "n": "23",
+   "comun": "tornillo",
+   "p": {
+    "x": 640,
+    "y": 372,
+    "cabeza": 5,
+    "largo": 18,
+    "d": 5,
+    "copias": [
+     [
+      -180,
+      -55
+     ],
+     [
+      180,
+      -55
+     ],
+     [
+      -180,
+      58
+     ],
+     [
+      60,
+      64
+     ],
+     [
+      180,
+      58
+     ]
+    ]
+   },
+   "anc": [
+    820,
+    317
+   ],
+   "et": [
+    16,
+    -12
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "17",
+   "n": "17",
+   "comun": "ducto",
+   "p": {
+    "x": 0,
+    "y": 0,
+    "puntos": [
+     [
+      470,
+      300
+     ],
+     [
+      440,
+      268
+     ],
+     [
+      410,
+      214
+     ]
+    ],
+    "r0": 30,
+    "r1": 23,
+    "cara": "#2a2a2a"
+   },
+   "anc": [
+    442,
+    268
+   ],
+   "et": [
+    16,
+    28
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "comun": "abrazadera",
+   "p": {
+    "x": 410,
+    "y": 214,
+    "r": 24,
+    "tipo": "tornillo",
+    "giro": -90,
+    "banda": 6
+   },
+   "anc": [
+    410,
+    190
+   ],
+   "et": [
+    -14,
+    -44
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "comun": "placa",
+   "p": {
+    "x": 150,
+    "y": 252,
+    "contorno": [
+     [
+      -30,
+      -2
+     ],
+     [
+      30,
+      -2
+     ],
+     [
+      30,
+      2
+     ],
+     [
+      -30,
+      2
+     ]
+    ],
+    "material": "caucho",
+    "copias": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      17
+     ]
+    ]
+   },
+   "anc": [
+    150,
+    252
+   ],
+   "et": [
+    -70,
+    30
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "arte": "arteMultiple",
+   "anc": [
+    168,
+    214
+   ],
+   "et": [
+    40,
+    36
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "comun": "tornillo",
+   "p": {
+    "x": 126,
+    "y": 246,
+    "cabeza": 6,
+    "largo": 26,
+    "d": 6,
+    "brida": 8,
+    "copias": [
+     [
+      0,
+      0
+     ],
+     [
+      48,
+      0
+     ]
+    ],
+    "tipo": "allen"
+   },
+   "anc": [
+    126,
+    246
+   ],
+   "et": [
+    -40,
+    -10
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "comun": "oring",
+   "p": {
+    "x": 186,
+    "y": 194,
+    "r": 6,
+    "g": 2
+   },
+   "anc": [
+    186,
+    194
+   ],
+   "et": [
+    -30,
+    10
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "arte": "arteInyector5",
+   "anc": [
+    186,
+    150
+   ],
+   "et": [
+    -44,
+    -6
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "30",
+   "n": "30",
+   "comun": "manguera",
+   "p": {
+    "x": 186,
+    "y": 112,
+    "puntos": [
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      -30
+     ],
+     [
+      56,
+      -46
+     ],
+     [
+      110,
+      -42
+     ]
+    ],
+    "g": 7,
+    "color": "#333"
+   },
+   "anc": [
+    250,
+    70
+   ],
+   "et": [
+    0,
+    -18
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "comun": "tornillo",
+   "p": {
+    "x": 212,
+    "y": 172,
+    "cabeza": 6,
+    "largo": 22,
+    "d": 6,
+    "brida": 8
+   },
+   "anc": [
+    212,
+    172
+   ],
+   "et": [
+    28,
+    0
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "1",
+   "n": "1",
+   "arte": "arteTobera",
+   "anc": [
+    150,
+    260
+   ],
+   "et": [
+    -40,
+    40
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "comun": "placa",
+   "p": {
+    "x": 186,
+    "y": 202,
+    "contorno": [
+     [
+      -13,
+      -3
+     ],
+     [
+      13,
+      -3
+     ],
+     [
+      13,
+      3
+     ],
+     [
+      -13,
+      3
+     ]
+    ],
+    "huecos": [
+     [
+      0,
+      0,
+      5
+     ]
+    ],
+    "material": "fibra"
+   },
+   "anc": [
+    186,
+    202
+   ],
+   "et": [
+    34,
+    10
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "comun": "ducto",
+   "p": {
+    "x": 0,
+    "y": 0,
+    "puntos": [
+     [
+      250,
+      190
+     ],
+     [
+      294,
+      190
+     ]
+    ],
+    "r0": 30,
+    "r1": 30,
+    "boca": false,
+    "cara": "#2a2e31",
+    "lado": "#1b1e20"
+   },
+   "anc": [
+    272,
+    214
+   ],
+   "et": [
+    0,
+    40
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "11a",
+   "n": "11",
+   "arte": "arteBanda1",
+   "anc": [
+    256,
+    155
+   ],
+   "et": [
+    -10,
+    -40
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "11b",
+   "n": "11",
+   "arte": "arteBanda2",
+   "anc": [
+    286,
+    155
+   ],
+   "et": [
+    10,
+    -40
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "14",
+   "n": "14",
+   "comun": "tuerca",
+   "p": {
+    "x": 884,
+    "y": 292,
+    "r": 5,
+    "alto": 4,
+    "copias": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      48
+     ],
+     [
+      0,
+      96
+     ]
+    ]
+   },
+   "anc": [
+    884,
+    292
+   ],
+   "et": [
+    0,
+    24
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "19",
+   "n": "19",
+   "comun": "caja",
+   "p": {
+    "x": 452,
+    "y": 206,
+    "w": 40,
+    "h": 26,
+    "rx": 8,
+    "prof": 6,
+    "cara": "url(#a8Plast)"
+   },
+   "anc": [
+    452,
+    206
+   ],
+   "et": [
+    24,
+    -36
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "20",
+   "n": "20",
+   "comun": "abrazadera",
+   "p": {
+    "x": 448,
+    "y": 228,
+    "r": 6,
+    "giro": 0
+   },
+   "anc": [
+    448,
+    228
+   ],
+   "et": [
+    -34,
+    6
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "24",
+   "n": "24",
+   "comun": "ducto",
+   "p": {
+    "x": 0,
+    "y": 0,
+    "puntos": [
+     [
+      600,
+      228
+     ],
+     [
+      600,
+      186
+     ]
+    ],
+    "r0": 15,
+    "r1": 20,
+    "cara": "url(#a8Plast)"
+   },
+   "anc": [
+    600,
+    196
+   ],
+   "et": [
+    0,
+    -34
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "26",
+   "n": "26",
+   "comun": "manguera",
+   "p": {
+    "x": 446,
+    "y": 404,
+    "puntos": [
+     [
+      0,
+      0
+     ],
+     [
+      -46,
+      22
+     ],
+     [
+      -76,
+      58
+     ]
+    ],
+    "g": 9
+   },
+   "anc": [
+    410,
+    430
+   ],
+   "et": [
+    -34,
+    0
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "27",
+   "n": "27",
+   "comun": "abrazadera",
+   "p": {
+    "x": 446,
+    "y": 404,
+    "r": 6,
+    "giro": 0
+   },
+   "anc": [
+    446,
+    404
+   ],
+   "et": [
+    26,
+    22
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "28",
+   "n": "28",
+   "comun": "abrazadera",
+   "p": {
+    "x": 370,
+    "y": 462,
+    "r": 6,
+    "giro": 0
+   },
+   "anc": [
+    370,
+    462
+   ],
+   "et": [
+    -28,
+    14
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "29",
+   "n": "29",
+   "comun": "tuerca",
+   "p": {
+    "x": 700,
+    "y": 436,
+    "r": 5,
+    "alto": 4
+   },
+   "anc": [
+    700,
+    436
+   ],
+   "et": [
+    10,
+    30
+   ],
+   "vis": "exp"
+  }
+ ],
+ "pasos": [
+  {
+   "t": "<b>Tapa de la caja.</b> Moto apagada y fría. Sueltas los cinco [[23|tornillos]] de la [[15|tapa]] (uno entra en la [[29|tuerca de resorte]]) y la sacas recta, sin forzarla.",
+   "m": {
+    "23": [
+     0,
+     340
+    ],
+    "29": [
+     0,
+     350
+    ],
+    "15": [
+     0,
+     330
+    ]
+   }
+  },
+  {
+   "t": "<b>Filtro y sello.</b> Sacas el [[16|filtro]] sin sacudirlo dentro de la caja, para que la mugre no caiga hacia el lado limpio, Mira si el [[18|sello de la tapa]] está duro, cortado o fuera de su canal.",
+   "m": {
+    "16": [
+     0,
+     170
+    ],
+    "18": [
+     -19,
+     -277
+    ]
+   }
+  },
+  {
+   "t": "<b>Tubo de drenaje.</b> Sueltas la [[22|presilla]] y sacas el [[21|drenaje de la caja]] para vaciarlo y limpiarlo; si trae agua o aceite, revisa también el filtro.",
+   "m": {
+    "22": [
+     29,
+     -24
+    ],
+    "21": [
+     42,
+     -61
+    ]
+   }
+  },
+  {
+   "t": "<b>Tubo respiradero.</b> Sueltas las presillas [[27|de la caja]] y [[28|del motor]] y sacas el [[26|tubo respiradero]]. Si escurre aceite, anótalo: viene del motor.",
+   "m": {
+    "27": [
+     -30,
+     40
+    ],
+    "28": [
+     -54,
+     54
+    ],
+    "26": [
+     -36,
+     42
+    ]
+   }
+  },
+  {
+   "t": "<b>Unión y resonador.</b> Aflojas la [[10|brida]] (sin sacarle el tornillo) y separas la [[17|unión]] del cuerpo del acelerador. Sueltas la [[20|presilla]] y sacas el [[19|resonador]]. Tapa la boca del cuerpo con un trapo limpio.",
+   "m": {
+    "10": [
+     3,
+     -124
+    ],
+    "17": [
+     35,
+     -50
+    ],
+    "20": [
+     10,
+     -70
+    ],
+    "19": [
+     66,
+     -109
+    ]
+   }
+  },
+  {
+   "t": "<b>Caja del filtro.</b> Sacas los dos [[25|tornillos]] de montaje (entran en las [[14|tuercas]] de la caja) y retiras la [[13|caja]] con su [[24|conducto]].",
+   "m": {
+    "25": [
+     63,
+     2
+    ],
+    "14": [
+     30,
+     30
+    ],
+    "13": [
+     -11,
+     -8
+    ],
+    "24": [
+     -11,
+     -8
+    ]
+   }
+  },
+  {
+   "t": "<b>Inyector.</b> Motor frío, sin chispas ni llamas, trapo debajo y presión de gasolina quitada (manual de servicio). Sueltas conector y [[30|tubo]], el [[8|tornillo]] y sacas el [[5|inyector completo]]. Al armar: [[6|o-ring]] y [[7|empaque]] nuevos; revisa que no gotee antes de prender.",
+   "m": {
+    "30": [
+     32,
+     -88
+    ],
+    "8": [
+     72,
+     -43
+    ],
+    "5": [
+     -102,
+     -117
+    ],
+    "6": [
+     -80,
+     -109
+    ],
+    "7": [
+     -59,
+     -66
+    ]
+   }
+  },
+  {
+   "t": "<b>Junta.</b> Aflojas las dos [[11|bandas]], corres el cuerpo del acelerador hacia atrás (cable y conector siguen puestos) y sacas la [[9|junta]] de caucho. Si está rajada, va nueva.",
+   "m": {
+    "11a": [
+     -20,
+     -80
+    ],
+    "11b": [
+     20,
+     -80
+    ],
+    "9": [
+     0,
+     96
+    ]
+   }
+  },
+  {
+   "t": "<b>Múltiple y tobera.</b> Sacas los dos [[3|tornillos allen]]: sale el [[2|múltiple]] y, debajo, la [[1|tobera]] con sus dos [[4|o-rings]]. Tapa la entrada de la culata. Al armar: o-rings nuevos y apriete del manual de servicio.",
+   "m": {
+    "3": [
+     -4,
+     47
+    ],
+    "2": [
+     -62,
+     -29
+    ],
+    "1": [
+     -74,
+     45
+    ],
+    "4": [
+     -150,
+     0
+    ]
+   }
+  }
+ ],
+ "textoArmado": "<b>Armado.</b> El aire entra por el [[24|conducto]] a la [[13|caja]], pasa por el [[16|filtro]], sigue por la [[17|unión]] al cuerpo del acelerador, cruza la [[9|junta]] y baja por el [[2|múltiple]] y la [[1|tobera]] a la culata; en el múltiple, el [[5|inyector de gasolina]] le pone la gasolina.",
+ "fichas": {
+  "2": {
+   "nombre": "Múltiple de admisión",
+   "cat": "MULTIPLE · 1 pieza",
+   "que": "El codo de aluminio que va de la [[9|junta]] a la [[1|tobera]] de la culata, con el asiento del [[5|inyector de gasolina]].",
+   "corto": "Lleva el aire desde el cuerpo del acelerador hasta la entrada del motor y sostiene el inyector. Es un codo de aluminio que se atornilla a la culata.",
+   "sirve": "Lleva el aire hasta la válvula de admisión y sostiene el [[5|inyector de gasolina]].",
+   "sintomas": [
+    "El ralentí es inestable y se oye un silbido.",
+    "Ves una grieta o una unión que sopla."
+   ],
+   "fallas": [
+    [
+     "calor",
+     "Los o-rings de la tobera se cocinan con el calor del motor."
+    ],
+    [
+     "golpe",
+     "Una caída lo puede rajar."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "El múltiple dura: lo que se cambia son los [[4|o-rings]] de la tobera cada vez que se suelta.",
+   "dif": "taller",
+   "cuando": "Solo se suelta si hay una falla o se trabaja la culata.",
+   "arrastra": [
+    "Unión que sopla → entra aire falso y el ralentí sube y baja."
+   ],
+   "conecta": [
+    "1",
+    "4",
+    "3",
+    "5",
+    "9"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 6 (pp. 14-15)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "2SB-E3585-01",
+   "rodar": "pronto"
+  },
+  "4": {
+   "nombre": "O-rings de la tobera",
+   "cat": "ANILLO O · 2 piezas",
+   "que": "Los dos anillos de caucho que sellan la [[1|tobera]]: uno contra la culata y otro contra el [[2|múltiple]].",
+   "corto": "Sellan las dos caras de la tobera para que no entre aire sin medir. Son anillos de caucho que van nuevos en cada desarme.",
+   "sirve": "Sellan la [[1|tobera]] por sus dos caras: así todo el aire que llega al motor pasó por el cuerpo del acelerador.",
+   "sintomas": [
+    "Al soltar el múltiple, ves el o-ring aplastado o partido.",
+    "Ralentí inestable o silbido (aire falso)."
+   ],
+   "fallas": [
+    [
+     "calor",
+     "Con el calor se aplasta y pierde elasticidad."
+    ],
+    [
+     "edad",
+     "Se reseca y se parte."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "El caucho no se repara: van nuevos cada vez que sueltas el múltiple.",
+   "dif": "taller",
+   "cuando": "Cámbialo cada vez que separes esas dos piezas.",
+   "arrastra": [
+    "O-ring roto → entra aire falso entre el múltiple y la culata."
+   ],
+   "conecta": [
+    "1",
+    "2"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 6 (pp. 14-15)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "93210-30611",
+   "rodar": "pronto"
+  },
+  "3": {
+   "nombre": "Tornillos allen del múltiple",
+   "cat": "TORNILLO ALLEN · 2 piezas",
+   "que": "Los dos tornillos allen que sujetan el [[2|múltiple]] y la [[1|tobera]] a la culata.",
+   "corto": "Mantienen el múltiple de admisión bien asentado, para que no entre aire por su junta. Son los tornillos que lo sujetan en la entrada del motor.",
+   "sirve": "Mantienen la pieza firme y en su sitio, con la presión justa.",
+   "sintomas": [
+    "Ves la pieza floja o con juego.",
+    "Un tornillo tiene la cabeza redondeada o le falta."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Si se aprietan de más, la rosca se estira o se barre; si quedan flojos, la pieza vibra y se suelta."
+    ],
+    [
+     "humedad",
+     "El óxido los pega y la cabeza se daña al soltarlos."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si la rosca y la cabeza están sanas, se vuelven a poner. Si están barridos u oxidados, van nuevos. Al armar, apriétalos parejo, alternando y con el torque del manual de servicio: no a ojo.",
+   "dif": "facil",
+   "cuando": "Al armar: torque del manual de servicio.",
+   "arrastra": [
+    "Tornillo flojo → la pieza vibra y se daña la rosca de su base."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 6 (pp. 14-15)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "91312-06025",
+   "rodar": "pronto",
+   "hazlo": {
+    "herr": "Llave o copa del tamaño del tornillo (y de torque si es del motor)",
+    "min": 10
+   }
+  },
+  "5": {
+   "nombre": "Inyector",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 6 (pp. 14-15)."
+    ],
+    [
+     "ap",
+     "Función y fallas: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "que": "El inyector completo: la válvula eléctrica que rocía la gasolina en el [[2|múltiple]], con su acople para el [[30|tubo de combustible]] y su [[6|o-ring]].",
+   "corto": "Rocía la gasolina dentro del múltiple en pulsos cortos que manda el computador. Se pide completo, con su o-ring.",
+   "sirve": "Pone la gasolina en el aire que va al motor: el computador lo abre más o menos tiempo según el aire que entra.",
+   "sintomas": [
+    "La moto tironea o falla al acelerar.",
+    "Cuesta prenderla en frío.",
+    "Huele a gasolina cerca del inyector."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "La punta se tapa con residuos de la gasolina y el rocío sale chorreado."
+    ],
+    [
+     "maluso",
+     "Un golpe o un mal montaje parte el acople o corta el o-ring."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Primero se prueba en el taller (rocío y caudal) y se limpia; si no mejora, va nuevo. La prueba y sus valores: manual de servicio.",
+   "dif": "taller",
+   "cuando": "Solo si la moto falla al acelerar o huele a gasolina.",
+   "conecta": [
+    "2",
+    "6",
+    "7",
+    "8",
+    "30"
+   ],
+   "arrastra": [
+    "Punta tapada → rocío chorreado → la moto tironea al acelerar."
+   ],
+   "hazlo": {
+    "herr": "Copa, trapo y extintor a la mano",
+    "min": 25
+   },
+   "cat": "INYECTOR · 1 pieza",
+   "codigo": "2SB-E3770-00"
+  },
+  "6": {
+   "nombre": "O-ring del inyector",
+   "cat": "ANILLO O · 1 pieza",
+   "que": "El anillo de caucho de la punta del [[5|inyector de gasolina]], que sella contra el [[2|múltiple]].",
+   "corto": "Sella la unión del inyector para que no se escape gasolina ni se cuele aire o mugre. Es un anillito de caucho que se cambia cuando queda duro o cortado.",
+   "sirve": "Sella la punta del [[5|inyector de gasolina]] en el múltiple: sin él entra aire falso.",
+   "sintomas": [
+    "Hay humedad, gotas o mugre pegada en la unión.",
+    "El motor aspira aire falso: ralentí inestable."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se endurece y se aplana con los años; deja de sellar."
+    ],
+    [
+     "calor",
+     "El calor del motor lo reseca y lo agrieta."
+    ],
+    [
+     "maluso",
+     "Se corta si se monta seco o torcido."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "El caucho no se repara. Cada vez que lo sueltes, va uno nuevo. Móntalo untado con el lubricante que indique el manual.",
+   "dif": "taller",
+   "cuando": "Cámbialo cada vez que desarmes esa unión.",
+   "arrastra": [
+    "O-ring vencido → fuga o entrada de aire en la unión."
+   ],
+   "conecta": [
+    "5",
+    "2"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 6 (pp. 14-15)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "5CA-E4147-00",
+   "rodar": "no"
+  },
+  "30": {
+   "nombre": "Tubo de combustible",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 6 (pp. 14-15)."
+    ],
+    [
+     "ap",
+     "Función y fallas: práctica de taller."
+    ],
+    [
+     "ok",
+     "Ref. 30: el catálogo en español dice «ANILLO DE ESPACIADOR» (mala traducción); en inglés, «PIPE, FUEL 1» (tubo de combustible)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "que": "El tubo que lleva la gasolina con presión desde la manguera que baja del tanque hasta el [[5|inyector de gasolina]], con su acople rápido.",
+   "corto": "Lleva la gasolina con presión hasta el inyector. Es un tubo con acople rápido que se suelta con el motor frío y sin presión.",
+   "sirve": "Lleva la gasolina con presión de la bomba al [[5|inyector de gasolina]] sin fugas.",
+   "sintomas": [
+    "Olor a gasolina cerca del inyector.",
+    "Humedad en el acople o el tubo rajado."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Se reseca y se raja."
+    ],
+    [
+     "maluso",
+     "El acople se fuerza al soltarlo y se parte la traba."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Con fuga o rajado va nuevo: es gasolina con presión junto al motor. Presión de la bomba: manual de servicio.",
+   "dif": "taller",
+   "cuando": "Revísalo en cada servicio: sin olor ni humedad en el acople.",
+   "conecta": [
+    "5"
+   ],
+   "arrastra": [
+    "Acople que gotea → gasolina sobre el motor caliente → riesgo de incendio."
+   ],
+   "hazlo": {
+    "herr": "A mano, trapo y extintor a la mano",
+    "min": 10
+   },
+   "cat": "ANILLO DE ESPACIADOR · 1 pieza",
+   "codigo": "B0L-E3971-00"
+  },
+  "8": {
+   "nombre": "Tornillo del inyector",
+   "cat": "TORNILLO DE REBORDE · 1 pieza",
+   "que": "El tornillo que sujeta el [[5|inyector de gasolina]] en su asiento del [[2|múltiple]].",
+   "corto": "Sostiene firme el inyector en su puesto, con el apriete justo, para que no se mueva ni deje escapar gasolina. Es el tornillo que lo asegura en la admisión.",
+   "sirve": "Mantiene el [[5|inyector completo]] firme en su asiento, con la presión justa.",
+   "sintomas": [
+    "El inyector queda flojo o con juego en su asiento.",
+    "El tornillo tiene la cabeza redondeada."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretado de más, la rosca se estira o se barre; flojo, el inyector vibra y deja pasar aire."
+    ],
+    [
+     "humedad",
+     "El óxido lo pega y la cabeza se daña al soltarlo."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si la rosca y la cabeza están sanas, se vuelve a poner; si está barrido u oxidado, va nuevo. Al armar, el torque del manual de servicio: no a ojo.",
+   "dif": "facil",
+   "cuando": "Al armar: o-ring y empaque nuevos, y el tornillo al torque del manual de servicio.",
+   "arrastra": [
+    "Tornillo flojo → la pieza vibra y se daña la rosca de su base."
+   ],
+   "conecta": [
+    "5",
+    "7",
+    "2"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 6 (pp. 14-15)."
+    ],
+    [
+     "ok",
+     " con el torque del manual de servicio: manual de servicio XTZ 150, «Cuerpo del acelerador e inyector» (PDF p. 79-82, impresas 5-23 a 5-26)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "95812-06030",
+   "rodar": "no",
+   "hazlo": {
+    "herr": "Llave o copa del tamaño del tornillo (y de torque si es del motor)",
+    "min": 10
+   }
+  },
+  "13": {
+   "nombre": "Caja del filtro",
+   "cat": "CAJA FILTRO DEL AIRE 1 · 1 pieza · también en el kit ref. 12 (filtro de aire completo, B0L-E4410-00)",
+   "que": "La caja negra de plástico, con el filtro adentro.",
+   "corto": "Guarda el filtro y lleva el aire ya limpio hacia el motor. Es la caja negra de plástico de la entrada de aire, con el filtro adentro.",
+   "sirve": "Guarda el [[16|filtro]] y lleva el aire limpio hacia la [[17|unión]].",
+   "sintomas": [
+    "Ves la caja rajada o un tornillo de montaje suelto.",
+    "Hay aceite dentro de la caja."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "Una caída la raja y entra aire sin filtrar."
+    ],
+    [
+     "maluso",
+     "Tornillos apretados de más rompen las orejas de montaje."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si está rajada, se cambia: un parche no aguanta el calor y la vibración.",
+   "dif": "taller",
+   "cuando": "Revísala cada vez que cambies el filtro.",
+   "arrastra": [
+    "Caja rajada → entra polvo directo al [[cuerpo|cuerpo del acelerador]]."
+   ],
+   "conecta": [
+    "15",
+    "17",
+    "16",
+    "24",
+    "21",
+    "14"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 6 (pp. 14-15)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "B0L-E4411-00",
+   "rodar": "sigue"
+  },
+  "15": {
+   "nombre": "Tapa de la caja del filtro",
+   "cat": "TAPA CAJA DEL FILTRO 1 · 1 pieza · también en el kit ref. 12 (filtro de aire completo, B0L-E4410-00)",
+   "que": "La tapa de la caja, la que miras desde el lado izquierdo, con cinco tornillos.",
+   "corto": "Cierra la caja del filtro y sostiene el tubito de drenaje. Es la tapa que ves por el lado izquierdo y que se abre para revisar o cambiar el filtro.",
+   "sirve": "Cierra el costado de la caja para que solo entre aire por el [[24|conducto]].",
+   "sintomas": [
+    "La tapa no cierra parejo o le falta un tornillo.",
+    "Ves polvo en el lado limpio del filtro."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Si la cierras con el sello mal puesto, queda una rendija y entra polvo."
+    ],
+    [
+     "golpe",
+     "Se raja en una caída."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se vuelve a poner si no está rajada. Revisa que el sello asiente parejo antes de apretar.",
+   "dif": "facil",
+   "cuando": "Se abre para limpiar el filtro cada 3.000 km y para cambiarlo cada 6.000 km.",
+   "arrastra": [
+    "Tapa mal cerrada → polvo en el [[16|filtro]] por el lado limpio."
+   ],
+   "conecta": [
+    "13",
+    "23",
+    "18",
+    "29"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 6 (pp. 14-15)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ok"
+   },
+   "codigo": "B0L-E4412-00",
+   "rodar": "pronto",
+   "hazlo": {
+    "herr": "Destornillador de estrella",
+    "min": 15
+   }
+  },
+  "17": {
+   "nombre": "Unión de la caja al cuerpo",
+   "cat": "UNION DEL FILTRO DEL AIRE 1 · 1 pieza · también en el kit ref. 12 (filtro de aire completo, B0L-E4410-00)",
+   "que": "El fuelle de caucho que une la [[13|caja]] con el cuerpo del acelerador; lleva el [[19|resonador]] encima.",
+   "corto": "Lleva el aire limpio al motor y aguanta la vibración sin rajarse. Es el fuelle de caucho arrugado que une la caja del filtro con el cuerpo del acelerador.",
+   "sirve": "Lleva el aire limpio al [[cuerpo|cuerpo del acelerador]] y aguanta la vibración del motor sin rajarse.",
+   "sintomas": [
+    "Ves grietas en los pliegues del caucho al doblarlo con la mano.",
+    "Hay polvo en la boca del cuerpo del acelerador, después del filtro."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se reseca con el calor y se raja en los pliegues."
+    ],
+    [
+     "maluso",
+     "La [[10|abrazadera]] apretada de más lo corta."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si tiene una grieta, se cambia: por ahí entra aire sin filtrar.",
+   "dif": "facil",
+   "cuando": "Revísala con cada cambio de filtro.",
+   "arrastra": [
+    "Unión rajada → entra aire sin filtrar que raya el cilindro y los anillos."
+   ],
+   "conecta": [
+    "13",
+    "10",
+    "19"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 6 (pp. 14-15)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "B0L-E4453-00",
+   "rodar": "pronto",
+   "hazlo": {
+    "herr": "Destornillador de estrella",
+    "min": 15
+   }
+  },
+  "16": {
+   "nombre": "Filtro de aire",
+   "cat": "ELEMENTO COMP.FILTRO DE AIRE · 1 pieza · también en el kit ref. 12 (filtro de aire completo, B0L-E4410-00)",
+   "que": "El elemento filtrante que va dentro de la caja, entre la [[15|tapa]] y la [[13|caja]].",
+   "corto": "Atrapa el polvo de la calle antes de que llegue al motor. Es el elemento que va dentro de la caja del filtro.",
+   "sirve": "Atrapa el polvo antes de que llegue al cuerpo del acelerador y al cilindro.",
+   "sintomas": [
+    "La moto pierde fuerza al subir o con pasajero.",
+    "Tienes que acelerar más para andar igual.",
+    "El elemento se ve negro, aceitoso o roto."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se llena de polvo y deja pasar cada vez menos aire."
+    ],
+    [
+     "humedad",
+     "Mojado o empapado de aceite se tapa y se deforma."
+    ],
+    [
+     "maluso",
+     "Limpiado de forma distinta a la del manual, se rompe y deja pasar mugre."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Se limpia cada 3.000 km como indica el manual del propietario y se cambia cada 6.000 km, o antes si está roto o empapado.",
+   "dif": "facil",
+   "cuando": "Límpialo cada 3.000 km y cámbialo cada 6.000 km; más seguido si andas en polvo o barro.",
+   "arrastra": [
+    "Filtro tapado → menos fuerza: tienes que acelerar más.",
+    "Filtro roto → el polvo raya el cilindro."
+   ],
+   "conecta": [
+    "13",
+    "15",
+    "18"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 6 (pp. 14-15)."
+    ],
+    [
+     "ok",
+     "Limpiar cada 3.000 km y cambiar cada 6.000 km: manual del propietario XTZ150 (Incolmotos, rev. may-2025), cuadro general de mantenimiento pp. 6-4 a 6-6."
+    ],
+    [
+     "ap",
+     "Función y fallas: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ok",
+    "cuando": "ok"
+   },
+   "codigo": "2SB-E4450-00",
+   "rodar": "pronto",
+   "hazlo": {
+    "herr": "Destornillador de estrella",
+    "min": 15
+   }
+  },
+  "18": {
+   "nombre": "Sello de la tapa",
+   "cat": "SELLO · 1 pieza · también en el kit ref. 12 (filtro de aire completo, B0L-E4410-00)",
+   "que": "El cordón de caucho que va en el borde de la [[15|tapa]] y la sella contra la [[13|caja]].",
+   "corto": "Sella la tapa contra la caja para que el aire solo entre por el conducto y pase por el filtro. Es un cordón de caucho del contorno de la tapa.",
+   "sirve": "Sella la [[15|tapa]] contra la [[13|caja]]: así el aire solo entra por el [[24|conducto]] y pasa por el [[16|filtro]].",
+   "sintomas": [
+    "Ves polvo en el lado limpio del filtro."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se endurece y deja de sellar."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Duros o partidos, se cambian: si no sellan, el filtro no sirve.",
+   "dif": "facil",
+   "cuando": "Revísalos en cada cambio de filtro.",
+   "arrastra": [
+    "Sello duro → polvo que rodea el filtro y llega al motor."
+   ],
+   "conecta": [
+    "13",
+    "15",
+    "16"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 6 (pp. 14-15)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "2SB-E4452-00",
+   "rodar": "sigue",
+   "hazlo": {
+    "herr": "A mano; sello nuevo",
+    "min": 10
+   }
+  },
+  "23": {
+   "nombre": "Tornillos de la tapa",
+   "cat": "TORNILLO CON RONDONA · 5 piezas · también en el kit ref. 12 (filtro de aire completo, B0L-E4410-00)",
+   "que": "Los cinco tornillos con arandela que cierran la [[15|tapa]] contra la [[13|caja]]; uno entra en la [[29|tuerca de resorte]].",
+   "corto": "Aprietan la tapa de la caja del filtro para que cierre parejo y no entre polvo. Son cinco tornillos con arandela.",
+   "sirve": "Mantienen la pieza firme y en su sitio, con la presión justa.",
+   "sintomas": [
+    "Ves la pieza floja o con juego.",
+    "Un tornillo tiene la cabeza redondeada o le falta."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Si se aprietan de más, la rosca se estira o se barre; si quedan flojos, la pieza vibra y se suelta."
+    ],
+    [
+     "humedad",
+     "El óxido los pega y la cabeza se daña al soltarlos."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si la rosca y la cabeza están sanas, se vuelven a poner. Si están barridos u oxidados, van nuevos. Al armar, apriétalos parejo, alternando y con el torque del manual de servicio: no a ojo.",
+   "dif": "facil",
+   "cuando": "Revísalos cuando desarmes esta parte. Al armar, apriétalos parejo, alternando y con el torque del manual de servicio: no a ojo.",
+   "arrastra": [
+    "Tornillo flojo → la pieza vibra y se daña la rosca de su base."
+   ],
+   "conecta": [
+    "15",
+    "13",
+    "29"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 6 (pp. 14-15)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "97602-05220",
+   "rodar": "sigue",
+   "hazlo": {
+    "herr": "Llave o copa del tamaño del tornillo (y de torque si es del motor)",
+    "min": 10
+   }
+  },
+  "21": {
+   "nombre": "Tubo de drenaje",
+   "cat": "TUBO, DRENAJE · 1 pieza · también en el kit ref. 12 (filtro de aire completo, B0L-E4410-00)",
+   "que": "El tubo del fondo de la [[13|caja]] por donde sale el agua y el aceite que se juntan adentro.",
+   "corto": "Bota el agua y el aceite que se juntan dentro de la caja del filtro, para que no mojen el filtro. Es un tubo corto que cuelga de la caja.",
+   "sirve": "Saca el líquido que se junta en la caja.",
+   "sintomas": [
+    "Está rajado, duro o doblado.",
+    "Gotea agua o aceite por su punta."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se agrieta con los años."
+    ],
+    [
+     "calor",
+     "El calor del motor lo reseca."
+    ],
+    [
+     "maluso",
+     "Se dobla o se pellizca si se monta mal."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutiliza si no está rajado ni tapado.",
+   "dif": "facil",
+   "cuando": "Revísalo y vacíalo en cada servicio; más seguido con lluvia o polvo.",
+   "arrastra": [
+    "Tubo rajado o tapado → el agua se queda en la caja y moja el filtro."
+   ],
+   "conecta": [
+    "13",
+    "22"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 6 (pp. 14-15)."
+    ],
+    [
+     "ok",
+     "Limpiar el tubo de drenaje en cada servicio: manual del propietario XTZ150 (Incolmotos, rev. may-2025), cuadro general de mantenimiento pp. 6-4 a 6-6."
+    ],
+    [
+     "ap",
+     "Función y fallas: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ok"
+   },
+   "codigo": "2SB-E443E-00",
+   "rodar": "sigue",
+   "hazlo": {
+    "herr": "Alicate",
+    "min": 10
+   }
+  },
+  "22": {
+   "nombre": "Presilla del drenaje",
+   "cat": "PRESILLA · 1 pieza · también en el kit ref. 12 (filtro de aire completo, B0L-E4410-00)",
+   "que": "La grapa que sujeta el [[21|drenaje de la caja]] a la caja.",
+   "corto": "Sostiene el tubo de drenaje de la caja del filtro para que no se suelte ni roce con nada. Es la grapa que lo abraza en su sitio.",
+   "sirve": "Mantiene el [[21|drenaje de la caja]] en su sitio para que no se suelte ni roce.",
+   "sintomas": [
+    "La manguera está suelta o se corrió.",
+    "La grapa está floja, oxidada o rota."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Pierde tensión con el calor y los años."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si perdió tensión o está oxidada, va nueva: es barata y evita fugas.",
+   "dif": "facil",
+   "cuando": "Mírala cuando revises la pieza que sujeta.",
+   "arrastra": [
+    "Grapa floja → la manguera se suelta o entra aire."
+   ],
+   "conecta": [
+    "21"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 6 (pp. 14-15)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "90467-12806",
+   "rodar": "sigue",
+   "hazlo": {
+    "herr": "Alicate",
+    "min": 10
+   }
+  },
+  "25": {
+   "nombre": "Tornillos de la caja",
+   "cat": "TORNILLO DE REBORDE · 2 piezas",
+   "que": "Los dos tornillos de reborde que sujetan la [[13|caja]] del filtro; entran en sus [[14|tuercas]].",
+   "corto": "Mantienen la caja del filtro bien sujeta y cerrada, para que no vibre ni se abra una rendija. Son los tornillos que la aseguran en su sitio.",
+   "sirve": "Mantienen la pieza firme y en su sitio, con la presión justa.",
+   "sintomas": [
+    "Ves la pieza floja o con juego.",
+    "Un tornillo tiene la cabeza redondeada o le falta."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Si se aprietan de más, la rosca se estira o se barre; si quedan flojos, la pieza vibra y se suelta."
+    ],
+    [
+     "humedad",
+     "El óxido los pega y la cabeza se daña al soltarlos."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si la rosca y la cabeza están sanas, se vuelven a poner. Si están barridos u oxidados, van nuevos. Al armar, apriétalos parejo, alternando y con el torque del manual de servicio: no a ojo.",
+   "dif": "facil",
+   "cuando": "Revísalos cuando desarmes esta parte. Al armar, apriétalos parejo, alternando y con el torque del manual de servicio: no a ojo.",
+   "arrastra": [
+    "Tornillo flojo → la pieza vibra y se daña la rosca de su base."
+   ],
+   "conecta": [
+    "13",
+    "14"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 6 (pp. 14-15)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "95802-06010",
+   "rodar": "sigue",
+   "hazlo": {
+    "herr": "Llave o copa del tamaño del tornillo (y de torque si es del motor)",
+    "min": 10
+   }
+  },
+  "10": {
+   "nombre": "Brida de la unión",
+   "cat": "BRIDA, MANGUERA · 1 pieza",
+   "que": "La abrazadera de tornillo que aprieta la [[17|unión]] contra el cuerpo del acelerador.",
+   "corto": "Aprieta la unión para que por ahí no se cuele aire sin filtrar ni polvo. Es la abrazadera que ajusta en esta parte de la entrada de aire.",
+   "sirve": "Cierra la unión para que no entre aire ni polvo.",
+   "sintomas": [
+    "La unión está floja o se gira con la mano.",
+    "Hay polvo dentro del ducto, después de la unión."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretada de más corta el caucho; floja, deja pasar aire."
+    ],
+    [
+     "humedad",
+     "El óxido la traba o la parte."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutiliza si el tornillo gira bien y no está oxidada. Al armar, apriétala parejo, sin cortar el caucho.",
+   "dif": "facil",
+   "cuando": "Revísala cada vez que cambies o limpies el filtro.",
+   "arrastra": [
+    "Abrazadera floja → entra aire sin filtrar y se gasta el motor."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 6 (pp. 14-15)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "90450-43805",
+   "rodar": "pronto",
+   "hazlo": {
+    "herr": "Destornillador o alicate",
+    "min": 10
+   }
+  },
+  "1": {
+   "nombre": "Tobera",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 6 (pp. 14-15)."
+    ],
+    [
+     "ap",
+     "Función y fallas: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "que": "La brida de aluminio que va entre la culata y el [[2|múltiple]]; lleva un [[4|o-ring]] de cada lado.",
+   "corto": "Une el múltiple con la entrada de la culata y sella con sus dos o-rings. Es la brida que queda pegada a la culata.",
+   "sirve": "Hace de puente entre el [[2|múltiple]] y la culata: por ella pasa la mezcla hacia la válvula de admisión.",
+   "sintomas": [
+    "Ralentí que sube y baja o un silbido cerca de la culata.",
+    "Hollín o humedad de gasolina en el borde de la brida."
+   ],
+   "fallas": [
+    [
+     "calor",
+     "Los o-rings de sus dos caras se endurecen con el calor del motor y dejan entrar aire falso."
+    ],
+    [
+     "maluso",
+     "Apretada sin los o-rings bien asentados, queda torcida y no sella."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "La brida dura; lo que va nuevo son sus dos [[4|o-rings]] cada vez que se suelta.",
+   "dif": "taller",
+   "cuando": "Solo se suelta si hay entrada de aire falso o se trabaja la culata.",
+   "conecta": [
+    "2",
+    "4",
+    "3"
+   ],
+   "arrastra": [
+    "O-ring de la tobera duro → entra aire falso → ralentí inestable."
+   ],
+   "hazlo": {
+    "herr": "Llave hexagonal (allen) y copa",
+    "min": 20
+   },
+   "cat": "TOBERA · 1 pieza",
+   "codigo": "2SB-E3595-00"
+  },
+  "7": {
+   "nombre": "Empaque del asiento del inyector",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 6 (pp. 14-15)."
+    ],
+    [
+     "ap",
+     "Función y fallas: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "que": "El empaque plano que va entre el asiento del [[5|inyector de gasolina]] y el [[2|múltiple]].",
+   "corto": "Sella el asiento del inyector en el múltiple. Es un empaque plano que va nuevo cada vez que sacas el inyector.",
+   "sirve": "Sella la base del [[5|inyector de gasolina]] contra el [[2|múltiple]] y lo aísla del calor.",
+   "sintomas": [
+    "Silbido o ralentí inestable después de sacar el inyector."
+   ],
+   "fallas": [
+    [
+     "calor",
+     "Se aplasta y se endurece con el calor."
+    ],
+    [
+     "maluso",
+     "Se reutiliza aplastado y deja de sellar."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Una vez apretado queda marcado: va nuevo cada vez que sacas el inyector.",
+   "dif": "taller",
+   "cuando": "Cada vez que saques el inyector.",
+   "conecta": [
+    "5",
+    "2",
+    "8"
+   ],
+   "arrastra": [
+    "Empaque reutilizado → aire falso → ralentí inestable."
+   ],
+   "hazlo": {
+    "herr": "A mano; empaque nuevo",
+    "min": 5
+   },
+   "cat": "EMPAQUE · 1 pieza",
+   "codigo": "3D9-E3556-01"
+  },
+  "9": {
+   "nombre": "Junta del múltiple al cuerpo",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 6 (pp. 14-15)."
+    ],
+    [
+     "ap",
+     "Función y fallas: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "que": "El manguito de caucho que une el [[2|múltiple]] con el cuerpo del acelerador; lo aprietan dos [[11|bandas]].",
+   "corto": "Une el múltiple con el cuerpo del acelerador y aguanta la vibración del motor. Es un manguito de caucho con una banda en cada punta.",
+   "sirve": "Lleva el aire medido del cuerpo del acelerador al [[2|múltiple]] sin dejar entrar aire de afuera, y aísla el cuerpo de la vibración.",
+   "sintomas": [
+    "Ralentí alto o que sube y baja.",
+    "Ves grietas en el caucho al doblarlo con la mano.",
+    "La moto petardea al soltar el acelerador."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se reseca con el calor y se raja."
+    ],
+    [
+     "maluso",
+     "Las bandas apretadas de más lo cortan."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si tiene una grieta, va nueva: por ahí entra aire que el computador no midió.",
+   "dif": "taller",
+   "cuando": "Revísala cuando trabajes la admisión o si el ralentí se vuelve inestable.",
+   "conecta": [
+    "11",
+    "2"
+   ],
+   "arrastra": [
+    "Junta rajada → aire sin medir → mezcla pobre, ralentí inestable y petardeo."
+   ],
+   "hazlo": {
+    "herr": "Destornillador o llave para las bandas",
+    "min": 20
+   },
+   "cat": "JUNTA DE ADMISION 1 · 1 pieza",
+   "codigo": "2SB-E3635-00"
+  },
+  "11": {
+   "nombre": "Bandas de la junta",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 6 (pp. 14-15)."
+    ],
+    [
+     "ap",
+     "Función y fallas: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "que": "Los dos flejes con tornillo que aprietan las puntas de la [[9|junta]]: uno contra el [[2|múltiple]] y otro contra el cuerpo del acelerador.",
+   "corto": "Aprietan la junta en sus dos puntas para que no entre aire. Son flejes metálicos con tornillo.",
+   "sirve": "Aprietan la [[9|junta]] contra el múltiple y contra el cuerpo del acelerador para que no entre aire.",
+   "sintomas": [
+    "La junta gira con la mano o se sale de su sitio.",
+    "El fleje está oxidado o deformado."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretada de más corta el caucho; floja, deja pasar aire."
+    ],
+    [
+     "humedad",
+     "El óxido la debilita."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutiliza si el fleje y el tornillo están sanos. Al armar, apriétala parejo, sin cortar el caucho.",
+   "dif": "media",
+   "cuando": "Cada vez que sueltes la junta.",
+   "conecta": [
+    "9",
+    "2"
+   ],
+   "arrastra": [
+    "Banda floja → aire sin medir → ralentí inestable."
+   ],
+   "hazlo": {
+    "herr": "Destornillador o llave",
+    "min": 5
+   },
+   "cat": "BANDA · 2 piezas",
+   "codigo": "18C-E3575-01"
+  },
+  "14": {
+   "nombre": "Tuercas de la caja",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 6 (pp. 14-15)."
+    ],
+    [
+     "ap",
+     "Función y fallas: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "que": "Las tres tuercas que van encajadas en la [[13|caja]], dos de ellas reciben los [[25|tornillos]] de montaje.",
+   "corto": "Reciben los tornillos que sujetan la caja del filtro a la moto. Van encajadas en el plástico de la caja.",
+   "sirve": "Dan una rosca firme para los [[25|tornillos]] de montaje sin que se barra el plástico de la caja.",
+   "sintomas": [
+    "La caja vibra o queda floja.",
+    "El tornillo gira sin apretar."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretado de más, la tuerca gira o se sale de su encaje."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutilizan; si giran en su encaje o tienen la rosca barrida, van nuevas.",
+   "dif": "facil",
+   "cuando": "Míralas cuando saques la caja.",
+   "conecta": [
+    "25",
+    "13"
+   ],
+   "arrastra": [
+    "Tuerca barrida → la caja queda floja → vibra y se raja."
+   ],
+   "hazlo": {
+    "herr": "Copa",
+    "min": 5
+   },
+   "cat": "TUERCA · 3 piezas · también en el kit ref. 12 (filtro de aire completo, B0L-E4410-00)",
+   "codigo": "B0L-E4439-00"
+  },
+  "19": {
+   "nombre": "Resonador",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 6 (pp. 14-15)."
+    ],
+    [
+     "ap",
+     "Función y fallas: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "que": "La cámara de plástico que va sobre la [[17|unión]], sujeta con su [[20|presilla]].",
+   "corto": "Calma el ruido y las pulsaciones del aire que entra al motor. Es una cámara hueca sobre la unión de la caja.",
+   "sirve": "Amortigua las pulsaciones del aire en la admisión: baja el ruido de succión y ayuda a que el aire llegue parejo.",
+   "sintomas": [
+    "Se oye más fuerte la succión del motor.",
+    "El resonador está suelto, rajado o falta."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "Se raja con un golpe o al desarmar."
+    ],
+    [
+     "maluso",
+     "Se arma sin su presilla y se suelta."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si está rajado o falta, va nuevo: sin él la admisión suena más y puede entrar mugre por la boca.",
+   "dif": "facil",
+   "cuando": "Míralo cuando sueltes la unión.",
+   "conecta": [
+    "17",
+    "20"
+   ],
+   "arrastra": [
+    "Resonador suelto → entra aire por su boca → ruido y mugre en la unión."
+   ],
+   "hazlo": {
+    "herr": "Alicate",
+    "min": 5
+   },
+   "cat": "RESONATOR · 1 pieza · también en el kit ref. 12 (filtro de aire completo, B0L-E4410-00)",
+   "codigo": "B0L-E4877-00"
+  },
+  "20": {
+   "nombre": "Presilla del resonador",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 6 (pp. 14-15)."
+    ],
+    [
+     "ap",
+     "Función y fallas: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "que": "La grapa que sujeta el [[19|resonador]] a la [[17|unión]].",
+   "corto": "Sujeta el resonador en su sitio. Es una grapa elástica.",
+   "sirve": "Mantiene el [[19|resonador]] firme sobre la [[17|unión]].",
+   "sintomas": [
+    "La grapa está floja, oxidada o rota."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Pierde la fuerza del resorte."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si aprieta bien, se vuelve a poner; floja, va nueva.",
+   "dif": "facil",
+   "cuando": "Cada vez que saques el resonador.",
+   "conecta": [
+    "19",
+    "17"
+   ],
+   "arrastra": [
+    "Presilla floja → el resonador se suelta."
+   ],
+   "hazlo": {
+    "herr": "Alicate",
+    "min": 2
+   },
+   "cat": "PRESILLA · 1 pieza · también en el kit ref. 12 (filtro de aire completo, B0L-E4410-00)",
+   "codigo": "90467-20050"
+  },
+  "24": {
+   "nombre": "Conducto de entrada",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 6 (pp. 14-15)."
+    ],
+    [
+     "ap",
+     "Función y fallas: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "que": "La boca de plástico por donde entra el aire a la [[13|caja]] del filtro.",
+   "corto": "Toma el aire de la moto y lo lleva a la caja del filtro. Es la boca de plástico de la parte de arriba de la caja.",
+   "sirve": "Toma el aire por un lugar alto y protegido, lejos del agua y del barro de la rueda.",
+   "sintomas": [
+    "Hojas, barro o un trapo tapando la boca.",
+    "El conducto está rajado o suelto."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se tapa con mugre o con algo guardado debajo del asiento."
+    ],
+    [
+     "golpe",
+     "Se raja al desarmar."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se limpia y se vuelve a poner; rajado, va nuevo.",
+   "dif": "facil",
+   "cuando": "Míralo cada vez que limpies el filtro.",
+   "conecta": [
+    "13"
+   ],
+   "arrastra": [
+    "Conducto tapado → poco aire → la moto pierde fuerza."
+   ],
+   "hazlo": {
+    "herr": "A mano",
+    "min": 5
+   },
+   "cat": "CONDUCTO · 1 pieza · también en el kit ref. 12 (filtro de aire completo, B0L-E4410-00)",
+   "codigo": "1SB-E4437-00"
+  },
+  "26": {
+   "nombre": "Tubo respiradero",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 6 (pp. 14-15)."
+    ],
+    [
+     "ap",
+     "Función y fallas: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "que": "La manguera que lleva los vapores del motor a la [[13|caja]] del filtro, sujeta con la [[27|presilla de la caja]] y la [[28|del motor]].",
+   "corto": "Lleva los vapores del motor a la caja del filtro para que se quemen y no salgan al aire. Es una manguera con una presilla en cada punta.",
+   "sirve": "Saca los vapores de aceite del motor y los manda a la admisión para que se quemen.",
+   "sintomas": [
+    "Aceite en la caja o en el tubo de drenaje.",
+    "La manguera está rajada, dura o suelta.",
+    "Mucho aceite en el drenaje: revisa el nivel del motor."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se reseca y se raja."
+    ],
+    [
+     "calor",
+     "El calor del motor la endurece."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Rajada o dura, va nueva: si se suelta, salen vapores de aceite y entra mugre al motor.",
+   "dif": "facil",
+   "cuando": "Revísala en cada servicio.",
+   "conecta": [
+    "27",
+    "28",
+    "13"
+   ],
+   "arrastra": [
+    "Respiradero suelto → vapor de aceite afuera → mugre y olor."
+   ],
+   "hazlo": {
+    "herr": "Alicate",
+    "min": 10
+   },
+   "cat": "TUBO RESPIRADERO 1 · 1 pieza",
+   "codigo": "B0L-E1166-00"
+  },
+  "27": {
+   "nombre": "Presilla del respiradero (caja)",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 6 (pp. 14-15)."
+    ],
+    [
+     "ap",
+     "Función y fallas: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "que": "La grapa que sujeta el [[26|tubo respiradero]] a la caja.",
+   "corto": "Sujeta el tubo respiradero a la caja. Es una grapa elástica.",
+   "sirve": "Mantiene el [[26|tubo respiradero]] firme en la caja.",
+   "sintomas": [
+    "La grapa está floja u oxidada."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Pierde la fuerza del resorte."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si aprieta bien, se vuelve a poner; floja, va nueva.",
+   "dif": "facil",
+   "cuando": "Cada vez que sueltes el respiradero.",
+   "conecta": [
+    "26"
+   ],
+   "arrastra": [
+    "Presilla floja → el tubo se suelta."
+   ],
+   "hazlo": {
+    "herr": "Alicate",
+    "min": 2
+   },
+   "cat": "PRESILLA · 1 pieza",
+   "codigo": "90467-13800"
+  },
+  "28": {
+   "nombre": "Presilla del respiradero (motor)",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 6 (pp. 14-15)."
+    ],
+    [
+     "ap",
+     "Función y fallas: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "que": "La grapa que sujeta el [[26|tubo respiradero]] al motor.",
+   "corto": "Sujeta el tubo respiradero en el motor. Es una grapa elástica.",
+   "sirve": "Mantiene el [[26|tubo respiradero]] firme en el motor.",
+   "sintomas": [
+    "La grapa está floja u oxidada."
+   ],
+   "fallas": [
+    [
+     "calor",
+     "El calor del motor le quita fuerza."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si aprieta bien, se vuelve a poner; floja, va nueva.",
+   "dif": "facil",
+   "cuando": "Cada vez que sueltes el respiradero.",
+   "conecta": [
+    "26"
+   ],
+   "arrastra": [
+    "Presilla floja → salen vapores de aceite."
+   ],
+   "hazlo": {
+    "herr": "Alicate",
+    "min": 2
+   },
+   "cat": "PRESILLA · 1 pieza",
+   "codigo": "90467-16807"
+  },
+  "29": {
+   "nombre": "Tuerca de resorte",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 6 (pp. 14-15)."
+    ],
+    [
+     "ap",
+     "Función y fallas: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "que": "La tuerca de lámina que se mete a presión en la [[15|tapa]] y recibe uno de sus [[23|tornillos]].",
+   "corto": "Da rosca a un tornillo de la tapa en el plástico. Es una lámina de acero que se encaja a presión.",
+   "sirve": "Da una rosca firme a un [[23|tornillo]] de la tapa sin barrer el plástico.",
+   "sintomas": [
+    "El tornillo gira sin apretar.",
+    "La tuerca se cayó o está oxidada."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretada de más se abre y deja de agarrar."
+    ],
+    [
+     "humedad",
+     "Se oxida."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si se abrió o está oxidada, va nueva: es barata.",
+   "dif": "facil",
+   "cuando": "Mírala cada vez que abras la tapa.",
+   "conecta": [
+    "23",
+    "15"
+   ],
+   "arrastra": [
+    "Tuerca abierta → la tapa queda floja en esa esquina → entra polvo."
+   ],
+   "hazlo": {
+    "herr": "A mano",
+    "min": 2
+   },
+   "cat": "TUERCA DE RESORTE · 1 pieza",
+   "codigo": "90183-05818"
+  },
+  "cuerpo": {
+   "ctx": true,
+   "nombre": "Cuerpo del acelerador",
+   "cat": "Fig. 7 del catálogo: CAJA DE ACELERADOR COMPL. · 1 pieza (trae tornillo, válvula solenoide con su o-ring, juego del tornillo de aire y placa: refs. 2 a 6)",
+   "codigo": "B0L-E3750-00",
+   "que": "El cuerpo de aluminio con la mariposa que abre el cable del acelerador; va entre la [[9|junta]] y la [[17|unión]].",
+   "corto": "Deja pasar más o menos aire al motor según cuánto aceleres, y le avisa al computador para que mande la gasolina justa. El cable del acelerador mueve su mariposa.",
+   "sirve": "Dosifica el aire que entra al motor. Le avisa al computador cuánto abriste, y el computador manda la gasolina justa al [[5|inyector de gasolina]]. Su tornillo de aire fija el paso chico del ralentí.",
+   "sintomas": [
+    "La moto se apaga al soltar el acelerador.",
+    "Ralentí alto o que sube y baja.",
+    "Se prende el testigo del motor."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Se le pega carbón alrededor de la mariposa y el ralentí se desajusta."
+    ],
+    [
+     "maluso",
+     "Lavado con chorro o químicos fuertes, se dañan sus partes eléctricas."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Casi siempre basta con limpiarlo con el limpiador correcto. El tornillo de aire y la válvula solenoide se ajustan o prueban solo con el manual de servicio; si falla, va el conjunto.",
+   "dif": "taller",
+   "cuando": "Límpialo en el taller si el ralentí se vuelve inestable.",
+   "arrastra": [
+    "Mariposa sucia → ralentí inestable y la moto se apaga en los semáforos."
+   ],
+   "conecta": [
+    "9",
+    "17",
+    "10",
+    "11"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Cuerpo del acelerador y lo que trae: catálogo XTZ150 BBL1 (2019, Colombia), fig. 7 (p. 16)."
+    ],
+    [
+     "ap",
+     "Función y fallas: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  }
+ },
+ "cadenas": [
+  {
+   "t": "Filtro sin limpiar",
+   "p": [
+    [
+     "16",
+     "Pasa de los 3.000 km sin limpiarlo o anda mucho en polvo y se tapa."
+    ],
+    [
+     "cuerpo",
+     "Llega poco aire a la mariposa aunque aceleres."
+    ],
+    [
+     "5",
+     "Con menos aire medido, el inyector rocía menos gasolina."
+    ],
+    [
+     "2",
+     "La moto pierde fuerza y tienes que acelerar más para andar igual."
+    ]
+   ]
+  },
+  {
+   "t": "Junta rajada",
+   "p": [
+    [
+     "9",
+     "El caucho se reseca con el calor y se raja."
+    ],
+    [
+     "11",
+     "Aunque aprietes las bandas, la grieta sigue abierta."
+    ],
+    [
+     "2",
+     "Por la grieta entra aire que el computador no midió."
+    ],
+    [
+     "5",
+     "La mezcla queda pobre: ralentí inestable y petardeo al soltar."
+    ]
+   ]
+  },
+  {
+   "t": "Drenaje lleno",
+   "p": [
+    [
+     "21",
+     "Nadie lo vacía y se llena de agua y aceite."
+    ],
+    [
+     "13",
+     "Lo que sigue entrando se queda en el fondo de la caja."
+    ],
+    [
+     "16",
+     "El filtro se moja, se tapa y la moto pierde fuerza."
+    ],
+    [
+     "cuerpo",
+     "Si lo que llega es aceite, ensucia la mariposa y el ralentí se desajusta."
+    ]
+   ]
+  }
+ ],
+ "cuando": [
+  {
+   "que": "Cambiar filtro de aire",
+   "cuando": "<b>Cada 6.000 km</b>. Antes si andas en polvo o barro.",
+   "tarea": "filtro-aire",
+   "plazo": "Cada 6.000 km",
+   "detalle": "Antes si andas en polvo o barro.",
+   "fuente": "Manual del propietario XTZ150 (Incolmotos, rev. may-2025), cuadro general de mantenimiento pp. 6-4 a 6-6. <span class=\"esq-s-ok\">Seguro</span>"
+  },
+  {
+   "que": "Limpiar filtro de aire",
+   "cuando": "<b>Cada 3.000 km</b>, entre cambios.",
+   "plazo": "Cada 3.000 km",
+   "detalle": "Entre cambios.",
+   "fuente": "Manual del propietario XTZ150 (Incolmotos, rev. may-2025), cuadro general de mantenimiento pp. 6-4 a 6-6. <span class=\"esq-s-ok\">Seguro</span>"
+  },
+  {
+   "que": "Limpiar tubo de drenaje de la caja",
+   "cuando": "<b>En cada servicio</b>. Más seguido con lluvia o polvo.",
+   "plazo": "En cada servicio",
+   "detalle": "Más seguido con lluvia o polvo.",
+   "fuente": "Manual del propietario XTZ150 (Incolmotos, rev. may-2025), cuadro general de mantenimiento pp. 6-4 a 6-6. <span class=\"esq-s-ok\">Seguro</span>"
+  }
+ ],
+ "sujeta": {
+  "23": [
+   "15"
+  ],
+  "29": [
+   "15"
+  ],
+  "10": [
+   "17"
+  ],
+  "20": [
+   "19"
+  ],
+  "25": [
+   "13",
+   "14",
+   "24"
+  ],
+  "22": [
+   "21"
+  ],
+  "27": [
+   "26"
+  ],
+  "28": [
+   "26"
+  ],
+  "8": [
+   "5",
+   "7"
+  ],
+  "30": [
+   "5"
+  ],
+  "11a": [
+   "9"
+  ],
+  "11b": [
+   "9"
+  ],
+  "3": [
+   "2",
+   "1",
+   "4"
+  ]
+ },
+ "v2": {
+  "grupos": [
+   {
+    "id": "tapa",
+    "nombre": "Tapa y filtro",
+    "corto": "Tapa",
+    "piezas": [
+     "15",
+     "16",
+     "18"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillos de la tapa",
+      "corto": "Tornillos",
+      "ids": [
+       "23"
+      ],
+      "cant": 5
+     },
+     {
+      "nombre": "Tuerca de resorte",
+      "corto": "Tuerca",
+      "ids": [
+       "29"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     0,
+     1
+    ],
+    "marca": [
+     640,
+     480
+    ]
+   },
+   {
+    "id": "caja",
+    "nombre": "Caja del filtro",
+    "corto": "Caja",
+    "piezas": [
+     "13",
+     "24",
+     "21"
+    ],
+    "torn": [
+     {
+      "nombre": "Presilla del drenaje",
+      "corto": "Presilla",
+      "ids": [
+       "22"
+      ],
+      "cant": 1
+     },
+     {
+      "nombre": "Montaje de la caja",
+      "corto": "Montaje",
+      "ids": [
+       "25",
+       "14"
+      ],
+      "cant": 5
+     }
+    ],
+    "pasos": [
+     2,
+     5
+    ],
+    "marca": [
+     700,
+     175
+    ]
+   },
+   {
+    "id": "resp",
+    "nombre": "Tubo respiradero",
+    "corto": "Respiradero",
+    "piezas": [
+     "26"
+    ],
+    "torn": [
+     {
+      "nombre": "Presillas del respiradero",
+      "corto": "Presillas",
+      "ids": [
+       "27",
+       "28"
+      ],
+      "cant": 2
+     }
+    ],
+    "pasos": [
+     3
+    ],
+    "marca": [
+     380,
+     500
+    ]
+   },
+   {
+    "id": "union",
+    "nombre": "Unión y resonador",
+    "corto": "Unión",
+    "piezas": [
+     "17",
+     "19"
+    ],
+    "torn": [
+     {
+      "nombre": "Brida de la unión",
+      "corto": "Brida",
+      "ids": [
+       "10"
+      ],
+      "cant": 1
+     },
+     {
+      "nombre": "Presilla del resonador",
+      "corto": "Presilla",
+      "ids": [
+       "20"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     4
+    ],
+    "marca": [
+     470,
+     300
+    ]
+   },
+   {
+    "id": "inyector",
+    "nombre": "Inyector",
+    "corto": "Inyector",
+    "piezas": [
+     "5",
+     "6",
+     "7",
+     "30"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillo del inyector",
+      "corto": "Tornillo",
+      "ids": [
+       "8"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     6
+    ],
+    "marca": [
+     120,
+     70
+    ]
+   },
+   {
+    "id": "junta",
+    "nombre": "Junta al cuerpo del acelerador",
+    "corto": "Junta",
+    "piezas": [
+     "9"
+    ],
+    "torn": [
+     {
+      "nombre": "Bandas de la junta",
+      "corto": "Bandas",
+      "ids": [
+       "11a",
+       "11b"
+      ],
+      "cant": 2
+     }
+    ],
+    "pasos": [
+     7
+    ],
+    "marca": [
+     272,
+     120
+    ]
+   },
+   {
+    "id": "multiple",
+    "nombre": "Múltiple y tobera",
+    "corto": "Múltiple",
+    "piezas": [
+     "2",
+     "1",
+     "4"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillos allen",
+      "corto": "Tornillos",
+      "ids": [
+       "3"
+      ],
+      "cant": 2
+     }
+    ],
+    "pasos": [
+     8
+    ],
+    "marca": [
+     80,
+     205
+    ]
+   }
+  ],
+  "con3d": [
+   "13",
+   "17"
+  ],
+  "toqueExtra": [],
+  "inicio": "Piezas de la admisión"
+ },
+ "contexto": [
+  {
+   "arte": "arteCulata",
+   "alPrincipio": true
+  },
+  {
+   "arte": "arteCuerpo",
+   "alPrincipio": true
+  }
+ ],
+ "pendientes": [
+  "Torques (tornillos allen del múltiple, tornillo del inyector, bandas y brida), presión de la bomba de gasolina, prueba del inyector, rpm de ralentí y ajuste del tornillo de aire: manual de servicio XTZ150 (no hay copia en texto).",
+  "Función exacta de la válvula solenoide del cuerpo (fig. 7, ref. 3): manual de servicio.",
+  "«Limpiar filtro cada 3.000 km» y «tubo de drenaje en cada servicio» no son tareas propias en garaje/intervalos/yamaha_xtz_150.json (van en las notas de filtro-aire).",
+  "La unión (17) y la junta (9) se dibujan lisas con la biblioteca."
+ ],
+ "carcasas": [
+  {
+   "id": "15",
+   "transparente": 0.26,
+   "rayosx": 0.2,
+   "brillo": true
+  },
+  {
+   "id": "13",
+   "transparente": 0.36,
+   "rayosx": 0.2
+  }
+ ],
+ "hermana": "crypton-admision",
+ "remapeo": {
+  "desde": "crypton-admision",
+  "mapa": {
+   "1": "2",
+   "2": "4",
+   "3": "3",
+   "6": "5",
+   "8": "6",
+   "10": "30",
+   "12": "8",
+   "14": "13",
+   "16": "15",
+   "15": "16",
+   "17": "17",
+   "18": "18",
+   "13": "10",
+   "20": "23",
+   "21": "21",
+   "22": "22",
+   "28": "25",
+   "4": "cuerpo",
+   "5": "xp",
+   "7": "xi",
+   "9": "xs",
+   "11": "xg",
+   "19": "xst",
+   "23": "xtd",
+   "24": "xgt",
+   "25": "xc1",
+   "26": "xc2",
+   "27": "xbu",
+   "29": "xpr"
+  }
+ },
+ "kits": {
+  "12": [
+   "13",
+   "14",
+   "15",
+   "16",
+   "17",
+   "18",
+   "19",
+   "20",
+   "21",
+   "22",
+   "23",
+   "24"
+  ]
+ }
+}

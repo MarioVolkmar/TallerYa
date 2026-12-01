@@ -51,6 +51,8 @@ class EstadoTarea:
     edad_dias: int | None = None   # edad estimada de la moto (solo en lo estimado)
     km_moto: int | None = None
     manda: str | None = None       # "km" o "tiempo": cuál de los dos intervalos va más adelantado
+    # Plan que aprende (garaje/intervalo_real.py): intervalo real de motos parecidas, o None. No cambia el estado.
+    prediccion: object = None
 
     @property
     def intervalo(self):
@@ -387,7 +389,13 @@ def calcular_plan(moto, hoy=None, tareas=None, intensivo=True):
     """tareas: las TareaMantenimiento activas ya cargadas (Mi garaje las pasa una vez para todas las motos).
 
     Moto marcada «La uso para trabajar» (TallerYa Ruta, con DOMICILIARIOS_ACTIVO): plan de uso intensivo con sus km/día
-    reales (domiciliarios/intensivo.py). intensivo=False fuerza el plan normal."""
+    reales (domiciliarios/intensivo.py). intensivo=False fuerza el plan normal.
+    Con el interruptor «plan_aprende», cada tarea trae además t.prediccion (intervalo real de motos parecidas)."""
+    from .intervalo_real import anotar
+    return anotar(_calcular_plan(moto, hoy, tareas, intensivo), moto)
+
+
+def _calcular_plan(moto, hoy=None, tareas=None, intensivo=True):
     if intensivo:
         from domiciliarios.intensivo import perfil_de_trabajo, plan_intensivo
         if perfil := perfil_de_trabajo(moto):

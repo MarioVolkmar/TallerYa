@@ -1,0 +1,11 @@
+{% load static %}
+{{ laminas_moto|json_script:"esq-laminas" }}
+<script>window.ESQ_THREE_URL = "{% static 'garaje/vendor/three-0.160.0/build/three.module.min.js' %}";
+window.P3_CFG = {lamina: "{{ lam.slug|escapejs }}", laminas: JSON.parse(document.getElementById("esq-laminas").textContent), pedir: {{ pedir_repuestos_activo|yesno:"true,false" }}, servicio: "{{ lam.servicio|escapejs }}", talleres: () => "{{ talleres|escapejs }}",
+  emergencias: "{% url 'talleres:emergencias' %}", diagnostico: "{% url 'garaje:diagnostico' %}"};</script>
+<script src="{% static 'garaje/esquemas/datos/'|add:lam.arte|add:'-arte.js' %}" defer></script>
+<script src="{% static 'garaje/esquemas/esquema3d.js' %}" defer></script>
+<script src="{% static 'garaje/esquemas/piezas-comunes.js' %}" defer></script>
+<script src="{% static 'garaje/esquemas/esquema.js' %}" defer></script>
+<script src="{% static 'garaje/esquemas/esquema-v3.js' %}" defer></script>
+<script src="{% static 'garaje/js/esquema_sitio.js' %}" data-datos="{% static 'garaje/esquemas/datos/'|add:lam.archivo|add:'.json' %}?v={{ lam.version }}" id="esq-cargador" defer></script>

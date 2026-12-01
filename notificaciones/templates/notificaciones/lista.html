@@ -23,7 +23,7 @@
         <span class="notif-titulo">{{ n.titulo }}</span>
         {% if n.texto %}<span class="notif-texto">{{ n.texto }}</span>{% endif %}
         <span class="notif-hace">{% hace n.creada %}</span>
-        {% if n.accion %}<span class="notif-accion">{{ n.accion }} →</span>{% endif %}
+        {% if n.accion %}<span class="notif-accion enlace-accion">{{ n.accion }} <span aria-hidden="true">→</span></span>{% endif %}
       </span>
       {% if not n.leida %}<span class="notif-punto" aria-label="Sin leer"></span>{% endif %}
     </a>

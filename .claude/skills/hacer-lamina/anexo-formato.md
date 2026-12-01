@@ -121,7 +121,7 @@ Ejemplos: frenos → `M/datos/nmax-fig26.json` (con lados) o `nmax-fig22.json`; 
   - `toqueExtra`: ids de piezas muy chicas y compactas (una sola, no con copias alrededor de un eje: el círculo va al centro de su caja y taparía todo lo de adentro) que llevan un círculo de toque invisible. Pocas: tapa a las vecinas; si una vecina deja de recibir el toque, píntala después (orden de `piezas`).
   - `inicio`: título de la ficha vacía («Piezas de la CVT»).
 - **Fichas v2:** `que`, `sirve`, `sintomas[]`, `fallas[[causa,texto]]`, `decision` (repara | reutiliza | cambia), `porque`, `dif` (facil | taller), `cuando`, `arrastra[]` («causa → efecto en [[n|pieza]]»), `conecta[]`, `cat`, `codigo` (del catálogo), `certeza[]` (la lista que abre «Fuentes») y `certezaDe`.
-  - `certezaDe = {que, sirve, sintomas, fallas, porque, cuando: "ok"|"ap"}`: pone la marca chica «✓ manual» o «≈ aprox.» al final de cada dato. «ok» solo si sale del catálogo o del manual.
+  - `certezaDe = {que, sirve, sintomas, fallas, porque, cuando: "ok"|"ap"}`: pone la marca chica «✓ manual» o «≈ aprox.». El motor la pinta siempre en `porque` y `cuando`; en `que`, `sirve`, `sintomas` y `fallas` solo en la frase con medida, torque, cantidad con unidad, capacidad o plazo (en las demás, no pongas la clave). «ok» solo si sale del catálogo o del manual. En la pestaña «Cuándo» cada fila lleva `que` (acción + pieza), `plazo`, `detalle` (señal, sin repetir «Práctica de taller»), `cuando` y `fuente`.
   - Ya no van `efectos` ni `compra` (los reemplazan `arrastra` y `porque`).
 - En el celular la ficha sale en una hoja inferior (asoma con el nombre y «Qué es»; se sube para verla entera); en el computador, al lado del dibujo.
 

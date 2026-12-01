@@ -1,13 +1,44 @@
 {
   "linea": "Yamaha XTZ 150",
   "tipo": "enduro",
-  "revisado": "2026-11-18",
-  "nota": "Pocos reportes públicos verificables de fallas propias de la XTZ 150; se dejan las del uso doble propósito y los datos del manual, que en esta moto pide servicios cortos.",
+  "revisado": "2026-11-28",
+  "nota": "Pocos reportes públicos de fallas propias de la XTZ 150; la del modelo es un llamado a revisión hecho en Brasil. Las demás son del uso doble propósito y de los datos del manual.",
   "fuentes": {
-    "manual": {"nombre": "Manual del propietario Yamaha XTZ 150 (datos ya cargados en garaje/intervalos/yamaha_xtz_150.json)", "url": "https://www.yamahamotos.cl/wp-content/uploads/2023/09/XTZ-150.pdf"},
-    "diagnostico": {"nombre": "Diagnóstico guiado de TallerYa (garaje/diagnostico.py): causas usuales por síntoma", "url": ""}
+    "manual": {
+      "nombre": "Manual del propietario Yamaha XTZ 150 (datos ya cargados en garaje/intervalos/yamaha_xtz_150.json)",
+      "url": "https://www.yamahamotos.cl/wp-content/uploads/2023/09/XTZ-150.pdf"
+    },
+    "diagnostico": {
+      "nombre": "Diagnóstico guiado de TallerYa (garaje/diagnostico.py): causas usuales por síntoma",
+      "url": ""
+    },
+    "recall_br_rueda": {
+      "nombre": "Mecânica Online: llamado a revisión de Yamaha Brasil por la rueda trasera (XTZ 150 Crosser 2014-2015)",
+      "url": "https://mecanicaonline.com.br/2015/02/yamaha-comunica-recall-de-motos-por-problema-na-roda-traseira"
+    }
   },
   "fallas": [
+    {
+      "clave": "rueda-trasera-radios",
+      "titulo": "Rueda trasera: llamado a revisión por el cubo (2014-2015)",
+      "sintoma": "Radios flojos o rotos atrás, la rueda tambalea o la moto se siente inestable.",
+      "causa": "En Brasil, Yamaha llamó a revisión la XTZ 150 Crosser modelos 2014 y 2015 por un problema en el cubo de la rueda trasera. Que aplique a motos vendidas en Colombia no está confirmado.",
+      "gravedad": "peligro",
+      "que_hacer": "Si tu moto es de esos años, pregunta en Yamaha con el número de chasis. En cualquier modelo, no ruedes con radios rotos o flojos.",
+      "alcance": "modelo",
+      "fuentes": [
+        "recall_br_rueda"
+      ],
+      "tareas": [
+        "llanta-tras"
+      ],
+      "pieza": "llanta_tras",
+      "diagnostico": {
+        "s": "inestable"
+      },
+      "taller": "Llantas",
+      "domicilio": "Llantas y despinche"
+    },
     {
       "clave": "filtro-polvo",
       "titulo": "Pierde fuerza o se ahoga después de trocha",
@@ -16,12 +47,20 @@
       "gravedad": "molestia",
       "que_hacer": "Limpia el filtro cada 3.000 km y cámbialo cada 6.000 km, como pide el manual; vacía el tubo de drenaje en cada servicio.",
       "alcance": "tipo",
-      "tareas": ["filtro-aire"],
+      "tareas": [
+        "filtro-aire"
+      ],
       "pieza": "filtro_aire",
-      "diagnostico": {"s": "sin_fuerza", "como": "lenta"},
+      "diagnostico": {
+        "s": "sin_fuerza",
+        "como": "lenta"
+      },
       "taller": "Mantenimiento general",
       "domicilio": "Inyección electrónica",
-      "fuentes": ["manual", "diagnostico"]
+      "fuentes": [
+        "manual",
+        "diagnostico"
+      ]
     },
     {
       "clave": "arrastre-trocha",
@@ -29,14 +68,23 @@
       "sintoma": "La cadena se afloja seguido, suena o los dientes de la corona se ven en punta.",
       "causa": "Barro y polvo pegados al lubricante; también usar un lubricante que daña los o-rings de la cadena.",
       "gravedad": "cuidado",
-      "que_hacer": "Lava, seca y lubrica con lubricante para cadenas con juntas tóricas (no con aceite quemado ni gasolina). Si el kit está gastado, cámbialo completo.",
+      "que_hacer": "Con el motor apagado, lava, seca y lubrica con lubricante para cadenas con juntas tóricas (no con aceite quemado ni gasolina). Si el kit está gastado, cámbialo completo.",
       "alcance": "tipo",
-      "tareas": ["cadena-lubricar", "kit-arrastre"],
+      "tareas": [
+        "cadena-lubricar",
+        "kit-arrastre"
+      ],
       "pieza": "cadena",
-      "diagnostico": {"s": "ruido", "donde": "arrastre"},
+      "diagnostico": {
+        "s": "ruido",
+        "donde": "arrastre"
+      },
       "taller": "Kit de arrastre",
       "domicilio": "Kit de arrastre",
-      "fuentes": ["manual", "diagnostico"]
+      "fuentes": [
+        "manual",
+        "diagnostico"
+      ]
     },
     {
       "clave": "valvulas-tic",
@@ -46,17 +94,44 @@
       "gravedad": "molestia",
       "que_hacer": "Calibración de válvulas en frío cada 3.000 km, junto con el cambio de aceite.",
       "alcance": "tipo",
-      "tareas": ["valvulas"],
+      "tareas": [
+        "valvulas"
+      ],
       "pieza": "motor",
-      "diagnostico": {"s": "ruido", "donde": "motor", "tipo": "tic"},
+      "diagnostico": {
+        "s": "ruido",
+        "donde": "motor",
+        "tipo": "tic"
+      },
       "taller": "Mantenimiento general",
       "domicilio": "Mantenimiento general",
-      "fuentes": ["manual", "diagnostico"]
+      "fuentes": [
+        "manual",
+        "diagnostico"
+      ]
     }
   ],
   "tips": [
-    {"titulo": "Servicios cada 3.000 km", "texto": "Aceite (10W-40 JASO MA, 1 L) y válvulas cada 3.000 km: es más seguido que en otras motos, no te guíes por lo que hace el vecino.", "fuentes": ["manual"]},
-    {"titulo": "Lubricante para cadena con o-rings", "texto": "La cadena tiene juntas tóricas: usa lubricante para ese tipo. Los solventes y el aceite quemado las resecan.", "fuentes": ["manual"]},
-    {"titulo": "El tubo de drenaje del filtro", "texto": "Es una manguerita debajo de la caja del filtro: si tiene agua o mugre, vacíala. Después de lluvia fuerte o de cruzar charcos, revísala.", "fuentes": ["manual"]}
+    {
+      "titulo": "Servicios cada 3.000 km",
+      "texto": "Aceite (10W-40 JASO MA, 1 L) y válvulas cada 3.000 km: es más seguido que en otras motos, no te guíes por lo que hace el vecino.",
+      "fuentes": [
+        "manual"
+      ]
+    },
+    {
+      "titulo": "Lubricante para cadena con o-rings",
+      "texto": "La cadena tiene juntas tóricas: usa lubricante para ese tipo. Los solventes y el aceite quemado las resecan.",
+      "fuentes": [
+        "manual"
+      ]
+    },
+    {
+      "titulo": "El tubo de drenaje del filtro",
+      "texto": "Es una manguerita debajo de la caja del filtro: si tiene agua o mugre, vacíala. Después de lluvia fuerte o de cruzar charcos, revísala.",
+      "fuentes": [
+        "manual"
+      ]
+    }
   ]
 }

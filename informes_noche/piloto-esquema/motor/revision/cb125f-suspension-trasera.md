@@ -1,4 +1,4 @@
-<!-- json 1991d59e46e2 -->
+<!-- json 376de3112bae -->
 # Revisión rápida · cb125f-suspension-trasera
 
 Suspensión trasera: tijera y cadena · catálogo honda-cb125f fig. F22-1 · página `motor/cb125f-suspension-trasera.html`
@@ -6,28 +6,30 @@ Suspensión trasera: tijera y cadena · catálogo honda-cb125f fig. F22-1 · pá
 Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máximo 12, graves primero, en el formato de `aplicar_hallazgos.py`.
 
 ## Lo que ya midió la máquina (no lo repitas)
-- Validador: 0 errores, 1 avisos.
+- Validador: 0 errores, 3 avisos.
   - aviso: armado transparente: 11·11 y 12·12 muy juntos (0.0 px de radio); solo se ven al tocar la pieza
-- Medición: Bloqueantes: ninguno · Medible APRUEBA · Notas estimadas (criterios medibles): 6: 5 · 8: 4.7 · 9: 5.0 · 10: 5.0 · 11: 4.8 · 12: 4.8  → promedio 4.88
+  - aviso: regresión: el paso 2 decía «cadena» y ya no (ponlo de vuelta o muévelo a la ficha a propósito)
+  - aviso: regresión: el paso 3 decía «nuev» y ya no (ponlo de vuelta o muévelo a la ficha a propósito)
+- Medición: Bloqueantes: ninguno · Medible APRUEBA (faltan las notas a ojo 1-5 y 7: --ojo) · Notas estimadas (criterios medibles): 6: 5 · 8: 4.7 · 9: 5.0 · 10: 5.0 · 11: 4.8 · 12: 4.8  → promedio 4.88
 
 ## Catálogo (ref · nombre en la lámina · cantidad · código)
 - 1 Guardacadena ×1 · 2 Cadena ×1 · 3 Eslabón de unión ×1 · 4 Brazo del freno ×1 · 5 Eje de la tijera ×1 · 6 Deslizador de la cadena ×1 · 7 Tijera ×1 · 8 Tornillos del guardacadena ×2 · 9 Tuerca del eje de la tijera ×1 · 10 Tornillo del brazo del freno ×1 · 11 Tuerca del brazo del freno ×1 · 12 Arandela del brazo del freno ×1 · 13 Arandela de presión del brazo ×1 · 14 Pasador del brazo del freno ×1
 
 ## Grupos (nombre (id); tornillería aparte)
 - **Guardacadena** [guardacadena]: Guardacadena (1) · Tornillos del guardacadena (8)
-- **Cadena y eslabón de unión** [cadena]: Cadena (2), Eslabón de unión (3)
 - **Brazo del freno** [freno]: Brazo del freno (4) · Tornillo y tuerca del brazo (10, 11) · Arandelas y pasador del brazo (12, 13, 14)
+- **Cadena y eslabón de unión** [cadena]: Cadena (2), Eslabón de unión (3)
 - **Tijera y su eje** [tijera]: Tijera (7), Deslizador de la cadena (6) · Eje y tuerca de la tijera (5, 9)
 
 ## Desarme
 1. Guardacadena. Con la moto firme en el gato central, quita los dos tornillos (8) y saca el guardacadena (1) hacia arriba. Al armar: que no roce la cadena (2) en ningún punto.
-2. Cadena. Saca antes la rueda (fig. F-13-1). Abre el eslabón de unión (3) con pinza y saca la cadena (2). Al armar: grapa con la punta cerrada hacia donde gira la cadena y holgura de 25-35 mm.
-3. Brazo del freno. En la tijera, quita el pasador (14), la tuerca (11) y las arandelas, y saca el tornillo (10) y el brazo (4). Al armar: pasador nuevo, con las puntas dobladas. Sin él, el brazo se suelta y el freno se traba.
+2. Brazo del freno. Suelta la varilla del freno. En la tijera quita el pasador (14), la tuerca (11) y las arandelas, y saca el tornillo (10) y el brazo (4): ya sale la rueda (fig. F-13-1). Al armar: pasador nuevo con las puntas dobladas; sin él, el freno se traba.
+3. Cadena. Con la rueda afuera, abre el eslabón de unión (3) con pinza y saca la cadena (2). Al armar: grapa con la punta cerrada hacia donde gira la cadena y holgura de 25-35 mm.
 4. Tijera. Soporta la tijera y quita los pernos de abajo de los amortiguadores (fig. F-23). Quita la tuerca (9), saca el eje de la tijera (5) y baja la tijera (7). Al armar: eje con grasa y torque del manual de servicio.
 5. Deslizador. Suelta el deslizador (6) de la tijera. Cámbialo si la cadena ya le hizo canal; si llega al metal, la cadena se come la tijera.
 
 ## Fichas (todos los campos; «(heredado)» = igual que en la hermana, ya revisado; «— falta» = vacío; aprox. = sin fuente)
-- **1 · Guardacadena** · cambia · facil · CASE, DRIVE CHAIN · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+- **1 · Guardacadena** · cambia · facil · CASE, DRIVE CHAIN · 1 pieza · aprox.: porque, cuando
   - que: La tapa de plástico que cubre el tramo de arriba de la cadena (2), atornillada a la tijera (7).
   - sirve: Evita que la cadena te agarre la ropa o el pie y que tire grasa a la moto.
   - porque: Rajado no se pega bien: vibra y se vuelve a partir. Los tornillos sí se reutilizan.
@@ -36,7 +38,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - sintomas: Ruido de plástico que vibra o golpea al acelerar.; Rajado o con la marca de la cadena por dentro.
   - arrastra: Cadena floja → latigazos que lo rajan; ajusta la cadena (2).
   - conecta: 8, 2, 7 · efectos: 0
-- **2 · Cadena** · cambia · facil · CHAIN, DRIVE(428H-120L) · 1 pieza · aprox.: sirve, sintomas, fallas, porque
+- **2 · Cadena** · cambia · facil · CHAIN, DRIVE(428H-120L) · 1 pieza · aprox.: sintomas, porque
   - que: La cadena 428H de 120 eslabones que lleva la fuerza del piñón del motor a la corona de la rueda.
   - sirve: Mueve la rueda trasera. Corre por encima del deslizador (6) de la tijera.
   - porque: Estirada no se recupera: se cambia junto con el piñón y la corona, porque una cadena nueva en dientes gastados se estira rápido.
@@ -45,7 +47,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - sintomas: Tirones o golpes al acelerar y soltar.; Ruido metálico, peor si está seca.; Los tensores llegan al tope y la holgura sigue pasando de 35 mm.
   - arrastra: Cadena floja → canal en el deslizador (6) y latigazos al guardacadena (1).
   - conecta: 3, 6, 1 · efectos: 0
-- **3 · Eslabón de unión** · cambia · facil · JOINT, DRIVE CHAIN · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+- **3 · Eslabón de unión** · cambia · facil · JOINT, DRIVE CHAIN · 1 pieza · aprox.: porque, cuando
   - que: El eslabón que cierra la cadena (2): dos pasadores, una placa y una grapa.
   - sirve: Te deja abrir la cadena para sacarla sin cortar ningún eslabón.
   - porque: La grapa se deforma al quitarla; si cambias la cadena, el eslabón nuevo viene con ella.
@@ -54,7 +56,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - sintomas: Grapa torcida, suelta o que falta.; Un eslabón que se traba justo en la unión.
   - arrastra: Grapa suelta → la cadena (2) se abre andando y se enreda en la rueda.
   - conecta: 2 · efectos: 0
-- **4 · Brazo del freno** · reutiliza · facil · ARM, RR. BRAKE STOPPER · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+- **4 · Brazo del freno** · reutiliza · facil · ARM, RR. BRAKE STOPPER · 1 pieza · aprox.: porque, cuando
   - que: La barra de acero que une el plato del freno trasero con la tijera (7).
   - sirve: Sujeta el plato del freno para que no gire con la rueda cuando frenas.
   - porque: Si está derecho y los huecos no están ovalados, sirve; doblado o con huecos gastados va nuevo.
@@ -63,7 +65,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - sintomas: Golpe atrás al frenar o al soltar el freno.; Freno que se traba de golpe.
   - arrastra: Brazo suelto → el plato gira con la rueda y el freno se traba.
   - conecta: 10, 11, 14, 7 · efectos: 0
-- **5 · Eje de la tijera** · reutiliza · taller · BOLT, SWINGARM PIVOT · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+- **5 · Eje de la tijera** · reutiliza · taller · BOLT, SWINGARM PIVOT · 1 pieza · aprox.: porque, cuando
   - que: El perno largo que atraviesa la tijera y el chasis: la tijera gira sobre él, en unos bujes (casquillos) metidos en ella.
   - sirve: Une la tijera (7) al chasis y es el centro donde gira cuando la rueda sube y baja.
   - porque: Derecho y sin óxido se limpia, se engrasa y vuelve. Doblado o pegado va nuevo, con los bujes.
@@ -72,7 +74,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - sintomas: La rueda se mueve de lado a lado con la moto en el gato.; Crujido atrás en los baches.
   - arrastra: Eje seco → bujes gastados y tijera (7) con juego.
   - conecta: 9, 7 · efectos: 0
-- **6 · Deslizador de la cadena** · cambia · taller · SLIDER, CHAIN · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+- **6 · Deslizador de la cadena** · cambia · taller · SLIDER, CHAIN · 1 pieza · aprox.: porque, cuando
   - que: La pieza de plástico duro sobre la parte de adelante de la tijera (7), donde roza la cadena (2).
   - sirve: Protege la tijera del roce de la cadena y la guía cuando la tijera sube.
   - porque: No se repara: es barato y protege una tijera que sí es cara.
@@ -81,7 +83,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - sintomas: Canal profundo o roto donde pasa la cadena.; Ruido de roce de la cadena con metal.
   - arrastra: Deslizador roto → la cadena (2) se come el metal de la tijera (7).
   - conecta: 2, 7 · efectos: 0
-- **7 · Tijera** · repara · taller · SWINGARM SUB ASSY., RR. · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+- **7 · Tijera** · repara · taller · SWINGARM SUB ASSY., RR. · 1 pieza · aprox.: porque, cuando
   - que: El brazo de acero que va del chasis a la rueda trasera; en la punta lleva la ranura del eje y la oreja del amortiguador.
   - sirve: Sostiene la rueda trasera y la deja subir y bajar. Los amortiguadores (fig. F-23) frenan ese movimiento.
   - porque: Se cambian los bujes y se engrasa el eje. Torcida o rajada va nueva: no se endereza.
@@ -90,7 +92,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - sintomas: La moto se va de lado en las curvas.; La rueda se mueve de lado con la moto en el gato.; Desgaste disparejo de la llanta trasera.
   - arrastra: Tijera con juego → la cadena (2) se gasta de un lado.
   - conecta: 5, 6, 4, 2 · efectos: 0
-- **8 · Tornillos del guardacadena** · reutiliza · facil · BOLT, FLANGE, 6MM · 2 piezas · aprox.: sirve, sintomas, fallas, porque, cuando
+- **8 · Tornillos del guardacadena** · reutiliza · facil · BOLT, FLANGE, 6MM · 2 piezas · aprox.: porque, cuando
   - que: Los dos tornillos de 6 mm con arandela pegada que sujetan el guardacadena (1) a la tijera (7).
   - sirve: Mantienen el guardacadena firme para que no vibre ni toque la cadena (2).
   - porque: Con la rosca sana vuelven; aprieta suave a mano porque son de 6 mm.
@@ -99,7 +101,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - sintomas: Guardacadena que suena o se mueve.
   - arrastra: — falta
   - conecta: 1 · efectos: 0
-- **9 · Tuerca del eje de la tijera** · reutiliza · taller · NUT, FLANGE, 12MM(PT) · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+- **9 · Tuerca del eje de la tijera** · reutiliza · taller · NUT, FLANGE, 12MM(PT) · 1 pieza · aprox.: porque, cuando
   - que: La tuerca de 12 mm con brida que cierra el eje de la tijera (5).
   - sirve: Aprieta el eje para que la tijera quede firme al chasis.
   - porque: Con la rosca sana vuelve; si está barrida o con las esquinas redondeadas, va nueva.
@@ -108,7 +110,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - sintomas: Tuerca floja o con la rosca barrida.
   - arrastra: — falta
   - conecta: 5 · efectos: 0
-- **10 · Tornillo del brazo del freno** · reutiliza · facil · BOLT A, BRAKE STOPPER ARM · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+- **10 · Tornillo del brazo del freno** · reutiliza · facil · BOLT A, BRAKE STOPPER ARM · 1 pieza · aprox.: porque, cuando
   - que: El tornillo especial que une el brazo del freno (4) a la tijera (7).
   - sirve: Es el punto de giro del brazo; tiene un hueco para el pasador (14).
   - porque: Si no está gastado ni doblado, sirve; la tuerca y el pasador sí van nuevos si se dañaron.
@@ -117,7 +119,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - sintomas: Brazo con juego en su unión.
   - arrastra: — falta
   - conecta: 4, 11, 14 · efectos: 0
-- **11 · Tuerca del brazo del freno** · reutiliza · facil · NUT, HEX., 8MM · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+- **11 · Tuerca del brazo del freno** · reutiliza · facil · NUT, HEX., 8MM · 1 pieza · aprox.: porque, cuando
   - que: La tuerca de 8 mm que cierra el tornillo (10) del brazo, trabada con el pasador (14).
   - sirve: Aprieta la unión del brazo del freno (4).
   - porque: Con la rosca sana vuelve; alinea su ranura con el hueco del pasador.
@@ -126,7 +128,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - sintomas: Tuerca floja o sin pasador.
   - arrastra: — falta
   - conecta: 10, 14 · efectos: 0
-- **12 · Arandela del brazo del freno** · reutiliza · facil · WASHER, PLAIN, 8MM · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+- **12 · Arandela del brazo del freno** · reutiliza · facil · WASHER, PLAIN, 8MM · 1 pieza · aprox.: porque, cuando
   - que: La arandela plana de 8 mm bajo la tuerca (11) del brazo.
   - sirve: Reparte el apriete para que la tuerca no marque el brazo.
   - porque: Plana y sin óxido vuelve.
@@ -135,7 +137,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - sintomas: Arandela doblada o que falta.
   - arrastra: — falta
   - conecta: 11 · efectos: 0
-- **13 · Arandela de presión del brazo** · cambia · facil · WASHER, SPRING, 10MM · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+- **13 · Arandela de presión del brazo** · cambia · facil · WASHER, SPRING, 10MM · 1 pieza · aprox.: porque, cuando
   - que: La arandela partida de presión de 10 mm del tornillo (10) del brazo del freno.
   - sirve: Hace de resorte para que la tuerca no se afloje.
   - porque: Si quedó plana ya no frena la tuerca: es barata, ponla nueva.
@@ -144,7 +146,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - sintomas: Arandela aplastada, sin la abertura en espiral.
   - arrastra: — falta
   - conecta: 11 · efectos: 0
-- **14 · Pasador del brazo del freno** · cambia · facil · PIN, SPLIT, 2.0X15 · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+- **14 · Pasador del brazo del freno** · cambia · facil · PIN, SPLIT, 2.0X15 · 1 pieza · aprox.: porque, cuando
   - que: El pasador partido de 2 × 15 mm que atraviesa el tornillo (10) y traba la tuerca (11).
   - sirve: Es el seguro final: aunque la tuerca se afloje, no se sale.
   - porque: Va nuevo siempre: al doblarlo de nuevo se parte. Sin él, el freno se puede trabar.
@@ -168,9 +170,9 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
 - **Brazo del freno sin pasador**: Pasador del brazo del freno: Falta el pasador o no se dobló. → Tuerca del brazo del freno: La tuerca se afloja con la vibración. → Brazo del freno: El brazo se suelta y el plato del freno gira con la rueda. → Tijera: El freno se traba de golpe y el brazo golpea la tijera.
 
 ## Cuándo
-- Lubricar la cadena: Cada 600 km. · Manual del propietario Honda CB125F Twister (español), copia entregada por el usuario, cuadro de mantenimiento (pág. 35-36 del manual; columnas 1.000 / 4.000 … 24.000 km, anual y sustitución normal; círculo gris = revisar, figura oscura = cambiar), fila 'Cadena de transmisión: cada 500 km'; consultado el 14-nov-2026; TallerYa unifica la lubricación de la cadena a 600 km para todas las líneas (decisión del 15-nov-2026) Seguro
-- Holgura de la cadena: En cada lubricación: 25-35 mm a mitad de camino; no ruedes si pasa de 50 mm. · Manual del propietario CB 125F (español), p. 72 (inspección de la cadena) Seguro
-- Tijera, bujes y amortiguadores: En cada servicio: mueve la rueda de lado a lado y busca juego o fugas. · Manual del propietario CB 125F (español), cuadro de mantenimiento (fila «Suspensión», p. 81); el intervalo exacto no se leyó Aprox.
+- Lubricar cadena: Cada 500 km. Si llueve o la lavas, ese mismo día. El plan dice 600 km: manda el manual (500). · Manual del propietario Honda CB125F Twister (español), cuadro de mantenimiento, p. 35-36, fila «Cadena de transmisión: cada 500 km»; consultado el 14-nov-2026 Seguro
+- Revisar juego de la cadena: En cada lubricación. Juego: 25-35 mm a mitad de camino; no ruedes si pasa de 50 mm. · Manual del propietario CB 125F (español), p. 72 (inspección de la cadena) Seguro
+- Revisar tijera, bujes y amortiguadores: En cada servicio. Mueve la rueda de lado a lado: busca juego o fugas. · Manual del propietario CB 125F (español), cuadro de mantenimiento (fila «Suspensión», p. 81); el intervalo exacto no se leyó Aprox.
 
 ## Fuentes y certezas
 - Seguro: Números, nombres, códigos y cantidades: catálogo de partes Honda CB 125F GLH125SH, fig. F-22-1 «Swingarm/Chain case» (p. 161), columna SH.

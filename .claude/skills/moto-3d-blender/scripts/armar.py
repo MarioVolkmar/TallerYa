@@ -228,16 +228,39 @@ def de_revolucion(m, e, nsec=24):
     s = ((np.arctan2(c[:, 1] - e[1], c[:, 0] - e[0]) + np.pi) / (2 * np.pi) * nsec).astype(int) % nsec
     h = np.bincount(s[banda], area[banda], nsec); return float(h.min() / max(np.median(h), 1e-12))
 
+def girar_a_z(n):
+    """Giro (Rodrigues) que lleva el vector unitario n a +z."""
+    z = np.array([0.0, 0.0, 1.0]); v = np.cross(n, z); s = np.linalg.norm(v); c = float(n @ z)
+    if s < 1e-9: return np.eye(3)
+    k = np.array([[0, -v[2], v[1]], [v[2], 0, -v[0]], [-v[1], v[0], 0]]) / s
+    return np.eye(3) + s * k + (1 - c) * (k @ k)
+import eje_rueda  # plano_sectores: eje real robusto (cada sector pesa igual; el PCA se sesgaba con los huecos de Tripo)
+
 ejes = {}
 for lado, cc in (("tras", ct), ("del", cd)):
     r = R[lado]; llanta = unir([tomar(k) for k in r["llanta"]])
-    eje, Rll = centro_rueda(llanta, np.array([(cc[2] - ZM) * S, (cc[1] - Y0) * S])); ejes[lado] = eje
+    eje, Rll = centro_rueda(llanta, np.array([(cc[2] - ZM) * S, (cc[1] - Y0) * S]))
     rin = [tomar(k) for k in r.get("rin", [])]
+    disco_t = unir([tomar(k) for k in r["disco"]]) if r.get("disco") else None
+    restos_previos = []
+    if r.get("enderezar"):
+        # EXCEPCIÓN autorizada por el usuario (29-nov-2026), solo ruedas: Tripo dejó algunas ruedas ladeadas 2-4° y el visor
+        # gira sobre z (cabecean). Giro RÍGIDO de llanta + rin + disco juntos sobre el centro de la llanta hasta que su eje
+        # quede en z: no deforma nada. Los restos de otras piezas pegados a la llanta (fuera del radio) no se giran: quedan fijos.
+        n, c0, _, _, _ = eje_rueda.plano_sectores(llanta["pos"][(radio(llanta, eje) < Rll + 0.004)], eje); G = girar_a_z(n)
+        def sep(m):
+            fuera = (radio(m, eje)[m["idx"]] > Rll + 0.004).any(1)
+            if fuera.any(): restos_previos.append(compacta(m, fuera))
+            m = compacta(m, ~fuera); return {"pos": (m["pos"] - c0) @ G.T + c0, "nor": m["nor"] @ G.T, "idx": m["idx"]}
+        llanta = sep(llanta); rin = [sep(x) for x in rin]; disco_t = sep(disco_t) if disco_t is not None else None
+        print(f"rueda {lado}: enderezada {np.degrees(np.arccos(min(1, n[2]))):.2f}° (giro rígido sobre {np.round(c0, 3)})")
+        eje, Rll = centro_rueda(llanta, eje)
+    ejes[lado] = eje
     if r.get("rin_corte_r"):  # llanta y rin en una sola parte de Tripo: se separan por radio
         llanta, adentro = cortar_cilindro(llanta, eje, r["rin_corte_r"] * S); rin.append(adentro)
     # El nodo que gira lleva solo la rueda: lo que sobresale del borde de la llanta (restos de Tripo de otra pieza, p. ej.
     # guardabarros) sale del nodo; queda fijo o se quita según ficha.ruedas.<lado>.restos ("fijo" por defecto | "quitar")
-    restos = []
+    restos = list(restos_previos)
     def sin_restos(m):
         fuera = (radio(m, eje)[m["idx"]] > Rll + 0.004).any(1)
         if fuera.any(): restos.append(compacta(m, fuera))
@@ -249,7 +272,7 @@ for lado, cc in (("tras", ct), ("del", cd)):
     if r.get("disco"):
         # Un disco de Tripo incompleto (le falta el pedazo que tapaba la mordaza) dejaba ver el hueco dando vueltas: si no es
         # de revolución queda FIJO, como vino de Tripo (el hueco sigue detrás de la mordaza). ruedas.<lado>.disco_gira lo fuerza.
-        disco = sin_restos(unir([tomar(k) for k in r["disco"]])); q = de_revolucion(disco, eje)
+        disco = sin_restos(disco_t); q = de_revolucion(disco, eje)
         gira = r.get("disco_gira", q >= REVOLUCION_MIN)
         print(f"rueda {lado}: disco de revolución {q:.2f} -> {'gira' if gira else 'FIJO (incompleto)'}")
         if gira: nodo(f"metal.disco_{lado}", disco, **base, acabado=ACABADO["metal"])
@@ -326,16 +349,31 @@ def recorte_mica(m, contra, tira, contorno=None, tapar_a_mica=False):
     print(f"  recorte mica: y = {A:.3f}·z + {B:.3f} ({ok.sum()}/{len(ok)} columnas); contorno {'sí' if poli is not None else 'no'}; huecos a mica {sum(len(e['idx']) for e in extra)} tri")
     return compacta(m4, en_tira), compacta(fuera, arriba), compacta(fuera, ~arriba), compacta(m4, ~en_tira)
 
+def contra_auto(m, k, minimo=8):
+    """Partes vecinas que pueden tapar la mica: centros de triángulos libres dentro de la huella de la mica vista de frente
+    (±1 cm) y entre 2 cm detrás de ella y 4 cm delante. Incluye la misma parte (otras zonas)."""
+    p = m["pos"]; lo, hi = p.min(0), p.max(0); out = []
+    for k2 in M:
+        c2 = M[k2]["pos"][M[k2]["idx"]].mean(1)
+        d = (~asignado[k2]) & (c2[:, 0] > lo[0] - 0.02) & (c2[:, 0] < hi[0] + 0.04) & (np.abs(c2[:, 1] - (lo[1] + hi[1]) / 2) < (hi[1] - lo[1]) / 2 + 0.01) \
+            & (np.abs(c2[:, 2] - (lo[2] + hi[2]) / 2) < (hi[2] - lo[2]) / 2 + 0.01)
+        if d.sum() >= minimo or (k2 == k and d.any()): out.append(k2)
+    print(f"  recorte contra auto: {out}"); return out
+
 cuenta = {}
 for L in F["luces"]:
     k, zg = L["de"]; m = tomar(k, zg); tipo = L["tipo"]; i = cuenta[tipo] = cuenta.get(tipo, 0) + 1
     R_ = L.get("recorte") or {}
+    if R_.get("contra") == "auto": R_ = {**R_, "contra": contra_auto(m, k)}
     if L.get("cara") and not R_.get("contorno"):  # la lente es lo que mira hacia afuera; lo demás es la carcasa
         sel = normal_tri(m) @ np.asarray(L["cara"], float) > L.get("umbral", 0.3)
         nodo(f"negro_brillo.carcasa_{tipo}_{i}", compacta(m, ~sel)); m = compacta(m, sel)
     if R_:  # faro: contorno de la foto y borde recto contra el carenado; tira LED (luz) arriba y reflector cromado debajo
         m, sobra_arriba, sobra_fuera, refl = recorte_mica(m, R_["contra"], R_.get("tira", 0.02), R_.get("contorno"))
-        nodo(f"pintura.borde_{tipo}_{i}", sobra_arriba); nodo(f"plastico.borde_{tipo}_{i}", sobra_fuera)
+        if R_.get("conservar"):  # (Tripo entero: el borde de la mica es el de Tripo; lo de arriba de la recta va a la tira)
+            m = unir([x for x in (m, sobra_arriba, sobra_fuera) if len(x["idx"])])
+        else:
+            nodo(f"pintura.borde_{tipo}_{i}", sobra_arriba); nodo(f"plastico.borde_{tipo}_{i}", sobra_fuera)
         if R_.get("suave", True): m, refl = normales_suaves(m, R_.get("pasadas", 6)), normales_suaves(refl, R_.get("pasadas", 6))
         nodo(f"luz_reflector.reflector_{tipo}_{i}", refl, lampara={"tipo": tipo})
     nodo(f"{MAT_LUZ[tipo]}.{tipo}_{i}", m, lampara={"tipo": tipo, **({"cono": False} if L.get("recorte") else {})})

@@ -1,0 +1,2952 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · Crypton FI 115 · fig. 6",
+  "titulo": "Admisión y filtro de aire · Yamaha Crypton FI 115",
+  "aviso": "Prototipo local. Dibujos propios; números de la figura 6 del catálogo Crypton FI 115 (BF24). El cuerpo de aceleración va completo (sus piezas internas no se venden aparte en esta figura)."
+ },
+ "visor": {
+  "titulo": "Admisión y filtro de aire",
+  "sub": "Figura 6 · 29 números"
+ },
+ "textos": {
+  "pestanasAria": "Vistas de la lámina",
+  "laminaAria": "Dibujo de la admisión de la Crypton FI 115: caja y filtro de aire, unión, cuerpo de aceleración, inyector y múltiple. Cada número abre la ficha de su pieza.",
+  "introFunciona": "Sigue el aire desde el ducto hasta el cilindro.",
+  "introCadenas": "Una falla pequeña en la admisión se nota en toda la moto.",
+  "introCuando": "Lo que se revisa o cambia en la admisión, y cada cuánto.",
+  "laminaTit": "Admisión de la Crypton FI 115"
+ },
+ "pie": "TallerYa · piloto de esquema · 28-nov-2026 · solo local",
+ "encuadreArmado": [
+  30,
+  -110,
+  880,
+  684.4
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 480 840",
+  "vbEscritorio": "0 0 900 440",
+  "pasos": [
+   {
+    "t": "<b>1 · Moto apagada.</b> Nada se mueve: la [[4|mariposa]] está cerrada, el [[7|inyector]] no abre y la válvula y el pistón están quietos. En el tablero, 0 rpm y todo en 0 %.",
+    "s": {
+     "rpm": 0,
+     "acel": 0,
+     "aire": 0,
+     "gas": 0,
+     "ralenti": false,
+     "inyecta": false
+    }
+   },
+   {
+    "t": "<b>2 · Ralentí.</b> La mariposa sigue cerrada. El tornillo de ralentí deja abierto un paso chico al lado: entra poco aire (aprox. 8 %). El inyector da pulsos cortos y el motor queda entre 1.400 y 1.600 rpm (manual del propietario).",
+    "s": {
+     "rpm": 1600,
+     "acel": 0,
+     "aire": 0.08,
+     "gas": 0.08,
+     "ralenti": true,
+     "inyecta": true
+    }
+   },
+   {
+    "t": "<b>3 · Aceleras a medias.</b> El cable gira la mariposa: de frente ves que el disco deja un hueco grande. Entra más aire, el computador lo mide y deja el inyector abierto más tiempo: el cono de gasolina crece y suben las rpm.",
+    "s": {
+     "rpm": 4500,
+     "acel": 0.5,
+     "aire": 0.5,
+     "gas": 0.5,
+     "ralenti": false,
+     "inyecta": true
+    }
+   },
+   {
+    "t": "<b>4 · A fondo.</b> La mariposa queda casi horizontal y pasa todo el aire que deja el filtro. Aire y gasolina suben juntos, en la misma proporción: así la mezcla quema bien. Más mezcla en cada vuelta, más fuerza.",
+    "s": {
+     "rpm": 8000,
+     "acel": 1,
+     "aire": 1,
+     "gas": 1,
+     "ralenti": false,
+     "inyecta": true
+    }
+   },
+   {
+    "t": "<b>5 · El filtro trabaja.</b> El aire atraviesa los pliegues del [[15|filtro]] y el polvo se queda del lado de afuera. Al motor solo llega aire limpio: el polvo raya el cilindro y los anillos.",
+    "s": {
+     "rpm": 8000,
+     "acel": 1,
+     "aire": 1,
+     "gas": 1,
+     "ralenti": false,
+     "inyecta": true,
+     "polvo": true,
+     "sucio": 0.3
+    }
+   },
+   {
+    "t": "<b>6 · Filtro tapado.</b> Aceleras a fondo pero por el papel lleno de mugre pasa poco aire. El computador manda menos gasolina para ese poco aire: menos rpm, menos fuerza, y gastas más porque tienes que acelerar más. Cambia el filtro a tiempo.",
+    "s": {
+     "rpm": 5200,
+     "acel": 1,
+     "aire": 0.4,
+     "gas": 0.4,
+     "ralenti": false,
+     "inyecta": true,
+     "polvo": true,
+     "sucio": 1
+    }
+   },
+   {
+    "t": "<b>7 · Sueltas el acelerador.</b> El resorte cierra la mariposa sola y la moto vuelve al ralentí. Si la mariposa o el cable se quedan pegados, la moto sigue acelerada: no la uses hasta revisarla.",
+    "s": {
+     "rpm": 1600,
+     "acel": 0,
+     "aire": 0.08,
+     "gas": 0.08,
+     "ralenti": true,
+     "inyecta": true
+    }
+   }
+  ]
+ },
+ "fuentes": {
+  "seguro": [
+   "Catálogo de partes Yamaha Crypton FI 115 (BF24, Colombia 2019), fig. 6 «Admisión»: números, nombres, cantidades y códigos.",
+   "Perno del inyector 10 N·m: manual de taller Crypton FI 115, «Cuerpo del acelerador e inyector» (PDF p. 79-82, impresas 5-23 a 5-26).",
+   "Filtro cada 15.000 km y limpieza del tubo de drenaje: manual del propietario Crypton FI, cuadro de mantenimiento (p. 41) y «Filtro de aire» (p. 49-50)."
+  ],
+  "aproximado": [
+   "Forma de las piezas: dibujos propios de TallerYa, no a escala (parten de la admisión de otra Yamaha con inyección).",
+   "Funcionamiento, fallas y orden del desarme: práctica de taller y manual del propietario."
+  ],
+  "lista": [
+   "Catálogo de partes Crypton FI 115 BF24 (uso local).",
+   "Manual de taller Crypton FI 115 (uso local).",
+   "Manual del propietario Crypton FI (uso local)."
+  ]
+ },
+ "comun": {
+  "atras": [
+   0.5,
+   -0.8
+  ],
+  "sombra": "url(#a8Sombra)",
+  "colores": {
+   "acero": "url(#a8Acero)",
+   "cromo": "url(#a8Acero)",
+   "plastNegro": "url(#a8Plast)"
+  }
+ },
+ "lamina": "crypton-admision",
+ "moto": "crypton-bf24",
+ "figura": 6,
+ "catalogo": "crypton-bf24",
+ "intervalos": "yamaha_crypton_fi_115",
+ "arte": "crypton-admision",
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29"
+ ],
+ "nombres": {
+  "14": "Caja del filtro",
+  "21": "Manguera de drenaje",
+  "22": "Grapa de la manguera de drenaje",
+  "18": "Sello del filtro",
+  "19": "Sello de la tapa",
+  "15": "Filtro de aire",
+  "27": "Bujes de la caja",
+  "28": "Tornillos de la caja",
+  "16": "Tapa de la caja del filtro",
+  "25": "Caucho de apoyo (tira)",
+  "23": "Tubo de drenaje de la tapa",
+  "20": "Tornillos de la tapa",
+  "17": "Unión de la caja al cuerpo",
+  "13": "Abrazadera de la unión",
+  "2": "O-ring del múltiple",
+  "1": "Múltiple de admisión",
+  "3": "Pernos del múltiple",
+  "4": "Cuerpo de aceleración",
+  "5": "Pernos del cuerpo de aceleración",
+  "9": "Sello de la punta del inyector",
+  "7": "Inyector",
+  "8": "O-ring del inyector",
+  "6": "Conjunto del inyector",
+  "10": "Tubo de combustible",
+  "11": "Grapa del tubo",
+  "12": "Perno del inyector",
+  "24": "Grapa del tubo de drenaje de la tapa",
+  "26": "Caucho de apoyo (taco)",
+  "29": "Presilla de la caja"
+ },
+ "ordenChips": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29"
+ ],
+ "ocultas": [],
+ "piezas": [
+  {
+   "id": "14",
+   "n": "14",
+   "comun": "caja",
+   "p": {
+    "x": 650,
+    "y": 320,
+    "w": 420,
+    "h": 196,
+    "rx": 40,
+    "prof": 30,
+    "cara": "url(#a8Caja)"
+   },
+   "anc": [
+    790,
+    250
+   ],
+   "et": [
+    0,
+    -42
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "21",
+   "n": "21",
+   "comun": "manguera",
+   "p": {
+    "x": 832,
+    "y": 226,
+    "puntos": [
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      -34
+     ]
+    ],
+    "g": 16
+   },
+   "anc": [
+    836,
+    210
+   ],
+   "et": [
+    22,
+    -14
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "22",
+   "n": "22",
+   "comun": "abrazadera",
+   "p": {
+    "x": 832,
+    "y": 228,
+    "r": 8,
+    "giro": 0
+   },
+   "anc": [
+    832,
+    228
+   ],
+   "et": [
+    26,
+    8
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "18",
+   "n": "18",
+   "arte": "arteSellos",
+   "anc": [
+    505,
+    340
+   ],
+   "et": [
+    -22,
+    0
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "19",
+   "n": "19",
+   "arte": "arteSello19",
+   "anc": [
+    795,
+    380
+   ],
+   "et": [
+    40,
+    30
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "15",
+   "n": "15",
+   "arte": "arteFiltro",
+   "anc": [
+    650,
+    360
+   ],
+   "et": [
+    0,
+    0
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "27",
+   "n": "27",
+   "comun": "buje",
+   "p": {
+    "x": 884,
+    "y": 280,
+    "r": 6,
+    "ri": 3,
+    "largo": 8,
+    "copias": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      96
+     ]
+    ]
+   },
+   "anc": [
+    884,
+    280
+   ],
+   "et": [
+    0,
+    0
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "28",
+   "n": "28",
+   "comun": "tornillo",
+   "p": {
+    "x": 884,
+    "y": 280,
+    "cabeza": 7,
+    "largo": 24,
+    "d": 6,
+    "brida": 9,
+    "copias": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      96
+     ]
+    ]
+   },
+   "anc": [
+    884,
+    280
+   ],
+   "et": [
+    0,
+    -22
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "16",
+   "n": "16",
+   "comun": "caja",
+   "p": {
+    "x": 640,
+    "y": 372,
+    "w": 400,
+    "h": 146,
+    "rx": 34,
+    "prof": 20,
+    "tapa": 12,
+    "cara": "url(#a8Tapa)"
+   },
+   "anc": [
+    700,
+    400
+   ],
+   "et": [
+    0,
+    0
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "25",
+   "n": "25",
+   "comun": "placa",
+   "p": {
+    "x": 560,
+    "y": 214,
+    "contorno": [
+     [
+      -40,
+      -8
+     ],
+     [
+      40,
+      -8
+     ],
+     [
+      40,
+      10
+     ],
+     [
+      30,
+      10
+     ],
+     [
+      30,
+      2
+     ],
+     [
+      -30,
+      2
+     ],
+     [
+      -30,
+      10
+     ],
+     [
+      -40,
+      10
+     ]
+    ],
+    "material": "caucho"
+   },
+   "anc": [
+    560,
+    214
+   ],
+   "et": [
+    -26,
+    8
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "23",
+   "n": "23",
+   "comun": "manguera",
+   "p": {
+    "x": 800,
+    "y": 442,
+    "puntos": [
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      32
+     ]
+    ],
+    "g": 16
+   },
+   "anc": [
+    806,
+    462
+   ],
+   "et": [
+    20,
+    6
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "20",
+   "n": "20",
+   "comun": "tornillo",
+   "p": {
+    "x": 640,
+    "y": 372,
+    "cabeza": 5,
+    "largo": 18,
+    "d": 5,
+    "copias": [
+     [
+      -180,
+      -55
+     ],
+     [
+      -60,
+      -64
+     ],
+     [
+      60,
+      -64
+     ],
+     [
+      180,
+      -55
+     ],
+     [
+      192,
+      8
+     ],
+     [
+      180,
+      58
+     ],
+     [
+      60,
+      64
+     ],
+     [
+      -60,
+      64
+     ],
+     [
+      -180,
+      58
+     ]
+    ]
+   },
+   "anc": [
+    820,
+    317
+   ],
+   "et": [
+    16,
+    -12
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "17",
+   "n": "17",
+   "comun": "ducto",
+   "p": {
+    "x": 0,
+    "y": 0,
+    "puntos": [
+     [
+      470,
+      300
+     ],
+     [
+      420,
+      268
+     ],
+     [
+      366,
+      214
+     ]
+    ],
+    "r0": 30,
+    "r1": 23,
+    "cara": "#2a2a2a"
+   },
+   "anc": [
+    420,
+    268
+   ],
+   "et": [
+    16,
+    28
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "13",
+   "n": "13",
+   "comun": "abrazadera",
+   "p": {
+    "x": 366,
+    "y": 214,
+    "r": 24,
+    "tipo": "tornillo",
+    "giro": -90,
+    "banda": 6
+   },
+   "anc": [
+    366,
+    190
+   ],
+   "et": [
+    24,
+    -18
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "comun": "placa",
+   "p": {
+    "x": 150,
+    "y": 257,
+    "contorno": [
+     [
+      -32,
+      -4
+     ],
+     [
+      32,
+      -4
+     ],
+     [
+      32,
+      4
+     ],
+     [
+      -32,
+      4
+     ]
+    ],
+    "huecos": [],
+    "e": 2
+   },
+   "anc": [
+    150,
+    257
+   ],
+   "et": [
+    -44,
+    8
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "1",
+   "n": "1",
+   "arte": "arteMultiple",
+   "anc": [
+    168,
+    214
+   ],
+   "et": [
+    -40,
+    -6
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "comun": "tornillo",
+   "p": {
+    "x": 126,
+    "y": 246,
+    "cabeza": 6,
+    "largo": 26,
+    "d": 6,
+    "brida": 8,
+    "copias": [
+     [
+      0,
+      0
+     ],
+     [
+      48,
+      0
+     ]
+    ]
+   },
+   "anc": [
+    126,
+    246
+   ],
+   "et": [
+    -30,
+    14
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "arte": "arteCuerpo",
+   "anc": [
+    300,
+    212
+   ],
+   "et": [
+    6,
+    30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "comun": "tornillo",
+   "p": {
+    "x": 257,
+    "y": 170,
+    "cabeza": 6,
+    "largo": 28,
+    "d": 6,
+    "tipo": "allen",
+    "copias": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      46
+     ]
+    ]
+   },
+   "anc": [
+    257,
+    170
+   ],
+   "et": [
+    -4,
+    -24
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "comun": "oring",
+   "p": {
+    "x": 186,
+    "y": 190,
+    "r": 7,
+    "g": 2
+   },
+   "anc": [
+    186,
+    190
+   ],
+   "et": [
+    0,
+    0
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "arte": "arteInyector",
+   "anc": [
+    186,
+    160
+   ],
+   "et": [
+    -30,
+    0
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "comun": "oring",
+   "p": {
+    "x": 186,
+    "y": 130,
+    "r": 7,
+    "g": 2
+   },
+   "anc": [
+    186,
+    130
+   ],
+   "et": [
+    0,
+    0
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "arte": "arteUnion4",
+   "anc": [
+    186,
+    120
+   ],
+   "et": [
+    -30,
+    -20
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "comun": "manguera",
+   "p": {
+    "x": 186,
+    "y": 112,
+    "puntos": [
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      -30
+     ],
+     [
+      56,
+      -46
+     ],
+     [
+      110,
+      -42
+     ]
+    ],
+    "g": 7,
+    "color": "#333"
+   },
+   "anc": [
+    250,
+    70
+   ],
+   "et": [
+    0,
+    -18
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "11",
+   "n": "11",
+   "comun": "abrazadera",
+   "p": {
+    "x": 186,
+    "y": 106,
+    "r": 5,
+    "giro": 0
+   },
+   "anc": [
+    186,
+    106
+   ],
+   "et": [
+    22,
+    0
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "12",
+   "n": "12",
+   "comun": "tornillo",
+   "p": {
+    "x": 216,
+    "y": 124,
+    "cabeza": 6,
+    "largo": 22,
+    "d": 6,
+    "brida": 8
+   },
+   "anc": [
+    216,
+    124
+   ],
+   "et": [
+    22,
+    4
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "24",
+   "n": "24",
+   "comun": "abrazadera",
+   "p": {
+    "x": 803,
+    "y": 446,
+    "r": 7,
+    "giro": 0
+   },
+   "anc": [
+    803,
+    446
+   ],
+   "et": [
+    40,
+    20
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "26",
+   "n": "26",
+   "comun": "buje",
+   "p": {
+    "x": 745,
+    "y": 214,
+    "r": 9,
+    "ri": 3,
+    "largo": 10,
+    "material": "caucho"
+   },
+   "anc": [
+    745,
+    214
+   ],
+   "et": [
+    -70,
+    -60
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "29",
+   "n": "29",
+   "comun": "abrazadera",
+   "p": {
+    "x": 745,
+    "y": 200,
+    "r": 8,
+    "giro": 0
+   },
+   "anc": [
+    745,
+    200
+   ],
+   "et": [
+    -20,
+    46
+   ],
+   "vis": "exp"
+  }
+ ],
+ "pasos": [
+  {
+   "t": "<b>Tapa de la caja.</b> Con la moto apagada y fría, sueltas los cinco [[20|tornillos]] de la [[16|tapa]]. Bájala recta, sin forzarla, y sacas sus [[24|grapas]] y [[23|tubo de drenaje]].",
+   "m": {
+    "20": [
+     0,
+     236
+    ],
+    "16": [
+     0,
+     226
+    ],
+    "23": [
+     -25,
+     229
+    ],
+    "24": [
+     25,
+     223
+    ]
+   }
+  },
+  {
+   "t": "<b>Filtro y sellos.</b> Sacas los dos [[20|tornillos]] del [[15|filtro]] y lo sacas sin sacudirlo dentro de la caja, para que la mugre no caiga hacia la unión. Revisa los [[18|sellos]]: si están duros o partidos, van nuevos.",
+   "m": {
+    "15": [
+     0,
+     116
+    ],
+    "18": [
+     0,
+     -281
+    ],
+    "19": [
+     -3,
+     -169
+    ]
+   }
+  },
+  {
+   "t": "<b>Manguera de drenaje.</b> Sueltas la [[22|grapa]] con un alicate y sacas la [[21|manguera de drenaje]] para vaciarla y limpiarla.",
+   "m": {
+    "22": [
+     33,
+     -28
+    ],
+    "21": [
+     41,
+     -55
+    ]
+   }
+  },
+  {
+   "t": "<b>Unión al cuerpo de aceleración.</b> Aflojas la [[13|abrazadera]] (sin sacarle el tornillo) y separas la [[17|unión de caucho]] del cuerpo. Tapa la boca del cuerpo con un trapo limpio: por ahí no puede entrar nada.",
+   "m": {
+    "13": [
+     10,
+     -120
+    ],
+    "17": [
+     35,
+     -50
+    ]
+   }
+  },
+  {
+   "t": "<b>Caja del filtro.</b> Sacas los dos [[28|tornillos]] de montaje y salen sus [[27|bujes]]. Retira la [[14|caja]] hacia afuera.",
+   "m": {
+    "14": [
+     -11,
+     -8
+    ],
+    "28": [
+     60,
+     0
+    ],
+    "27": [
+     -6,
+     10
+    ],
+    "25": [
+     0,
+     -70
+    ],
+    "26": [
+     0,
+     -70
+    ],
+    "29": [
+     0,
+     -90
+    ]
+   }
+  },
+  {
+   "t": "<b>Inyector.</b> Motor frío, sin chispas ni llamas y un trapo debajo: hay gasolina con presión. Sueltas conector y manguera del tanque y sacas [[12|perno]], [[11|grapa]] e [[7|inyector]] con su [[10|tubo]]. Al armar: o-ring y sello nuevos, 10 N·m; da contacto y mira que no gotee.",
+   "m": {
+    "12": [
+     72,
+     -43
+    ],
+    "11": [
+     27,
+     -69
+    ],
+    "10": [
+     32,
+     -88
+    ],
+    "6": [
+     -91,
+     -56
+    ],
+    "7": [
+     -72,
+     -52
+    ],
+    "8": [
+     -55,
+     -74
+    ],
+    "9": [
+     -56,
+     5
+    ]
+   }
+  },
+  {
+   "t": "<b>Cuerpo de aceleración.</b> Desconectas sus conectores y el cable del acelerador, sueltas los dos [[5|pernos]] y separas el [[4|cuerpo]] del [[1|múltiple]]. Tapa la boca con un trapo limpio.",
+   "m": {
+    "5": [
+     -36,
+     66
+    ],
+    "4": [
+     74,
+     110
+    ]
+   }
+  },
+  {
+   "t": "<b>Múltiple de admisión.</b> Sacas los dos [[3|pernos]] y separas el [[1|múltiple]] de la culata. El [[2|o-ring del múltiple]] va nuevo. Al armar, sin trapos adentro y con el torque del manual de taller.",
+   "m": {
+    "3": [
+     -8,
+     52
+    ],
+    "1": [
+     -61,
+     -35
+    ],
+    "2": [
+     17,
+     105
+    ]
+   }
+  }
+ ],
+ "textoArmado": "<b>Armado.</b> El aire entra a la [[14|caja]], pasa por el [[15|filtro]], sigue por la [[17|unión]] al [[4|cuerpo de aceleración]] y baja por el [[1|múltiple]], donde el [[7|inyector]] le pone la gasolina.",
+ "fichas": {
+  "1": {
+   "nombre": "Múltiple de admisión",
+   "cat": "MULTIPLE · 1 pieza",
+   "que": "El codo de aluminio que va del cuerpo de aceleración a la culata.",
+   "sirve": "Lleva el aire hasta la válvula de admisión y sostiene el [[7|inyector]].",
+   "sintomas": [
+    "El ralentí es inestable y se oye un silbido.",
+    "Ves una grieta o un o-ring que sopla."
+   ],
+   "fallas": [
+    [
+     "calor",
+     "El o-ring se cocina con el calor del motor."
+    ],
+    [
+     "golpe",
+     "Una caída lo puede rajar."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "El múltiple dura: lo que se cambia son el [[2|o-ring del múltiple]] cada vez que se suelta.",
+   "dif": "taller",
+   "cuando": "Solo se suelta si hay una falla o se trabaja la culata.",
+   "arrastra": [
+    "O-ring que sopla → entra aire falso y el ralentí sube y baja."
+   ],
+   "conecta": [
+    "2",
+    "3",
+    "7",
+    "4"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "1FD-E3585-10",
+   "rodar": "pronto"
+  },
+  "2": {
+   "nombre": "O-ring del múltiple",
+   "cat": "ANILLO O · 1 pieza",
+   "que": "El anillo de caucho que sella el [[1|múltiple]] contra la culata.",
+   "sirve": "Llena la unión entre dos piezas para que no se escape nada ni entre aire.",
+   "sintomas": [
+    "Hay fuga o mugre húmeda en la unión.",
+    "Ralentí inestable o silbido (aire falso), si es de admisión."
+   ],
+   "fallas": [
+    [
+     "calor",
+     "Con el calor se aplasta y pierde elasticidad."
+    ],
+    [
+     "edad",
+     "Se reseca y se parte."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Se cambia cada vez que sueltes el múltiple: aplastado, ya no sella y entra aire falso.",
+   "dif": "taller",
+   "cuando": "Cámbialo cada vez que separes esas dos piezas.",
+   "arrastra": [
+    "O-ring roto → entra aire falso por la unión."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "93210-27804",
+   "rodar": "pronto"
+  },
+  "3": {
+   "nombre": "Pernos del múltiple",
+   "cat": "PERNO · 2 piezas",
+   "que": "Los tornillos que sujetan en esta parte.",
+   "sirve": "Mantienen la pieza firme y en su sitio, con la presión justa.",
+   "sintomas": [
+    "Ves la pieza floja o con juego.",
+    "Un tornillo tiene la cabeza redondeada o le falta."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Si se aprietan de más, la rosca se estira o se barre; si quedan flojos, la pieza vibra y se suelta."
+    ],
+    [
+     "humedad",
+     "El óxido los pega y la cabeza se daña al soltarlos."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si la rosca y la cabeza están sanas, se vuelven a poner. Si están barridos u oxidados, van nuevos. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
+   "dif": "facil",
+   "cuando": "Al armar: torque del manual de taller (no aparece en las páginas de la admisión).",
+   "arrastra": [
+    "Tornillo flojo → la pieza vibra y se daña la rosca de su base."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "91332-06020",
+   "rodar": "pronto",
+   "hazlo": {
+    "herr": "Llave o copa del tamaño del tornillo (y de torque si es del motor)",
+    "min": 10
+   }
+  },
+  "6": {
+   "nombre": "Conjunto del inyector",
+   "cat": "INYECTOR · 1 pieza",
+   "que": "El conjunto del inyector: el inyector con su tubo, su o-ring, su sello y su grapa.",
+   "sirve": "Se pide completo cuando el [[7|inyector]] o su [[10|tubo]] fallan juntos.",
+   "sintomas": [
+    "La moto tironea o falla al acelerar.",
+    "Huele a gasolina cerca del inyector.",
+    "Hay humedad de gasolina en el tubo o en la base del inyector."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "La punta del inyector se tapa y el o-ring y el sello se endurecen."
+    ],
+    [
+     "maluso",
+     "Un golpe o un mal montaje rompe el tubo o la grapa."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Se vende como conjunto; casi siempre basta con limpiar el inyector y cambiar el o-ring y el sello.",
+   "dif": "taller",
+   "cuando": "Solo si el inyector falla o hay fuga de gasolina; primero se prueba limpiarlo.",
+   "arrastra": [],
+   "conecta": [
+    "7",
+    "10"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "2SU-E3770-00",
+   "rodar": "no"
+  },
+  "7": {
+   "nombre": "Inyector",
+   "cat": "INYECTOR · 1 pieza",
+   "que": "La válvula eléctrica que rocía gasolina dentro del múltiple.",
+   "sirve": "Abre unos milisegundos en cada vuelta y pulveriza la gasolina en el aire que va a la válvula.",
+   "sintomas": [
+    "La moto tironea o falla al acelerar.",
+    "Huele a gasolina cerca del motor.",
+    "Gasta más de lo normal."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "La punta se tapa con residuos de la gasolina."
+    ],
+    [
+     "humedad",
+     "Gasolina con agua oxida la punta."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se limpia con ultrasonido en el taller. Si gotea o no abre, se cambia. El [[8|o-ring del inyector]] y el [[9|sello]] van nuevos siempre.",
+   "dif": "taller",
+   "cuando": "Solo si hay fallas al acelerar; la gasolina limpia lo cuida.",
+   "arrastra": [
+    "Inyector tapado → mezcla pobre, tirones y motor caliente."
+   ],
+   "conecta": [
+    "1",
+    "6",
+    "9",
+    "8",
+    "10"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "2SU-E3761-00",
+   "rodar": "no"
+  },
+  "9": {
+   "nombre": "Sello de la punta del inyector",
+   "cat": "ANILLO DE SELLO · 1 pieza",
+   "que": "El anillo de caucho (O-ring) que sella en esta parte.",
+   "sirve": "Sella la unión para que no se escape líquido ni entre aire o polvo.",
+   "sintomas": [
+    "Hay humedad, gotas o mugre pegada en la unión.",
+    "El motor aspira aire falso: ralentí inestable."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se endurece y se aplana con los años; deja de sellar."
+    ],
+    [
+     "calor",
+     "El calor del motor lo reseca y lo agrieta."
+    ],
+    [
+     "maluso",
+     "Se corta si se monta seco o torcido."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "El caucho no se repara. Cada vez que lo sueltes, va uno nuevo. Móntalo untado con el lubricante que indique el manual.",
+   "dif": "taller",
+   "cuando": "Cámbialo cada vez que desarmes esa unión.",
+   "arrastra": [
+    "O-ring vencido → fuga o entrada de aire en la unión."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "2SU-E41A1-00",
+   "rodar": "no"
+  },
+  "8": {
+   "nombre": "O-ring del inyector",
+   "cat": "ANILLO O · 1 pieza",
+   "que": "El anillo de caucho (O-ring) que sella en esta parte.",
+   "sirve": "Sella la unión para que no se escape líquido ni entre aire o polvo.",
+   "sintomas": [
+    "Hay humedad, gotas o mugre pegada en la unión.",
+    "El motor aspira aire falso: ralentí inestable."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se endurece y se aplana con los años; deja de sellar."
+    ],
+    [
+     "calor",
+     "El calor del motor lo reseca y lo agrieta."
+    ],
+    [
+     "maluso",
+     "Se corta si se monta seco o torcido."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "El caucho no se repara. Cada vez que lo sueltes, va uno nuevo. Móntalo untado con el lubricante que indique el manual.",
+   "dif": "taller",
+   "cuando": "Cámbialo cada vez que desarmes esa unión.",
+   "arrastra": [
+    "O-ring vencido → fuga o entrada de aire en la unión."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "2SU-E4147-00",
+   "rodar": "no"
+  },
+  "10": {
+   "nombre": "Tubo de combustible",
+   "cat": "TUBO DE ADMISION · 1 pieza",
+   "que": "La manguera que va en esta parte.",
+   "sirve": "Lleva el aire, el líquido o los vapores de una pieza a otra sin fugas.",
+   "sintomas": [
+    "Está rajada, inflada, dura o doblada.",
+    "Hay fuga o mugre húmeda en sus puntas."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se agrieta con los años."
+    ],
+    [
+     "calor",
+     "El calor del motor la reseca."
+    ],
+    [
+     "maluso",
+     "Se dobla o se pellizca si se monta mal."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Una manguera rajada no se repara con cinta: va nueva, con sus grapas en buen estado.",
+   "dif": "facil",
+   "cuando": "Revísala en cada servicio: sin grietas y bien asentada en sus puntas.",
+   "arrastra": [
+    "Manguera rajada → fuga o aire falso en el sistema."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "2SU-E3938-00",
+   "rodar": "no",
+   "hazlo": {
+    "herr": "Alicate",
+    "min": 10
+   }
+  },
+  "11": {
+   "nombre": "Grapa del tubo",
+   "cat": "PRESILLA · 1 pieza",
+   "que": "La grapa que sujeta en esta parte.",
+   "sirve": "Mantiene la manguera o la pieza en su sitio para que no se suelte ni roce.",
+   "sintomas": [
+    "La manguera está suelta o se corrió.",
+    "La grapa está floja, oxidada o rota."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Pierde tensión con el calor y los años."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si perdió tensión o está oxidada, va nueva: es barata y evita fugas.",
+   "dif": "facil",
+   "cuando": "Mírala cuando revises la pieza que sujeta.",
+   "arrastra": [
+    "Grapa floja → la manguera se suelta o entra aire."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "1ST-E4137-00",
+   "rodar": "no",
+   "hazlo": {
+    "herr": "Alicate",
+    "min": 10
+   }
+  },
+  "12": {
+   "nombre": "Perno del inyector",
+   "cat": "CERROJO, REBORDE HUECO PROFUND · 1 pieza",
+   "que": "Los tornillos que sujetan en esta parte.",
+   "sirve": "Mantienen la pieza firme y en su sitio, con la presión justa.",
+   "sintomas": [
+    "Ves la pieza floja o con juego.",
+    "Un tornillo tiene la cabeza redondeada o le falta."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Si se aprietan de más, la rosca se estira o se barre; si quedan flojos, la pieza vibra y se suelta."
+    ],
+    [
+     "humedad",
+     "El óxido los pega y la cabeza se daña al soltarlos."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si la rosca y la cabeza están sanas, se vuelve a poner; si está barrido u oxidado, va nuevo. Al armar, apriétalo a 10 N·m: no a ojo.",
+   "dif": "facil",
+   "cuando": "Al armar: o-ring y sello nuevos, y el perno a 10 N·m.",
+   "arrastra": [
+    "Tornillo flojo → la pieza vibra y se daña la rosca de su base."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 6."
+    ],
+    [
+     "ok",
+     "10 N·m: manual de taller Crypton FI 115, «Cuerpo del acelerador e inyector» (PDF p. 79-82, impresas 5-23 a 5-26)."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "95D32-06025",
+   "rodar": "no",
+   "hazlo": {
+    "herr": "Llave o copa del tamaño del tornillo (y de torque si es del motor)",
+    "min": 10
+   }
+  },
+  "4": {
+   "nombre": "Cuerpo de aceleración",
+   "cat": "CAJA DE ACELERADOR COMPL. · 1 pieza",
+   "que": "El cuerpo de aluminio con la mariposa que abre el cable del acelerador.",
+   "sirve": "Dosifica el aire que entra al motor. Su sensor le dice al computador cuánto abriste, y el computador manda la gasolina justa al [[7|inyector]].",
+   "sintomas": [
+    "La moto se apaga al soltar el acelerador.",
+    "Ralentí alto o que sube y baja.",
+    "Se prende el testigo del motor."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Se le pega carbón alrededor de la mariposa y el ralentí se desajusta."
+    ],
+    [
+     "maluso",
+     "Lavado con chorro o químicos fuertes, se daña el sensor."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Casi siempre basta con limpiarlo con el limpiador correcto y ajustar el ralentí con su tornillo (manual de taller). Si el sensor falla, va el conjunto.",
+   "dif": "taller",
+   "cuando": "Límpialo en el taller si el ralentí se vuelve inestable.",
+   "arrastra": [
+    "Mariposa sucia → ralentí inestable y la moto se apaga en los semáforos."
+   ],
+   "conecta": [
+    "5",
+    "17"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "1FD-E3750-10",
+   "rodar": "pronto"
+  },
+  "5": {
+   "nombre": "Pernos del cuerpo de aceleración",
+   "cat": "CERROJO, REBORDE HUECO PROFUND · 2 piezas",
+   "que": "Los tornillos que sujetan en esta parte.",
+   "sirve": "Mantienen la pieza firme y en su sitio, con la presión justa.",
+   "sintomas": [
+    "Ves la pieza floja o con juego.",
+    "Un tornillo tiene la cabeza redondeada o le falta."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Si se aprietan de más, la rosca se estira o se barre; si quedan flojos, la pieza vibra y se suelta."
+    ],
+    [
+     "humedad",
+     "El óxido los pega y la cabeza se daña al soltarlos."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si la rosca y la cabeza están sanas, se vuelven a poner. Si están barridos u oxidados, van nuevos. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
+   "dif": "facil",
+   "cuando": "Al armar: torque del manual de taller (no aparece en las páginas de la admisión).",
+   "arrastra": [
+    "Tornillo flojo → la pieza vibra y se daña la rosca de su base."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "95E32-06020",
+   "rodar": "pronto",
+   "hazlo": {
+    "herr": "Llave o copa del tamaño del tornillo (y de torque si es del motor)",
+    "min": 10
+   }
+  },
+  "14": {
+   "nombre": "Caja del filtro",
+   "cat": "CAJA FILTRO DEL AIRE 1 · 1 pieza",
+   "que": "La caja negra de plástico, con el filtro adentro.",
+   "sirve": "Guarda el [[15|filtro]] y lleva el aire limpio hacia la [[17|unión]].",
+   "sintomas": [
+    "Ves la caja rajada o un tornillo de montaje suelto.",
+    "Hay aceite dentro de la caja."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "Una caída la raja y entra aire sin filtrar."
+    ],
+    [
+     "maluso",
+     "Tornillos apretados de más rompen las orejas de montaje."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si está rajada, se cambia: un parche no aguanta el calor y la vibración.",
+   "dif": "taller",
+   "cuando": "Revísala cada vez que cambies el filtro.",
+   "arrastra": [
+    "Caja rajada → entra polvo directo al [[4|cuerpo de aceleración]]."
+   ],
+   "conecta": [
+    "16",
+    "17",
+    "15"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "1FD-E4411-10",
+   "rodar": "sigue"
+  },
+  "16": {
+   "nombre": "Tapa de la caja del filtro",
+   "cat": "TAPA CAJA DEL FILTRO 1 · 1 pieza",
+   "que": "La tapa de la caja, la que miras desde el lado izquierdo, con cinco tornillos.",
+   "sirve": "Cierra la caja y sostiene el [[23|tubo de drenaje]].",
+   "sintomas": [
+    "La tapa no cierra parejo o le falta un tornillo.",
+    "Ves polvo en el lado limpio del filtro."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Si la cierras con el sello mal puesto, queda una rendija y entra polvo."
+    ],
+    [
+     "golpe",
+     "Se raja en una caída."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se vuelve a poner si no está rajada. Revisa que el sello asiente parejo antes de apretar.",
+   "dif": "facil",
+   "cuando": "Se abre en cada cambio de filtro, cada 15.000 km.",
+   "arrastra": [
+    "Tapa mal cerrada → polvo en el [[15|filtro]] por el lado limpio."
+   ],
+   "conecta": [
+    "14",
+    "25",
+    "20",
+    "23"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ok"
+   },
+   "codigo": "1FD-E4412-00",
+   "rodar": "pronto",
+   "hazlo": {
+    "herr": "Destornillador de estrella",
+    "min": 15
+   }
+  },
+  "25": {
+   "nombre": "Caucho de apoyo (tira)",
+   "cat": "AMORTIGUADOR 2 · 1 pieza",
+   "que": "La tira de caucho que va sobre el borde de la caja (el catálogo la llama «amortiguador 2»): la protege de rozar y vibrar contra el chasis.",
+   "sirve": "Apoya la [[14|caja]] contra el chasis sin que vibre ni suene; no lleva aire.",
+   "sintomas": [
+    "Ves la boca rajada o tapada con hojas o barro."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se reseca y se raja."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Rajado, se cambia: no se pega.",
+   "dif": "facil",
+   "cuando": "Míralo en cada cambio de filtro.",
+   "arrastra": [
+    "Ducto tapado → poco aire y menos fuerza."
+   ],
+   "conecta": [
+    "14"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "1FD-E4426-00",
+   "rodar": "pronto",
+   "hazlo": {
+    "herr": "Destornillador de estrella",
+    "min": 15
+   }
+  },
+  "17": {
+   "nombre": "Unión de la caja al cuerpo",
+   "cat": "UNION DEL FILTRO DEL AIRE 1 · 1 pieza",
+   "que": "El fuelle de caucho corrugado que une la caja con el cuerpo de aceleración.",
+   "sirve": "Lleva el aire limpio al [[4|cuerpo de aceleración]] y aguanta la vibración del motor sin rajarse.",
+   "sintomas": [
+    "Ves grietas en los pliegues del caucho al doblarlo con la mano.",
+    "Hay polvo en la boca del cuerpo de aceleración, después del filtro."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se reseca con el calor y se raja en los pliegues."
+    ],
+    [
+     "maluso",
+     "La [[13|abrazadera]] apretada de más lo corta."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si tiene una grieta, se cambia: por ahí entra aire sin filtrar.",
+   "dif": "facil",
+   "cuando": "Revísala con cada cambio de filtro.",
+   "arrastra": [
+    "Unión rajada → entra aire sin filtrar que raya el cilindro y los anillos."
+   ],
+   "conecta": [
+    "4",
+    "14",
+    "13"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "1FD-E4453-10",
+   "rodar": "pronto",
+   "hazlo": {
+    "herr": "Destornillador de estrella",
+    "min": 15
+   }
+  },
+  "15": {
+   "nombre": "Filtro de aire",
+   "cat": "ELEMENTO DEL FILTRO DEL AIRE · 1 pieza",
+   "que": "El panel de papel plegado con marco de caucho, dentro de la caja.",
+   "sirve": "Atrapa el polvo antes de que llegue al [[4|cuerpo de aceleración]] y al cilindro. Es de papel con aceite.",
+   "sintomas": [
+    "La moto pierde fuerza al subir o con pasajero.",
+    "Tienes que acelerar más para andar igual.",
+    "El papel se ve negro, aceitoso o roto."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se llena de polvo y deja pasar cada vez menos aire."
+    ],
+    [
+     "humedad",
+     "Mojado o empapado de aceite se tapa y se deforma."
+    ],
+    [
+     "maluso",
+     "Soplado con aire a presión, el papel se rompe y deja pasar mugre."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Es de papel con aceite: no se sopla ni se lava. Se cambia por uno nuevo.",
+   "dif": "facil",
+   "cuando": "Cámbialo cada 15.000 km; antes si andas mucho en polvo o con lluvia.",
+   "arrastra": [
+    "Filtro tapado → menos fuerza: tienes que acelerar más.",
+    "Filtro roto → el polvo raya el cilindro."
+   ],
+   "conecta": [
+    "14",
+    "16",
+    "18"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 6."
+    ],
+    [
+     "ap",
+     "Señales y fallas: práctica de taller."
+    ],
+    [
+     "ok",
+     "Cambio cada 15.000 km: manual del propietario Crypton FI, cuadro de mantenimiento (p. 41) y «Filtro de aire» (p. 49-50)."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ok",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ok",
+    "cuando": "ok"
+   },
+   "codigo": "1FD-WE445-00",
+   "rodar": "pronto",
+   "hazlo": {
+    "herr": "Destornillador de estrella",
+    "min": 15
+   }
+  },
+  "18": {
+   "nombre": "Sello del filtro",
+   "cat": "SELLO · 1 pieza",
+   "que": "El marco de caucho que cierra el borde del filtro contra la caja.",
+   "sirve": "Sellan el borde del [[15|filtro]]: así todo el aire pasa por el papel.",
+   "sintomas": [
+    "Ves polvo en el lado limpio del filtro."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se endurece y deja de sellar."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Duros o partidos, se cambian: si no sellan, el filtro no sirve.",
+   "dif": "facil",
+   "cuando": "Revísalos en cada cambio de filtro.",
+   "arrastra": [
+    "Sello duro → polvo que rodea el filtro y llega al motor."
+   ],
+   "conecta": [
+    "14",
+    "16",
+    "15"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "1FD-E4462-00",
+   "rodar": "sigue",
+   "hazlo": {
+    "herr": "A mano; sello nuevo",
+    "min": 10
+   }
+  },
+  "20": {
+   "nombre": "Tornillos de la tapa",
+   "cat": "TORNILLO ROSCA HEMBRA · 7 piezas",
+   "que": "Los siete tornillos de la caja: cinco cierran la [[16|tapa]] y dos sujetan el [[15|filtro]] a la [[14|caja]].",
+   "sirve": "Mantienen la pieza firme y en su sitio, con la presión justa.",
+   "sintomas": [
+    "Ves la pieza floja o con juego.",
+    "Un tornillo tiene la cabeza redondeada o le falta."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Si se aprietan de más, la rosca se estira o se barre; si quedan flojos, la pieza vibra y se suelta."
+    ],
+    [
+     "humedad",
+     "El óxido los pega y la cabeza se daña al soltarlos."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si la rosca y la cabeza están sanas, se vuelven a poner. Si están barridos u oxidados, van nuevos. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
+   "dif": "facil",
+   "cuando": "Revísalos cuando desarmes esta parte. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
+   "arrastra": [
+    "Tornillo flojo → la pieza vibra y se daña la rosca de su base."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "97702-50030",
+   "rodar": "sigue",
+   "hazlo": {
+    "herr": "Llave o copa del tamaño del tornillo (y de torque si es del motor)",
+    "min": 10
+   }
+  },
+  "21": {
+   "nombre": "Manguera de drenaje",
+   "cat": "TUBO, DRENAJE · 1 pieza",
+   "que": "La manguera corta de drenaje de la caja.",
+   "sirve": "Saca el líquido que se junta en la caja.",
+   "sintomas": [
+    "Está rajada, inflada, dura o doblada.",
+    "Hay fuga o mugre húmeda en sus puntas."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se agrieta con los años."
+    ],
+    [
+     "calor",
+     "El calor del motor la reseca."
+    ],
+    [
+     "maluso",
+     "Se dobla o se pellizca si se monta mal."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutiliza si no está rajada.",
+   "dif": "facil",
+   "cuando": "Revísala en cada servicio: sin grietas y bien asentada en sus puntas.",
+   "arrastra": [
+    "Manguera rajada → fuga o aire falso en el sistema."
+   ],
+   "conecta": [
+    "14",
+    "23",
+    "22"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "4ST-E443E-00",
+   "rodar": "sigue",
+   "hazlo": {
+    "herr": "Alicate",
+    "min": 10
+   }
+  },
+  "23": {
+   "nombre": "Tubo de drenaje de la tapa",
+   "cat": "TUBO, DRENAJE 2 · 1 pieza",
+   "que": "El tubo transparente que cuelga debajo de la tapa.",
+   "sirve": "Junta el aceite y el agua que bajan a la caja, para que los veas y los vacíes.",
+   "sintomas": [
+    "Ves mugre o agua dentro del tubo."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Si nunca se vacía, el aceite se devuelve al filtro."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se vacía y se vuelve a poner.",
+   "dif": "facil",
+   "cuando": "Límpialo en cada mantenimiento del cuadro: si tiene mugre o agua, vacíalo y revisa el filtro.",
+   "arrastra": [
+    "Tubo lleno → filtro empapado de aceite."
+   ],
+   "conecta": [
+    "16",
+    "15",
+    "21"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 6."
+    ],
+    [
+     "ok",
+     "Intervalo del tubo de drenaje: manual del propietario, cuadro general (pág. 9-4)."
+    ],
+    [
+     "ok",
+     "Limpieza del tubo en cada mantenimiento: manual del propietario Crypton FI, cuadro de mantenimiento (p. 41) y «Filtro de aire» (p. 49-50)."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ok"
+   },
+   "codigo": "5D9-E443G-00",
+   "rodar": "sigue",
+   "hazlo": {
+    "herr": "Alicate",
+    "min": 10
+   }
+  },
+  "22": {
+   "nombre": "Grapa de la manguera de drenaje",
+   "cat": "PRESILLA · 1 pieza",
+   "que": "La grapa que sujeta la [[21|manguera de drenaje]] de la caja.",
+   "sirve": "Mantiene la manguera o la pieza en su sitio para que no se suelte ni roce.",
+   "sintomas": [
+    "La manguera está suelta o se corrió.",
+    "La grapa está floja, oxidada o rota."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Pierde tensión con el calor y los años."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si perdió tensión o está oxidada, va nueva: es barata y evita fugas.",
+   "dif": "facil",
+   "cuando": "Mírala cuando revises la pieza que sujeta.",
+   "arrastra": [
+    "Grapa floja → la manguera se suelta o entra aire."
+   ],
+   "conecta": [
+    "21"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "90467-110A3",
+   "rodar": "sigue",
+   "hazlo": {
+    "herr": "Alicate",
+    "min": 10
+   }
+  },
+  "27": {
+   "nombre": "Bujes de la caja",
+   "cat": "ESPACIADOR · 2 piezas",
+   "que": "El buje que va en esta parte.",
+   "sirve": "Guía y separa las piezas, y deja el apriete en la medida justa.",
+   "sintomas": [
+    "Juego o golpeteo en la unión.",
+    "Está gastado de un lado o marcado."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El roce y la vibración lo van gastando."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutiliza si está liso y sin juego; si está gastado, va nuevo.",
+   "dif": "taller",
+   "cuando": "Míralo cada vez que desarmes esta parte.",
+   "arrastra": [
+    "Buje gastado → la pieza queda con juego y vibra."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "90387-06803",
+   "rodar": "sigue"
+  },
+  "28": {
+   "nombre": "Tornillos de la caja",
+   "cat": "TORNILLO CON ARANDELA · 2 piezas",
+   "que": "Los tornillos que sujetan en esta parte.",
+   "sirve": "Mantienen la pieza firme y en su sitio, con la presión justa.",
+   "sintomas": [
+    "Ves la pieza floja o con juego.",
+    "Un tornillo tiene la cabeza redondeada o le falta."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Si se aprietan de más, la rosca se estira o se barre; si quedan flojos, la pieza vibra y se suelta."
+    ],
+    [
+     "humedad",
+     "El óxido los pega y la cabeza se daña al soltarlos."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si la rosca y la cabeza están sanas, se vuelven a poner. Si están barridos u oxidados, van nuevos. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
+   "dif": "facil",
+   "cuando": "Revísalos cuando desarmes esta parte. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
+   "arrastra": [
+    "Tornillo flojo → la pieza vibra y se daña la rosca de su base."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "90119-06810",
+   "rodar": "sigue",
+   "hazlo": {
+    "herr": "Llave o copa del tamaño del tornillo (y de torque si es del motor)",
+    "min": 10
+   }
+  },
+  "13": {
+   "nombre": "Abrazadera de la unión",
+   "cat": "BANDA · 1 pieza",
+   "que": "La abrazadera que aprieta en esta parte.",
+   "sirve": "Cierra la unión para que no entre aire ni polvo.",
+   "sintomas": [
+    "La unión está floja o se gira con la mano.",
+    "Hay polvo dentro del ducto, después de la unión."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretada de más corta el caucho; floja, deja pasar aire."
+    ],
+    [
+     "humedad",
+     "El óxido la traba o la parte."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutiliza si el tornillo gira bien y no está oxidada. Al armar, apriétala parejo, sin cortar el caucho.",
+   "dif": "facil",
+   "cuando": "Revísala cada vez que cambies o limpies el filtro.",
+   "arrastra": [
+    "Abrazadera floja → entra aire sin filtrar y se gasta el motor."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "54P-E3575-00",
+   "rodar": "pronto",
+   "hazlo": {
+    "herr": "Destornillador o alicate",
+    "min": 10
+   }
+  },
+  "19": {
+   "nombre": "Sello de la tapa",
+   "cat": "SELLO · 1 pieza",
+   "que": "El marco de caucho que cierra la [[16|tapa]] contra la [[14|caja]].",
+   "sirve": "Sella la unión de la tapa: así no entra aire sin filtrar por el borde.",
+   "sintomas": [
+    "Ves polvo en el lado limpio del filtro."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se endurece y deja de sellar."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Duros o partidos, se cambian: si no sellan, el filtro no sirve.",
+   "dif": "facil",
+   "cuando": "Revísalos en cada cambio de filtro.",
+   "arrastra": [
+    "Sello duro → aire con polvo que entra por el borde de la tapa."
+   ],
+   "conecta": [
+    "16",
+    "14"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "1FD-E4452-00",
+   "rodar": "sigue",
+   "hazlo": {
+    "herr": "A mano; sello nuevo",
+    "min": 10
+   }
+  },
+  "24": {
+   "nombre": "Grapa del tubo de drenaje de la tapa",
+   "cat": "PRESILLA · 1 pieza",
+   "que": "La grapa que sujeta el [[23|tubo de drenaje de la tapa]].",
+   "sirve": "Mantiene la manguera o la pieza en su sitio para que no se suelte ni roce.",
+   "sintomas": [
+    "La manguera está suelta o se corrió.",
+    "La grapa está floja, oxidada o rota."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Pierde tensión con el calor y los años."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si perdió tensión o está oxidada, va nueva: es barata y evita fugas.",
+   "dif": "facil",
+   "cuando": "Mírala cuando revises la pieza que sujeta.",
+   "arrastra": [
+    "Grapa floja → la manguera se suelta o entra aire."
+   ],
+   "conecta": [
+    "23"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "90467-12802",
+   "rodar": "sigue",
+   "hazlo": {
+    "herr": "Alicate",
+    "min": 10
+   }
+  },
+  "26": {
+   "nombre": "Caucho de apoyo (taco)",
+   "cat": "AMORTIGUADOR 3 · 1 pieza",
+   "que": "El taco de caucho que va sobre la caja (el catálogo lo llama «amortiguador 3»): la apoya contra el chasis sin vibrar.",
+   "sirve": "Apoya la [[14|caja]] contra el chasis sin que vibre ni suene; no lleva aire.",
+   "sintomas": [
+    "Ves la boca rajada o tapada con hojas o barro."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se reseca y se raja."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Rajado, se cambia: no se pega.",
+   "dif": "facil",
+   "cuando": "Míralo en cada cambio de filtro.",
+   "arrastra": [
+    "Ducto tapado → poco aire y menos fuerza."
+   ],
+   "conecta": [
+    "14"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 6."
+    ],
+    [
+     "ap",
+     "Función y forma: aproximadas; se dibuja como un tramo de ducto."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ap",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "1FD-E442G-00",
+   "rodar": "pronto",
+   "hazlo": {
+    "herr": "Destornillador de estrella",
+    "min": 15
+   }
+  },
+  "29": {
+   "nombre": "Presilla de la caja",
+   "cat": "PRESILLA · 1 pieza",
+   "que": "La presilla que va en la [[14|caja]] junto al [[26|taco de caucho]] (aprox.: el catálogo no dice qué sujeta).",
+   "sirve": "Mantiene la manguera o la pieza en su sitio para que no se suelte ni roce.",
+   "sintomas": [
+    "La manguera está suelta o se corrió.",
+    "La grapa está floja, oxidada o rota."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Pierde tensión con el calor y los años."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si perdió tensión o está oxidada, va nueva: es barata y evita fugas.",
+   "dif": "facil",
+   "cuando": "Mírala cuando revises la pieza que sujeta.",
+   "arrastra": [
+    "Grapa floja → la manguera se suelta o entra aire."
+   ],
+   "conecta": [
+    "14",
+    "26"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 6."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "90467-13808",
+   "rodar": "sigue",
+   "hazlo": {
+    "herr": "Alicate",
+    "min": 10
+   }
+  }
+ },
+ "cadenas": [
+  {
+   "t": "Filtro sin cambiar",
+   "p": [
+    [
+     "15",
+     "Pasa los 15.000 km o anda mucho en polvo y se tapa."
+    ],
+    [
+     "4",
+     "Llega poco aire a la mariposa aunque aceleres."
+    ],
+    [
+     "7",
+     "El computador mide menos aire y manda menos gasolina."
+    ],
+    [
+     "1",
+     "La moto pierde fuerza y tienes que acelerar más para andar igual."
+    ]
+   ]
+  },
+  {
+   "t": "Unión rajada",
+   "p": [
+    [
+     "17",
+     "El caucho se reseca y se raja con los años."
+    ],
+    [
+     "13",
+     "Aunque aprietes la abrazadera, la grieta sigue abierta."
+    ],
+    [
+     "4",
+     "Por la grieta entra aire sin pasar por el filtro."
+    ],
+    [
+     "1",
+     "El polvo llega al cilindro, raya los anillos y la moto empieza a gastar aceite."
+    ]
+   ]
+  },
+  {
+   "t": "Drenaje lleno",
+   "p": [
+    [
+     "23",
+     "Nadie lo vacía y se llena de agua y mugre."
+    ],
+    [
+     "21",
+     "El agua que sigue entrando se queda en el fondo de la caja."
+    ],
+    [
+     "15",
+     "El filtro se moja y se tapa."
+    ],
+    [
+     "14",
+     "La caja queda sucia por dentro y la moto pierde fuerza."
+    ]
+   ]
+  }
+ ],
+ "cuando": [
+  {
+   "que": "Cambiar el filtro de aire",
+   "cuando": "Cada <b>15.000 km</b>; antes si andas mucho en polvo o con lluvia.",
+   "tarea": "filtro-aire",
+   "fuente": "Manual del propietario Crypton FI (T115FL-5), cuadro de mantenimiento (p. 41). <span class=\"esq-s-ok\">Seguro</span>"
+  },
+  {
+   "que": "Limpiar el tubo de drenaje de la caja",
+   "cuando": "En <b>cada mantenimiento</b> del cuadro; más seguido si llueve o hay polvo.",
+   "fuente": "Manual del propietario Crypton FI, cuadro de mantenimiento (p. 41: «tubo colector del filtro de aire, limpiar»). <span class=\"esq-s-ok\">Seguro</span>"
+  },
+  {
+   "que": "Revisar la unión y su abrazadera",
+   "cuando": "Con cada cambio de filtro: que el caucho no esté rajado y la abrazadera esté firme.",
+   "fuente": "Práctica de taller. <span class=\"esq-s-ap\">Aproximado</span>"
+  }
+ ],
+ "sujeta": {
+  "20": [
+   "16"
+  ],
+  "13": [
+   "17"
+  ],
+  "28": [
+   "14",
+   "27"
+  ],
+  "22": [
+   "21"
+  ],
+  "12": [
+   "7",
+   "6"
+  ],
+  "5": [
+   "4"
+  ],
+  "3": [
+   "1"
+  ],
+  "24": [
+   "23"
+  ],
+  "29": [
+   "26"
+  ]
+ },
+ "v2": {
+  "grupos": [
+   {
+    "id": "tapa",
+    "nombre": "Tapa y filtro",
+    "piezas": [
+     "16",
+     "23",
+     "15",
+     "18",
+     "19"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillos de la tapa",
+      "corto": "Tornillos",
+      "ids": [
+       "20"
+      ],
+      "cant": 9
+     },
+     {
+      "nombre": "Grapa del drenaje de la tapa",
+      "ids": [
+       "24"
+      ],
+      "cant": 1,
+      "ancla": [
+       803,
+       446
+      ],
+      "corto": "Grapa"
+     }
+    ],
+    "pasos": [
+     0,
+     1
+    ],
+    "marca": [
+     640,
+     480
+    ],
+    "corto": "Tapa"
+   },
+   {
+    "id": "caja",
+    "nombre": "Caja del filtro",
+    "piezas": [
+     "14",
+     "21",
+     "25",
+     "26"
+    ],
+    "torn": [
+     {
+      "nombre": "Grapa del drenaje",
+      "corto": "Grapa",
+      "ids": [
+       "22"
+      ],
+      "cant": 1
+     },
+     {
+      "nombre": "Montaje de la caja",
+      "corto": "Montaje",
+      "ids": [
+       "28",
+       "27"
+      ],
+      "cant": 6
+     },
+     {
+      "nombre": "Presilla de la caja",
+      "ids": [
+       "29"
+      ],
+      "cant": 1,
+      "ancla": [
+       745,
+       200
+      ],
+      "corto": "Presilla"
+     }
+    ],
+    "pasos": [
+     2,
+     4
+    ],
+    "marca": [
+     560,
+     175
+    ],
+    "corto": "Caja"
+   },
+   {
+    "id": "union",
+    "nombre": "Unión de caucho",
+    "piezas": [
+     "17"
+    ],
+    "torn": [
+     {
+      "nombre": "Abrazadera de la unión",
+      "corto": "Abrazadera",
+      "ids": [
+       "13"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     3
+    ],
+    "marca": [
+     470,
+     255
+    ],
+    "corto": "Unión"
+   },
+   {
+    "id": "inyector",
+    "nombre": "Inyector",
+    "piezas": [
+     "6",
+     "7",
+     "9",
+     "8",
+     "10",
+     "11"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillo del inyector",
+      "corto": "Tornillo",
+      "ids": [
+       "12"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     5
+    ],
+    "marca": [
+     120,
+     70
+    ],
+    "corto": "Inyector"
+   },
+   {
+    "id": "cuerpo",
+    "nombre": "Cuerpo de aceleración",
+    "corto": "Cuerpo",
+    "piezas": [
+     "4"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillos del cuerpo",
+      "corto": "Tornillos",
+      "ids": [
+       "5"
+      ],
+      "cant": 2
+     }
+    ],
+    "pasos": [
+     6
+    ],
+    "marca": [
+     330,
+     105
+    ]
+   },
+   {
+    "id": "multiple",
+    "nombre": "Múltiple",
+    "piezas": [
+     "1",
+     "2"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillos del múltiple",
+      "corto": "Tornillos",
+      "ids": [
+       "3"
+      ],
+      "cant": 2
+     }
+    ],
+    "pasos": [
+     7
+    ],
+    "marca": [
+     80,
+     205
+    ],
+    "corto": "Múltiple"
+   }
+  ],
+  "con3d": [
+   "13",
+   "14"
+  ],
+  "toqueExtra": [],
+  "inicio": "Piezas de la admisión"
+ },
+ "contexto": [
+  {
+   "arte": "arteCulata",
+   "alPrincipio": true
+  }
+ ],
+ "pendientes": [
+  "Torques de los pernos del múltiple (3) y del cuerpo (5): no aparecen en las páginas de la admisión del manual de taller.",
+  "Amortiguadores 2 y 3 (25, 26): se dibujan como ducto de entrada y segundo tramo; el catálogo no dice más.",
+  "La unión (17) se dibuja lisa con la biblioteca; la real es corrugada.",
+  "El guardapiernas que se quita primero va en otra lámina."
+ ],
+ "carcasas": [
+  {
+   "id": "16",
+   "transparente": 0.26,
+   "rayosx": 0.2,
+   "brillo": true
+  },
+  {
+   "id": "14",
+   "transparente": 0.36,
+   "rayosx": 0.2
+  }
+ ],
+ "hermana": "nmax-fig8",
+ "remapeo": {
+  "desde": "nmax-fig8",
+  "mapa": {
+   "1": "1",
+   "2": "2",
+   "3": "3",
+   "12": "4",
+   "18": "5",
+   "4": "6",
+   "5": "7",
+   "7": "8",
+   "6": "9",
+   "8": "10",
+   "9": "11",
+   "10": "12",
+   "33": "13",
+   "19": "14",
+   "23": "15",
+   "20": "16",
+   "22": "17",
+   "24": "18",
+   "25": "20",
+   "26": "21",
+   "28": "22",
+   "27": "23",
+   "29": "27",
+   "31": "28",
+   "21": "25",
+   "11": "x11",
+   "13": "x13",
+   "14": "x14",
+   "15": "x15",
+   "16": "x16",
+   "17": "x17",
+   "30": "x30",
+   "32": "x32",
+   "34": "x34",
+   "35": "x35",
+   "36": "x36",
+   "37": "x37"
+  }
+ }
+}

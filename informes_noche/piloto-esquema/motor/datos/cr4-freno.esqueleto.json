@@ -1,0 +1,513 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · lámina F6",
+  "titulo": " · akt-cr4",
+  "aviso": "Prototipo local. Dibujos propios."
+ },
+ "visor": {
+  "titulo": "",
+  "sub": "Lámina F6 · 8 piezas"
+ },
+ "textos": {
+  "pestanasAria": "Vistas de la lámina",
+  "laminaAria": "Dibujo de la lámina F6",
+  "introFunciona": "",
+  "introCadenas": "",
+  "introCuando": ""
+ },
+ "pie": "",
+ "encuadreArmado": [
+  0,
+  0,
+  900,
+  700
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 470 560",
+  "vbEscritorio": "0 0 900 320",
+  "pasos": []
+ },
+ "fuentes": {
+  "seguro": [],
+  "aproximado": [],
+  "lista": []
+ },
+ "comun": {
+  "atras": [
+   0.5,
+   -0.32
+  ],
+  "colores": {}
+ },
+ "lamina": "cr4-freno",
+ "moto": "akt-cr4",
+ "figura": "F6",
+ "catalogo": "akt-cr4",
+ "intervalos": "akt_cr4_125",
+ "arte": "cr4-freno",
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8"
+ ],
+ "nombres": {
+  "1": "Freno delantero completo cbs",
+  "2": "Bomba freno delantero cbs",
+  "3": "Manigueta freno cbs",
+  "4": "Switch freno delantero",
+  "5": "Manguera freno delantero",
+  "6": "Caliper delantero completo",
+  "7": "Juego de pastillas freno",
+  "8": "Cable freno delantero cbs"
+ },
+ "ordenChips": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8"
+ ],
+ "ocultas": [],
+ "piezas": [
+  {
+   "id": "1",
+   "n": "1",
+   "anc": [
+    70,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "anc": [
+    130,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "anc": [
+    70,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "anc": [
+    130,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "anc": [
+    210,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm",
+   "comun": "manguera",
+   "p": {
+    "g": 9,
+    "puntos": [
+     [
+      0,
+      0
+     ],
+     [
+      40,
+      20
+     ],
+     [
+      80,
+      20
+     ]
+    ],
+    "x": 210,
+    "y": 90
+   }
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "anc": [
+    270,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "anc": [
+    350,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "anc": [
+    490,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  }
+ ],
+ "pasos": [
+  {
+   "t": "<b>Freno delantero completo cbs.</b> (texto del paso)",
+   "m": {
+    "1": [
+     0,
+     0
+    ],
+    "2": [
+     0,
+     0
+    ],
+    "3": [
+     0,
+     0
+    ],
+    "4": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Manguera freno delantero.</b> (texto del paso)",
+   "m": {
+    "5": [
+     0,
+     0
+    ],
+    "6": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Juego de pastillas freno.</b> (texto del paso)",
+   "m": {
+    "7": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Cable freno delantero cbs.</b> (texto del paso)",
+   "m": {
+    "8": [
+     0,
+     0
+    ]
+   }
+  }
+ ],
+ "textoArmado": "",
+ "fichas": {
+  "1": {
+   "nombre": "Freno delantero completo cbs",
+   "cat": "Freno Delantero Cto 125CR4 CBS · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo akt-cr4, fig. F6."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "291410290-0001"
+  },
+  "2": {
+   "nombre": "Bomba freno delantero cbs",
+   "cat": "Bomba Freno Delantero 125CR4/125TTR CBS · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo akt-cr4, fig. F6."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "Bomba_Freno_Del_1"
+  },
+  "3": {
+   "nombre": "Manigueta freno cbs",
+   "cat": "Manigueta Freno 125CR4/125TTR CBS · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo akt-cr4, fig. F6."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "Manig_Fren_125TTR"
+  },
+  "4": {
+   "nombre": "Switch freno delantero",
+   "cat": "Switch Freno Delantero 125CR4 · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo akt-cr4, fig. F6."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "291500064-0001"
+  },
+  "5": {
+   "nombre": "Manguera freno delantero",
+   "cat": "Manguera freno delantero 125CR4 · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo akt-cr4, fig. F6."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "292230130-0001"
+  },
+  "6": {
+   "nombre": "Caliper delantero completo",
+   "cat": "Caliper Delantero Cto 125CR4/R3 · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo akt-cr4, fig. F6."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "291640140-0001"
+  },
+  "7": {
+   "nombre": "Juego de pastillas freno",
+   "cat": "Jgo Pastillas Freno 125R/125CR4 · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo akt-cr4, fig. F6."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "2917300TX-0001"
+  },
+  "8": {
+   "nombre": "Cable freno delantero cbs",
+   "cat": "Cable Freno Delantero 125CR4 CBS · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo akt-cr4, fig. F6."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "290730326-0001"
+  }
+ },
+ "cadenas": [],
+ "cuando": [],
+ "sujeta": {},
+ "v2": {
+  "grupos": [
+   {
+    "id": "freno-delanter",
+    "nombre": "Freno delantero completo cbs",
+    "piezas": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "torn": [],
+    "pasos": [
+     0
+    ]
+   },
+   {
+    "id": "manguera-freno",
+    "nombre": "Manguera freno delantero",
+    "piezas": [
+     "5",
+     "6"
+    ],
+    "torn": [],
+    "pasos": [
+     1
+    ]
+   },
+   {
+    "id": "juego-de-pasti",
+    "nombre": "Juego de pastillas freno",
+    "piezas": [
+     "7"
+    ],
+    "torn": [],
+    "pasos": [
+     2
+    ]
+   },
+   {
+    "id": "cable-freno-de",
+    "nombre": "Cable freno delantero cbs",
+    "piezas": [
+     "8"
+    ],
+    "torn": [],
+    "pasos": [
+     3
+    ]
+   }
+  ],
+  "con3d": [],
+  "toqueExtra": [],
+  "inicio": "Piezas: "
+ }
+}

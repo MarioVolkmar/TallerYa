@@ -42,3 +42,17 @@
     menus.forEach(function (m) { if (!m.contains(e.target)) abrir(m, false); });
   });
 })();
+
+// «Volver» (parciales/volver.html) respeta el historial: si llegaste desde la página a la que apunta, vuelve atrás
+// en vez de abrirla de nuevo; así el botón y Atrás del navegador hacen lo mismo y no se apilan páginas repetidas.
+document.addEventListener("click", (e) => {
+  const a = e.target.closest && e.target.closest("a.volver");
+  if (!a || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  let ref;
+  try { ref = new URL(document.referrer); } catch (_) { return; }
+  const destino = new URL(a.href, location.href);
+  if (ref.origin === location.origin && ref.pathname === destino.pathname && history.length > 1) {
+    e.preventDefault();
+    history.back();
+  }
+});

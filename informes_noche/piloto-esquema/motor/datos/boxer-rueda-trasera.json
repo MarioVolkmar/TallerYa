@@ -1,0 +1,2856 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · fig. 28",
+  "titulo": "Rueda trasera y arrastre · Bajaj Boxer CT 100",
+  "aviso": "Prototipo local. Dibujos propios de TallerYa; números de la fig. 28 del catálogo de partes (columna TEC): campana con freno de tambor, porta sprocket aparte y kit de arrastre. Rin, radios y llanta van en su propia figura; tensores y basculante, en la fig. 23."
+ },
+ "visor": {
+  "titulo": "Rueda trasera",
+  "sub": "Lámina 28 · 31 números"
+ },
+ "textos": {
+  "pestanasAria": "Qué ver de la rueda trasera",
+  "laminaAria": "Dibujo de la rueda trasera de la Bajaj Boxer CT 100 desde el lado de la cadena: corona, cadena, porta sprocket con su buje y tuerca, campana, eje y, detrás, el freno de tambor. Cada número abre la ficha de su pieza.",
+  "introFunciona": "Cómo llega la fuerza del motor a la rueda, en cinco pasos. A la izquierda, piñón, cadena y corona; a la derecha, los cauchos del cubo y las marcas de los tensores.",
+  "introCadenas": "En la rueda trasera una pieza mala gasta a las demás: así se encadenan las fallas.",
+  "introCuando": "Manual de otra versión: confírmalo con el tuyo."
+ },
+ "pie": "Dibujo propio de TallerYa a partir del catálogo de partes Bajaj Boxer CT 100 de Auteco (fig. 28). Prototipo local.",
+ "encuadreArmado": [
+  140,
+  95,
+  567,
+  441
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 470 560",
+  "vbEscritorio": "0 0 900 320",
+  "pasos": [
+   {
+    "t": "<b>1 · Motor en neutro.</b> El piñón del motor está quieto aunque el motor esté prendido: la cadena y la rueda no se mueven. La cadena cuelga un poco por abajo: ese es su juego.",
+    "s": {
+     "gira": "quieto",
+     "juego": "ok",
+     "tiro": false,
+     "cauchos": "ok",
+     "marcas": "iguales",
+     "km": "0 km/h",
+     "estado": "Moto quieta"
+    }
+   },
+   {
+    "t": "<b>2 · Arrancas en primera.</b> El piñón de 14 dientes del motor jala la cadena por el tramo de arriba, que se tensa; la corona de 44 dientes gira unas tres veces más despacio y con más fuerza. Los cauchos se aprietan y suavizan el tirón.",
+    "s": {
+     "gira": "lento",
+     "juego": "ok",
+     "tiro": true,
+     "cauchos": "ok",
+     "marcas": "iguales",
+     "km": "15 km/h",
+     "estado": "Tira: los cauchos amortiguan"
+    }
+   },
+   {
+    "t": "<b>3 · Andando con buen juego.</b> Con 20–30 mm de juego y las marcas de los dos tensores iguales, la cadena entra derecha en la corona y se gasta poco.",
+    "s": {
+     "gira": null,
+     "juego": "ok",
+     "tiro": true,
+     "cauchos": "ok",
+     "marcas": "iguales",
+     "km": "50 km/h",
+     "estado": "Gira parejo"
+    }
+   },
+   {
+    "t": "<b>4 · Cadena floja y cauchos gastados.</b> Al soltar y acelerar, la cadena da latigazos y golpea el guardacadena; con los cauchos gastados se siente un «tac». Si sigue así, la cadena salta de la corona.",
+    "s": {
+     "gira": null,
+     "juego": "flojo",
+     "tiro": true,
+     "cauchos": "gastados",
+     "marcas": "iguales",
+     "km": "50 km/h",
+     "estado": "Latigazos: ajusta ya"
+    }
+   },
+   {
+    "t": "<b>5 · Ajustas con los tensores.</b> Moto apagada, en neutro: aflojas la tuerca del eje y la del porta sprocket y giras igual los tensores hasta 20–30 mm y marcas iguales. Aprietas las dos (torque: manual de servicio), chaveta nueva y pedal a 25–30 mm.",
+    "s": {
+     "gira": "quieto",
+     "juego": "ok",
+     "tiro": false,
+     "cauchos": "ok",
+     "marcas": "distintas",
+     "km": "0 km/h",
+     "estado": "Marcas distintas: iguálalas"
+    }
+   }
+  ]
+ },
+ "fuentes": {
+  "seguro": [
+   "Números, nombres, códigos y cantidades: catálogo de partes Bajaj Boxer CT 100 (Auteco, 2017), fig. 28 «Campana trasera» (pp. 66-67), columna TEC (desde marzo de 2006). Las refs. 29, 30 y 31 se leyeron a mano de la tabla (p. 67).",
+   "Corona de 44 dientes (ref. 32) y piñón de salida de 14 (fig. 6): descripción del catálogo.",
+   "Juego de la cadena 20 - 30 mm con las marcas de los tensores iguales (p. 25), juego del pedal del freno 25 - 30 mm (p. 16), presión trasera 28 psi (p. 6): Owner's Manual Bajaj CT 100 BS VI (Bajaj Auto India; versión india, no la colombiana).",
+   "Bandas: revisar en cada servicio y cambiar a los 15.000 km; cadena: lubricar cada 600 km (garaje/intervalos, unificado por TallerYa)."
+  ],
+  "aproximado": [
+   "Proporciones, vista y orden del dibujo: deducidos del plano del catálogo, desde el lado de la cadena; el arte parte de otra rueda trasera de tambor de TallerYa.",
+   "Que el porta sprocket quede en el basculante al sacar la rueda: deducido del plano (buje y tuerca propios, refs. 25 y 8) y de la práctica de taller en la Boxer.",
+   "Torques del eje, de la tuerca del buje y de la corona: no están en el manual del propietario; van como «manual de servicio»."
+  ],
+  "lista": [
+   "Catálogo de partes Bajaj Boxer CT 100, Auteco, 2017 (manual_despiece/auteco-bajaj-boxer-ct-100, solo local).",
+   "Owner's Manual Bajaj CT 100 BS VI (Bajaj Auto India; versión india, no la colombiana) (solo local)."
+  ]
+ },
+ "comun": {
+  "atras": [
+   0.5,
+   -0.32
+  ],
+  "sombra": "url(#ntSombra)",
+  "colores": {
+   "acero": "url(#ntAcero)",
+   "cromo": "url(#ntCromo)",
+   "rosca": "url(#ntRosca)",
+   "plast": "url(#ntPlast)",
+   "estrias": "url(#ntEstrias)"
+  }
+ },
+ "lamina": "boxer-rueda-trasera",
+ "moto": "boxer-ct100",
+ "figura": 28,
+ "catalogo": "boxer-ct100",
+ "intervalos": "auteco_bajaj_boxer_ct_100",
+ "arte": "boxer-rueda-trasera",
+ "refsFigura": [
+  "11",
+  "12",
+  "30",
+  "31",
+  "10",
+  "16",
+  "14",
+  "13",
+  "18",
+  "24",
+  "15",
+  "19",
+  "6",
+  "26",
+  "27",
+  "29",
+  "5",
+  "32",
+  "3",
+  "2",
+  "4",
+  "20",
+  "22",
+  "21",
+  "9",
+  "25",
+  "28",
+  "23",
+  "8",
+  "17",
+  "33"
+ ],
+ "nombres": {
+  "11": "Campana trasera",
+  "12": "Buje de la campana",
+  "30": "Rodamiento de la rueda (lado del freno)",
+  "31": "Rodamiento de la rueda (lado de la corona)",
+  "10": "Cauchos del cubo",
+  "16": "Plato del freno",
+  "14": "Bandas del freno",
+  "13": "Resorte de las bandas",
+  "18": "Leva del freno",
+  "24": "Indicador de desgaste",
+  "15": "Leva interna del freno",
+  "19": "Tornillo de la leva",
+  "6": "Tuerca de la leva",
+  "26": "Porta sprocket",
+  "27": "Eje del porta sprocket",
+  "29": "Retén del porta sprocket",
+  "5": "Rodamiento del porta sprocket",
+  "32": "Corona",
+  "3": "Platinas de la corona",
+  "2": "Tornillos de la corona",
+  "4": "Tuercas de la corona",
+  "20": "Eje de la rueda trasera",
+  "22": "Tuerca del eje",
+  "21": "Arandela del eje",
+  "9": "Collar del eje",
+  "25": "Collar del porta sprocket",
+  "28": "Cadena",
+  "23": "Chaveta del eje",
+  "17": "Seguro de la leva interna",
+  "8": "Tuerca del porta sprocket",
+  "33": "Unión de la cadena"
+ },
+ "ordenChips": [
+  "20",
+  "9",
+  "25",
+  "8",
+  "22",
+  "21",
+  "23",
+  "28",
+  "33",
+  "32",
+  "26",
+  "10",
+  "27",
+  "5",
+  "29",
+  "2",
+  "4",
+  "3",
+  "16",
+  "14",
+  "13",
+  "18",
+  "24",
+  "15",
+  "17",
+  "19",
+  "6",
+  "11",
+  "30",
+  "31",
+  "12"
+ ],
+ "ocultas": [],
+ "piezas": [
+  {
+   "id": "20",
+   "n": "20",
+   "arte": "arteEje",
+   "args": [
+    540.0,
+    262.8
+   ],
+   "anc": [
+    540.0,
+    262.8
+   ],
+   "et": [
+    -26,
+    18
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "16",
+   "n": "16",
+   "arte": "artePortaBandas",
+   "args": [
+    585.0,
+    234.0
+   ],
+   "anc": [
+    585.0,
+    234.0
+   ],
+   "et": [
+    110,
+    -40
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "15",
+   "n": "15",
+   "comun": "pasador",
+   "p": {
+    "r": 5,
+    "largo": 18,
+    "x": 585,
+    "y": 204
+   },
+   "anc": [
+    585,
+    204
+   ],
+   "et": [
+    0,
+    -22
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "17",
+   "n": "17",
+   "anc": [
+    600,
+    214
+   ],
+   "et": [
+    30,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "seguro",
+   "p": {
+    "r": 7,
+    "x": 600,
+    "y": 214
+   }
+  },
+  {
+   "id": "14",
+   "n": "14",
+   "arte": "arteBandas",
+   "args": [
+    580.0,
+    237.2
+   ],
+   "anc": [
+    580.0,
+    237.2
+   ],
+   "et": [
+    52,
+    0
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "13",
+   "n": "13",
+   "comun": "resorte",
+   "p": {
+    "r": 4,
+    "largo": 26,
+    "x": 580,
+    "y": 226,
+    "copias": [
+     [
+      0,
+      26
+     ]
+    ]
+   },
+   "anc": [
+    580,
+    226
+   ],
+   "et": [
+    -28,
+    10
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "18",
+   "n": "18",
+   "arte": "arteLeva",
+   "args": [
+    591,
+    200
+   ],
+   "anc": [
+    591,
+    200
+   ],
+   "et": [
+    -24,
+    -22
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "24",
+   "n": "24",
+   "arte": "arteIndicador",
+   "args": [
+    591,
+    200
+   ],
+   "anc": [
+    591,
+    200
+   ],
+   "et": [
+    -26,
+    0
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "19",
+   "n": "19",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 6,
+    "largo": 18,
+    "d": 7,
+    "x": 600,
+    "y": 195
+   },
+   "anc": [
+    600,
+    195
+   ],
+   "et": [
+    -26,
+    0
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "comun": "tuerca",
+   "p": {
+    "r": 8,
+    "x": 600,
+    "y": 195
+   },
+   "anc": [
+    600,
+    195
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "25",
+   "n": "25",
+   "comun": "buje",
+   "p": {
+    "r": 12,
+    "ri": 7,
+    "largo": 6,
+    "x": 548,
+    "y": 258
+   },
+   "anc": [
+    548,
+    258
+   ],
+   "et": [
+    0,
+    -26
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "anc": [
+    553,
+    254
+   ],
+   "et": [
+    -40,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tuerca",
+   "p": {
+    "r": 11,
+    "x": 553,
+    "y": 254
+   }
+  },
+  {
+   "id": "30",
+   "n": "30",
+   "comun": "rodamiento",
+   "p": {
+    "r": 14,
+    "ri": 7,
+    "x": 558.0,
+    "y": 251.3
+   },
+   "anc": [
+    558.0,
+    251.3
+   ],
+   "et": [
+    -26,
+    14
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "31",
+   "n": "31",
+   "comun": "rodamiento",
+   "p": {
+    "r": 14,
+    "ri": 7,
+    "x": 556,
+    "y": 252
+   },
+   "anc": [
+    556,
+    252
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "12",
+   "n": "12",
+   "comun": "buje",
+   "p": {
+    "r": 10,
+    "ri": 6,
+    "largo": 30,
+    "x": 558,
+    "y": 251
+   },
+   "anc": [
+    558,
+    251
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "11",
+   "n": "11",
+   "comun": "rin",
+   "p": {
+    "x": 560,
+    "y": 250,
+    "r": 62,
+    "radios": 0,
+    "pestana": 6,
+    "ri": 16
+   },
+   "anc": [
+    616,
+    228
+   ],
+   "et": [
+    30,
+    -42
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "arte": "arteCauchos",
+   "args": [
+    560,
+    250
+   ],
+   "anc": [
+    560,
+    250
+   ],
+   "et": [
+    0,
+    -46
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "29",
+   "n": "29",
+   "comun": "reten",
+   "p": {
+    "r": 14,
+    "ri": 8,
+    "x": 556.0,
+    "y": 252.6
+   },
+   "anc": [
+    556.0,
+    252.6
+   ],
+   "et": [
+    0,
+    -28
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "comun": "rodamiento",
+   "p": {
+    "r": 14,
+    "ri": 8,
+    "x": 555.0,
+    "y": 253.2
+   },
+   "anc": [
+    555.0,
+    253.2
+   ],
+   "et": [
+    0,
+    -28
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "27",
+   "n": "27",
+   "comun": "buje",
+   "p": {
+    "r": 9,
+    "ri": 5,
+    "largo": 16,
+    "x": 553.0,
+    "y": 254.5
+   },
+   "anc": [
+    553.0,
+    254.5
+   ],
+   "et": [
+    0,
+    -26
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "26",
+   "n": "26",
+   "arte": "artePortaSprocket",
+   "args": [
+    553.0,
+    254.5
+   ],
+   "anc": [
+    553.0,
+    254.5
+   ],
+   "et": [
+    54,
+    10
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "32",
+   "n": "32",
+   "arte": "arteCorona",
+   "args": [
+    550.0,
+    256.4
+   ],
+   "anc": [
+    550,
+    316
+   ],
+   "et": [
+    -24,
+    48
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "comun": "arandela",
+   "p": {
+    "r": 10,
+    "ri": 5,
+    "copias": [
+     [
+      -28,
+      0
+     ]
+    ],
+    "x": 578,
+    "y": 228
+   },
+   "anc": [
+    578,
+    228
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 6,
+    "largo": 16,
+    "d": 7,
+    "copias": [
+     [
+      -56.6,
+      0
+     ],
+     [
+      -56.6,
+      56.6
+     ],
+     [
+      0,
+      56.6
+     ]
+    ],
+    "x": 578.3,
+    "y": 228.1
+   },
+   "anc": [
+    578.3,
+    228.1
+   ],
+   "et": [
+    24,
+    -50
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "comun": "tuerca",
+   "p": {
+    "r": 8,
+    "copias": [
+     [
+      26,
+      0
+     ],
+     [
+      52,
+      0
+     ],
+     [
+      78,
+      0
+     ]
+    ],
+    "x": 590,
+    "y": 240
+   },
+   "anc": [
+    590,
+    240
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "28",
+   "n": "28",
+   "arte": "arteCadena",
+   "args": [
+    550,
+    256.4,
+    250,
+    236
+   ],
+   "anc": [
+    400,
+    203
+   ],
+   "et": [
+    0,
+    -40
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "33",
+   "n": "33",
+   "comun": "placa",
+   "p": {
+    "x": 430,
+    "y": 206,
+    "contorno": [
+     [
+      -10,
+      -5
+     ],
+     [
+      10,
+      -5
+     ],
+     [
+      10,
+      5
+     ],
+     [
+      -10,
+      5
+     ]
+    ],
+    "huecos": [
+     [
+      -6,
+      0,
+      2.5
+     ],
+     [
+      6,
+      0,
+      2.5
+     ]
+    ],
+    "e": 2,
+    "material": "acero"
+   },
+   "anc": [
+    430,
+    206
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "comun": "buje",
+   "p": {
+    "r": 11,
+    "ri": 7,
+    "largo": 14,
+    "x": 546.0,
+    "y": 259.0
+   },
+   "anc": [
+    546.0,
+    259.0
+   ],
+   "et": [
+    0,
+    -28
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "21",
+   "n": "21",
+   "comun": "arandela",
+   "p": {
+    "r": 12,
+    "ri": 7,
+    "x": 537,
+    "y": 265
+   },
+   "anc": [
+    537,
+    265
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "22",
+   "n": "22",
+   "comun": "tuerca",
+   "p": {
+    "r": 12,
+    "x": 537.0,
+    "y": 264.7
+   },
+   "anc": [
+    537.0,
+    264.7
+   ],
+   "et": [
+    -76,
+    -6
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "23",
+   "n": "23",
+   "comun": "pasador",
+   "p": {
+    "r": 2.5,
+    "largo": 16,
+    "cuerpo": "lateral",
+    "cabeza": 5,
+    "x": 548,
+    "y": 262
+   },
+   "anc": [
+    548,
+    262
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp"
+  }
+ ],
+ "pasos": [
+  {
+   "t": "<b>Moto firme y varilla suelta.</b> Motor apagado, en neutro y en el gato central. Quita la tuerca de ajuste de la varilla del freno y pisa el pedal para sacarla de la [[18|leva]].",
+   "m": {}
+  },
+  {
+   "t": "<b>Eje y rueda.</b> Saca la [[23|chaveta]], la [[22|tuerca]] y la [[21|arandela]]; saca el [[20|eje]] y el [[9|collar]] del lado del plato. La rueda sale hacia atrás con el plato; la cadena se queda puesta. Al armar: chaveta nueva y tuerca al torque del manual de servicio.",
+   "m": {
+    "23": [
+     -480,
+     247
+    ],
+    "22": [
+     -478,
+     276
+    ],
+    "21": [
+     -425,
+     294
+    ],
+    "20": [
+     -380,
+     337
+    ],
+    "9": [
+     -308,
+     248
+    ]
+   }
+  },
+  {
+   "t": "<b>Freno de tambor.</b> Saca el [[16|plato]]; limpia el polvo con trapo húmedo, sin soplarlo. Quita las [[14|bandas]] y sus [[13|resortes]]. Marca [[18|leva]] y [[15|leva interna]] antes de aflojar [[6|tuerca]] y [[19|tornillo]] y sacar el [[17|seguro]]. Al armar: marcas alineadas.",
+   "m": {
+    "6": [
+     242,
+     -133
+    ],
+    "16": [
+     215,
+     -64
+    ],
+    "14": [
+     222,
+     54
+    ],
+    "13": [
+     206,
+     136
+    ],
+    "18": [
+     99,
+     -130
+    ],
+    "24": [
+     19,
+     -148
+    ],
+    "15": [
+     277,
+     43
+    ],
+    "19": [
+     180,
+     -135
+    ],
+    "17": [
+     300,
+     -120
+    ]
+   }
+  },
+  {
+   "t": "<b>Cadena y porta sprocket.</b> Afloja los tensores (fig. 23), abre la [[33|unión]] y saca la [[28|cadena]]. Quita la [[8|tuerca]] y el [[25|collar]]; saca el [[26|porta sprocket]] con su [[27|eje propio]] y la [[32|corona]]. Al armar: el gancho de la grapa de la unión mira hacia donde avanza la cadena.",
+   "m": {
+    "33": [
+     -33,
+     -94
+    ],
+    "28": [
+     -69,
+     -71
+    ],
+    "8": [
+     -290,
+     120
+    ],
+    "25": [
+     -250,
+     170
+    ],
+    "26": [
+     -57,
+     357
+    ],
+    "32": [
+     -190,
+     304
+    ]
+   }
+  },
+  {
+   "t": "<b>Corona.</b> Para cambiarla, endereza las [[3|platinas]] y quita en cruz las [[4|tuercas]] y los [[2|tornillos]]. Al armar: platinas nuevas dobladas sobre las tuercas, apriete en cruz; corona, piñón y cadena se cambian juntos.",
+   "m": {
+    "3": [
+     38,
+     429
+    ],
+    "4": [
+     132,
+     416
+    ],
+    "2": [
+     124,
+     308
+    ]
+   }
+  },
+  {
+   "t": "<b>Rodamiento del porta sprocket.</b> Saca el [[27|eje del porta sprocket]] con prensa y el [[29|retén]]; bota el [[5|rodamiento]] desde el otro lado con botador. Al armar: rodamiento y retén nuevos, el rodamiento empujado por la pista de afuera y grasa en el labio.",
+   "m": {
+    "29": [
+     -42,
+     252
+    ],
+    "27": [
+     27,
+     252
+    ],
+    "5": [
+     82,
+     223
+    ]
+   }
+  },
+  {
+   "t": "<b>Campana.</b> Saca los [[10|cauchos]]. Bota un [[30|rodamiento]], saca el [[12|buje de adentro]] y el [[31|otro]] con extractor. Al armar: rodamientos nuevos, empujados por la pista de afuera. Radios y llanta van en la lámina del rin.",
+   "m": {
+    "10": [
+     -110,
+     202
+    ],
+    "31": [
+     92,
+     154
+    ],
+    "12": [
+     236,
+     200
+    ],
+    "30": [
+     167,
+     160
+    ],
+    "11": [
+     0,
+     0
+    ]
+   }
+  }
+ ],
+ "textoArmado": "La rueda trasera vista desde el lado de la cadena. El porta sprocket va montado en su propio buje al basculante: la rueda sale sin tocar la cadena. El freno de tambor va del otro lado. Toca un grupo para ver sus piezas.",
+ "fichas": {
+  "11": {
+   "nombre": "Campana trasera",
+   "cat": "Campana Trasera · 1 pieza",
+   "codigo": "DU151009",
+   "que": "El cubo de la rueda: por dentro es el tambor del freno, por fuera lleva las pestañas de los radios y del lado de la cadena los asientos de los [[10|cauchos]].",
+   "corto": "Es el centro de la rueda de atrás: por dentro frena contra las bandas y por un lado recibe la corona a través de unos cauchos.",
+   "sirve": "Une la rueda con el freno y con el [[26|porta sprocket]].",
+   "sintomas": [
+    "Ruido de raspado al frenar.",
+    "La rueda vibra o los radios se aflojan."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El tambor se raya o se ovala con bandas gastadas."
+    ],
+    [
+     "golpe",
+     "Las pestañas de los radios se rajan."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se le cambian rodamientos y cauchos; con el tambor fuera de medida o rajada, va nueva.",
+   "dif": "taller",
+   "cuando": "Revisa que gire derecho cada vez que cambies la llanta.",
+   "arrastra": [
+    "Rin torcido → la llanta se gasta dispareja y la moto vibra."
+   ],
+   "conecta": [
+    "30",
+    "31",
+    "14",
+    "10"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Bajaj Boxer CT 100 (Auteco, 2017), fig. 28 «Campana trasera» (pp. 66-67), columna TEC (desde marzo de 2006)."
+    ],
+    [
+     "ok",
+     "Rin de aleación con tambor: catálogo, fig. 26 (rueda fundida)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "12": {
+   "nombre": "Buje de la campana",
+   "cat": "Buje · 1 pieza",
+   "codigo": "31151018",
+   "que": "El tubo que va adentro de la [[11|campana]], entre los rodamientos [[30|del freno]] y [[31|de la cadena]], por donde pasa el [[20|eje]].",
+   "corto": "Deja los rodamientos a la distancia justa para que el apriete del eje no los aplaste. Es un tubo dentro del centro de la rueda, por donde pasa el eje.",
+   "sirve": "Deja la distancia justa entre los rodamientos para que el apriete del eje no los aplaste.",
+   "sintomas": [
+    "La rueda queda dura después de apretar el eje.",
+    "Rodamientos que se dañan seguido."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se olvida al cambiar rodamientos o se mete torcido."
+    ],
+    [
+     "desgaste",
+     "Las puntas se marcan si los rodamientos giraron flojos."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Es barato; marcado o doblado, va nuevo.",
+   "dif": "taller",
+   "cuando": "Revísalo cada vez que cambies los rodamientos de la rueda.",
+   "arrastra": [
+    "Sin buje → el apriete de la [[22|tuerca del eje]] carga de lado los [[30|rodamientos]]."
+   ],
+   "conecta": [
+    "30",
+    "31",
+    "20"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Bajaj Boxer CT 100 (Auteco, 2017), fig. 28 «Campana trasera» (pp. 66-67), columna TEC (desde marzo de 2006)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "30": {
+   "nombre": "Rodamiento de la rueda (lado del freno)",
+   "cat": "Balinera Campana Trasera · 1 pieza · también en el kit ref. 7 (Kit balineras campana trasera, 36DU1506)",
+   "codigo": "39239620",
+   "que": "El rodamiento sellado de la campana del lado del [[16|plato del freno]].",
+   "corto": "Deja girar la rueda sobre el eje sin juego. Es un rodamiento sellado en el centro de la rueda, del lado donde está el plato del freno.",
+   "sirve": "Deja girar la rueda sobre el [[20|eje]] sin juego.",
+   "sintomas": [
+    "Zumbido que sube con la velocidad.",
+    "La rueda tiene juego de lado con la moto en el gato."
+   ],
+   "fallas": [
+    [
+     "humedad",
+     "El agua del lavado a presión lo oxida."
+    ],
+    [
+     "desgaste",
+     "Los kilómetros le abren juego."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Un rodamiento con juego no se repara: va nuevo, en pareja con el otro.",
+   "dif": "taller",
+   "cuando": "Mueve la rueda de lado cada vez que la desmontes.",
+   "arrastra": [
+    "Rodamiento con juego → la rueda bambolea y la [[28|cadena]] se sale."
+   ],
+   "conecta": [
+    "31",
+    "12",
+    "11",
+    "20"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Bajaj Boxer CT 100 (Auteco, 2017), fig. 28 «Campana trasera» (pp. 66-67), columna TEC (desde marzo de 2006)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "31": {
+   "nombre": "Rodamiento de la rueda (lado de la corona)",
+   "cat": "Balinera · 1 pieza · también en el kit ref. 7 (Kit balineras campana trasera, 36DU1506)",
+   "codigo": "39268820",
+   "que": "El rodamiento sellado de la campana del lado de la cadena.",
+   "corto": "Ayuda a cargar el peso y el tirón de la cadena mientras la rueda gira suave. Es un rodamiento sellado en el centro, del lado de la corona.",
+   "sirve": "Comparte con el otro [[30|rodamiento]] el peso de la moto y el tirón de la cadena.",
+   "sintomas": [
+    "Zumbido que sube con la velocidad.",
+    "Juego de lado en la rueda."
+   ],
+   "fallas": [
+    [
+     "humedad",
+     "El agua del lavado a presión lo oxida."
+    ],
+    [
+     "desgaste",
+     "Una cadena muy tensa lo carga de más."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Se cambia nuevo y en pareja con el otro rodamiento.",
+   "dif": "taller",
+   "cuando": "Revísalo con el otro rodamiento cada vez que desmontes la rueda.",
+   "arrastra": [
+    "Rodamiento malo → la corona bambolea y la [[28|cadena]] se gasta torcida."
+   ],
+   "conecta": [
+    "30",
+    "12",
+    "26"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Bajaj Boxer CT 100 (Auteco, 2017), fig. 28 «Campana trasera» (pp. 66-67), columna TEC (desde marzo de 2006)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "10": {
+   "nombre": "Cauchos del cubo",
+   "cat": "Caucho Campana · 4 piezas",
+   "codigo": "DX151024",
+   "que": "Los cuatro tacos de caucho que van entre la [[11|campana]] y el [[26|porta sprocket]].",
+   "corto": "Suavizan los tirones de la cadena al acelerar y al soltar. Son unos tacos de caucho que van entre el centro de la rueda y el soporte de la corona.",
+   "sirve": "Amortiguan el tirón de la [[28|cadena]] al acelerar y al soltar.",
+   "sintomas": [
+    "Golpe o «tac» al acelerar y al soltar.",
+    "La corona se mueve hacia adelante y atrás con la rueda quieta."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se aplastan con los kilómetros."
+    ],
+    [
+     "edad",
+     "Se resecan y se rajan."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Gastados no se reparan: los cuatro van nuevos.",
+   "dif": "media",
+   "cuando": "Revísalos cada vez que cambies el kit de arrastre.",
+   "arrastra": [
+    "Cauchos gastados → el [[26|porta sprocket]] golpea el cubo y la [[28|cadena]] da tirones."
+   ],
+   "conecta": [
+    "26",
+    "11",
+    "28"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Bajaj Boxer CT 100 (Auteco, 2017), fig. 28 «Campana trasera» (pp. 66-67), columna TEC (desde marzo de 2006)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "16": {
+   "nombre": "Plato del freno",
+   "cat": "Plato Portabandas Tras. · 1 pieza",
+   "codigo": "31151024",
+   "que": "El plato que tapa el tambor del lado derecho: lleva las [[14|bandas]], la [[15|leva interna]] y la [[18|leva]].",
+   "corto": "Sostiene las bandas y no gira con la rueda porque queda trabado en el basculante. Es la tapa del lado derecho del tambor del freno.",
+   "sirve": "Sostiene las bandas; su pestaña, encajada en el tope del basculante, no lo deja girar con la rueda.",
+   "sintomas": [
+    "Chirrido al frenar.",
+    "El pedal baja más de lo normal."
+   ],
+   "fallas": [
+    [
+     "humedad",
+     "El agua entra y oxida la leva interna."
+    ],
+    [
+     "golpe",
+     "Se raja si se aprieta el eje con la pestaña del plato fuera de su tope en el basculante."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se limpia y se engrasa el eje; rajado, va nuevo.",
+   "dif": "media",
+   "cuando": "Límpialo cada vez que cambies las bandas.",
+   "arrastra": [
+    "Plato suelto → gira con la rueda y el freno se traba."
+   ],
+   "conecta": [
+    "14",
+    "15",
+    "18"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Bajaj Boxer CT 100 (Auteco, 2017), fig. 28 «Campana trasera» (pp. 66-67), columna TEC (desde marzo de 2006)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "14": {
+   "nombre": "Bandas del freno",
+   "cat": "Bandas Freno Trasero · 1 pieza",
+   "codigo": "31151060",
+   "que": "Las bandas con forro que se abren adentro del tambor de la [[11|campana]] (el catálogo las vende como un juego).",
+   "corto": "Rozan el tambor y frenan la rueda cuando pisas el pedal. Son las piezas curvas con forro que se abren por dentro del centro de la rueda.",
+   "sirve": "Rozan el tambor y frenan la rueda cuando pisas el pedal.",
+   "sintomas": [
+    "El freno trasero no agarra.",
+    "Chirrido o rayado metálico.",
+    "El [[24|indicador de desgaste]] llega al final de la escala."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El forro se gasta hasta el metal."
+    ],
+    [
+     "humedad",
+     "Mojadas o con grasa, resbalan."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Se cambian en juego cuando el forro llega a 2,0 mm.",
+   "dif": "media",
+   "cuando": "Míralas en cada servicio por el indicador; cámbialas a los 15.000 km o antes si el indicador pasa la marca (forro mínimo: manual de servicio).",
+   "arrastra": [
+    "Bandas gastadas → rayan el tambor de la [[11|campana]]."
+   ],
+   "conecta": [
+    "16",
+    "13",
+    "15",
+    "11"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Bajaj Boxer CT 100 (Auteco, 2017), fig. 28 «Campana trasera» (pp. 66-67), columna TEC (desde marzo de 2006)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en ruedas traseras de tambor con porta sprocket y cauchos."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ok",
+    "cuando": "ok"
+   }
+  },
+  "13": {
+   "nombre": "Resorte de las bandas",
+   "cat": "Resorte Bandas Freno · 2 piezas",
+   "codigo": "30151069",
+   "que": "Uno de los dos resortes que unen las [[14|bandas]] por sus puntas.",
+   "corto": "Recoge las bandas cuando sueltas el pedal para que no vayan rozando. Es uno de los resortes que las unen por las puntas, dentro del tambor.",
+   "sirve": "Cierra las bandas cuando sueltas el pedal, para que no rocen.",
+   "sintomas": [
+    "El freno queda pegado o la rueda se calienta."
+   ],
+   "fallas": [
+    [
+     "calor",
+     "El calor del frenado lo debilita."
+    ],
+    [
+     "edad",
+     "Se estira y pierde fuerza."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Se cambia con las bandas: es barato.",
+   "dif": "media",
+   "cuando": "Cámbialo cada vez que cambies las bandas.",
+   "arrastra": [
+    "Resorte flojo → las [[14|bandas]] rozan y se recalientan."
+   ],
+   "conecta": [
+    "14"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Bajaj Boxer CT 100 (Auteco, 2017), fig. 28 «Campana trasera» (pp. 66-67), columna TEC (desde marzo de 2006)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "18": {
+   "nombre": "Leva del freno",
+   "cat": "Leva Portabandas Freno · 1 pieza",
+   "codigo": "31151037",
+   "que": "El brazo en la punta de la [[15|leva interna]], donde llega la varilla del pedal.",
+   "corto": "Convierte el tirón de la varilla del pedal en el giro que abre las bandas. Es el brazo que va en la punta del eje del freno trasero.",
+   "sirve": "Convierte el tirón de la varilla en giro del eje que abre las [[14|bandas]].",
+   "sintomas": [
+    "Pedal largo o esponjoso.",
+    "El freno no suelta del todo."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Montada fuera de su marca, el freno pierde recorrido."
+    ],
+    [
+     "desgaste",
+     "Las estrías se comen si el tornillo queda flojo."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se monta de nuevo en su marca; con estrías comidas, va nueva.",
+   "dif": "media",
+   "cuando": "Revisa su marca cada vez que cambies las bandas.",
+   "arrastra": [
+    "Leva corrida → el pedal pierde recorrido y el freno no agarra."
+   ],
+   "conecta": [
+    "15",
+    "24",
+    "19",
+    "14"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Bajaj Boxer CT 100 (Auteco, 2017), fig. 28 «Campana trasera» (pp. 66-67), columna TEC (desde marzo de 2006)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en ruedas traseras de tambor con porta sprocket y cauchos."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "24": {
+   "nombre": "Indicador de desgaste",
+   "cat": "Indicador Nivel Bandas Freno · 1 pieza",
+   "codigo": "30151005",
+   "que": "La placa con flecha que va en la [[15|leva interna]] y apunta a una escala del [[16|plato]].",
+   "corto": "Te muestra sin desarmar cuánto forro les queda a las bandas. Es una flechita en el eje del freno que apunta a una escala del plato.",
+   "sirve": "Te dice sin desarmar cuánto forro les queda a las [[14|bandas]].",
+   "sintomas": [
+    "La flecha llega al final de la escala al pisar el freno."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se monta en otro diente y marca mal."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Al armar, su saliente va en la muesca de la leva interna; casi nunca se daña.",
+   "dif": "facil",
+   "cuando": "Míralo con el pedal pisado en cada mantenimiento.",
+   "arrastra": [
+    "Indicador mal puesto → crees que hay forro y las [[14|bandas]] llegan al metal."
+   ],
+   "conecta": [
+    "15",
+    "14",
+    "16"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Bajaj Boxer CT 100 (Auteco, 2017), fig. 28 «Campana trasera» (pp. 66-67), columna TEC (desde marzo de 2006)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "15": {
+   "nombre": "Leva interna del freno",
+   "cat": "Leva Interna Freno Tras. · 1 pieza",
+   "codigo": "JB131223",
+   "que": "El eje que atraviesa el [[16|plato]]: adentro tiene una leva plana que separa las [[14|bandas]]; afuera lleva la [[18|leva]] y el [[24|indicador de desgaste]].",
+   "corto": "Al girar, empuja las bandas contra el tambor para frenar. Es un eje que atraviesa el plato, con una parte plana por dentro y la palanca por fuera.",
+   "sirve": "Al girar, abre las bandas contra el tambor.",
+   "sintomas": [
+    "Pedal duro.",
+    "El freno queda pegado."
+   ],
+   "fallas": [
+    [
+     "humedad",
+     "Se oxida en el plato y se pega."
+    ],
+    [
+     "desgaste",
+     "La leva plana se gasta y pierde recorrido."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se limpia y se engrasa poco; gastado, va nuevo.",
+   "dif": "media",
+   "cuando": "Engrásalo poco cada vez que cambies las bandas.",
+   "arrastra": [
+    "Eje pegado → el freno trasero queda frenando."
+   ],
+   "conecta": [
+    "18",
+    "24",
+    "16",
+    "14"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Bajaj Boxer CT 100 (Auteco, 2017), fig. 28 «Campana trasera» (pp. 66-67), columna TEC (desde marzo de 2006)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en ruedas traseras de tambor con porta sprocket y cauchos."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "19": {
+   "nombre": "Tornillo de la leva",
+   "cat": "Tornillo Hexagono 6x30 · 1 pieza",
+   "codigo": "39077504",
+   "que": "El tornillo que aprieta la [[18|leva]] sobre la [[15|leva interna]].",
+   "corto": "Aprieta la palanca del freno para que no patine sobre las estrías del eje. Es el tornillo que la cierra, junto al plato en la rueda trasera.",
+   "sirve": "Cierra la leva para que no patine sobre las estrías.",
+   "sintomas": [
+    "La leva se mueve sobre el eje."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Flojo, la leva se come las estrías."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si la rosca está pasada, va nuevo.",
+   "dif": "facil",
+   "cuando": "Apriétalo (torque: manual de servicio), con la leva en su marca, cada vez que cambies las bandas.",
+   "arrastra": [
+    "Flojo, la leva patina en las estrías y el freno pierde recorrido."
+   ],
+   "conecta": [
+    "18",
+    "6"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Bajaj Boxer CT 100 (Auteco, 2017), fig. 28 «Campana trasera» (pp. 66-67), columna TEC (desde marzo de 2006)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en ruedas traseras de tambor con porta sprocket y cauchos."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ok"
+   }
+  },
+  "6": {
+   "nombre": "Tuerca de la leva",
+   "cat": "Tuerca de 6 mm. · 1 pieza",
+   "codigo": "39079815",
+   "que": "La tuerca que cierra el [[19|tornillo]] de la [[18|leva]].",
+   "corto": "Mantiene apretada la palanca del freno en su eje. Es la tuerca que cierra su tornillo, junto al plato del freno en la rueda trasera.",
+   "sirve": "Mantiene apretada la leva.",
+   "sintomas": [
+    "La leva se mueve sobre el eje."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se pierde si no se aprieta."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Es barata: va nueva si se daña.",
+   "dif": "facil",
+   "cuando": "Revísala con el tornillo.",
+   "arrastra": [
+    "Sin tuerca → el [[19|tornillo]] se sale."
+   ],
+   "conecta": [
+    "19",
+    "18"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Bajaj Boxer CT 100 (Auteco, 2017), fig. 28 «Campana trasera» (pp. 66-67), columna TEC (desde marzo de 2006)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "26": {
+   "nombre": "Porta sprocket",
+   "cat": "Porta Campana Trasera · 1 pieza",
+   "codigo": "DU151010",
+   "que": "La pieza que lleva la [[32|corona]] atornillada y entra en la [[11|campana]] sobre los [[10|cauchos]]. Gira en su propio [[27|eje corto]], que se aprieta al basculante con la [[8|tuerca]].",
+   "corto": "Pasa el giro de la cadena a la rueda. Es la pieza que lleva la corona atornillada y encaja en el centro de la rueda sobre unos cauchos.",
+   "sirve": "Pasa el giro de la [[28|cadena]] a la rueda.",
+   "sintomas": [
+    "La corona bambolea.",
+    "Golpe al acelerar."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se comen los asientos de los cauchos."
+    ],
+    [
+     "golpe",
+     "Se raja si los tornillos de la corona se aprietan chuecos."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se le cambian rodamiento y retén; rajado o con los asientos de los cauchos comidos, va nuevo.",
+   "dif": "taller",
+   "cuando": "Revisa su juego cada vez que cambies el kit de arrastre.",
+   "arrastra": [
+    "Porta sprocket con juego → la corona se tuerce y la [[28|cadena]] se sale."
+   ],
+   "conecta": [
+    "32",
+    "10",
+    "5",
+    "27",
+    "8"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Bajaj Boxer CT 100 (Auteco, 2017), fig. 28 «Campana trasera» (pp. 66-67), columna TEC (desde marzo de 2006)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "27": {
+   "nombre": "Eje del porta sprocket",
+   "cat": "Buje Eje Trasero · 1 pieza",
+   "codigo": "31151028",
+   "que": "El eje corto, hueco y roscado del [[26|porta sprocket]]: gira adentro del [[5|rodamiento]], se aprieta al basculante con la [[8|tuerca]] y por dentro pasa el [[20|eje]]. Por eso la rueda sale sin quitar la cadena.",
+   "corto": "Sostiene el soporte de la corona cuando sacas la rueda. Es un eje corto y hueco que se aprieta al basculante; por dentro pasa el eje de la rueda.",
+   "sirve": "Sostiene el porta sprocket y la corona en el basculante cuando la rueda sale.",
+   "sintomas": [
+    "La corona bambolea.",
+    "Ruido de rodamiento del lado de la cadena."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se marca donde gira el rodamiento."
+    ],
+    [
+     "rosca",
+     "La rosca se daña si se aprieta de más la tuerca."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se limpia y se reusa; con la rosca o el asiento dañados, va nuevo.",
+   "dif": "taller",
+   "cuando": "Míralo cada vez que cambies el rodamiento del porta sprocket.",
+   "arrastra": [
+    "Con juego, el porta sprocket se ladea y la cadena se come la corona."
+   ],
+   "conecta": [
+    "5",
+    "26",
+    "20"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Bajaj Boxer CT 100 (Auteco, 2017), fig. 28 «Campana trasera» (pp. 66-67), columna TEC (desde marzo de 2006)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "29": {
+   "nombre": "Retén del porta sprocket",
+   "cat": "Retén Porta Sprocket · 1 pieza",
+   "codigo": "30151082",
+   "que": "El retén del lado de afuera del [[26|porta sprocket]].",
+   "corto": "Tapa el rodamiento del soporte de la corona contra el agua y el polvo. Es un sello de caucho en la cara de afuera, en la rueda trasera.",
+   "sirve": "Tapa el [[5|rodamiento]] contra el agua y el polvo.",
+   "sintomas": [
+    "Óxido o grasa sucia saliendo junto al eje."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El labio se reseca."
+    ],
+    [
+     "humedad",
+     "El lavado a presión lo atraviesa."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Un retén sacado no se vuelve a usar.",
+   "dif": "taller",
+   "cuando": "Cámbialo cada vez que cambies el rodamiento.",
+   "arrastra": [
+    "Retén roto → el agua oxida el [[5|rodamiento]]."
+   ],
+   "conecta": [
+    "5",
+    "26"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Bajaj Boxer CT 100 (Auteco, 2017), fig. 28 «Campana trasera» (pp. 66-67), columna TEC (desde marzo de 2006)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en ruedas traseras de tambor con porta sprocket y cauchos."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "5": {
+   "nombre": "Rodamiento del porta sprocket",
+   "cat": "Balinera Porta Sprocket · 1 pieza",
+   "codigo": "39224020",
+   "que": "El rodamiento sellado que va adentro del [[26|porta sprocket]].",
+   "corto": "Deja que el soporte de la corona gire suave sobre su eje junto con la rueda. Es un rodamiento sellado que va por dentro de ese soporte.",
+   "sirve": "Deja girar el porta sprocket sobre su [[27|eje corto]] con la rueda.",
+   "sintomas": [
+    "La corona tiene juego de lado.",
+    "Zumbido del lado de la cadena."
+   ],
+   "fallas": [
+    [
+     "humedad",
+     "Entra agua si el retén está roto."
+    ],
+    [
+     "desgaste",
+     "Una cadena muy tensa lo carga de más."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Con juego no se repara: va nuevo.",
+   "dif": "taller",
+   "cuando": "Revisa el juego de la corona cada vez que ajustes la cadena.",
+   "arrastra": [
+    "Rodamiento con juego → la [[32|corona]] bambolea y la [[28|cadena]] se sale."
+   ],
+   "conecta": [
+    "26",
+    "29",
+    "27"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Bajaj Boxer CT 100 (Auteco, 2017), fig. 28 «Campana trasera» (pp. 66-67), columna TEC (desde marzo de 2006)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "32": {
+   "nombre": "Corona",
+   "cat": "Sprocket Trasero 44 Dientes · 1 pieza · también en el kit ref. 1 (Kit sprocket y cadena, 36DU4017)",
+   "codigo": "DM151009",
+   "que": "El sprocket de 44 dientes atornillado al [[26|porta sprocket]].",
+   "corto": "Recibe la cadena y hace girar la rueda con más fuerza y menos vueltas que el motor. Es la estrella grande atornillada en la rueda de atrás.",
+   "sirve": "Recibe la [[28|cadena]] y mueve la rueda más despacio y con más fuerza que el piñón del motor.",
+   "sintomas": [
+    "La cadena salta al acelerar.",
+    "Dientes afilados o en gancho."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Una cadena estirada le afila los dientes."
+    ],
+    [
+     "maluso",
+     "Sin lubricar, se gasta en pocos miles de km."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Se cambia en juego con la cadena y el piñón.",
+   "dif": "media",
+   "cuando": "Revísala cada vez que ajustes la cadena.",
+   "arrastra": [
+    "Corona gastada → se come la [[28|cadena]] nueva en poco tiempo."
+   ],
+   "conecta": [
+    "28",
+    "26",
+    "2",
+    "4"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Bajaj Boxer CT 100 (Auteco, 2017), fig. 28 «Campana trasera» (pp. 66-67), columna TEC (desde marzo de 2006)."
+    ],
+    [
+     "ok",
+     "44 dientes: catálogo, fig. 26."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "3": {
+   "nombre": "Platinas de la corona",
+   "cat": "Platina Sprocket · 2 piezas",
+   "codigo": "31151029",
+   "que": "Las dos platinas de seguro que se doblan sobre las [[4|tuercas]] de la [[32|corona]], una por cada par.",
+   "corto": "Reparten el apriete y traban las tuercas de la corona para que no se aflojen. Son láminas de seguro que se doblan sobre ellas, una por pareja.",
+   "sirve": "Reparten el apriete de los [[2|tornillos]] sobre el espaciador y no los dejan aflojar.",
+   "sintomas": [
+    "Tornillos flojos en la corona."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se dejan por fuera al cambiar la corona."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Son de seguro: el manual las pide nuevas cada vez que se sueltan.",
+   "dif": "media",
+   "cuando": "Ponlas nuevas cada vez que cambies la corona.",
+   "arrastra": [
+    "Arandela reusada → los [[2|tornillos]] se aflojan y la corona bambolea."
+   ],
+   "conecta": [
+    "32",
+    "2"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Bajaj Boxer CT 100 (Auteco, 2017), fig. 28 «Campana trasera» (pp. 66-67), columna TEC (desde marzo de 2006)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "2": {
+   "nombre": "Tornillos de la corona",
+   "cat": "Tornillo · 4 piezas",
+   "codigo": "39097804",
+   "que": "Los cuatro tornillos que pasan por la [[32|corona]] y el [[26|porta sprocket]].",
+   "corto": "Sujetan la corona junto con sus tuercas para que no se mueva. Son los tornillos que atraviesan la corona y su soporte, en la rueda de atrás.",
+   "sirve": "Sujetan la corona junto con sus [[4|tuercas]].",
+   "sintomas": [
+    "La corona se mueve sobre el porta sprocket."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretados sin cruz, tuercen la corona."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Con la rosca dañada, van nuevos.",
+   "dif": "media",
+   "cuando": "Revísalos cada vez que cambies la corona.",
+   "arrastra": [
+    "Tornillos flojos → la [[32|corona]] bambolea y la [[28|cadena]] se sale."
+   ],
+   "conecta": [
+    "32",
+    "4",
+    "26"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Bajaj Boxer CT 100 (Auteco, 2017), fig. 28 «Campana trasera» (pp. 66-67), columna TEC (desde marzo de 2006)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "4": {
+   "nombre": "Tuercas de la corona",
+   "cat": "Tuerca 10 mm. · 4 piezas",
+   "codigo": "39079415",
+   "que": "Las cuatro tuercas que cierran los [[2|tornillos]] de la [[32|corona]].",
+   "corto": "Aprietan la corona contra su soporte para que no se afloje. Son cuatro tuercas que cierran sus tornillos en la rueda de atrás, junto al centro.",
+   "sirve": "Aprietan la corona contra el [[26|porta sprocket]].",
+   "sintomas": [
+    "La corona se mueve."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se aprietan sin cruz o sin torque."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Nuevas si la rosca se daña.",
+   "dif": "media",
+   "cuando": "Apriétalas en cruz cada vez que cambies la corona.",
+   "arrastra": [
+    "Tuercas flojas → la [[32|corona]] se tuerce."
+   ],
+   "conecta": [
+    "2",
+    "3",
+    "32"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Bajaj Boxer CT 100 (Auteco, 2017), fig. 28 «Campana trasera» (pp. 66-67), columna TEC (desde marzo de 2006)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "20": {
+   "nombre": "Eje de la rueda trasera",
+   "cat": "Eje Rueda Trasera · 1 pieza",
+   "codigo": "DU151029",
+   "que": "La varilla de acero que atraviesa el basculante, el [[9|collar]], la [[11|campana]] y el [[16|plato del freno]].",
+   "corto": "Sostiene la rueda de atrás y, con los tensores, permite templar la cadena. Es una varilla de acero que atraviesa el basculante y el centro de la rueda.",
+   "sirve": "Sostiene la rueda en el basculante y, con los tensores, deja ajustar la cadena.",
+   "sintomas": [
+    "La rueda tiene juego aunque los rodamientos estén bien."
+   ],
+   "fallas": [
+    [
+     "humedad",
+     "Sin grasa se oxida y se pega."
+    ],
+    [
+     "golpe",
+     "Se dobla en una caída."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Doblado no se endereza: va nuevo.",
+   "dif": "media",
+   "cuando": "Engrásalo cada vez que saques la rueda.",
+   "arrastra": [
+    "Eje doblado → la rueda va cruzada y gasta la [[28|cadena]]."
+   ],
+   "conecta": [
+    "22",
+    "9",
+    "25",
+    "12"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Bajaj Boxer CT 100 (Auteco, 2017), fig. 28 «Campana trasera» (pp. 66-67), columna TEC (desde marzo de 2006)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en ruedas traseras de tambor con porta sprocket y cauchos."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "22": {
+   "nombre": "Tuerca del eje",
+   "cat": "Tuerca Eje Rueda Trasera · 1 pieza",
+   "codigo": "59150003",
+   "que": "La tuerca que cierra el [[20|eje]] trasero; la frena la [[23|chaveta]].",
+   "corto": "Aprieta el eje para que la rueda quede firme y sin juego. Es la tuerca que lo cierra por un extremo; no la reemplaces por una cualquiera.",
+   "sirve": "Aprieta el eje para que la rueda no se mueva.",
+   "sintomas": [
+    "La rueda se corre al frenar."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretada sin torque o reusada muchas veces."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Es autoblocante: si ya gira suelta con la mano, va nueva.",
+   "dif": "media",
+   "cuando": "Apriétala (torque: manual de servicio) y chaveta nueva cada vez que ajustes la cadena; ese día afloja y aprieta también la [[8|tuerca del porta sprocket]].",
+   "arrastra": [
+    "Tuerca floja → el [[20|eje]] se corre y la cadena se suelta."
+   ],
+   "conecta": [
+    "20",
+    "21"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Bajaj Boxer CT 100 (Auteco, 2017), fig. 28 «Campana trasera» (pp. 66-67), columna TEC (desde marzo de 2006)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en ruedas traseras de tambor con porta sprocket y cauchos."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ok"
+   }
+  },
+  "21": {
+   "nombre": "Arandela del eje",
+   "cat": "Arandela de 12 mm. · 1 pieza",
+   "codigo": "39071411",
+   "que": "La arandela plana bajo la [[22|tuerca del eje]].",
+   "corto": "Reparte el apriete de la tuerca para que no marque la pieza de abajo. Es una arandela plana que va justo debajo de la tuerca del eje de la rueda.",
+   "sirve": "Reparte el apriete sobre el tensor.",
+   "sintomas": [
+    "El tensor se marca con la tuerca."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se pierde al sacar la rueda."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Es barata: nueva si se dobla.",
+   "dif": "facil",
+   "cuando": "Revisa que esté cada vez que saques la rueda.",
+   "arrastra": [
+    "Sin arandela → la [[22|tuerca]] se come el tensor."
+   ],
+   "conecta": [
+    "22"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Bajaj Boxer CT 100 (Auteco, 2017), fig. 28 «Campana trasera» (pp. 66-67), columna TEC (desde marzo de 2006)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "9": {
+   "nombre": "Collar del eje",
+   "cat": "Buje Campana Trasera · 1 pieza",
+   "codigo": "31151026",
+   "que": "El collar del [[20|eje]] entre el [[16|plato]] y el basculante, del lado de la [[22|tuerca]].",
+   "corto": "Centra la rueda en el basculante. Es un buje en el eje, entre el plato del freno y el brazo, del lado de la tuerca.",
+   "sirve": "Centra la rueda en el basculante.",
+   "sintomas": [
+    "La corona queda corrida y la cadena roza."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se olvida al montar la rueda o se pone del lado de la cadena."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Marcado, va nuevo.",
+   "dif": "facil",
+   "cuando": "Anota su lado cada vez que saques la rueda.",
+   "arrastra": [
+    "Sin collar → la rueda queda corrida y la cadena se cruza."
+   ],
+   "conecta": [
+    "20",
+    "16",
+    "22"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Bajaj Boxer CT 100 (Auteco, 2017), fig. 28 «Campana trasera» (pp. 66-67), columna TEC (desde marzo de 2006)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "25": {
+   "nombre": "Collar del porta sprocket",
+   "cat": "Buje Porta Sprocket · 1 pieza",
+   "codigo": "31151030",
+   "que": "El collar con pestaña entre el [[29|retén]] del porta sprocket y el basculante; por él pasa el [[27|eje del porta sprocket]] y la [[8|tuerca]] lo aprieta.",
+   "corto": "Centra el soporte de la corona en el basculante para que la cadena corra derecha. Es un buje con borde que la tuerca aprieta contra el brazo.",
+   "sirve": "Centra el porta sprocket en el basculante.",
+   "sintomas": [
+    "La corona queda corrida.",
+    "El retén se gasta de un lado."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se marca donde roza el retén."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si está marcado, el retén nuevo bota grasa.",
+   "dif": "medio",
+   "cuando": "Míralo cada vez que saques el porta sprocket.",
+   "arrastra": [
+    "Si falta, la corona queda corrida y la cadena se cruza."
+   ],
+   "conecta": [
+    "27",
+    "29",
+    "8",
+    "26"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Bajaj Boxer CT 100 (Auteco, 2017), fig. 28 «Campana trasera» (pp. 66-67), columna TEC (desde marzo de 2006)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "28": {
+   "nombre": "Cadena",
+   "cat": "Cadena 114L · 1 pieza · también en el kit ref. 1 (Kit sprocket y cadena, 36DU4017)",
+   "codigo": "DM151005",
+   "que": "La cadena que une el piñón del motor con la [[32|corona]] (en la TEC, 114 eslabones; el catálogo trae también otras marcas de 120).",
+   "corto": "Lleva la fuerza del motor a la rueda de atrás. Es la que va entre el piñón y la corona; necesita estar lubricada y bien templada.",
+   "sirve": "Lleva la fuerza del motor a la rueda.",
+   "sintomas": [
+    "Ruido de cadena seca.",
+    "Golpea la caja de la cadena al soltar el acelerador.",
+    "Juego de más de 30 mm."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se estira con los kilómetros."
+    ],
+    [
+     "maluso",
+     "Sin lubricar se oxida y se pega."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Estirada no se recorta: se cambia en juego con corona y piñón.",
+   "dif": "facil",
+   "cuando": "Lubrícala cada 600 km y revisa que tenga 20–30 mm de juego.",
+   "arrastra": [
+    "Cadena estirada → afila los dientes de la [[32|corona]]."
+   ],
+   "conecta": [
+    "32",
+    "26"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Bajaj Boxer CT 100 (Auteco, 2017), fig. 28 «Campana trasera» (pp. 66-67), columna TEC (desde marzo de 2006)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en ruedas traseras de tambor con porta sprocket y cauchos."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sintomas": "ap",
+    "porque": "ap",
+    "cuando": "ok"
+   }
+  },
+  "23": {
+   "nombre": "Chaveta del eje",
+   "cat": "Pin Pasador · 1 pieza",
+   "codigo": "39078708",
+   "que": "El pasador partido que atraviesa la punta del [[20|eje]] por encima de la [[22|tuerca]].",
+   "corto": "No deja que la tuerca del eje se afloje con la vibración. Es un pasador partido atravesado en la punta de ese eje, justo sobre la tuerca.",
+   "sirve": "Que la tuerca del eje no se afloje con la vibración.",
+   "sintomas": [
+    "Falta la chaveta o está partida."
+   ],
+   "fallas": [
+    [
+     "fatiga",
+     "Reusada, se parte al doblarla."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Va nueva cada vez que sacas el eje.",
+   "dif": "facil",
+   "cuando": "Nueva cada vez que sacas la rueda.",
+   "arrastra": [
+    "Sin chaveta → la tuerca se afloja, el eje corre y la rueda queda cruzada."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Bajaj Boxer CT 100 (Auteco, 2017), fig. 28 «Campana trasera» (pp. 66-67), columna TEC (desde marzo de 2006)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "17": {
+   "nombre": "Seguro de la leva interna",
+   "que": "El anillo de seguro que mantiene la [[15|leva interna]] en su sitio en el [[16|plato]].",
+   "corto": "Evita que el eje que abre las bandas se salga o juegue de lado. Es un anillo de seguro que lo mantiene en el plato del freno.",
+   "sirve": "Que la leva no se salga ni juegue de lado.",
+   "sintomas": [
+    "La leva tiene juego de lado.",
+    "El indicador se mueve solo."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Pierde tensión si se abre de más al sacarlo."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Es barato y se deforma al sacarlo.",
+   "dif": "facil",
+   "cuando": "Cámbialo cada vez que desarmes el plato.",
+   "cat": "Anillo Retenedor · 1 pieza",
+   "codigo": "30151038",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Bajaj Boxer CT 100 (Auteco, 2017), fig. 28 «Campana trasera» (pp. 66-67), columna TEC (desde marzo de 2006)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "8": {
+   "nombre": "Tuerca del porta sprocket",
+   "que": "La tuerca que aprieta el [[27|eje]] del porta sprocket al basculante, del lado de la cadena.",
+   "corto": "Sostiene el soporte de la corona en su sitio cuando sacas la rueda. Es la tuerca que aprieta su eje al basculante, del lado de la cadena.",
+   "sirve": "Sostiene el [[26|porta sprocket]] y la corona en su sitio cuando la rueda sale.",
+   "sintomas": [
+    "La corona bambolea.",
+    "Golpe de lado al acelerar."
+   ],
+   "fallas": [
+    [
+     "flojo",
+     "Floja, el porta sprocket se ladea y la cadena se sale."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se reaprieta; con la rosca dañada, va nueva.",
+   "dif": "medio",
+   "cuando": "Revisa que esté apretada cada vez que ajustes la cadena.",
+   "cat": "Tuerca Buje Porta Sprocket · 1 pieza",
+   "codigo": "39098815",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Bajaj Boxer CT 100 (Auteco, 2017), fig. 28 «Campana trasera» (pp. 66-67), columna TEC (desde marzo de 2006)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "33": {
+   "nombre": "Unión de la cadena",
+   "que": "El eslabón desarmable que cierra la [[28|cadena]]: dos pasadores con una placa y una grapa de gancho.",
+   "corto": "Permite abrir la cadena sin cortarla. Es el eslabón desarmable que la cierra, hecho de dos pasadores, una placa y una grapa con forma de gancho.",
+   "sirve": "Permite abrir la cadena sin cortarla.",
+   "sintomas": [
+    "La cadena suena con un clic por vuelta.",
+    "Falta la grapa."
+   ],
+   "fallas": [
+    [
+     "montaje",
+     "Con la grapa al revés, se engancha y se sale."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Va nueva con cada cadena y si la grapa se abrió.",
+   "dif": "medio",
+   "cuando": "Mírala cada vez que lubriques la cadena.",
+   "cat": "Unión Cadena · 1 pieza",
+   "codigo": "DX151081",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Bajaj Boxer CT 100 (Auteco, 2017), fig. 28 «Campana trasera» (pp. 66-67), columna TEC (desde marzo de 2006)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  }
+ },
+ "cadenas": [
+  {
+   "t": "Cadena sin lubricar",
+   "p": [
+    [
+     "28",
+     "Seca, la cadena se estira y su juego pasa de 30 mm."
+    ],
+    [
+     "20",
+     "Corres el eje con los tensores hasta que ya no alcanzan."
+    ],
+    [
+     "32",
+     "Con la cadena estirada, los dientes de la corona se afilan y la cadena salta."
+    ],
+    [
+     "10",
+     "Los tirones de la cadena floja rompen los cauchos."
+    ]
+   ]
+  },
+  {
+   "t": "Tensores desiguales",
+   "p": [
+    [
+     "20",
+     "Corres un lado del eje más que el otro."
+    ],
+    [
+     "20",
+     "El eje queda cruzado y la rueda no va en línea con el piñón."
+    ],
+    [
+     "28",
+     "La cadena se come los costados de la corona y se puede salir."
+    ],
+    [
+     "5",
+     "El rodamiento del porta sprocket recibe carga de lado y toma juego."
+    ]
+   ]
+  },
+  {
+   "t": "Bandas sin revisar",
+   "titulo": "Bandas sin revisar",
+   "p": [
+    [
+     "14",
+     "Las bandas se gastan y nadie mira el indicador."
+    ],
+    [
+     "18",
+     "La leva gira de más y el pedal baja casi hasta el fondo."
+    ],
+    [
+     "11",
+     "El metal de la banda raya el tambor de la campana."
+    ],
+    [
+     "16",
+     "Frenas menos y toca cambiar bandas y campana."
+    ]
+   ]
+  }
+ ],
+ "cuando": [
+  {
+   "que": "Lubricar cadena",
+   "cuando": "<b>Cada 600 km</b>. Si llueve o la lavas, ese mismo día.",
+   "fuente": "Owner's Manual Bajaj CT 100 / CT 110 BS VI, cuadro de mantenimiento, fila 22 (limpiar, lubricar y ajustar en cada servicio de 5.000 km); consultado el 14-nov-2026; TallerYa unifica la lubricación de la cadena a 600 km para todas las líneas (decisión del 15-nov-2026) <span class=\"esq-s-ap\">Aproximado</span>",
+   "tarea": "cadena-lubricar",
+   "plazo": "Cada 600 km",
+   "detalle": "Si llueve o la lavas, ese mismo día."
+  },
+  {
+   "que": "Revisar juego de la cadena",
+   "cuando": "<b>En cada lubricación</b>. Juego: 20-30 mm, con las marcas de los tensores iguales.",
+   "fuente": "Juego: Owner's Manual Bajaj CT 100 BS VI (Bajaj Auto India; versión india, no la colombiana), p. 25; frecuencia: práctica de taller. <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "En cada lubricación",
+   "detalle": "Juego: 20-30 mm, con las marcas de los tensores iguales."
+  },
+  {
+   "que": "Revisar bandas traseras",
+   "cuando": "<b>En cada servicio; cambiar a los 15.000 km</b>. Mira el indicador y el juego del pedal (25-30 mm). Cámbialas antes si llegan al límite.",
+   "fuente": "Owner's Manual Bajaj CT 100 / CT 110 BS VI, Bajaj Auto India, cuadro de mantenimiento pp. 30-35 del PDF, fila 28 'Brake shoes front & rear' (revisar en cada servicio; reemplazar cada 15.000 km); consultado el 29-nov-2026 <span class=\"esq-s-ap\">Aproximado</span>",
+   "tarea": "bandas-tras",
+   "plazo": "En cada servicio; cambiar a los 15.000 km",
+   "detalle": "Mira el indicador y el juego del pedal (25-30 mm). Cámbialas antes si llegan al límite."
+  },
+  {
+   "que": "Revisar presión de la llanta trasera",
+   "cuando": "<b>Cada semana</b>. En frío: 28 psi (2 kgf/cm²).",
+   "fuente": "Owner's Manual Bajaj CT 100 BS VI (Bajaj Auto India; versión india, no la colombiana), p. 6 (especificaciones). <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "Cada semana",
+   "detalle": "En frío: 28 psi (2 kgf/cm²)."
+  }
+ ],
+ "sujeta": {
+  "23": [
+   "22"
+  ],
+  "22": [
+   "21",
+   "20"
+  ],
+  "20": [
+   "9",
+   "16",
+   "11"
+  ],
+  "6": [
+   "19"
+  ],
+  "19": [
+   "18"
+  ],
+  "18": [
+   "24",
+   "15"
+  ],
+  "17": [
+   "15"
+  ],
+  "13": [
+   "14"
+  ],
+  "33": [
+   "28"
+  ],
+  "8": [
+   "25",
+   "26"
+  ],
+  "26": [
+   "27",
+   "29",
+   "5"
+  ],
+  "27": [
+   "5"
+  ],
+  "29": [
+   "5"
+  ],
+  "4": [
+   "3",
+   "2"
+  ]
+ },
+ "v2": {
+  "grupos": [
+   {
+    "id": "eje",
+    "nombre": "Eje y collar",
+    "corto": "Eje",
+    "piezas": [
+     "20",
+     "9"
+    ],
+    "torn": [
+     {
+      "nombre": "Tuerca, arandela y chaveta del eje",
+      "corto": "Tuerca del eje",
+      "ids": [
+       "22",
+       "21",
+       "23"
+      ],
+      "cant": 3
+     }
+    ],
+    "pasos": [
+     1
+    ],
+    "marca": [
+     430,
+     330
+    ]
+   },
+   {
+    "id": "arrastre",
+    "nombre": "Cadena, corona y porta sprocket",
+    "corto": "Arrastre",
+    "piezas": [
+     "28",
+     "33",
+     "32",
+     "26",
+     "27",
+     "25",
+     "5",
+     "29"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillos, tuercas y platinas de la corona",
+      "corto": "Tornillería de la corona",
+      "ids": [
+       "2",
+       "4",
+       "3"
+      ],
+      "cant": 10
+     },
+     {
+      "nombre": "Tuerca del eje del porta sprocket",
+      "corto": "Tuerca del porta sprocket",
+      "ids": [
+       "8"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     3,
+     4,
+     5
+    ],
+    "marca": [
+     330,
+     170
+    ]
+   },
+   {
+    "id": "freno",
+    "nombre": "Freno de tambor",
+    "corto": "Freno",
+    "piezas": [
+     "16",
+     "14",
+     "13",
+     "18",
+     "24",
+     "15",
+     "17"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillo y tuerca de la leva",
+      "corto": "Tornillo",
+      "ids": [
+       "19",
+       "6"
+      ],
+      "cant": 2
+     }
+    ],
+    "pasos": [
+     2
+    ],
+    "marca": [
+     690,
+     150
+    ]
+   },
+   {
+    "id": "rueda",
+    "nombre": "Campana, cauchos y rodamientos",
+    "corto": "Campana",
+    "piezas": [
+     "11",
+     "10",
+     "30",
+     "31",
+     "12"
+    ],
+    "torn": [],
+    "pasos": [
+     6
+    ],
+    "marca": [
+     680,
+     380
+    ]
+   }
+  ],
+  "con3d": [
+   "26",
+   "11"
+  ],
+  "toqueExtra": [],
+  "inicio": "Piezas de la rueda trasera"
+ },
+ "contexto": [
+  {
+   "arte": "arteTijera",
+   "alPrincipio": true
+  }
+ ],
+ "kits": {
+  "1": [
+   "28",
+   "32"
+  ],
+  "7": [
+   "30",
+   "31"
+  ]
+ },
+ "pendientes": [
+  "Códigos de las refs. 29, 30 y 31: leídos por el orden de la tabla (p. 67), sin confirmar.",
+  "Torques del eje, de la tuerca del buje del porta sprocket y de la corona: manual de servicio Bajaj (no está en la carpeta).",
+  "Tensores y anclaje del plato al basculante: fig. 23 (aún sin lámina)."
+ ],
+ "remapeo": {
+  "desde": "crypton-rueda-trasera",
+  "mapa": {
+   "22": "2",
+   "21": "3",
+   "23": "4",
+   "19": "5",
+   "15": "6",
+   "2": "12",
+   "6": "10",
+   "1": "11",
+   "30": "9",
+   "9": "13",
+   "8": "14",
+   "13": "15",
+   "7": "16",
+   "11": "18",
+   "14": "19",
+   "27": "20",
+   "29": "21",
+   "28": "22",
+   "40": "23",
+   "12": "24",
+   "17": "27",
+   "16": "26",
+   "31": "25",
+   "35": "28",
+   "18": "29",
+   "3": "30",
+   "4": "31",
+   "20": "32",
+   "5": "x5",
+   "10": "x10",
+   "24": "x24",
+   "25": "x25",
+   "26": "x26",
+   "32": "x32",
+   "33": "x33",
+   "34": "x34",
+   "36": "x36",
+   "37": "x37",
+   "38": "x38",
+   "39": "x39",
+   "41": "x41"
+  }
+ },
+ "hermana": "crypton-rueda-trasera"
+}

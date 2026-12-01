@@ -49,16 +49,16 @@
           </li>
           {% endfor %}
         </ul>
-        <span class="ver titulo text-sm tracking-widest">Ver estado <span aria-hidden="true">→</span></span>
+        <span class="ver enlace-accion">Ver estado <span aria-hidden="true">→</span></span>
       </div>
     </div>
   </a>
   {% if plan.de_trabajo %}<a href="{% url 'domiciliarios:panel' %}" class="ficha-trabajo" title="Moto de trabajo · ir a Mi ruta">Trabajo</a>{% endif %}{# TallerYa Ruta: solo con la bandera prendida #}
   {% if ruta_on %}{# Modo «Editar»: marcar o desmarcar la moto de trabajo sin entrar a la moto #}
   <form method="post" action="{% url 'domiciliarios:moto_trabajo' moto.pk %}" class="ficha-editar-trabajo">{% csrf_token %}
-    <input type="hidden" name="valor" value="{% if plan.de_trabajo %}0{% else %}1{% endif %}">
+    <input type="hidden" name="valor" value="{% if moto.perfil_uso == 'trabajo' %}0{% else %}1{% endif %}">
     <input type="hidden" name="volver" value="garaje">
-    <button type="submit" class="ficha-switch" role="switch" aria-checked="{% if plan.de_trabajo %}true{% else %}false{% endif %}"><span aria-hidden="true"></span>La uso para trabajar</button>
+    <button type="submit" class="ficha-switch" role="switch" aria-checked="{% if moto.perfil_uso == 'trabajo' %}true{% else %}false{% endif %}"><span aria-hidden="true"></span>La uso para trabajar</button>
   </form>{% endif %}
   <button type="button" class="eliminar-pill" data-eliminar="{% url 'garaje:eliminar' moto.pk %}" data-nombre="{{ moto }}" aria-label="Eliminar {{ moto }}"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14"/></svg>Eliminar</button>
   </div>

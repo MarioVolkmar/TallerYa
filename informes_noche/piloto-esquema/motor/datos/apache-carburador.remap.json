@@ -1,0 +1,3044 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · lámina 15",
+  "titulo": "Carburador · TVS Sport 100",
+  "aviso": "Prototipo local. Dibujos propios de TallerYa; números de la fig. 15 del catálogo Auteco, versión AHO (la vigente). Las piezas «aplica hasta 2016» y las de la versión anterior no van."
+ },
+ "visor": {
+  "titulo": "Carburador: cortina, aguja, choke, chiclés y flota",
+  "sub": "Fig. 15 · 34 números · dibujo TallerYa"
+ },
+ "textos": {
+  "pestanasAria": "Qué ver del carburador",
+  "laminaAria": "Dibujo de lado del carburador de la TVS Sport 100: paso del aire, torre de la cortina, choke de cable, taza y tornillos de ajuste. Cada número abre la ficha de su pieza.",
+  "introFunciona": "Cómo mezcla el carburador la gasolina con el aire, en seis pasos: la flota guarda el nivel y la cortina con su aguja dosifican.",
+  "introCadenas": "Tres fallas que empiezan chiquitas y terminan en una moto que no prende, se apaga o huele a gasolina.",
+  "introCuando": "Plazos del manual de tu moto."
+ },
+ "pie": "TallerYa · piloto del esquema · carburador TVS Sport 100 · 29-nov-2026 · solo local",
+ "encuadreArmado": [
+  195,
+  120,
+  500,
+  389
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "-6 0 482 760",
+  "vbEscritorio": "0 0 900 440",
+  "pasos": [
+   {
+    "t": "<b>1 · Abres la llave.</b> La gasolina baja del tanque y entra por la [[31|aguja de corte]], abierta porque la [[32|flota]] está abajo. La taza se va llenando.",
+    "s": {
+     "acel": 0,
+     "nivel": 0.45,
+     "entra": true,
+     "aire": false,
+     "estado": "Llenando la taza"
+    }
+   },
+   {
+    "t": "<b>2 · Taza llena.</b> La flota sube con la gasolina y empuja la aguja contra su asiento: cierra la entrada. Así el nivel queda siempre igual, como el flotador de un tanque de agua.",
+    "s": {
+     "acel": 0,
+     "nivel": 1,
+     "aire": false,
+     "estado": "Nivel justo: entrada cerrada"
+    }
+   },
+   {
+    "t": "<b>3 · Ralentí.</b> La [[13|cortina]] está casi cerrada. El aire que pasa por debajo chupa gasolina por el [[27|boquerel de mínima]]: poca, la justa para entre 1.300 y 1.700 rpm.",
+    "s": {
+     "acel": 0.08,
+     "nivel": 1,
+     "baja": true,
+     "estado": "Ralentí"
+    }
+   },
+   {
+    "t": "<b>4 · Aceleras.</b> El cable sube la cortina y con ella la [[11|aguja]]. Entra más aire y la aguja, que es cónica, destapa más el [[23|pulverizador]]: pasa más gasolina del [[26|chiclé de alta]] en la misma proporción.",
+    "s": {
+     "acel": 0.5,
+     "nivel": 0.9,
+     "baja": true,
+     "alta": true,
+     "entra": true,
+     "estado": "Media aceleración"
+    }
+   },
+   {
+    "t": "<b>5 · A fondo.</b> La cortina queda arriba y la aguja casi afuera: ahora manda el tamaño del chiclé. El nivel baja un poco, la flota cae y la aguja de corte abre para reponer.",
+    "s": {
+     "acel": 1,
+     "nivel": 0.78,
+     "alta": true,
+     "entra": true,
+     "estado": "A fondo"
+    }
+   },
+   {
+    "t": "<b>6 · Aguja de corte gastada.</b> Ya no sella: la gasolina sigue entrando con la taza llena, rebosa y moja el motor. Huele a gasolina, la bujía se ahoga y el consumo sube.",
+    "s": {
+     "acel": 0.08,
+     "nivel": 1.15,
+     "baja": true,
+     "entra": true,
+     "rebose": true,
+     "estado": "Rebose de gasolina"
+    }
+   }
+  ]
+ },
+ "fuentes": {
+  "seguro": [
+   "Números, nombres, códigos y cantidades de las 34 piezas: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO; boquerel de mínima #42 por su descripción.",
+   "Ralentí 1.300 - 1.700 rpm y bujía Bosch UR4AC: Manual de usuario TVS Sport 100 ELS (Auteco, V3), p. 15. Filtro de aire: limpiar cada 5.000 km y cambiar cada 10.000 km; carburador: revisar en cada servicio; filtro de gasolina: cambiar si hace falta a los 20.000 km: cronograma, pp. 35 y 37."
+  ],
+  "aproximado": [
+   "Vista, proporciones y lugar de cada pieza dentro del cuerpo: deducidos del plano; el arte parte del carburador de otra lámina TallerYa del mismo tipo.",
+   "Choke de émbolo movido por cable (palanca en el manubrio, p. 23 del manual): cómo trabaja, por la práctica de taller.",
+   "Número del chiclé de alta, vueltas del tornillo de la mezcla y nivel de la flota: no están en el manual de usuario; van como «manual de servicio»."
+  ],
+  "lista": [
+   "Catálogo de partes TVS Sport 100 ELS/KLS, Auteco, nov. 2026 (manual_despiece/tvs-sport-100, solo local).",
+   "Manual de usuario TVS Sport 100 ELS (Auteco, V3), 15-ago-2025 (solo local)."
+  ]
+ },
+ "comun": {
+  "atras": [
+   0.5,
+   -0.32
+  ],
+  "sombra": "url(#cbSombra)",
+  "colores": {
+   "acero": "url(#cbAcero)"
+  }
+ },
+ "lamina": "apache-carburador",
+ "moto": "tvs-sport100",
+ "figura": 15,
+ "catalogo": "tvs-sport100",
+ "intervalos": "tvs_sport_100",
+ "arte": "apache-carburador",
+ "refsFigura": [
+  "1A",
+  "4",
+  "35",
+  "7",
+  "22",
+  "30",
+  "26",
+  "38",
+  "13",
+  "3",
+  "4",
+  "11",
+  "27",
+  "31",
+  "32",
+  "x22",
+  "x2",
+  "x11",
+  "x12",
+  "x13A",
+  "x14",
+  "6",
+  "8",
+  "9",
+  "20",
+  "19",
+  "21",
+  "23",
+  "x25A",
+  "34",
+  "40",
+  "17",
+  "37",
+  "39",
+  "36",
+  "x34A"
+ ],
+ "nombres": {
+  "1A": "Cuerpo del carburador",
+  "35": "Empaque de la taza",
+  "22": "Aguja del aire",
+  "30": "Tornillo del ralentí",
+  "26": "Chiclé de alta",
+  "38": "Tornillos de la taza",
+  "13": "Cortina",
+  "3": "Tapa del carburador",
+  "4": "Resorte de la cortina",
+  "11": "Aguja de la cortina",
+  "27": "Boquerel de mínima",
+  "31": "Aguja de la flota",
+  "32": "Flota",
+  "x2": "Tapón de la tapa",
+  "6": "Soporte de la aguja",
+  "7": "Resorte de la aguja",
+  "8": "Arandela plástica de la aguja",
+  "9": "Pin de la aguja",
+  "x11": "Conexión del cable del choke",
+  "x12": "O-ring de la conexión del choke",
+  "x13A": "Resorte del choke",
+  "x14": "Válvula del choke",
+  "20": "Arandelas de los tornillos de ajuste",
+  "19": "O-rings de los tornillos de ajuste",
+  "21": "Resortes de los tornillos de ajuste",
+  "23": "Pulverizador",
+  "x25A": "Base del chiclé de alta",
+  "34": "Pasador de la flota",
+  "36": "Taza del carburador",
+  "37": "Tornillo de drenaje",
+  "x22": "O-ring del tornillo de drenaje",
+  "17": "O-ring del carburador",
+  "40": "Manguera del respiradero",
+  "39": "Manguera de drenaje",
+  "x34A": "Abrazaderas de la manguera de drenaje"
+ },
+ "ordenChips": [
+  "1A",
+  "35",
+  "22",
+  "30",
+  "26",
+  "38",
+  "13",
+  "3",
+  "4",
+  "11",
+  "27",
+  "31",
+  "32",
+  "x2",
+  "x11",
+  "x12",
+  "x13A",
+  "x14",
+  "6",
+  "7",
+  "8",
+  "9",
+  "20",
+  "19",
+  "21",
+  "23",
+  "x25A",
+  "34",
+  "40",
+  "17",
+  "37",
+  "x22",
+  "39",
+  "36",
+  "x34A"
+ ],
+ "ocultas": [
+  "4",
+  "13",
+  "11",
+  "26",
+  "27",
+  "32",
+  "31"
+ ],
+ "piezas": [
+  {
+   "id": "38",
+   "n": "38",
+   "anc": [
+    372,
+    402
+   ],
+   "et": [
+    -36,
+    22
+   ],
+   "vis": "arm",
+   "arte": "arteTornTaza2",
+   "args": [
+    372,
+    398,
+    116
+   ]
+  },
+  {
+   "id": "1A",
+   "n": "1A",
+   "anc": [
+    330,
+    300
+   ],
+   "et": [
+    14,
+    -64
+   ],
+   "vis": "arm",
+   "arte": "arteCuerpo",
+   "args": [
+    430,
+    320
+   ]
+  },
+  {
+   "id": "36",
+   "n": "36",
+   "anc": [
+    474,
+    440
+   ],
+   "et": [
+    48,
+    12
+   ],
+   "vis": "arm",
+   "arte": "arteTaza",
+   "args": [
+    430,
+    425
+   ]
+  },
+  {
+   "id": "35",
+   "n": "35",
+   "anc": [
+    484,
+    390
+   ],
+   "et": [
+    40,
+    -12
+   ],
+   "vis": "arm",
+   "arte": "arteAnilloH",
+   "args": [
+    430,
+    390,
+    54
+   ]
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "anc": [
+    446,
+    242
+   ],
+   "et": [
+    40,
+    0
+   ],
+   "vis": "exp",
+   "comun": "resorte",
+   "p": {
+    "x": 430,
+    "y": 242,
+    "r": 14,
+    "largo": 46,
+    "vueltas": 7,
+    "eje": "vertical"
+   },
+   "oculto": true
+  },
+  {
+   "id": "13",
+   "n": "13",
+   "anc": [
+    452,
+    285
+   ],
+   "et": [
+    40,
+    0
+   ],
+   "vis": "exp",
+   "arte": "arteCortina",
+   "args": [
+    430,
+    285
+   ]
+  },
+  {
+   "id": "11",
+   "n": "11",
+   "anc": [
+    432,
+    330
+   ],
+   "et": [
+    40,
+    0
+   ],
+   "vis": "exp",
+   "arte": "arteAguja",
+   "args": [
+    430,
+    330
+   ]
+  },
+  {
+   "id": "26",
+   "n": "26",
+   "anc": [
+    440,
+    400
+   ],
+   "et": [
+    48,
+    0
+   ],
+   "vis": "exp",
+   "arte": "arteChicle",
+   "args": [
+    430,
+    404
+   ]
+  },
+  {
+   "id": "27",
+   "n": "27",
+   "anc": [
+    458,
+    372
+   ],
+   "et": [
+    40,
+    -10
+   ],
+   "vis": "exp",
+   "arte": "arteBoquerel",
+   "args": [
+    454,
+    382
+   ]
+  },
+  {
+   "id": "32",
+   "n": "32",
+   "anc": [
+    474,
+    432
+   ],
+   "et": [
+    48,
+    -24
+   ],
+   "vis": "exp",
+   "arte": "arteFlota",
+   "args": [
+    430,
+    432
+   ]
+  },
+  {
+   "id": "31",
+   "n": "31",
+   "anc": [
+    404,
+    396
+   ],
+   "et": [
+    -40,
+    0
+   ],
+   "vis": "exp",
+   "arte": "arteAgujaFlota",
+   "args": [
+    408,
+    396
+   ]
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "anc": [
+    410,
+    190
+   ],
+   "et": [
+    -50,
+    -22
+   ],
+   "vis": "arm",
+   "arte": "arteTapa",
+   "args": [
+    430,
+    196
+   ]
+  },
+  {
+   "id": "22",
+   "n": "22",
+   "anc": [
+    354,
+    372
+   ],
+   "et": [
+    -40,
+    10
+   ],
+   "vis": "arm",
+   "arte": "arteTornillo",
+   "args": [
+    360,
+    372,
+    1,
+    36,
+    1
+   ]
+  },
+  {
+   "id": "30",
+   "n": "30",
+   "anc": [
+    506,
+    262
+   ],
+   "et": [
+    30,
+    -20
+   ],
+   "vis": "arm",
+   "arte": "arteTornillo",
+   "args": [
+    500,
+    262,
+    -1,
+    38,
+    1
+   ]
+  },
+  {
+   "id": "x2",
+   "n": "x2",
+   "arte": "arteTapon",
+   "args": [
+    474,
+    150,
+    352,
+    236
+   ],
+   "anc": [
+    474,
+    150
+   ],
+   "et": [
+    34,
+    -16
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "x11",
+   "n": "x11",
+   "arte": "arteConexChoke",
+   "args": [
+    352,
+    250
+   ],
+   "anc": [
+    352,
+    236
+   ],
+   "et": [
+    -44,
+    -20
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "x12",
+   "n": "x12",
+   "comun": "oring",
+   "p": {
+    "x": 352,
+    "y": 268,
+    "r": 8,
+    "g": 2.5,
+    "eje": "vertical"
+   },
+   "anc": [
+    352,
+    268
+   ],
+   "et": [
+    -40,
+    6
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "x13A",
+   "n": "x13A",
+   "comun": "resorte",
+   "p": {
+    "x": 352,
+    "y": 262,
+    "r": 5,
+    "largo": 22,
+    "vueltas": 6,
+    "eje": "vertical"
+   },
+   "anc": [
+    352,
+    262
+   ],
+   "et": [
+    -40,
+    -4
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "x14",
+   "n": "x14",
+   "arte": "arteValvChoke",
+   "args": [
+    352,
+    284
+   ],
+   "anc": [
+    352,
+    284
+   ],
+   "et": [
+    -40,
+    14
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "arte": "arteSoporte",
+   "args": [
+    430,
+    262
+   ],
+   "anc": [
+    430,
+    262
+   ],
+   "et": [
+    -40,
+    -10
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "comun": "resorte",
+   "p": {
+    "x": 430,
+    "y": 270,
+    "r": 4,
+    "largo": 10,
+    "vueltas": 4,
+    "eje": "vertical"
+   },
+   "anc": [
+    430,
+    270
+   ],
+   "et": [
+    -40,
+    0
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "comun": "arandela",
+   "p": {
+    "x": 430,
+    "y": 300,
+    "r": 6,
+    "ri": 2,
+    "e": 2,
+    "material": "plast",
+    "eje": "vertical"
+   },
+   "anc": [
+    430,
+    300
+   ],
+   "et": [
+    -40,
+    8
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "comun": "pasador",
+   "p": {
+    "x": 430,
+    "y": 294,
+    "r": 2,
+    "largo": 10,
+    "eje": "horizontal"
+   },
+   "anc": [
+    430,
+    294
+   ],
+   "et": [
+    -40,
+    16
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "20",
+   "n": "20",
+   "comun": "arandela",
+   "p": {
+    "x": 346,
+    "y": 372,
+    "r": 6,
+    "ri": 3,
+    "e": 1.5,
+    "eje": "horizontal",
+    "copias": [
+     [
+      164,
+      -110
+     ]
+    ]
+   },
+   "anc": [
+    346,
+    372
+   ],
+   "et": [
+    -30,
+    26
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "19",
+   "n": "19",
+   "comun": "oring",
+   "p": {
+    "x": 340,
+    "y": 372,
+    "r": 5,
+    "g": 2,
+    "eje": "horizontal",
+    "copias": [
+     [
+      164,
+      -110
+     ]
+    ]
+   },
+   "anc": [
+    340,
+    372
+   ],
+   "et": [
+    -30,
+    40
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "21",
+   "n": "21",
+   "comun": "resorte",
+   "p": {
+    "x": 352,
+    "y": 372,
+    "r": 5,
+    "largo": 14,
+    "vueltas": 5,
+    "eje": "horizontal",
+    "copias": [
+     [
+      150,
+      -110
+     ]
+    ]
+   },
+   "anc": [
+    352,
+    372
+   ],
+   "et": [
+    -30,
+    54
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "23",
+   "n": "23",
+   "arte": "artePulv",
+   "args": [
+    430,
+    360
+   ],
+   "anc": [
+    430,
+    360
+   ],
+   "et": [
+    -44,
+    -8
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "x25A",
+   "n": "x25A",
+   "arte": "arteBaseBoq",
+   "args": [
+    430,
+    392
+   ],
+   "anc": [
+    430,
+    392
+   ],
+   "et": [
+    -44,
+    8
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "34",
+   "n": "34",
+   "arte": "artePasadorH",
+   "args": [
+    430,
+    414,
+    40
+   ],
+   "anc": [
+    440,
+    414
+   ],
+   "et": [
+    50,
+    0
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "40",
+   "n": "40",
+   "comun": "manguera",
+   "p": {
+    "x": 536,
+    "y": 300,
+    "g": 6,
+    "puntos": [
+     [
+      0,
+      0
+     ],
+     [
+      24,
+      10
+     ],
+     [
+      36,
+      60
+     ],
+     [
+      30,
+      120
+     ]
+    ]
+   },
+   "anc": [
+    568,
+    380
+   ],
+   "et": [
+    30,
+    0
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "17",
+   "n": "17",
+   "arte": "arteOringLado",
+   "args": [
+    290,
+    320
+   ],
+   "anc": [
+    290,
+    352
+   ],
+   "et": [
+    -30,
+    30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "37",
+   "n": "37",
+   "arte": "arteTornillo",
+   "args": [
+    494,
+    444,
+    -1,
+    20,
+    0,
+    6
+   ],
+   "anc": [
+    496,
+    446
+   ],
+   "et": [
+    20,
+    50
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "x22",
+   "n": "x22",
+   "comun": "oring",
+   "p": {
+    "x": 486,
+    "y": 444,
+    "r": 5,
+    "g": 2,
+    "eje": "horizontal"
+   },
+   "anc": [
+    486,
+    444
+   ],
+   "et": [
+    60,
+    14
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "x34A",
+   "n": "x34A",
+   "arte": "arteAnilloH",
+   "args": [
+    386,
+    470,
+    8
+   ],
+   "anc": [
+    394,
+    470
+   ],
+   "et": [
+    40,
+    4
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "39",
+   "n": "39",
+   "comun": "manguera",
+   "p": {
+    "x": 386,
+    "y": 462,
+    "g": 6,
+    "puntos": [
+     [
+      0,
+      0
+     ],
+     [
+      -6,
+      16
+     ],
+     [
+      4,
+      34
+     ]
+    ]
+   },
+   "anc": [
+    384,
+    480
+   ],
+   "et": [
+    -34,
+    10
+   ],
+   "vis": "arm"
+  }
+ ],
+ "pasos": [
+  {
+   "t": "<b>Antes.</b> Afloja los cables de acelerador y choke. Motor frío, llave cerrada, sin chispas y un trapo debajo. Quita el [[x2|tapón]], desenrosca la [[3|tapa]] y saca la [[13|cortina]] con su [[4|resorte]] y aguja. Al armar: acelerador que vuelve solo y sin goteo antes de prender.",
+   "m": {
+    "3": [
+     0,
+     -120
+    ],
+    "x2": [
+     0,
+     -150
+    ],
+    "4": [
+     -34,
+     -59
+    ],
+    "13": [
+     0,
+     -40
+    ]
+   }
+  },
+  {
+   "t": "<b>Aguja.</b> Con la cortina fuera, comprime su resorte y suelta el cable. Saca el [[6|soporte]], su [[7|resorte]] y la [[11|aguja]] con su [[9|pin]] y su [[8|arandela]]. Al armar: el pin en la misma ranura de la aguja.",
+   "m": {
+    "6": [
+     37,
+     -164
+    ],
+    "7": [
+     93,
+     -154
+    ],
+    "11": [
+     89,
+     -119
+    ],
+    "9": [
+     124,
+     -140
+    ],
+    "8": [
+     180,
+     -164
+    ]
+   }
+  },
+  {
+   "t": "<b>Choke.</b> Quita su [[x2|tapón]], desenrosca la [[x11|conexión del cable]] del choke con la [[x14|válvula]] y su [[x13A|resorte]]; comprime el resorte, suelta el cable y saca el [[x12|o-ring]]. Al armar: que la válvula baje sola al soltar la palanca, si no, el motor se ahoga.",
+   "m": {
+    "x11": [
+     -60,
+     -140
+    ],
+    "x12": [
+     -94,
+     -65
+    ],
+    "x13A": [
+     -67,
+     -106
+    ],
+    "x14": [
+     -59,
+     -38
+    ]
+   }
+  },
+  {
+   "t": "<b>Fuera de la moto.</b> Motor frío, sin chispas: afloja el [[37|drenaje]] y vacía la taza por su [[39|manguera]] en un recipiente. Suelta la manguera de gasolina sobre un trapo, el [[40|respiradero]], el ducto y las tuercas; saca el [[17|o-ring]]. Al armar: o-ring nuevo, sin goteo.",
+   "m": {
+    "40": [
+     80,
+     40
+    ],
+    "17": [
+     -32,
+     -29
+    ]
+   }
+  },
+  {
+   "t": "<b>Taza.</b> Motor frío, sin chispas: si cambias la [[39|manguera]] de drenaje, suelta sus [[x34A|abrazaderas]]. Quita los [[38|tornillos]] y baja la [[36|taza]] con su [[35|empaque]]; el [[37|drenaje]] y su [[x22|o-ring]] salen solo si gotea. Al armar: empaque nuevo y sin goteo antes de prender.",
+   "m": {
+    "38": [
+     -2,
+     197
+    ],
+    "36": [
+     0,
+     120
+    ],
+    "35": [
+     0,
+     62
+    ],
+    "37": [
+     80,
+     120
+    ],
+    "x22": [
+     100,
+     120
+    ],
+    "39": [
+     -64,
+     171
+    ],
+    "x34A": [
+     -55,
+     103
+    ]
+   }
+  },
+  {
+   "t": "<b>Flota y aguja de corte.</b> Saca el [[34|pasador]] y levanta la [[32|flota]] con la [[31|aguja]] colgada. Mira la punta de la aguja: con un escalón o rayas no sella y la taza rebosa.",
+   "m": {
+    "34": [
+     -175,
+     126
+    ],
+    "32": [
+     -173,
+     51
+    ],
+    "31": [
+     -207,
+     59
+    ]
+   }
+  },
+  {
+   "t": "<b>Chiclés.</b> Desenrosca el [[26|chiclé de alta]], su [[x25A|base]] y el [[27|boquerel de mínima]] con un destornillador justo, y saca el [[23|pulverizador]] empujándolo. Límpialos con limpiador y aire, nunca con alambre: agranda el orificio.",
+   "m": {
+    "26": [
+     -112,
+     115
+    ],
+    "x25A": [
+     -147,
+     126
+    ],
+    "23": [
+     -209,
+     162
+    ],
+    "27": [
+     110,
+     150
+    ]
+   }
+  },
+  {
+   "t": "<b>Ajuste.</b> Cierra la [[22|aguja del aire]] suave contando las vueltas y anótalas; sácala con su [[21|resorte]], su [[20|arandela]] y su [[19|o-ring]], y el [[30|tornillo del ralentí]] con los suyos. Al armar: mismas vueltas y ralentí de 1.300 a 1.700 rpm en caliente.",
+   "m": {
+    "22": [
+     -27,
+     -7
+    ],
+    "21": [
+     -66,
+     12
+    ],
+    "19": [
+     -111,
+     -4
+    ],
+    "20": [
+     -153,
+     -48
+    ],
+    "30": [
+     71,
+     10
+    ]
+   }
+  }
+ ],
+ "textoArmado": "<b>Armado, fuera de la moto.</b> El carburador visto de lado: el aire entra por la derecha y sale al motor por la izquierda. Lo de adentro (cortina, aguja, choke, chiclés y flota) no se ve: elige «Transparente» o tócalo en la lista.",
+ "fichas": {
+  "1A": {
+   "nombre": "Cuerpo del carburador",
+   "cat": "Carburador · 1 pieza",
+   "que": "El bloque de aluminio del carburador: el paso del aire, la torre de la cortina y los conductos de gasolina. Abajo lleva la taza.",
+   "corto": "Junta el aire del filtro con la gasolina y le manda la mezcla al motor. Es el bloque de aluminio del carburador, donde van la cortina y la taza.",
+   "sirve": "Junta el aire que entra del filtro con la gasolina de la taza y le manda la mezcla al motor.",
+   "sintomas": [
+    "La moto no prende o se apaga en ralentí.",
+    "Huele a gasolina cerca del carburador.",
+    "Gotea gasolina por la taza."
+   ],
+   "fallas": [
+    [
+     "mugre",
+     "La gasolina vieja deja barniz y tapa los conductos finos."
+    ],
+    [
+     "golpe",
+     "Una caída tuerce la torre y la cortina se pega."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Casi siempre basta limpiarlo y cambiar empaques; si la torre está rayada o torcida, se cambia completo.",
+   "dif": "taller",
+   "cuando": "Límpialo cuando la moto prenda mal o cada vez que limpies la taza.",
+   "arrastra": [
+    "conductos tapados → el [[27|boquerel de mínima]] no chupa y el ralentí se cae"
+   ],
+   "conecta": [
+    "13",
+    "26",
+    "32"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "N5040900"
+  },
+  "35": {
+   "nombre": "Empaque de la taza",
+   "cat": "Empaque Taza Carburador · 1 pieza",
+   "que": "El empaque de caucho entre la [[36|taza]] y el cuerpo.",
+   "corto": "Sella la taza del carburador para que no gotee gasolina. Es un empaque de caucho que va justo entre la taza y el cuerpo, en la parte de abajo.",
+   "sirve": "Sellan la taza para que no gotee gasolina y la tapa para que no entre agua ni mugre a la cortina.",
+   "sintomas": [
+    "Gotea gasolina por la unión de la taza.",
+    "Huele a gasolina con la moto parada."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "La gasolina los hincha o los endurece."
+    ],
+    [
+     "mal armado",
+     "Si queda mordido al cerrar la taza, gotea desde el primer día."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Un empaque que gotea gasolina es riesgo de incendio: va nuevo siempre que abras la taza.",
+   "dif": "taller",
+   "cuando": "Cámbialos cada vez que abras la taza.",
+   "arrastra": [
+    "empaque duro → gotea gasolina sobre el motor caliente"
+   ],
+   "conecta": [
+    "38",
+    "1A"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "N8320440"
+  },
+  "22": {
+   "nombre": "Aguja del aire",
+   "cat": "Aguja Aire Carburador · 1 pieza",
+   "que": "El tornillo pequeño con resorte en el costado del cuerpo: regula el aire del circuito de baja (el manual lo llama tornillo de aire).",
+   "corto": "Ajusta qué tan rica queda la mezcla cuando la moto está en mínimo o casi sin acelerar. Es un tornillito con resorte en un costado del carburador.",
+   "sirve": "Regula cuánta mezcla pasa en ralentí: al cerrarlo o abrirlo cambias qué tan rica queda la mezcla con la cortina casi cerrada.",
+   "sintomas": [
+    "El ralentí queda inestable después de una limpieza.",
+    "La moto se apaga al soltar el acelerador."
+   ],
+   "fallas": [
+    [
+     "mal ajuste",
+     "Alguien lo movió sin contar vueltas."
+    ],
+    [
+     "golpe",
+     "Apretarlo a fondo daña la punta y su asiento."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sano se vuelve a usar; si la punta está marcada, se cambia.",
+   "dif": "taller",
+   "cuando": "Ajústalo solo si el ralentí queda mal después de limpiar el carburador.",
+   "arrastra": [
+    "mal ajustado → el ralentí se cae o el motor queda rico"
+   ],
+   "conecta": [
+    "30",
+    "27"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "N8320350"
+  },
+  "30": {
+   "nombre": "Tornillo del ralentí",
+   "cat": "Tornillo Ralentí · 1 pieza",
+   "que": "El tornillo con resorte de la torre, con la cabeza moleteada para girarlo con los dedos.",
+   "corto": "Define a qué vueltas queda el motor en mínimo, porque no deja cerrar del todo la cortina. Es el tornillo con resorte y cabeza estriada que giras con los dedos.",
+   "sirve": "Topa la cortina para que no cierre del todo: fija las vueltas del motor en ralentí.",
+   "sintomas": [
+    "El motor se apaga en los semáforos.",
+    "El ralentí queda muy acelerado."
+   ],
+   "fallas": [
+    [
+     "vibración",
+     "Se va aflojando y el ralentí baja."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sano se vuelve a usar; el resorte lo mantiene en su sitio.",
+   "dif": "taller",
+   "cuando": "Ajusta el ralentí a 1.300 rpm aprox. con el motor caliente.",
+   "arrastra": [
+    "muy bajo → la moto se apaga al frenar"
+   ],
+   "conecta": [
+    "13",
+    "22"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "N8320390"
+  },
+  "26": {
+   "nombre": "Chiclé de alta",
+   "cat": "Boquerel Altas · 1 pieza",
+   "que": "El chiclé de bronce con su difusor, debajo de la torre: el difusor es el tubo con huecos por donde entra la aguja.",
+   "corto": "Controla cuánta gasolina pasa cuando aceleras a media o a fondo. Es una pieza de bronce con un huequito preciso, en la parte baja del carburador.",
+   "sirve": "Mide la gasolina que pasa con media y mucha aceleración: el orificio calibrado pone el tope.",
+   "sintomas": [
+    "No tiene fuerza arriba y no pasa de cierta velocidad.",
+    "Se apaga al abrir el acelerador de golpe."
+   ],
+   "fallas": [
+    [
+     "mugre",
+     "La gasolina vieja o con agua lo tapa."
+    ],
+    [
+     "mal limpiado",
+     "Un alambre agranda el orificio y la mezcla queda rica."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Tapado se limpia con limpiador y aire; agrandado o rayado se cambia por uno del mismo número.",
+   "dif": "taller",
+   "cuando": "Límpialo cada vez que limpies la taza.",
+   "arrastra": [
+    "tapado → sin fuerza al acelerar"
+   ],
+   "conecta": [
+    "11",
+    "27",
+    "1A"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "N5322300",
+   "forma3d": {
+    "partes": [
+     {
+      "tipo": "torno",
+      "perfil": "@chicle10",
+      "color": "#d9a441"
+     }
+    ]
+   }
+  },
+  "38": {
+   "nombre": "Tornillos de la taza",
+   "cat": "Tornillo Tasa Carb · 2 piezas",
+   "que": "Los dos tornillos que sujetan la taza al cuerpo del carburador.",
+   "corto": "Aprietan la taza contra su empaque para que no se salga la gasolina. Son dos tornillos que la sostienen pegada al cuerpo, en la parte de abajo del carburador.",
+   "sirve": "Aprietan la taza contra su empaque.",
+   "sintomas": [
+    "Gotea gasolina por la taza."
+   ],
+   "fallas": [
+    [
+     "apriete",
+     "Pasarse de fuerza barre la rosca del aluminio."
+    ],
+    [
+     "edad",
+     "La cabeza se daña con el destornillador equivocado."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sanos se vuelven a usar con un destornillador justo y apriete parejo.",
+   "dif": "taller",
+   "cuando": "Revísalos cada vez que abras la taza.",
+   "arrastra": [
+    "flojos → la taza gotea gasolina"
+   ],
+   "conecta": [
+    "35",
+    "1A"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "N8320450"
+  },
+  "13": {
+   "nombre": "Cortina",
+   "cat": "Cortina Carburador · 1 pieza",
+   "que": "El cilindro metálico que sube y baja dentro de la torre, colgado del cable del acelerador.",
+   "corto": "Deja pasar más o menos aire cuando mueves el acelerador, y así decides la potencia. Es el cilindro metálico que sube y baja dentro del carburador, colgado del cable.",
+   "sirve": "Abre y cierra el paso del aire: con ella dosificas la potencia. Lleva la aguja en el centro.",
+   "sintomas": [
+    "El acelerador se queda pegado o vuelve lento.",
+    "Ralentí alto que no baja."
+   ],
+   "fallas": [
+    [
+     "mugre",
+     "Barniz de gasolina vieja en la torre."
+    ],
+    [
+     "desgaste",
+     "Rayas por polvo que entra sin filtro."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Pegada se limpia; rayada o con juego se cambia.",
+   "dif": "facil",
+   "cuando": "Revísala si el acelerador no vuelve solo.",
+   "arrastra": [
+    "pegada → el acelerador no cierra: peligro al frenar"
+   ],
+   "conecta": [
+    "3",
+    "4",
+    "11"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "N8320340",
+   "forma3d": {
+    "partes": [
+     {
+      "tipo": "torno",
+      "perfil": "@cortina12",
+      "color": "acero"
+     }
+    ]
+   }
+  },
+  "3": {
+   "nombre": "Tapa del carburador",
+   "cat": "Tapa Carburador · 1 pieza",
+   "que": "La tapa roscada de la torre, con el codo por donde entra el cable del acelerador.",
+   "corto": "Cierra la parte de arriba del carburador y guía el cable del acelerador hasta la cortina. Es la tapa con rosca por donde entra ese cable.",
+   "sirve": "Cierra la torre y guía el cable hasta la cortina.",
+   "sintomas": [
+    "El acelerador se siente duro.",
+    "Entra agua a la torre al lavar la moto."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "El codo se parte."
+    ],
+    [
+     "roscas",
+     "Se barre si la enroscas torcida."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sana se vuelve a usar con su o-ring en buen estado.",
+   "dif": "facil",
+   "cuando": "Revísala cuando saques la cortina.",
+   "arrastra": [
+    "rosca torcida → entra agua y mugre"
+   ],
+   "conecta": [
+    "13",
+    "4",
+    "x2"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "N8320280"
+  },
+  "4": {
+   "nombre": "Resorte de la cortina",
+   "cat": "Resorte Cortina Carburador · 1 pieza",
+   "que": "El resorte largo entre la tapa y la cortina.",
+   "corto": "Baja la cortina para que el motor desacelere solo cuando sueltas el acelerador. Es el resorte largo entre la tapa y la cortina del carburador.",
+   "sirve": "Empuja la cortina abajo para que el acelerador cierre solo al soltarlo.",
+   "sintomas": [
+    "El acelerador no vuelve solo.",
+    "El ralentí queda alto."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Se cansa y pierde fuerza."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si el acelerador no vuelve solo, es un riesgo al frenar: se cambia.",
+   "dif": "facil",
+   "cuando": "Revísalo cuando saques la cortina.",
+   "arrastra": [
+    "cansado → la cortina no cierra"
+   ],
+   "conecta": [
+    "13",
+    "3"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "ND320040"
+  },
+  "11": {
+   "nombre": "Aguja de la cortina",
+   "cat": "Aguja Cortina Carbur. · 1 pieza",
+   "que": "La aguja cónica que cuelga de la [[13|cortina]] y entra en el [[23|pulverizador]]. Arriba tiene ranuras para su [[9|pin]].",
+   "corto": "Dosifica la gasolina a medida que aceleras: al subir destapa más el paso. Es una aguja en forma de cono que cuelga de la cortina, dentro del carburador.",
+   "sirve": "Al subir con la cortina destapa más el difusor, encima del chiclé: así la gasolina crece con el aire a media aceleración.",
+   "sintomas": [
+    "La moto tironea a media aceleración.",
+    "Humo negro o consumo alto."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se gasta por el roce con el difusor."
+    ],
+    [
+     "golpe",
+     "Se dobla al sacarla."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Doblada o gastada no se repara: va nueva, con el [[9|pin]] en la misma ranura.",
+   "dif": "facil",
+   "cuando": "Revísala cuando saques la cortina.",
+   "arrastra": [
+    "gastada → mezcla rica a media aceleración"
+   ],
+   "conecta": [
+    "13",
+    "26"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "ND320020",
+   "forma3d": {
+    "partes": [
+     {
+      "tipo": "torno",
+      "perfil": "@aguja18",
+      "color": "acero"
+     }
+    ]
+   }
+  },
+  "27": {
+   "nombre": "Boquerel de mínima",
+   "cat": "Boquerel Mínima #42 · 1 pieza",
+   "que": "El chiclé fino del ralentí, número 42 según el catálogo.",
+   "corto": "Controla la gasolina del mínimo y del primer toque del acelerador. Es el chiclé fino del carburador; si se tapa, la moto se apaga o no sostiene el ralentí.",
+   "sirve": "Mide la gasolina del ralentí y del primer toque del acelerador.",
+   "sintomas": [
+    "La moto no queda prendida en ralentí.",
+    "Prende solo con el cebador."
+   ],
+   "fallas": [
+    [
+     "mugre",
+     "Es el orificio más fino: se tapa primero con gasolina vieja."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se limpia con limpiador y aire; si no queda limpio, se cambia.",
+   "dif": "taller",
+   "cuando": "Límpialo cada vez que limpies la taza.",
+   "arrastra": [
+    "tapado → la moto se apaga en ralentí"
+   ],
+   "conecta": [
+    "22",
+    "26"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "N8320550"
+  },
+  "31": {
+   "nombre": "Aguja de la flota",
+   "cat": "Aguja Flotador Carbur. · 1 pieza",
+   "que": "La aguja pequeña con punta de caucho que cuelga de la flota: es la válvula que corta la entrada de gasolina.",
+   "corto": "Cierra la entrada de gasolina cuando la taza se llena, para que el carburador no rebose. Es una aguja pequeña con punta de caucho colgada de la flota.",
+   "sirve": "Cuando la taza se llena, la flota la empuja contra su asiento y cierra el paso de gasolina.",
+   "sintomas": [
+    "Gotea gasolina por el rebose.",
+    "La moto se ahoga y huele a gasolina.",
+    "Bujía negra."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "La punta se marca y deja de sellar."
+    ],
+    [
+     "mugre",
+     "Un grano de mugre la deja abierta."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Marcada no sella: va nueva, mejor junto con la flota (vienen en el mismo kit).",
+   "dif": "taller",
+   "cuando": "Revísala cada vez que abras la taza.",
+   "arrastra": [
+    "no sella → la taza rebosa y moja el motor"
+   ],
+   "conecta": [
+    "32",
+    "1A"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "P6320320"
+  },
+  "32": {
+   "nombre": "Flota",
+   "cat": "Flotador Carburador · 1 pieza",
+   "que": "Los dos flotadores de plástico unidos, dentro de la taza.",
+   "corto": "Mantiene siempre igual el nivel de gasolina: al subir con ella cierra la entrada. Son dos flotadores de plástico unidos, dentro de la taza del carburador.",
+   "sirve": "Suben con la gasolina y cierran la aguja de corte: guardan el nivel siempre igual.",
+   "sintomas": [
+    "La taza rebosa.",
+    "La moto se ahoga, la bujía sale negra y el consumo sube."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "El plástico se raja y le entra gasolina: pesa más y no sube."
+    ],
+    [
+     "desgaste",
+     "El pasador gasta su bisagra."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Una flota con gasolina adentro no se repara: va nueva con su aguja.",
+   "dif": "taller",
+   "cuando": "Revísala cada vez que abras la taza: sacúdela, no debe sonar líquido adentro.",
+   "arrastra": [
+    "rajada → no sube, la aguja no cierra y la taza rebosa"
+   ],
+   "conecta": [
+    "31",
+    "1A"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "N8320500"
+  },
+  "x2": {
+   "nombre": "Tapón de la tapa",
+   "cat": "Tapón Tapa Carburad · 2 piezas",
+   "que": "El capuchón de caucho que cubre la entrada del cable en la [[3|tapa]] (el catálogo pide 2: el otro va en el choke).",
+   "corto": "Tapa la entrada del cable del acelerador para que no se cuele agua ni mugre. Es un capuchón de caucho que va encima de la tapa del carburador.",
+   "sirve": "No deja entrar agua ni mugre por donde pasa el cable.",
+   "sintomas": [
+    "Agua o polvo en la cortina: el acelerador se pone duro."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El caucho se reseca y se raja con el sol."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Rajado o suelto, va nuevo: es barato.",
+   "dif": "basico",
+   "cuando": "Revísalo cuando quites la tapa o el cable.",
+   "arrastra": [
+    "Tapón roto → entra agua y la [[13|cortina]] se pega."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "N8320270"
+  },
+  "x11": {
+   "nombre": "Conexión del cable del choke",
+   "cat": "Conexión Cable Choke · 1 pieza",
+   "que": "La tuerca roscada al cuerpo por donde entra el cable del choke; la palanca está en el manubrio.",
+   "corto": "Guía el cable del choke y cierra el hueco donde trabaja su válvula. Es una tuerca enroscada en el carburador, por donde entra el cable que viene del manubrio.",
+   "sirve": "Guía el cable y tapa el alojamiento de la [[x14|válvula del choke]].",
+   "sintomas": [
+    "Le cuesta arrancar en frío.",
+    "Gasta mucho o se ahoga si queda puesto."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "La rosca se barre o el cable se deshilacha y se traba en la conexión."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se limpia y se reutiliza si se mueve libre; si se traba o el cable está deshilachado, va nuevo.",
+   "dif": "facil",
+   "cuando": "Revísalo si la moto no arranca en frío.",
+   "arrastra": [
+    "Cable trabado → la [[x14|válvula del choke]] no baja → mezcla rica → bujía negra."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "N8320930"
+  },
+  "x12": {
+   "nombre": "O-ring de la conexión del choke",
+   "cat": "Oring Conector Cable · 1 pieza",
+   "que": "El anillo de caucho que sella la [[x11|conexión del cable]] contra el cuerpo.",
+   "corto": "Evita que entre aire por donde llega el cable del choke, porque desajusta la mezcla. Es un anillo de caucho entre esa conexión y el cuerpo del carburador.",
+   "sirve": "No deja entrar aire falso por el choke.",
+   "sintomas": [
+    "Hay humedad, gotas o mugre pegada en la unión.",
+    "El motor aspira aire falso: ralentí inestable."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se endurece y se aplana con los años; deja de sellar."
+    ],
+    [
+     "calor",
+     "El calor del motor lo reseca y lo agrieta."
+    ],
+    [
+     "maluso",
+     "Se corta si se monta seco o torcido."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "El caucho no se repara. Cada vez que lo sueltes, va uno nuevo. Móntalo untado con el lubricante que indique el manual.",
+   "dif": "taller",
+   "cuando": "Cámbialo cada vez que desarmes esa unión.",
+   "arrastra": [
+    "O-ring vencido → fuga o entrada de aire en la unión."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "N8320730"
+  },
+  "x13A": {
+   "nombre": "Resorte del choke",
+   "cat": "Resorte Válvula Choke · 1 pieza",
+   "que": "El resorte que va sobre la [[x14|válvula del choke]].",
+   "corto": "Devuelve la válvula del choke y cierra la gasolina extra cuando sueltas la palanca. Es un resorte que va encima de esa válvula, en el carburador.",
+   "sirve": "Baja la válvula y cierra el paso extra de gasolina al soltar la palanca.",
+   "sintomas": [
+    "El motor queda ahogado o gasta más con el choke suelto."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Se vence y ya no baja la válvula del todo."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutiliza si baja la válvula con fuerza; si está vencido, oxidado o más corto, va nuevo.",
+   "dif": "facil",
+   "cuando": "Revísalo si la moto no arranca en frío.",
+   "arrastra": [
+    "Resorte vencido → la [[x14|válvula]] no cierra → mezcla rica."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "P320110"
+  },
+  "x14": {
+   "nombre": "Válvula del choke",
+   "cat": "Válvula Choke · 1 pieza",
+   "que": "El émbolo con punta de caucho que sube con el cable del choke.",
+   "corto": "Da gasolina extra para prender en frío y la corta cuando bajas la palanca. Es un émbolo con punta de caucho que sube con el cable del choke.",
+   "sirve": "Al subir, abre un paso extra de gasolina para el arranque en frío; al bajar, lo cierra.",
+   "sintomas": [
+    "Le cuesta arrancar en frío.",
+    "Gasta mucho o se ahoga si queda puesto."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El émbolo o el cable se traban y queda abierto o cerrado."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se limpia y se reutiliza si se mueve libre; si se traba o la punta de caucho está gastada o marcada, va nueva.",
+   "dif": "facil",
+   "cuando": "Revísalo si la moto no arranca en frío.",
+   "arrastra": [
+    "Choke pegado → mezcla rica → bujía negra."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "N8320950"
+  },
+  "6": {
+   "nombre": "Soporte de la aguja",
+   "cat": "Soporte Aguja Cortina · 1 pieza",
+   "que": "La pieza que va dentro de la [[13|cortina]] y aprieta la [[11|aguja]] en su sitio.",
+   "corto": "Sostiene la aguja en su puesto y recibe el cable del acelerador. Es una pieza pequeña que va por dentro de la cortina del carburador.",
+   "sirve": "Sostiene la aguja y recibe el cable del acelerador.",
+   "sintomas": [
+    "La moto falla a media aceleración aunque la aguja esté sana."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se gasta o se deforma y la aguja queda floja."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutiliza si sostiene firme la aguja; si está gastado o deformado y la aguja baila, va nuevo.",
+   "dif": "medio",
+   "cuando": "Revísalo al limpiar el carburador.",
+   "arrastra": [
+    "Soporte gastado → la [[11|aguja]] baila y la mezcla cambia a media aceleración."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "N8320300"
+  },
+  "7": {
+   "nombre": "Resorte de la aguja",
+   "cat": "Resorte Aguja Cortina · 1 pieza",
+   "que": "El resorte chico que va debajo del [[6|soporte]], dentro de la [[13|cortina]].",
+   "corto": "Mantiene apretada la aguja para que no baile con la vibración. Es un resorte chiquito que va dentro de la cortina del carburador, debajo del soporte.",
+   "sirve": "Mantiene la [[11|aguja]] apretada para que no vibre.",
+   "sintomas": [
+    "La aguja vibra: el pulverizador se ovala antes de tiempo y la mezcla se enriquece."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se vence o se oxida y deja de apretar."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutiliza si no está vencido ni oxidado; si quedó más corto, va nuevo.",
+   "dif": "medio",
+   "cuando": "Revísalo al limpiar el carburador.",
+   "arrastra": [
+    "Resorte vencido → la [[11|aguja]] vibra y gasta el [[23|pulverizador]]."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "N8320310"
+  },
+  "8": {
+   "nombre": "Arandela plástica de la aguja",
+   "cat": "Arandela Plástica Aguja · 1 pieza",
+   "que": "La arandela plástica que va con el [[9|pin]] en la [[11|aguja]].",
+   "corto": "Asienta la aguja dentro de la cortina para que quede sin juego. Es una arandelita plástica que va junto con el pin de esa aguja, en el carburador.",
+   "sirve": "Asienta la aguja en la cortina sin juego.",
+   "sintomas": [
+    "Está doblada, marcada o con el borde roto."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se raja o se deforma con los años."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutiliza si está plana y sana; si está rajada o deformada, va nueva.",
+   "dif": "facil",
+   "cuando": "Mírala cada vez que saques la aguja.",
+   "arrastra": [
+    "Si falta, la aguja queda con juego y la mezcla cambia a media aceleración."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "N8320600"
+  },
+  "9": {
+   "nombre": "Pin de la aguja",
+   "cat": "Pin Aguja Cortina · 1 pieza",
+   "que": "El pin que va en una de las ranuras de la [[11|aguja]].",
+   "corto": "Fija la altura de la aguja dentro de la cortina: moverlo de ranura cambia la mezcla a media aceleración. Es una pieza pequeña metida en una ranura de la aguja.",
+   "sirve": "Fija la altura de la aguja: cambiarlo de ranura cambia la mezcla a media aceleración.",
+   "sintomas": [
+    "La mezcla cambia sola a media aceleración."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se abre o se afloja y se sale de la ranura."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutiliza si agarra firme en la ranura; si está abierto o flojo, va nuevo. Al armar, va en la misma ranura.",
+   "dif": "medio",
+   "cuando": "Revísalo al limpiar el carburador.",
+   "arrastra": [
+    "Pin flojo → la [[11|aguja]] baja de ranura → la mezcla cambia a media aceleración."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "N8320320"
+  },
+  "20": {
+   "nombre": "Arandelas de los tornillos de ajuste",
+   "cat": "Arandela · 2 piezas",
+   "que": "Las arandelas que van en la [[22|aguja del aire]] y en el [[30|tornillo del ralentí]].",
+   "corto": "Asientan el resorte de cada tornillo de ajuste para que trabaje parejo. Son las arandelas del tornillo del aire y del tornillo del ralentí, en el carburador.",
+   "sirve": "Asientan el resorte de cada tornillo.",
+   "sintomas": [
+    "El tornillo de ajuste se corre solo con la vibración."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se deforma si el tornillo se aprieta de más."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutiliza si está plana y sana; si está doblada o falta, va nueva: sin ella el resorte no asienta.",
+   "dif": "taller",
+   "cuando": "Mírala cuando sueltes su tornillo.",
+   "arrastra": [
+    "Si falta, el resorte no asienta y el tornillo se corre con la vibración."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "N8320370"
+  },
+  "19": {
+   "nombre": "O-rings de los tornillos de ajuste",
+   "cat": "Oring Aguja Aire · 2 piezas",
+   "que": "Los anillos de caucho de la [[22|aguja del aire]] y del [[30|tornillo del ralentí]].",
+   "corto": "Evitan que entre aire por los tornillos de ajuste y se desacomode el ralentí. Son los anillitos de caucho del tornillo del aire y del tornillo del ralentí.",
+   "sirve": "Sellan para que no entre aire falso por el tornillo.",
+   "sintomas": [
+    "Hay humedad, gotas o mugre pegada en la unión.",
+    "El motor aspira aire falso: ralentí inestable."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se endurece y se aplana con los años; deja de sellar."
+    ],
+    [
+     "calor",
+     "El calor del motor lo reseca y lo agrieta."
+    ],
+    [
+     "maluso",
+     "Se corta si se monta seco o torcido."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "El caucho no se repara. Cada vez que lo sueltes, va uno nuevo. Móntalo untado con el lubricante que indique el manual.",
+   "dif": "taller",
+   "cuando": "Cámbialo cada vez que desarmes esa unión.",
+   "arrastra": [
+    "O-ring vencido → fuga o entrada de aire en la unión."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "N8320380"
+  },
+  "21": {
+   "nombre": "Resortes de los tornillos de ajuste",
+   "cat": "Resorte Aguja Aire · 2 piezas",
+   "que": "Los resortes de la [[22|aguja del aire]] y del [[30|tornillo del ralentí]].",
+   "corto": "Frenan los tornillos de ajuste para que la vibración no los mueva y se desajuste el ralentí. Son resortes en el tornillo del aire y en el del ralentí.",
+   "sirve": "Frenan el tornillo para que no se mueva con la vibración.",
+   "sintomas": [
+    "El ralentí se desajusta solo al poco tiempo."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Con los años pierde fuerza (se vence)."
+    ],
+    [
+     "humedad",
+     "El óxido lo debilita y lo puede partir."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutiliza si no está vencido ni oxidado; si quedó más corto o ya no frena el tornillo, va nuevo.",
+   "dif": "taller",
+   "cuando": "Revísalo cada vez que desarmes los tornillos de ajuste.",
+   "arrastra": [
+    "Resorte vencido → el tornillo se corre con la vibración → el ralentí y la mezcla de mínima cambian solos."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "N8320360"
+  },
+  "23": {
+   "nombre": "Pulverizador",
+   "cat": "Pulverizador Carbur. · 1 pieza",
+   "que": "El tubo de latón con agujeros por donde sube la gasolina del chiclé de alta; en él entra la punta de la [[11|aguja]].",
+   "corto": "Mezcla la gasolina con aire antes de mandarla al motor. Es un tubito de latón con huecos, dentro del carburador, donde entra la punta de la aguja.",
+   "sirve": "Mezcla la gasolina con aire antes de que salga al paso del aire.",
+   "sintomas": [
+    "Se ahoga o falla a media aceleración aunque el chiclé esté limpio."
+   ],
+   "fallas": [
+    [
+     "mugre",
+     "Sus agujeros finos se tapan con gasolina vieja."
+    ],
+    [
+     "desgaste",
+     "La [[11|aguja]] lo ovala por dentro con los años y la mezcla se enriquece."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se limpia con limpiador y aire, sin alambre; si está ovalado, va nuevo junto con la aguja.",
+   "dif": "taller",
+   "cuando": "Revísalo cada vez que limpies el chiclé y el boquerel.",
+   "arrastra": [
+    "Pulverizador ovalado → mezcla rica, humo negro y bujía con hollín."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "ND320010"
+  },
+  "x25A": {
+   "nombre": "Base del chiclé de alta",
+   "cat": "Base Boquerel Altas · 1 pieza",
+   "que": "La pieza roscada que une el [[26|chiclé de alta]] con el [[23|pulverizador]].",
+   "corto": "Sostiene el chiclé de alta en su sitio dentro del carburador. Es la pieza con rosca que une ese chiclé con el tubo por donde sale la gasolina.",
+   "sirve": "Sostiene el chiclé en el cuerpo.",
+   "sintomas": [
+    "Falla a media y alta aceleración."
+   ],
+   "fallas": [
+    [
+     "mugre",
+     "Se tapa por dentro igual que el chiclé."
+    ],
+    [
+     "rosca",
+     "Apretarla de más daña la rosca del cuerpo."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se limpia y se reutiliza; si la rosca está dañada, va nueva.",
+   "dif": "taller",
+   "cuando": "Revísala cada vez que saques el chiclé de alta.",
+   "arrastra": [
+    "Base floja → pasa gasolina sin dosificar y la mezcla se enriquece."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "N5322290"
+  },
+  "34": {
+   "nombre": "Pasador de la flota",
+   "cat": "Pasador Flotador Carburador · 1 pieza",
+   "que": "El eje fino sobre el que gira la [[32|flota]].",
+   "corto": "Deja que la flota suba y baje libre según el nivel de gasolina. Es el eje delgado sobre el que gira la flota, dentro de la taza del carburador.",
+   "sirve": "Deja que la flota suba y baje con el nivel.",
+   "sintomas": [
+    "La taza rebosa o se queda sin gasolina aunque la aguja esté sana."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se gasta o se tuerce y la [[32|flota]] se traba."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si está recto y la flota gira libre, se vuelve a poner.",
+   "dif": "taller",
+   "cuando": "Revísalo cada vez que bajes la taza.",
+   "arrastra": [
+    "Pasador torcido → la [[32|flota]] se traba y la taza rebosa."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "N8320490"
+  },
+  "40": {
+   "nombre": "Manguera del respiradero",
+   "cat": "Manguera Respiradero · 1 pieza",
+   "que": "La manguera que deja respirar la [[36|taza]].",
+   "corto": "Deja respirar el carburador para que la gasolina baje pareja y la moto no se ahogue. Es una manguera delgada que sale de la taza donde se guarda la gasolina.",
+   "sirve": "Iguala la presión para que la gasolina baje pareja.",
+   "sintomas": [
+    "Está rajada, inflada, dura o doblada.",
+    "Hay fuga o mugre húmeda en sus puntas."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se agrieta con los años."
+    ],
+    [
+     "calor",
+     "El calor del motor la reseca."
+    ],
+    [
+     "maluso",
+     "Se dobla o se pellizca si se monta mal."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Una manguera rajada no se repara con cinta: va nueva, con sus grapas en buen estado.",
+   "dif": "facil",
+   "cuando": "Revísala en cada servicio: sin grietas y bien asentada en sus puntas.",
+   "arrastra": [
+    "Manguera tapada o doblada → la taza no respira y la gasolina no baja pareja: la moto falla."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "N8320480"
+  },
+  "17": {
+   "nombre": "O-ring del carburador",
+   "cat": "Oring Carburador · 1 pieza",
+   "que": "El anillo de caucho grande entre el carburador y el múltiple de admisión.",
+   "corto": "Evita que el motor chupe aire por donde no debe. Es el anillo de caucho grande que va entre el carburador y el múltiple de admisión.",
+   "sirve": "Sella para que el motor no chupe aire falso.",
+   "sintomas": [
+    "Hay humedad, gotas o mugre pegada en la unión.",
+    "El motor aspira aire falso: ralentí inestable."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se endurece y se aplana con los años; deja de sellar."
+    ],
+    [
+     "calor",
+     "El calor del motor lo reseca y lo agrieta."
+    ],
+    [
+     "maluso",
+     "Se corta si se monta seco o torcido."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "El caucho no se repara. Cada vez que lo sueltes, va uno nuevo. Móntalo untado con el lubricante que indique el manual.",
+   "dif": "taller",
+   "cuando": "Cámbialo cada vez que desarmes esa unión.",
+   "arrastra": [
+    "O-ring vencido → fuga o entrada de aire en la unión."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "N8320560"
+  },
+  "37": {
+   "nombre": "Tornillo de drenaje",
+   "cat": "Tornillo Drenaje Carburador · 1 pieza",
+   "que": "El tornillo del costado de la [[36|taza]] que se afloja para vaciarla.",
+   "corto": "Sirve para botar gasolina vieja, agua o mugre sin desarmar nada. Es el tornillo del costado de la taza del carburador: al aflojarlo se vacía.",
+   "sirve": "Saca la gasolina vieja, el agua y la mugre sin desarmar.",
+   "sintomas": [
+    "Gotea gasolina por el tornillo de drenaje.",
+    "La ranura de la cabeza está barrida y no deja aflojarlo."
+   ],
+   "fallas": [
+    [
+     "rosca",
+     "Apretado de más, barre la rosca blanda de la taza; flojo, gotea gasolina."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutiliza si la ranura y la rosca están sanas. Al armar, apriétalo suave con el destornillador: la rosca de la taza es blanda.",
+   "dif": "taller",
+   "cuando": "Revísalo cada vez que drenes la taza.",
+   "arrastra": [
+    "Tornillo flojo → gotea gasolina sobre el motor caliente."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "N8320470"
+  },
+  "x22": {
+   "nombre": "O-ring del tornillo de drenaje",
+   "cat": "Oring Tornillo Drenaje · 1 pieza",
+   "que": "El anillo de caucho del [[37|tornillo de drenaje]].",
+   "corto": "No deja gotear gasolina por el tornillo con el que se vacía la taza. Es el anillito de caucho de ese tornillo, abajo en el carburador.",
+   "sirve": "No deja gotear la taza.",
+   "sintomas": [
+    "La taza gotea gasolina por el tornillo de drenaje."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se endurece y se aplana con los años; deja de sellar."
+    ],
+    [
+     "calor",
+     "El calor del motor lo reseca y lo agrieta."
+    ],
+    [
+     "maluso",
+     "Se corta si se monta seco o torcido."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "El caucho no se repara. Cada vez que lo sueltes, va uno nuevo. Móntalo untado con el lubricante que indique el manual.",
+   "dif": "taller",
+   "cuando": "Cámbialo cada vez que desarmes esa unión.",
+   "arrastra": [
+    "O-ring vencido → fuga o entrada de aire en la unión."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "N8320780"
+  },
+  "39": {
+   "nombre": "Manguera de drenaje",
+   "cat": "Manguera Drenado Carburador · 1 pieza",
+   "que": "La manguera que sale de la [[36|taza]] hacia abajo.",
+   "corto": "Lleva lejos del motor la gasolina que sale al vaciar el carburador o si la taza rebosa. Es la manguera que cuelga hacia abajo desde la taza.",
+   "sirve": "Lleva lejos del motor la gasolina que sale al drenar o si la taza rebosa.",
+   "sintomas": [
+    "Está rajada, inflada, dura o doblada.",
+    "Hay fuga o mugre húmeda en sus puntas."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se agrieta con los años."
+    ],
+    [
+     "calor",
+     "El calor del motor la reseca."
+    ],
+    [
+     "maluso",
+     "Se dobla o se pellizca si se monta mal."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Una manguera rajada no se repara con cinta: va nueva, con sus [[x34A|abrazaderas]] en buen estado.",
+   "dif": "facil",
+   "cuando": "Revísala en cada servicio: sin grietas y bien asentada en sus puntas.",
+   "arrastra": [
+    "Manguera rajada o suelta → la gasolina del drenaje o del rebose cae sobre el motor caliente."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "N8320460"
+  },
+  "36": {
+   "nombre": "Taza del carburador",
+   "cat": "Tasa Carburador · 1 pieza",
+   "que": "El vaso de abajo donde se guarda la gasolina que usa el carburador; adentro van la [[32|flota]] y su [[31|aguja]].",
+   "corto": "Guarda la gasolina que usa el carburador, siempre al mismo nivel, para que no falte. Es el vasito de abajo, donde van la flota y su aguja.",
+   "sirve": "Mantiene una reserva de gasolina al nivel justo para el chiclé y el boquerel.",
+   "sintomas": [
+    "Gotea por la unión o la moto se apaga por mugre al fondo."
+   ],
+   "fallas": [
+    [
+     "mugre",
+     "Se le junta agua y sedimento de la gasolina."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se lava y se vuelve a poner; si está rajada o con la rosca del drenaje dañada, va nueva.",
+   "dif": "taller",
+   "cuando": "Límpiala cada vez que revises el carburador.",
+   "arrastra": [
+    "Mugre o agua al fondo de la taza → se tapa el [[27|boquerel de mínima]] → el ralentí se cae."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ]
+   ],
+   "certezaDe": {},
+   "codigo": "N8320430"
+  },
+  "x34A": {
+   "nombre": "Abrazaderas de la manguera de drenaje",
+   "cat": "Abrazadera Manguera Carb · 2 piezas",
+   "que": "Las dos abrazaderas que aprietan la [[39|manguera de drenaje]] en la [[36|taza]].",
+   "corto": "Aprietan la manguera de drenaje para que no se salga ni gotee gasolina. Son dos abrazaderas pequeñas que la sostienen junto a la taza, abajo del carburador.",
+   "sirve": "No dejan que la manguera se salga ni gotee.",
+   "sintomas": [
+    "Gotea gasolina por la punta de la manguera de drenaje."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Pierden tensión con el calor y la manguera se afloja."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si aprietan firme, se vuelven a poner; si quedaron abiertas, van nuevas.",
+   "dif": "taller",
+   "cuando": "Revísalas cada vez que sueltes la manguera.",
+   "arrastra": [
+    "Abrazadera floja → la manguera gotea gasolina sobre el motor."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 15 «Carburador» (pp. 31-32), versión AHO."
+    ]
+   ],
+   "certezaDe": {},
+   "codigo": "P320330"
+  }
+ },
+ "cadenas": [
+  {
+   "t": "Agua en la gasolina",
+   "p": [
+    [
+     "1A",
+     "El agua pesa más que la gasolina y se va al fondo de la taza."
+    ],
+    [
+     "27",
+     "Tapa primero el boquerel de mínima (#42), el más fino: el ralentí se cae."
+    ],
+    [
+     "26",
+     "Si sigue, llega al chiclé de alta: la moto se apaga al acelerar."
+    ]
+   ]
+  },
+  {
+   "t": "Aguja de corte rayada",
+   "p": [
+    [
+     "31",
+     "La punta se marca con los años y deja de sellar."
+    ],
+    [
+     "32",
+     "Aunque la flota suba y empuje, la aguja rayada no sella: la taza rebosa."
+    ],
+    [
+     "39",
+     "La gasolina que sobra sale por la [[39|manguera]] de drenaje y puede caer sobre el motor caliente: riesgo de incendio."
+    ]
+   ]
+  },
+  {
+   "t": "Choke que no baja",
+   "p": [
+    [
+     "x11",
+     "El cable del choke se pega o queda sin juego y la [[x14|válvula]] no baja del todo."
+    ],
+    [
+     "x14",
+     "Sigue entrando gasolina extra por el paso del choke, también en caliente."
+    ],
+    [
+     "1A",
+     "Por el paso del choke, en el [[1A|cuerpo]], la mezcla queda rica: humo negro, bujía con hollín y más consumo."
+    ]
+   ]
+  }
+ ],
+ "cuando": [
+  {
+   "que": "Limpiar y cambiar filtro de aire",
+   "cuando": "<b>Limpiar cada 5.000 km</b>. Cámbialo cada 10.000 km. Con polvo, antes.",
+   "fuente": "Manual de usuario TVS Sport 100 ELS, Auteco (V3, 15-ago-2025), https://media.autecomobility.com/recursos/pdf/manuales/tvs/despues_agosto/Manual%20de%20Usuario%20TVS%20Sport%20100%20ELS.pdf, cronograma de mantenimiento periódico (p. 35); consultado el 29-nov-2026 <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "filtro-aire",
+   "plazo": "Limpiar cada 5.000 km",
+   "detalle": "Cámbialo cada 10.000 km. Con polvo, antes."
+  },
+  {
+   "que": "Revisar carburador",
+   "cuando": "<b>Cada 5.000 km</b>. En taller, antes si prende mal o se apaga.",
+   "fuente": "Manual de usuario TVS Sport 100 ELS (Auteco, V3), cronograma (p. 37). <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "Cada 5.000 km",
+   "detalle": "En taller, antes si prende mal o se apaga."
+  },
+  {
+   "que": "Revisar ralentí",
+   "cuando": "<b>En cada servicio</b>. Con motor caliente: 1.300-1.700 rpm.",
+   "fuente": "Manual de usuario TVS Sport 100 ELS (Auteco, V3), pp. 15 y 37. <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "En cada servicio",
+   "detalle": "Con motor caliente: 1.300-1.700 rpm."
+  },
+  {
+   "que": "Revisar filtro de gasolina",
+   "cuando": "<b>En cada servicio</b>. Cámbialo si hace falta a los 20.000 km; antes si llega mugre a la taza.",
+   "fuente": "Manual de usuario TVS Sport 100 ELS (Auteco, V3), cronograma (p. 37). <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "En cada servicio",
+   "detalle": "Cámbialo si hace falta a los 20.000 km; antes si llega mugre a la taza."
+  }
+ ],
+ "sujeta": {
+  "3": [
+   "4",
+   "13",
+   "11"
+  ],
+  "13": [
+   "11"
+  ],
+  "9": [
+   "11"
+  ],
+  "6": [
+   "7",
+   "9",
+   "11"
+  ],
+  "x11": [
+   "x13A",
+   "x14",
+   "x12"
+  ],
+  "38": [
+   "36",
+   "35"
+  ],
+  "36": [
+   "32",
+   "34",
+   "31",
+   "26",
+   "x25A",
+   "23",
+   "27"
+  ],
+  "34": [
+   "32",
+   "31"
+  ],
+  "26": [
+   "x25A"
+  ],
+  "x25A": [
+   "23"
+  ]
+ },
+ "v2": {
+  "grupos": [
+   {
+    "id": "tapa",
+    "nombre": "Tapa, cortina y aguja",
+    "corto": "Cortina",
+    "piezas": [
+     "3",
+     "x2",
+     "4",
+     "13",
+     "11",
+     "6",
+     "7",
+     "8",
+     "9"
+    ],
+    "torn": [],
+    "pasos": [
+     0,
+     1
+    ],
+    "marca": [
+     470,
+     200
+    ]
+   },
+   {
+    "id": "choke",
+    "nombre": "Choke de cable",
+    "corto": "Choke",
+    "piezas": [
+     "x11",
+     "x12",
+     "x13A",
+     "x14"
+    ],
+    "torn": [],
+    "pasos": [
+     2
+    ],
+    "marca": [
+     330,
+     228
+    ]
+   },
+   {
+    "id": "cuerpo",
+    "nombre": "Cuerpo, chiclés y mangueras",
+    "corto": "Cuerpo",
+    "piezas": [
+     "1A",
+     "17",
+     "40",
+     "23",
+     "x25A",
+     "26",
+     "27"
+    ],
+    "torn": [],
+    "pasos": [
+     3,
+     6
+    ],
+    "marca": [
+     300,
+     300
+    ]
+   },
+   {
+    "id": "taza",
+    "nombre": "Taza, flota y drenaje",
+    "corto": "Taza",
+    "piezas": [
+     "36",
+     "35",
+     "39",
+     "32",
+     "31",
+     "34"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillos y drenaje de la taza",
+      "corto": "Tornillos",
+      "ids": [
+       "38",
+       "37",
+       "x22"
+      ],
+      "cant": 4
+     },
+     {
+      "nombre": "Abrazaderas de la manguera de drenaje",
+      "corto": "Abrazaderas",
+      "ids": [
+       "x34A"
+      ],
+      "cant": 2
+     }
+    ],
+    "pasos": [
+     4,
+     5
+    ],
+    "marca": [
+     392,
+     452
+    ]
+   },
+   {
+    "id": "ajuste",
+    "nombre": "Tornillos de ajuste",
+    "corto": "Ajuste",
+    "piezas": [
+     "22",
+     "30"
+    ],
+    "torn": [
+     {
+      "nombre": "Resortes, o-rings y arandelas de los tornillos de ajuste",
+      "corto": "Resortes",
+      "ids": [
+       "21",
+       "19",
+       "20"
+      ],
+      "cant": 6
+     }
+    ],
+    "pasos": [
+     7
+    ],
+    "marca": [
+     520,
+     262
+    ]
+   }
+  ],
+  "con3d": [
+   "13",
+   "11",
+   "26"
+  ],
+  "toqueExtra": [
+   "31"
+  ],
+  "inicio": "Piezas del carburador"
+ },
+ "carcasas": [
+  {
+   "id": "1A",
+   "transparente": 0.3,
+   "rayosx": 0.2
+  },
+  {
+   "id": "36",
+   "transparente": 0.3,
+   "rayosx": 0.2
+  }
+ ],
+ "perfiles": {
+  "cortina12": [
+   [
+    0,
+    0
+   ],
+   [
+    11,
+    0
+   ],
+   [
+    11,
+    30
+   ],
+   [
+    0,
+    30
+   ]
+  ],
+  "aguja18": [
+   [
+    0,
+    0
+   ],
+   [
+    0.4,
+    0
+   ],
+   [
+    1.6,
+    22
+   ],
+   [
+    1.6,
+    32
+   ],
+   [
+    0,
+    32
+   ]
+  ],
+  "chicle10": [
+   [
+    0,
+    0
+   ],
+   [
+    3.5,
+    0
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    7
+   ],
+   [
+    2.5,
+    7
+   ],
+   [
+    2.5,
+    22
+   ],
+   [
+    0,
+    22
+   ]
+  ]
+ },
+ "pendientes": [
+  "Número del chiclé de alta (el catálogo solo da el #82 de la versión hasta 2016), vueltas de la aguja del aire y nivel de la flota: manual de servicio.",
+  "El múltiple de admisión y la llave de gasolina son de otras figuras.",
+  "El o-ring 36 del plano no tiene fila en la tabla del catálogo."
+ ],
+ "hermana": "sport100-carburador",
+ "remapeo": {
+  "desde": "sport100-carburador",
+  "mapa": {
+   "1A": "1A",
+   "31": "35",
+   "18": "22",
+   "19": "30",
+   "26A": "26",
+   "33": "38",
+   "15": "13",
+   "3": "3",
+   "4A": "4",
+   "9A": "11",
+   "24": "27",
+   "29A": "31",
+   "30": "32",
+   "5": "6",
+   "6": "7",
+   "7": "8",
+   "8": "9",
+   "16": "19",
+   "17": "21",
+   "20A": "23",
+   "28": "34",
+   "21": "40",
+   "23": "17",
+   "27": "37",
+   "35": "39",
+   "32": "36",
+   "10": "20",
+   "2": "x2",
+   "11": "x11",
+   "12": "x12",
+   "13A": "x13A",
+   "14": "x14",
+   "22": "x22",
+   "25A": "x25A",
+   "34A": "x34A"
+  }
+ }
+}

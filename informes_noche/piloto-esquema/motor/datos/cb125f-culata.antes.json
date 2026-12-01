@@ -28,7 +28,7 @@
   "vbEscritorio": "0 0 900 440",
   "pasos": [
    {
-    "t": "<b>1 · Admisión (0–180°, ideal).</b> El cigüeñal da media vuelta y el pistón baja. La leva del [[5|portalevas]] empuja la válvula de admisión y la abre: el pistón chupa aire con gasolina al cilindro.",
+    "t": "<b>1 · Admisión (0–180°, ideal).</b> El pistón baja. La leva empuja el balancín del [[5|portalevas]] y este abre la válvula de admisión: el pistón chupa aire con gasolina al cilindro.",
     "s": {
      "ang": 100
     }
@@ -40,7 +40,7 @@
     }
    },
    {
-    "t": "<b>3 · Chispa.</b> Un poco antes de que el pistón llegue arriba, la [[11|bujía]] salta la chispa entre sus electrodos y la mezcla se enciende. Al armar: NGK CPR6EA-9 · 0,8–0,9 mm.",
+    "t": "<b>3 · Chispa.</b> Un poco antes de que el pistón llegue arriba, la [[11|bujía]] salta la chispa entre sus electrodos y la mezcla se enciende.",
     "s": {
      "ang": 350
     }
@@ -52,7 +52,7 @@
     }
    },
    {
-    "t": "<b>5 · Escape (540–720°, ideal).</b> La leva abre la válvula de escape y el pistón, al subir, saca los gases quemados. Antes de cerrar, ya abre la admisión: un instante quedan las dos abiertas (el cruce). En 720° el cigüeñal dio dos vueltas y la leva una.",
+    "t": "<b>5 · Escape (540–720°, ideal).</b> La leva, con su balancín, abre la válvula de escape y el pistón, al subir, saca los gases quemados. Un instante quedan las dos abiertas (el cruce). En 720° el cigüeñal da dos vueltas y la leva una.",
     "s": {
      "ang": 630
     }
@@ -658,7 +658,7 @@
      -40
     ]
    },
-   "t": "<b>Bujía.</b> Con el motor frío, quita el capuchón y saca la [[11|bujía]] con la llave de bujías. Al armar: NGK CPR6EA-9 · 0,8–0,9 mm · nueva: ½ vuelta, afloja y ⅛ de vuelta."
+   "t": "<b>Bujía.</b> Con el motor frío, quita el capuchón y saca la [[11|bujía]] con la llave de bujías. Al armar: NGK CPR6EA-9 · 0,8–0,9 mm · se asienta a mano y se aprieta con la llave: nueva ½ vuelta, usada ⅛ de vuelta."
   },
   {
    "m": {
@@ -679,7 +679,7 @@
      50
     ]
    },
-   "t": "<b>Tubo de admisión.</b> Afloja la [[10|abrazadera]] del carburador, quita los dos tornillos y saca el [[9|tubo]]. El [[19|o-ring]] va nuevo al armar."
+   "t": "<b>Escape y admisión.</b> Motor frío, llave de gasolina cerrada y sin chispas cerca. Quita el escape (otra figura), afloja la [[10|abrazadera]] y separa el carburador con un trapo debajo. Saca el [[9|tubo]]. Al armar: [[19|o-ring]] nuevo y revisa que no gotee."
   },
   {
    "m": {
@@ -690,24 +690,24 @@
     "16": [
      0,
      -110
-    ],
+    ]
+   },
+   "t": "<b>Distribución y tuercas.</b> En frío, quita la tapa de culata (fig. E-1-1) y pon el PMS de compresión (marcas T y del piñón alineadas). Afloja el tensor, suelta el piñón y amarra la cadena: que no caiga al cárter. Después, en cruz, afloja las 4 [[15|tuercas]]."
+  },
+  {
+   "m": {
     "12": [
      0,
      -170
     ],
     "6": [
-     -104,
+     -101,
      -41
     ],
     "20": [
-     -128,
-     -17
-    ]
-   },
-   "t": "<b>Tuercas de la culata.</b> Sin la tapa (otra figura) y con el pistón en el PMS de compresión y las marcas alineadas, afloja las cuatro tuercas en cruz, de a poco y en frío. Al armar: torque del manual de servicio."
-  },
-  {
-   "m": {
+     -136,
+     -19
+    ],
     "5": [
      0,
      -75
@@ -717,7 +717,7 @@
      -45
     ]
    },
-   "t": "<b>Portalevas.</b> Levanta el [[5|portalevas]] derecho con el árbol de levas y los balancines (otra figura). Amarra la cadena de distribución con un alambre para que no caiga."
+   "t": "<b>Portalevas.</b> Quita los [[12|tornillos]] del portalevas y la [[6|placa]] y saca el [[5|portalevas]]. Al armar: marcas alineadas, tuercas en cruz al torque del manual de servicio y dos vueltas a mano para comprobarlas."
   },
   {
    "m": {
@@ -730,18 +730,6 @@
      -8
     ],
     "13": [
-     0,
-     -8
-    ],
-    "3": [
-     0,
-     -8
-    ],
-    "4": [
-     0,
-     -8
-    ],
-    "7": [
      0,
      -8
     ],
@@ -758,13 +746,13 @@
      142
     ]
    },
-   "t": "<b>Culata.</b> Quita el escape y los dos [[21|tornillos largos]] y sube la [[2|culata]] sin hacer palanca en las aletas. El [[8|empaque]] va nuevo siempre; guarda los pasadores."
+   "t": "<b>Culata.</b> Quita los dos [[21|tornillos largos]] y sube la [[2|culata]] derecha, sin hacer palanca en las aletas; saca los [[1|cauchos]]. Tapa la boca del cilindro. El [[8|empaque]] va nuevo siempre; guarda los pasadores."
   },
   {
    "m": {
     "3": [
-     -233,
-     63
+     -228,
+     66
     ],
     "4": [
      -200,
@@ -775,7 +763,7 @@
      -6
     ]
    },
-   "t": "<b>Guías de válvula.</b> Solo en el taller: se sacan a presión con la culata caliente, se ponen las de sobremedida y se rectifican los asientos. Luego, holgura de válvulas en frío."
+   "t": "<b>Guías de válvula.</b> Solo en el taller: antes salen las válvulas con el compresor (otra figura); las guías se sacan a presión con la culata caliente, van unas de medida mayor y se rectifican los asientos. Luego, holgura en frío."
   }
  ],
  "textoArmado": "Armado, de tres cuartos: la culata con aletas, el portalevas encima, la bujía a la izquierda y el tubo de admisión a la derecha. Toca un grupo para ver sus piezas.",
@@ -892,10 +880,10 @@
      }
     ]
    },
-   "que": "El tubito metido a presión en la [[2|culata]] por donde corre el vástago de la válvula de escape. El catálogo trae la de sobremedida, para reparar.",
+   "que": "El tubito metido a presión en la [[2|culata]] por donde corre el vástago de la válvula de escape. De repuesto viene una de medida mayor, para reparar.",
    "sirve": "Mantiene la válvula centrada sobre su asiento para que cierre parejo.",
    "sintomas": [
-    "Humo azul al soltar el acelerador después de bajar.",
+    "Humo azul al arrancar en frío.",
     "Gasta aceite sin fugas por fuera."
    ],
    "fallas": [
@@ -909,7 +897,7 @@
     ]
    ],
    "decision": "cambia",
-   "porque": "Se cambia en el taller con prensa y la culata caliente, por la de sobremedida, y después se escarian y se rectifican los asientos. Con ella va el [[7|seguro]].",
+   "porque": "Se cambia en el taller con prensa y la culata caliente, por una de medida mayor, y después se afinan con escariador y se rectifican los asientos de las válvulas. Con ella va el [[7|seguro]].",
    "dif": "taller",
    "cuando": "Revísala cuando la culata se abra por gasto de aceite o compresión baja.",
    "arrastra": [
@@ -938,10 +926,10 @@
     ]
    ],
    "codigo": "12205-KSP-305",
-   "que": "El tubito metido a presión en la [[2|culata]] por donde corre el vástago de la válvula de admisión. El catálogo trae la de sobremedida, para reparar.",
+   "que": "El tubito metido a presión en la [[2|culata]] por donde corre el vástago de la válvula de admisión. De repuesto viene una de medida mayor, para reparar.",
    "sirve": "Mantiene la válvula centrada sobre su asiento para que cierre parejo.",
    "sintomas": [
-    "Humo azul al soltar el acelerador después de bajar.",
+    "Humo azul al soltar el acelerador después de acelerar fuerte.",
     "Gasta aceite sin fugas por fuera."
    ],
    "fallas": [
@@ -955,7 +943,7 @@
     ]
    ],
    "decision": "cambia",
-   "porque": "Se cambia en el taller con prensa y la culata caliente, por la de sobremedida, y después se escarian y se rectifican los asientos. Con ella va el [[7|seguro]].",
+   "porque": "Se cambia en el taller con prensa y la culata caliente, por una de medida mayor, y después se afinan con escariador y se rectifican los asientos de las válvulas. Con ella va el [[7|seguro]].",
    "dif": "taller",
    "cuando": "Revísala cuando la culata se abra por gasto de aceite o compresión baja.",
    "arrastra": [
@@ -1003,7 +991,7 @@
    "decision": "cambia",
    "porque": "Si los apoyos del árbol de levas están rayados, va completo con sus balancines. Al armar, las [[15|tuercas]] van en cruz, en frío y con el torque del manual de servicio.",
    "dif": "taller",
-   "cuando": "Míralo cuando ajusten la holgura de válvulas o cambien la cadena de distribución.",
+   "cuando": "Míralo cuando se abra la culata o se cambie la cadena de distribución; la holgura (cada 4.000 km) se ajusta sin sacarlo.",
    "arrastra": [
     "Aceite viejo → apoyos rayados → ruido y desgaste del árbol de levas."
    ],
@@ -1072,31 +1060,39 @@
     ]
    ],
    "codigo": "12213-KTT-900",
-   "que": "La grapa que sujeta las guías de válvula.",
-   "sirve": "Mantiene la manguera o la pieza en su sitio para que no se suelte ni roce.",
+   "que": "El aro elástico que va en la ranura de cada guía de válvula, por encima de la culata.",
+   "sirve": "Hace de tope: no deja que la guía se hunda en la culata.",
    "sintomas": [
-    "La manguera está suelta o se corrió.",
-    "La grapa está floja, oxidada o rota."
+    "Golpeteo de válvulas que no se quita al ajustar la holgura."
    ],
    "fallas": [
     [
-     "edad",
-     "Pierde tensión con el calor y los años."
+     "calor",
+     "Pierde tensión con los recalentamientos."
+    ],
+    [
+     "maluso",
+     "Se pierde o se pone mal al cambiar la guía."
     ]
    ],
    "decision": "cambia",
-   "porque": "Si perdió tensión o está oxidada, va nueva: es barata y evita fugas.",
-   "dif": "facil",
-   "cuando": "Mírala cuando revises las mangueras de esta parte.",
+   "porque": "Va nuevo cada vez que se cambia una [[3|guía]].",
+   "dif": "taller",
+   "cuando": "Solo cuando se cambian las guías.",
    "arrastra": [
-    "Grapa floja → la manguera se suelta o entra aire."
+    "Seguro flojo → la guía se corre → la válvula no cierra bien."
+   ],
+   "conecta": [
+    "3",
+    "4"
    ],
    "certezaDe": {
     "sirve": "ap",
     "sintomas": "ap",
     "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap"
+    "cuando": "ap",
+    "que": "ap"
    }
   },
   "8": {
@@ -1126,7 +1122,7 @@
     ]
    ],
    "decision": "cambia",
-   "porque": "Va nueva cada vez que se abre la culata, sin silicona. Con las [[17|guías]] en su lugar y las [[15|tuercas]] en cruz, en frío.",
+   "porque": "Va nueva cada vez que se abre la culata, sin silicona. Limpia las caras sin rayarlas. Con los [[17|pasadores]] en su lugar y las [[15|tuercas]] en cruz, por etapas y en frío.",
    "dif": "taller",
    "cuando": "Cámbiala siempre que se levante la culata.",
    "arrastra": [
@@ -1172,7 +1168,7 @@
     ]
    ],
    "decision": "cambia",
-   "porque": "Si tiene grietas o está duro, va nuevo con su [[19|o-ring]]. Pruébalo con el motor prendido: si al rociar agua por fuera cambia el mínimo, entra aire.",
+   "porque": "Si tiene grietas o está duro, va nuevo con su [[19|o-ring]]. Pruébalo en mínimo: rocía limpiador de carburador en la unión, lejos de chispas; si el mínimo cambia, entra aire.",
    "dif": "media",
    "cuando": "Míralo cada vez que limpies el filtro de aire o revises el carburador.",
    "arrastra": [
@@ -1202,28 +1198,39 @@
     ]
    ],
    "codigo": "16217-KVC-900",
-   "que": "El conjunto del tubo de admisión.",
-   "sirve": "(Escribe para qué sirve este conjunto en una o dos frases.)",
+   "que": "La abrazadera de banda con tornillo que aprieta la boca del [[9|tubo de admisión]] sobre el carburador.",
+   "sirve": "Sella esa unión para que no entre aire por ahí.",
    "sintomas": [
-    "(Señales propias de este conjunto.)"
+    "Mínimo inestable.",
+    "El carburador se mueve con la mano."
    ],
    "fallas": [
     [
-     "desgaste",
-     "(Por qué se daña.)"
+     "maluso",
+     "Apretada de más corta el caucho; floja, deja entrar aire."
+    ],
+    [
+     "edad",
+     "El tornillo se oxida y se barre."
     ]
    ],
-   "decision": "repara",
-   "porque": "(Qué se cambia por separado y cuándo va el conjunto completo.)",
-   "dif": "taller",
-   "cuando": "(Cuándo revisarlo.)",
-   "arrastra": [],
+   "decision": "reutiliza",
+   "porque": "Se reutiliza si el tornillo gira bien; apriétala hasta que el caucho quede firme, sin cortarlo.",
+   "dif": "facil",
+   "cuando": "Revísala cuando limpies el filtro de aire.",
+   "arrastra": [
+    "Abrazadera floja → entra aire → mínimo inestable."
+   ],
+   "conecta": [
+    "9"
+   ],
    "certezaDe": {
     "sirve": "ap",
     "sintomas": "ap",
     "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap"
+    "cuando": "ap",
+    "que": "ap"
    }
   },
   "11": {
@@ -1304,35 +1311,34 @@
     ]
    ],
    "codigo": "90002-KRM-840",
-   "que": "Los tornillos que sujetan las portalevas.",
-   "sirve": "Mantienen la pieza firme y en su sitio, con la presión justa.",
+   "que": "Uno de los dos tornillos pequeños con brida que van encima del [[5|portalevas]].",
+   "sirve": "Ayuda a fijar el portalevas sobre la culata.",
    "sintomas": [
-    "Ves la pieza floja o con juego.",
-    "Un tornillo tiene la cabeza redondeada o le falta."
+    "Aceite alrededor de la cabeza del tornillo."
    ],
    "fallas": [
     [
      "maluso",
-     "Si se aprietan de más, la rosca se estira o se barre; si quedan flojos, la pieza vibra y se suelta."
-    ],
-    [
-     "humedad",
-     "El óxido los pega y la cabeza se daña al soltarlos."
+     "Es delgado: apretado de más se parte o barre la rosca de la culata."
     ]
    ],
    "decision": "reutiliza",
-   "porque": "Si la rosca y la cabeza están sanas, se vuelven a poner. Si están barridos u oxidados, van nuevos. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
-   "dif": "facil",
-   "cuando": "Revísalos cuando desarmes las portalevas. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
+   "porque": "Se reutiliza si la rosca está sana; si está barrido, va uno nuevo. Al armar, los dos parejo, con el torque del manual de servicio y a mano, sin pistola.",
+   "dif": "taller",
+   "cuando": "Se suelta con el portalevas.",
    "arrastra": [
-    "Tornillo flojo → la pieza vibra y se daña la rosca de su base."
+    "Tornillo barrido → rosca dañada en la culata → inserto."
+   ],
+   "conecta": [
+    "5"
    ],
    "certezaDe": {
     "sirve": "ap",
     "sintomas": "ap",
     "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap"
+    "cuando": "ap",
+    "que": "ap"
    }
   },
   "13": {
@@ -1345,35 +1351,39 @@
     ]
    ],
    "codigo": "90035-KRM-840",
-   "que": "Los tornillos que sujetan la culata.",
-   "sirve": "Mantienen la pieza firme y en su sitio, con la presión justa.",
+   "que": "La varilla roscada fija en la [[2|culata]] donde se atornilla el tubo de escape.",
+   "sirve": "Sostiene el escape contra el puerto de salida, con su empaque.",
    "sintomas": [
-    "Ves la pieza floja o con juego.",
-    "Un tornillo tiene la cabeza redondeada o le falta."
+    "Ruido de escape (tos) junto al motor.",
+    "Hollín alrededor del puerto."
    ],
    "fallas": [
     [
-     "maluso",
-     "Si se aprietan de más, la rosca se estira o se barre; si quedan flojos, la pieza vibra y se suelta."
+     "calor",
+     "El calor y el agua lo oxidan y la tuerca se pega."
     ],
     [
-     "humedad",
-     "El óxido los pega y la cabeza se daña al soltarlos."
+     "maluso",
+     "Forzar la tuerca pegada lo parte."
     ]
    ],
    "decision": "reutiliza",
-   "porque": "Si la rosca y la cabeza están sanas, se vuelven a poner. Si están barridos u oxidados, van nuevos. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
-   "dif": "facil",
-   "cuando": "Revísalos cuando desarmes la culata. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
+   "porque": "Se queda en la culata; si se parte, se saca con extractor y va uno nuevo. Ponle antiadherente a la rosca y aprieta las tuercas del escape con el torque del manual de servicio.",
+   "dif": "media",
+   "cuando": "Revísalo cuando cambies el empaque del escape.",
    "arrastra": [
-    "Tornillo flojo → la pieza vibra y se daña la rosca de su base."
+    "Espárrago partido → el escape queda flojo → fuga de gases."
+   ],
+   "conecta": [
+    "2"
    ],
    "certezaDe": {
     "sirve": "ap",
     "sintomas": "ap",
     "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap"
+    "cuando": "ap",
+    "que": "ap"
    }
   },
   "14": {
@@ -1386,35 +1396,35 @@
     ]
    ],
    "codigo": "90091-KRM-840",
-   "que": "Los tornillos que sujetan el tubo de admisión.",
-   "sirve": "Mantienen la pieza firme y en su sitio, con la presión justa.",
+   "que": "Uno de los dos tornillos allen que sujetan la brida del [[9|tubo de admisión]] a la culata.",
+   "sirve": "Aprietan el tubo contra la culata sobre su [[19|o-ring]].",
    "sintomas": [
-    "Ves la pieza floja o con juego.",
-    "Un tornillo tiene la cabeza redondeada o le falta."
+    "Mínimo inestable o acelerado."
    ],
    "fallas": [
     [
      "maluso",
-     "Si se aprietan de más, la rosca se estira o se barre; si quedan flojos, la pieza vibra y se suelta."
-    ],
-    [
-     "humedad",
-     "El óxido los pega y la cabeza se daña al soltarlos."
+     "Apretado de más se barre la rosca en el aluminio."
     ]
    ],
    "decision": "reutiliza",
-   "porque": "Si la rosca y la cabeza están sanas, se vuelven a poner. Si están barridos u oxidados, van nuevos. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
-   "dif": "facil",
-   "cuando": "Revísalos cuando desarmes el tubo de admisión. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
+   "porque": "Se reutiliza si la cabeza y la rosca están sanas; si está barrido, va uno nuevo. Los dos se aprietan parejo. Torque: manual de servicio.",
+   "dif": "media",
+   "cuando": "Se sueltan con el tubo de admisión.",
    "arrastra": [
-    "Tornillo flojo → la pieza vibra y se daña la rosca de su base."
+    "Tornillo flojo → el o-ring no sella → entra aire."
+   ],
+   "conecta": [
+    "9",
+    "19"
    ],
    "certezaDe": {
     "sirve": "ap",
     "sintomas": "ap",
     "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap"
+    "cuando": "ap",
+    "que": "ap"
    }
   },
   "15": {
@@ -1427,31 +1437,36 @@
     ]
    ],
    "codigo": "90306-KRM-840",
-   "que": "La tuerca que sujeta las portalevas.",
-   "sirve": "Aprieta y deja fija la pieza sobre su eje o tornillo.",
+   "que": "Una de las cuatro tuercas altas que van encima del [[5|portalevas]], en los espárragos que salen del cilindro.",
+   "sirve": "Aprietan a la vez el portalevas y la [[2|culata]] contra el cilindro.",
    "sintomas": [
-    "La pieza tiene juego.",
-    "La tuerca está redondeada o golpeada."
+    "Aceite o compresión que se escapa por la unión de la culata."
    ],
    "fallas": [
     [
      "maluso",
-     "Apretada de más se estira la rosca; floja, se suelta con la vibración."
+     "Apretarlas sin orden o en caliente tuerce la culata."
     ]
    ],
    "decision": "reutiliza",
-   "porque": "Se reutiliza si la rosca está sana; si es autoblocante o está golpeada, va nueva. Al armar, va con el torque del manual de servicio.",
+   "porque": "Se reutilizan si la rosca está sana; si están barridas, van nuevas. Al armar: en cruz, en dos o tres vueltas, en frío y con el torque del manual de servicio.",
    "dif": "taller",
-   "cuando": "Revísala cuando desarmes las portalevas. Al armar, va con el torque del manual de servicio.",
+   "cuando": "Se sueltan cuando se abre la culata.",
    "arrastra": [
-    "Tuerca floja → la pieza se suelta y golpea a las vecinas."
+    "Tuercas sin orden → culata torcida → el empaque no sella."
+   ],
+   "conecta": [
+    "5",
+    "16",
+    "2"
    ],
    "certezaDe": {
     "sirve": "ap",
     "sintomas": "ap",
     "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap"
+    "cuando": "ap",
+    "que": "ap"
    }
   },
   "16": {
@@ -1464,30 +1479,34 @@
     ]
    ],
    "codigo": "90404-KPT-A00",
-   "que": "La arandela que va en las portalevas.",
-   "sirve": "Reparte el apriete y protege la superficie de la pieza.",
+   "que": "La arandela plana que va debajo de cada [[15|tuerca de la culata]].",
+   "sirve": "Reparte el apriete para que la tuerca no marque el aluminio del portalevas.",
    "sintomas": [
-    "Está doblada, marcada o con el borde roto."
+    "Aceite o pérdida de compresión por la unión de la culata."
    ],
    "fallas": [
     [
      "maluso",
-     "Se deforma si el tornillo se aprieta de más."
+     "Si se olvida, la tuerca se hunde y el apriete queda corto."
     ]
    ],
    "decision": "reutiliza",
-   "porque": "Se reutiliza si está plana y sana; si es de sello (cobre o aluminio), va nueva cada vez.",
-   "dif": "facil",
-   "cuando": "Mírala cuando sueltes su tornillo.",
+   "porque": "Se reutiliza si está plana; si está marcada o hundida, va nueva. Cada una vuelve debajo de su tuerca.",
+   "dif": "taller",
+   "cuando": "Se sueltan con las tuercas de la culata.",
    "arrastra": [
-    "Arandela deformada → el tornillo pierde apriete."
+    "Arandela olvidada → apriete corto → el empaque no sella."
+   ],
+   "conecta": [
+    "15"
    ],
    "certezaDe": {
     "sirve": "ap",
     "sintomas": "ap",
     "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap"
+    "cuando": "ap",
+    "que": "ap"
    }
   },
   "17": {
@@ -1500,28 +1519,35 @@
     ]
    ],
    "codigo": "90703-KRM-840",
-   "decision": "reutiliza",
-   "que": "El conjunto de la culata.",
-   "sirve": "(Escribe para qué sirve este conjunto en una o dos frases.)",
+   "que": "Uno de los dos bujes huecos que van entre el cilindro y la [[2|culata]].",
+   "sirve": "Centran la culata sobre el cilindro para que el [[8|empaque]] asiente parejo.",
    "sintomas": [
-    "(Señales propias de este conjunto.)"
+    "La culata no baja derecha al armar."
    ],
    "fallas": [
     [
-     "desgaste",
-     "(Por qué se daña.)"
+     "maluso",
+     "Se pierden o se quedan pegados en la culata al desarmar."
     ]
    ],
-   "porque": "(Qué se cambia por separado y cuándo va el conjunto completo.)",
+   "decision": "reutiliza",
+   "porque": "Se reutilizan si están rectos y sin óxido; no se arma sin ellos.",
    "dif": "taller",
-   "cuando": "(Cuándo revisarlo.)",
-   "arrastra": [],
+   "cuando": "Se sacan con la culata.",
+   "arrastra": [
+    "Pasador perdido → culata corrida → el empaque se quema."
+   ],
+   "conecta": [
+    "2",
+    "8"
+   ],
    "certezaDe": {
     "sirve": "ap",
     "sintomas": "ap",
     "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap"
+    "cuando": "ap",
+    "que": "ap"
    }
   },
   "18": {
@@ -1534,28 +1560,34 @@
     ]
    ],
    "codigo": "90704-KTT-900",
-   "decision": "reutiliza",
-   "que": "El conjunto de las portalevas.",
-   "sirve": "(Escribe para qué sirve este conjunto en una o dos frases.)",
+   "que": "Uno de los dos bujes huecos que van entre la culata y el [[5|portalevas]].",
+   "sirve": "Alinean el portalevas para que el árbol de levas gire derecho.",
    "sintomas": [
-    "(Señales propias de este conjunto.)"
+    "Árbol de levas duro o con ruido después de armar."
    ],
    "fallas": [
     [
-     "desgaste",
-     "(Por qué se daña.)"
+     "maluso",
+     "Se pierden al levantar el portalevas."
     ]
    ],
-   "porque": "(Qué se cambia por separado y cuándo va el conjunto completo.)",
+   "decision": "reutiliza",
+   "porque": "Se reutilizan si están rectos; no se arma sin ellos.",
    "dif": "taller",
-   "cuando": "(Cuándo revisarlo.)",
-   "arrastra": [],
+   "cuando": "Se sacan con el portalevas.",
+   "arrastra": [
+    "Pasador perdido → portalevas corrido → el árbol de levas roza."
+   ],
+   "conecta": [
+    "5"
+   ],
    "certezaDe": {
     "sirve": "ap",
     "sintomas": "ap",
     "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap"
+    "cuando": "ap",
+    "que": "ap"
    }
   },
   "19": {
@@ -1568,39 +1600,34 @@
     ]
    ],
    "codigo": "91304-KVC-900",
-   "que": "El anillo de caucho (O-ring) que sella el tubo de admisión.",
-   "sirve": "Sella la unión para que no se escape líquido ni entre aire o polvo.",
+   "que": "El anillo de caucho que sella entre la brida del [[9|tubo de admisión]] y la culata.",
+   "sirve": "No deja entrar aire de afuera a la mezcla.",
    "sintomas": [
-    "Hay humedad, gotas o mugre pegada en la unión.",
-    "El motor aspira aire falso: ralentí inestable."
+    "Mínimo acelerado o que sube y baja."
    ],
    "fallas": [
     [
      "edad",
-     "El caucho se endurece y se aplana con los años; deja de sellar."
-    ],
-    [
-     "calor",
-     "El calor del motor lo reseca y lo agrieta."
-    ],
-    [
-     "maluso",
-     "Se corta si se monta seco o torcido."
+     "Se endurece y se aplana con el calor."
     ]
    ],
    "decision": "cambia",
-   "porque": "El caucho no se repara. Cada vez que lo sueltes, va uno nuevo. Móntalo untado con el lubricante que indique el manual.",
-   "dif": "taller",
-   "cuando": "Cámbialo cada vez que desarmes esa unión.",
+   "porque": "Va nuevo cada vez que se saca el tubo de admisión: es barato y no vuelve a sellar igual.",
+   "dif": "media",
+   "cuando": "Cámbialo siempre que se suelte el tubo de admisión.",
    "arrastra": [
-    "O-ring vencido → fuga o entrada de aire en la unión."
+    "O-ring duro → entra aire → motor pobre y caliente."
+   ],
+   "conecta": [
+    "9"
    ],
    "certezaDe": {
     "sirve": "ap",
     "sintomas": "ap",
     "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap"
+    "cuando": "ap",
+    "que": "ap"
    }
   },
   "20": {
@@ -1613,35 +1640,34 @@
     ]
    ],
    "codigo": "95701-06014-00",
-   "que": "Los tornillos que sujetan las portalevas.",
-   "sirve": "Mantienen la pieza firme y en su sitio, con la presión justa.",
+   "que": "El tornillo pequeño con brida que fija la [[6|placa de tope]] al portalevas.",
+   "sirve": "Mantiene la placa en su sitio.",
    "sintomas": [
-    "Ves la pieza floja o con juego.",
-    "Un tornillo tiene la cabeza redondeada o le falta."
+    "La placa se mueve."
    ],
    "fallas": [
     [
      "maluso",
-     "Si se aprietan de más, la rosca se estira o se barre; si quedan flojos, la pieza vibra y se suelta."
-    ],
-    [
-     "humedad",
-     "El óxido los pega y la cabeza se daña al soltarlos."
+     "Si se afloja, la placa se suelta adentro del motor."
     ]
    ],
    "decision": "reutiliza",
-   "porque": "Si la rosca y la cabeza están sanas, se vuelven a poner. Si están barridos u oxidados, van nuevos. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
-   "dif": "facil",
-   "cuando": "Revísalos cuando desarmes las portalevas. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
+   "porque": "Se reutiliza si la rosca está sana; si está barrido, va uno nuevo. Al armar, con traba de rosca suave y el torque del manual de servicio.",
+   "dif": "taller",
+   "cuando": "Se suelta con el portalevas.",
    "arrastra": [
-    "Tornillo flojo → la pieza vibra y se daña la rosca de su base."
+    "Tornillo suelto → placa suelta → el árbol de levas se corre."
+   ],
+   "conecta": [
+    "6"
    ],
    "certezaDe": {
     "sirve": "ap",
     "sintomas": "ap",
     "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap"
+    "cuando": "ap",
+    "que": "ap"
    }
   },
   "21": {
@@ -1654,35 +1680,34 @@
     ]
    ],
    "codigo": "95801-06105-00",
-   "que": "Los tornillos que sujetan la culata.",
-   "sirve": "Mantienen la pieza firme y en su sitio, con la presión justa.",
+   "que": "Uno de los dos tornillos largos de 105 mm que unen la culata con el cilindro por el lado de la cadena.",
+   "sirve": "Aprietan ese lado de la [[2|culata]], donde no llegan las tuercas.",
    "sintomas": [
-    "Ves la pieza floja o con juego.",
-    "Un tornillo tiene la cabeza redondeada o le falta."
+    "Aceite por el costado de la cadena."
    ],
    "fallas": [
     [
      "maluso",
-     "Si se aprietan de más, la rosca se estira o se barre; si quedan flojos, la pieza vibra y se suelta."
-    ],
-    [
-     "humedad",
-     "El óxido los pega y la cabeza se daña al soltarlos."
+     "Si se olvida aflojarlos, al subir la culata se rompen las aletas."
     ]
    ],
    "decision": "reutiliza",
-   "porque": "Si la rosca y la cabeza están sanas, se vuelven a poner. Si están barridos u oxidados, van nuevos. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
-   "dif": "facil",
-   "cuando": "Revísalos cuando desarmes la culata. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
+   "porque": "Se reutilizan si están rectos; doblados o barridos, van nuevos. Se aflojan antes de subir la culata y se aprietan después de las tuercas, con el torque del manual de servicio.",
+   "dif": "taller",
+   "cuando": "Se sueltan cuando se abre la culata.",
    "arrastra": [
-    "Tornillo flojo → la pieza vibra y se daña la rosca de su base."
+    "Tornillo olvidado → aleta rota al levantar la culata."
+   ],
+   "conecta": [
+    "2"
    ],
    "certezaDe": {
     "sirve": "ap",
     "sintomas": "ap",
     "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap"
+    "cuando": "ap",
+    "que": "ap"
    }
   }
  },
@@ -1696,11 +1721,11 @@
     ],
     [
      "2",
-     "La mezcla no prende bien en la cámara: tironea y prende mal."
+     "La mezcla mal quemada deja hollín en la cámara: tironea y cascabelea."
     ],
     [
-     "13",
-     "Sale mezcla sin quemar al escape: petardea y gasta más."
+     "8",
+     "El hollín se pone al rojo y provoca cascabeleo: sube la presión y el calor, y el empaque se puede quemar."
     ]
    ]
   },
@@ -1729,12 +1754,12 @@
      "El caucho del tubo se raja con el calor y los años."
     ],
     [
-     "19",
-     "O el o-ring ya no sella contra la culata."
+     "11",
+     "Entra aire sin gasolina: la mezcla pobre quema más caliente y la bujía queda blanca."
     ],
     [
      "2",
-     "Entra aire sin gasolina: mínimo acelerado y el motor se calienta."
+     "La culata trabaja más caliente y las válvulas sufren."
     ]
    ]
   }
@@ -1793,7 +1818,9 @@
    "11",
    "3"
   ],
-  "toqueExtra": [],
+  "toqueExtra": [
+   "19"
+  ],
   "grupos": [
    {
     "id": "bujia",
@@ -1839,13 +1866,20 @@
     ],
     "torn": [
      {
-      "nombre": "Tuercas y arandelas de la culata",
+      "nombre": "Tuercas de la culata",
       "corto": "Tuercas",
       "ids": [
-       "15",
+       "15"
+      ],
+      "cant": 4
+     },
+     {
+      "nombre": "Arandelas de las tuercas",
+      "corto": "Arandelas",
+      "ids": [
        "16"
       ],
-      "cant": 8
+      "cant": 4
      },
      {
       "nombre": "Tornillos del portalevas",
@@ -1876,7 +1910,10 @@
      "2",
      "8",
      "17",
-     "1"
+     "1",
+     "3",
+     "4",
+     "7"
     ],
     "torn": [
      {
@@ -1897,24 +1934,7 @@
      }
     ],
     "pasos": [
-     4
-    ]
-   },
-   {
-    "id": "guias",
-    "nombre": "Guías de válvula",
-    "corto": "Guías",
-    "marca": [
-     392,
-     372
-    ],
-    "piezas": [
-     "3",
-     "4",
-     "7"
-    ],
-    "torn": [],
-    "pasos": [
+     4,
      5
     ]
    }
@@ -2025,6 +2045,8 @@
   "Torques de tuercas de culata, portalevas y tubo de admisión: no están en el manual del propietario; falta el manual de servicio.",
   "Extractor Honda: no lee figuras de tres niveles (E-1-2) ni tablas sin guiones; se extrajo con un parser propio (ver informe).",
   "La tapa de la culata (E-1-1) y el árbol de levas con las válvulas (E-2-1) van en otras figuras: láminas aparte.",
+  "Revisión cortada (10 min, meta 3): las fichas de plantilla de tornillería y pasadores salieron con relleno y hubo que escribirlas a mano; quedan sin pulir los menores de UX.",
+  "Criterio 6 en 3,5: el toque del o-ring (19) mide 21 px a 360 aunque está en toqueExtra; el botón «Bujía» (32×22) es del motor.",
   "Catálogo: la bujía principal es CPR7EA-9 y la CPR8EA-9 va entre paréntesis; el manual del propietario dice CPR6EA-9 estándar. Se usa la del manual."
  ],
  "refsFigura": [

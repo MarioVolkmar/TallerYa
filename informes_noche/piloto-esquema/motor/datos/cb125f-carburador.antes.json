@@ -1,0 +1,3243 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · lámina E-17-1",
+  "titulo": "Carburador · Honda CB 125F",
+  "aviso": "Prototipo local. Dibujos propios de TallerYa; números de la fig. E-17-1 del catálogo Honda (columna C, Colombia: carburador AVK3BY A con calentador). La ref. 1 es el juego de empaques."
+ },
+ "visor": {
+  "titulo": "Carburador de vacío: pistón, aguja, boquereles, flotador, cebador y calentador",
+  "sub": "Fig. E-17-1 · 33 números · dibujo TallerYa"
+ },
+ "textos": {
+  "pestanasAria": "Qué ver del carburador",
+  "laminaAria": "Dibujo de lado del carburador de vacío de la Honda CB 125F: paso del aire, cámara del diafragma con su tapa, taza, cebador, válvula de corte de aire y calentador. Cada número abre la ficha de su pieza.",
+  "introFunciona": "Cómo mezcla el carburador de vacío la gasolina con el aire, en ocho pasos: el acelerador abre la mariposa y el vacío sube el pistón solo.",
+  "introCadenas": "Tres fallas que empiezan chiquitas y terminan en una moto sin fuerza, que gasta de más o que huele a gasolina.",
+  "introCuando": "Plazos del manual de tu moto y de la práctica de taller."
+ },
+ "pie": "TallerYa · piloto del esquema · carburador Honda CB 125F · 30-nov-2026 · solo local",
+ "encuadreArmado": [
+  195,
+  120,
+  500,
+  389
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "-6 0 482 760",
+  "vbEscritorio": "0 0 900 440",
+  "pasos": [
+   {
+    "t": "<b>1 · Abres la llave.</b> La gasolina baja del tanque y entra por la [[18|aguja del flotador]], abierta porque el [[3|flotador]] está abajo. La taza se va llenando.",
+    "s": {
+     "acel": 0,
+     "vacio": 0,
+     "nivel": 0.45,
+     "entra": true,
+     "aire": false,
+     "estado": "Llenando la taza"
+    }
+   },
+   {
+    "t": "<b>2 · Taza llena.</b> El flotador sube con la gasolina y empuja la aguja contra su asiento: cierra la entrada. Así el nivel queda siempre igual.",
+    "s": {
+     "acel": 0,
+     "vacio": 0,
+     "nivel": 1,
+     "aire": false,
+     "estado": "Nivel justo: entrada cerrada"
+    }
+   },
+   {
+    "t": "<b>3 · Arranque en frío.</b> Con la palanca del estrangulador activada, la [[8|válvula del cebador]] abre un paso aparte que lleva mezcla rica detrás de la mariposa. Ciérrala apenas el motor caliente.",
+    "s": {
+     "acel": 0.04,
+     "vacio": 0.03,
+     "nivel": 1,
+     "cebo": true,
+     "baja": true,
+     "estado": "Cebador abierto: mezcla rica"
+    }
+   },
+   {
+    "t": "<b>4 · Ralentí.</b> Mariposa casi cerrada y [[15|pistón]] abajo. El aire que pasa junto a la mariposa chupa gasolina por el [[22|boquerel de baja]]: poca, la de 1.400 rpm.",
+    "s": {
+     "acel": 0.06,
+     "vacio": 0.04,
+     "nivel": 1,
+     "baja": true,
+     "estado": "Ralentí"
+    }
+   },
+   {
+    "t": "<b>5 · Aceleras.</b> El cable abre la mariposa, no el pistón. Entra más aire por debajo del pistón, va más rápido y su presión baja: ahí nace el vacío.",
+    "s": {
+     "acel": 0.5,
+     "vacio": 0.15,
+     "nivel": 0.95,
+     "baja": true,
+     "estado": "Mariposa abierta, pistón abajo"
+    }
+   },
+   {
+    "t": "<b>6 · El vacío sube el pistón.</b> Por su agujero, el vacío llega encima de la membrana; abajo hay aire a presión normal y la empuja: el pistón sube contra el [[10|resorte]] y la [[2|aguja]] destapa el pulverizador.",
+    "s": {
+     "acel": 0.5,
+     "vacio": 0.6,
+     "nivel": 0.9,
+     "vac": true,
+     "baja": true,
+     "alta": true,
+     "entra": true,
+     "estado": "El pistón sube solo"
+    }
+   },
+   {
+    "t": "<b>7 · A fondo.</b> Mariposa toda abierta y pistón arriba: manda el [[34|boquerel de alta]]. El nivel baja un poco y la aguja del flotador abre para reponer.",
+    "s": {
+     "acel": 1,
+     "vacio": 1,
+     "nivel": 0.8,
+     "vac": true,
+     "alta": true,
+     "entra": true,
+     "estado": "A fondo"
+    }
+   },
+   {
+    "t": "<b>8 · Membrana rota.</b> El vacío se escapa por la raja y el pistón casi no sube aunque abras todo: la moto va bien despacio, pero no pasa de media y se ahoga a fondo.",
+    "s": {
+     "acel": 1,
+     "vacio": 0.1,
+     "nivel": 1,
+     "baja": true,
+     "roto": true,
+     "estado": "Membrana rota: el pistón no sube"
+    }
+   }
+  ]
+ },
+ "fuentes": {
+  "seguro": [
+   "Números, nombres, códigos y cantidades de las piezas: catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor» (pp. 100-101 del catálogo; 39-40 del PDF), columna C; carburador AVK3BY A (16100-KVC-A01), boquerel de alta #108 y de baja #38, calentador y su arnés para Colombia.",
+   "Filtro de aire cada 16.000 km y bujía cada 8.000 km: manual del propietario, cuadro de mantenimiento.",
+   "Ralentí 1.400 ± 100 rpm (p. 115 del PDF) y uso de la palanca del estrangulador en el arranque en frío (pp. 34-36 del PDF): manual del propietario."
+  ],
+  "aproximado": [
+   "Vista, proporciones y lugar de cada pieza: deducidos del plano; el arte parte del carburador de vacío de otra lámina TallerYa, y el cebador, la válvula de corte de aire, el soporte del cable y el calentador son dibujos propios.",
+   "Para qué sirven la válvula de corte de aire (9), el collar (21) y el calentador (11): práctica de taller; el catálogo solo los nombra.",
+   "Nivel del flotador, vueltas del tornillo de mezcla y apriete de los tornillos: no vienen en el manual del propietario («manual de servicio»)."
+  ],
+  "lista": [
+   "Catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor», pp. 100-101 del catálogo (pp. 39-40 del PDF), columna C (Colombia)",
+   "Manual del propietario Honda CB125F Twister (español), copia entregada por el usuario."
+  ]
+ },
+ "comun": {
+  "atras": [
+   0.5,
+   -0.32
+  ],
+  "sombra": "url(#cbSombra)",
+  "colores": {
+   "acero": "url(#cbAcero)"
+  }
+ },
+ "lamina": "cb125f-carburador",
+ "moto": "honda-cb125f",
+ "figura": "E17-1",
+ "catalogo": "honda-cb125f",
+ "intervalos": "honda_cb_125f",
+ "arte": "cb125f-carburador",
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "31",
+  "32",
+  "33",
+  "34"
+ ],
+ "nombres": {
+  "13": "Carburador completo",
+  "27": "Tornillos de la tapa",
+  "14": "Tapa del diafragma",
+  "10": "Resorte del pistón",
+  "15": "Pistón de vacío",
+  "7": "Platina de la aguja",
+  "2": "Aguja y pulverizador",
+  "29": "Tornillos de la taza",
+  "4": "Taza del carburador",
+  "19": "Empaque de la taza",
+  "12": "O-ring del drenaje",
+  "3": "Flotador",
+  "18": "Aguja del flotador",
+  "34": "Boquerel de alta",
+  "20": "Porta pulverizador",
+  "22": "Boquerel de baja",
+  "5": "Tornillo de mezcla",
+  "6": "Tornillo del ralentí",
+  "17": "Cuerpo del cebador",
+  "8": "Válvula del cebador",
+  "25": "Empaque del cebador",
+  "31": "Tornillos del cebador",
+  "9": "Válvula de corte de aire",
+  "28": "Tornillos de la válvula de corte",
+  "16": "Soporte del cable",
+  "30": "Tornillos del soporte",
+  "11": "Calentador del carburador",
+  "21": "Collar del calentador",
+  "26": "Arnés del calentador",
+  "23": "Manguera de drenaje",
+  "32": "Abrazadera de la manguera de drenaje",
+  "24": "Manguera de ventilación",
+  "33": "Abrazadera de la manguera de ventilación"
+ },
+ "ordenChips": [
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "31",
+  "32",
+  "33",
+  "34"
+ ],
+ "ocultas": [
+  "10",
+  "15",
+  "2",
+  "34",
+  "22",
+  "3",
+  "18",
+  "7",
+  "20",
+  "21",
+  "25"
+ ],
+ "piezas": [
+  {
+   "id": "29",
+   "n": "29",
+   "anc": [
+    372,
+    402
+   ],
+   "et": [
+    -36,
+    22
+   ],
+   "vis": "arm",
+   "arte": "arteTornTaza2",
+   "args": [
+    372,
+    398,
+    116
+   ]
+  },
+  {
+   "id": "13",
+   "n": "13",
+   "anc": [
+    520,
+    340
+   ],
+   "et": [
+    64,
+    84
+   ],
+   "vis": "arm",
+   "arte": "arteCuerpo",
+   "args": [
+    430,
+    320
+   ]
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "arte": "arteTazaCB",
+   "args": [
+    430,
+    425
+   ],
+   "anc": [
+    474,
+    440
+   ],
+   "et": [
+    48,
+    12
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "19",
+   "n": "19",
+   "anc": [
+    484,
+    390
+   ],
+   "et": [
+    40,
+    -12
+   ],
+   "vis": "arm",
+   "arte": "arteAnilloH",
+   "args": [
+    430,
+    390,
+    54
+   ]
+  },
+  {
+   "id": "12",
+   "n": "12",
+   "comun": "oring",
+   "p": {
+    "x": 494,
+    "y": 444,
+    "r": 5,
+    "g": 2,
+    "eje": "horizontal"
+   },
+   "anc": [
+    494,
+    444
+   ],
+   "et": [
+    30,
+    40
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "anc": [
+    446,
+    242
+   ],
+   "et": [
+    40,
+    0
+   ],
+   "vis": "exp",
+   "comun": "resorte",
+   "p": {
+    "x": 430,
+    "y": 242,
+    "r": 14,
+    "largo": 46,
+    "vueltas": 7,
+    "eje": "vertical"
+   },
+   "oculto": true
+  },
+  {
+   "id": "15",
+   "n": "15",
+   "arte": "arteCampana",
+   "args": [
+    430,
+    250
+   ],
+   "anc": [
+    454,
+    250
+   ],
+   "et": [
+    44,
+    0
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "anc": [
+    432,
+    330
+   ],
+   "et": [
+    40,
+    0
+   ],
+   "vis": "exp",
+   "arte": "arteAguja",
+   "args": [
+    430,
+    330
+   ]
+  },
+  {
+   "id": "34",
+   "n": "34",
+   "anc": [
+    440,
+    400
+   ],
+   "et": [
+    48,
+    0
+   ],
+   "vis": "exp",
+   "arte": "arteChicle",
+   "args": [
+    430,
+    404
+   ]
+  },
+  {
+   "id": "22",
+   "n": "22",
+   "anc": [
+    458,
+    372
+   ],
+   "et": [
+    40,
+    -10
+   ],
+   "vis": "exp",
+   "arte": "arteBoquerel",
+   "args": [
+    454,
+    382
+   ]
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "anc": [
+    474,
+    432
+   ],
+   "et": [
+    48,
+    -24
+   ],
+   "vis": "exp",
+   "arte": "arteFlota",
+   "args": [
+    430,
+    432
+   ]
+  },
+  {
+   "id": "18",
+   "n": "18",
+   "anc": [
+    404,
+    396
+   ],
+   "et": [
+    -40,
+    0
+   ],
+   "vis": "exp",
+   "arte": "arteAgujaFlota",
+   "args": [
+    408,
+    396
+   ]
+  },
+  {
+   "id": "15b",
+   "n": "15",
+   "arte": "arteDiafragma",
+   "args": [
+    430,
+    199
+   ],
+   "anc": [
+    480,
+    199
+   ],
+   "et": [
+    44,
+    -6
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "14",
+   "n": "14",
+   "arte": "arteTapaDiaf",
+   "args": [
+    430,
+    196
+   ],
+   "anc": [
+    400,
+    180
+   ],
+   "et": [
+    -30,
+    -38
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "27",
+   "n": "27",
+   "comun": "tornillo",
+   "p": {
+    "x": 358,
+    "y": 186,
+    "cabeza": 6,
+    "largo": 16,
+    "d": 6,
+    "eje": "vertical",
+    "copias": [
+     [
+      144,
+      0
+     ]
+    ]
+   },
+   "anc": [
+    358,
+    186
+   ],
+   "et": [
+    -34,
+    8
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "arte": "arteTornillo",
+   "args": [
+    360,
+    372,
+    1,
+    36,
+    1
+   ],
+   "anc": [
+    354,
+    372
+   ],
+   "et": [
+    -50,
+    -24
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "arte": "arteTornillo",
+   "args": [
+    500,
+    372,
+    -1,
+    30,
+    1
+   ],
+   "anc": [
+    506,
+    372
+   ],
+   "et": [
+    40,
+    -26
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "arte": "arteSoporte",
+   "args": [
+    430,
+    262
+   ],
+   "anc": [
+    430,
+    262
+   ],
+   "et": [
+    -40,
+    -10
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "20",
+   "n": "20",
+   "arte": "artePulv",
+   "args": [
+    430,
+    360
+   ],
+   "anc": [
+    430,
+    360
+   ],
+   "et": [
+    -44,
+    -8
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "24",
+   "n": "24",
+   "comun": "manguera",
+   "p": {
+    "x": 536,
+    "y": 300,
+    "g": 6,
+    "puntos": [
+     [
+      0,
+      0
+     ],
+     [
+      24,
+      10
+     ],
+     [
+      36,
+      60
+     ],
+     [
+      30,
+      120
+     ]
+    ]
+   },
+   "anc": [
+    568,
+    380
+   ],
+   "et": [
+    30,
+    0
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "23",
+   "n": "23",
+   "comun": "manguera",
+   "p": {
+    "x": 386,
+    "y": 462,
+    "g": 6,
+    "puntos": [
+     [
+      0,
+      0
+     ],
+     [
+      -6,
+      16
+     ],
+     [
+      4,
+      34
+     ]
+    ]
+   },
+   "anc": [
+    384,
+    480
+   ],
+   "et": [
+    -34,
+    10
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "33",
+   "n": "33",
+   "comun": "abrazadera",
+   "p": {
+    "x": 540,
+    "y": 308,
+    "r": 6
+   },
+   "anc": [
+    540,
+    308
+   ],
+   "et": [
+    34,
+    -10
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "32",
+   "n": "32",
+   "comun": "abrazadera",
+   "p": {
+    "x": 386,
+    "y": 468,
+    "r": 6
+   },
+   "anc": [
+    386,
+    468
+   ],
+   "et": [
+    30,
+    20
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "17",
+   "n": "17",
+   "arte": "arteCebador",
+   "args": [
+    492,
+    262
+   ],
+   "anc": [
+    500,
+    268
+   ],
+   "et": [
+    40,
+    8
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "arte": "arteValvCebo",
+   "args": [
+    492,
+    236
+   ],
+   "anc": [
+    518,
+    220
+   ],
+   "et": [
+    34,
+    -14
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "25",
+   "n": "25",
+   "comun": "placa",
+   "p": {
+    "x": 470,
+    "y": 262,
+    "contorno": [
+     [
+      -2,
+      -14
+     ],
+     [
+      2,
+      -14
+     ],
+     [
+      2,
+      14
+     ],
+     [
+      -2,
+      14
+     ]
+    ],
+    "e": 1.5
+   },
+   "anc": [
+    470,
+    262
+   ],
+   "et": [
+    -10,
+    -40
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "31",
+   "n": "31",
+   "comun": "tornillo",
+   "p": {
+    "x": 482,
+    "y": 252,
+    "cabeza": 4,
+    "largo": 10,
+    "d": 3,
+    "copias": [
+     [
+      20,
+      20
+     ]
+    ]
+   },
+   "anc": [
+    482,
+    252
+   ],
+   "et": [
+    -6,
+    -44
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "arte": "arteCorteAire",
+   "args": [
+    372,
+    256
+   ],
+   "anc": [
+    366,
+    262
+   ],
+   "et": [
+    -44,
+    6
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "28",
+   "n": "28",
+   "comun": "tornillo",
+   "p": {
+    "x": 362,
+    "y": 246,
+    "cabeza": 3.5,
+    "largo": 10,
+    "d": 3,
+    "copias": [
+     [
+      0,
+      20
+     ]
+    ]
+   },
+   "anc": [
+    362,
+    246
+   ],
+   "et": [
+    -40,
+    -16
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "16",
+   "n": "16",
+   "arte": "arteSoporteCable",
+   "args": [
+    318,
+    272
+   ],
+   "anc": [
+    306,
+    270
+   ],
+   "et": [
+    -40,
+    -4
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "30",
+   "n": "30",
+   "comun": "tornillo",
+   "p": {
+    "x": 304,
+    "y": 284,
+    "cabeza": 3.5,
+    "largo": 10,
+    "d": 3,
+    "copias": [
+     [
+      0,
+      -14
+     ]
+    ]
+   },
+   "anc": [
+    304,
+    284
+   ],
+   "et": [
+    -40,
+    22
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "11",
+   "n": "11",
+   "arte": "arteCalentador",
+   "args": [
+    330,
+    374
+   ],
+   "anc": [
+    330,
+    378
+   ],
+   "et": [
+    -56,
+    16
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "21",
+   "n": "21",
+   "comun": "buje",
+   "p": {
+    "x": 330,
+    "y": 352,
+    "r": 7,
+    "ri": 4,
+    "largo": 6
+   },
+   "anc": [
+    330,
+    352
+   ],
+   "et": [
+    -40,
+    -16
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "26",
+   "n": "26",
+   "arte": "arteArnes",
+   "args": [
+    330,
+    386
+   ],
+   "anc": [
+    244,
+    453
+   ],
+   "et": [
+    -36,
+    14
+   ],
+   "vis": "arm"
+  }
+ ],
+ "pasos": [
+  {
+   "t": "<b>Fuera de la moto.</b> Suelta el cable del acelerador y el conector del [[26|calentador]]. Motor frío, llave cerrada, sin chispas, trapo debajo: suelta las [[23|mangueras]] con sus [[32|abrazaderas]]. Al armar: que no gotee.",
+   "m": {
+    "26": [
+     -81,
+     17
+    ],
+    "23": [
+     -65,
+     180
+    ],
+    "32": [
+     -123,
+     122
+    ],
+    "24": [
+     264,
+     80
+    ],
+    "33": [
+     260,
+     32
+    ]
+   }
+  },
+  {
+   "t": "<b>Soporte del cable.</b> Quita los dos [[30|tornillos]] y el [[16|soporte del cable]] del acelerador. Al armar: el cable sin dobleces y con su juego libre.",
+   "m": {
+    "30": [
+     -134,
+     -140
+    ],
+    "16": [
+     -68,
+     -132
+    ]
+   }
+  },
+  {
+   "t": "<b>Tapa.</b> Quita los dos [[27|tornillos]] sujetando la [[14|tapa]] con el dedo: el [[10|resorte]] la empuja. Levántala derecha. Al armar: el resorte centrado en el pistón y los tornillos parejos, sin pasarte.",
+   "m": {
+    "27": [
+     -2,
+     -147
+    ],
+    "14": [
+     2,
+     -127
+    ],
+    "10": [
+     -8,
+     -130
+    ]
+   }
+  },
+  {
+   "t": "<b>Pistón de vacío.</b> Sácalo tomándolo del [[15|pistón]], nunca de la membrana: se rasga. Mírala contra la luz; con un poro, va el pistón completo. Al armar: la pestaña de la membrana en su muesca.",
+   "m": {
+    "15b": [
+     -4,
+     -36
+    ],
+    "15": [
+     0,
+     -36
+    ]
+   }
+  },
+  {
+   "t": "<b>Aguja.</b> Dentro del pistón, saca la [[7|platina]] con su resorte y luego la [[2|aguja]]. Mírala recta y sin marcas. Al armar: la aguja en su asiento y la platina trabada.",
+   "m": {
+    "7": [
+     182,
+     -127
+    ],
+    "2": [
+     182,
+     -91
+    ]
+   }
+  },
+  {
+   "t": "<b>Taza.</b> Motor frío, sin chispas, trapo debajo: quita los tres [[29|tornillos]] y baja la [[4|taza]] con su [[19|empaque]]; el drenaje y su [[12|o-ring]], solo si gotea. Al armar: empaque nuevo y que no gotee antes de prender.",
+   "m": {
+    "29": [
+     17,
+     198
+    ],
+    "4": [
+     0,
+     120
+    ],
+    "19": [
+     0,
+     62
+    ],
+    "12": [
+     80,
+     120
+    ]
+   }
+  },
+  {
+   "t": "<b>Flotador.</b> Saca el pasador del [[3|flotador]] y levántalo con su [[18|aguja]] colgada. Mira la punta: con un escalón o rayas no sella y la taza rebosa.",
+   "m": {
+    "3": [
+     -173,
+     51
+    ],
+    "18": [
+     -185,
+     58
+    ]
+   }
+  },
+  {
+   "t": "<b>Boquereles.</b> Desenrosca el [[34|boquerel de alta]], el [[20|porta pulverizador]] y el [[22|boquerel de baja]]. Límpialos con limpiador y aire, nunca con alambre: agranda el orificio. Al armar: #108 y #38.",
+   "m": {
+    "34": [
+     -112,
+     115
+    ],
+    "20": [
+     -208,
+     163
+    ],
+    "22": [
+     110,
+     150
+    ]
+   }
+  },
+  {
+   "t": "<b>Ajuste.</b> Cierra suave el [[5|tornillo de mezcla]] contando las vueltas y sácalo; el [[6|tornillo del ralentí]], solo si lo cambias. Al armar: mismas vueltas y ralentí a 1.400 ± 100 rpm con el motor caliente.",
+   "m": {
+    "5": [
+     220,
+     -27
+    ],
+    "6": [
+     230,
+     -52
+    ]
+   }
+  },
+  {
+   "t": "<b>Cebador.</b> Quita los dos [[31|tornillos]] y saca el [[17|cuerpo del cebador]] con su [[25|empaque]] y la [[8|válvula]]. Al armar: empaque nuevo y que la palanca vuelva sola a cerrado.",
+   "m": {
+    "31": [
+     319,
+     -8
+    ],
+    "17": [
+     228,
+     -17
+    ],
+    "25": [
+     168,
+     -37
+    ],
+    "8": [
+     227,
+     -64
+    ]
+   }
+  },
+  {
+   "t": "<b>Corte de aire y calentador.</b> Quita los [[28|tornillos]] y la [[9|válvula de corte de aire]]: el resorte la empuja. El [[11|calentador]] con su [[21|collar]], solo si lo cambias. Con gafas, sopla los pasos con aire.",
+   "m": {
+    "28": [
+     -192,
+     -4
+    ],
+    "9": [
+     -122,
+     -20
+    ],
+    "11": [
+     -80,
+     -34
+    ],
+    "21": [
+     -160,
+     -16
+    ]
+   }
+  }
+ ],
+ "textoArmado": "<b>Armado, fuera de la moto.</b> El carburador visto de lado: el aire entra por la derecha y sale al motor por la izquierda. Arriba, la tapa del diafragma; lo de adentro (pistón, aguja, boquereles y flotador) se ve con «Transparente» o en la lista.",
+ "fichas": {
+  "13": {
+   "nombre": "Carburador completo",
+   "cat": "CARBURETOR ASSY.(AVK3BY A) · 1 pieza · se vende armado; las demás refs. son sus repuestos",
+   "codigo": "16100-KVC-A01",
+   "que": "El carburador Keihin «AVK3BY A» armado: el cuerpo de aluminio con el paso del aire, la mariposa, la mitad de abajo de la cámara del diafragma y los pasos de los boquereles.",
+   "sirve": "Mezcla el aire con la gasolina: el acelerador abre la mariposa y el vacío dosifica el resto por los pasos finos del cuerpo.",
+   "sintomas": [
+    "Prende mal o se apaga en ralentí aunque limpiaste los boquereles.",
+    "Huele a gasolina o gotea por una unión."
+   ],
+   "fallas": [
+    [
+     "mugre",
+     "La gasolina vieja deja barniz que tapa los pasos finos."
+    ],
+    [
+     "golpe",
+     "Una oreja o una rosca rota por apretar de más."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se limpia con limpiador y aire; con una rosca o la cámara dañada, va el carburador completo. Motor frío, sin chispas cerca y revisa que no gotee antes de prender.",
+   "dif": "taller",
+   "cuando": "Límpialo si prende mal o se apaga después de que la moto estuvo parada.",
+   "arrastra": [
+    "Pasos tapados → ralentí que se cae → la moto se apaga en los semáforos."
+   ],
+   "conecta": [
+    "4",
+    "15",
+    "34",
+    "5"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor», pp. 100-101 del catálogo (pp. 39-40 del PDF), columna C (Colombia)"
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "27": {
+   "nombre": "Tornillos de la tapa",
+   "cat": "SCREW, PAN, 4X8 · 2 piezas",
+   "codigo": "93500-04008-1H",
+   "que": "Dos tornillos que sujetan la [[14|tapa]] del diafragma al cuerpo.",
+   "sirve": "Aprietan la tapa contra el borde de la membrana del [[15|pistón]] para que la cámara no pierda vacío.",
+   "sintomas": [
+    "Tapa floja: el pistón sube a medias y la moto no pasa de media."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se aprietan de más y se barre la rosca del cuerpo."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se vuelven a usar si la cabeza y la rosca están sanas.",
+   "dif": "media",
+   "cuando": "Revísalos cada vez que destapes el carburador.",
+   "arrastra": [
+    "Tornillo flojo → la cámara pierde vacío → la moto no acelera."
+   ],
+   "conecta": [
+    "14",
+    "15"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor», pp. 100-101 del catálogo (pp. 39-40 del PDF), columna C (Colombia)"
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "14": {
+   "nombre": "Tapa del diafragma",
+   "cat": "TOP · 1 pieza",
+   "codigo": "16107-KGF-911",
+   "que": "La tapa redonda de arriba del carburador, con dos [[27|tornillos]]: cierra la cámara del diafragma.",
+   "sirve": "Encierra el vacío encima de la membrana y le da apoyo al [[10|resorte]] que empuja el [[15|pistón]] hacia abajo.",
+   "sintomas": [
+    "La moto no pasa de media aceleración.",
+    "Grieta o golpe en la tapa."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "Una caída la raja y la cámara pierde vacío."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sana se vuelve a usar; rajada o torcida, va nueva.",
+   "dif": "media",
+   "cuando": "Revísala cada vez que la quites: el borde debe asentar parejo.",
+   "arrastra": [
+    "Tapa rajada → el pistón no sube → la moto se queda sin fuerza arriba."
+   ],
+   "conecta": [
+    "27",
+    "10",
+    "15"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor», pp. 100-101 del catálogo (pp. 39-40 del PDF), columna C (Colombia)"
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "10": {
+   "nombre": "Resorte del pistón",
+   "cat": "SPRING, COMPRESSION COIL · 1 pieza",
+   "codigo": "16050-KTE-911",
+   "que": "El resorte largo entre la [[14|tapa]] y el [[15|pistón de vacío]].",
+   "sirve": "Empuja el pistón hacia abajo: así solo sube cuando hay vacío suficiente, y baja solo al soltar el acelerador.",
+   "sintomas": [
+    "La moto se ahoga al abrir rápido el acelerador.",
+    "Responde lento al soltar."
+   ],
+   "fallas": [
+    [
+     "fatiga",
+     "Con los años pierde fuerza, o alguien lo cortó."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se cambia solo si está corto, torcido o cortado.",
+   "dif": "media",
+   "cuando": "Revísalo cuando saques el pistón.",
+   "arrastra": [
+    "Resorte vencido → el pistón sube de golpe → la moto se ahoga al acelerar."
+   ],
+   "conecta": [
+    "14",
+    "15"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor», pp. 100-101 del catálogo (pp. 39-40 del PDF), columna C (Colombia)"
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "15": {
+   "nombre": "Pistón de vacío",
+   "cat": "PISTON COMP., VACUUM · 1 pieza",
+   "codigo": "16111-KVX-601",
+   "que": "El pistón (la campana) que sube y baja dentro de la torre, con su membrana de caucho arriba y la [[2|aguja]] abajo. Se vende completo, con la membrana.",
+   "sirve": "El vacío del paso del aire lo levanta contra el [[10|resorte]]: abre el paso y sube la aguja, así la gasolina sigue al aire que pide el motor.",
+   "sintomas": [
+    "La moto va bien despacio, pero no pasa de media y se ahoga a fondo.",
+    "Ralentí inestable que sube y baja."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "La membrana se reseca, se raja o se le abre un poro."
+    ],
+    [
+     "maluso",
+     "Sacarlo tirando de la membrana la rasga."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Con la membrana rajada, porosa o dura va el pistón completo: la membrana no se vende sola en este catálogo.",
+   "dif": "media",
+   "cuando": "Revísalo contra la luz cada vez que limpies el carburador.",
+   "arrastra": [
+    "Membrana rajada → el pistón no sube → la moto no pasa de media."
+   ],
+   "conecta": [
+    "10",
+    "2",
+    "14"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor», pp. 100-101 del catálogo (pp. 39-40 del PDF), columna C (Colombia)"
+    ],
+    [
+     "ok",
+     "Membrana incluida en el pistón: el catálogo solo trae la ref. 15 «PISTON COMP., VACUUM», sin membrana aparte."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "forma3d": {
+    "partes": [
+     {
+      "tipo": "torno",
+      "perfil": "@campana13",
+      "color": "acero"
+     }
+    ]
+   }
+  },
+  "7": {
+   "nombre": "Platina de la aguja",
+   "cat": "PLATE SET, VALVE · 1 pieza",
+   "codigo": "16037-KPP-861",
+   "que": "La pieza que traba la [[2|aguja]] por dentro del [[15|pistón]]; viene con su resorte pequeño.",
+   "sirve": "Mantiene la aguja apretada en su asiento para que suba y baje con el pistón sin bailar.",
+   "sintomas": [
+    "Tironeo a medio acelerador.",
+    "La aguja baila o se sale del pistón."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se pierde o se arma sin su resorte."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se vuelve a usar si traba firme; si no, va el juego nuevo.",
+   "dif": "media",
+   "cuando": "Revísala cuando saques la aguja.",
+   "arrastra": [
+    "Platina suelta → aguja que baila → tironeo a medio acelerador."
+   ],
+   "conecta": [
+    "2",
+    "15"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor», pp. 100-101 del catálogo (pp. 39-40 del PDF), columna C (Colombia)"
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "2": {
+   "nombre": "Aguja y pulverizador",
+   "cat": "NEEDLE SET, JET · 1 pieza",
+   "codigo": "16012-KVC-A01",
+   "que": "La aguja cónica que cuelga del [[15|pistón]] y el pulverizador de bronce por donde entra; Honda los vende juntos.",
+   "sirve": "Al subir con el pistón, la parte delgada de la aguja abre el pulverizador y deja pasar más gasolina a medio acelerador.",
+   "sintomas": [
+    "Tironea o falla a medio acelerador.",
+    "Gasta más gasolina de lo normal."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El roce gasta la aguja y el pulverizador y la mezcla se enriquece."
+    ],
+    [
+     "golpe",
+     "Doblada, roza y traba el pistón."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Gastada o doblada va el juego nuevo; no se endereza.",
+   "dif": "media",
+   "cuando": "Revísala cuando la moto tironee a medio acelerador o gaste de más.",
+   "arrastra": [
+    "Aguja gastada → mezcla rica a medio acelerador → gasto y hollín en la bujía."
+   ],
+   "conecta": [
+    "15",
+    "7",
+    "20"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor», pp. 100-101 del catálogo (pp. 39-40 del PDF), columna C (Colombia)"
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "forma3d": {
+    "partes": [
+     {
+      "tipo": "torno",
+      "perfil": "@aguja18",
+      "color": "acero"
+     }
+    ]
+   }
+  },
+  "29": {
+   "nombre": "Tornillos de la taza",
+   "cat": "SCREW, PAN, 4X12 · 3 piezas",
+   "codigo": "93500-04012-0H",
+   "que": "Tres tornillos que sujetan la [[4|taza]] al cuerpo.",
+   "sirve": "Aprietan la taza parejo contra su [[19|empaque]].",
+   "sintomas": [
+    "Gotea por el borde de la taza."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretados de más barren la rosca o tuercen la taza."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se vuelven a usar si la cabeza no está barrida; apriétalos en cruz.",
+   "dif": "media",
+   "cuando": "Revísalos cada vez que bajes la taza.",
+   "arrastra": [
+    "Tornillo flojo → la taza gotea → gasolina sobre el motor."
+   ],
+   "conecta": [
+    "4",
+    "19"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor», pp. 100-101 del catálogo (pp. 39-40 del PDF), columna C (Colombia)"
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "4": {
+   "nombre": "Taza del carburador",
+   "cat": "CHAMBER SET, FLOAT · 1 pieza · trae el tornillo de drenaje",
+   "codigo": "16015-KVX-601",
+   "que": "La taza (cuba) de abajo, con su tornillo de drenaje, donde se guarda la gasolina con el [[3|flotador]].",
+   "sirve": "Guarda la gasolina al nivel justo para los boquereles; por el drenaje la vacías sin desarmar.",
+   "sintomas": [
+    "Gotea por el borde o por el drenaje.",
+    "Mugre o agua en el fondo."
+   ],
+   "fallas": [
+    [
+     "mugre",
+     "El agua y la mugre se asientan en el fondo."
+    ],
+    [
+     "golpe",
+     "Un golpe la raja."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se limpia y se vuelve a usar; rajada, va nueva. Motor frío, sin chispas cerca y revisa que no gotee antes de prender.",
+   "dif": "media",
+   "cuando": "Límpiala cada vez que limpies el carburador.",
+   "arrastra": [
+    "Agua en el fondo de la taza → boquerel tapado → la moto se apaga."
+   ],
+   "conecta": [
+    "3",
+    "19",
+    "29",
+    "12"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor», pp. 100-101 del catálogo (pp. 39-40 del PDF), columna C (Colombia)"
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "19": {
+   "nombre": "Empaque de la taza",
+   "cat": "GASKET, FLOAT CHAMBER · 1 pieza · también en el kit ref. 1 (juego de empaques, 16010-KSP-911)",
+   "codigo": "16163-KRP-981",
+   "que": "El empaque entre la [[4|taza]] y el cuerpo.",
+   "sirve": "Sella la taza para que no gotee.",
+   "sintomas": [
+    "Gotea por el borde de la taza."
+   ],
+   "fallas": [
+    [
+     "fatiga",
+     "Se aplasta y se endurece con el calor."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Va nuevo cada vez que bajes la taza: el aplastado no vuelve a sellar. Motor frío, sin chispas cerca y revisa que no gotee antes de prender.",
+   "dif": "media",
+   "cuando": "Cámbialo cada vez que destapes la taza.",
+   "arrastra": [
+    "Empaque duro → goteo → gasolina sobre el motor caliente."
+   ],
+   "conecta": [
+    "4",
+    "29"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor», pp. 100-101 del catálogo (pp. 39-40 del PDF), columna C (Colombia)"
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "12": {
+   "nombre": "O-ring del drenaje",
+   "cat": "O-RING · 1 pieza · también en el kit ref. 1 (juego de empaques, 16010-KSP-911)",
+   "codigo": "16075-KRP-981",
+   "que": "El o-ring pequeño del tornillo de drenaje de la [[4|taza]].",
+   "sirve": "Sella el drenaje para que no gotee.",
+   "sintomas": [
+    "Gotea por el tornillo de drenaje."
+   ],
+   "fallas": [
+    [
+     "fatiga",
+     "Se aplasta y se corta con los años."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Va nuevo si gotea o si lo sacas: es barato. Motor frío, sin chispas cerca y revisa que no gotee antes de prender.",
+   "dif": "media",
+   "cuando": "Cámbialo cuando el drenaje gotee.",
+   "arrastra": [
+    "O-ring cortado → goteo por el drenaje → gasolina en el piso."
+   ],
+   "conecta": [
+    "4"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor», pp. 100-101 del catálogo (pp. 39-40 del PDF), columna C (Colombia)"
+    ],
+    [
+     "ap",
+     "Lugar dentro del carburador: según el plano de la fig. E-17-1; el catálogo no dice para qué es."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "3": {
+   "nombre": "Flotador",
+   "cat": "FLOAT SET · 1 pieza",
+   "codigo": "16013-KRC-921",
+   "que": "El juego del flotador de plástico dentro de la [[4|taza]], con su pasador.",
+   "sirve": "Sube con la gasolina y empuja la [[18|aguja del flotador]] para cerrar la entrada cuando la taza está llena.",
+   "sintomas": [
+    "El carburador rebosa o gotea gasolina.",
+    "La moto se ahoga."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Picado o con gasolina adentro, ya no flota."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Con gasolina adentro o deformado va nuevo. El nivel se mide con el valor del manual de servicio. Motor frío, sin chispas cerca y revisa que no gotee antes de prender.",
+   "dif": "media",
+   "cuando": "Revísalo si el carburador rebosa o al limpiarlo.",
+   "arrastra": [
+    "Flotador pesado → taza rebosada → gasolina al motor o al piso."
+   ],
+   "conecta": [
+    "18",
+    "4"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor», pp. 100-101 del catálogo (pp. 39-40 del PDF), columna C (Colombia)"
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "18": {
+   "nombre": "Aguja del flotador",
+   "cat": "VALVE COMP., FLOAT · 1 pieza",
+   "codigo": "16155-KFR-701",
+   "que": "La válvula con punta de caucho que cuelga del [[3|flotador]].",
+   "sirve": "Cierra la entrada de gasolina cuando la taza se llena.",
+   "sintomas": [
+    "Gotea por la manguera de drenaje con la moto quieta.",
+    "Se ahoga después de estar parada."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "La punta se marca y ya no cierra."
+    ],
+    [
+     "mugre",
+     "Una basura entre la punta y el asiento la deja abierta."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Con la punta marcada va nueva: no se lija. Motor frío, sin chispas cerca y revisa que no gotee antes de prender.",
+   "dif": "media",
+   "cuando": "Revísala si el carburador rebosa.",
+   "arrastra": [
+    "Aguja que no cierra → rebose → gasolina en el aceite del motor."
+   ],
+   "conecta": [
+    "3",
+    "4"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor», pp. 100-101 del catálogo (pp. 39-40 del PDF), columna C (Colombia)"
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "34": {
+   "nombre": "Boquerel de alta",
+   "cat": "JET, MAIN, #108 · 1 pieza",
+   "codigo": "99101-MAZ-1080",
+   "que": "El chiclé de bronce #108 que se enrosca en el [[20|porta pulverizador]], dentro de la taza.",
+   "sirve": "Deja pasar la gasolina justa cuando aceleras a fondo.",
+   "sintomas": [
+    "Se ahoga o pierde fuerza a fondo.",
+    "Petardea o se calienta en carretera."
+   ],
+   "fallas": [
+    [
+     "mugre",
+     "La mugre tapa el orificio y la mezcla queda pobre."
+    ],
+    [
+     "maluso",
+     "Limpiarlo con alambre agranda el orificio y la mezcla queda rica."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se limpia con limpiador y aire; agrandado o barrido, va uno nuevo del mismo número (#108).",
+   "dif": "media",
+   "cuando": "Míralo cuando la moto se ahogue a fondo.",
+   "arrastra": [
+    "Boquerel de alta tapado → mezcla pobre a fondo → el motor se calienta."
+   ],
+   "conecta": [
+    "20",
+    "2",
+    "4"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor», pp. 100-101 del catálogo (pp. 39-40 del PDF), columna C (Colombia)"
+    ],
+    [
+     "ok",
+     "Boquerel de alta #108 y de baja #38: el número viene en el nombre del catálogo (refs. 34 y 22)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "forma3d": {
+    "partes": [
+     {
+      "tipo": "torno",
+      "perfil": "@chicle10",
+      "color": "#d9a441"
+     }
+    ]
+   }
+  },
+  "20": {
+   "nombre": "Porta pulverizador",
+   "cat": "HOLDER, NEEDLE JET · 1 pieza",
+   "codigo": "16165-KVX-601",
+   "que": "La pieza de bronce que sostiene el pulverizador; abajo se le enrosca el [[34|boquerel de alta]].",
+   "sirve": "Une el boquerel de alta con el pulverizador para que la gasolina suba hasta la [[2|aguja]].",
+   "sintomas": [
+    "Se ahoga a fondo aunque el boquerel esté limpio."
+   ],
+   "fallas": [
+    [
+     "mugre",
+     "Sus agujeros se tapan con barniz."
+    ],
+    [
+     "maluso",
+     "Se barre la rosca al apretar de más."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se limpia con limpiador y aire; con la rosca barrida, va nuevo.",
+   "dif": "media",
+   "cuando": "Límpialo junto con los boquereles.",
+   "arrastra": [
+    "Porta pulverizador tapado → poca gasolina a fondo → la moto se queda."
+   ],
+   "conecta": [
+    "34",
+    "2"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor», pp. 100-101 del catálogo (pp. 39-40 del PDF), columna C (Colombia)"
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "22": {
+   "nombre": "Boquerel de baja",
+   "cat": "JET, SLOW, #38 · 1 pieza",
+   "codigo": "16180-KGF-911",
+   "que": "El chiclé delgado #38 que alimenta el ralentí; se ve al bajar la [[4|taza]].",
+   "sirve": "Da la gasolina del ralentí y de la salida desde parado.",
+   "sintomas": [
+    "No sostiene el ralentí o se apaga al soltar el acelerador.",
+    "Le cuesta arrancar en frío."
+   ],
+   "fallas": [
+    [
+     "mugre",
+     "Su orificio es muy fino: la gasolina vieja lo tapa primero que a todos."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se limpia con limpiador y aire, nunca con alambre; si no pasa el aire, va uno nuevo del mismo número (#38).",
+   "dif": "media",
+   "cuando": "Míralo si el ralentí falla o la moto estuvo parada mucho tiempo con gasolina.",
+   "arrastra": [
+    "Boquerel de baja tapado → la moto se apaga en el semáforo."
+   ],
+   "conecta": [
+    "5",
+    "4"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor», pp. 100-101 del catálogo (pp. 39-40 del PDF), columna C (Colombia)"
+    ],
+    [
+     "ok",
+     "Boquerel de alta #108 y de baja #38: el número viene en el nombre del catálogo (refs. 34 y 22)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "5": {
+   "nombre": "Tornillo de mezcla",
+   "cat": "SCREW SET A · 1 pieza",
+   "codigo": "16016-KRP-981",
+   "que": "El juego del tornillo de mezcla del ralentí, con su resorte, su arandela y su o-ring; va en el costado del cuerpo.",
+   "sirve": "Regula cuánta mezcla pasa en ralentí: es el ajuste fino que se hace con el motor caliente.",
+   "sintomas": [
+    "Ralentí inestable o que se cae.",
+    "Petardeo al soltar el acelerador."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se aprieta a fondo con fuerza y se daña la punta y su asiento."
+    ],
+    [
+     "fatiga",
+     "El o-ring se endurece y entra aire."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se vuelve a usar con la punta sana; el ajuste de vueltas va según el manual de servicio.",
+   "dif": "taller",
+   "cuando": "Ajústalo solo si el ralentí falla después de limpiar el carburador.",
+   "arrastra": [
+    "Tornillo mal ajustado → mezcla pobre en ralentí → petardeo al soltar."
+   ],
+   "conecta": [
+    "22",
+    "6"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor», pp. 100-101 del catálogo (pp. 39-40 del PDF), columna C (Colombia)"
+    ],
+    [
+     "ap",
+     "Lugar dentro del carburador: según el plano de la fig. E-17-1; el catálogo no dice para qué es."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "6": {
+   "nombre": "Tornillo del ralentí",
+   "cat": "SCREW SET B · 1 pieza",
+   "codigo": "16028-KPP-901",
+   "que": "El tornillo grande con resorte del costado: es el tope de la mariposa.",
+   "sirve": "Fija qué tan abierta queda la mariposa con el acelerador suelto: con él se pone el ralentí en 1.400 ± 100 rpm con el motor caliente.",
+   "sintomas": [
+    "El ralentí está muy alto o la moto se apaga al soltar."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Lo suben para tapar otra falla, como el boquerel de baja tapado."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se vuelve a usar; si el ralentí no se sostiene, busca la causa antes de subirlo.",
+   "dif": "media",
+   "cuando": "Revisa el ralentí con el motor caliente.",
+   "arrastra": [
+    "Ralentí bajo → se apaga en los semáforos."
+   ],
+   "conecta": [
+    "5",
+    "13"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor», pp. 100-101 del catálogo (pp. 39-40 del PDF), columna C (Colombia)"
+    ],
+    [
+     "ok",
+     "Ralentí 1.400 ± 100 rpm: Manual del propietario Honda CB125F Twister (español), copia entregada por el usuario, especificaciones (p. 115 del PDF)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ok",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "17": {
+   "nombre": "Cuerpo del cebador",
+   "cat": "BODY COMP., BYSTARTER · 1 pieza",
+   "codigo": "16140-KVC-901",
+   "que": "La caja pequeña del costado del cuerpo, con dos [[31|tornillos]]: guarda la [[8|válvula del cebador]].",
+   "sirve": "Lleva un paso aparte de mezcla rica para el arranque en frío.",
+   "sintomas": [
+    "No prende en frío aunque actives el estrangulador."
+   ],
+   "fallas": [
+    [
+     "mugre",
+     "Su paso se tapa con barniz."
+    ],
+    [
+     "golpe",
+     "Se raja por un golpe."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se limpia con limpiador y aire; rajado, va nuevo.",
+   "dif": "media",
+   "cuando": "Revísalo si no prende en frío.",
+   "arrastra": [
+    "Paso del cebador tapado → no prende en frío → batería descargada de tanto intentar."
+   ],
+   "conecta": [
+    "8",
+    "25",
+    "31"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor», pp. 100-101 del catálogo (pp. 39-40 del PDF), columna C (Colombia)"
+    ],
+    [
+     "ok",
+     "Palanca del estrangulador y arranque en frío: Manual del propietario Honda CB125F Twister (español), copia entregada por el usuario, «Arranque del motor» (pp. 34-36 del PDF)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "8": {
+   "nombre": "Válvula del cebador",
+   "cat": "VALVE SET, STARTER · 1 pieza",
+   "codigo": "16046-KVC-901",
+   "que": "El émbolo del cebador con su palanca: es la palanca del estrangulador del carburador.",
+   "sirve": "Al activar el estrangulador, sube y abre el paso del cebador; al cerrarlo, lo tapa.",
+   "sintomas": [
+    "No prende en frío.",
+    "Con el motor caliente, gasta más y echa humo negro."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se deja activado con el motor caliente."
+    ],
+    [
+     "mugre",
+     "Se pega y no cierra del todo."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se limpia; gastada o pegada, va el juego nuevo.",
+   "dif": "media",
+   "cuando": "Ciérrala apenas el motor caliente, como dice el manual.",
+   "arrastra": [
+    "Estrangulador olvidado → mezcla rica → bujía con hollín."
+   ],
+   "conecta": [
+    "17",
+    "25"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor», pp. 100-101 del catálogo (pp. 39-40 del PDF), columna C (Colombia)"
+    ],
+    [
+     "ok",
+     "Palanca del estrangulador y arranque en frío: Manual del propietario Honda CB125F Twister (español), copia entregada por el usuario, «Arranque del motor» (pp. 34-36 del PDF)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ok"
+   }
+  },
+  "25": {
+   "nombre": "Empaque del cebador",
+   "cat": "GASKET, BYSTARTER · 1 pieza · también en el kit ref. 1 (juego de empaques, 16010-KSP-911)",
+   "codigo": "16423-KGH-901",
+   "que": "El empaque entre el [[17|cuerpo del cebador]] y el cuerpo del carburador.",
+   "sirve": "Sella la unión para que no entre aire ni salga gasolina.",
+   "sintomas": [
+    "Ralentí inestable.",
+    "Olor a gasolina en el costado."
+   ],
+   "fallas": [
+    [
+     "fatiga",
+     "Se aplasta con los años."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Va nuevo cada vez que quites el cebador. Motor frío, sin chispas cerca y revisa que no gotee antes de prender.",
+   "dif": "media",
+   "cuando": "Cámbialo cuando desarmes el cebador.",
+   "arrastra": [
+    "Empaque aplastado → entra aire → ralentí inestable."
+   ],
+   "conecta": [
+    "17",
+    "8"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor», pp. 100-101 del catálogo (pp. 39-40 del PDF), columna C (Colombia)"
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "31": {
+   "nombre": "Tornillos del cebador",
+   "cat": "SCREW-WASHER, 5X12 · 2 piezas",
+   "codigo": "93892-05012-18",
+   "que": "Dos tornillos con arandela que sujetan el [[17|cuerpo del cebador]].",
+   "sirve": "Aprietan el cebador contra su [[25|empaque]].",
+   "sintomas": [
+    "El cebador se mueve o gotea por la unión."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretados de más barren la rosca del cuerpo."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se vuelven a usar con la cabeza sana.",
+   "dif": "media",
+   "cuando": "Revísalos cuando quites el cebador.",
+   "arrastra": [
+    "Tornillo flojo → aire por la unión → ralentí inestable."
+   ],
+   "conecta": [
+    "17",
+    "25"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor», pp. 100-101 del catálogo (pp. 39-40 del PDF), columna C (Colombia)"
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "9": {
+   "nombre": "Válvula de corte de aire",
+   "cat": "VALVE SET, AIR CUT · 1 pieza",
+   "codigo": "16048-KVX-601",
+   "que": "La tapa redonda del costado con su membrana y su resorte adentro; Honda la vende como juego.",
+   "sirve": "Al soltar el acelerador de golpe, el vacío la cierra y corta el aire del ralentí: la mezcla se enriquece un instante y no petardea el escape.",
+   "sintomas": [
+    "Petardea por el escape al soltar el acelerador.",
+    "Ralentí que tarda en bajar."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "La membrana se raja o se endurece."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Con la membrana rajada va el juego nuevo.",
+   "dif": "media",
+   "cuando": "Revísala si petardea al soltar el acelerador.",
+   "arrastra": [
+    "Membrana rajada → no corta el aire → petardeo al soltar."
+   ],
+   "conecta": [
+    "28",
+    "5"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor», pp. 100-101 del catálogo (pp. 39-40 del PDF), columna C (Colombia)"
+    ],
+    [
+     "ap",
+     "Lugar dentro del carburador: según el plano de la fig. E-17-1; el catálogo no dice para qué es."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "28": {
+   "nombre": "Tornillos de la válvula de corte",
+   "cat": "SCREW, PAN, 4X10 · 2 piezas",
+   "codigo": "93500-04010-1H",
+   "que": "Dos tornillos que sujetan la [[9|válvula de corte de aire]] al cuerpo.",
+   "sirve": "Aprietan la tapa parejo contra la membrana.",
+   "sintomas": [
+    "Petardeo al soltar el acelerador."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretados de más barren la rosca."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se vuelven a usar con la cabeza sana.",
+   "dif": "media",
+   "cuando": "Revísalos cuando quites la válvula.",
+   "arrastra": [
+    "Tornillo flojo → la válvula pierde vacío → petardeo."
+   ],
+   "conecta": [
+    "9"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor», pp. 100-101 del catálogo (pp. 39-40 del PDF), columna C (Colombia)"
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "16": {
+   "nombre": "Soporte del cable",
+   "cat": "STAY, WIRE · 1 pieza",
+   "codigo": "16119-KVX-601",
+   "que": "La platina doblada de arriba del cuerpo, con dos [[30|tornillos]]: sostiene la funda del cable del acelerador.",
+   "sirve": "Fija la funda para que el cable abra la mariposa sin juego de más.",
+   "sintomas": [
+    "Acelerador con juego de más o que no vuelve solo."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "Se dobla y el cable queda torcido."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se endereza o se cambia si está doblado.",
+   "dif": "media",
+   "cuando": "Revísalo cuando ajustes el juego del acelerador.",
+   "arrastra": [
+    "Soporte doblado → cable torcido → el acelerador no vuelve solo."
+   ],
+   "conecta": [
+    "30",
+    "13"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor», pp. 100-101 del catálogo (pp. 39-40 del PDF), columna C (Colombia)"
+    ],
+    [
+     "ap",
+     "Lugar dentro del carburador: según el plano de la fig. E-17-1; el catálogo no dice para qué es."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "30": {
+   "nombre": "Tornillos del soporte",
+   "cat": "SCREW, PAN, 5X12 · 2 piezas",
+   "codigo": "93500-05012-1H",
+   "que": "Dos tornillos que sujetan el [[16|soporte del cable]] al cuerpo.",
+   "sirve": "Mantienen firme el soporte.",
+   "sintomas": [
+    "El soporte se mueve."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretados de más barren la rosca."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se vuelven a usar con la cabeza sana.",
+   "dif": "media",
+   "cuando": "Revísalos cuando quites el soporte.",
+   "arrastra": [
+    "Tornillo flojo → el soporte se mueve → el acelerador cambia su juego."
+   ],
+   "conecta": [
+    "16"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor», pp. 100-101 del catálogo (pp. 39-40 del PDF), columna C (Colombia)"
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "11": {
+   "nombre": "Calentador del carburador",
+   "cat": "HEATER ONLY · 1 pieza",
+   "codigo": "16071-KVX-601",
+   "que": "La resistencia eléctrica roscada en el cuerpo, con su [[26|arnés]].",
+   "sirve": "Calienta el cuerpo para que no se forme hielo dentro del paso con aire frío y húmedo.",
+   "sintomas": [
+    "Con frío y humedad, se apaga o falla en ralentí."
+   ],
+   "fallas": [
+    [
+     "eléctrica",
+     "Se quema la resistencia o se suelta el conector."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Se mide con el multímetro; quemado va nuevo.",
+   "dif": "taller",
+   "cuando": "Revísalo si la moto falla solo con frío y humedad.",
+   "arrastra": [
+    "Calentador quemado → hielo en el paso → la moto se apaga en clima frío."
+   ],
+   "conecta": [
+    "26",
+    "21"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor», pp. 100-101 del catálogo (pp. 39-40 del PDF), columna C (Colombia)"
+    ],
+    [
+     "ap",
+     "Lugar dentro del carburador: según el plano de la fig. E-17-1; el catálogo no dice para qué es."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "21": {
+   "nombre": "Collar del calentador",
+   "cat": "COLLAR, SETTING · 1 pieza",
+   "codigo": "16172-KCP-J01",
+   "que": "Un collar pequeño que va con el [[11|calentador]], según el plano.",
+   "sirve": "El catálogo no dice para qué es; por su lugar, asienta el calentador en el cuerpo.",
+   "sintomas": [
+    "Sin síntoma propio."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se pierde al cambiar el calentador."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se vuelve a usar si está sano.",
+   "dif": "media",
+   "cuando": "Revísalo cuando cambies el calentador.",
+   "arrastra": [
+    "Collar perdido → calentador mal asentado → falla en frío."
+   ],
+   "conecta": [
+    "11"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor», pp. 100-101 del catálogo (pp. 39-40 del PDF), columna C (Colombia)"
+    ],
+    [
+     "ap",
+     "Lugar dentro del carburador: según el plano de la fig. E-17-1; el catálogo no dice para qué es."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "26": {
+   "nombre": "Arnés del calentador",
+   "cat": "SUB HARNESS, CARBURETOR HEATER · 1 pieza",
+   "codigo": "32160-KVX-700",
+   "que": "El cable con conector que lleva corriente al [[11|calentador]].",
+   "sirve": "Une el calentador con la instalación eléctrica de la moto.",
+   "sintomas": [
+    "El calentador no calienta."
+   ],
+   "fallas": [
+    [
+     "eléctrica",
+     "Conector sulfatado o cable roto."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Con el cable roto va nuevo; el conector se limpia.",
+   "dif": "media",
+   "cuando": "Revísalo si el calentador no calienta.",
+   "arrastra": [
+    "Conector sulfatado → calentador sin corriente → falla en frío."
+   ],
+   "conecta": [
+    "11"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor», pp. 100-101 del catálogo (pp. 39-40 del PDF), columna C (Colombia)"
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "23": {
+   "nombre": "Manguera de drenaje",
+   "cat": "TUBE · 1 pieza",
+   "codigo": "16196-KYA-B01",
+   "que": "La manguera delgada que baja de la [[4|taza]], con su [[32|abrazadera]].",
+   "sirve": "Lleva la gasolina que drenas, o la que rebosa, lejos del motor.",
+   "sintomas": [
+    "Gotea gasolina sobre el motor."
+   ],
+   "fallas": [
+    [
+     "fatiga",
+     "Se endurece y se raja."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Rajada o dura, va nueva. Motor frío, sin chispas cerca y revisa que no gotee antes de prender.",
+   "dif": "media",
+   "cuando": "Revísala cada vez que limpies el carburador.",
+   "arrastra": [
+    "Manguera rajada → gasolina sobre el motor caliente → riesgo de incendio."
+   ],
+   "conecta": [
+    "4",
+    "32"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor», pp. 100-101 del catálogo (pp. 39-40 del PDF), columna C (Colombia)"
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "32": {
+   "nombre": "Abrazadera de la manguera de drenaje",
+   "cat": "CLIP, TUBE(B8) · 1 pieza",
+   "codigo": "95002-02089",
+   "que": "La abrazadera pequeña de la [[23|manguera de drenaje]].",
+   "sirve": "Sujeta la manguera para que no se salga.",
+   "sintomas": [
+    "La manguera se suelta."
+   ],
+   "fallas": [
+    [
+     "fatiga",
+     "Pierde presión."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Floja, va nueva: es barata.",
+   "dif": "media",
+   "cuando": "Revísala cuando sueltes la manguera.",
+   "arrastra": [
+    "Abrazadera floja → manguera suelta → goteo."
+   ],
+   "conecta": [
+    "23"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor», pp. 100-101 del catálogo (pp. 39-40 del PDF), columna C (Colombia)"
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "24": {
+   "nombre": "Manguera de ventilación",
+   "cat": "TUBE COMP., AIR VENT · 1 pieza",
+   "codigo": "16197-KVC-A01",
+   "que": "La manguera que sale de arriba del cuerpo, con su [[33|abrazadera]].",
+   "sirve": "Deja respirar la taza para que la gasolina baje pareja.",
+   "sintomas": [
+    "Se ahoga o falla al subir el ritmo."
+   ],
+   "fallas": [
+    [
+     "fatiga",
+     "Se tapa o se dobla."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Tapada o rajada, va nueva.",
+   "dif": "media",
+   "cuando": "Revísala cada vez que limpies el carburador.",
+   "arrastra": [
+    "Manguera doblada → la taza no respira → mezcla que cambia."
+   ],
+   "conecta": [
+    "33",
+    "13"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor», pp. 100-101 del catálogo (pp. 39-40 del PDF), columna C (Colombia)"
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "33": {
+   "nombre": "Abrazadera de la manguera de ventilación",
+   "cat": "CLIP, TUBE(B10) · 1 pieza",
+   "codigo": "95002-02100",
+   "que": "La abrazadera pequeña de la [[24|manguera de ventilación]].",
+   "sirve": "Sujeta la manguera para que no se salga.",
+   "sintomas": [
+    "La manguera se suelta."
+   ],
+   "fallas": [
+    [
+     "fatiga",
+     "Pierde presión."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Floja, va nueva: es barata.",
+   "dif": "media",
+   "cuando": "Revísala cuando sueltes la manguera.",
+   "arrastra": [
+    "Abrazadera floja → manguera suelta → la taza no respira bien."
+   ],
+   "conecta": [
+    "24"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Catálogo de partes Honda CB125F (GLH125SH), fig. E-17-1 «Carburetor», pp. 100-101 del catálogo (pp. 39-40 del PDF), columna C (Colombia)"
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  }
+ },
+ "cadenas": [
+  {
+   "t": "Membrana del pistón con un poro",
+   "p": [
+    [
+     "15",
+     "La membrana reseca se abre y el vacío de la cámara se escapa por ahí."
+    ],
+    [
+     "2",
+     "El pistón no levanta la aguja: el pulverizador queda casi tapado al abrir el acelerador."
+    ],
+    [
+     "34",
+     "El boquerel de alta no alcanza a mandar: la moto no pasa de media y se ahoga a fondo."
+    ]
+   ]
+  },
+  {
+   "t": "Punta del flotador gastada",
+   "p": [
+    [
+     "18",
+     "Con los años la punta de caucho se marca y no sella contra su asiento."
+    ],
+    [
+     "3",
+     "El flotador sube y empuja, pero la gasolina sigue entrando: la taza rebosa."
+    ],
+    [
+     "23",
+     "Lo que sobra sale por la [[23|manguera de drenaje]] y puede caer sobre el motor caliente: riesgo de incendio."
+    ]
+   ]
+  },
+  {
+   "t": "Estrangulador olvidado",
+   "p": [
+    [
+     "8",
+     "Arrancas en frío y sales sin cerrar la palanca del estrangulador."
+    ],
+    [
+     "17",
+     "El cebador sigue mandando mezcla rica por su paso aparte, con el motor ya caliente."
+    ],
+    [
+     "13",
+     "La moto gasta más, se ahoga en ralentí y la bujía se llena de hollín."
+    ]
+   ]
+  }
+ ],
+ "cuando": [
+  {
+   "que": "Cambiar el filtro de aire",
+   "plazo": "Cada 16.000 km",
+   "detalle": "En zonas húmedas o con polvo, antes: un filtro tapado deja la mezcla rica.",
+   "cuando": "<b>Cada 16.000 km</b>. En zonas húmedas o con polvo, antes: un filtro tapado deja la mezcla rica.",
+   "fuente": "Manual del propietario Honda CB125F Twister (español), copia entregada por el usuario, cuadro de mantenimiento (pág. 35-36 del manual; columnas 1.000 / 4.000 … 24.000 km, anual y sustitución normal; círculo gris = revisar, figura oscura = cambiar), fila 'Filtro de aire' (cambiar a los 16.000 km); consultado el 14-nov-2026 <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "filtro-aire"
+  },
+  {
+   "que": "Cambiar la bujía",
+   "plazo": "Cada 8.000 km",
+   "detalle": "Revísala a los 4.000: negra de hollín avisa mezcla rica.",
+   "cuando": "<b>Cada 8.000 km</b>. Revísala a los 4.000: negra de hollín avisa mezcla rica.",
+   "fuente": "Manual del propietario Honda CB125F Twister (español), copia entregada por el usuario, cuadro de mantenimiento (pág. 35-36 del manual; columnas 1.000 / 4.000 … 24.000 km, anual y sustitución normal; círculo gris = revisar, figura oscura = cambiar), fila 'Bujía' (revisar a los 4.000, 12.000 y 20.000 km; cambiar a los 8.000, 16.000 y 24.000); consultado el 14-nov-2026 <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "bujia"
+  },
+  {
+   "que": "Revisar el ralentí",
+   "plazo": "1.400 ± 100 rpm",
+   "detalle": "Con el motor caliente; el plazo va en el cuadro del manual.",
+   "cuando": "<b>1.400 ± 100 rpm</b>, con el motor caliente. El manual lo trae en su cuadro de mantenimiento; el plazo no lo pudimos leer.",
+   "fuente": "Manual del propietario Honda CB125F Twister (español), copia entregada por el usuario: especificaciones (p. 115 del PDF) y fila «Velocidad de ralentí» del programa de mantenimiento (p. 45 del PDF) <span class=\"esq-s-ok\">Seguro</span>"
+  },
+  {
+   "que": "Limpiar el carburador",
+   "plazo": "Si prende mal o se apaga",
+   "detalle": "En taller; antes, si la moto estuvo parada más de un mes.",
+   "cuando": "<b>Si prende mal o se apaga</b>. En taller; antes, si la moto estuvo parada más de un mes.",
+   "fuente": "Práctica de taller: el manual del propietario no le pone plazo. <span class=\"esq-s-ap\">Aprox.</span>"
+  }
+ ],
+ "sujeta": {
+  "27": [
+   "14",
+   "10",
+   "15",
+   "7",
+   "2"
+  ],
+  "14": [
+   "10",
+   "15"
+  ],
+  "15": [
+   "7",
+   "2"
+  ],
+  "7": [
+   "2"
+  ],
+  "29": [
+   "4",
+   "19",
+   "3",
+   "18",
+   "34",
+   "20",
+   "22"
+  ],
+  "4": [
+   "3",
+   "18",
+   "34",
+   "20",
+   "22"
+  ],
+  "3": [
+   "18"
+  ],
+  "31": [
+   "17",
+   "25",
+   "8"
+  ],
+  "17": [
+   "8"
+  ],
+  "28": [
+   "9"
+  ],
+  "30": [
+   "16"
+  ]
+ },
+ "v2": {
+  "grupos": [
+   {
+    "id": "cuerpo",
+    "nombre": "Cuerpo, mangueras y soporte del cable",
+    "corto": "Cuerpo",
+    "piezas": [
+     "13",
+     "23",
+     "32",
+     "24",
+     "33",
+     "16",
+     "30"
+    ],
+    "torn": [],
+    "pasos": [
+     0,
+     1
+    ],
+    "marca": [
+     330,
+     336
+    ]
+   },
+   {
+    "id": "tapa",
+    "nombre": "Tapa y resorte",
+    "corto": "Tapa",
+    "piezas": [
+     "14",
+     "27",
+     "10"
+    ],
+    "torn": [],
+    "pasos": [
+     2
+    ],
+    "marca": [
+     430,
+     150
+    ]
+   },
+   {
+    "id": "piston",
+    "nombre": "Pistón de vacío y aguja",
+    "corto": "Pistón",
+    "piezas": [
+     "15b",
+     "15",
+     "7",
+     "2"
+    ],
+    "torn": [],
+    "pasos": [
+     3,
+     4
+    ],
+    "marca": [
+     520,
+     199
+    ]
+   },
+   {
+    "id": "taza",
+    "nombre": "Taza, flotador y boquereles",
+    "corto": "Taza",
+    "piezas": [
+     "4",
+     "19",
+     "29",
+     "12",
+     "3",
+     "18",
+     "34",
+     "20",
+     "22"
+    ],
+    "torn": [],
+    "pasos": [
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "id": "ajuste",
+    "nombre": "Tornillos de mezcla y ralentí",
+    "corto": "Ajuste",
+    "piezas": [
+     "5",
+     "6"
+    ],
+    "torn": [],
+    "pasos": [
+     8
+    ]
+   },
+   {
+    "id": "cebador",
+    "nombre": "Cebador",
+    "corto": "Cebador",
+    "piezas": [
+     "17",
+     "8",
+     "25",
+     "31"
+    ],
+    "torn": [],
+    "pasos": [
+     9
+    ]
+   },
+   {
+    "id": "corte",
+    "nombre": "Válvula de corte de aire",
+    "corto": "Corte de aire",
+    "piezas": [
+     "9",
+     "28"
+    ],
+    "torn": [],
+    "pasos": [
+     10
+    ]
+   },
+   {
+    "id": "calentador",
+    "nombre": "Calentador y su arnés",
+    "corto": "Calentador",
+    "piezas": [
+     "11",
+     "21",
+     "26"
+    ],
+    "torn": [],
+    "pasos": [
+     0,
+     10
+    ]
+   }
+  ],
+  "con3d": [
+   "15",
+   "2",
+   "34"
+  ],
+  "toqueExtra": [
+   "18"
+  ],
+  "inicio": "Piezas del carburador"
+ },
+ "carcasas": [
+  {
+   "id": "13",
+   "transparente": 0.3,
+   "rayosx": 0.2
+  },
+  {
+   "id": "4",
+   "transparente": 0.3,
+   "rayosx": 0.2
+  },
+  {
+   "id": "14",
+   "transparente": 0.3,
+   "rayosx": 0.2
+  }
+ ],
+ "perfiles": {
+  "campana13": [
+   [
+    0,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    12,
+    33
+   ],
+   [
+    17,
+    33
+   ],
+   [
+    17,
+    37
+   ],
+   [
+    0,
+    37
+   ]
+  ],
+  "aguja18": [
+   [
+    0,
+    0
+   ],
+   [
+    0.4,
+    0
+   ],
+   [
+    1.6,
+    22
+   ],
+   [
+    1.6,
+    32
+   ],
+   [
+    0,
+    32
+   ]
+  ],
+  "chicle10": [
+   [
+    0,
+    0
+   ],
+   [
+    3.5,
+    0
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    7
+   ],
+   [
+    2.5,
+    7
+   ],
+   [
+    2.5,
+    22
+   ],
+   [
+    0,
+    22
+   ]
+  ]
+ },
+ "pendientes": [
+  "Nivel del flotador, vueltas del tornillo de mezcla y aprietes: falta el manual de servicio de la CB 125F.",
+  "Plazo de la revisión del ralentí: el cuadro de mantenimiento del manual (p. 45 del PDF) es gráfico y no se pudo leer el kilometraje.",
+  "Función exacta del collar (21), según el plano junto al calentador.",
+  "El catálogo no vende la membrana aparte del pistón de vacío (15): confirmar con un concesionario Honda."
+ ],
+ "hermana": "apache-carburador",
+ "remapeo": {
+  "desde": "apache-carburador",
+  "mapa": {
+   "1A": "13",
+   "2": "27",
+   "3": "14",
+   "4": "10",
+   "6": "7",
+   "11": "2",
+   "13": "15",
+   "26": "34",
+   "27": "22",
+   "23": "20",
+   "22": "5",
+   "30": "6",
+   "31": "18",
+   "32": "3",
+   "36": "4",
+   "35": "19",
+   "38": "29",
+   "39": "23",
+   "40": "24",
+   "5": "x5",
+   "7": "x7",
+   "12": "x12",
+   "14": "x14",
+   "15": "x15",
+   "19": "x19",
+   "20": "x20",
+   "24": "x24",
+   "29": "x29",
+   "34": "x34",
+   "37": "x37"
+  }
+ },
+ "kits": {
+  "1": [
+   "19",
+   "25",
+   "12"
+  ]
+ }
+}

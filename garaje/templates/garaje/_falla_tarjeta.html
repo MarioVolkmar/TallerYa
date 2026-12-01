@@ -1,0 +1,26 @@
+{# Una tarjeta de falla; la incluye _fallas_frecuentes.html #}
+<details class="falla falla--{{ f.gravedad }}{% if f.toca %} falla--toca{% endif %}">
+  <summary>
+    <span class="falla-gravedad">{{ f.gravedad_texto }}</span>
+    <span class="falla-titulo">{{ f.titulo }}</span>
+    <span class="falla-nivel">{{ f.nivel_texto }}</span>
+    {% if f.severo %}<span class="falla-plan falla-plan--toca">Uso severo: revísalo más seguido</span>{% endif %}
+    {% if f.alertas %}<span class="falla-plan{% if f.toca %} falla-plan--toca{% endif %}">En tu agenda: {% for a in f.alertas %}{{ a.nombre }} ({% if a.urgente %}requiere atención{% else %}próximo{% endif %}){% if not forloop.last %} · {% endif %}{% endfor %}</span>{% endif %}
+  </summary>
+  <div class="falla-cuerpo">
+    <p><strong>Cómo lo notas:</strong> {{ f.sintoma }}</p>
+    <p><strong>Causa usual:</strong> {{ f.causa }}</p>
+    <p><strong>Qué hacer:</strong> {{ f.que_hacer }}</p>
+    {% if f.costo %}<p><strong>Cuánto cuesta:</strong> {{ f.costo }}</p>{% endif %}
+    <p class="falla-alcance">{% if f.nivel == "modelo" %}Reportado por dueños de este modelo.{% elif f.nivel == "motor" %}Reportado por dueños de la {{ fallas.familia.nombre }}, de motor emparentado con el de la tuya.{% else %}Común en motos de este tipo; no es un reporte propio de esta línea.{% endif %}</p>
+    <div class="falla-acciones">
+      {% if f.url_diagnostico %}<a class="btn btn-lava text-xs px-4 py-2.5 falla-boton" href="{{ f.url_diagnostico }}">¿Te está pasando?</a>{% endif %}
+      {% if foro_activo %}<a class="falla-enlace" href="{% url 'foro:preguntar' %}">Preguntar en el foro</a>{% endif %}
+      {% if f.alertas %}<a class="falla-enlace" href="#plan">Ver en la agenda</a>{% endif %}
+      {% if f.en_despiece %}<a class="falla-enlace" href="#despiece">Ver la pieza</a>{% endif %}
+      {% if f.url_funciona %}<a class="falla-enlace" href="{{ f.url_funciona }}">Ver cómo funciona</a>{% endif %}
+      {% if f.url_taller %}<a class="falla-enlace" href="{{ f.url_taller }}">Talleres que lo atienden</a>{% endif %}
+      {% if f.url_domicilio %}<a class="falla-enlace" href="{{ f.url_domicilio }}">Mecánico a domicilio</a>{% endif %}
+    </div>
+  </div>
+</details>

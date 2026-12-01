@@ -51,15 +51,31 @@ def leer_figuras(pdf):
     """Devuelve {figura: {"titulo", "pagina", "filas": [...]}} recorriendo todo el PDF."""
     figuras = {}
     for pagina in pdf:
-        palabras = pagina.get_text("words")
+        palabras = _palabras_derechas(pagina)
         texto = " ".join(w[4] for w in palabras[:12])
-        m = re.match(r"FIG\.\s+(\d+)\s+(.+?)\s+REF\.", texto)
+        m = re.match(r"(?:\d+\s+)?FIG\.\s+(\d+)\s+(.+?)\s+REF\.", texto)
         if not m:
             continue
         numero = str(int(m.group(1)))
         fig = figuras.setdefault(numero, {"titulo": m.group(2).strip(), "pagina": pagina.number, "filas": []})
         fig["filas"].extend(_filas(palabras))
     return figuras
+
+
+def _palabras_derechas(pagina):
+    """Palabras de la página. Si la página trae /Rotate (Libero 125, 1BV3), get_text da coordenadas sin girar: se giran
+    como se ve impresa, se ordenan por renglón y se corren en x para que «REF.» caiga donde las columnas COL_*
+    (medidas sobre catálogos sin giro) la esperan."""
+    palabras = pagina.get_text("words")
+    if not pagina.rotation:
+        return palabras
+    import pymupdf
+    giro = pagina.rotation_matrix
+    palabras = [tuple(pymupdf.Rect(w[:4]) * giro) + tuple(w[4:]) for w in palabras]
+    palabras.sort(key=lambda w: (round(w[1]), w[0]))
+    ref = next((w for w in palabras if w[4].upper().startswith("REF")), None)
+    dx = COL_REF[0] + 10 - ref[0] if ref else 0
+    return [(w[0] + dx, w[1], w[2] + dx) + tuple(w[3:]) for w in palabras]
 
 
 def _filas(palabras):
@@ -155,6 +171,9 @@ def _filas_auteco(palabras, enc):
         textos = [w[4] for w in fila]
         if re.fullmatch(r"\d{1,3}", textos[0]) and len(textos) > 2:
             ref, resto = int(textos[0]), fila[1:]
+        elif re.fullmatch(r"\d{1,3}[A-Z]", textos[0]) and len(textos) > 2 and re.search(r"\d", textos[1]):
+            # Subreferencia «14A 20021972 BATERÍA…» (otra versión de la pieza 14): «14A» no es el código
+            ref, resto = int(textos[0][:-1]), fila[1:]
         elif ref_anterior is not None and re.search(r"\d", textos[0]) and len(textos) > 1:
             ref, resto = ref_anterior, fila
         else:
@@ -204,7 +223,14 @@ def _imagen(documento, fig, formato):
     if "imagen" in fig:  # formatos de garaje/despiece_lectores.py: el lector sabe dónde está el dibujo
         return fig["imagen"]()
     if formato == "yamaha":
-        imagenes = documento[fig["pagina"]].get_images()
+        pagina = documento[fig["pagina"]]
+        if pagina.rotation and pagina.get_images():
+            # Libero 125 (1BV3): página girada con dibujo CCITT; extraído sale en negativo. Se renderiza tal como se ve.
+            import pymupdf
+            zona = pymupdf.Rect(pagina.get_image_info()[0]["bbox"]) * pagina.rotation_matrix
+            pix = pagina.get_pixmap(matrix=pymupdf.Matrix(4, 4), clip=zona, colorspace=pymupdf.csGRAY)
+            return {"image": pix.tobytes("png"), "width": pix.width, "height": pix.height, "ext": "png"}
+        imagenes = pagina.get_images()
         return documento.extract_image(imagenes[0][0]) if imagenes else None
     import pymupdf
     paginas = fig.get("paginas") or [fig["pagina"]]
@@ -509,6 +535,8 @@ class Command(BaseCommand):
             fila = filas.get((str(parte.ref), parte.codigo)) or {"descripcion": parte.descripcion}
             if parte.codigo in item.get("descripciones", {}):
                 parte.descripcion = item["descripciones"][parte.codigo]
+                if fila.get("espanol") and fila.get("espanol") == fila.get("descripcion"):   # catálogos en español: como al importar
+                    fila = {**fila, "espanol": parte.descripcion}
             clave = tarea_para(item.get("reglas", {}), parte.descripcion, fila.get("espanol", ""))
             parte.tarea = tareas.get(clave) if clave else None
             parte.nombre_es = (nombre_por_sistema(lamina.diagrama, parte.descripcion)

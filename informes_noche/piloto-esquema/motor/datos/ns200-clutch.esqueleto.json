@@ -1,0 +1,1081 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · lámina 17",
+  "titulo": "Clutch · ns200",
+  "aviso": "Prototipo local. Dibujos propios."
+ },
+ "visor": {
+  "titulo": "Clutch",
+  "sub": "Lámina 17 · 16 piezas"
+ },
+ "textos": {
+  "pestanasAria": "Vistas de la lámina",
+  "laminaAria": "Dibujo de la lámina 17",
+  "introFunciona": "",
+  "introCadenas": "",
+  "introCuando": ""
+ },
+ "pie": "",
+ "encuadreArmado": [
+  0,
+  0,
+  900,
+  700
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 470 560",
+  "vbEscritorio": "0 0 900 320",
+  "pasos": []
+ },
+ "fuentes": {
+  "seguro": [],
+  "aproximado": [],
+  "lista": []
+ },
+ "comun": {
+  "atras": [
+   0.5,
+   -0.32
+  ],
+  "colores": {}
+ },
+ "lamina": "ns200-clutch",
+ "moto": "ns200",
+ "figura": 17,
+ "catalogo": "ns200",
+ "intervalos": "auteco_bajaj_pulsar_ns_200",
+ "arte": "ns200-clutch",
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "6A",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15"
+ ],
+ "nombres": {
+  "1": "Clutch completo",
+  "2": "Buje corona clutch",
+  "3": "Kit corona y piñon primario",
+  "4": "Arandela corona clutch",
+  "5": "Porta resortes clutch (porta resortes clutch)",
+  "6": "Disco clutch (porta resortes clutch)",
+  "6A": "Disco clutch (porta resortes clutch, otro)",
+  "7": "Disco separador clutch",
+  "8": "Corona interna clutch",
+  "9": "Resorte clutch",
+  "10": "Porta resortes clutch (corona interna clutch)",
+  "11": "Tornillo 6x22",
+  "12": "Arandela piñon primario",
+  "13": "Tuerca clutch",
+  "14": "Rodamiento bolas",
+  "15": "Piñon primario"
+ },
+ "ordenChips": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "6A",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15"
+ ],
+ "ocultas": [],
+ "piezas": [
+  {
+   "id": "1",
+   "n": "1",
+   "anc": [
+    70,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "anc": [
+    210,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "buje",
+   "p": {
+    "r": 9,
+    "ri": 5,
+    "largo": 18,
+    "x": 210,
+    "y": 90
+   }
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "anc": [
+    350,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm",
+   "comun": "pinon",
+   "p": {
+    "r": 40,
+    "dientes": 15,
+    "x": 350,
+    "y": 90
+   }
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "anc": [
+    410,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "arandela",
+   "p": {
+    "r": 12,
+    "ri": 6,
+    "x": 410,
+    "y": 90
+   }
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "anc": [
+    490,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "anc": [
+    550,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "placa",
+   "p": {
+    "contorno": [
+     [
+      -24,
+      -16
+     ],
+     [
+      24,
+      -16
+     ],
+     [
+      24,
+      16
+     ],
+     [
+      -24,
+      16
+     ]
+    ],
+    "huecos": [
+     [
+      0,
+      0,
+      9
+     ]
+    ],
+    "x": 550,
+    "y": 90
+   }
+  },
+  {
+   "id": "6A",
+   "n": "6A",
+   "anc": [
+    490,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "placa",
+   "p": {
+    "contorno": [
+     [
+      -24,
+      -16
+     ],
+     [
+      24,
+      -16
+     ],
+     [
+      24,
+      16
+     ],
+     [
+      -24,
+      16
+     ]
+    ],
+    "huecos": [
+     [
+      0,
+      0,
+      9
+     ]
+    ],
+    "x": 490,
+    "y": 145
+   }
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "anc": [
+    550,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "placa",
+   "p": {
+    "contorno": [
+     [
+      -24,
+      -16
+     ],
+     [
+      24,
+      -16
+     ],
+     [
+      24,
+      16
+     ],
+     [
+      -24,
+      16
+     ]
+    ],
+    "huecos": [
+     [
+      0,
+      0,
+      9
+     ]
+    ],
+    "x": 550,
+    "y": 145
+   }
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "anc": [
+    630,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm",
+   "comun": "pinon",
+   "p": {
+    "r": 40,
+    "dientes": 15,
+    "x": 630,
+    "y": 90
+   }
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "anc": [
+    690,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "resorte",
+   "p": {
+    "r": 9,
+    "largo": 36,
+    "x": 690,
+    "y": 90
+   }
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "anc": [
+    630,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "11",
+   "n": "11",
+   "anc": [
+    630,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 10,
+    "largo": 40,
+    "d": 10,
+    "x": 630,
+    "y": 200
+   }
+  },
+  {
+   "id": "12",
+   "n": "12",
+   "anc": [
+    690,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "arandela",
+   "p": {
+    "r": 12,
+    "ri": 6,
+    "x": 690,
+    "y": 200
+   }
+  },
+  {
+   "id": "13",
+   "n": "13",
+   "anc": [
+    630,
+    255
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tuerca",
+   "p": {
+    "r": 12,
+    "x": 630,
+    "y": 255
+   }
+  },
+  {
+   "id": "14",
+   "n": "14",
+   "anc": [
+    690,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "rodamiento",
+   "p": {
+    "r": 18,
+    "ri": 9,
+    "x": 690,
+    "y": 145
+   }
+  },
+  {
+   "id": "15",
+   "n": "15",
+   "anc": [
+    770,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm",
+   "comun": "pinon",
+   "p": {
+    "r": 40,
+    "dientes": 15,
+    "x": 770,
+    "y": 90
+   }
+  }
+ ],
+ "pasos": [
+  {
+   "t": "<b>Clutch completo.</b> (texto del paso)",
+   "m": {
+    "1": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Buje corona clutch.</b> (texto del paso)",
+   "m": {
+    "2": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Kit corona y piñon primario.</b> (texto del paso)",
+   "m": {
+    "3": [
+     0,
+     0
+    ],
+    "4": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Porta resortes clutch.</b> (texto del paso)",
+   "m": {
+    "5": [
+     0,
+     0
+    ],
+    "6": [
+     0,
+     0
+    ],
+    "6A": [
+     0,
+     0
+    ],
+    "7": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Corona interna clutch.</b> (texto del paso)",
+   "m": {
+    "8": [
+     0,
+     0
+    ],
+    "9": [
+     0,
+     0
+    ],
+    "10": [
+     0,
+     0
+    ],
+    "14": [
+     0,
+     0
+    ],
+    "11": [
+     0,
+     0
+    ],
+    "12": [
+     0,
+     0
+    ],
+    "13": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Piñon primario.</b> (texto del paso)",
+   "m": {
+    "15": [
+     0,
+     0
+    ]
+   }
+  }
+ ],
+ "textoArmado": "",
+ "fichas": {
+  "1": {
+   "nombre": "Clutch completo",
+   "cat": "Clutch Completo · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo ns200, fig. 17."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "DT551400"
+  },
+  "2": {
+   "nombre": "Buje corona clutch",
+   "cat": "Buje Corona Clutch · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo ns200, fig. 17."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "JG551427"
+  },
+  "3": {
+   "nombre": "Kit corona y piñon primario",
+   "cat": "Kit Corona y Piñon primario · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo ns200, fig. 17."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "36DT0033"
+  },
+  "4": {
+   "nombre": "Arandela corona clutch",
+   "cat": "Arandela Corona Clutch · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo ns200, fig. 17."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "JG551428"
+  },
+  "5": {
+   "nombre": "Porta resortes clutch (porta resortes clutch)",
+   "cat": "Porta Resortes Clutch · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo ns200, fig. 17."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "DT551402"
+  },
+  "6": {
+   "nombre": "Disco clutch (porta resortes clutch)",
+   "cat": "Disco Clutch · 4 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo ns200, fig. 17."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "JG551448"
+  },
+  "6A": {
+   "nombre": "Disco clutch (porta resortes clutch, otro)",
+   "cat": "Disco Clutch · 2 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo ns200, fig. 17."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "JG551455"
+  },
+  "7": {
+   "nombre": "Disco separador clutch",
+   "cat": "Disco Separador Clutch · 5 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo ns200, fig. 17."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "DT551408"
+  },
+  "8": {
+   "nombre": "Corona interna clutch",
+   "cat": "Corona Interna Clutch · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo ns200, fig. 17."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "DT551401"
+  },
+  "9": {
+   "nombre": "Resorte clutch",
+   "cat": "Resorte Clutch · 4 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo ns200, fig. 17."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "DT551403"
+  },
+  "10": {
+   "nombre": "Porta resortes clutch (corona interna clutch)",
+   "cat": "Porta Resortes Clutch · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo ns200, fig. 17."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "JG551443"
+  },
+  "11": {
+   "nombre": "Tornillo 6x22",
+   "cat": "Tornillo 6x22 · 4 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo ns200, fig. 17."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "JG551451"
+  },
+  "12": {
+   "nombre": "Arandela piñon primario",
+   "cat": "Arandela Piñon Primario · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo ns200, fig. 17."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "JL551407"
+  },
+  "13": {
+   "nombre": "Tuerca clutch",
+   "cat": "Tuerca Clutch · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo ns200, fig. 17."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "DH101648"
+  },
+  "14": {
+   "nombre": "Rodamiento bolas",
+   "cat": "Rodamiento Bolas · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo ns200, fig. 17."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "JG551423"
+  },
+  "15": {
+   "nombre": "Piñon primario",
+   "cat": "Piñon Primario · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo ns200, fig. 17."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "JG551216"
+  }
+ },
+ "cadenas": [],
+ "cuando": [
+  {
+   "que": "Aceite",
+   "cuando": "Cada <b>5.000 km</b>.",
+   "fuente": "Owner's Manual Bajaj Pulsar NS200 BS VI (Doc. 71120193, feb-2023), Bajaj Auto India, cuadro de mantenimiento y sección de aceite; consultado el 14-nov-2026 <span class=\"esq-s-ap\">Aproximado</span>",
+   "tarea": "aceite"
+  }
+ ],
+ "sujeta": {},
+ "v2": {
+  "grupos": [
+   {
+    "id": "clutch-complet",
+    "nombre": "Clutch completo",
+    "piezas": [
+     "1"
+    ],
+    "torn": [],
+    "pasos": [
+     0
+    ]
+   },
+   {
+    "id": "buje-corona-cl",
+    "nombre": "Buje corona clutch",
+    "piezas": [
+     "2"
+    ],
+    "torn": [],
+    "pasos": [
+     1
+    ]
+   },
+   {
+    "id": "kit-corona-y-p",
+    "nombre": "Kit corona y piñon primario",
+    "piezas": [
+     "3"
+    ],
+    "torn": [
+     {
+      "nombre": "Arandela corona clutch",
+      "corto": "Arandela",
+      "ids": [
+       "4"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     2
+    ]
+   },
+   {
+    "id": "porta-resortes",
+    "nombre": "Porta resortes clutch",
+    "piezas": [
+     "5",
+     "6",
+     "6A",
+     "7"
+    ],
+    "torn": [],
+    "pasos": [
+     3
+    ]
+   },
+   {
+    "id": "corona-interna",
+    "nombre": "Corona interna clutch",
+    "piezas": [
+     "8",
+     "9",
+     "10",
+     "14"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillo 6x22s",
+      "corto": "Tornillo",
+      "ids": [
+       "11"
+      ],
+      "cant": 4
+     },
+     {
+      "nombre": "Arandela piñon primario",
+      "corto": "Arandela",
+      "ids": [
+       "12"
+      ],
+      "cant": 1
+     },
+     {
+      "nombre": "Tuerca clutch",
+      "corto": "Tuerca",
+      "ids": [
+       "13"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     4
+    ]
+   },
+   {
+    "id": "pinon-primario",
+    "nombre": "Piñon primario",
+    "piezas": [
+     "15"
+    ],
+    "torn": [],
+    "pasos": [
+     5
+    ]
+   }
+  ],
+  "con3d": [],
+  "toqueExtra": [],
+  "inicio": "Piezas: clutch"
+ }
+}

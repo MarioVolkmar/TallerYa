@@ -246,6 +246,7 @@ button.boton-google { cursor: pointer; }
 .mc-texto { flex: 1; min-width: 0; display: grid; gap: .1rem; }
 .mc-texto strong { font-size: .92rem; font-weight: 700; color: var(--crema); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .mc-texto small { font-size: .74rem; color: #9ba2a4; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@media (max-width: 767px) { .mc-texto small { white-space: normal; } }
 .mc-vacio { display: grid; gap: .2rem; padding: 1rem 1.1rem; border-radius: 16px; border: 1px dashed rgba(255, 255, 255, .15); }
 .mc-vacio:hover { border-color: var(--lava); }
 .mc-vacio strong { color: var(--crema); }

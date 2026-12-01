@@ -1,0 +1,2350 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · lámina 6",
+  "titulo": "Clutch · TVS Sport 100",
+  "aviso": "Prototipo local. Dibujos propios. Es la figura 6 del catálogo, versión AHO (la vigente; las piezas sin «A» son de la versión anterior): solo el clutch; la tapa derecha del motor, con el brazo del clutch, va en la figura 5."
+ },
+ "visor": {
+  "titulo": "Clutch",
+  "sub": "Lámina 6 · 14 números"
+ },
+ "textos": {
+  "pestanasAria": "Qué ver del clutch",
+  "laminaAria": "Dibujo del clutch de la TVS Sport 100 en el eje de la caja: campana, portadiscos, discos, placa de presión, resortes, presionador y el empujador que los separa. Cada número abre la ficha de su pieza.",
+  "introFunciona": "Del ralentí a la moto andando en cinco pasos. A la izquierda, el clutch cortado; a la derecha, el cigüeñal moviendo la campana, el eje de la caja adentro y cuánto aprietas la palanca.",
+  "introCadenas": "En el clutch una pieza mal cuidada carga a las demás. Toca un número para ver la pieza en el dibujo.",
+  "introCuando": "Lo que pide el manual de usuario de la Sport 100 y lo que conviene revisar en el taller."
+ },
+ "pie": "Dibujo propio de TallerYa a partir del catálogo de partes TVS Sport 100 ELS/KLS de Auteco (fig. 6). Prototipo local.",
+ "encuadreArmado": [
+  226,
+  170,
+  432,
+  336
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 470 580",
+  "vbEscritorio": "0 0 900 320",
+  "pasos": [
+   {
+    "t": "<b>1 · Ralentí en neutro.</b> Con la palanca suelta, los resortes aprietan los discos. El cigüeñal mueve la campana y esta mueve el eje de la caja; en neutro, la rueda no se mueve.",
+    "s": {
+     "palanca": 0,
+     "luz": "0 mm",
+     "patina": false,
+     "marcha": "Neutro",
+     "corona": "lento",
+     "caja": "lento",
+     "estado": "Pegado: todo gira junto"
+    }
+   },
+   {
+    "t": "<b>2 · Aprietas la palanca.</b> El cable gira el brazo del clutch en la tapa, el empujador empuja el presionador y la placa de presión se aleja: los discos se separan y el eje de la caja se queda quieto.",
+    "s": {
+     "palanca": 1,
+     "luz": "≈1 mm",
+     "patina": false,
+     "marcha": "Neutro",
+     "corona": "lento",
+     "caja": "quieto",
+     "estado": "Suelto: eje quieto"
+    }
+   },
+   {
+    "t": "<b>3 · Metes primera.</b> Con los discos sueltos el eje está quieto y el cambio entra sin golpe. Si suena «clac» fuerte, el clutch está arrastrando.",
+    "s": {
+     "palanca": 1,
+     "luz": "≈1 mm",
+     "patina": false,
+     "marcha": "Primera",
+     "corona": "lento",
+     "caja": "quieto",
+     "estado": "Suelto: listo para salir"
+    }
+   },
+   {
+    "t": "<b>4 · Sueltas despacio.</b> En el punto de fricción los discos se rozan y patinan un poco: el eje arranca despacio y la moto sale suave. Aquí es donde más se gastan.",
+    "s": {
+     "palanca": 0.45,
+     "luz": "casi 0",
+     "patina": true,
+     "marcha": "Primera",
+     "corona": "lento",
+     "caja": "lento",
+     "estado": "Patina: la moto arranca"
+    }
+   },
+   {
+    "t": "<b>5 · Palanca suelta.</b> Los resortes aprietan del todo: el eje gira con la campana y toda la fuerza va a la rueda.",
+    "s": {
+     "palanca": 0,
+     "luz": "0 mm",
+     "patina": false,
+     "marcha": "Tercera",
+     "corona": "",
+     "caja": "",
+     "estado": "Pegado: la moto anda"
+    }
+   }
+  ]
+ },
+ "fuentes": {
+  "seguro": [
+   "Números, nombres, códigos y cantidades de las 14 piezas: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 6 «Clutch» (p. 21), versión AHO.",
+   "Medida de la balinera (12 × 28 × 8 mm) y del tornillo (M6 × 25): descripción del catálogo, fig. 6.",
+   "Aceite SAE 20W-50 (JASO MA2, API SL), 900 ml al cambiarlo, cada 5.000 km; discos del clutch: revisar en cada servicio y cambiar si hace falta a los 20.000 km; juego libre de la palanca 10 - 15 mm: Manual de usuario TVS Sport 100 ELS (Auteco, V3), pp. 35, 38, 42 y 43."
+  ],
+  "aproximado": [
+   "Proporciones, vista y orden del dibujo: deducidos del plano del catálogo, en vista caballera con el eje de la caja hacia ti; el arte parte de otro clutch TallerYa del mismo tipo.",
+   "Orden interno (placa de presión adentro, portadiscos y presionador afuera, buje dentro de la campana y arandelas detrás de ella): deducido del plano y de la práctica de taller.",
+   "Torques, largo libre de los resortes y espesor de los discos: no están en el manual de usuario; van como «manual de servicio»."
+  ],
+  "lista": [
+   "Catálogo de partes TVS Sport 100 ELS/KLS, Auteco, nov. 2026 (manual_despiece/tvs-sport-100, solo local).",
+   "Manual de usuario TVS Sport 100 ELS (Auteco, V3), 15-ago-2025 (solo local)."
+  ]
+ },
+ "comun": {
+  "atras": [
+   -0.5,
+   -0.32
+  ],
+  "sombra": "url(#akSombra)",
+  "colores": {
+   "acero": "url(#akAcero)",
+   "cromo": "url(#akCromo)",
+   "rosca": "url(#akRosca)",
+   "plast": "url(#akPlast)",
+   "estrias": "url(#akEstrias)",
+   "fric": "url(#akFric)"
+  }
+ },
+ "lamina": "sport100-clutch",
+ "moto": "tvs-sport100",
+ "figura": 6,
+ "catalogo": "tvs-sport100",
+ "intervalos": "tvs_sport_100",
+ "arte": "sport100-clutch",
+ "carcasas": [
+  {
+   "id": "4",
+   "transparente": 0.3,
+   "rayosx": 0.22,
+   "brillo": true
+  },
+  {
+   "id": "8A",
+   "transparente": 0.4,
+   "rayosx": 0.22
+  }
+ ],
+ "refsFigura": [
+  "14A",
+  "13A",
+  "8A",
+  "10A",
+  "10",
+  "12A",
+  "4",
+  "1",
+  "7A",
+  "2A",
+  "5",
+  "16",
+  "6",
+  "3",
+  "15"
+ ],
+ "nombres": {
+  "14A": "Campana del clutch",
+  "13A": "Buje de la campana",
+  "8A": "Portadiscos del clutch",
+  "10A": "Discos de fricción",
+  "10": "Discos separadores",
+  "12A": "Placa de presión",
+  "4": "Presionador del clutch",
+  "1": "Empujador del clutch",
+  "7A": "Resortes del clutch",
+  "2A": "Tornillos de los resortes",
+  "5": "Tuerca del portadiscos",
+  "16": "Arandela del eje",
+  "6": "Arandela de la tuerca",
+  "3": "Balinera del presionador",
+  "15": "Arandela de seguridad"
+ },
+ "ordenChips": [
+  "14A",
+  "16",
+  "15",
+  "13A",
+  "12A",
+  "10A",
+  "10",
+  "8A",
+  "6",
+  "5",
+  "7A",
+  "4",
+  "2A",
+  "3",
+  "1"
+ ],
+ "ocultas": [],
+ "piezas": [
+  {
+   "id": "14A",
+   "n": "14A",
+   "arte": "arteCampana",
+   "args": [
+    440,
+    340
+   ],
+   "anc": [
+    370,
+    282
+   ],
+   "et": [
+    -40,
+    -40
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "16",
+   "n": "16",
+   "comun": "arandela",
+   "p": {
+    "r": 18,
+    "ri": 9,
+    "e": 2,
+    "x": 424,
+    "y": 330
+   },
+   "vis": "exp",
+   "oculto": true,
+   "anc": [
+    300,
+    342
+   ],
+   "et": [
+    0,
+    -30
+   ]
+  },
+  {
+   "id": "15",
+   "n": "15",
+   "comun": "arandela",
+   "p": {
+    "r": 15,
+    "ri": 9,
+    "e": 2,
+    "x": 418,
+    "y": 326
+   },
+   "vis": "exp",
+   "oculto": true,
+   "anc": [
+    270,
+    364
+   ],
+   "et": [
+    -26,
+    22
+   ]
+  },
+  {
+   "id": "13A",
+   "n": "13A",
+   "comun": "buje",
+   "p": {
+    "r": 17,
+    "ri": 12,
+    "largo": 22,
+    "x": 428,
+    "y": 333
+   },
+   "vis": "exp",
+   "oculto": true,
+   "anc": [
+    310,
+    292
+   ],
+   "et": [
+    0,
+    -30
+   ]
+  },
+  {
+   "id": "12A",
+   "n": "12A",
+   "arte": "artePlacaPresion",
+   "args": [
+    425,
+    330
+   ],
+   "anc": [
+    372,
+    300
+   ],
+   "et": [
+    -36,
+    -26
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "10A",
+   "n": "10A",
+   "comun": "placa",
+   "p": {
+    "contorno": [
+     [
+      88.0,
+      0.0
+     ],
+     [
+      87.7,
+      7.7
+     ],
+     [
+      86.7,
+      15.3
+     ],
+     [
+      75.3,
+      20.2
+     ],
+     [
+      73.3,
+      26.7
+     ],
+     [
+      70.7,
+      33.0
+     ],
+     [
+      67.5,
+      39.0
+     ],
+     [
+      63.9,
+      44.7
+     ],
+     [
+      59.8,
+      50.1
+     ],
+     [
+      62.2,
+      62.2
+     ],
+     [
+      56.6,
+      67.4
+     ],
+     [
+      50.5,
+      72.1
+     ],
+     [
+      39.0,
+      67.5
+     ],
+     [
+      33.0,
+      70.7
+     ],
+     [
+      26.7,
+      73.3
+     ],
+     [
+      20.2,
+      75.3
+     ],
+     [
+      13.5,
+      76.8
+     ],
+     [
+      6.8,
+      77.7
+     ],
+     [
+      0.0,
+      88.0
+     ],
+     [
+      -7.7,
+      87.7
+     ],
+     [
+      -15.3,
+      86.7
+     ],
+     [
+      -20.2,
+      75.3
+     ],
+     [
+      -26.7,
+      73.3
+     ],
+     [
+      -33.0,
+      70.7
+     ],
+     [
+      -39.0,
+      67.5
+     ],
+     [
+      -44.7,
+      63.9
+     ],
+     [
+      -50.1,
+      59.8
+     ],
+     [
+      -62.2,
+      62.2
+     ],
+     [
+      -67.4,
+      56.6
+     ],
+     [
+      -72.1,
+      50.5
+     ],
+     [
+      -67.5,
+      39.0
+     ],
+     [
+      -70.7,
+      33.0
+     ],
+     [
+      -73.3,
+      26.7
+     ],
+     [
+      -75.3,
+      20.2
+     ],
+     [
+      -76.8,
+      13.5
+     ],
+     [
+      -77.7,
+      6.8
+     ],
+     [
+      -88.0,
+      0.0
+     ],
+     [
+      -87.7,
+      -7.7
+     ],
+     [
+      -86.7,
+      -15.3
+     ],
+     [
+      -75.3,
+      -20.2
+     ],
+     [
+      -73.3,
+      -26.7
+     ],
+     [
+      -70.7,
+      -33.0
+     ],
+     [
+      -67.5,
+      -39.0
+     ],
+     [
+      -63.9,
+      -44.7
+     ],
+     [
+      -59.8,
+      -50.1
+     ],
+     [
+      -62.2,
+      -62.2
+     ],
+     [
+      -56.6,
+      -67.4
+     ],
+     [
+      -50.5,
+      -72.1
+     ],
+     [
+      -39.0,
+      -67.5
+     ],
+     [
+      -33.0,
+      -70.7
+     ],
+     [
+      -26.7,
+      -73.3
+     ],
+     [
+      -20.2,
+      -75.3
+     ],
+     [
+      -13.5,
+      -76.8
+     ],
+     [
+      -6.8,
+      -77.7
+     ],
+     [
+      -0.0,
+      -88.0
+     ],
+     [
+      7.7,
+      -87.7
+     ],
+     [
+      15.3,
+      -86.7
+     ],
+     [
+      20.2,
+      -75.3
+     ],
+     [
+      26.7,
+      -73.3
+     ],
+     [
+      33.0,
+      -70.7
+     ],
+     [
+      39.0,
+      -67.5
+     ],
+     [
+      44.7,
+      -63.9
+     ],
+     [
+      50.1,
+      -59.8
+     ],
+     [
+      62.2,
+      -62.2
+     ],
+     [
+      67.4,
+      -56.6
+     ],
+     [
+      72.1,
+      -50.5
+     ],
+     [
+      67.5,
+      -39.0
+     ],
+     [
+      70.7,
+      -33.0
+     ],
+     [
+      73.3,
+      -26.7
+     ],
+     [
+      75.3,
+      -20.2
+     ],
+     [
+      76.8,
+      -13.5
+     ],
+     [
+      77.7,
+      -6.8
+     ]
+    ],
+    "huecos": [
+     [
+      0,
+      0,
+      58
+     ]
+    ],
+    "e": 3,
+    "material": "fric",
+    "x": 429,
+    "y": 333
+   },
+   "anc": [
+    367,
+    383
+   ],
+   "et": [
+    -30,
+    40
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "comun": "placa",
+   "p": {
+    "contorno": [
+     [
+      74.0,
+      0.0
+     ],
+     [
+      72.9,
+      12.8
+     ],
+     [
+      69.5,
+      25.3
+     ],
+     [
+      64.1,
+      37.0
+     ],
+     [
+      56.7,
+      47.6
+     ],
+     [
+      47.6,
+      56.7
+     ],
+     [
+      37.0,
+      64.1
+     ],
+     [
+      25.3,
+      69.5
+     ],
+     [
+      12.8,
+      72.9
+     ],
+     [
+      0.0,
+      74.0
+     ],
+     [
+      -12.8,
+      72.9
+     ],
+     [
+      -25.3,
+      69.5
+     ],
+     [
+      -37.0,
+      64.1
+     ],
+     [
+      -47.6,
+      56.7
+     ],
+     [
+      -56.7,
+      47.6
+     ],
+     [
+      -64.1,
+      37.0
+     ],
+     [
+      -69.5,
+      25.3
+     ],
+     [
+      -72.9,
+      12.8
+     ],
+     [
+      -74.0,
+      0.0
+     ],
+     [
+      -72.9,
+      -12.8
+     ],
+     [
+      -69.5,
+      -25.3
+     ],
+     [
+      -64.1,
+      -37.0
+     ],
+     [
+      -56.7,
+      -47.6
+     ],
+     [
+      -47.6,
+      -56.7
+     ],
+     [
+      -37.0,
+      -64.1
+     ],
+     [
+      -25.3,
+      -69.5
+     ],
+     [
+      -12.8,
+      -72.9
+     ],
+     [
+      -0.0,
+      -74.0
+     ],
+     [
+      12.8,
+      -72.9
+     ],
+     [
+      25.3,
+      -69.5
+     ],
+     [
+      37.0,
+      -64.1
+     ],
+     [
+      47.6,
+      -56.7
+     ],
+     [
+      56.7,
+      -47.6
+     ],
+     [
+      64.1,
+      -37.0
+     ],
+     [
+      69.5,
+      -25.3
+     ],
+     [
+      72.9,
+      -12.8
+     ]
+    ],
+    "huecos": [
+     [
+      0,
+      0,
+      50
+     ]
+    ],
+    "e": 1.5,
+    "material": "acero",
+    "x": 432,
+    "y": 334.9
+   },
+   "anc": [
+    412,
+    404.9
+   ],
+   "et": [
+    -10,
+    40
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "8A",
+   "n": "8A",
+   "arte": "arteManzana",
+   "args": [
+    437,
+    338.1
+   ],
+   "anc": [
+    482,
+    293.1
+   ],
+   "et": [
+    40,
+    -50
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "comun": "arandela",
+   "p": {
+    "r": 14,
+    "ri": 7,
+    "e": 2,
+    "x": 447,
+    "y": 344.5
+   },
+   "anc": [
+    459,
+    350.5
+   ],
+   "et": [
+    30,
+    20
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "comun": "tuerca",
+   "p": {
+    "r": 12,
+    "x": 448,
+    "y": 345.0
+   },
+   "anc": [
+    459,
+    338.5
+   ],
+   "et": [
+    30,
+    -20
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "7A",
+   "n": "7A",
+   "comun": "resorte",
+   "p": {
+    "r": 8,
+    "largo": 26,
+    "vueltas": 5,
+    "alambre": 2.6,
+    "copias": [
+     [
+      -32.0,
+      32.0
+     ],
+     [
+      -64.0,
+      0.0
+     ],
+     [
+      -32.0,
+      -32.0
+     ]
+    ],
+    "x": 478.0,
+    "y": 343.8
+   },
+   "anc": [
+    479,
+    344.5
+   ],
+   "et": [
+    40,
+    -26
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "comun": "placa",
+   "p": {
+    "contorno": [
+     [
+      44.0,
+      0.0
+     ],
+     [
+      38.7,
+      5.1
+     ],
+     [
+      28.0,
+      7.5
+     ],
+     [
+      22.2,
+      9.2
+     ],
+     [
+      20.8,
+      12.0
+     ],
+     [
+      19.0,
+      14.6
+     ],
+     [
+      17.0,
+      17.0
+     ],
+     [
+      14.6,
+      19.0
+     ],
+     [
+      12.0,
+      20.8
+     ],
+     [
+      9.2,
+      22.2
+     ],
+     [
+      7.5,
+      28.0
+     ],
+     [
+      5.1,
+      38.7
+     ],
+     [
+      0.0,
+      44.0
+     ],
+     [
+      -5.1,
+      38.7
+     ],
+     [
+      -7.5,
+      28.0
+     ],
+     [
+      -9.2,
+      22.2
+     ],
+     [
+      -12.0,
+      20.8
+     ],
+     [
+      -14.6,
+      19.0
+     ],
+     [
+      -17.0,
+      17.0
+     ],
+     [
+      -19.0,
+      14.6
+     ],
+     [
+      -20.8,
+      12.0
+     ],
+     [
+      -22.2,
+      9.2
+     ],
+     [
+      -28.0,
+      7.5
+     ],
+     [
+      -38.7,
+      5.1
+     ],
+     [
+      -44.0,
+      0.0
+     ],
+     [
+      -38.7,
+      -5.1
+     ],
+     [
+      -28.0,
+      -7.5
+     ],
+     [
+      -22.2,
+      -9.2
+     ],
+     [
+      -20.8,
+      -12.0
+     ],
+     [
+      -19.0,
+      -14.6
+     ],
+     [
+      -17.0,
+      -17.0
+     ],
+     [
+      -14.6,
+      -19.0
+     ],
+     [
+      -12.0,
+      -20.8
+     ],
+     [
+      -9.2,
+      -22.2
+     ],
+     [
+      -7.5,
+      -28.0
+     ],
+     [
+      -5.1,
+      -38.7
+     ],
+     [
+      -0.0,
+      -44.0
+     ],
+     [
+      5.1,
+      -38.7
+     ],
+     [
+      7.5,
+      -28.0
+     ],
+     [
+      9.2,
+      -22.2
+     ],
+     [
+      12.0,
+      -20.8
+     ],
+     [
+      14.6,
+      -19.0
+     ],
+     [
+      17.0,
+      -17.0
+     ],
+     [
+      19.0,
+      -14.6
+     ],
+     [
+      20.8,
+      -12.0
+     ],
+     [
+      22.2,
+      -9.2
+     ],
+     [
+      28.0,
+      -7.5
+     ],
+     [
+      38.7,
+      -5.1
+     ]
+    ],
+    "huecos": [
+     [
+      0,
+      0,
+      16
+     ],
+     [
+      32.0,
+      0.0,
+      3.5
+     ],
+     [
+      0.0,
+      32.0,
+      3.5
+     ],
+     [
+      -32.0,
+      0.0,
+      3.5
+     ],
+     [
+      -0.0,
+      -32.0,
+      3.5
+     ]
+    ],
+    "e": 3,
+    "material": "acero",
+    "x": 447,
+    "y": 344.5
+   },
+   "anc": [
+    417,
+    372.5
+   ],
+   "et": [
+    -70,
+    30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "2A",
+   "n": "2A",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 6,
+    "brida": 7.5,
+    "largo": 25,
+    "d": 6,
+    "copias": [
+     [
+      -32.0,
+      32.0
+     ],
+     [
+      -64.0,
+      0.0
+     ],
+     [
+      -32.0,
+      -32.0
+     ]
+    ],
+    "x": 480,
+    "y": 345.1
+   },
+   "anc": [
+    480,
+    345.1
+   ],
+   "et": [
+    60,
+    10
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "comun": "rodamiento",
+   "p": {
+    "r": 17,
+    "ri": 8.5,
+    "ancho": 10,
+    "x": 450,
+    "y": 346.4
+   },
+   "anc": [
+    458,
+    338.4
+   ],
+   "et": [
+    30,
+    -90
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "1",
+   "n": "1",
+   "comun": "revolucion",
+   "p": {
+    "perfil": "@varilla",
+    "x": 455,
+    "y": 349.6
+   },
+   "anc": [
+    455,
+    349.6
+   ],
+   "et": [
+    -30,
+    90
+   ],
+   "vis": "arm"
+  }
+ ],
+ "pasos": [
+  {
+   "t": "<b>Cable, tapa y empujador.</b> Afloja el cable y suéltalo del brazo del clutch. Con el motor frío, drena el aceite y quita la tapa derecha (fig. 5). Saca el [[1|empujador]]. Al armar: empaque nuevo, 900 ml de 20W-50 y revisa el nivel.",
+   "m": {
+    "1": [
+     408,
+     -19
+    ]
+   }
+  },
+  {
+   "t": "<b>Resortes y presionador.</b> Afloja los [[2A|tornillos]] en cruz, media vuelta cada uno, hasta soltar los [[7A|resortes]]. Saca el [[4|presionador]] con su [[3|balinera]]. Al armar: en cruz y parejo (torque: manual de servicio).",
+   "m": {
+    "2A": [
+     218,
+     -159
+    ],
+    "4": [
+     133,
+     -204
+    ],
+    "3": [
+     311,
+     -105
+    ],
+    "7A": [
+     54,
+     -252
+    ]
+   }
+  },
+  {
+   "t": "<b>Tuerca del portadiscos.</b> Traba el [[8A|portadiscos]] con una herramienta de sujeción y afloja la [[5|tuerca]]; saca la [[6|arandela]]. Al armar: arandela en su lugar y tuerca al torque del manual de servicio.",
+   "m": {
+    "5": [
+     292,
+     60
+    ],
+    "6": [
+     355,
+     -21
+    ]
+   }
+  },
+  {
+   "t": "<b>Portadiscos y discos.</b> Saca el [[8A|portadiscos]], los [[10A|discos de fricción]], los [[10|separadores]] y la [[12A|placa de presión]]. Van alternados: un separador entre cada par de discos de fricción. Al armar: discos remojados en aceite del motor.",
+   "m": {
+    "8A": [
+     265,
+     250
+    ],
+    "10": [
+     150,
+     145
+    ],
+    "10A": [
+     -10,
+     35
+    ],
+    "12A": [
+     -103,
+     -37
+    ]
+   }
+  },
+  {
+   "t": "<b>Campana.</b> Saca la [[14A|campana]] con su [[13A|buje]] y, detrás, las arandelas [[16|del eje]] y [[15|de seguridad]]. Revisa las ventanas y los dientes: si las ventanas tienen escalones, los discos se traban.",
+   "m": {
+    "14A": [
+     -178,
+     -130
+    ],
+    "13A": [
+     -225,
+     -162
+    ],
+    "16": [
+     -320,
+     -215
+    ],
+    "15": [
+     -358,
+     -240
+    ]
+   }
+  }
+ ],
+ "textoArmado": "El clutch va en la punta derecha del eje de la caja, bañado en aceite, detrás de la tapa derecha del motor. Toca un grupo para ver sus piezas.",
+ "fichas": {
+  "14A": {
+   "nombre": "Campana del clutch",
+   "cat": "Manzana Clutch · 1 pieza",
+   "codigo": "N6080360",
+   "que": "La canasta con la corona dentada atrás (el catálogo la llama «manzana clutch»): la mueve el piñón del cigüeñal y en sus ventanas entran las orejas de los [[10A|discos de fricción]].",
+   "sirve": "Recibe la fuerza del motor y se la pasa a los discos de fricción.",
+   "sintomas": [
+    "Golpeteo o «clac» al soltar la palanca.",
+    "La palanca se siente a saltos al soltarla despacio."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Las orejas de los discos marcan escalones en las ventanas."
+    ],
+    [
+     "golpe",
+     "Dientes de la corona picados por golpes al cambiar."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si las ventanas no tienen escalones, se vuelve a poner; con escalones hondos, campana nueva.",
+   "dif": "taller",
+   "cuando": "Revísala cada vez que cambies los discos.",
+   "arrastra": [
+    "Ventanas con escalones → los [[10A|discos de fricción]] se traban y el clutch arrastra."
+   ],
+   "conecta": [
+    "13A",
+    "10A",
+    "16"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 6 «Clutch» (p. 21), versión AHO."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch de este tipo (resortes, presionador y empujador)."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "forma3d": {
+    "partes": [
+     {
+      "tipo": "torno",
+      "color": "campana",
+      "perfil": "@corona3d"
+     },
+     {
+      "tipo": "prisma",
+      "color": "acero",
+      "contorno": {
+       "n": 67,
+       "r": 110
+      },
+      "z": [
+       -48,
+       -40
+      ],
+      "huecos": [
+       {
+        "r": 94
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "13A": {
+   "nombre": "Buje de la campana",
+   "cat": "Buje Completo Manzana · 1 pieza",
+   "codigo": "N6080350",
+   "que": "El buje de acero que va en el eje de la caja, dentro de la [[14A|campana]].",
+   "sirve": "Deja que la campana gire suelta sobre el eje cuando aprietas la palanca.",
+   "sintomas": [
+    "Campana con juego o que cabecea.",
+    "Ruido de roce con la palanca apretada."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se raya si el aceite está sucio o falta aceite."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si tiene rayas o juego, va nueva; es barata frente a la campana.",
+   "dif": "taller",
+   "cuando": "Revísala cada vez que saques la campana.",
+   "arrastra": [
+    "Guía gastada → la [[14A|campana]] cabecea y gasta los [[10A|discos de fricción]] disparejo."
+   ],
+   "conecta": [
+    "14A",
+    "16"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 6 «Clutch» (p. 21), versión AHO."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch de este tipo (resortes, presionador y empujador)."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "8A": {
+   "nombre": "Portadiscos del clutch",
+   "cat": "Portadiscos Clutch · 1 pieza",
+   "codigo": "N5070360",
+   "que": "El disco con estrías por fuera y por dentro: por fuera engranan los [[10|separadores]] y por dentro el eje de la caja.",
+   "sirve": "Pasa la fuerza de los discos al eje de la caja.",
+   "sintomas": [
+    "Clutch que arrastra aunque los discos estén buenos."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Las estrías de afuera se marcan con escalones."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si las estrías están lisas, se vuelve a poner.",
+   "dif": "taller",
+   "cuando": "Revísala cada vez que abras el clutch.",
+   "arrastra": [
+    "Estrías con escalones → los [[10|separadores]] no se deslizan y el clutch arrastra."
+   ],
+   "conecta": [
+    "10",
+    "12A",
+    "5",
+    "6"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 6 «Clutch» (p. 21), versión AHO."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch de este tipo (resortes, presionador y empujador)."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "10A": {
+   "nombre": "Discos de fricción",
+   "cat": "Set Discos Clutch X4 · 4 piezas",
+   "codigo": "N5322240",
+   "que": "Los discos con forro y orejas por fuera. El catálogo los vende en juego («set discos x4»); van alternados con los [[10|separadores]].",
+   "sirve": "Al apretarse contra los [[10|separadores]] pasan la fuerza de la [[14A|campana]] al [[8A|portadiscos]].",
+   "sintomas": [
+    "El motor sube de vueltas y la moto no avanza igual (patina), sobre todo en subida.",
+    "Olor a quemado después de mucho clutch."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El forro se gasta con el uso y más si usas mucho la palanca a medias."
+    ],
+    [
+     "calor",
+     "Aceite para carro o viejo: se vitrifican y resbalan."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Gastados, o brillantes y duros (vitrificados), va nuevo el juego completo.",
+   "dif": "taller",
+   "cuando": "Revísalos cuando patine con el juego libre bien ajustado.",
+   "arrastra": [
+    "Discos gastados → los [[7A|resortes]] se calientan y se cansan."
+   ],
+   "conecta": [
+    "14A",
+    "10"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 6 «Clutch» (p. 21), versión AHO."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch de este tipo (resortes, presionador y empujador)."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "10": {
+   "nombre": "Discos separadores",
+   "cat": "Set Disco Separador Clutch X3 · 4 piezas",
+   "codigo": "N2320640",
+   "que": "Los discos lisos de acero con estrías por dentro, entre los de fricción. El catálogo los vende en juego («set disco separador x3»).",
+   "sirve": "Hacen de cara de apoyo para los discos de fricción y giran con el [[8A|portadiscos]].",
+   "sintomas": [
+    "Clutch que arrastra: la moto se mueve con la palanca apretada."
+   ],
+   "fallas": [
+    [
+     "calor",
+     "Se azulan y se tuercen cuando el clutch patina mucho."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si están planos y sin color azul, se vuelven a poner.",
+   "dif": "taller",
+   "cuando": "Revísalos cada vez que cambies los discos de fricción.",
+   "arrastra": [
+    "Separador torcido → los [[10A|discos de fricción]] siguen rozando con la palanca apretada."
+   ],
+   "conecta": [
+    "8A",
+    "10A"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 6 «Clutch» (p. 21), versión AHO."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch de este tipo (resortes, presionador y empujador)."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "12A": {
+   "nombre": "Placa de presión",
+   "cat": "Presionador Discos Clutch · 1 pieza",
+   "codigo": "N5070390",
+   "que": "La placa de adentro con torres: ahí roscan los [[2A|tornillos]] que comprimen los [[7A|resortes]].",
+   "sirve": "Aprieta el paquete de discos contra el [[8A|portadiscos]] con la fuerza de los resortes.",
+   "sintomas": [
+    "Patina aunque los discos sean nuevos.",
+    "Agarra disparejo."
+   ],
+   "fallas": [
+    [
+     "calor",
+     "Se azula y se tuerce cuando el clutch patina mucho."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si la cara está plana y las roscas sanas, se vuelve a poner.",
+   "dif": "taller",
+   "cuando": "Revísala cada vez que abras el clutch.",
+   "arrastra": [
+    "Placa torcida → aprieta disparejo y los [[10A|discos de fricción]] patinan."
+   ],
+   "conecta": [
+    "8A",
+    "7A",
+    "2A",
+    "10A"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 6 «Clutch» (p. 21), versión AHO."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch de este tipo (resortes, presionador y empujador)."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "forma3d": {
+    "partes": [
+     {
+      "tipo": "prisma",
+      "color": "acero",
+      "contorno": {
+       "n": 36,
+       "r": 75
+      },
+      "z": [
+       -6,
+       0
+      ],
+      "huecos": [
+       {
+        "r": 30
+       }
+      ]
+     },
+     {
+      "tipo": "cilindro",
+      "color": "alum",
+      "r": 9,
+      "z": [
+       0,
+       14
+      ],
+      "pos": [
+       32,
+       0
+      ],
+      "repetir": 4
+     }
+    ]
+   }
+  },
+  "4": {
+   "nombre": "Presionador del clutch",
+   "cat": "Presionador Clutch · 1 pieza",
+   "codigo": "N2070360",
+   "que": "La placa de afuera con orejas: lleva la [[3|balinera]] en el centro y los [[2A|tornillos]] en las orejas.",
+   "sirve": "Recibe el empuje del [[1|empujador]] y aleja la [[12A|placa de presión]] para soltar los discos.",
+   "sintomas": [
+    "Clutch que no suelta parejo."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El alojamiento de la balinera se agranda."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si no está torcida ni rajada, se vuelve a poner.",
+   "dif": "taller",
+   "cuando": "Revísala cada vez que abras el clutch.",
+   "arrastra": [
+    "Placa torcida → la [[12A|placa de presión]] se va de lado y el clutch arrastra."
+   ],
+   "conecta": [
+    "3",
+    "2A",
+    "7A",
+    "1"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 6 «Clutch» (p. 21), versión AHO."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch de este tipo (resortes, presionador y empujador)."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "1": {
+   "nombre": "Empujador del clutch",
+   "cat": "Empujador Clutch Completo · 1 pieza",
+   "codigo": "N5070240",
+   "que": "La pieza corta de acero (el catálogo la vende completa) que va entre el brazo del clutch, en la tapa, y la [[3|balinera]].",
+   "sirve": "Pasa el movimiento del cable al [[4|presionador]].",
+   "sintomas": [
+    "Palanca dura o que no suelta del todo."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "La punta se gasta o se dobla."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si está recto y con la punta sana, se vuelve a poner.",
+   "dif": "taller",
+   "cuando": "Revísalo cada vez que quites la tapa derecha.",
+   "arrastra": [
+    "Empujador gastado → falta recorrido y el clutch arrastra."
+   ],
+   "conecta": [
+    "4",
+    "3"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 6 «Clutch» (p. 21), versión AHO."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch de este tipo (resortes, presionador y empujador)."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "7A": {
+   "nombre": "Resortes del clutch",
+   "cat": "Resorte Clutch · 4 piezas",
+   "codigo": "N5070470",
+   "que": "Los resortes que van entre el [[4|presionador]] y el [[8A|portadiscos]]; por dentro de cada uno pasa una torre de la [[12A|placa de presión]].",
+   "sirve": "Aprietan los discos para que el clutch no patine.",
+   "sintomas": [
+    "Patina con discos buenos.",
+    "Palanca muy blanda."
+   ],
+   "fallas": [
+    [
+     "calor",
+     "Se cansan (pierden largo) con el calor de patinar."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si están más cortos que el límite del manual de servicio, van nuevos todos.",
+   "dif": "taller",
+   "cuando": "Mídelos cada vez que cambies los discos.",
+   "arrastra": [
+    "Resortes cansados → los [[10A|discos de fricción]] patinan y se queman."
+   ],
+   "conecta": [
+    "12A",
+    "4",
+    "2A"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 6 «Clutch» (p. 21), versión AHO."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch de este tipo (resortes, presionador y empujador)."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "2A": {
+   "nombre": "Tornillos de los resortes",
+   "cat": "Tornillo M6X25 · 4 piezas",
+   "codigo": "N2200500",
+   "que": "Los tornillos M6 × 25 que sujetan el [[4|presionador]] y comprimen los [[7A|resortes]].",
+   "sirve": "Aprietan el presionador contra las torres de la [[12A|placa de presión]].",
+   "sintomas": [
+    "Clutch que agarra disparejo si uno quedó flojo."
+   ],
+   "fallas": [
+    [
+     "armado",
+     "Apretados de un solo lado o pasados de torque, tuercen la placa o dañan la rosca."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si la rosca está sana, se vuelven a poner.",
+   "dif": "basico",
+   "cuando": "Revísalos cada vez que abras el clutch.",
+   "arrastra": [
+    "Tornillo flojo → el [[4|presionador]] se tuerce."
+   ],
+   "conecta": [
+    "4",
+    "7A",
+    "12A"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 6 «Clutch» (p. 21), versión AHO."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch de este tipo (resortes, presionador y empujador)."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "5": {
+   "nombre": "Tuerca del portadiscos",
+   "cat": "Tuerca Clutch · 1 pieza",
+   "codigo": "N4200040",
+   "que": "La tuerca que sujeta el [[8A|portadiscos]] en el eje de la caja.",
+   "sirve": "Impide que el portadiscos se salga del eje.",
+   "sintomas": [
+    "Ruido metálico en el clutch si quedó floja."
+   ],
+   "fallas": [
+    [
+     "armado",
+     "Floja o sin su arandela, se suelta con el uso."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si la rosca está sana, se vuelve a poner al torque del manual de servicio.",
+   "dif": "taller",
+   "cuando": "Revísala cada vez que saques el portadiscos.",
+   "arrastra": [
+    "Tuerca floja → el [[8A|portadiscos]] golpea y daña las estrías del eje."
+   ],
+   "conecta": [
+    "8A",
+    "6"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 6 «Clutch» (p. 21), versión AHO."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch de este tipo (resortes, presionador y empujador)."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "16": {
+   "nombre": "Arandela del eje",
+   "cat": "Arandela Piñón · 1 pieza",
+   "codigo": "N4080430",
+   "que": "La arandela plana que va en el eje de la caja, detrás de la [[14A|campana]] (el catálogo la llama «arandela piñón»; posición del plano).",
+   "sirve": "Hace de apoyo para que la campana no roce contra lo que tiene detrás.",
+   "sintomas": [
+    "Campana con juego hacia adentro y hacia afuera."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se gasta y deja juego."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si está plana y sin marcas, se vuelve a poner.",
+   "dif": "taller",
+   "cuando": "Revísala cada vez que saques la campana.",
+   "arrastra": [
+    "Arandela gastada → la [[14A|campana]] queda con juego y roza."
+   ],
+   "conecta": [
+    "14A",
+    "13A"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 6 «Clutch» (p. 21), versión AHO."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch de este tipo (resortes, presionador y empujador)."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "6": {
+   "nombre": "Arandela de la tuerca",
+   "cat": "Arandela Clutch · 1 pieza",
+   "codigo": "N5070110",
+   "que": "La arandela que va debajo de la [[5|tuerca]].",
+   "sirve": "Reparte el apriete de la tuerca sobre el [[8A|portadiscos]].",
+   "sintomas": [
+    "Tuerca que se afloja."
+   ],
+   "fallas": [
+    [
+     "armado",
+     "Si falta o va al revés, la tuerca no queda firme."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si está plana y sin grietas, se vuelve a poner.",
+   "dif": "taller",
+   "cuando": "Revísala cada vez que quites la tuerca.",
+   "arrastra": [
+    "Sin arandela → la [[5|tuerca]] se afloja."
+   ],
+   "conecta": [
+    "5",
+    "8A"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 6 «Clutch» (p. 21), versión AHO."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch de este tipo (resortes, presionador y empujador)."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "3": {
+   "nombre": "Balinera del presionador",
+   "cat": "Balinera 12X28X8 · 1 pieza",
+   "codigo": "N2200400",
+   "que": "La balinera de 12 × 28 × 8 mm que va en el centro del [[4|presionador]].",
+   "sirve": "Deja que el presionador gire con el clutch mientras el [[1|empujador]] lo empuja sin girar.",
+   "sintomas": [
+    "Chillido al apretar la palanca.",
+    "Palanca áspera."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se seca o se le mete mugre del aceite viejo."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si suena o gira áspera, va nueva.",
+   "dif": "taller",
+   "cuando": "Revísala cada vez que abras el clutch.",
+   "arrastra": [
+    "Balinera trabada → el [[1|empujador]] se gasta en la punta."
+   ],
+   "conecta": [
+    "4",
+    "1"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 6 «Clutch» (p. 21), versión AHO."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch de este tipo (resortes, presionador y empujador)."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "15": {
+   "nombre": "Arandela de seguridad",
+   "cat": "Arandela Seguridad · 1 pieza",
+   "codigo": "N8081130",
+   "que": "La arandela que va junto a la [[16|arandela del eje]], detrás de la [[14A|campana]] (posición del plano).",
+   "sirve": "Fija la posición de la campana en el eje para que no se corra.",
+   "sintomas": [
+    "Ruido metálico en el clutch y campana con juego."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se gasta o se deforma y deja juego."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si está deformada o marcada, va nueva; es barata.",
+   "dif": "taller",
+   "cuando": "Revísala cada vez que saques la campana.",
+   "arrastra": [
+    "Arandela deformada → la [[14A|campana]] se corre y roza."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes TVS Sport 100 ELS/KLS (Auteco, nov. 2026), fig. 6 «Clutch» (p. 21), versión AHO."
+    ],
+    [
+     "ap",
+     "Posición y función: deducidas del plano y de la práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ap",
+    "sirve": "ap"
+   }
+  }
+ },
+ "cadenas": [
+  {
+   "t": "Cable sin juego libre",
+   "p": [
+    [
+     "1",
+     "El cable queda tenso y el empujador sigue empujando el presionador."
+    ],
+    [
+     "12A",
+     "La placa de presión no aprieta del todo los discos."
+    ],
+    [
+     "10A",
+     "Los discos patinan en subida y se queman."
+    ],
+    [
+     "10",
+     "Los separadores se recalientan, se azulan y se tuercen."
+    ]
+   ]
+  },
+  {
+   "t": "Aceite viejo o equivocado",
+   "p": [
+    [
+     "10A",
+     "Con aceite para carro (sin JASO MA) o muy viejo, los discos resbalan y se vitrifican."
+    ],
+    [
+     "7A",
+     "El calor de patinar cansa los resortes."
+    ],
+    [
+     "12A",
+     "La placa de presión se azula y aprieta disparejo: patina aunque cambies los discos."
+    ]
+   ]
+  },
+  {
+   "t": "Campana con escalones",
+   "p": [
+    [
+     "14A",
+     "Las orejas de los discos marcan escalones en las ventanas de la campana."
+    ],
+    [
+     "10A",
+     "Los discos se traban en los escalones y no se separan bien."
+    ],
+    [
+     "10",
+     "Los separadores siguen arrastrando: la moto se mueve con la palanca apretada."
+    ],
+    [
+     "8A",
+     "Los separadores, al trabarse, también marcan escalones en las estrías de la manzana."
+    ]
+   ]
+  }
+ ],
+ "cuando": [
+  {
+   "que": "Cambiar el aceite del motor (baña el clutch)",
+   "cuando": "Cada <b>5.000 km</b> (el primero, a los 1.000 km). Aceite para moto <b>20W-50</b>, 900 ml (JASO MA2, API SL).",
+   "fuente": "Manual de usuario TVS Sport 100 ELS, Auteco (V3, 15-ago-2025), https://media.autecomobility.com/recursos/pdf/manuales/tvs/despues_agosto/Manual%20de%20Usuario%20TVS%20Sport%20100%20ELS.pdf, cronograma de mantenimiento periódico (p. 35); consultado el 29-nov-2026 <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "aceite"
+  },
+  {
+   "que": "Revisar el juego libre de la palanca",
+   "cuando": "<b>10 - 15 mm</b> en la punta de la palanca, con el motor frío; ajústalo con la tuerca del cable.",
+   "fuente": "Manual de usuario TVS Sport 100 ELS (Auteco, V3), p. 43. <span class=\"esq-s-ok\">Seguro</span>"
+  },
+  {
+   "que": "Revisar los discos del clutch",
+   "cuando": "En cada servicio; el cronograma los cambia si hace falta a los <b>20.000 km</b>.",
+   "fuente": "Manual de usuario TVS Sport 100 ELS (Auteco, V3), cronograma (p. 35). <span class=\"esq-s-ok\">Seguro</span>"
+  }
+ ],
+ "sujeta": {
+  "2A": [
+   "4",
+   "7A"
+  ],
+  "5": [
+   "8A"
+  ],
+  "6": [
+   "8A"
+  ],
+  "8A": [
+   "14A",
+   "10A",
+   "10",
+   "12A"
+  ],
+  "1": [
+   "4"
+  ],
+  "14A": [
+   "16",
+   "15"
+  ]
+ },
+ "v2": {
+  "grupos": [
+   {
+    "id": "mando",
+    "nombre": "Empujador y balinera",
+    "corto": "Empujador",
+    "piezas": [
+     "1",
+     "3"
+    ],
+    "torn": [],
+    "pasos": [
+     0,
+     1
+    ],
+    "marca": [
+     560,
+     470
+    ]
+   },
+   {
+    "id": "resortes",
+    "nombre": "Resortes y presionador",
+    "corto": "Resortes",
+    "piezas": [
+     "4",
+     "7A"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillos de los resortes",
+      "corto": "Tornillos",
+      "ids": [
+       "2A"
+      ],
+      "cant": 4
+     }
+    ],
+    "pasos": [
+     1
+    ],
+    "marca": [
+     500,
+     392
+    ]
+   },
+   {
+    "id": "discos",
+    "nombre": "Portadiscos, discos y placa de presión",
+    "corto": "Discos",
+    "piezas": [
+     "8A",
+     "10A",
+     "10",
+     "12A"
+    ],
+    "torn": [
+     {
+      "nombre": "Tuerca y arandela del portadiscos",
+      "corto": "Tuerca",
+      "ids": [
+       "5",
+       "6"
+      ],
+      "cant": 2
+     }
+    ],
+    "pasos": [
+     2,
+     3
+    ],
+    "marca": [
+     520,
+     270
+    ]
+   },
+   {
+    "id": "campana",
+    "nombre": "Campana del clutch",
+    "corto": "Campana",
+    "piezas": [
+     "14A",
+     "13A"
+    ],
+    "torn": [
+     {
+      "nombre": "Arandelas detrás de la campana",
+      "corto": "Arandelas",
+      "ids": [
+       "16",
+       "15"
+      ],
+      "cant": 2
+     }
+    ],
+    "pasos": [
+     4
+    ],
+    "marca": [
+     318,
+     262
+    ]
+   }
+  ],
+  "con3d": [
+   "14A",
+   "12A"
+  ],
+  "toqueExtra": [],
+  "inicio": "Piezas del clutch"
+ },
+ "perfiles": {
+  "varilla": [
+   [
+    0,
+    -30
+   ],
+   [
+    3.5,
+    -30
+   ],
+   [
+    3.5,
+    -4
+   ],
+   [
+    7,
+    -3
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    0,
+    3
+   ]
+  ],
+  "corona3d": [
+   [
+    16,
+    -36
+   ],
+   [
+    96,
+    -36
+   ],
+   [
+    96,
+    0
+   ],
+   [
+    86,
+    0
+   ],
+   [
+    86,
+    -30
+   ],
+   [
+    30,
+    -30
+   ],
+   [
+    30,
+    -26
+   ],
+   [
+    16,
+    -26
+   ]
+  ]
+ },
+ "pendientes": [
+  "Cantidades de los juegos de discos: la tabla dice 4 para el «set disco separador x3» y para el «set discos x4»; confirmar con el manual de servicio cuántos discos lleva.",
+  "Función exacta de la arandela de seguridad (15) y posición de las arandelas 15 y 16: del plano; confirmar con el manual de servicio.",
+  "Torques de los tornillos de los resortes y de la tuerca del portadiscos, largo libre de los resortes y espesor mínimo de los discos: manual de servicio.",
+  "La tapa derecha del motor (fig. 5) y el brazo del clutch quedan para otra lámina."
+ ],
+ "hermana": "cb125f-clutch",
+ "remapeo": {
+  "desde": "cb125f-clutch",
+  "mapa": {
+   "1": "14A",
+   "2": "13A",
+   "3": "8A",
+   "4": "10A",
+   "5": "x5",
+   "6": "10",
+   "7": "12A",
+   "8": "4",
+   "9": "1",
+   "10": "7A",
+   "11": "2A",
+   "12": "5",
+   "13": "16",
+   "14": "6",
+   "15": "3"
+  }
+ }
+}

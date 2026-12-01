@@ -1,0 +1,1016 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · lámina F7",
+  "titulo": "Rueda trasera · akt-cr4",
+  "aviso": "Prototipo local. Dibujos propios."
+ },
+ "visor": {
+  "titulo": "Rueda trasera",
+  "sub": "Lámina F7 · 17 piezas"
+ },
+ "textos": {
+  "pestanasAria": "Vistas de la lámina",
+  "laminaAria": "Dibujo de la lámina F7",
+  "introFunciona": "",
+  "introCadenas": "",
+  "introCuando": ""
+ },
+ "pie": "",
+ "encuadreArmado": [
+  0,
+  0,
+  900,
+  700
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 470 560",
+  "vbEscritorio": "0 0 900 320",
+  "pasos": []
+ },
+ "fuentes": {
+  "seguro": [],
+  "aproximado": [],
+  "lista": []
+ },
+ "comun": {
+  "atras": [
+   0.5,
+   -0.32
+  ],
+  "colores": {}
+ },
+ "lamina": "cr4-rueda-trasera",
+ "moto": "akt-cr4",
+ "figura": "F7",
+ "catalogo": "akt-cr4",
+ "intervalos": "akt_cr4_125",
+ "arte": "cr4-rueda-trasera",
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17"
+ ],
+ "nombres": {
+  "1": "Eje rueda trasera r3",
+  "2": "Balinera -2rs",
+  "3": "Rin alea trasero 2.15x17 r3",
+  "4": "Llanta",
+  "5": "Reten 22x35x5 r3",
+  "6": "Juego de cauchos campana r3",
+  "7": "Platina pin sprocket",
+  "8": "Buje portasprocket r3",
+  "9": "Portasprocket r3/cr4",
+  "10": "Tornillo t m8×30",
+  "11": "Balinera -2rs rueda (rueda)",
+  "12": "Buj trasero izquierdo 15x28x21.5 r3",
+  "13": "Porta sprocket",
+  "14": "Balinera -2rs rueda (rueda, otro)",
+  "15": "Portabandas trasero r3/cr4",
+  "16": "Juego de bandas freno cr5/r3/cr4",
+  "17": "Tuerca almenada m14 zinc"
+ },
+ "ordenChips": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17"
+ ],
+ "ocultas": [],
+ "piezas": [
+  {
+   "id": "1",
+   "n": "1",
+   "anc": [
+    70,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "eje",
+   "p": {
+    "cabeza": 12,
+    "d": 14,
+    "largo": 160,
+    "x": 70,
+    "y": 90
+   }
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "anc": [
+    130,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "rodamiento",
+   "p": {
+    "r": 18,
+    "ri": 9,
+    "x": 130,
+    "y": 90
+   }
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "anc": [
+    210,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm",
+   "comun": "rin",
+   "p": {
+    "r": 110,
+    "ri": 26,
+    "x": 210,
+    "y": 90
+   }
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "anc": [
+    270,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm",
+   "comun": "llanta",
+   "p": {
+    "r": 140,
+    "ri": 112,
+    "x": 270,
+    "y": 90
+   }
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "anc": [
+    210,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "reten",
+   "p": {
+    "r": 18,
+    "ri": 10,
+    "x": 210,
+    "y": 145
+   }
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "anc": [
+    350,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "anc": [
+    410,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "placa",
+   "p": {
+    "contorno": [
+     [
+      -24,
+      -16
+     ],
+     [
+      24,
+      -16
+     ],
+     [
+      24,
+      16
+     ],
+     [
+      -24,
+      16
+     ]
+    ],
+    "huecos": [
+     [
+      0,
+      0,
+      9
+     ]
+    ],
+    "x": 410,
+    "y": 90
+   }
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "anc": [
+    350,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "buje",
+   "p": {
+    "r": 9,
+    "ri": 5,
+    "largo": 18,
+    "x": 350,
+    "y": 145
+   }
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "anc": [
+    410,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "anc": [
+    410,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 10,
+    "largo": 40,
+    "d": 10,
+    "x": 410,
+    "y": 200
+   }
+  },
+  {
+   "id": "11",
+   "n": "11",
+   "anc": [
+    270,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "rodamiento",
+   "p": {
+    "r": 18,
+    "ri": 9,
+    "x": 270,
+    "y": 145
+   }
+  },
+  {
+   "id": "12",
+   "n": "12",
+   "anc": [
+    210,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "13",
+   "n": "13",
+   "anc": [
+    350,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "14",
+   "n": "14",
+   "anc": [
+    270,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "rodamiento",
+   "p": {
+    "r": 18,
+    "ri": 9,
+    "x": 270,
+    "y": 200
+   }
+  },
+  {
+   "id": "15",
+   "n": "15",
+   "anc": [
+    490,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "16",
+   "n": "16",
+   "anc": [
+    550,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "17",
+   "n": "17",
+   "anc": [
+    490,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tuerca",
+   "p": {
+    "r": 12,
+    "x": 490,
+    "y": 145
+   }
+  }
+ ],
+ "pasos": [
+  {
+   "t": "<b>Eje y tensores.</b> (texto del paso)",
+   "m": {
+    "1": [
+     0,
+     0
+    ],
+    "2": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Rueda.</b> (texto del paso)",
+   "m": {
+    "3": [
+     0,
+     0
+    ],
+    "4": [
+     0,
+     0
+    ],
+    "5": [
+     0,
+     0
+    ],
+    "11": [
+     0,
+     0
+    ],
+    "12": [
+     0,
+     0
+    ],
+    "14": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Arrastre (cadena, piñón y corona).</b> (texto del paso)",
+   "m": {
+    "6": [
+     0,
+     0
+    ],
+    "7": [
+     0,
+     0
+    ],
+    "8": [
+     0,
+     0
+    ],
+    "9": [
+     0,
+     0
+    ],
+    "13": [
+     0,
+     0
+    ],
+    "10": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Freno.</b> (texto del paso)",
+   "m": {
+    "15": [
+     0,
+     0
+    ],
+    "16": [
+     0,
+     0
+    ],
+    "17": [
+     0,
+     0
+    ]
+   }
+  }
+ ],
+ "textoArmado": "",
+ "fichas": {
+  "1": {
+   "nombre": "Eje rueda trasera r3",
+   "cat": "Eje Rueda Trasera R3 · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo akt-cr4, fig. F7."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "380870287-0003"
+  },
+  "2": {
+   "nombre": "Balinera -2rs",
+   "cat": "Balinera 6302-2RS 125SL · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo akt-cr4, fig. F7."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "6302-2RS-ZW"
+  },
+  "3": {
+   "nombre": "Rin alea trasero 2.15x17 r3",
+   "cat": "Rin Alea Tras 2.15x17 R3 · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo akt-cr4, fig. F7."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "290220511-0005"
+  },
+  "4": {
+   "nombre": "Llanta",
+   "cat": "Llanta 110/80-17 · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo akt-cr4, fig. F7."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "290150928-0001"
+  },
+  "5": {
+   "nombre": "Reten 22x35x5 r3",
+   "cat": "Reten  22x35x5 R3 · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo akt-cr4, fig. F7."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "380840001"
+  },
+  "6": {
+   "nombre": "Juego de cauchos campana r3",
+   "cat": "Jgo Cauchos Campana R3/125CR4 · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo akt-cr4, fig. F7."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "290310008-0001"
+  },
+  "7": {
+   "nombre": "Platina pin sprocket",
+   "cat": "Platina Pin Sprocket 125SL · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo akt-cr4, fig. F7."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "310290005-0001"
+  },
+  "8": {
+   "nombre": "Buje portasprocket r3",
+   "cat": "Buje Portasprocket R3 · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo akt-cr4, fig. F7."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "380820330"
+  },
+  "9": {
+   "nombre": "Portasprocket r3/cr4",
+   "cat": "Portasprocket R3/CR4 · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo akt-cr4, fig. F7."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "290390008-0001"
+  },
+  "10": {
+   "nombre": "Tornillo t m8×30",
+   "cat": "Tornillo T M8×30 · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo akt-cr4, fig. F7."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "380070021-0002"
+  },
+  "11": {
+   "nombre": "Balinera -2rs rueda (rueda)",
+   "cat": "Balinera 6202-2RS Rueda AKT · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo akt-cr4, fig. F7."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "380630030-0001"
+  },
+  "12": {
+   "nombre": "Buj trasero izquierdo 15x28x21.5 r3",
+   "cat": "Buj Tras Izq 15x28x21.5 R3 · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo akt-cr4, fig. F7."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "380820230-0001"
+  },
+  "13": {
+   "nombre": "Porta sprocket",
+   "cat": "Porta Sprocket 125/150/162CR4 · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo akt-cr4, fig. F7."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "290380228-0002"
+  },
+  "14": {
+   "nombre": "Balinera -2rs rueda (rueda, otro)",
+   "cat": "Balinera 6004-2RS Rueda AKT · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo akt-cr4, fig. F7."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "380630290-0001"
+  },
+  "15": {
+   "nombre": "Portabandas trasero r3/cr4",
+   "cat": "Portabandas Trasero R3/CR4 · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo akt-cr4, fig. F7."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "290850164-0005"
+  },
+  "16": {
+   "nombre": "Juego de bandas freno cr5/r3/cr4",
+   "cat": "Jgo Bandas Freno CR5/R3/CR4 · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo akt-cr4, fig. F7."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "290940058-0001"
+  },
+  "17": {
+   "nombre": "Tuerca almenada m14 zinc",
+   "cat": "Tuerca Almenada M14 Zinc · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo akt-cr4, fig. F7."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "380400011-0002"
+  }
+ },
+ "cadenas": [],
+ "cuando": [],
+ "sujeta": {},
+ "v2": {
+  "grupos": [
+   {
+    "id": "eje",
+    "nombre": "Eje y tensores",
+    "piezas": [
+     "1",
+     "2"
+    ],
+    "torn": [],
+    "pasos": [
+     0
+    ]
+   },
+   {
+    "id": "rueda",
+    "nombre": "Rueda",
+    "piezas": [
+     "3",
+     "4",
+     "5",
+     "11",
+     "12",
+     "14"
+    ],
+    "torn": [],
+    "pasos": [
+     1
+    ]
+   },
+   {
+    "id": "arrastre",
+    "nombre": "Arrastre (cadena, piñón y corona)",
+    "piezas": [
+     "6",
+     "7",
+     "8",
+     "9",
+     "13"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillo t m8×30",
+      "corto": "Tornillo",
+      "ids": [
+       "10"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     2
+    ]
+   },
+   {
+    "id": "freno",
+    "nombre": "Freno",
+    "piezas": [
+     "15",
+     "16"
+    ],
+    "torn": [
+     {
+      "nombre": "Tuerca almenada m14 zinc",
+      "corto": "Tuerca",
+      "ids": [
+       "17"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     3
+    ]
+   }
+  ],
+  "con3d": [],
+  "toqueExtra": [],
+  "inicio": "Piezas: rueda trasera"
+ }
+}

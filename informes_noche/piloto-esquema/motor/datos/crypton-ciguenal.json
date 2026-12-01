@@ -1,0 +1,1071 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · Crypton FI 115 · fig. 2",
+  "titulo": "Cigüeñal y pistón",
+  "aviso": "La figura trae el cigüeñal completo (con biela, muñón y rodamiento de agujas, que vienen armados pero se venden sueltos), su rodamiento, la chaveta del generador y el pistón con pasador, seguros y anillos de medida normal; el catálogo también trae pistón y anillos de sobremedida."
+ },
+ "visor": {
+  "titulo": "Cigüeñal y pistón",
+  "sub": "Fig. 2 · 11 piezas · dibujo TallerYa"
+ },
+ "textos": {
+  "pestanasAria": "Qué ver del cigüeñal y el pistón",
+  "laminaAria": "Dibujo del cigüeñal y el pistón de la Crypton FI 115 con el eje del cigüeñal hacia ti: las contrapesas, la biela, el pistón con sus anillos y el pasador. Cada grupo abre sus piezas.",
+  "introFunciona": "Cómo el pistón, la biela y el cigüeñal convierten la explosión en giro, en cuatro tiempos.",
+  "introCadenas": "El aceite viejo y unos anillos gastados no fallan solos: se llevan la biela, el pistón y el cilindro.",
+  "introCuando": "Plazos del manual de tu moto."
+ },
+ "pie": "TallerYa · piloto de esquema v2 · 29-nov-2026 · solo local",
+ "encuadreArmado": [
+  110,
+  60,
+  690,
+  537
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 480 880",
+  "vbEscritorio": "0 0 900 440",
+  "pasos": [
+   {
+    "t": "<b>1 · Admisión.</b> El [[8|pistón]] baja del punto muerto superior y chupa la mezcla de aire y gasolina por la válvula de admisión. El cigüeñal da media vuelta: 180°.",
+    "s": {
+     "ang": 180,
+     "tiempo": "Admisión",
+     "mezcla": 1,
+     "adm": 1
+    }
+   },
+   {
+    "t": "<b>2 · Compresión.</b> Con las válvulas cerradas, el pistón sube y aprieta la mezcla. Los [[11|anillos]] sellan contra el cilindro para que no se escape. Cigüeñal: 360°.",
+    "s": {
+     "ang": 360,
+     "tiempo": "Compresión",
+     "mezcla": 1
+    }
+   },
+   {
+    "t": "<b>3 · Explosión.</b> Salta la chispa, la mezcla se quema y empuja el pistón hacia abajo con fuerza. La [[4|biela]] convierte ese empujón en giro del [[1|cigüeñal]]: 540°.",
+    "s": {
+     "ang": 540,
+     "tiempo": "Explosión",
+     "chispa": 1,
+     "llama": 1,
+     "fuerza": "Empuja"
+    }
+   },
+   {
+    "t": "<b>4 · Escape.</b> El pistón vuelve a subir y saca los gases quemados por la válvula de escape. Con dos vueltas (720°) termina el ciclo y vuelve a empezar.",
+    "s": {
+     "ang": 720,
+     "tiempo": "Escape",
+     "humo": 1,
+     "esc": 1
+    }
+   },
+   {
+    "t": "<b>5 · Equilibrio.</b> Las mitades del cigüeñal hacen de contrapeso y equilibran el peso del pistón y la biela: por eso el motor vibra menos. El [[6|rodamiento]] lo mantiene centrado.",
+    "s": {
+     "ang": 900,
+     "tiempo": "Admisión",
+     "mezcla": 1,
+     "adm": 1
+    }
+   },
+   {
+    "t": "<b>6 · Anillos gastados.</b> En la explosión los gases pasan por los anillos al cárter y el motor pierde fuerza; como ya no raspan la pared, sube aceite a la cámara y sale humo azul. Toca medir y cambiar anillos.",
+    "s": {
+     "ang": 1260,
+     "tiempo": "Explosión",
+     "llama": 1,
+     "sopla": 1,
+     "anillos": "Dejan pasar",
+     "fuerza": "Poca"
+    }
+   }
+  ]
+ },
+ "fuentes": {
+  "seguro": [
+   "Números, nombres, cantidades, códigos y sobremedidas (0,50 y 1,00 mm): catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 2.",
+   "Trapo en la boca del cárter, pasador sin martillo, marcas de los anillos hacia arriba, flecha al escape, seguros nuevos (p. 4-34), juego pistón-cilindro (0,020 a 0,035 mm, límite 0,15), abertura de anillos y pasador: manual de taller Crypton FI 115, «Cilindro y pistón» (p. 4-29 a 4-34).",
+   "Herramienta 90890-01135, descentramiento (límite 0,045 mm), juego lateral de la biela (0,11 a 0,41 mm), rodamientos con aceite e instalador del cigüeñal: manual de taller Crypton FI 115, «Cigüeñal» (p. 4-62 a 4-65).",
+   "Aceite a los 1.000 km y cada 2.000 km: manual del propietario Crypton FI (T115FL-5), cuadro, fila 20."
+  ],
+  "aproximado": [
+   "Dibujo: vista con el eje del cigüeñal hacia el lector, proporciones aproximadas.",
+   "«Cómo funciona»: esquema de un motor de cuatro tiempos; ángulos redondos para mostrar la idea.",
+   "Fallas, síntomas y «¿se repara o se cambia?»: práctica de taller."
+  ],
+  "lista": [
+   "catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 2.",
+   "manual de taller Crypton FI 115, «Cilindro y pistón» (p. 4-29 a 4-34).",
+   "manual de taller Crypton FI 115, «Cigüeñal» (p. 4-62 a 4-65).",
+   "Manual del propietario Crypton FI (T115FL-5)."
+  ]
+ },
+ "comun": {
+  "atras": [
+   0.5,
+   -0.32
+  ],
+  "colores": {}
+ },
+ "lamina": "crypton-ciguenal",
+ "moto": "crypton-bf24",
+ "figura": 2,
+ "catalogo": "crypton-bf24",
+ "intervalos": "yamaha_crypton_fi_115",
+ "arte": "crypton-ciguenal",
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11"
+ ],
+ "nombres": {
+  "1": "Cigüeñal",
+  "2": "Muñón del cigüeñal",
+  "3": "Rodamiento de la biela",
+  "4": "Biela",
+  "5": "Contrapesa derecha",
+  "6": "Rodamiento del cigüeñal",
+  "7": "Chaveta del generador",
+  "8": "Pistón",
+  "9": "Pasador del pistón",
+  "10": "Seguros del pasador",
+  "11": "Juego de anillos"
+ },
+ "ordenChips": [
+  "10",
+  "9",
+  "8",
+  "11",
+  "1",
+  "5",
+  "6",
+  "7",
+  "4",
+  "2",
+  "3"
+ ],
+ "ocultas": [
+  "7"
+ ],
+ "piezas": [
+  {
+   "id": "1",
+   "n": "1",
+   "arte": "arteCig1",
+   "anc": [
+    568,
+    420
+   ],
+   "et": [
+    70,
+    -20
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "arte": "arteChaveta",
+   "anc": [
+    484,
+    474
+   ],
+   "et": [
+    40,
+    40
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "arte": "arteCig2",
+   "anc": [
+    450,
+    570
+   ],
+   "et": [
+    -170,
+    -12
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "comun": "rodamiento",
+   "p": {
+    "r": 40,
+    "ri": 22,
+    "ancho": 10,
+    "x": 450,
+    "y": 480
+   },
+   "anc": [
+    450,
+    480
+   ],
+   "et": [
+    -110,
+    -10
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "arte": "arteBiela",
+   "anc": [
+    450,
+    260
+   ],
+   "et": [
+    -80,
+    0
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "comun": "rodamiento",
+   "p": {
+    "r": 26,
+    "ri": 14,
+    "tipo": "agujas",
+    "x": 450,
+    "y": 360
+   },
+   "anc": [
+    450,
+    360
+   ],
+   "et": [
+    -70,
+    10
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "comun": "pasador",
+   "p": {
+    "r": 14,
+    "largo": 40,
+    "x": 450,
+    "y": 360
+   },
+   "anc": [
+    450,
+    360
+   ],
+   "et": [
+    70,
+    10
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "arte": "artePiston",
+   "anc": [
+    400,
+    210
+   ],
+   "et": [
+    -130,
+    -10
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "11",
+   "n": "11",
+   "arte": "arteAnillos",
+   "anc": [
+    510,
+    130
+   ],
+   "et": [
+    100,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "comun": "pasador",
+   "p": {
+    "r": 13,
+    "largo": 46,
+    "x": 450,
+    "y": 188
+   },
+   "anc": [
+    450,
+    188
+   ],
+   "et": [
+    110,
+    8
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "comun": "seguro",
+   "p": {
+    "r": 15,
+    "x": 450,
+    "y": 188,
+    "copias": [
+     [
+      0,
+      0
+     ]
+    ]
+   },
+   "anc": [
+    462,
+    200
+   ],
+   "et": [
+    110,
+    50
+   ],
+   "vis": "arm"
+  }
+ ],
+ "pasos": [
+  {
+   "m": {
+    "10": [
+     300,
+     -40
+    ],
+    "9": [
+     220,
+     -30
+    ]
+   },
+   "t": "<b>Pasador (taller).</b> Con la culata y el cilindro fuera (fig. 1), tapa la boca del cárter con un trapo limpio. Saca un [[10|seguro]] y empuja el [[9|pasador]] con el dedo; si se pega, desbarba la ranura y, si sigue, usa el extractor 90890-01304. Sin martillo."
+  },
+  {
+   "m": {
+    "8": [
+     -240,
+     -20
+    ],
+    "11": [
+     -240,
+     170
+    ]
+   },
+   "t": "<b>Pistón y anillos.</b> Saca el [[8|pistón]] y abre los [[11|anillos]] con los dedos, sin rayarlo. Al armar: marcas de los anillos hacia arriba, flecha del pistón al escape, todo con aceite y seguros nuevos."
+  },
+  {
+   "m": {
+    "1": [
+     4,
+     24
+    ],
+    "6": [
+     -250,
+     60
+    ],
+    "7": [
+     -300,
+     130
+    ]
+   },
+   "t": "<b>Cigüeñal (taller).</b> Sin rotor, [[7|chaveta]] ni cadena de distribución, con el cárter separado (fig. 8), saca el [[1|cigüeñal]] con el separador 90890-01135. Cabeceo (descentramiento): máx. 0,045 mm. [[6|Rodamiento]] derecho áspero: nuevo. Al armar: instalador."
+  },
+  {
+   "m": {
+    "4": [
+     226,
+     126
+    ],
+    "2": [
+     330,
+     0
+    ],
+    "3": [
+     330,
+     120
+    ],
+    "5": [
+     -10,
+     210
+    ]
+   },
+   "t": "<b>Por dentro.</b> La [[4|biela]] gira en el [[3|rodamiento de agujas]] sobre el [[2|muñón]], metido a presión entre la [[5|contrapesa derecha]] y la izquierda. Con juego lateral fuera de 0,11–0,41 mm se cambian biela, agujas o muñón con prensa, o el conjunto."
+  }
+ ],
+ "textoArmado": "Armado, con el eje del cigüeñal hacia ti: la contrapesa de adelante con su rodamiento, la de atrás asomando, la biela que sube al pistón y el pasador con sus seguros.",
+ "fichas": {
+  "1": {
+   "nombre": "Cigüeñal",
+   "cat": "CIGUENAL COMPLETO · 1 pieza",
+   "codigo": "1DY-WE140-10",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 2, ref. 1."
+    ],
+    [
+     "ok",
+     "Descentramiento, juego lateral de la biela, herramientas: manual de taller Crypton FI 115, «Cigüeñal» (p. 4-62 a 4-65)."
+    ]
+   ],
+   "que": "El eje de acero del motor, armado a presión: dos mitades unidas por el [[2|muñón]], con la [[4|biela]] en medio. Del lado izquierdo sale el eje cónico del generador.",
+   "corto": "Convierte el sube y baja del pistón en el giro que termina moviendo la moto. Es el eje principal del motor, con la biela agarrada en la mitad.",
+   "sirve": "Convierte el sube y baja del [[8|pistón]] en giro, que pasa al embrague y a la caja.",
+   "sintomas": [
+    "Golpeteo grave desde abajo del motor que sube con las rpm.",
+    "Vibración rara en todo el motor.",
+    "Limaduras en el aceite."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Con aceite viejo o poco aceite se gasta el rodamiento de la biela."
+    ],
+    [
+     "maluso",
+     "Pasarse de rpm en frío lo castiga."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Se cambia completo si el ancho sale de 40,45–40,50 mm o si se gastan la rueda dentada de la distribución o el rodamiento izquierdo, que viene con él (manual, p. 4-64). Con descentramiento de más de 0,045 mm, el manual pide cigüeñal, rodamiento o ambos (p. 4-63). Si el juego lateral de la biela sale de 0,11–0,41 mm, el manual deja cambiar la biela, las agujas o el muñón (p. 4-64), que vienen sueltos en el catálogo; en el taller se hace con prensa.",
+   "dif": "taller",
+   "cuando": "No tiene mantenimiento propio: lo cuida el aceite a tiempo.",
+   "arrastra": [
+    "Cigüeñal descentrado → vibra y castiga los rodamientos → el motor se daña."
+   ],
+   "conecta": [
+    "4",
+    "6",
+    "5",
+    "7"
+   ],
+   "certezaDe": {
+    "porque": "ok",
+    "cuando": "ap"
+   }
+  },
+  "2": {
+   "nombre": "Muñón del cigüeñal",
+   "cat": "PASADOR MANIVELA 1 · 1 pieza",
+   "codigo": "1DY-E1681-00",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 2, ref. 2."
+    ]
+   ],
+   "que": "El eje corto, fuera del centro, que une las dos mitades del cigüeñal; sobre él gira la [[4|biela]]. El manual lo llama «pasador del cigüeñal»: su «muñón del cigüeñal» es el eje de bancada.",
+   "corto": "Es el punto donde la biela empuja para hacer girar el motor. Es un eje corto, corrido del centro, que une las dos mitades del cigüeñal.",
+   "sirve": "Es el codo del cigüeñal: el punto donde la biela empuja para hacerlo girar.",
+   "sintomas": [
+    "Golpeteo grave desde abajo del motor."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Con aceite sucio se marca donde corren las agujas."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Va metido a presión. Si el juego lateral de la biela sale de 0,11–0,41 mm, el manual pide cambiar las agujas, el muñón o la biela (p. 4-64): en el taller se hace con prensa; si no, va el cigüeñal completo.",
+   "dif": "taller",
+   "cuando": "Solo cuando se abre el cárter.",
+   "arrastra": [
+    "Muñón marcado → la biela golpea → se daña el cigüeñal entero."
+   ],
+   "conecta": [
+    "4",
+    "3",
+    "1"
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "3": {
+   "nombre": "Rodamiento de la biela",
+   "cat": "COJINETE DE RODILLOS · 1 pieza",
+   "codigo": "93310-528YA",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 2, ref. 3."
+    ]
+   ],
+   "que": "El rodamiento de agujas que va dentro del ojo grande de la [[4|biela]], sobre el [[2|muñón]].",
+   "corto": "Deja girar la biela suave aunque el motor vaya muy revolucionado. Es un rodamiento de agujas dentro de su ojo grande, abajo, en el cigüeñal.",
+   "sirve": "Deja girar la biela con poco roce, a muchas rpm.",
+   "sintomas": [
+    "Golpeteo grave que sube con las rpm.",
+    "Juego de la biela al moverla hacia arriba y abajo."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se gasta si el aceite está viejo o el nivel bajo."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Viene armado en el cigüeñal: con juego se cambia con prensa (con la biela o el muñón) o va el conjunto (manual, p. 4-64).",
+   "dif": "taller",
+   "cuando": "Revísalo cuando se abra el cárter: la biela no debe tener juego hacia arriba y abajo; de lado sí tiene un poco (0,11 a 0,41 mm, manual p. 4-64).",
+   "arrastra": [
+    "Agujas gastadas → la biela golpea → el muñón se marca."
+   ],
+   "conecta": [
+    "4",
+    "2"
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "4": {
+   "nombre": "Biela",
+   "cat": "BIELA · 1 pieza",
+   "codigo": "1DY-E1651-00",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 2, ref. 4."
+    ],
+    [
+     "ok",
+     "Descentramiento, juego lateral de la biela, herramientas: manual de taller Crypton FI 115, «Cigüeñal» (p. 4-62 a 4-65)."
+    ]
+   ],
+   "que": "La barra de acero que une el [[8|pistón]] con el cigüeñal: el ojo chico arriba, en el [[9|pasador]], y el grande abajo, en el [[2|muñón]].",
+   "corto": "Pasa el empuje del pistón al cigüeñal para hacerlo girar y mover la moto. Es una barra de acero dentro del motor que une esas dos piezas.",
+   "sirve": "Lleva el empuje del pistón al cigüeñal y lo hace girar.",
+   "sintomas": [
+    "Golpeteo desde abajo del motor.",
+    "Juego lateral de más al moverla de lado."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Con aceite viejo se gastan los dos ojos."
+    ],
+    [
+     "maluso",
+     "Si el motor se recalienta o se queda sin aceite, se puede partir."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Juego lateral en el ojo grande: 0,11 a 0,41 mm (manual, p. 4-64). Fuera de eso: biela, agujas o muñón nuevos con prensa, o el cigüeñal completo.",
+   "dif": "taller",
+   "cuando": "Revísala cuando se abra el motor.",
+   "arrastra": [
+    "Biela con juego → golpea → puede partirse y romper el cárter."
+   ],
+   "conecta": [
+    "2",
+    "3",
+    "9",
+    "8"
+   ],
+   "certezaDe": {
+    "porque": "ok",
+    "cuando": "ap"
+   }
+  },
+  "5": {
+   "nombre": "Contrapesa derecha",
+   "cat": "MANIVELA 2 · 1 pieza",
+   "codigo": "1DY-E1422-10",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 2, ref. 5."
+    ]
+   ],
+   "que": "La mitad derecha del cigüeñal, con el eje que va hacia el embrague.",
+   "corto": "Equilibra el peso del pistón y la biela para que el motor vibre menos, y manda el giro al clutch. Es la mitad derecha del cigüeñal.",
+   "sirve": "Hace de contrapeso: equilibra el peso del pistón y la biela para que el motor vibre menos, y saca el giro hacia el embrague.",
+   "sintomas": [
+    "Vibración rara en el motor.",
+    "Estrías gastadas en el eje."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "Un golpe al armar la descentra."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Viene armada a presión en el cigüeñal. El catálogo la vende suelta, pero el manual no la cambia aparte: con daño va el conjunto.",
+   "dif": "taller",
+   "cuando": "Solo cuando se abre el cárter.",
+   "arrastra": [
+    "Contrapesa descentrada → vibra → castiga los rodamientos."
+   ],
+   "conecta": [
+    "1",
+    "6"
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "6": {
+   "nombre": "Rodamiento del cigüeñal",
+   "cat": "COJINETE · 1 pieza",
+   "codigo": "93306-355Y2",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 2, ref. 6."
+    ],
+    [
+     "ok",
+     "Descentramiento, juego lateral de la biela, herramientas: manual de taller Crypton FI 115, «Cigüeñal» (p. 4-62 a 4-65)."
+    ]
+   ],
+   "que": "El rodamiento de bolas grande del lado derecho (embrague), junto a la [[5|contrapesa derecha]]; el del lado izquierdo viene con el cigüeñal y no se vende suelto.",
+   "corto": "Sostiene el cigüeñal centrado y lo deja girar suave. Es un rodamiento de bolas grande que va en el lado derecho del motor, el mismo del clutch.",
+   "sirve": "Sostiene el cigüeñal centrado y lo deja girar suave.",
+   "sintomas": [
+    "Ronquido desde abajo del motor que sube con las rpm.",
+    "Aspereza o juego al girarlo con la mano."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se gasta con los km y con aceite sucio."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Con aspereza o juego va nuevo, montado a presión y aceitado (manual, p. 4-65).",
+   "dif": "taller",
+   "cuando": "Gíralo con la mano cuando se abra el cárter.",
+   "arrastra": [
+    "Rodamiento gastado → el cigüeñal se descentra → golpea y vibra."
+   ],
+   "conecta": [
+    "1",
+    "5"
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "7": {
+   "nombre": "Chaveta del generador",
+   "cat": "CUNA WOODRUFF · 1 pieza",
+   "codigo": "90280-03017",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 2, ref. 7."
+    ]
+   ],
+   "que": "La chaveta de media luna del eje cónico del cigüeñal, lado izquierdo.",
+   "corto": "Deja el rotor del generador en su sitio para que la chispa salte a tiempo. Es una cuñita de media luna en la punta izquierda del cigüeñal.",
+   "sirve": "Pone en su sitio el rotor del generador para que el encendido quede a tiempo.",
+   "sintomas": [
+    "Encendido fuera de tiempo: arranca mal o pierde fuerza.",
+    "Chaveta cortada al quitar el rotor."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Si la tuerca del rotor queda floja, la chaveta se corta."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Cortada o marcada, va nueva: es barata.",
+   "dif": "taller",
+   "cuando": "Revísala cuando se quite el generador.",
+   "arrastra": [
+    "Chaveta cortada → el rotor se corre → la chispa sale a destiempo."
+   ],
+   "conecta": [
+    "1"
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "8": {
+   "nombre": "Pistón",
+   "cat": "PISTON (NORMA) · 1 pieza",
+   "codigo": "1DY-E1631-10",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 2, ref. 8."
+    ],
+    [
+     "ok",
+     "Medidas del pistón, los anillos y el pasador, marcas y flecha al escape: manual de taller Crypton FI 115, «Cilindro y pistón» (p. 4-29 a 4-34)."
+    ],
+    [
+     "ok",
+     "Sobremedidas 0,50 y 1,00 mm de pistón y anillos: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 2."
+    ]
+   ],
+   "que": "El pistón de aluminio que sube y baja dentro del cilindro, con tres ranuras para los [[11|anillos]] y una flecha en la cabeza que va hacia el escape.",
+   "corto": "Recibe la explosión y empuja la biela para dar fuerza al motor. Es la pieza de aluminio que sube y baja dentro del cilindro, con sus anillos.",
+   "sirve": "Recibe la explosión y empuja la [[4|biela]]; con los anillos, sella la cámara.",
+   "sintomas": [
+    "Humo azul y consumo de aceite.",
+    "Golpeteo metálico en frío que se calma al calentar.",
+    "Pierde fuerza y compresión."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se gasta la falda contra el cilindro."
+    ],
+    [
+     "maluso",
+     "Si el motor se recalienta, se pega o se raya."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Juego con el cilindro: 0,020 a 0,035 mm, límite 0,15 mm (manual, p. 4-31). Fuera de eso: cilindro rectificado y pistón y anillos de sobremedida (0,50 o 1,00 mm), o cilindro nuevo, siempre con pistón y anillos nuevos en conjunto.",
+   "dif": "taller",
+   "cuando": "Revísalo cuando se baje el cilindro.",
+   "arrastra": [
+    "Pistón gastado → pasa aceite a la cámara → humo azul y bujía sucia."
+   ],
+   "conecta": [
+    "11",
+    "9",
+    "10",
+    "4"
+   ],
+   "certezaDe": {
+    "porque": "ok",
+    "cuando": "ap"
+   }
+  },
+  "9": {
+   "nombre": "Pasador del pistón",
+   "cat": "PASADOR, PISTON · 1 pieza",
+   "codigo": "54P-E1633-10",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 2, ref. 9."
+    ],
+    [
+     "ok",
+     "Medidas del pistón, los anillos y el pasador, marcas y flecha al escape: manual de taller Crypton FI 115, «Cilindro y pistón» (p. 4-29 a 4-34)."
+    ]
+   ],
+   "que": "El eje hueco de acero que une el [[8|pistón]] con el ojo chico de la [[4|biela]].",
+   "corto": "Une el pistón con la biela y la deja moverse mientras sube y baja. Es un eje hueco de acero que atraviesa ambas piezas, dentro del cilindro.",
+   "sirve": "Deja que la biela oscile mientras el pistón sube y baja.",
+   "sintomas": [
+    "Golpeteo seco arriba del motor."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se gasta y le da juego al ojo chico de la biela."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Diámetro de 12,996 a 13,000 mm, límite 12,976 mm (manual, p. 4-33). Por debajo, va nuevo.",
+   "dif": "taller",
+   "cuando": "Revísalo cuando se baje el cilindro.",
+   "arrastra": [
+    "Pasador gastado → golpea → se agranda el ojo de la biela."
+   ],
+   "conecta": [
+    "8",
+    "10",
+    "4"
+   ],
+   "certezaDe": {
+    "porque": "ok",
+    "cuando": "ap"
+   }
+  },
+  "10": {
+   "nombre": "Seguros del pasador",
+   "cat": "SEGURO · 2 piezas",
+   "codigo": "93450-14088",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 2, ref. 10."
+    ],
+    [
+     "ok",
+     "Medidas del pistón, los anillos y el pasador, marcas y flecha al escape: manual de taller Crypton FI 115, «Cilindro y pistón» (p. 4-29 a 4-34)."
+    ]
+   ],
+   "que": "Los dos aros de alambre que trancan el [[9|pasador]] en el [[8|pistón]], uno a cada lado.",
+   "corto": "No dejan que el pasador se corra y raye el cilindro. Son dos aritos de alambre que lo trancan dentro del pistón, uno a cada lado.",
+   "sirve": "No dejan que el pasador se corra y raye el cilindro.",
+   "sintomas": [
+    "Raya vertical en el cilindro."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Reutilizado o mal metido, se sale de su ranura."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Van nuevos en cada armado (manual, p. 4-34); antes de meterlos, tapa la boca del cárter con un trapo para que no caigan adentro.",
+   "dif": "taller",
+   "cuando": "Nuevos cada vez que se saque el pasador.",
+   "arrastra": [
+    "Seguro suelto → el pasador se corre → raya el cilindro."
+   ],
+   "conecta": [
+    "9",
+    "8"
+   ],
+   "certezaDe": {
+    "porque": "ok",
+    "cuando": "ap"
+   }
+  },
+  "11": {
+   "nombre": "Juego de anillos",
+   "cat": "JUEGO DE ANILLOS (NORMA) · 1 pieza",
+   "codigo": "1DY-E1603-10",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 2, ref. 11."
+    ],
+    [
+     "ok",
+     "Medidas del pistón, los anillos y el pasador, marcas y flecha al escape: manual de taller Crypton FI 115, «Cilindro y pistón» (p. 4-29 a 4-34)."
+    ],
+    [
+     "ok",
+     "Sobremedidas 0,50 y 1,00 mm de pistón y anillos: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 2."
+    ]
+   ],
+   "que": "Tres aros que van en las ranuras del [[8|pistón]]: el de arriba, el segundo y el de aceite.",
+   "corto": "Guardan la compresión y barren el aceite del cilindro para que no se queme. Son tres aros metidos en las ranuras que tiene el pistón alrededor de su cabeza.",
+   "sirve": "Sellan la cámara para que no pase la compresión al cárter y raspan el aceite de la pared del cilindro.",
+   "sintomas": [
+    "Humo azul y consumo de aceite.",
+    "Pierde fuerza y le cuesta arrancar.",
+    "Salen gases y aceite por el respiradero del cárter."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se gastan con los km y pierden tensión."
+    ],
+    [
+     "maluso",
+     "Con aceite viejo se pegan en su ranura."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Abertura del de arriba: 0,10 a 0,20 mm, límite 0,40 mm (manual, p. 4-32). Fuera de eso, el juego completo nuevo, del mismo tamaño que el pistón.",
+   "dif": "taller",
+   "cuando": "Revísalos cuando se baje el cilindro.",
+   "arrastra": [
+    "Anillos gastados → pasa compresión al cárter → humo, aceite consumido y menos fuerza."
+   ],
+   "conecta": [
+    "8",
+    "9"
+   ],
+   "certezaDe": {
+    "porque": "ok",
+    "cuando": "ap"
+   }
+  }
+ },
+ "cadenas": [
+  {
+   "t": "Aceite vencido",
+   "p": [
+    [
+     "3",
+     "Las agujas trabajan con aceite sucio y se gastan."
+    ],
+    [
+     "4",
+     "La biela toma juego y golpea."
+    ],
+    [
+     "2",
+     "El muñón se marca: toca cambiar con prensa la biela, las agujas y el muñón, que se gastan juntos, o el cigüeñal completo."
+    ]
+   ]
+  },
+  {
+   "t": "Anillos gastados",
+   "p": [
+    [
+     "11",
+     "Ya no sellan contra el cilindro."
+    ],
+    [
+     "8",
+     "Se escapa compresión al cárter y sube aceite a la cámara: humo azul."
+    ],
+    [
+     "1",
+     "Pasa menos fuerza al cigüeñal y el motor rinde poco."
+    ]
+   ]
+  },
+  {
+   "t": "Seguro reutilizado",
+   "p": [
+    [
+     "10",
+     "Pierde tensión y se sale de su ranura."
+    ],
+    [
+     "9",
+     "El pasador se corre hacia un lado."
+    ],
+    [
+     "8",
+     "Raya el cilindro: toca rectificar con pistón y anillos de sobremedida, o cambiar el cilindro."
+    ]
+   ]
+  }
+ ],
+ "cuando": [
+  {
+   "que": "Cambiar aceite del motor",
+   "cuando": "<b>A los 1.000 km y luego cada 2.000 km</b>. Cuida biela y pistón.",
+   "fuente": "Manual del propietario Yamaha Crypton FI (T115FL-5, códigos BF2), copia entregada por el usuario, cuadro de mantenimiento (cap. 7; columnas 1.000 km o 1 mes, 3.000 o 4, 5.000 o 7, 7.000 o 10, 9.000 o 13; después se repite el ciclo cada 2.000 km), fila 20 'Aceite de motor: cambiar. En los primeros 1000 km y cada 2000 km'; consultado el 14-nov-2026 <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "aceite",
+   "plazo": "A los 1.000 km y luego cada 2.000 km",
+   "detalle": "Cuida biela y pistón."
+  }
+ ],
+ "sujeta": {
+  "10": [
+   "9"
+  ],
+  "9": [
+   "8"
+  ],
+  "8": [
+   "11"
+  ],
+  "1": [
+   "6",
+   "7"
+  ]
+ },
+ "v2": {
+  "inicio": "Piezas del cigüeñal y el pistón",
+  "con3d": [
+   "6"
+  ],
+  "toqueExtra": [],
+  "grupos": [
+   {
+    "id": "piston",
+    "nombre": "Pistón, pasador y anillos",
+    "corto": "Pistón",
+    "piezas": [
+     "8",
+     "9",
+     "11"
+    ],
+    "torn": [
+     {
+      "nombre": "Seguros del pasador",
+      "corto": "Seguros",
+      "ids": [
+       "10"
+      ],
+      "cant": 2
+     }
+    ],
+    "pasos": [
+     0,
+     1
+    ],
+    "marca": [
+     620,
+     120
+    ]
+   },
+   {
+    "id": "ciguenal",
+    "nombre": "Cigüeñal y biela",
+    "corto": "Cigüeñal",
+    "piezas": [
+     "1",
+     "5",
+     "4",
+     "2",
+     "3",
+     "6"
+    ],
+    "torn": [
+     {
+      "nombre": "Chaveta del generador",
+      "corto": "Chaveta",
+      "ids": [
+       "7"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     2,
+     3
+    ],
+    "marca": [
+     640,
+     560
+    ]
+   }
+  ]
+ },
+ "contexto": [],
+ "carcasas": [
+  {
+   "id": "8",
+   "transparente": 0.4,
+   "rayosx": 0.2
+  }
+ ],
+ "sistema": "Cigüeñal y pistón",
+ "pendientes": [
+  "Cigüeñal y pistón sin tarea en garaje/intervalos (no tienen cambio por km; «Cuándo» solo trae el aceite).",
+  "Medidas de la falda del pistón (49,970 a 49,985 mm) y del cilindro (50,000 a 50,010 mm) quedan en el manual; la ficha da solo el juego."
+ ]
+}

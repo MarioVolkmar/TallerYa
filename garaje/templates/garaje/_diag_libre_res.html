@@ -1,0 +1,33 @@
+{# Resultados de «Describe la falla» (también se piden solos con ?parte=libre desde diag_libre.js) #}
+{% if libre_buscado %}
+<section class="diag-libre-resultados" data-camino="{{ libre_camino }}" aria-labelledby="diag-libre-res" aria-live="polite">
+  {% if libre %}
+  <h2 class="diag-libre-h" id="diag-libre-res">Lo que más se parece a lo que cuentas</h2>
+  {% if libre_ia %}
+  <div class="diag-ia papel" data-diag-ia="{% url 'garaje:diagnostico_explicar' %}" data-q="{{ libre_q }}" data-ids="{% for c in libre %}{{ c.clave }}{% if not forloop.last %},{% endif %}{% endfor %}"{% for k, v in libre_fijos.items %} data-{{ k }}="{{ v }}"{% endfor %} hidden>
+    <p class="diag-ia-espera"><span class="diag-giro" aria-hidden="true"></span>Comparando tu descripción con estas causas…</p>
+  </div>
+  {% endif %}
+  <ol class="diag-libre-lista">
+    {% for c in libre %}
+    <li class="diag-libre-item papel" data-clave="{{ c.clave }}">
+      <p class="diag-libre-meta"><span class="diag-libre-urg diag-libre-urg-{{ c.res.urgencia }}">{{ c.urgencia_info.texto }}</span><span>{{ c.res.sistema }}</span></p>
+      <h3 class="diag-libre-causa">{{ c.res.causa }}</h3>
+      {% if compacto %}<details class="diag-libre-mas"><summary>Por qué <span aria-hidden="true">›</span></summary>{% endif %}
+      <p class="diag-libre-camino">{{ c.pasos|join:" › " }}</p>
+      <p class="diag-libre-texto">{{ c.res.explicacion }}</p>
+      {% if compacto %}</details>{% endif %}
+      {% if c.seguridad %}<p class="diag-libre-seguridad">Es de seguridad: llévala a un taller antes de seguir rodando.</p>{% endif %}
+      <p class="diag-libre-acciones">
+        <a href="{{ c.enviar_url }}" class="btn {% if forloop.first %}btn-lava{% else %}btn-borde{% endif %} text-xs px-4 py-2.5">Buscar taller</a>
+        <a href="{{ c.url }}" class="{% if compacto %}dx-enlace enlace-accion{% else %}btn btn-borde text-xs px-4 py-2.5{% endif %}">Ver la ficha completa{% if compacto %} <span aria-hidden="true">›</span>{% endif %}</a>
+      </p>
+    </li>
+    {% endfor %}
+  </ol>
+  {% if not compacto %}<p class="diag-libre-nota">{% if libre|length == 1 %}¿No es esta?{% else %}¿No es ninguna de estas?{% endif %} <a href="#elige-sintoma">Elige tu síntoma en la lista de abajo</a> y te guiamos paso a paso.</p>{% endif %}
+  {% else %}
+  <p class="diag-libre-vacio" id="diag-libre-res">No encontramos una causa parecida a «{{ libre_q|truncatechars:80 }}». Cuéntala con otras palabras (qué notas, cuándo pasa y de dónde viene){% if not compacto %} o <a href="#elige-sintoma">elige tu síntoma en la lista de abajo</a>{% endif %}.</p>
+  {% endif %}
+</section>
+{% endif %}

@@ -33,7 +33,7 @@ Para una sesión **limpia**: esta skill basta. Las rutas son relativas a la raí
    - Los tips salen de las notas de `intervalos`.
 2. **Fuentes del modelo** (máx. 2 búsquedas `standard`; delegables a un subagente `haiku`). Orden:
    1. el manual, que ya está resumido en `garaje/intervalos/<slug>.json` y no hace falta releer;
-   2. guías de usados que listen fallas del modelo (`motoryk.com/bikes/<marca>/<modelo>/problems`) y foros o grupos de dueños: bikedekho/zigwheels/bikewale para motos indias, GridOto para scooters Yamaha;
+   2. foros o grupos de dueños: bikedekho/zigwheels/bikewale para motos indias, GridOto para scooters Yamaha; (no usar motoryk.com: poco fiable, revisión 28-nov)
    3. videos de mecánicos con resumen escrito.
    - Descartar: el caso de un solo dueño, otra variante del modelo (CT 125X ≠ CT 125), páginas que no abren (solo el extracto del buscador) y quejas de servicio del concesionario, que no son fallas de la moto.
 3. **Editar el JSON**, sin volcarlo: leer solo las claves con Python.
@@ -71,11 +71,11 @@ Para una sesión **limpia**: esta skill basta. Las rutas son relativas a la raí
 ## Formato (resumen; el detalle está arriba de `garaje/fallas.py`)
 ```json
 {"linea": "Yamaha Aerox 155", "tipo": "scooter", "revisado": "AAAA-MM-DD", "nota": "…",
- "fuentes": {"manual": {"nombre": "…", "url": ""}, "motoryk": {"nombre": "…", "url": "https://…"}},
+ "fuentes": {"manual": {"nombre": "…", "url": ""}, "foro": {"nombre": "…", "url": "https://…"}},
  "fallas": [{"clave": "bateria-quieta", "titulo": "…", "sintoma": "…", "causa": "…",
              "gravedad": "molestia|cuidado|peligro", "que_hacer": "…", "alcance": "modelo|tipo",
              "tareas": ["bateria"], "pieza": "bateria", "diagnostico": {"s": "no_prende", "arranque": "lento"},
-             "taller": "Sistema eléctrico", "domicilio": "Batería y arranque", "fuentes": ["motoryk"]}],
+             "taller": "Sistema eléctrico", "domicilio": "Batería y arranque", "fuentes": ["foro"]}],
  "tips": [{"titulo": "…", "texto": "…", "fuentes": ["manual"]}]}
 ```
 **Gravedad:**

@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "C:\dev\TallerYa\informes_noche\piloto-esquema\motor\medir_lamina.py", line 855, in <module>
+    main()
+    ~~~~^^
+  File "C:\dev\TallerYa\informes_noche\piloto-esquema\motor\medir_lamina.py", line 828, in main
+    N, falla, bloq, base_n = (notas_v2 if modelo == "v2" else notas)(R)
+                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\dev\TallerYa\informes_noche\piloto-esquema\motor\medir_lamina.py", line 300, in notas_v2
+    for G in R[w]["grupos"]:
+             ~~~~^^^^^^^^^^
+KeyError: 'grupos'

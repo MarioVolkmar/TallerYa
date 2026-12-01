@@ -78,7 +78,7 @@
     <div class="tc-pie tr-cda-pie">
       {% if c.whatsapp_url %}<a href="{{ c.whatsapp_url }}" data-clic="{% url 'proveedores:clic' c.pk 'whatsapp' %}" target="_blank" rel="noopener" class="btn btn-whatsapp text-xs px-4 py-2.5">Agendar por WhatsApp</a>
       {% elif c.telefono %}<a href="tel:+{{ c.tel_numero }}" data-clic="{% url 'proveedores:clic' c.pk 'llamada' %}" class="btn btn-borde text-xs px-4 py-2.5">Llamar para agendar</a>{% endif %}
-      <a href="{{ c.como_llegar }}" target="_blank" rel="noopener" class="tc-ver tr-ir">Cómo llegar <span aria-hidden="true">→</span></a>
+      <a href="{{ c.como_llegar }}" target="_blank" rel="noopener" class="tc-ver tr-ir enlace-accion">Cómo llegar <span aria-hidden="true">→</span></a>
     </div>
   </article>
   {% endfor %}
@@ -121,7 +121,7 @@
     <strong>¿Y el SOAT?</strong>
     <small>Mira cuánto vale para tu moto y pídelo aquí.</small>
   </span>
-  <span class="tr-siguiente-ir">Pedir SOAT <span aria-hidden="true">→</span></span>
+  <span class="tr-siguiente-ir enlace-accion">Pedir SOAT <span aria-hidden="true">→</span></span>
 </a>
 <script src="{% static 'proveedores/clics.js' %}" defer></script>
 {% endblock %}

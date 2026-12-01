@@ -1,3 +1,4 @@
+<!-- json 10cc8518e182 -->
 # Revisión rápida · cb125f-horquilla
 
 Horquilla delantera · Honda CB 125F · catálogo honda-cb125f fig. F8 · página `motor/cb125f-horquilla.html`
@@ -5,27 +6,29 @@ Horquilla delantera · Honda CB 125F · catálogo honda-cb125f fig. F8 · págin
 Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máximo 12, graves primero, en el formato de `aplicar_hallazgos.py`.
 
 ## Lo que ya midió la máquina (no lo repitas)
-- Validador: 0 errores, 1 avisos.
+- Validador: 0 errores, 2 avisos.
   - aviso: armado transparente: 7·7 y 4·4 muy juntos (4.3 px de radio); solo se ven al tocar la pieza
+  - aviso: el número 3 está en dos grupos: «barra» (3a) y «derecha» (3b); el catálogo trae 2, revisa que tocarlo abra el grupo correcto
+- Medición: Bloqueantes: ninguno · Medible APRUEBA (faltan las notas a ojo 1-5 y 7: --ojo) · Notas estimadas (criterios medibles): 6: 5 · 8: 4.7 · 9: 5.0 · 10: 5.0 · 11: 4.8 · 12: 4.8  → promedio 4.88
 
 ## Catálogo (ref · nombre en la lámina · cantidad · código)
 - 1 FORK ASSY., R. FR. ×1 · 2 Resorte de la horquilla ×2 · 3 Barra cromada ×2 · 4 Resorte de rebote ×2 · 5 Botella derecha ×1 · 6 Pieza de tope de aceite ×2 · 7 Aro del pistón ×2 · 8 Asiento del amortiguador ×2 · 9 Retén de la horquilla ×2 · 10 FORK ASSY., L. FR. ×1 · 11 Botella izquierda ×1 · 12 Tornillo allen del fondo ×2 · 13 Tapón de la barra ×2 · 14 Arandela del allen ×2 · 15 Seguro del retén ×2 · 16 Guardapolvo ×2 · 17 O-ring del tapón ×2 · 18 Pinza de la manguera del freno ×1 · 19 Tornillo de la pinza ×1
 
-## Grupos
-- **Tapón y resorte**: Tapón de la barra, O-ring del tapón, Resorte de la horquilla
-- **Barra izquierda y retén**: Barra cromada, Guardapolvo, Seguro del retén, Retén de la horquilla
-- **Amortiguador interno**: Asiento del amortiguador, Aro del pistón, Resorte de rebote, Pieza de tope de aceite
-- **Botellas**: Botella izquierda, Botella derecha, Pinza de la manguera del freno
-- **Barra derecha**: Barra cromada
+## Grupos (nombre (id); tornillería aparte)
+- **Tapón y resorte** [tapon]: Tapón de la barra (13), O-ring del tapón (17), Resorte de la horquilla (2)
+- **Barra y retén** [barra]: Barra cromada (3a), Guardapolvo (16), Seguro del retén (15), Retén de la horquilla (9)
+- **Amortiguador interno** [amort]: Asiento del amortiguador (8), Aro del pistón (7), Resorte de rebote (4), Pieza de tope de aceite (6) · Tornillo allen y arandela del fondo (12, 14)
+- **Botellas** [botellas]: Botella izquierda (11), Botella derecha (5), Pinza de la manguera del freno (18) · Tornillo de la pinza de la manguera (19)
+- **Barra derecha (por dentro, igual a la izquierda)** [derecha]: Barra cromada (3b)
 
 ## Desarme
-1. Barra fuera de la moto. Moto en el gato central y rueda delantera en el aire. Quita la rueda, la pinza del freno y el guardabarros (otras láminas). Suelta la pinza de la manguera (18) y afloja los pernos de la tijera.
-2. Tapón. Aflójalo con la barra todavía apretada en la tijera (o en una prensa con mordazas blandas). Al soltar las últimas roscas sujétalo: el resorte lo empuja. Al armar: o-ring (17) nuevo.
+1. Barra fuera de la moto. Rueda delantera al aire con elevador bajo el chasis. Quita la rueda, la pinza y el guardabarros. Suelta la pinza de la manguera (18) y afloja el perno de la tijera de arriba; el de abajo sigue apretado y frena la barra.
+2. Tapón. Aflójalo unas vueltas; luego afloja el perno de la tijera de abajo, saca la barra y termina de soltarlo en una prensa con mordazas blandas. Sujétalo al final: el resorte lo empuja. Al armar: o-ring (17) nuevo.
 3. Resorte y aceite. Saca el resorte (2), vacía el aceite boca abajo en un recipiente y bombea la barra hasta que no salga más. Al armar: aceite de horquilla nuevo, con la cantidad y el nivel del manual de servicio.
-4. Tornillo allen del fondo. Suéltalo con la barra cerrada: si el asiento (8) gira, sujétalo con la herramienta de taller. Al armar: arandela (14) nueva, traba roscas y torque del manual de servicio.
-5. Barra y retén. Quita el guardapolvo (16) y el seguro (15), saca el retén (9) con un extractor sin rayar la boca de la botella y sube la barra. Al armar: retén nuevo, untado de aceite y metido parejo con un instalador.
-6. Amortiguador interno. Saca el asiento (8) con el resorte de rebote (4) y la pieza de tope (6). Revisa el aro (7): si está gastado o roto, cámbialo.
-7. Limpieza y la otra barra. Lava todo, revisa que la barra esté recta y sin picaduras y repite en la derecha. Al armar: el mismo aceite y nivel en las dos, eje delantero a 59 N·m y prueba los frenos quieto antes de rodar.
+4. Tornillo allen del fondo. Aflójalo. Si el asiento (8) gira con él, pon un momento el resorte y el tapón para frenarlo, o sujétalo desde arriba con la herramienta de taller. Al armar: arandela (14) nueva, traba roscas y torque del manual de servicio.
+5. Barra y retén. Quita el guardapolvo (16) y, con un destornillador pequeño, el seguro (15), saca el retén (9) con un extractor sin rayar la boca de la botella y sube la barra. Al armar: retén nuevo, untado de aceite y metido parejo con un instalador.
+6. Amortiguador interno. Saca de la barra el asiento (8) con el resorte de rebote (4), y del fondo de la botella la pieza de tope (6) si se quedó allí. Revisa el aro (7): si está gastado o roto, cámbialo.
+7. Limpieza y la otra barra. Lava todo, revisa que la barra esté recta y repite en la derecha. Al armar: mismo aceite y nivel en las dos, misma altura, tijera al torque del manual de servicio, eje a 59 N·m y prueba los frenos quieto antes de rodar.
 
 ## Fichas (todos los campos; «(heredado)» = igual que en la hermana, ya revisado; «— falta» = vacío; aprox. = sin fuente)
 - **2 · Resorte de la horquilla** · cambia · taller · SPRING, FR. FORK · 2 piezas · también en el kit ref. 1 (barra derecha completa, 51400-KVC-A00) y en el kit ref. 10 (barra izquierda completa, 51500-KPN-A00) · aprox.: sirve, sintomas, fallas, porque, cuando
@@ -89,7 +92,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - cuando: Revísalo al cambiar el aceite.
   - fallas: desgaste: Los orificios se tapan con el aceite sucio.; golpe: Un golpe fuerte lo dobla.
   - sintomas: La moto rebota varias veces tras un bache.; Se hunde de golpe al frenar.
-  - arrastra: orificios tapados → la horquilla queda dura y golpea la botella (11)
+  - arrastra: orificios tapados → la horquilla queda dura y golpea en cada hueco
   - conecta: 7, 4, 6, 12 · efectos: 0
 - **9 · Retén de la horquilla** · cambia · taller · SEAL SET, FR. FORK · 2 piezas · también en el kit ref. 1 (barra derecha completa, 51400-KVC-A00) y en el kit ref. 10 (barra izquierda completa, 51500-KPN-A00) · aprox.: sirve, sintomas, fallas, porque, cuando
   - que: El anillo de caucho con resorte que sella la barra en la boca de la botella.
@@ -155,7 +158,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - arrastra: rajado → la mugre corta el retén (9)
   - conecta: 9, 3 · efectos: 0
 - **17 · O-ring del tapón** · cambia · facil · O-RING, 22X2.8 · 2 piezas · también en el kit ref. 1 (barra derecha completa, 51400-KVC-A00) y en el kit ref. 10 (barra izquierda completa, 51500-KPN-A00) · aprox.: sirve, sintomas, fallas, porque, cuando
-  - que: El o-ring del tapón de la barra.
+  - que: El anillo de caucho delgado que sella el tapón de la barra.
   - sirve: Sella el tapón para que no salga aceite por arriba.
   - porque: Cuesta poco: va nuevo cada vez que abras el tapón.
   - cuando: Cámbialo al abrir el tapón.
@@ -183,11 +186,11 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - conecta: 18 · efectos: 0
 
 ## Cómo funciona
-1. 1 · Quieta, contigo encima. Tu peso ya comprime un poco el resorte: la barra baja unos milímetros dentro de la botella. Es el punto de partida.
+1. 1 · Quieta, contigo encima. Tu peso ya comprime un poco el resorte: la barra baja un par de centímetros dentro de la botella. Es el punto de partida.
 2. 2 · Frenas o pasas un bache. La barra baja, el resorte se comprime y el aceite pasa por los orificios del asiento. Ese paso estrecho frena el golpe.
 3. 3 · Golpe fuerte. Al final del recorrido la pieza de tope encierra el aceite y hace de cojín: la barra no golpea metal con metal.
 4. 4 · La rueda vuelve. El resorte empuja la barra arriba y el aceite regresa por los orificios: frena el rebote. Al final, el resorte de rebote suaviza la llegada.
-5. 5 · Retén gastado. Cada bajada saca una película de aceite que queda en la barra. Con menos aceite la horquilla rebota y golpea, y la moto frena peor.
+5. 5 · Retén gastado. Cada bajada saca una película de aceite que queda en la barra. Con menos aceite la horquilla rebota y golpea, y se hunde más al frenar.
 
 ## Si falla
 - **Barra picada que rompe el retén**: Barra cromada: La barra tiene puntos de óxido o un golpe en el cromo. → Retén de la horquilla: Cada recorrido raya el labio del retén y empieza la fuga. → Asiento del amortiguador: Con poco aceite el amortiguador no frena: la moto rebota y se hunde al frenar.
@@ -195,7 +198,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
 - **Aceite viejo**: Asiento del amortiguador: El aceite viejo se adelgaza y pasa muy rápido por los orificios del asiento. → Aro del pistón: El aro roza con aceite sucio y se gasta: deja pasar más aceite. → Resorte de la horquilla: Todo el trabajo queda en el resorte: la moto rebota como si no tuviera aceite.
 
 ## Cuándo
-- Revisar la suspensión delantera: En cada mantenimiento de la tabla del manual: que no haya aceite en las barras y que suba y baje suave. · Manual del propietario CB125F, tabla de mantenimiento («Suspensión», p. 81). Los km de esa fila no se pudieron leer del texto. Aprox.
+- Revisar la suspensión delantera: En cada mantenimiento de la tabla del manual: que no haya aceite en las barras y que suba y baje suave. · Manual del propietario CB125F, tabla de mantenimiento (fila «Suspensión»; la p. 81 a la que remite solo habla de la suspensión trasera). Los km de esa fila no se pudieron leer del texto. Aprox.
 - Cambiar el aceite de la horquilla: Sin dato en el manual del propietario. En taller se hace al cambiar los retenes o cada 20.000 km aprox. · Práctica de taller; cantidad y nivel en el manual de servicio. Aprox.
 - Cambiar retenes y guardapolvos: Cuando veas aceite en la barra o en el guardapolvo, siempre en las dos barras. · Práctica de taller. Aprox.
 
@@ -207,11 +210,12 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
 - Aprox.: Capacidad y nivel del aceite, torques del tapón y del allen: sin dato (manual de servicio).
 
 ## Páginas del manual que aplican (para la mecánica: lee solo estas)
-- `manual-cb125f.pdf` (122 págs.): págs. del PDF 3 (impresa ?, 3 piezas), 24 (impresa ?, 3 piezas), 68 (impresa ?, 3 piezas), 94 (impresa ?, 3 piezas), 114 (impresa 106, 2 piezas), 117 (impresa 109, 2 piezas)
-- `manual-usuario-cb125f.pdf` (123 págs.): págs. del PDF 3 (impresa ?, 3 piezas), 65 (impresa ?, 3 piezas), 67 (impresa ?, 3 piezas), 93 (impresa ?, 3 piezas), 113 (impresa 104, 2 piezas), 116 (impresa 107, 2 piezas)
-  claves buscadas: arandela, asiento, barra, botella, delantera, guardapolvo, horquilla, pieza, pinza, pistón, resorte, retén, seguro, tapón, tornillo
+- `manual-cb125f.pdf` (manual de propietario, sin torques de chasis ni motor; 122 págs.): págs. del PDF contando desde 1 (Read pages=N; en pymupdf, d[N-1]) 3 (impresa -, 3 piezas), 24 (impresa -, 3 piezas), 68 (impresa -, 3 piezas), 94 (impresa -, 3 piezas), 114 (impresa -, 2 piezas), 117 (impresa -, 2 piezas)
+- `manual-usuario-cb125f.pdf` (manual de propietario, sin torques de chasis ni motor; 123 págs.): págs. del PDF contando desde 1 (Read pages=N; en pymupdf, d[N-1]) 3 (impresa -, 3 piezas), 65 (impresa -, 3 piezas), 67 (impresa -, 3 piezas), 93 (impresa -, 3 piezas), 113 (impresa -, 2 piezas), 116 (impresa -, 2 piezas)
+  claves buscadas: arandela, asiento, barra, botella, delantera, guardapolvo, horquilla, pieza, pinza, pistón, resorte, retén, seguro, tapón, tornillo · para más: `buscar_manual.py honda-cb125f "palabra,otra" --paginas N-M`
 
 ## Pendientes de la creadora
 - Capacidad y nivel del aceite de horquilla y torques del tapón, del allen y de la tijera: sin manual de servicio.
 - Fila «Suspensión» de la tabla del manual del propietario: los km no se leen del texto; no hay tarea en garaje/intervalos.
 - Solo se dibuja un tapón, un resorte y un amortiguador (la barra derecha lleva otros iguales).
+- Revisión: CORTE (9 min contra 2): la revisora tardó ~4 min y arrancó junto con la medición; el script de armado no tiene los 11 reemplazos ni el cambio de grupos (se aplicaron sobre el JSON).

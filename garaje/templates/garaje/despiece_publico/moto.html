@@ -3,32 +3,50 @@
 {% block title %}Despiece de la {{ moto }}: piezas por sistema · TallerYa{% endblock %}
 {% block seo %}{% with t="Despiece de la "|add:moto|add:": piezas por sistema · TallerYa" %}{% seo titulo=t descripcion=seo_desc %}{% endwith %}{% endblock %}
 {% block content %}
-{% url 'garaje:despiece_indice' as url_indice %}{% include "parciales/volver.html" with url=url_indice texto="Todas las motos" clase="mt-8" %}
+{% url 'garaje:despiece_indice' as url_indice %}{% include "parciales/volver.html" with url=volver.url texto=volver.texto clase="mt-8" %}
 <div class="dp max-w-5xl mx-auto mt-6">
   <p class="etiqueta">Despiece · {{ d.linea.marca }}</p>
   <h1 class="titulo text-4xl md:text-5xl mt-3">Despiece de la <span class="text-lava">{{ moto }}</span></h1>
-  <p class="dp-intro">{{ n_laminas }} dibujos con {{ n_piezas }} piezas, agrupados por sistema. Toca uno para ver qué hace cada pieza, cómo se nota cuando falla y cada cuánto revisarla.</p>
+  {% if n_laminas %}<p class="dp-intro">{{ n_laminas }} dibujos · {{ n_piezas }} piezas.</p>
+  {% else %}<p class="dp-intro">Esquemas para armar y desarmar cada sistema.</p>{% endif %}
 
-  {% if ficha_moto %}<p class="mt-4"><a class="dp-moto" href="{{ ficha_moto.url_publica }}">Fallas y mantenimiento</a></p>{% endif %}
-
-  {% for sistema, laminas in sistemas %}
-  <section class="dp-sistema" aria-labelledby="dp-s-{{ forloop.counter }}">
-    <h2 class="dp-marca-titulo" id="dp-s-{{ forloop.counter }}">{{ sistema }}</h2>
-    <ul class="dp-laminas">
-      {% for l in laminas %}
-      <li><a href="{% url 'garaje:despiece_sistema' d.slug l.slug %}" class="dp-lamina">
-        <img src="{{ l.imagen }}" alt="" loading="lazy" width="320" height="320">
-        <span>{{ l.nombre }}<small>{{ l.partes|length }} pieza{{ l.partes|length|pluralize }}</small></span>
-      </a></li>
-      {% endfor %}
-    </ul>
+  {% if grupos_esq %}
+  <section class="dp-como" id="como-funciona" aria-labelledby="dp-esq">
+    <h2 class="titulo text-2xl md:text-3xl" id="dp-esq">Cómo funciona</h2>
+    {# Acordeón: un renglón por sistema, cerrado; al abrirlo salen todos sus esquemas #}
+    <div class="dp-cf-acordeon">
+    {% for g in grupos_esq %}
+    <details class="dp-cf-grupo">
+      <summary><span class="dp-cf-grupo-nombre">{{ g.nombre }}</span><span class="dp-cf-grupo-n">{{ g.tarjetas|length }} esquema{{ g.tarjetas|length|pluralize }}</span><span class="seccion-chevron" aria-hidden="true"></span></summary>
+      <ul class="dp-cf-lista dp-cf-compacta">{% for e in g.tarjetas %}{% include "garaje/despiece_publico/_esquema_tarjeta.html" with sin_sistema=True %}{% endfor %}</ul>
+    </details>
+    {% endfor %}
+    </div>
   </section>
-  {% endfor %}
+  {% endif %}
+
+  {% if dibujos %}
+  {% if grupos_esq %}<h2 class="titulo text-2xl md:text-3xl mt-10">Dibujos y piezas</h2>{% endif %}
+  {# Un solo mosaico con todos los dibujos; las fichas filtran por familia (sin JS se ven todos) #}
+  <div class="dp-filtro" data-dp-filtro role="group" aria-label="Filtrar por sistema" hidden>
+    <button type="button" data-sistema="" aria-pressed="true">Todos</button>
+    {% for f in familias %}<button type="button" data-sistema="{{ f|slugify }}" aria-pressed="false">{{ f }}</button>{% endfor %}
+  </div>
+  <ul class="dp-laminas dp-mosaico">
+    {% for l in dibujos %}
+    <li data-sistema="{{ l.familia|slugify }}"><a href="{% url 'garaje:despiece_sistema' d.slug l.slug %}" class="dp-lamina">
+      <img src="{{ l.imagen }}" alt="" {% if forloop.counter <= 2 %}loading="eager"{% if forloop.first %} fetchpriority="high"{% endif %}{% else %}loading="lazy"{% endif %} width="320" height="320">
+      <span>{{ l.nombre }}<small>{{ l.sistema }} · {{ l.partes|length }} pieza{{ l.partes|length|pluralize }}</small></span>
+    </a></li>
+    {% endfor %}
+  </ul>
+  {% endif %}
 
   <aside class="dp-cta">
-    <p><strong>¿Algo le suena raro a tu {{ d.linea.nombre }}?</strong> El diagnóstico guiado te orienta y te muestra talleres que trabajan {{ d.linea.marca }}.</p>
-    <a href="{% url 'garaje:diagnostico' %}?despiece={{ d.pk }}" class="btn btn-lava text-xs px-6 py-3">Diagnosticar mi moto</a>
+    <p><strong>¿Algo suena raro?</strong> Haz el diagnóstico guiado.</p>
+    <a href="{% url 'garaje:diagnostico' %}{% if d.pk %}?despiece={{ d.pk }}{% endif %}" class="btn btn-lava text-xs px-6 py-3">Diagnosticar mi moto</a>
   </aside>
 </div>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Despiece","item":"{{ request.scheme }}://{{ request.get_host }}{{ url_indice }}"},{"@type":"ListItem","position":2,"name":"{{ moto|escapejs }}"}]}</script>
+{% load static %}<script src="{% static 'garaje/js/despiece-filtro.js' %}" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{% if ficha_moto %}{"@type":"ListItem","position":1,"name":"Motos","item":"{{ request.scheme }}://{{ request.get_host }}{% url 'garaje:motos_publicas' %}"},{"@type":"ListItem","position":2,"name":"{{ moto|escapejs }}","item":"{{ request.scheme }}://{{ request.get_host }}{{ ficha_moto.url_publica }}"},{"@type":"ListItem","position":3,"name":"Despiece"}{% else %}{"@type":"ListItem","position":1,"name":"Despiece","item":"{{ request.scheme }}://{{ request.get_host }}{{ url_indice }}"},{"@type":"ListItem","position":2,"name":"{{ moto|escapejs }}"}{% endif %}]}</script>
 {% endblock %}

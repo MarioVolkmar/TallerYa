@@ -1,0 +1,2314 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · Crypton FI 115 · fig. 15",
+  "titulo": "Eje de cambio y pedal",
+  "aviso": "Pedal, eje de cambio, guía y trinquete, palanca de tope y desembrague. El tambor va en la fig. 14 y el embrague en la fig. 12."
+ },
+ "visor": {
+  "titulo": "Eje de cambio y pedal",
+  "sub": "Fig. 15 · 25 piezas · dibujo TallerYa"
+ },
+ "textos": {
+  "pestanasAria": "Qué ver del eje de cambio",
+  "laminaAria": "Dibujo del eje de cambio de la Crypton FI 115 visto desde arriba con el cárter abierto: el eje atraviesa el motor; a la izquierda del dibujo (lado derecho de la moto) la guía de cambio, el trinquete, el brazo de desembrague y la palanca de tope; a la derecha el sello y el pedal. Cada grupo abre sus piezas.",
+  "introFunciona": "Cómo tu pie cambia la marcha: el eje gira, el trinquete empuja el tambor un paso y el tope lo deja quieto; de paso, el brazo suelta el embrague.",
+  "introCadenas": "Una caída o un ajuste mal hecho no fallan solos: terminan en pedales que no regresan o embragues que patinan.",
+  "introCuando": "El eje de cambio no tiene revisión por km: se cuida con el aceite del motor a tiempo y revisando el pedal tras una caída."
+ },
+ "pie": "TallerYa · piloto de esquema v2 · 30-nov-2026 · solo local",
+ "encuadreArmado": [
+  10,
+  90,
+  760,
+  590
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 470 700",
+  "vbEscritorio": "0 0 900 440",
+  "pasos": [
+   {
+    "t": "<b>1 · En reposo.</b> El resorte del [[1|eje de cambio]] tiene el [[23|pedal]] en el centro y la [[7|palanca de tope]] sostiene el tambor en neutro.",
+    "s": {
+     "a": 0,
+     "k": 0,
+     "m": "neutro",
+     "n1": "Pedal al centro;",
+     "n2": "el tope sostiene el neutro."
+    }
+   },
+   {
+    "t": "<b>2 · Pisas la punta.</b> El eje gira y el [[16|brazo de desembrague]] suelta el embrague. Enseguida la [[3|guía de cambio]] corre el [[4|trinquete]], que empuja el segmento.",
+    "s": {
+     "a": 16,
+     "k": 0.5,
+     "alza": true,
+     "emp": true,
+     "emb": "suelto",
+     "m": "cambiando",
+     "n1": "El trinquete empuja el segmento;",
+     "n2": "el tope se levanta."
+    }
+   },
+   {
+    "t": "<b>3 · Entra la 1.ª.</b> El segmento gira un paso y la [[7|palanca de tope]] cae en el hueco siguiente: el tambor queda quieto en la nueva marcha.",
+    "s": {
+     "a": 16,
+     "k": 1,
+     "emb": "suelto",
+     "m": "1.ª",
+     "n1": "El tope cae en su hueco:",
+     "n2": "1.ª trabada."
+    }
+   },
+   {
+    "t": "<b>4 · Sueltas el pedal.</b> El resorte devuelve el eje y el pedal al centro; el trinquete vuelve sin mover el tambor y el embrague pega otra vez.",
+    "s": {
+     "a": 0,
+     "k": 1,
+     "m": "1.ª",
+     "n1": "El pedal vuelve al centro;",
+     "n2": "la marcha se queda."
+    }
+   },
+   {
+    "t": "<b>5 · El pedal no regresa.</b> Con el resorte del eje vencido o el eje doblado por una caída, el pedal se queda abajo y el siguiente cambio no entra (taller).",
+    "s": {
+     "a": 9,
+     "k": 1,
+     "emb": "a medias",
+     "m": "1.ª (no sube)",
+     "n1": "El pedal se queda abajo:",
+     "n2": "no entra la 2.ª."
+    }
+   }
+  ]
+ },
+ "fuentes": {
+  "seguro": [
+   "Números, nombres, cantidades y códigos: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 15.",
+   "Orden de desarme, revisión del eje, la palanca del cambio, los resortes, la guía de cambio, el soporte del trinquete, la guía, la palanca de tope y el sello; puntas de los resortes al armar: manual de taller Crypton FI 115, «Eje de cambio» (p. 4-56 a 4-60).",
+   "Brazo de desembrague y tornillo de ajuste de la liberación del embrague; ajuste del desembrague tras armar: manual de taller Crypton FI 115, «Embrague» (p. 4-50 y 4-52).",
+   "Pedal al lado izquierdo, punta para subir y talón para bajar, 4 marchas: manual del propietario Crypton FI (T115FL-5), «Pedal de cambio» (p. 4-5).",
+   "Aceite a los 1.000 km y cada 2.000: manual del propietario Crypton FI (T115FL-5), cuadro, fila 20."
+  ],
+  "aproximado": [
+   "Dibujo: vista desde arriba con el eje atravesado, sin escala; forma de las guías, del trinquete y del pedal de un cambio Yamaha de 4 marchas.",
+   "Orden de desarme: el manual trae dos; la lámina sigue la tabla (p. 4-56/4-57), que saca la palanca de tope antes que el eje; los pasos escritos (p. 4-58/4-59) sacan el eje primero. Los dos sirven.",
+   "Dónde va cada pasador (ref. 6 en la guía y ref. 12 en el brazo del eje) y el soporte de la palanca de tope: deducido del plano y del orden del manual.",
+   "«Cómo funciona»: el segmento con 5 lóbulos y un paso de 72° es un esquema.",
+   "Fallas, síntomas y «¿se repara o se cambia?»: práctica de taller."
+  ],
+  "lista": [
+   "catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 15.",
+   "manual de taller Crypton FI 115, «Eje de cambio» (p. 4-56 a 4-60).",
+   "manual de taller Crypton FI 115, «Embrague» (p. 4-50 y 4-52).",
+   "manual del propietario Crypton FI (T115FL-5), «Pedal de cambio» (p. 4-5)."
+  ]
+ },
+ "comun": {
+  "atras": [
+   -0.4,
+   -0.3
+  ]
+ },
+ "lamina": "crypton-eje-cambio",
+ "moto": "crypton-bf24",
+ "figura": 15,
+ "catalogo": "crypton-bf24",
+ "intervalos": "yamaha_crypton_fi_115",
+ "arte": "crypton-eje-cambio",
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "nombres": {
+  "1": "Eje de cambio",
+  "2": "Guía del trinquete",
+  "3": "Guía de cambio",
+  "4": "Soporte del trinquete",
+  "5": "Sello del eje de cambio",
+  "6": "Pasador de la guía",
+  "7": "Palanca de tope",
+  "8": "Resorte de la palanca de tope",
+  "9": "Tope del resorte del eje",
+  "10": "Arandelas del cojinete",
+  "11": "Cojinete de empuje",
+  "12": "Pasador del eje de cambio",
+  "13": "Resorte de la guía de cambio",
+  "14": "Arandela de la guía de cambio",
+  "15": "Pasador de cambio",
+  "16": "Brazo de desembrague",
+  "17": "Tornillo de ajuste del desembrague",
+  "18": "Anillo O del tornillo de ajuste",
+  "19": "Contratuerca del tornillo de ajuste",
+  "20": "Seguro de la palanca de tope",
+  "21": "Arandela de la palanca de tope",
+  "22": "Soporte de la palanca de tope",
+  "23": "Pedal de cambio",
+  "24": "Funda del pedal",
+  "25": "Perno del pedal"
+ },
+ "ordenChips": [
+  "25",
+  "23",
+  "24",
+  "19",
+  "18",
+  "17",
+  "16",
+  "14",
+  "13",
+  "3",
+  "15",
+  "4",
+  "6",
+  "2",
+  "10",
+  "11",
+  "20",
+  "21",
+  "22",
+  "7",
+  "8",
+  "1",
+  "12",
+  "9",
+  "5"
+ ],
+ "ocultas": [],
+ "piezas": [
+  {
+   "id": "1",
+   "n": "1",
+   "arte": "arteEje",
+   "anc": [
+    420,
+    420
+   ],
+   "et": [
+    0,
+    44
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "arte": "arteGuiaCambio",
+   "anc": [
+    207,
+    182
+   ],
+   "et": [
+    0,
+    -32
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "arte": "arteTrinquete",
+   "anc": [
+    246,
+    270
+   ],
+   "et": [
+    16,
+    36
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "arte": "arteGuia",
+   "anc": [
+    284,
+    190
+   ],
+   "et": [
+    16,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "16",
+   "n": "16",
+   "arte": "arteBrazo",
+   "anc": [
+    136,
+    116
+   ],
+   "et": [
+    32,
+    -12
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "arte": "arteTope",
+   "anc": [
+    418,
+    290
+   ],
+   "et": [
+    -38,
+    10
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "22",
+   "n": "22",
+   "arte": "arteSoporte",
+   "anc": [
+    466,
+    324
+   ],
+   "et": [
+    4,
+    -38
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "23",
+   "n": "23",
+   "arte": "artePedal",
+   "anc": [
+    700,
+    470
+   ],
+   "et": [
+    -50,
+    30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "24",
+   "n": "24",
+   "arte": "arteFunda",
+   "anc": [
+    740,
+    534
+   ],
+   "et": [
+    0,
+    46
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "14",
+   "n": "14",
+   "comun": "arandela",
+   "p": {
+    "r": 14,
+    "ri": 7,
+    "x": 156,
+    "y": 230,
+    "eje": "horizontal"
+   },
+   "anc": [
+    156,
+    242
+   ],
+   "et": [
+    -6,
+    36
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "13",
+   "n": "13",
+   "comun": "resorte",
+   "p": {
+    "r": 9,
+    "largo": 24,
+    "vueltas": 5,
+    "alambre": 2,
+    "x": 168,
+    "y": 230,
+    "eje": "horizontal"
+   },
+   "anc": [
+    180,
+    222
+   ],
+   "et": [
+    -2,
+    -36
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "15",
+   "n": "15",
+   "comun": "pasador",
+   "p": {
+    "r": 4,
+    "largo": 64,
+    "x": 196,
+    "y": 268,
+    "eje": "horizontal"
+   },
+   "anc": [
+    226,
+    268
+   ],
+   "et": [
+    -12,
+    38
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "comun": "pasador",
+   "p": {
+    "r": 4,
+    "largo": 20,
+    "x": 296,
+    "y": 280,
+    "eje": "horizontal"
+   },
+   "anc": [
+    304,
+    280
+   ],
+   "et": [
+    14,
+    32
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "comun": "arandela",
+   "p": {
+    "r": 16,
+    "ri": 8,
+    "x": 312,
+    "y": 230,
+    "copias": [
+     [
+      0,
+      0
+     ],
+     [
+      30,
+      0
+     ]
+    ],
+    "eje": "horizontal"
+   },
+   "anc": [
+    312,
+    216
+   ],
+   "et": [
+    6,
+    -36
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "11",
+   "n": "11",
+   "comun": "rodamiento",
+   "p": {
+    "r": 16,
+    "ri": 8,
+    "x": 327,
+    "y": 230,
+    "eje": "horizontal"
+   },
+   "anc": [
+    328,
+    244
+   ],
+   "et": [
+    16,
+    42
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "17",
+   "n": "17",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 10,
+    "d": 7,
+    "largo": 46,
+    "x": 74,
+    "y": 152,
+    "eje": "horizontal"
+   },
+   "anc": [
+    96,
+    152
+   ],
+   "et": [
+    -4,
+    38
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "18",
+   "n": "18",
+   "comun": "oring",
+   "p": {
+    "r": 9,
+    "g": 2.5,
+    "x": 108,
+    "y": 152,
+    "eje": "horizontal"
+   },
+   "anc": [
+    108,
+    146
+   ],
+   "et": [
+    -4,
+    -26
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "19",
+   "n": "19",
+   "comun": "tuerca",
+   "p": {
+    "r": 11,
+    "x": 48,
+    "y": 152,
+    "eje": "horizontal"
+   },
+   "anc": [
+    48,
+    146
+   ],
+   "et": [
+    2,
+    -26
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "12",
+   "n": "12",
+   "comun": "pasador",
+   "p": {
+    "r": 3.5,
+    "largo": 18,
+    "eje": "vertical",
+    "x": 190,
+    "y": 284
+   },
+   "anc": [
+    190,
+    282
+   ],
+   "et": [
+    -40,
+    -12
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 9,
+    "d": 6,
+    "largo": 22,
+    "eje": "vertical",
+    "x": 246,
+    "y": 470
+   },
+   "anc": [
+    246,
+    466
+   ],
+   "et": [
+    -40,
+    10
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "comun": "reten",
+   "p": {
+    "r": 18,
+    "ri": 9,
+    "x": 600,
+    "y": 420,
+    "eje": "horizontal"
+   },
+   "anc": [
+    600,
+    406
+   ],
+   "et": [
+    0,
+    -38
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "comun": "resorte",
+   "p": {
+    "r": 7,
+    "largo": 30,
+    "vueltas": 5,
+    "alambre": 2.2,
+    "eje": "vertical",
+    "x": 430,
+    "y": 360
+   },
+   "anc": [
+    430,
+    360
+   ],
+   "et": [
+    -34,
+    12
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "21",
+   "n": "21",
+   "comun": "arandela",
+   "p": {
+    "r": 13,
+    "ri": 7,
+    "x": 500,
+    "y": 324,
+    "eje": "horizontal"
+   },
+   "anc": [
+    500,
+    312
+   ],
+   "et": [
+    0,
+    -34
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "20",
+   "n": "20",
+   "comun": "seguro",
+   "p": {
+    "r": 13,
+    "x": 522,
+    "y": 324,
+    "eje": "horizontal"
+   },
+   "anc": [
+    522,
+    336
+   ],
+   "et": [
+    6,
+    30
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "25",
+   "n": "25",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 9,
+    "d": 7,
+    "largo": 24,
+    "eje": "vertical",
+    "x": 682,
+    "y": 452
+   },
+   "anc": [
+    682,
+    456
+   ],
+   "et": [
+    -42,
+    10
+   ],
+   "vis": "exp"
+  }
+ ],
+ "pasos": [
+  {
+   "m": {
+    "23": [
+     79,
+     19
+    ],
+    "24": [
+     60,
+     30
+    ],
+    "25": [
+     41,
+     81
+    ]
+   },
+   "t": "<b>Pedal.</b> Marca la posición del [[23|pedal]] en el estriado, saca el [[25|perno]] y retíralo con su [[24|funda]]. Al armar: en la misma marca; apriete del perno a 23 N·m (manual de taller, p. 4-56)."
+  },
+  {
+   "m": {
+    "19": [
+     -20,
+     40
+    ],
+    "18": [
+     0,
+     -34
+    ],
+    "17": [
+     -8,
+     33
+    ],
+    "16": [
+     40,
+     -10
+    ]
+   },
+   "t": "<b>Desembrague (taller).</b> Con el aceite drenado, la tapa derecha y el embrague fuera (fig. 12), en la tapa, afloja la [[19|contratuerca]] y saca el [[17|tornillo de ajuste]], su [[18|anillo O]] y el [[16|brazo de desembrague]]. Al armar: anillo O nuevo y ajustar el desembrague."
+  },
+  {
+   "m": {
+    "14": [
+     -60,
+     48
+    ],
+    "13": [
+     -53,
+     73
+    ],
+    "3": [
+     -29,
+     124
+    ],
+    "15": [
+     -40,
+     120
+    ],
+    "4": [
+     -20,
+     120
+    ],
+    "6": [
+     0,
+     120
+    ],
+    "2": [
+     0,
+     120
+    ]
+   },
+   "t": "<b>Guía de cambio.</b> Saca la [[14|arandela]], el [[13|resorte]], la [[3|guía de cambio]] con el [[15|pasador de cambio]], el [[4|soporte del trinquete]], el [[6|pasador]] y la [[2|guía]]. Al armar: trinquetes en su ventana."
+  },
+  {
+   "m": {
+    "10": [
+     20,
+     -60
+    ],
+    "11": [
+     -10,
+     -110
+    ]
+   },
+   "t": "<b>Cojinete.</b> Retira las [[10|arandelas]] y el [[11|cojinete de empuje]] de la punta del tambor. Al armar: el cojinete entre sus dos arandelas, con grasa de litio (LS en el dibujo, p. 4-56)."
+  },
+  {
+   "m": {
+    "20": [
+     73,
+     0
+    ],
+    "21": [
+     68,
+     -1
+    ],
+    "22": [
+     44,
+     1
+    ],
+    "7": [
+     30,
+     40
+    ],
+    "8": [
+     30,
+     60
+    ]
+   },
+   "t": "<b>Palanca de tope.</b> Saca el [[20|seguro]], la [[21|arandela]], el [[22|soporte]] y la [[7|palanca de tope]] con su [[8|resorte]]. Al armar: seguro nuevo, puntas del resorte en la palanca y en el saliente del cárter; rodillo asentado en el segmento."
+  },
+  {
+   "m": {
+    "1": [
+     -60,
+     90
+    ],
+    "12": [
+     -60,
+     112
+    ],
+    "9": [
+     0,
+     70
+    ],
+    "5": [
+     57,
+     0
+    ]
+   },
+   "t": "<b>Eje de cambio.</b> Saca el [[1|eje]] por el lado del embrague, con la palanca de cambio (fig. 14), y luego el [[9|tope de su resorte]]; revisa el [[12|pasador]] y el [[5|sello]]. Al armar: punta del resorte en su tope; sello que gotea, nuevo, con grasa en el labio."
+  }
+ ],
+ "textoArmado": "Armado, visto desde arriba con el cárter abierto: el eje de cambio atraviesa el motor. A la izquierda del dibujo (lado derecho de la moto, el del embrague), el brazo del eje sube hasta la guía de cambio y el trinquete, en la punta del tambor; junto a ellos el brazo de desembrague con su tornillo de ajuste y la palanca de tope. A la derecha, el sello y el pedal de punta y talón.",
+ "fichas": {
+  "1": {
+   "nombre": "Eje de cambio",
+   "cat": "EJE SELECTOR COMPLETO · 1 pieza",
+   "codigo": "1DY-E8101-00",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 15, ref. 1."
+    ],
+    [
+     "ok",
+     "Eje y palanca del cambio con dobleces, daños o desgaste → nuevos; resortes dañados o gastados → nuevos: manual de taller Crypton FI 115, «Eje de cambio» (p. 4-56 a 4-60), p. 4-59."
+    ],
+    [
+     "ok",
+     "Orden de desarme: embrague, perno y pedal, arandela, resorte, guía de cambio, pasador de cambio, soporte del trinquete, pasador, guía, arandelas, cojinete, palanca de tope con su resorte y eje de cambio: manual de taller Crypton FI 115, «Eje de cambio» (p. 4-56 a 4-60), p. 4-56 a 4-59."
+    ],
+    [
+     "ok",
+     "Al armar, la punta del resorte del eje en su tope: manual de taller Crypton FI 115, «Eje de cambio» (p. 4-56 a 4-60), p. 4-60."
+    ]
+   ],
+   "que": "La barra de acero que atraviesa el motor: en una punta lleva el estriado del [[23|pedal]] y en la otra el brazo que mueve la [[3|guía de cambio]], con su resorte de regreso.",
+   "sirve": "Lleva el movimiento de tu pie hasta el tambor del cambio y, al soltar, su resorte devuelve el pedal al centro.",
+   "sintomas": [
+    "Pedal que no regresa.",
+    "Pedal flojo o con juego.",
+    "Cambios que no entran."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Un golpe en el pedal (caída) dobla el eje."
+    ],
+    [
+     "desgaste",
+     "Con los años se vence el resorte de regreso."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Doblado, dañado o gastado, va nuevo, igual que su resorte (manual de taller); no se endereza.",
+   "dif": "taller",
+   "cuando": "Revísalo cuando saques el embrague.",
+   "arrastra": [
+    "Eje doblado → roza en el cárter → el pedal queda abajo y no entra el siguiente cambio."
+   ],
+   "conecta": [
+    "23",
+    "3",
+    "9",
+    "5"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ok",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "2": {
+   "nombre": "Guía del trinquete",
+   "cat": "GUIA · 1 pieza",
+   "codigo": "1FD-E8179-10",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 15, ref. 2."
+    ],
+    [
+     "ok",
+     "Guía de cambio, soporte del trinquete y guía con dobleces o daños → nuevos; resorte de la guía de cambio dañado o gastado → nuevo: manual de taller Crypton FI 115, «Eje de cambio» (p. 4-56 a 4-60), p. 4-60."
+    ],
+    [
+     "ok",
+     "Orden de desarme: embrague, perno y pedal, arandela, resorte, guía de cambio, pasador de cambio, soporte del trinquete, pasador, guía, arandelas, cojinete, palanca de tope con su resorte y eje de cambio: manual de taller Crypton FI 115, «Eje de cambio» (p. 4-56 a 4-60), p. 4-56 a 4-59."
+    ]
+   ],
+   "que": "La placa curva que va detrás del [[4|soporte del trinquete]], contra la punta del tambor, ubicada con su [[6|pasador]].",
+   "sirve": "Abre y cierra los trinquetes en el momento justo para que empujen el segmento un solo paso.",
+   "sintomas": [
+    "Se salta marchas.",
+    "Cambios que no entran."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se gasta donde rozan los trinquetes."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Doblada o dañada, va nueva (manual de taller).",
+   "dif": "taller",
+   "cuando": "Revísalo cuando saques el embrague.",
+   "arrastra": [
+    "Guía gastada → el trinquete empuja de más → se salta una marcha."
+   ],
+   "conecta": [
+    "4",
+    "3",
+    "6"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ok",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "3": {
+   "nombre": "Guía de cambio",
+   "cat": "GUIA DE CAMBIO · 1 pieza",
+   "codigo": "1FD-E8172-10",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 15, ref. 3."
+    ],
+    [
+     "ok",
+     "Guía de cambio, soporte del trinquete y guía con dobleces o daños → nuevos; resorte de la guía de cambio dañado o gastado → nuevo: manual de taller Crypton FI 115, «Eje de cambio» (p. 4-56 a 4-60), p. 4-60."
+    ],
+    [
+     "ok",
+     "Orden de desarme: embrague, perno y pedal, arandela, resorte, guía de cambio, pasador de cambio, soporte del trinquete, pasador, guía, arandelas, cojinete, palanca de tope con su resorte y eje de cambio: manual de taller Crypton FI 115, «Eje de cambio» (p. 4-56 a 4-60), p. 4-56 a 4-59."
+    ]
+   ],
+   "que": "La placa con una ventana por donde trabajan los trinquetes; la mueve el brazo del [[1|eje de cambio]].",
+   "sirve": "Al pisar el pedal se corre y arrastra el [[4|soporte del trinquete]] para que gire el tambor.",
+   "sintomas": [
+    "Cambios duros o que no entran.",
+    "Pedal que no regresa."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Con aceite viejo se gasta la ventana."
+    ],
+    [
+     "maluso",
+     "Cambios a la brava la doblan."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Doblada o dañada, va nueva; su [[13|resorte]] gastado, también (manual de taller).",
+   "dif": "taller",
+   "cuando": "Revísalo cuando saques el embrague.",
+   "arrastra": [
+    "Guía doblada → el trinquete no engancha → no entra la marcha."
+   ],
+   "conecta": [
+    "1",
+    "4",
+    "13",
+    "15"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ok",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "4": {
+   "nombre": "Soporte del trinquete",
+   "cat": "SOSTEN DE SUJETADOR · 1 pieza",
+   "codigo": "5D9-E8181-00",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 15, ref. 4."
+    ],
+    [
+     "ok",
+     "Guía de cambio, soporte del trinquete y guía con dobleces o daños → nuevos; resorte de la guía de cambio dañado o gastado → nuevo: manual de taller Crypton FI 115, «Eje de cambio» (p. 4-56 a 4-60), p. 4-60."
+    ],
+    [
+     "ok",
+     "Orden de desarme: embrague, perno y pedal, arandela, resorte, guía de cambio, pasador de cambio, soporte del trinquete, pasador, guía, arandelas, cojinete, palanca de tope con su resorte y eje de cambio: manual de taller Crypton FI 115, «Eje de cambio» (p. 4-56 a 4-60), p. 4-56 a 4-59."
+    ]
+   ],
+   "que": "El disco que va en la punta del tambor con los dos trinquetes (uñas) que muerden el segmento.",
+   "sirve": "Cada vez que pisas, sus trinquetes empujan el tambor un paso, hacia arriba o hacia abajo.",
+   "sintomas": [
+    "Se salta marchas.",
+    "Pedal que baja sin cambiar."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se redondean las uñas de los trinquetes."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Doblado o dañado, va nuevo (manual de taller).",
+   "dif": "taller",
+   "cuando": "Revísalo cuando saques el embrague.",
+   "arrastra": [
+    "Trinquete redondeado → resbala en el segmento → el pedal baja y la marcha no cambia."
+   ],
+   "conecta": [
+    "3",
+    "2",
+    "15"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ok",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "5": {
+   "nombre": "Sello del eje de cambio",
+   "cat": "SELLO ACEITE · 1 pieza",
+   "codigo": "93102-12891",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 15, ref. 5."
+    ],
+    [
+     "ok",
+     "Sello de aceite dañado o gastado → nuevo: manual de taller Crypton FI 115, «Eje de cambio» (p. 4-56 a 4-60), p. 4-60."
+    ]
+   ],
+   "que": "El sello de caucho del cárter por donde sale el [[1|eje de cambio]] hacia el pedal, del lado izquierdo.",
+   "sirve": "Deja girar el eje sin que se salga el aceite del motor.",
+   "sintomas": [
+    "Goteo de aceite detrás del pedal.",
+    "Mancha de aceite en el piso, lado izquierdo."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El caucho se endurece con los años."
+    ],
+    [
+     "maluso",
+     "Un eje doblado lo rompe."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Dañado o gastado, va nuevo (manual de taller); si gotea, revisa también que el eje no esté doblado.",
+   "dif": "taller",
+   "cuando": "Revísalo cuando veas aceite detrás del pedal.",
+   "arrastra": [
+    "Sello gastado → se sale el aceite → baja el nivel y sufre el motor."
+   ],
+   "conecta": [
+    "1"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ok",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "6": {
+   "nombre": "Pasador de la guía",
+   "cat": "PASADOR DE CLAVIJA · 1 pieza",
+   "codigo": "93608-50149",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 15, ref. 6."
+    ],
+    [
+     "ok",
+     "Orden de desarme: embrague, perno y pedal, arandela, resorte, guía de cambio, pasador de cambio, soporte del trinquete, pasador, guía, arandelas, cojinete, palanca de tope con su resorte y eje de cambio: manual de taller Crypton FI 115, «Eje de cambio» (p. 4-56 a 4-60), p. 4-56 a 4-59."
+    ]
+   ],
+   "que": "El pasador corto que ubica la [[2|guía del trinquete]] en su sitio.",
+   "sirve": "Mantiene la guía quieta y en la posición justa.",
+   "sintomas": [
+    "Cambios que se saltan o no entran."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se pierde al desarmar."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sano se vuelve a poner; si se pierde, nuevo.",
+   "dif": "taller",
+   "cuando": "Revísalo cuando saques el embrague.",
+   "arrastra": [
+    "Pasador perdido → la guía se corre → los cambios se descuadran."
+   ],
+   "conecta": [
+    "2",
+    "4"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "7": {
+   "nombre": "Palanca de tope",
+   "cat": "PALANCA DE TOPE COMPLETA · 1 pieza",
+   "codigo": "1DY-E8140-00",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 15, ref. 7."
+    ],
+    [
+     "ok",
+     "Palanca de tope doblada o dañada, o rodillo que gira áspero → nueva; resorte dañado o gastado → nuevo; al armar, puntas del resorte en la palanca y en el saliente del cárter: manual de taller Crypton FI 115, «Eje de cambio» (p. 4-56 a 4-60), p. 4-59 y 4-60."
+    ],
+    [
+     "ok",
+     "Orden de desarme: embrague, perno y pedal, arandela, resorte, guía de cambio, pasador de cambio, soporte del trinquete, pasador, guía, arandelas, cojinete, palanca de tope con su resorte y eje de cambio: manual de taller Crypton FI 115, «Eje de cambio» (p. 4-56 a 4-60), p. 4-56 a 4-59."
+    ]
+   ],
+   "que": "La palanca con un rodillo en la punta que se apoya en el segmento del tambor; gira en su [[22|soporte]] empujada por un [[8|resorte]].",
+   "sirve": "Cae en el hueco de cada marcha y deja quieto el tambor, para que el cambio no se mueva solo.",
+   "sintomas": [
+    "La moto se sale de cambio.",
+    "Cambios sin el «clic» de siempre.",
+    "Se salta marchas."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El rodillo se pone áspero."
+    ],
+    [
+     "maluso",
+     "Golpes de cambio la doblan."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Doblada, dañada o con el rodillo áspero, va nueva (manual, p. 4-60).",
+   "dif": "taller",
+   "cuando": "Revísalo cuando saques el embrague.",
+   "arrastra": [
+    "Tope sin fuerza → el tambor queda entre dos marchas → se sale el cambio."
+   ],
+   "conecta": [
+    "8",
+    "22",
+    "4"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ok",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "8": {
+   "nombre": "Resorte de la palanca de tope",
+   "cat": "RESORTE · 1 pieza",
+   "codigo": "1FD-E8337-00",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 15, ref. 8."
+    ],
+    [
+     "ok",
+     "Palanca de tope doblada o dañada, o rodillo que gira áspero → nueva; resorte dañado o gastado → nuevo; al armar, puntas del resorte en la palanca y en el saliente del cárter: manual de taller Crypton FI 115, «Eje de cambio» (p. 4-56 a 4-60), p. 4-59 y 4-60."
+    ]
+   ],
+   "que": "El resorte que aprieta la [[7|palanca de tope]] contra el segmento; una punta va en la palanca y la otra en un saliente del cárter.",
+   "sirve": "Le da la fuerza para que el tope sostenga cada marcha.",
+   "sintomas": [
+    "Cambios flojos, sin «clic».",
+    "Se sale de cambio."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Pierde fuerza con los años."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Dañado o gastado, va nuevo (manual, p. 4-60).",
+   "dif": "taller",
+   "cuando": "Revísalo cuando saques el embrague.",
+   "arrastra": [
+    "Resorte vencido → el tope no sostiene → la marcha se suelta."
+   ],
+   "conecta": [
+    "7"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ok",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "9": {
+   "nombre": "Tope del resorte del eje",
+   "cat": "GANCHO DE RESORTE · 1 pieza",
+   "codigo": "5HV-E6346-00",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 15, ref. 9."
+    ],
+    [
+     "ok",
+     "Al armar, la punta del resorte del eje en su tope: manual de taller Crypton FI 115, «Eje de cambio» (p. 4-56 a 4-60), p. 4-60."
+    ]
+   ],
+   "que": "El tope fijo en el cárter donde se apoya la punta del resorte del [[1|eje de cambio]].",
+   "sirve": "Da el punto de apoyo para que el resorte devuelva el pedal al centro.",
+   "sintomas": [
+    "Pedal que no regresa o queda flojo."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se olvida enganchar el resorte al armar."
+    ],
+    [
+     "desgaste",
+     "Se afloja con la vibración."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Firme y sano se vuelve a poner; flojo, apriétalo firme (el dibujo del manual, p. 4-56, no le da torque).",
+   "dif": "taller",
+   "cuando": "Revísalo cuando saques el embrague.",
+   "arrastra": [
+    "Resorte fuera de su tope → el eje no regresa → el pedal queda abajo."
+   ],
+   "conecta": [
+    "1"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "10": {
+   "nombre": "Arandelas del cojinete",
+   "cat": "ARANDELA PLANA · 2 piezas",
+   "codigo": "90201-127F4",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 15, ref. 10."
+    ],
+    [
+     "ok",
+     "Orden de desarme: embrague, perno y pedal, arandela, resorte, guía de cambio, pasador de cambio, soporte del trinquete, pasador, guía, arandelas, cojinete, palanca de tope con su resorte y eje de cambio: manual de taller Crypton FI 115, «Eje de cambio» (p. 4-56 a 4-60), p. 4-56 a 4-59."
+    ]
+   ],
+   "que": "Las dos arandelas planas que van a cada lado del [[11|cojinete de empuje]].",
+   "sirve": "Dan una cara lisa y dura para que el cojinete ruede.",
+   "sintomas": [
+    "Ruido en el lado del embrague."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se marcan con los años."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Lisas y sin marcas se vuelven a poner; marcadas, nuevas con el cojinete.",
+   "dif": "taller",
+   "cuando": "Revísalo cuando saques el embrague.",
+   "arrastra": [
+    "Arandela marcada → el cojinete se traba → el mecanismo se pone duro."
+   ],
+   "conecta": [
+    "11"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "11": {
+   "nombre": "Cojinete de empuje",
+   "cat": "COJINETES CON RODAMIENTOS · 1 pieza",
+   "codigo": "93340-212Y2",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 15, ref. 11."
+    ],
+    [
+     "ok",
+     "Orden de desarme: embrague, perno y pedal, arandela, resorte, guía de cambio, pasador de cambio, soporte del trinquete, pasador, guía, arandelas, cojinete, palanca de tope con su resorte y eje de cambio: manual de taller Crypton FI 115, «Eje de cambio» (p. 4-56 a 4-60), p. 4-56 a 4-59."
+    ]
+   ],
+   "que": "El cojinete plano de agujas que va entre sus dos [[10|arandelas]], en la punta del tambor.",
+   "sirve": "Deja que el mecanismo del cambio gire suave aunque lo empujen de lado.",
+   "sintomas": [
+    "Cambios duros.",
+    "Ruido en el lado del embrague."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Con aceite viejo se pican las agujas."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Con agujas picadas, flojas o que giran áspero, va nuevo junto con sus arandelas.",
+   "dif": "taller",
+   "cuando": "Revísalo cuando saques el embrague.",
+   "arrastra": [
+    "Cojinete picado → el mecanismo frena → los cambios se ponen duros."
+   ],
+   "conecta": [
+    "10",
+    "2"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "12": {
+   "nombre": "Pasador del eje de cambio",
+   "cat": "PASADOR DE CLAVIJA · 1 pieza",
+   "codigo": "93604-10801",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 15, ref. 12."
+    ],
+    [
+     "ok",
+     "Orden de desarme: embrague, perno y pedal, arandela, resorte, guía de cambio, pasador de cambio, soporte del trinquete, pasador, guía, arandelas, cojinete, palanca de tope con su resorte y eje de cambio: manual de taller Crypton FI 115, «Eje de cambio» (p. 4-56 a 4-60), p. 4-56 a 4-59."
+    ]
+   ],
+   "que": "El pasador corto del brazo del [[1|eje de cambio]].",
+   "sirve": "Ubica el brazo y su resorte en la posición justa sobre el eje.",
+   "sintomas": [
+    "Pedal con juego.",
+    "Cambios que no completan el paso."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se pierde al desarmar."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sano se vuelve a poner; si se pierde, nuevo.",
+   "dif": "taller",
+   "cuando": "Revísalo cuando saques el embrague.",
+   "arrastra": [
+    "Pasador perdido → el brazo queda corrido → el cambio no completa el paso."
+   ],
+   "conecta": [
+    "1"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "13": {
+   "nombre": "Resorte de la guía de cambio",
+   "cat": "RESORTE DE COMPRESION · 1 pieza",
+   "codigo": "90501-125E9",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 15, ref. 13."
+    ],
+    [
+     "ok",
+     "Guía de cambio, soporte del trinquete y guía con dobleces o daños → nuevos; resorte de la guía de cambio dañado o gastado → nuevo: manual de taller Crypton FI 115, «Eje de cambio» (p. 4-56 a 4-60), p. 4-60."
+    ],
+    [
+     "ok",
+     "Orden de desarme: embrague, perno y pedal, arandela, resorte, guía de cambio, pasador de cambio, soporte del trinquete, pasador, guía, arandelas, cojinete, palanca de tope con su resorte y eje de cambio: manual de taller Crypton FI 115, «Eje de cambio» (p. 4-56 a 4-60), p. 4-56 a 4-59."
+    ]
+   ],
+   "que": "El resorte pequeño que va entre la [[14|arandela]] y la [[3|guía de cambio]].",
+   "sirve": "Aprieta la guía contra el trinquete para que trabaje sin juego.",
+   "sintomas": [
+    "Cambios imprecisos.",
+    "Se salta marchas."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Pierde fuerza con los años."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Dañado o gastado, va nuevo (manual, p. 4-60).",
+   "dif": "taller",
+   "cuando": "Revísalo cuando saques el embrague.",
+   "arrastra": [
+    "Resorte vencido → la guía baila → el trinquete empuja mal."
+   ],
+   "conecta": [
+    "3",
+    "14"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ok",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "14": {
+   "nombre": "Arandela de la guía de cambio",
+   "cat": "ARANDELA PLANA · 1 pieza",
+   "codigo": "90201-12824",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 15, ref. 14."
+    ],
+    [
+     "ok",
+     "Orden de desarme: embrague, perno y pedal, arandela, resorte, guía de cambio, pasador de cambio, soporte del trinquete, pasador, guía, arandelas, cojinete, palanca de tope con su resorte y eje de cambio: manual de taller Crypton FI 115, «Eje de cambio» (p. 4-56 a 4-60), p. 4-56 a 4-59."
+    ]
+   ],
+   "que": "La arandela plana de afuera, sobre el [[13|resorte de la guía de cambio]].",
+   "sirve": "Le da apoyo al resorte.",
+   "sintomas": [
+    "Ninguno propio: se nota en el resorte."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se pierde al desarmar."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sana se vuelve a poner.",
+   "dif": "taller",
+   "cuando": "Revísalo cuando saques el embrague.",
+   "arrastra": [
+    "Arandela perdida → el resorte no apoya → la guía queda floja."
+   ],
+   "conecta": [
+    "13"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "15": {
+   "nombre": "Pasador de cambio",
+   "cat": "PASADOR CAMBIO · 1 pieza",
+   "codigo": "5LM-E8173-00",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 15, ref. 15."
+    ],
+    [
+     "ok",
+     "Orden de desarme: embrague, perno y pedal, arandela, resorte, guía de cambio, pasador de cambio, soporte del trinquete, pasador, guía, arandelas, cojinete, palanca de tope con su resorte y eje de cambio: manual de taller Crypton FI 115, «Eje de cambio» (p. 4-56 a 4-60), p. 4-56 a 4-59."
+    ]
+   ],
+   "que": "El pasador largo que une la [[3|guía de cambio]] con el [[4|soporte del trinquete]].",
+   "sirve": "Hace que la guía arrastre el trinquete cuando pisas.",
+   "sintomas": [
+    "Cambios que no entran."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se marca donde roza."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Recto y sin marcas se vuelve a poner; gastado, nuevo.",
+   "dif": "taller",
+   "cuando": "Revísalo cuando saques el embrague.",
+   "arrastra": [
+    "Pasador gastado → la guía no arrastra el trinquete → la marcha no entra."
+   ],
+   "conecta": [
+    "3",
+    "4"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "16": {
+   "nombre": "Brazo de desembrague",
+   "cat": "BRAZO, DE CAMBIO 3 · 1 pieza",
+   "codigo": "1FD-E817A-00",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 15, ref. 16."
+    ],
+    [
+     "ok",
+     "Brazo de desembrague y tornillo de ajuste de la liberación del embrague con daños o desgaste → nuevos; tras armar el embrague, ajustar el sistema de desembrague (cap. 3): manual de taller Crypton FI 115, «Embrague» (p. 4-50 y 4-52)."
+    ]
+   ],
+   "que": "La palanca del lado derecho que, al pisar el pedal, empuja la varilla del embrague (fig. 12) y separa los discos.",
+   "sirve": "Suelta el embrague mientras cambias, para que la marcha entre sin manigueta (el embrague es automático: zapatas centrífugas y discos).",
+   "sintomas": [
+    "Cambios que entran con golpe.",
+    "La moto se arrastra o se apaga al cambiar."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se gasta donde empuja."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Dañado o gastado, va nuevo (manual de taller).",
+   "dif": "taller",
+   "cuando": "Revísalo cuando saques el embrague.",
+   "arrastra": [
+    "Brazo gastado → el embrague no se suelta del todo → cambios con golpe."
+   ],
+   "conecta": [
+    "17",
+    "1"
+   ],
+   "certezaDe": {
+    "sirve": "ok",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ok",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "17": {
+   "nombre": "Tornillo de ajuste del desembrague",
+   "cat": "TORNILLO DE AJUSTE · 1 pieza",
+   "codigo": "5D9-E8186-00",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 15, ref. 17."
+    ],
+    [
+     "ok",
+     "Brazo de desembrague y tornillo de ajuste de la liberación del embrague con daños o desgaste → nuevos; tras armar el embrague, ajustar el sistema de desembrague (cap. 3): manual de taller Crypton FI 115, «Embrague» (p. 4-50 y 4-52)."
+    ]
+   ],
+   "que": "El tornillo con su [[19|contratuerca]] en la tapa derecha que gradúa cuánto empuja el [[16|brazo de desembrague]].",
+   "sirve": "Con él se ajusta el desembrague: muy apretado, el embrague patina; muy flojo, los cambios entran con golpe.",
+   "sintomas": [
+    "Embrague que patina.",
+    "Cambios con golpe o que arrastran."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Moverlo sin el procedimiento descuadra el desembrague."
+    ],
+    [
+     "desgaste",
+     "Se gasta la punta."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sano se vuelve a poner y se ajusta según el manual de taller (cap. 3); gastado, nuevo.",
+   "dif": "taller",
+   "cuando": "Revísalo cuando saques el embrague.",
+   "arrastra": [
+    "Tornillo muy apretado → el embrague queda medio suelto → patina y se quema."
+   ],
+   "conecta": [
+    "16",
+    "18",
+    "19"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ok",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "18": {
+   "nombre": "Anillo O del tornillo de ajuste",
+   "cat": "ANILLO O · 1 pieza",
+   "codigo": "93210-068F7",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 15, ref. 18."
+    ],
+    [
+     "ok",
+     "Orden de desarme: embrague, perno y pedal, arandela, resorte, guía de cambio, pasador de cambio, soporte del trinquete, pasador, guía, arandelas, cojinete, palanca de tope con su resorte y eje de cambio: manual de taller Crypton FI 115, «Eje de cambio» (p. 4-56 a 4-60), p. 4-56 a 4-59."
+    ]
+   ],
+   "que": "El anillo de caucho del [[17|tornillo de ajuste]].",
+   "sirve": "Sella el tornillo para que no salga aceite por la tapa.",
+   "sintomas": [
+    "Goteo de aceite en el tornillo de la tapa derecha."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se endurece con los años."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Cada vez que se saque el tornillo, va nuevo.",
+   "dif": "taller",
+   "cuando": "Revísalo cuando saques el embrague.",
+   "arrastra": [
+    "Anillo duro → gotea aceite → baja el nivel."
+   ],
+   "conecta": [
+    "17"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "19": {
+   "nombre": "Contratuerca del tornillo de ajuste",
+   "cat": "TUERCA DE BRIDA · 1 pieza",
+   "codigo": "95702-06500",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 15, ref. 19."
+    ],
+    [
+     "ok",
+     "Orden de desarme: embrague, perno y pedal, arandela, resorte, guía de cambio, pasador de cambio, soporte del trinquete, pasador, guía, arandelas, cojinete, palanca de tope con su resorte y eje de cambio: manual de taller Crypton FI 115, «Eje de cambio» (p. 4-56 a 4-60), p. 4-56 a 4-59."
+    ]
+   ],
+   "que": "La tuerca con pestaña que traba el [[17|tornillo de ajuste]].",
+   "sirve": "Deja el ajuste fijo para que no se corra con la vibración.",
+   "sintomas": [
+    "Desembrague que se desajusta solo."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se olvida apretarla tras ajustar."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Con la rosca sana se vuelve a poner; apriétala al terminar el ajuste del desembrague (manual de taller, cap. 3).",
+   "dif": "taller",
+   "cuando": "Revísalo cuando saques el embrague.",
+   "arrastra": [
+    "Tuerca floja → el tornillo gira → el embrague patina o arrastra."
+   ],
+   "conecta": [
+    "17"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "20": {
+   "nombre": "Seguro de la palanca de tope",
+   "cat": "PRESILLA REDONDA · 1 pieza",
+   "codigo": "99009-17400",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 15, ref. 20."
+    ],
+    [
+     "ok",
+     "Palanca de tope doblada o dañada, o rodillo que gira áspero → nueva; resorte dañado o gastado → nuevo; al armar, puntas del resorte en la palanca y en el saliente del cárter: manual de taller Crypton FI 115, «Eje de cambio» (p. 4-56 a 4-60), p. 4-59 y 4-60."
+    ]
+   ],
+   "que": "El anillo elástico que sujeta la [[21|arandela]] y el [[22|soporte de la palanca de tope]].",
+   "sirve": "Evita que la palanca se salga de su soporte.",
+   "sintomas": [
+    "Cambios que se salen."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se abre al sacarlo."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Al desarmar, va nuevo.",
+   "dif": "taller",
+   "cuando": "Revísalo cuando saques el embrague.",
+   "arrastra": [
+    "Seguro abierto → la palanca se sale → el tambor queda suelto."
+   ],
+   "conecta": [
+    "21",
+    "22"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "21": {
+   "nombre": "Arandela de la palanca de tope",
+   "cat": "ARANDELA PLANA · 1 pieza",
+   "codigo": "90201-178D3",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 15, ref. 21."
+    ],
+    [
+     "ok",
+     "Palanca de tope doblada o dañada, o rodillo que gira áspero → nueva; resorte dañado o gastado → nuevo; al armar, puntas del resorte en la palanca y en el saliente del cárter: manual de taller Crypton FI 115, «Eje de cambio» (p. 4-56 a 4-60), p. 4-59 y 4-60."
+    ]
+   ],
+   "que": "La arandela plana entre el [[20|seguro]] y el [[22|soporte]].",
+   "sirve": "Da apoyo al seguro.",
+   "sintomas": [
+    "Ninguno propio."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se pierde al desarmar."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sana se vuelve a poner.",
+   "dif": "taller",
+   "cuando": "Revísalo cuando saques el embrague.",
+   "arrastra": [
+    "Arandela perdida → el seguro no apoya → la palanca baila."
+   ],
+   "conecta": [
+    "20",
+    "22"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "22": {
+   "nombre": "Soporte de la palanca de tope",
+   "cat": "COPA 1 · 1 pieza",
+   "codigo": "1DY-E8699-00",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 15, ref. 22."
+    ],
+    [
+     "ok",
+     "Palanca de tope doblada o dañada, o rodillo que gira áspero → nueva; resorte dañado o gastado → nuevo; al armar, puntas del resorte en la palanca y en el saliente del cárter: manual de taller Crypton FI 115, «Eje de cambio» (p. 4-56 a 4-60), p. 4-59 y 4-60."
+    ]
+   ],
+   "que": "El buje corto sobre el que gira la [[7|palanca de tope]].",
+   "sirve": "Deja girar la palanca suave y en su sitio.",
+   "sintomas": [
+    "Cambios sin «clic».",
+    "Tope que se traba."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se ovala con los años."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Ovalado o con juego, va nuevo con la palanca.",
+   "dif": "taller",
+   "cuando": "Revísalo cuando saques el embrague.",
+   "arrastra": [
+    "Soporte ovalado → la palanca se ladea → el tope no cae en su hueco."
+   ],
+   "conecta": [
+    "7",
+    "20"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "23": {
+   "nombre": "Pedal de cambio",
+   "cat": "PEDAL DE CAMBIO COMPLETO · 1 pieza",
+   "codigo": "BF2-E8110-00",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 15, ref. 23."
+    ],
+    [
+     "ok",
+     "Pedal al lado izquierdo; con la punta se sube de marcha y con el talón se baja; caja de 4 marchas: manual del propietario Crypton FI (T115FL-5), «Pedal de cambio» (p. 4-5)."
+    ]
+   ],
+   "que": "El pedal de punta y talón del lado izquierdo, apretado al estriado del [[1|eje de cambio]] con un [[25|perno]].",
+   "sirve": "Con la punta subes de marcha y con el talón bajas; la caja tiene 4 marchas.",
+   "sintomas": [
+    "Pedal flojo o que baja de lado.",
+    "Pedal doblado que roza el motor."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Caídas lo doblan; llevar el pie apoyado en el pedal suelta a medias el embrague y lo hace patinar."
+    ],
+    [
+     "desgaste",
+     "Perno flojo gasta el estriado."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Derecho y con el estriado sano se vuelve a poner en su marca; doblado, nuevo.",
+   "dif": "casa",
+   "cuando": "Revísalo si sientes juego o tras una caída.",
+   "arrastra": [
+    "Perno flojo → el pedal baila en el estriado → se gasta y se suelta."
+   ],
+   "conecta": [
+    "1",
+    "24",
+    "25"
+   ],
+   "certezaDe": {
+    "sirve": "ok",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "24": {
+   "nombre": "Funda del pedal",
+   "cat": "FUNDA DEL PEDAL DEL CAMBIO · 1 pieza",
+   "codigo": "1EG-E8113-01",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 15, ref. 24."
+    ]
+   ],
+   "que": "El caucho estriado en la punta del [[23|pedal]].",
+   "sirve": "Agarra el zapato para que no resbale al subir de marcha.",
+   "sintomas": [
+    "Pie que resbala del pedal.",
+    "Caucho roto o suelto."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El sol y el uso lo rompen."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Roto o liso, va nuevo.",
+   "dif": "casa",
+   "cuando": "Revísalo cuando lo veas roto.",
+   "arrastra": [
+    "Caucho liso → el pie resbala → cambio a medias."
+   ],
+   "conecta": [
+    "23"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "25": {
+   "nombre": "Perno del pedal",
+   "cat": "PERNO · 1 pieza",
+   "codigo": "91337-08020",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 15, ref. 25."
+    ],
+    [
+     "ok",
+     "Orden de desarme: embrague, perno y pedal, arandela, resorte, guía de cambio, pasador de cambio, soporte del trinquete, pasador, guía, arandelas, cojinete, palanca de tope con su resorte y eje de cambio: manual de taller Crypton FI 115, «Eje de cambio» (p. 4-56 a 4-60), p. 4-56 a 4-59."
+    ]
+   ],
+   "que": "El perno que aprieta el [[23|pedal]] al estriado del eje.",
+   "sirve": "Mantiene el pedal firme sobre el eje.",
+   "sintomas": [
+    "Pedal flojo."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se afloja con la vibración."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Con la rosca sana se vuelve a poner; apriétalo a 23 N·m (manual de taller, p. 4-56).",
+   "dif": "casa",
+   "cuando": "Revísalo si sientes el pedal flojo.",
+   "arrastra": [
+    "Perno flojo → el pedal baila → se gasta el estriado."
+   ],
+   "conecta": [
+    "23",
+    "1"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  }
+ },
+ "cadenas": [
+  {
+   "t": "Caída sobre el lado izquierdo",
+   "p": [
+    [
+     "23",
+     "El pedal se dobla y le pega al eje."
+    ],
+    [
+     "1",
+     "El eje se dobla y roza en el cárter."
+    ],
+    [
+     "5",
+     "El sello se rompe y gotea aceite."
+    ]
+   ]
+  },
+  {
+   "t": "Contratuerca floja",
+   "p": [
+    [
+     "19",
+     "La vibración afloja la contratuerca."
+    ],
+    [
+     "17",
+     "El tornillo gira y se corre el ajuste."
+    ],
+    [
+     "16",
+     "El brazo empuja de más: el embrague queda medio suelto, patina en las subidas y se quema."
+    ]
+   ]
+  },
+  {
+   "t": "Aceite vencido",
+   "p": [
+    [
+     "3",
+     "Con aceite vencido se gasta la ventana de la guía de cambio."
+    ],
+    [
+     "4",
+     "El trinquete engancha a medias y se redondean sus uñas."
+    ],
+    [
+     "7",
+     "El tambor queda entre dos marchas y el tope no lo sostiene: se sale el cambio."
+    ]
+   ]
+  }
+ ],
+ "cuando": [
+  {
+   "que": "Aceite del motor (también lubrica el mecanismo del cambio)",
+   "cuando": "<b>A los 1.000 km y luego cada 2.000 km</b>. También lubrica la caja.",
+   "fuente": "Manual del propietario Yamaha Crypton FI (T115FL-5, códigos BF2), copia entregada por el usuario, cuadro de mantenimiento (cap. 7; columnas 1.000 km o 1 mes, 3.000 o 4, 5.000 o 7, 7.000 o 10, 9.000 o 13; después se repite el ciclo cada 2.000 km), fila 20 'Aceite de motor: cambiar. En los primeros 1000 km y cada 2000 km'; consultado el 14-nov-2026 <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "aceite",
+   "plazo": "A los 1.000 km y luego cada 2.000 km",
+   "detalle": "También lubrica el embrague y la caja: aceite sin aditivos de fricción, o el embrague patina (manual del propietario)."
+  }
+ ],
+ "sujeta": {
+  "25": [
+   "23"
+  ],
+  "23": [
+   "24",
+   "1"
+  ],
+  "19": [
+   "17"
+  ],
+  "17": [
+   "16"
+  ],
+  "14": [
+   "13"
+  ],
+  "13": [
+   "3"
+  ],
+  "3": [
+   "15",
+   "4"
+  ],
+  "4": [
+   "6",
+   "2"
+  ],
+  "2": [
+   "10",
+   "11"
+  ],
+  "20": [
+   "21"
+  ],
+  "21": [
+   "22"
+  ],
+  "22": [
+   "7"
+  ],
+  "7": [
+   "8"
+  ],
+  "1": [
+   "12",
+   "9",
+   "5"
+  ]
+ },
+ "v2": {
+  "inicio": "Piezas del eje de cambio",
+  "con3d": [],
+  "toqueExtra": [],
+  "grupos": [
+   {
+    "id": "pedal",
+    "nombre": "Pedal de cambio",
+    "corto": "Pedal",
+    "piezas": [
+     "23",
+     "24"
+    ],
+    "torn": [
+     {
+      "nombre": "Perno del pedal",
+      "corto": "Perno",
+      "ids": [
+       "25"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     0
+    ],
+    "marca": [
+     756,
+     420
+    ]
+   },
+   {
+    "id": "desembrague",
+    "nombre": "Brazo y tornillo de desembrague",
+    "corto": "Desembrague",
+    "piezas": [
+     "16",
+     "17"
+    ],
+    "torn": [
+     {
+      "nombre": "Anillo O y contratuerca",
+      "corto": "Anillo y tuerca",
+      "ids": [
+       "18",
+       "19"
+      ],
+      "cant": 2,
+      "marca": [
+       26,
+       186
+      ]
+     }
+    ],
+    "pasos": [
+     1
+    ],
+    "marca": [
+     40,
+     250
+    ]
+   },
+   {
+    "id": "guia",
+    "nombre": "Guía de cambio",
+    "corto": "Guía",
+    "piezas": [
+     "3",
+     "15",
+     "13"
+    ],
+    "torn": [
+     {
+      "nombre": "Arandela de la guía",
+      "corto": "Arandela",
+      "ids": [
+       "14"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     2
+    ],
+    "marca": [
+     236,
+     120
+    ]
+   },
+   {
+    "id": "trinquete",
+    "nombre": "Trinquete y cojinete",
+    "corto": "Trinquete",
+    "piezas": [
+     "4",
+     "2",
+     "11"
+    ],
+    "torn": [
+     {
+      "nombre": "Arandelas y pasador",
+      "corto": "Arandelas",
+      "ids": [
+       "10",
+       "6"
+      ],
+      "cant": 3
+     }
+    ],
+    "pasos": [
+     2,
+     3
+    ],
+    "marca": [
+     300,
+     330
+    ]
+   },
+   {
+    "id": "tope",
+    "nombre": "Palanca de tope",
+    "corto": "Tope",
+    "piezas": [
+     "7",
+     "8",
+     "22"
+    ],
+    "torn": [
+     {
+      "nombre": "Seguro y arandela",
+      "corto": "Seguro",
+      "ids": [
+       "20",
+       "21"
+      ],
+      "cant": 2
+     }
+    ],
+    "pasos": [
+     4
+    ],
+    "marca": [
+     560,
+     300
+    ]
+   },
+   {
+    "id": "eje",
+    "nombre": "Eje de cambio y sello",
+    "corto": "Eje",
+    "piezas": [
+     "1",
+     "5",
+     "9"
+    ],
+    "torn": [
+     {
+      "nombre": "Pasador del eje",
+      "corto": "Pasador",
+      "ids": [
+       "12"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     5
+    ],
+    "marca": [
+     330,
+     470
+    ]
+   }
+  ]
+ },
+ "contexto": [
+  {
+   "arte": "arteCtx",
+   "alPrincipio": true
+  }
+ ],
+ "carcasas": [],
+ "sistema": "Cambio",
+ "pendientes": [
+  "Torques: el de 23 N·m se asignó al perno del pedal siguiendo su línea en el dibujo del manual (p. 4-56); tope del resorte y contratuerca quedan «según el manual de servicio».",
+  "Ajuste del desembrague (manual de taller, cap. 3): la copia disponible empieza en la p. 4-18; falta el procedimiento.",
+  "La fig. 14 llama «palanca de tope» a su ref. 7, que el catálogo lista como SHIFT LEVER ASSY; la palanca de tope del catálogo es la ref. 7 de esta figura: revisar la fig. 14.",
+  "Catálogo: 9 min (meta 1,5) por leer el manual traducido a máquina para ubicar el desembrague.",
+  "Sin 3D: las piezas se entienden en el dibujo."
+ ]
+}

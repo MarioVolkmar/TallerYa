@@ -1,0 +1,171 @@
+{
+  "marca": "TVS",
+  "linea": "Sport 100",
+  "version": "ELS",
+  "anio": 2026,
+  "formato": "auteco",
+  "fuente": "https://blog.auteco.com.co/wp-content/uploads/2026/11/CATALOGO-DE-PARTES-100-SPORT-ELS-KLS-11.26.pdf (Catálogo de partes Sport 100 ELS/KLS, revisado nov. 2026; PDF local)",
+  "variante": "ELS (rines de aspas)",
+  "especificaciones": {
+    "freno_delantero": "tambor",
+    "freno_trasero": "tambor"
+  },
+  "notas": "Se importan las ruedas de aspas (ELS, figs. 28 y 30). La KLS de radios (figs. 29 y 31) usa las mismas bandas, llantas y sprocket.",
+  "laminas": [
+    {
+      "figura": 28,
+      "titulo_es": "Rueda delantera y freno de tambor",
+      "pieza": "llanta_del",
+      "diagrama": "freno_tambor",
+      "reglas": {
+        "JUEGO BANDAS FRENO": "bandas-del",
+        "LLANTA DEL": "llanta-del"
+      }
+    },
+    {
+      "figura": 30,
+      "titulo_es": "Rueda trasera, freno de tambor y sprocket",
+      "pieza": "llanta_tras",
+      "diagrama": "rueda_tambor",
+      "reglas": {
+        "JUEGO BANDAS FRENO": "bandas-tras",
+        "LLANTA TRAS": "llanta-tras",
+        "SPROCKET": "kit-arrastre"
+      }
+    },
+    {
+      "figura": 11,
+      "titulo_es": "Transmisión, piñón de salida y cadena",
+      "pieza": "cadena",
+      "diagrama": "transmision",
+      "reglas": {
+        "KIT SPROCKET Y CADENA": "kit-arrastre",
+        "CADENA DE ARRASTRE": "kit-arrastre",
+        "PIÑÓN SALIDA": "kit-arrastre"
+      },
+      "descripciones": {
+        "N8111740": "CADENA DE ARRASTRE 428X108L"
+      }
+    },
+    {
+      "figura": 35,
+      "titulo_es": "Basculante, amortiguadores y tensores",
+      "pieza": "suspension_tras",
+      "diagrama": "amortiguadores",
+      "reglas": {
+        "AMORTIGUADOR TRASERO": "suspension-tras",
+        "TENSOR CADENA": "cadena-lubricar"
+      }
+    },
+    {
+      "figura": 4,
+      "titulo_es": "Carcasas, malla del aceite y tapón",
+      "pieza": "aceite",
+      "diagrama": "carcasa",
+      "reglas": {
+        "TAPÓN FILTRO ACEITE": null,
+        "FILTRO ACEITE": "aceite"
+      }
+    },
+    {
+      "figura": 5,
+      "titulo_es": "Cubierta del clutch y filtro centrífugo",
+      "pieza": "aceite",
+      "diagrama": "carcasa",
+      "reglas": {
+        "PIN FILTRO ACEITE": null,
+        "TAPA FILTRO CENTRIFUGO": null
+      }
+    },
+    {
+      "figura": 12,
+      "titulo_es": "Caja y filtro de aire",
+      "pieza": "filtro_aire",
+      "diagrama": "admision",
+      "reglas": {
+        "ESPUMA FILTRO AIRE CTA": "filtro-aire",
+        "FILTRO AIRE COMPLETO": null
+      }
+    },
+    {
+      "figura": 15,
+      "titulo_es": "Carburador",
+      "pieza": "motor",
+      "diagrama": "carburador",
+      "reglas": {}
+    },
+    {
+      "figura": 1,
+      "titulo_es": "Culata, válvulas y bujía",
+      "pieza": "bujia",
+      "diagrama": "culata",
+      "reglas": {
+        "BUJÍA": "bujia",
+        "VÁLVULA ADMISIÓN": "valvulas",
+        "VÁLVULA ESCAPE": "valvulas"
+      }
+    },
+    {
+      "figura": 2,
+      "titulo_es": "Eje de levas y cadenilla",
+      "pieza": "motor",
+      "diagrama": "distribucion",
+      "reglas": {}
+    },
+    {
+      "figura": 3,
+      "titulo_es": "Cilindro y pistón",
+      "pieza": "motor",
+      "diagrama": "cilindro_piston",
+      "reglas": {}
+    },
+    {
+      "figura": 6,
+      "titulo_es": "Clutch",
+      "pieza": "motor",
+      "diagrama": "clutch",
+      "reglas": {}
+    },
+    {
+      "figura": 8,
+      "titulo_es": "Cubierta del volante y magneto",
+      "pieza": "motor",
+      "diagrama": "encendido",
+      "reglas": {}
+    },
+    {
+      "figura": 16,
+      "titulo_es": "Silenciador",
+      "pieza": "motor",
+      "diagrama": "escape",
+      "reglas": {}
+    },
+    {
+      "figura": 27,
+      "titulo_es": "Suspensión delantera",
+      "pieza": "suspension_del",
+      "diagrama": "suspension_delantera",
+      "reglas": {
+        "RETEN SUSPENSIÓN": "suspension-del"
+      },
+      "descripciones": {
+        "N3102420": "RETÉN SUSPENSIÓN"
+      }
+    },
+    {
+      "figura": 32,
+      "titulo_es": "Equipo eléctrico y batería",
+      "pieza": "bateria",
+      "diagrama": "electrico",
+      "reglas": {
+        "CAJA BATER": null,
+        "CORREA BATER": null,
+        "BATERIA": "bateria"
+      },
+      "descripciones": {
+        "20021970": "BATERÍA SECA MTX5L-BS 12V 5AH (MEGABAT)",
+        "20021972": "BATERÍA DE GEL MTX5L-BS 12V 5AH (MEGABAT)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1608 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · lámina 13",
+  "titulo": "Transmision · crypton-bf24",
+  "aviso": "Prototipo local. Dibujos propios."
+ },
+ "visor": {
+  "titulo": "Transmision",
+  "sub": "Lámina 13 · 27 piezas"
+ },
+ "textos": {
+  "pestanasAria": "Vistas de la lámina",
+  "laminaAria": "Dibujo de la lámina 13",
+  "introFunciona": "",
+  "introCadenas": "",
+  "introCuando": ""
+ },
+ "pie": "",
+ "encuadreArmado": [
+  0,
+  0,
+  900,
+  700
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 470 560",
+  "vbEscritorio": "0 0 900 320",
+  "pasos": []
+ },
+ "fuentes": {
+  "seguro": [],
+  "aproximado": [],
+  "lista": []
+ },
+ "comun": {
+  "atras": [
+   0.5,
+   -0.32
+  ],
+  "colores": {}
+ },
+ "lamina": "crypton-transmision",
+ "moto": "crypton-bf24",
+ "figura": 13,
+ "catalogo": "crypton-bf24",
+ "intervalos": "yamaha_crypton_fi_115",
+ "arte": "crypton-transmision",
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27"
+ ],
+ "nombres": {
+  "1": "Axle, Main (12T)",
+  "2": "Gear, 3Rd Pinion (17T)",
+  "3": "Gear, 4Th Pinion (22T)",
+  "4": "Arandela de separacion (axle, main (12t))",
+  "5": "Seguro (axle, main (12t))",
+  "6": "Gear, 2Nd Pinion (16T)",
+  "7": "Arandela",
+  "8": "Seguro (axle, main (12t), otro)",
+  "9": "Cojinete",
+  "10": "Cojinete",
+  "11": "Placa",
+  "12": "Perno",
+  "13": "Drive Axle Assy",
+  "14": "Arandela de separacion (drive axle assy)",
+  "15": "Seguro (drive axle assy)",
+  "16": "Gear, 4Th Wheel (23T)",
+  "17": "Gear, 3Rd Wheel (23T)",
+  "18": "Gear, 1St Wheel (34T)",
+  "19": "Buje",
+  "20": "Arandela plana",
+  "21": "Seguro (gear, 4th wheel (23t))",
+  "22": "Cojinete (gear, 4th wheel (23t))",
+  "23": "Cojinete 2",
+  "24": "Sello aceite",
+  "25": "Sprocket, Drive (14T)",
+  "26": "Soporte de corona",
+  "27": "Tornillo"
+ },
+ "ordenChips": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27"
+ ],
+ "ocultas": [],
+ "piezas": [
+  {
+   "id": "1",
+   "n": "1",
+   "anc": [
+    70,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "eje",
+   "p": {
+    "cabeza": 12,
+    "d": 14,
+    "largo": 160,
+    "x": 70,
+    "y": 90
+   }
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "anc": [
+    130,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "anc": [
+    70,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "anc": [
+    70,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "arandela",
+   "p": {
+    "r": 12,
+    "ri": 6,
+    "x": 70,
+    "y": 200
+   }
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "anc": [
+    130,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "seguro",
+   "p": {
+    "r": 12,
+    "x": 130,
+    "y": 200
+   }
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "anc": [
+    130,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "anc": [
+    70,
+    255
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "arandela",
+   "p": {
+    "r": 12,
+    "ri": 6,
+    "x": 70,
+    "y": 255
+   }
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "anc": [
+    130,
+    255
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "seguro",
+   "p": {
+    "r": 12,
+    "x": 130,
+    "y": 255
+   }
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "anc": [
+    210,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "rodamiento",
+   "p": {
+    "r": 18,
+    "ri": 9,
+    "x": 210,
+    "y": 90
+   }
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "anc": [
+    270,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "rodamiento",
+   "p": {
+    "r": 18,
+    "ri": 9,
+    "x": 270,
+    "y": 90
+   }
+  },
+  {
+   "id": "11",
+   "n": "11",
+   "anc": [
+    210,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "placa",
+   "p": {
+    "contorno": [
+     [
+      -24,
+      -16
+     ],
+     [
+      24,
+      -16
+     ],
+     [
+      24,
+      16
+     ],
+     [
+      -24,
+      16
+     ]
+    ],
+    "huecos": [
+     [
+      0,
+      0,
+      9
+     ]
+    ],
+    "x": 210,
+    "y": 145
+   }
+  },
+  {
+   "id": "12",
+   "n": "12",
+   "anc": [
+    270,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 10,
+    "largo": 40,
+    "d": 10,
+    "x": 270,
+    "y": 145
+   }
+  },
+  {
+   "id": "13",
+   "n": "13",
+   "anc": [
+    350,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "14",
+   "n": "14",
+   "anc": [
+    410,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "arandela",
+   "p": {
+    "r": 12,
+    "ri": 6,
+    "x": 410,
+    "y": 90
+   }
+  },
+  {
+   "id": "15",
+   "n": "15",
+   "anc": [
+    350,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "seguro",
+   "p": {
+    "r": 12,
+    "x": 350,
+    "y": 145
+   }
+  },
+  {
+   "id": "16",
+   "n": "16",
+   "anc": [
+    490,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "17",
+   "n": "17",
+   "anc": [
+    550,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "18",
+   "n": "18",
+   "anc": [
+    490,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "19",
+   "n": "19",
+   "anc": [
+    490,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "buje",
+   "p": {
+    "r": 9,
+    "ri": 5,
+    "largo": 18,
+    "x": 490,
+    "y": 200
+   }
+  },
+  {
+   "id": "20",
+   "n": "20",
+   "anc": [
+    550,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "arandela",
+   "p": {
+    "r": 12,
+    "ri": 6,
+    "x": 550,
+    "y": 200
+   }
+  },
+  {
+   "id": "21",
+   "n": "21",
+   "anc": [
+    490,
+    255
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "seguro",
+   "p": {
+    "r": 12,
+    "x": 490,
+    "y": 255
+   }
+  },
+  {
+   "id": "22",
+   "n": "22",
+   "anc": [
+    550,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "rodamiento",
+   "p": {
+    "r": 18,
+    "ri": 9,
+    "x": 550,
+    "y": 145
+   }
+  },
+  {
+   "id": "23",
+   "n": "23",
+   "anc": [
+    630,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "rodamiento",
+   "p": {
+    "r": 18,
+    "ri": 9,
+    "x": 630,
+    "y": 90
+   }
+  },
+  {
+   "id": "24",
+   "n": "24",
+   "anc": [
+    690,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "reten",
+   "p": {
+    "r": 18,
+    "ri": 10,
+    "x": 690,
+    "y": 90
+   }
+  },
+  {
+   "id": "25",
+   "n": "25",
+   "anc": [
+    630,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm",
+   "comun": "pinon",
+   "p": {
+    "r": 40,
+    "dientes": 15,
+    "x": 630,
+    "y": 145
+   }
+  },
+  {
+   "id": "26",
+   "n": "26",
+   "anc": [
+    690,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "27",
+   "n": "27",
+   "anc": [
+    630,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 10,
+    "largo": 40,
+    "d": 10,
+    "x": 630,
+    "y": 200
+   }
+  }
+ ],
+ "pasos": [
+  {
+   "t": "<b>Axle, Main (12T).</b> (texto del paso)",
+   "m": {
+    "1": [
+     0,
+     0
+    ],
+    "2": [
+     0,
+     0
+    ],
+    "3": [
+     0,
+     0
+    ],
+    "6": [
+     0,
+     0
+    ],
+    "4": [
+     0,
+     0
+    ],
+    "5": [
+     0,
+     0
+    ],
+    "7": [
+     0,
+     0
+    ],
+    "8": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Cojinete.</b> (texto del paso)",
+   "m": {
+    "9": [
+     0,
+     0
+    ],
+    "10": [
+     0,
+     0
+    ],
+    "11": [
+     0,
+     0
+    ],
+    "12": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Drive Axle Assy.</b> (texto del paso)",
+   "m": {
+    "13": [
+     0,
+     0
+    ],
+    "14": [
+     0,
+     0
+    ],
+    "15": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Gear, 4Th Wheel (23T).</b> (texto del paso)",
+   "m": {
+    "16": [
+     0,
+     0
+    ],
+    "17": [
+     0,
+     0
+    ],
+    "18": [
+     0,
+     0
+    ],
+    "22": [
+     0,
+     0
+    ],
+    "19": [
+     0,
+     0
+    ],
+    "20": [
+     0,
+     0
+    ],
+    "21": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Cojinete 2.</b> (texto del paso)",
+   "m": {
+    "23": [
+     0,
+     0
+    ],
+    "24": [
+     0,
+     0
+    ],
+    "25": [
+     0,
+     0
+    ],
+    "26": [
+     0,
+     0
+    ],
+    "27": [
+     0,
+     0
+    ]
+   }
+  }
+ ],
+ "textoArmado": "",
+ "fichas": {
+  "1": {
+   "nombre": "Axle, Main (12T)",
+   "cat": "EJE PRIMARIO (12T) · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "1FD-E7411-10"
+  },
+  "2": {
+   "nombre": "Gear, 3Rd Pinion (17T)",
+   "cat": "AXLE, MAIN (12T) ENGRANAJE PINON DE 3RA (17T) · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "1DY-E7131-00"
+  },
+  "3": {
+   "nombre": "Gear, 4Th Pinion (22T)",
+   "cat": "ENGRANAJE PINON DE 4TA (22T) · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "1DY-E7141-01"
+  },
+  "4": {
+   "nombre": "Arandela de separacion (axle, main (12t))",
+   "cat": "ARANDELA DE SEPARACION · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "90209-17285"
+  },
+  "5": {
+   "nombre": "Seguro (axle, main (12t))",
+   "cat": "SEGURO · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "93410-20038"
+  },
+  "6": {
+   "nombre": "Gear, 2Nd Pinion (16T)",
+   "cat": "ENGRANAJE DE PINON DE 2DA(16T) · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "1DY-E7121-01"
+  },
+  "7": {
+   "nombre": "Arandela",
+   "cat": "GEAR, 2ND PINION (16T) ARANDELA PLANA · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "90201-15700"
+  },
+  "8": {
+   "nombre": "Seguro (axle, main (12t), otro)",
+   "cat": "PRESILLA REDONDA · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "99009-15400"
+  },
+  "9": {
+   "nombre": "Cojinete",
+   "cat": "COJINETE · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "93306-054Y2"
+  },
+  "10": {
+   "nombre": "Cojinete",
+   "cat": "COJINETE · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "93306-252XR"
+  },
+  "11": {
+   "nombre": "Placa",
+   "cat": "PLACA, DE CUBIERTA · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "3C1-E7471-00"
+  },
+  "12": {
+   "nombre": "Perno",
+   "cat": "PERNO · 2 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "91332-06012"
+  },
+  "13": {
+   "nombre": "Drive Axle Assy",
+   "cat": "EJE DE TRACCION COMPLETO · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "1DY-E7402-10"
+  },
+  "14": {
+   "nombre": "Arandela de separacion (drive axle assy)",
+   "cat": "ARANDELA DE SEPARACION · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "90209-18208"
+  },
+  "15": {
+   "nombre": "Seguro (drive axle assy)",
+   "cat": "SEGURO · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "93410-22039"
+  },
+  "16": {
+   "nombre": "Gear, 4Th Wheel (23T)",
+   "cat": "ENGRANAJE DE RUEDA 4TA (23T) · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "1FD-E7241-00"
+  },
+  "17": {
+   "nombre": "Gear, 3Rd Wheel (23T)",
+   "cat": "ENGRANAJE RUEDA DE 3RA (23T) · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "1DY-E7231-01"
+  },
+  "18": {
+   "nombre": "Gear, 1St Wheel (34T)",
+   "cat": "ENGRANAJE RUEDA DE 1 RA (34T) · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "1DY-E7211-00"
+  },
+  "19": {
+   "nombre": "Buje",
+   "cat": "GEAR, 1ST WHEEL (34T) ESPACIADOR · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "90387-15817"
+  },
+  "20": {
+   "nombre": "Arandela plana",
+   "cat": "ARANDELA PLANA · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "90201-15700"
+  },
+  "21": {
+   "nombre": "Seguro (gear, 4th wheel (23t))",
+   "cat": "PRESILLA REDONDA · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "99009-15400"
+  },
+  "22": {
+   "nombre": "Cojinete (gear, 4th wheel (23t))",
+   "cat": "COJINETE · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "93306-002XK"
+  },
+  "23": {
+   "nombre": "Cojinete 2",
+   "cat": "COJINETE · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "93306-254Y1"
+  },
+  "24": {
+   "nombre": "Sello aceite",
+   "cat": "SELLO ACEITE · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "93102-20892"
+  },
+  "25": {
+   "nombre": "Sprocket, Drive (14T)",
+   "cat": "CORONA (14T) · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "93812-14818"
+  },
+  "26": {
+   "nombre": "Soporte de corona",
+   "cat": "SOPORTE DE CORONA · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "1S7-E7456-00"
+  },
+  "27": {
+   "nombre": "Tornillo",
+   "cat": "CERROJO, REBORDE HUECO PROFUND · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 13."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "95E32-06010"
+  }
+ },
+ "cadenas": [],
+ "cuando": [
+  {
+   "que": "Aceite",
+   "cuando": "Cada <b>2.000 km</b>.",
+   "fuente": "Manual del propietario Yamaha Crypton FI (T115FL-5, códigos BF2), copia entregada por el usuario, cuadro de mantenimiento (cap. 7; columnas 1.000 km o 1 mes, 3.000 o 4, 5.000 o 7, 7.000 o 10, 9.000 o 13; después se repite el ciclo cada 2.000 km), fila 20 'Aceite de motor: cambiar. En los primeros 1000 km y cada 2000 km'; consultado el 14-nov-2026 <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "aceite"
+  }
+ ],
+ "sujeta": {},
+ "v2": {
+  "grupos": [
+   {
+    "id": "axle-main-t",
+    "nombre": "Axle, Main (12T)",
+    "piezas": [
+     "1",
+     "2",
+     "3",
+     "6"
+    ],
+    "torn": [
+     {
+      "nombre": "Arandela de separacion",
+      "corto": "Arandela",
+      "ids": [
+       "4"
+      ],
+      "cant": 1
+     },
+     {
+      "nombre": "Seguro",
+      "corto": "Seguro",
+      "ids": [
+       "5"
+      ],
+      "cant": 1
+     },
+     {
+      "nombre": "Arandela",
+      "corto": "Arandela",
+      "ids": [
+       "7"
+      ],
+      "cant": 1
+     },
+     {
+      "nombre": "Seguro",
+      "corto": "Seguro",
+      "ids": [
+       "8"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     0
+    ]
+   },
+   {
+    "id": "cojinete",
+    "nombre": "Cojinete",
+    "piezas": [
+     "9",
+     "10",
+     "11"
+    ],
+    "torn": [
+     {
+      "nombre": "Pernos",
+      "corto": "Pernos",
+      "ids": [
+       "12"
+      ],
+      "cant": 2
+     }
+    ],
+    "pasos": [
+     1
+    ]
+   },
+   {
+    "id": "drive-axle-ass",
+    "nombre": "Drive Axle Assy",
+    "piezas": [
+     "13"
+    ],
+    "torn": [
+     {
+      "nombre": "Arandela de separacion",
+      "corto": "Arandela",
+      "ids": [
+       "14"
+      ],
+      "cant": 1
+     },
+     {
+      "nombre": "Seguro",
+      "corto": "Seguro",
+      "ids": [
+       "15"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     2
+    ]
+   },
+   {
+    "id": "gear-th-wheel",
+    "nombre": "Gear, 4Th Wheel (23T)",
+    "piezas": [
+     "16",
+     "17",
+     "18",
+     "22"
+    ],
+    "torn": [
+     {
+      "nombre": "Buje",
+      "corto": "Buje",
+      "ids": [
+       "19"
+      ],
+      "cant": 1
+     },
+     {
+      "nombre": "Arandela plana",
+      "corto": "Arandela",
+      "ids": [
+       "20"
+      ],
+      "cant": 1
+     },
+     {
+      "nombre": "Seguro",
+      "corto": "Seguro",
+      "ids": [
+       "21"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     3
+    ]
+   },
+   {
+    "id": "cojinete-2",
+    "nombre": "Cojinete 2",
+    "piezas": [
+     "23",
+     "24",
+     "25",
+     "26"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillo",
+      "corto": "Tornillo",
+      "ids": [
+       "27"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     4
+    ]
+   }
+  ],
+  "con3d": [],
+  "toqueExtra": [],
+  "inicio": "Piezas: transmision"
+ }
+}

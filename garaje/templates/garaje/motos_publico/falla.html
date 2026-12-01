@@ -1,48 +1,68 @@
 {% extends "base.html" %}
-{% load seo %}
+{% load seo static %}
 {% block title %}{{ seo_titulo }}{% endblock %}
 {% block seo %}{% seo titulo=seo_titulo descripcion=seo_desc tipo="article" %}{% endblock %}
 {% block content %}
 {% include "parciales/volver.html" with url=linea.url_publica texto=moto clase="mt-8" %}
-<article class="dp max-w-5xl mx-auto mt-6">
-  <p class="etiqueta">Falla común · {{ f.gravedad_texto }}</p>
+<article class="dp fp max-w-5xl mx-auto mt-6">
+  <p class="fp-grav fp-grav-{{ f.gravedad }}">{{ f.gravedad_texto }}</p>
   <h1 class="titulo text-3xl md:text-5xl mt-3">{{ f.titulo }}: <span class="text-lava">{{ moto }}</span></h1>
-  <p class="dp-texto">{% if f.alcance == "modelo" %}Reportado por dueños de este modelo.{% else %}Pasa en muchas motos de este tipo.{% endif %} Son reportes de dueños y mecánicos, no un defecto de fábrica.</p>
 
-  <section class="dp-sistema"><h2 class="dp-marca-titulo">Cómo lo notas</h2><p class="dp-texto">{{ f.sintoma }}</p></section>
-  <section class="dp-sistema"><h2 class="dp-marca-titulo">Causa usual</h2><p class="dp-texto">{{ f.causa }}</p></section>
-  <section class="dp-sistema"><h2 class="dp-marca-titulo">Qué hacer</h2><p class="dp-texto">{{ f.que_hacer }}</p>
-    {% if f.costo %}<p class="dp-texto"><strong>Cuánto cuesta:</strong> {{ f.costo }}</p>{% endif %}</section>
+  <div class="fp-cuerpo">
+    <section class="fp-bloque">
+      <h2 class="fp-titulo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="2.8"/></svg>Cómo lo notas</h2>
+      <p>{{ f.sintoma }}</p>
+    </section>
+    <section class="fp-bloque">
+      <h2 class="fp-titulo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg>Causa usual</h2>
+      <p>{{ f.causa }}</p>
+      {% if url_funciona %}<a class="fp-lamina" href="{{ url_funciona }}">
+        <span class="fp-mini">{% if lamina_mini %}<img src="{{ lamina_mini }}" alt="" width="56" height="56" loading="lazy">{% else %}<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.5"/><circle cx="12" cy="12" r="7.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>{% endif %}</span>
+        <span class="fp-lamina-texto">Ver cómo funciona<small>{{ lamina.titulo }}</small></span>
+        <span class="fp-ir" aria-hidden="true">›</span>
+      </a>{% endif %}
+    </section>
+    <section class="fp-bloque fp-hacer">
+      <h2 class="fp-titulo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4.5 4.5 0 0 0-5.9 5.9L3 18l3 3 5.8-5.8a4.5 4.5 0 0 0 5.9-5.9l-3 3-3-3z"/></svg>Qué hacer</h2>
+      {% if pasos|length > 1 %}<ol class="fp-pasos">{% for p in pasos %}<li>{{ p }}</li>{% endfor %}</ol>{% else %}<p>{{ f.que_hacer }}</p>{% endif %}
+      {% if f.costo %}<p class="fp-costo"><strong>Cuánto cuesta:</strong> {{ f.costo }}</p>{% endif %}
+    </section>
+  </div>
+
+  {% include "garaje/motos_publico/_costos.html" %}
 
   <aside class="dp-cta">
     <p><strong>¿Te está pasando?</strong> Encuentra quién lo revise en Medellín.</p>
-    {% if url_diagnostico %}<a href="{{ url_diagnostico }}" class="btn btn-lava text-xs px-6 py-3">Hacer el diagnóstico</a>{% endif %}
-    <a class="dp-moto" href="{% url 'talleres:directorio' %}?marca={{ linea.marca_id }}">Talleres que trabajan {{ linea.marca }}</a>
+    {% url 'garaje:diagnostico' as url_dx_base %}<a href="{{ url_diagnostico|default:url_dx_base }}" class="btn btn-lava text-xs px-6 py-3" data-abre-dialogo="dx-falla" aria-haspopup="dialog">Hacer el diagnóstico</a>
+    <a class="btn btn-borde text-xs px-6 py-3" href="{% url 'talleres:directorio' %}?marca={{ linea.marca_id }}">Talleres que trabajan {{ linea.marca }}</a>
   </aside>
 
-  {% if tareas or despiece %}
-  <section class="dp-sistema" aria-labelledby="mp-relacionado">
-    <h2 class="dp-marca-titulo" id="mp-relacionado">Relacionado</h2>
-    <ul class="dp-lista">
-      {% for t in tareas %}<li><a href="{{ t.url }}">Cada cuánto {{ t.verbo }} {{ t.objeto }}<small>{{ t.texto }}</small></a></li>{% endfor %}
-      {% if despiece %}<li><a href="{{ despiece.url_publica }}">Despiece de la {{ moto }}<small>Qué hace cada pieza</small></a></li>{% endif %}
-    </ul>
-  </section>
-  {% endif %}
+  {% include "garaje/motos_publico/_dx_falla.html" %}
 
   {% if otras %}
   <nav class="dp-sistema" aria-labelledby="mp-otras">
-    <h2 class="dp-marca-titulo" id="mp-otras">Otras fallas de la {{ moto }}</h2>
-    <ul class="dp-lista">{% for o in otras %}<li><a href="{{ o.url }}">{{ o.titulo }}<small>{{ o.gravedad_texto }}</small></a></li>{% endfor %}</ul>
+    <h2 class="dp-marca-titulo" id="mp-otras">Otras fallas de la {{ linea.nombre }}</h2>
+    <ul class="fp-otras">{% for o in otras %}<li><a class="fp-fila fp-fila-{{ o.gravedad }}" href="{{ o.url }}"><span class="fp-fila-texto">{{ o.titulo }}<span class="fp-grav fp-grav-{{ o.gravedad }}">{{ o.gravedad_texto }}</span></span><span class="fp-ir" aria-hidden="true">›</span></a></li>{% endfor %}</ul>
   </nav>
   {% endif %}
 
-  {% if fuentes %}
-  <section class="dp-sistema mb-12" aria-labelledby="mp-fuentes">
-    <h2 class="dp-marca-titulo" id="mp-fuentes">Fuentes{% if revisado %} · revisado el {{ revisado }}{% endif %}</h2>
-    <ul>{% for x in fuentes %}<li>{% if x.url %}<a class="dp-moto" href="{{ x.url }}" rel="nofollow noopener" target="_blank">{{ x.nombre }}</a>{% else %}<span class="dp-texto">{{ x.nombre }}</span>{% endif %}</li>{% endfor %}</ul>
-  </section>
+  {% if tareas or despiece %}
+  <nav class="dp-sistema" aria-labelledby="mp-relacionado">
+    <h2 class="dp-marca-titulo" id="mp-relacionado">Relacionado</h2>
+    <ul class="fp-enlaces">
+      {% for t in tareas %}<li><a href="{{ t.url }}"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Cada cuánto {{ t.verbo }} {{ t.objeto }}<small>{{ t.texto }}</small></span><span class="fp-ir" aria-hidden="true">›</span></a></li>{% endfor %}
+      {% if despiece %}<li><a href="{{ despiece.url_publica }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg><span>Despiece de la {{ linea.nombre }}</span><span class="fp-ir" aria-hidden="true">›</span></a></li>{% endif %}
+    </ul>
+  </nav>
   {% endif %}
+
+  <details class="fp-fuentes">
+    <summary>{% if f.nivel == "modelo" %}Reportado por dueños{% elif f.nivel == "motor" %}De motor emparentado{% else %}Común en este tipo de moto{% endif %}{% if fuentes %} · Fuentes{% endif %} <span aria-hidden="true">›</span></summary>
+    <p>{% if f.nivel == "modelo" %}Reportado por dueños de este modelo. Son reportes de dueños y mecánicos, no un defecto de fábrica.{% elif f.nivel == "motor" %}Reportado por dueños de la {{ familia.nombre }}, de motor emparentado con el de la {{ moto }}. No es un reporte propio de esta moto.{% else %}Común en motos de este tipo; no es un reporte propio de la {{ moto }}.{% endif %}</p>
+    {% if fuentes %}<ul>{% for x in fuentes %}<li>{% if x.url %}<a href="{{ x.url }}" rel="nofollow noopener" target="_blank">{{ x.nombre }}</a>{% else %}{{ x.nombre }}{% endif %}</li>{% endfor %}</ul>{% endif %}
+    {% if revisado_fecha %}<p>Revisado el {{ revisado_fecha|date:"j \d\e F \d\e Y"|lower }}</p>{% endif %}
+  </details>
 </article>
 {{ ld }}
+<script src="{% static 'garaje/js/dx-falla.js' %}" defer></script>
 {% endblock %}

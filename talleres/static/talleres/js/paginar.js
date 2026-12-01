@@ -1,4 +1,5 @@
 // Paginación sencilla para listas largas: <ul data-paginar="5"> muestra 5 elementos y un botón "Ver más".
+// Con data-paginar-todo, "Ver más" muestra el resto de una vez.
 // Los filtros marcan con la clase "filtrado" lo que no aplica y llaman a TallerYaPaginar.refrescar(lista).
 (function () {
   function preparar(lista) {
@@ -18,7 +19,8 @@
     pie.append(info, mas, menos);
     lista.after(pie);
     var estado = { tam: tam, mostrados: tam, pie: pie, info: info, mas: mas, menos: menos };
-    mas.addEventListener("click", function () { estado.mostrados += tam; pintar(lista); });
+    var todo = lista.hasAttribute("data-paginar-todo");
+    mas.addEventListener("click", function () { estado.mostrados = todo ? Infinity : estado.mostrados + tam; pintar(lista); });
     menos.addEventListener("click", function () {
       estado.mostrados = tam; pintar(lista);
       lista.scrollIntoView({ behavior: "smooth", block: "nearest" });
@@ -37,7 +39,7 @@
     e.info.textContent = "Mostrando " + vistos + " de " + total;
     var faltan = total - vistos;
     e.mas.hidden = faltan <= 0;
-    e.mas.innerHTML = "Ver " + Math.min(faltan, e.tam) + " más" +
+    e.mas.innerHTML = "Ver " + (lista.hasAttribute("data-paginar-todo") ? faltan : Math.min(faltan, e.tam)) + " más" +
       '<span class="paginar-cuenta" aria-hidden="true">' + vistos + "/" + total + "</span>";
     e.menos.hidden = faltan > 0 || total <= e.tam;
   }

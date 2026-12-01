@@ -1,8 +1,8 @@
 {
   "linea": "TVS Apache RTR 160",
   "tipo": "calle",
-  "revisado": "2026-11-18",
-  "nota": "Generado con manage.py esqueleto_fallas: alcance «tipo» con los datos del manual. Agregar fallas propias del modelo solo con fuente (skill fallas-modelo).",
+  "revisado": "2026-11-28",
+  "nota": "Fallas propias del modelo según las fuentes listadas; el resto es del tipo de moto con los datos del manual.",
   "fuentes": {
     "manual": {
       "nombre": "Manual del propietario TVS Apache RTR 160 (datos en garaje/intervalos/tvs_apache_rtr_160.json)",
@@ -11,16 +11,43 @@
     "diagnostico": {
       "nombre": "Diagnóstico guiado de TallerYa (garaje/diagnostico.py): causas usuales por síntoma",
       "url": ""
+    },
+    "bikewale": {
+      "nombre": "BikeWale: reseñas de dueños de la Apache 160 (vibración)",
+      "url": "https://www.bikewale.com/tvs-bikes/apache-160/reviews/145542/"
+    },
+    "bikeadvice": {
+      "nombre": "BikeAdvice: reseña de dueño de la Apache RTR 160 (2012)",
+      "url": "https://bikeadvice.in/tvs-apache-rtr-160-ownership-review-dinesh/"
     }
   },
   "fallas": [
+    {
+      "clave": "vibracion",
+      "titulo": "Vibra al subir de revoluciones",
+      "sintoma": "Manubrio, tanque o reposapiés vibran más al acelerar o desde cierta velocidad.",
+      "causa": "Reportes frecuentes de dueños. Puede aumentar por tornillería o soportes flojos, cadena mal tensada o ruedas desbalanceadas.",
+      "gravedad": "molestia",
+      "que_hacer": "Revisa cadena y presión de llantas. Si apareció o creció de golpe, pide revisar soportes del motor, tornillería y ruedas.",
+      "diagnostico": {
+        "s": "vibracion",
+        "cuando": "velocidad"
+      },
+      "taller": "Mantenimiento general",
+      "domicilio": "Diagnóstico",
+      "alcance": "modelo",
+      "fuentes": [
+        "bikewale",
+        "bikeadvice"
+      ]
+    },
     {
       "clave": "arrastre-gastado",
       "titulo": "Traqueteo de la cadena o tirones al acelerar",
       "sintoma": "La cadena suena, cuelga o da golpecitos al soltar y dar acelerador.",
       "causa": "Kit de arrastre gastado por falta de lubricar y tensar; con lluvia, parrillero y lomas se gasta más rápido.",
       "gravedad": "cuidado",
-      "que_hacer": "Lubrica y tensa ya. Si la corona tiene los dientes en punta, cambia el kit completo.",
+      "que_hacer": "Con el motor apagado, lubrica y tensa ya. Si la corona tiene los dientes en punta, cambia el kit completo.",
       "tareas": [
         "cadena-lubricar",
         "kit-arrastre"
@@ -43,7 +70,7 @@
       "sintoma": "Tienes que pisar o apretar más para que frene, o chilla al frenar.",
       "causa": "Bandas gastadas o freno desajustado. En las bajadas de Medellín se gastan rápido.",
       "gravedad": "peligro",
-      "que_hacer": "Ajusta el freno y revisa el indicador de desgaste; si las bandas llegaron al límite, cámbialas ya.",
+      "que_hacer": "Ajusta el freno y revisa el indicador de desgaste; si las bandas llegaron al límite, cámbialas ya. Si sigue frenando poco o el pedal o la manigueta llegan al fondo, no la ruedes: llévala al taller.",
       "tareas": [
         "bandas-tras"
       ],
@@ -87,7 +114,7 @@
   "tips": [
     {
       "titulo": "Líquido de frenos",
-      "texto": "DOT 3 o DOT 4. Cada 30.000 km.",
+      "texto": "DOT 3 o DOT 4. Cada 30.000 km o cada 2 años, lo que llegue primero (cifra aproximada).",
       "fuentes": [
         "manual"
       ]

@@ -1,0 +1,194 @@
+{
+  "linea": "TVS Apache RTR 160 4V",
+  "tipo": "calle",
+  "revisado": "2026-11-29",
+  "nota": "Las fallas del modelo salen de reseñas de dueños en la India; pueden variar según versión y año. Las demás son las comunes en motos de su tipo (alcance «tipo»).",
+  "fuentes": {
+    "manual": {
+      "nombre": "Manual de usuario TVS Apache RTR 160 4V TFT (datos en garaje/intervalos/tvs_apache_rtr_160_4v.json)",
+      "url": ""
+    },
+    "diagnostico": {
+      "nombre": "Diagnóstico guiado de TallerYa (garaje/diagnostico.py): causas usuales por síntoma",
+      "url": ""
+    },
+    "bikewale": {
+      "nombre": "Reseñas de dueños de la Apache RTR 160 4V en la India (BikeWale)",
+      "url": "https://www.bikewale.com/tvs-bikes/apache-rtr-160-4v/reviews/"
+    }
+  },
+  "fallas": [
+    {
+      "clave": "freno-ruido",
+      "titulo": "Frenos con ruido o poca mordida",
+      "sintoma": "Chillan, se sienten blandos o la moto tarda más en detenerse.",
+      "causa": "Es la queja más repetida por los dueños. Pastillas o discos sucios o gastados, líquido viejo o aire en el sistema.",
+      "gravedad": "peligro",
+      "que_hacer": "Haz revisar y limpiar pastillas y discos y mirar el líquido. Nunca les eches aceite ni lubricante para quitar el ruido. Si la manigueta o el pedal llegan al fondo o frena casi nada, no la ruedes: llévala al taller.",
+      "tareas": [
+        "pastillas-del",
+        "pastillas-tras",
+        "liquido-frenos"
+      ],
+      "pieza": "freno_del",
+      "diagnostico": {
+        "s": "frena_mal",
+        "cual": "ambos",
+        "como": "chilla"
+      },
+      "taller": "Frenos",
+      "domicilio": "Frenos",
+      "alcance": "modelo",
+      "fuentes": [
+        "bikewale"
+      ]
+    },
+    {
+      "clave": "calentamiento",
+      "titulo": "El motor se calienta mucho",
+      "sintoma": "Calor fuerte en las piernas, pérdida de fuerza o el motor se apaga después de un rato en trancón o en subida.",
+      "causa": "Varios dueños lo reportan. El nivel o la edad del aceite, la suciedad en las aletas y el radiador de aceite y el trancón lo empeoran.",
+      "gravedad": "peligro",
+      "que_hacer": "Si pierde fuerza o se apaga caliente, para, apaga y deja enfriar; no la laves en caliente. Revisa el aceite en frío y que nada tape la ventilación. Si se repite, llévala al taller.",
+      "tareas": [
+        "aceite"
+      ],
+      "pieza": "aceite",
+      "diagnostico": {
+        "s": "se_apaga",
+        "cuando": "caliente",
+        "radiador": "no"
+      },
+      "taller": "Mantenimiento general",
+      "domicilio": "Diagnóstico",
+      "alcance": "modelo",
+      "fuentes": [
+        "bikewale"
+      ]
+    },
+    {
+      "clave": "vibracion",
+      "titulo": "Vibra a velocidad o a altas revoluciones",
+      "sintoma": "La vibración se siente en manubrio y apoyapiés cuando sube de vueltas.",
+      "causa": "Algunos dueños la reportan. Cadena mal tensada, soportes flojos o llantas desbalanceadas la aumentan.",
+      "gravedad": "molestia",
+      "que_hacer": "Haz revisar cadena, tornillería, soportes del motor y balanceo. Si apareció de golpe o la moto se siente inestable, baja la velocidad y llévala al taller.",
+      "tareas": [
+        "cadena-lubricar"
+      ],
+      "pieza": "motor",
+      "diagnostico": {
+        "s": "vibracion",
+        "cuando": "velocidad"
+      },
+      "taller": "Mantenimiento general",
+      "domicilio": "Mantenimiento general",
+      "alcance": "modelo",
+      "fuentes": [
+        "bikewale"
+      ]
+    },
+    {
+      "clave": "arrastre-gastado",
+      "titulo": "Traqueteo de la cadena o tirones al acelerar",
+      "sintoma": "La cadena suena, cuelga o da golpecitos al soltar y dar acelerador.",
+      "causa": "Kit de arrastre gastado por falta de lubricar y tensar; con lluvia, parrillero y lomas se gasta más rápido.",
+      "gravedad": "cuidado",
+      "que_hacer": "Con el motor apagado, lubrica y tensa ya. Deja el juego de la cadena en 25–30 mm, como pide el manual. Si la corona tiene los dientes en punta, cambia el kit completo.",
+      "tareas": [
+        "cadena-lubricar",
+        "kit-arrastre"
+      ],
+      "pieza": "cadena",
+      "diagnostico": {
+        "s": "ruido",
+        "donde": "arrastre"
+      },
+      "taller": "Kit de arrastre",
+      "domicilio": "Kit de arrastre",
+      "alcance": "tipo",
+      "fuentes": [
+        "manual",
+        "diagnostico"
+      ]
+    },
+    {
+      "clave": "freno-tras",
+      "titulo": "El freno de atrás cada vez frena menos",
+      "sintoma": "Tienes que pisar o apretar más para que frene, o chilla al frenar.",
+      "causa": "Pastillas gastadas o líquido de frenos viejo. En las bajadas de Medellín se gastan rápido.",
+      "gravedad": "peligro",
+      "que_hacer": "Revisa el grosor de las pastillas y el nivel del líquido; si están al límite, cámbialas ya. Si sigue frenando poco o el pedal o la manigueta llegan al fondo, no la ruedes: llévala al taller.",
+      "tareas": [
+        "pastillas-tras",
+        "liquido-frenos"
+      ],
+      "pieza": "freno_tras",
+      "diagnostico": {
+        "s": "frena_mal",
+        "cual": "tras",
+        "como": "poco"
+      },
+      "taller": "Frenos",
+      "domicilio": "Frenos",
+      "alcance": "tipo",
+      "fuentes": [
+        "diagnostico"
+      ]
+    },
+    {
+      "clave": "valvulas-tic",
+      "titulo": "Un «tic tic» metálico arriba del motor",
+      "sintoma": "Con el motor caliente oyes un golpeteo rápido y parejo que sube con las revoluciones.",
+      "causa": "Válvulas descalibradas: se abren con el uso normal y hay que ajustarlas.",
+      "gravedad": "molestia",
+      "que_hacer": "Pide calibración de válvulas en frío cada 6.000 km o cada 6 meses, como pide el manual.",
+      "tareas": [
+        "valvulas"
+      ],
+      "pieza": "motor",
+      "diagnostico": {
+        "s": "ruido",
+        "donde": "motor",
+        "tipo": "tic"
+      },
+      "taller": "Mantenimiento general",
+      "domicilio": "Mantenimiento general",
+      "alcance": "tipo",
+      "fuentes": [
+        "manual",
+        "diagnostico"
+      ]
+    }
+  ],
+  "tips": [
+    {
+      "titulo": "El aceite que pide",
+      "texto": "TVS TRU4 totalmente sintético SAE 10W-30, API SL, JASO MA2; 1.200 ml en el cambio (1.400 ml si se desarmó el motor). Cada 6.000 km o cada 6 meses. El primer cambio es entre los 500 y 750 km. En cada cambio se limpia el filtro tamiz y se reemplaza el filtro de papel. Cifras del manual de la versión TFT de la India; si tu moto es de carburador o de otro año, confirma en el taller.",
+      "fuentes": [
+        "manual"
+      ]
+    },
+    {
+      "titulo": "Válvulas",
+      "texto": "Revisar y ajustar en taller. Cada 6.000 km o cada 6 meses.",
+      "fuentes": [
+        "manual"
+      ]
+    },
+    {
+      "titulo": "Filtro de aire",
+      "texto": "Cada 12.000 km. Es de papel: no se limpia, se cambia. En polvo, antes.",
+      "fuentes": [
+        "manual"
+      ]
+    },
+    {
+      "titulo": "Bujía",
+      "texto": "Bosch UR4KE o Champion RG8MC5; separación 0,8 ± 0,1 mm. Cada 12.000 km o cada 12 meses. Se revisa en los servicios intermedios.",
+      "fuentes": [
+        "manual"
+      ]
+    }
+  ]
+}

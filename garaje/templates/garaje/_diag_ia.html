@@ -1,0 +1,3 @@
+<p class="diag-ia-titulo" data-elegido="{{ ia.clave }}">La que más se parece: <strong>{{ ia.causa }}</strong></p>
+<p class="diag-ia-texto">{{ ia.explicacion }}</p>
+<p class="diag-ia-aviso">Explicación escrita por una IA {% if ia.motor == 'nube' %}de un proveedor externo{% else %}que corre en TallerYa{% endif %}, solo con las causas de arriba. Puede equivocarse: no reemplaza al mecánico.</p>

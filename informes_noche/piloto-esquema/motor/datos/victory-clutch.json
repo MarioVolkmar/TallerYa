@@ -1,0 +1,4006 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · lámina 7",
+  "titulo": "Clutch · Victory One MP",
+  "aviso": "Prototipo local. Dibujos propios. Es la figura 7 del catálogo: el clutch centrífugo multidisco, en la punta derecha del cigüeñal. La tapa derecha del motor, con las levas y el empujador del clutch y su tornillo de ajuste, va en otra figura del catálogo («Cubierta clutch»)."
+ },
+ "visor": {
+  "titulo": "Clutch",
+  "sub": "Lámina 7 · 32 números"
+ },
+ "textos": {
+  "pestanasAria": "Qué ver del clutch",
+  "laminaAria": "Dibujo del clutch centrífugo de la Victory One en el cigüeñal: tapa del clutch con su rodamiento, tuerca, corona, porta resorte, resortes, discos, corona interna, piñón primario y la corona que lleva el giro a la caja. Cada número abre la ficha de su pieza.",
+  "introFunciona": "Del ralentí al cambio de marcha en cinco pasos. A la izquierda, el clutch cortado; a la derecha, el cigüeñal en el centro, el clutch alrededor, el engranaje hacia la caja y las rpm del motor.",
+  "introCadenas": "En el clutch una pieza mal cuidada carga a las demás. Toca un número para ver la pieza en el dibujo.",
+  "introCuando": "Lo que pide el manual del propietario de la Victory One y lo que conviene revisar en el taller."
+ },
+ "pie": "Dibujo propio de TallerYa a partir del catálogo de partes Victory One MP 2026 de Auteco (fig. 7). Prototipo local.",
+ "encuadreArmado": [
+  226,
+  170,
+  432,
+  336
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 470 580",
+  "vbEscritorio": "0 0 900 320",
+  "pasos": [
+   {
+    "t": "<b>1 · Ralentí en primera.</b> El cigüeñal gira a unas 1.500 rpm, pero la fuerza centrífuga casi no empuja el [[10|porta resorte]] y los [[11|resortes del centrífugo]] mantienen los discos separados: la caja queda quieta y la moto no avanza.",
+    "s": {
+     "sep": 1,
+     "pedal": 0,
+     "r": 0.25,
+     "rpm": "1.500",
+     "luz": "≈1 mm",
+     "patina": false,
+     "marcha": "Primera",
+     "cig": "lento",
+     "caja": "quieto",
+     "estado": "Suelto: la caja quieta"
+    }
+   },
+   {
+    "t": "<b>2 · Aceleras.</b> Con más vueltas, la fuerza centrífuga empuja el [[10|porta resorte]] contra los discos: empiezan a rozar y patinan un poco, y la moto sale suave. Aquí es donde más se gastan los [[6|discos de fricción]].",
+    "s": {
+     "sep": 0.45,
+     "pedal": 0,
+     "r": 0.5,
+     "rpm": "≈2.500",
+     "luz": "casi 0",
+     "patina": true,
+     "marcha": "Primera",
+     "cig": "",
+     "caja": "lento",
+     "estado": "Patina: la moto arranca"
+    }
+   },
+   {
+    "t": "<b>3 · Andando.</b> Ya arriba de vueltas, los discos quedan apretados: el cigüeñal mueve la [[1|corona]], que arrastra a la [[4|corona interna]] (aprox.); el [[21|piñón primario]] mueve la [[19|corona]] y toda la fuerza va a la caja.",
+    "s": {
+     "sep": 0,
+     "pedal": 0,
+     "r": 0.8,
+     "rpm": "≈4.000",
+     "luz": "0 mm",
+     "patina": false,
+     "marcha": "Segunda",
+     "cig": "",
+     "caja": "",
+     "estado": "Pegado: la moto anda"
+    }
+   },
+   {
+    "t": "<b>4 · Pisas el pedal de cambios.</b> No hay palanca de clutch: el pedal gira las levas de la tapa derecha y el empujador presiona la [[2|tapa]] por su [[29|rodamiento]]. Mientras lo tienes pisado, los discos quedan separados y el cambio entra sin golpe.",
+    "s": {
+     "sep": 1,
+     "pedal": 1,
+     "r": 0.6,
+     "rpm": "≈3.000",
+     "luz": "≈1 mm",
+     "patina": false,
+     "marcha": "Cambiando",
+     "cig": "",
+     "caja": "lento",
+     "estado": "Suelto: entra el cambio"
+    }
+   },
+   {
+    "t": "<b>5 · Sueltas el pedal.</b> El centrífugo, con la fuerza de los [[13|resortes del clutch]], vuelve a apretar los discos. Baja cambios sin acelerar de más: a altas rpm daña el motor y la llanta trasera puede deslizarse (manual, p. 30).",
+    "s": {
+     "sep": 0,
+     "pedal": 0,
+     "r": 0.7,
+     "rpm": "≈3.500",
+     "luz": "0 mm",
+     "patina": false,
+     "marcha": "Tercera",
+     "cig": "",
+     "caja": "",
+     "estado": "Pegado: marcha nueva"
+    }
+   }
+  ]
+ },
+ "fuentes": {
+  "seguro": [
+   "Números, nombres, códigos y cantidades de las 32 piezas: catálogo de partes Victory One MP 2026 (Auteco), fig. 7 «Clutch» (pp. 20-21).",
+   "Rodamiento 6000, tornillos M5 × 10 y M5 × 12, arandelas M5 y seguro de 45: descripción del catálogo, fig. 7.",
+   "Caja de 4 velocidades semiautomática rotativa con embrague centrífugo multidisco y pedal de cambios al lado izquierdo; no bajar cambios a altas rpm: Manual del propietario Victory One MP (Auteco), p. 30.",
+   "Aceite SAE 10W-40 (JASO MA / MA2, API SL), 900 cc al cambiarlo (1.000 cc con el motor desarmado), primer cambio a los 500 km y luego cada 2.500 km; nivel por la varilla tras 3 a 5 minutos de ralentí y 3 de reposo: Manual del propietario Victory One MP (Auteco), pp. 36 y 41.",
+   "«Sistema de clutch: inspeccionar y ajustar» a los 500, 5.000, 10.000, 15.000 y 20.000 km, y luego cada 5.000 km: Manual del propietario Victory One MP (Auteco), p. 42. Ralentí 1.500 ± 100 rpm: p. 40."
+  ],
+  "aproximado": [
+   "Proporciones, vista y orden del dibujo: deducidos del plano del catálogo (vista caballera con el cigüeñal hacia ti); el arte parte de otro clutch TallerYa (TVS Sport 100).",
+   "Qué hace cada pieza del centrífugo (porta resorte, resortes del centrífugo, pines, antivibrantes) y el orden interno del clutch completo: deducidos del plano y de la práctica de taller en clutch centrífugos multidisco de este tipo; el catálogo no lo explica.",
+   "Torques, largo libre de los resortes, espesor de los discos y el ajuste del clutch: no están en el manual del propietario; van como «manual de servicio»."
+  ],
+  "lista": [
+   "Catálogo de partes Victory One MP 2026, Auteco (manual_despiece/victory-one, solo local).",
+   "Manual del propietario Victory One MP (Auteco) (solo local)."
+  ]
+ },
+ "comun": {
+  "atras": [
+   -0.5,
+   -0.32
+  ],
+  "sombra": "url(#akSombra)",
+  "colores": {
+   "acero": "url(#akAcero)",
+   "cromo": "url(#akCromo)",
+   "rosca": "url(#akRosca)",
+   "plast": "url(#akPlast)",
+   "estrias": "url(#akEstrias)",
+   "fric": "url(#akFric)"
+  }
+ },
+ "lamina": "victory-clutch",
+ "moto": "victory-one",
+ "figura": 7,
+ "catalogo": "victory-one",
+ "intervalos": "victory_one",
+ "arte": "victory-clutch",
+ "carcasas": [
+  {
+   "id": "2",
+   "transparente": 0.3,
+   "rayosx": 0.22,
+   "brillo": true
+  },
+  {
+   "id": "1",
+   "transparente": 0.4,
+   "rayosx": 0.22
+  }
+ ],
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "31",
+  "32"
+ ],
+ "nombres": {
+  "1": "Corona del clutch",
+  "20": "Buje porta discos",
+  "4": "Corona interna del clutch",
+  "6": "Discos de fricción",
+  "7": "Disco metálico de afuera",
+  "10": "Porta resorte del clutch",
+  "2": "Tapa del clutch",
+  "13": "Resortes del clutch",
+  "22": "Tuerca del cigüeñal",
+  "16": "Arandela de la corona",
+  "23": "Arandela de la tuerca",
+  "29": "Rodamiento de la tapa del clutch",
+  "15": "Arandela del porta resorte",
+  "28": "Tornillos de la tapa del clutch",
+  "3": "Empaque de la tapa del clutch",
+  "24": "Arandela de asiento del clutch",
+  "27": "Tornillos de los resortes",
+  "25": "Arandelas de los tornillos de los resortes",
+  "11": "Resortes del centrífugo",
+  "32": "Antivibrantes",
+  "14": "Pines de la corona interna",
+  "8": "Disco metálico de adentro",
+  "12": "Resortes separadores",
+  "17": "Arandela de seguridad del paquete",
+  "31": "Arandela grande del paquete",
+  "26": "Seguro del paquete",
+  "21": "Piñón primario",
+  "5": "Buje del piñón primario",
+  "19": "Corona del piñón primario",
+  "18": "Seguro de la corona"
+ },
+ "ordenChips": [
+  "2",
+  "29",
+  "3",
+  "28",
+  "22",
+  "23",
+  "24",
+  "1",
+  "27",
+  "25",
+  "13",
+  "11",
+  "10",
+  "16",
+  "15",
+  "32",
+  "4",
+  "14",
+  "20",
+  "7",
+  "12",
+  "8",
+  "6",
+  "17",
+  "31",
+  "26",
+  "21",
+  "5",
+  "19",
+  "18"
+ ],
+ "ocultas": [],
+ "piezas": [
+  {
+   "id": "19",
+   "n": "19",
+   "comun": "pinon",
+   "p": {
+    "x": 592,
+    "y": 236,
+    "r": 54,
+    "dientes": 44,
+    "ri": 14
+   },
+   "anc": [
+    630,
+    210
+   ],
+   "et": [
+    0,
+    -26
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "18",
+   "n": "18",
+   "comun": "seguro",
+   "p": {
+    "x": 592,
+    "y": 236,
+    "r": 14
+   },
+   "anc": [
+    592,
+    250
+   ],
+   "et": [
+    30,
+    30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "21",
+   "n": "21",
+   "comun": "pinon",
+   "p": {
+    "x": 413,
+    "y": 322.7,
+    "r": 24,
+    "dientes": 16,
+    "ri": 8
+   },
+   "anc": [
+    400,
+    302
+   ],
+   "et": [
+    -40,
+    -30
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "comun": "buje",
+   "p": {
+    "x": 415,
+    "y": 324,
+    "r": 10,
+    "ri": 6,
+    "largo": 16
+   },
+   "anc": [
+    415,
+    324
+   ],
+   "et": [
+    -40,
+    -20
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "26",
+   "n": "26",
+   "comun": "seguro",
+   "p": {
+    "x": 417,
+    "y": 325.3,
+    "r": 24
+   },
+   "anc": [
+    417,
+    349
+   ],
+   "et": [
+    -40,
+    20
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "31",
+   "n": "31",
+   "comun": "arandela",
+   "p": {
+    "x": 419,
+    "y": 326.6,
+    "r": 48,
+    "ri": 34,
+    "e": 5
+   },
+   "anc": [
+    419,
+    375
+   ],
+   "et": [
+    -36,
+    30
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "17",
+   "n": "17",
+   "comun": "seguro",
+   "p": {
+    "x": 420,
+    "y": 327.2,
+    "r": 66
+   },
+   "anc": [
+    420,
+    393
+   ],
+   "et": [
+    -20,
+    40
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "comun": "placa",
+   "p": {
+    "contorno": [
+     [
+      88.0,
+      0.0
+     ],
+     [
+      87.7,
+      7.7
+     ],
+     [
+      86.7,
+      15.3
+     ],
+     [
+      75.3,
+      20.2
+     ],
+     [
+      73.3,
+      26.7
+     ],
+     [
+      70.7,
+      33.0
+     ],
+     [
+      67.5,
+      39.0
+     ],
+     [
+      63.9,
+      44.7
+     ],
+     [
+      59.8,
+      50.1
+     ],
+     [
+      62.2,
+      62.2
+     ],
+     [
+      56.6,
+      67.4
+     ],
+     [
+      50.5,
+      72.1
+     ],
+     [
+      39.0,
+      67.5
+     ],
+     [
+      33.0,
+      70.7
+     ],
+     [
+      26.7,
+      73.3
+     ],
+     [
+      20.2,
+      75.3
+     ],
+     [
+      13.5,
+      76.8
+     ],
+     [
+      6.8,
+      77.7
+     ],
+     [
+      0.0,
+      88.0
+     ],
+     [
+      -7.7,
+      87.7
+     ],
+     [
+      -15.3,
+      86.7
+     ],
+     [
+      -20.2,
+      75.3
+     ],
+     [
+      -26.7,
+      73.3
+     ],
+     [
+      -33.0,
+      70.7
+     ],
+     [
+      -39.0,
+      67.5
+     ],
+     [
+      -44.7,
+      63.9
+     ],
+     [
+      -50.1,
+      59.8
+     ],
+     [
+      -62.2,
+      62.2
+     ],
+     [
+      -67.4,
+      56.6
+     ],
+     [
+      -72.1,
+      50.5
+     ],
+     [
+      -67.5,
+      39.0
+     ],
+     [
+      -70.7,
+      33.0
+     ],
+     [
+      -73.3,
+      26.7
+     ],
+     [
+      -75.3,
+      20.2
+     ],
+     [
+      -76.8,
+      13.5
+     ],
+     [
+      -77.7,
+      6.8
+     ],
+     [
+      -88.0,
+      0.0
+     ],
+     [
+      -87.7,
+      -7.7
+     ],
+     [
+      -86.7,
+      -15.3
+     ],
+     [
+      -75.3,
+      -20.2
+     ],
+     [
+      -73.3,
+      -26.7
+     ],
+     [
+      -70.7,
+      -33.0
+     ],
+     [
+      -67.5,
+      -39.0
+     ],
+     [
+      -63.9,
+      -44.7
+     ],
+     [
+      -59.8,
+      -50.1
+     ],
+     [
+      -62.2,
+      -62.2
+     ],
+     [
+      -56.6,
+      -67.4
+     ],
+     [
+      -50.5,
+      -72.1
+     ],
+     [
+      -39.0,
+      -67.5
+     ],
+     [
+      -33.0,
+      -70.7
+     ],
+     [
+      -26.7,
+      -73.3
+     ],
+     [
+      -20.2,
+      -75.3
+     ],
+     [
+      -13.5,
+      -76.8
+     ],
+     [
+      -6.8,
+      -77.7
+     ],
+     [
+      -0.0,
+      -88.0
+     ],
+     [
+      7.7,
+      -87.7
+     ],
+     [
+      15.3,
+      -86.7
+     ],
+     [
+      20.2,
+      -75.3
+     ],
+     [
+      26.7,
+      -73.3
+     ],
+     [
+      33.0,
+      -70.7
+     ],
+     [
+      39.0,
+      -67.5
+     ],
+     [
+      44.7,
+      -63.9
+     ],
+     [
+      50.1,
+      -59.8
+     ],
+     [
+      62.2,
+      -62.2
+     ],
+     [
+      67.4,
+      -56.6
+     ],
+     [
+      72.1,
+      -50.5
+     ],
+     [
+      67.5,
+      -39.0
+     ],
+     [
+      70.7,
+      -33.0
+     ],
+     [
+      73.3,
+      -26.7
+     ],
+     [
+      75.3,
+      -20.2
+     ],
+     [
+      76.8,
+      -13.5
+     ],
+     [
+      77.7,
+      -6.8
+     ]
+    ],
+    "huecos": [
+     [
+      0,
+      0,
+      58
+     ]
+    ],
+    "e": 3,
+    "material": "fric",
+    "x": 429,
+    "y": 333
+   },
+   "anc": [
+    367,
+    383
+   ],
+   "et": [
+    -30,
+    40
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "comun": "placa",
+   "p": {
+    "contorno": [
+     [
+      74.0,
+      0.0
+     ],
+     [
+      72.9,
+      12.8
+     ],
+     [
+      69.5,
+      25.3
+     ],
+     [
+      64.1,
+      37.0
+     ],
+     [
+      56.7,
+      47.6
+     ],
+     [
+      47.6,
+      56.7
+     ],
+     [
+      37.0,
+      64.1
+     ],
+     [
+      25.3,
+      69.5
+     ],
+     [
+      12.8,
+      72.9
+     ],
+     [
+      0.0,
+      74.0
+     ],
+     [
+      -12.8,
+      72.9
+     ],
+     [
+      -25.3,
+      69.5
+     ],
+     [
+      -37.0,
+      64.1
+     ],
+     [
+      -47.6,
+      56.7
+     ],
+     [
+      -56.7,
+      47.6
+     ],
+     [
+      -64.1,
+      37.0
+     ],
+     [
+      -69.5,
+      25.3
+     ],
+     [
+      -72.9,
+      12.8
+     ],
+     [
+      -74.0,
+      0.0
+     ],
+     [
+      -72.9,
+      -12.8
+     ],
+     [
+      -69.5,
+      -25.3
+     ],
+     [
+      -64.1,
+      -37.0
+     ],
+     [
+      -56.7,
+      -47.6
+     ],
+     [
+      -47.6,
+      -56.7
+     ],
+     [
+      -37.0,
+      -64.1
+     ],
+     [
+      -25.3,
+      -69.5
+     ],
+     [
+      -12.8,
+      -72.9
+     ],
+     [
+      -0.0,
+      -74.0
+     ],
+     [
+      12.8,
+      -72.9
+     ],
+     [
+      25.3,
+      -69.5
+     ],
+     [
+      37.0,
+      -64.1
+     ],
+     [
+      47.6,
+      -56.7
+     ],
+     [
+      56.7,
+      -47.6
+     ],
+     [
+      64.1,
+      -37.0
+     ],
+     [
+      69.5,
+      -25.3
+     ],
+     [
+      72.9,
+      -12.8
+     ]
+    ],
+    "huecos": [
+     [
+      0,
+      0,
+      50
+     ]
+    ],
+    "e": 1.5,
+    "material": "acero",
+    "x": 430.5,
+    "y": 333.9
+   },
+   "anc": [
+    440,
+    405
+   ],
+   "et": [
+    20,
+    40
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "comun": "placa",
+   "p": {
+    "contorno": [
+     [
+      74.0,
+      0.0
+     ],
+     [
+      72.9,
+      12.8
+     ],
+     [
+      69.5,
+      25.3
+     ],
+     [
+      64.1,
+      37.0
+     ],
+     [
+      56.7,
+      47.6
+     ],
+     [
+      47.6,
+      56.7
+     ],
+     [
+      37.0,
+      64.1
+     ],
+     [
+      25.3,
+      69.5
+     ],
+     [
+      12.8,
+      72.9
+     ],
+     [
+      0.0,
+      74.0
+     ],
+     [
+      -12.8,
+      72.9
+     ],
+     [
+      -25.3,
+      69.5
+     ],
+     [
+      -37.0,
+      64.1
+     ],
+     [
+      -47.6,
+      56.7
+     ],
+     [
+      -56.7,
+      47.6
+     ],
+     [
+      -64.1,
+      37.0
+     ],
+     [
+      -69.5,
+      25.3
+     ],
+     [
+      -72.9,
+      12.8
+     ],
+     [
+      -74.0,
+      0.0
+     ],
+     [
+      -72.9,
+      -12.8
+     ],
+     [
+      -69.5,
+      -25.3
+     ],
+     [
+      -64.1,
+      -37.0
+     ],
+     [
+      -56.7,
+      -47.6
+     ],
+     [
+      -47.6,
+      -56.7
+     ],
+     [
+      -37.0,
+      -64.1
+     ],
+     [
+      -25.3,
+      -69.5
+     ],
+     [
+      -12.8,
+      -72.9
+     ],
+     [
+      -0.0,
+      -74.0
+     ],
+     [
+      12.8,
+      -72.9
+     ],
+     [
+      25.3,
+      -69.5
+     ],
+     [
+      37.0,
+      -64.1
+     ],
+     [
+      47.6,
+      -56.7
+     ],
+     [
+      56.7,
+      -47.6
+     ],
+     [
+      64.1,
+      -37.0
+     ],
+     [
+      69.5,
+      -25.3
+     ],
+     [
+      72.9,
+      -12.8
+     ]
+    ],
+    "huecos": [
+     [
+      0,
+      0,
+      50
+     ]
+    ],
+    "e": 1.5,
+    "material": "acero",
+    "x": 432,
+    "y": 334.9
+   },
+   "anc": [
+    412,
+    404.9
+   ],
+   "et": [
+    -10,
+    40
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "12",
+   "n": "12",
+   "comun": "resorte",
+   "p": {
+    "x": 473.4,
+    "y": 291.6,
+    "r": 3.5,
+    "largo": 8,
+    "vueltas": 4,
+    "alambre": 1.2,
+    "copias": [
+     [
+      -84.8,
+      0
+     ],
+     [
+      -84.8,
+      84.8
+     ],
+     [
+      0,
+      84.8
+     ]
+    ]
+   },
+   "anc": [
+    473,
+    292
+   ],
+   "et": [
+    30,
+    -24
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "20",
+   "n": "20",
+   "comun": "buje",
+   "p": {
+    "r": 17,
+    "ri": 12,
+    "largo": 22,
+    "x": 428,
+    "y": 333
+   },
+   "vis": "exp",
+   "oculto": true,
+   "anc": [
+    310,
+    292
+   ],
+   "et": [
+    0,
+    -30
+   ]
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "arte": "arteManzana",
+   "args": [
+    437,
+    338.1
+   ],
+   "anc": [
+    482,
+    293.1
+   ],
+   "et": [
+    40,
+    -50
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "14",
+   "n": "14",
+   "comun": "pasador",
+   "p": {
+    "x": 486,
+    "y": 337,
+    "r": 2.5,
+    "largo": 8,
+    "copias": [
+     [
+      -14.1,
+      33.9
+     ],
+     [
+      -48.0,
+      48.0
+     ],
+     [
+      -81.9,
+      33.9
+     ],
+     [
+      -96.0,
+      0.0
+     ],
+     [
+      -81.9,
+      -33.9
+     ],
+     [
+      -48.0,
+      -48.0
+     ],
+     [
+      -14.1,
+      -33.9
+     ]
+    ]
+   },
+   "anc": [
+    486,
+    337
+   ],
+   "et": [
+    36,
+    -10
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "arte": "artePlacaPresion",
+   "args": [
+    425,
+    330
+   ],
+   "anc": [
+    372,
+    300
+   ],
+   "et": [
+    -36,
+    -26
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "32",
+   "n": "32",
+   "comun": "buje",
+   "p": {
+    "x": 456.6,
+    "y": 348.5,
+    "r": 6,
+    "ri": 2,
+    "largo": 8,
+    "material": "plast",
+    "copias": [
+     [
+      -69.2,
+      0
+     ],
+     [
+      -34.6,
+      -60
+     ]
+    ]
+   },
+   "anc": [
+    456,
+    348
+   ],
+   "et": [
+    30,
+    30
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "15",
+   "n": "15",
+   "comun": "arandela",
+   "p": {
+    "r": 15,
+    "ri": 9,
+    "e": 2,
+    "x": 418,
+    "y": 326
+   },
+   "vis": "exp",
+   "oculto": true,
+   "anc": [
+    270,
+    364
+   ],
+   "et": [
+    -26,
+    22
+   ]
+  },
+  {
+   "id": "16",
+   "n": "16",
+   "comun": "arandela",
+   "p": {
+    "r": 18,
+    "ri": 9,
+    "e": 2,
+    "x": 424,
+    "y": 330
+   },
+   "vis": "exp",
+   "oculto": true,
+   "anc": [
+    300,
+    342
+   ],
+   "et": [
+    0,
+    -30
+   ]
+  },
+  {
+   "id": "1",
+   "n": "1",
+   "arte": "arteCampana",
+   "args": [
+    440,
+    340
+   ],
+   "anc": [
+    370,
+    282
+   ],
+   "et": [
+    -40,
+    -40
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "11",
+   "n": "11",
+   "comun": "resorte",
+   "p": {
+    "x": 498,
+    "y": 340,
+    "r": 7,
+    "largo": 20,
+    "vueltas": 5,
+    "alambre": 2,
+    "copias": [
+     [
+      -58,
+      -58
+     ],
+     [
+      -116,
+      0
+     ],
+     [
+      -58,
+      58
+     ]
+    ]
+   },
+   "anc": [
+    498,
+    340
+   ],
+   "et": [
+    40,
+    10
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "13",
+   "n": "13",
+   "comun": "resorte",
+   "p": {
+    "r": 7,
+    "largo": 22,
+    "vueltas": 5,
+    "alambre": 2.6,
+    "copias": [
+     [
+      -80,
+      0
+     ],
+     [
+      -80,
+      80
+     ],
+     [
+      0,
+      80
+     ]
+    ],
+    "x": 480,
+    "y": 300
+   },
+   "anc": [
+    480,
+    300
+   ],
+   "et": [
+    36,
+    -30
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "25",
+   "n": "25",
+   "comun": "arandela",
+   "p": {
+    "x": 479,
+    "y": 299.4,
+    "r": 6.5,
+    "ri": 2.6,
+    "e": 1,
+    "copias": [
+     [
+      -80,
+      0
+     ],
+     [
+      -80,
+      80
+     ],
+     [
+      0,
+      80
+     ]
+    ]
+   },
+   "anc": [
+    479,
+    299
+   ],
+   "et": [
+    44,
+    14
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "27",
+   "n": "27",
+   "comun": "tornillo",
+   "p": {
+    "x": 480,
+    "y": 300,
+    "cabeza": 5,
+    "brida": 6,
+    "largo": 14,
+    "d": 5,
+    "copias": [
+     [
+      -80,
+      0
+     ],
+     [
+      -80,
+      80
+     ],
+     [
+      0,
+      80
+     ]
+    ]
+   },
+   "anc": [
+    480,
+    300
+   ],
+   "et": [
+    40,
+    -10
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "comun": "placa",
+   "p": {
+    "x": 446,
+    "y": 343.8,
+    "contorno": [
+     [
+      46.0,
+      0.0
+     ],
+     [
+      45.3,
+      8.0
+     ],
+     [
+      43.2,
+      15.7
+     ],
+     [
+      39.8,
+      23.0
+     ],
+     [
+      35.2,
+      29.6
+     ],
+     [
+      29.6,
+      35.2
+     ],
+     [
+      23.0,
+      39.8
+     ],
+     [
+      15.7,
+      43.2
+     ],
+     [
+      8.0,
+      45.3
+     ],
+     [
+      0.0,
+      46.0
+     ],
+     [
+      -8.0,
+      45.3
+     ],
+     [
+      -15.7,
+      43.2
+     ],
+     [
+      -23.0,
+      39.8
+     ],
+     [
+      -29.6,
+      35.2
+     ],
+     [
+      -35.2,
+      29.6
+     ],
+     [
+      -39.8,
+      23.0
+     ],
+     [
+      -43.2,
+      15.7
+     ],
+     [
+      -45.3,
+      8.0
+     ],
+     [
+      -46.0,
+      0.0
+     ],
+     [
+      -45.3,
+      -8.0
+     ],
+     [
+      -43.2,
+      -15.7
+     ],
+     [
+      -39.8,
+      -23.0
+     ],
+     [
+      -35.2,
+      -29.6
+     ],
+     [
+      -29.6,
+      -35.2
+     ],
+     [
+      -23.0,
+      -39.8
+     ],
+     [
+      -15.7,
+      -43.2
+     ],
+     [
+      -8.0,
+      -45.3
+     ],
+     [
+      -0.0,
+      -46.0
+     ],
+     [
+      8.0,
+      -45.3
+     ],
+     [
+      15.7,
+      -43.2
+     ],
+     [
+      23.0,
+      -39.8
+     ],
+     [
+      29.6,
+      -35.2
+     ],
+     [
+      35.2,
+      -29.6
+     ],
+     [
+      39.8,
+      -23.0
+     ],
+     [
+      43.2,
+      -15.7
+     ],
+     [
+      45.3,
+      -8.0
+     ]
+    ],
+    "huecos": [
+     [
+      0,
+      0,
+      18
+     ],
+     [
+      32,
+      0,
+      3
+     ],
+     [
+      0,
+      32,
+      3
+     ],
+     [
+      -32,
+      0,
+      3
+     ],
+     [
+      0,
+      -32,
+      3
+     ]
+    ],
+    "e": 1,
+    "material": "fibra"
+   },
+   "anc": [
+    480,
+    372
+   ],
+   "et": [
+    40,
+    30
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "24",
+   "n": "24",
+   "comun": "arandela",
+   "p": {
+    "x": 446.5,
+    "y": 344.2,
+    "r": 15,
+    "ri": 7,
+    "e": 2
+   },
+   "anc": [
+    458,
+    352
+   ],
+   "et": [
+    34,
+    24
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "23",
+   "n": "23",
+   "comun": "arandela",
+   "p": {
+    "r": 14,
+    "ri": 7,
+    "e": 2,
+    "x": 447,
+    "y": 344.5
+   },
+   "anc": [
+    459,
+    350.5
+   ],
+   "et": [
+    30,
+    20
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "22",
+   "n": "22",
+   "comun": "tuerca",
+   "p": {
+    "r": 12,
+    "x": 448,
+    "y": 345.0
+   },
+   "anc": [
+    459,
+    338.5
+   ],
+   "et": [
+    30,
+    -20
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "comun": "placa",
+   "p": {
+    "contorno": [
+     [
+      44.0,
+      0.0
+     ],
+     [
+      38.7,
+      5.1
+     ],
+     [
+      28.0,
+      7.5
+     ],
+     [
+      22.2,
+      9.2
+     ],
+     [
+      20.8,
+      12.0
+     ],
+     [
+      19.0,
+      14.6
+     ],
+     [
+      17.0,
+      17.0
+     ],
+     [
+      14.6,
+      19.0
+     ],
+     [
+      12.0,
+      20.8
+     ],
+     [
+      9.2,
+      22.2
+     ],
+     [
+      7.5,
+      28.0
+     ],
+     [
+      5.1,
+      38.7
+     ],
+     [
+      0.0,
+      44.0
+     ],
+     [
+      -5.1,
+      38.7
+     ],
+     [
+      -7.5,
+      28.0
+     ],
+     [
+      -9.2,
+      22.2
+     ],
+     [
+      -12.0,
+      20.8
+     ],
+     [
+      -14.6,
+      19.0
+     ],
+     [
+      -17.0,
+      17.0
+     ],
+     [
+      -19.0,
+      14.6
+     ],
+     [
+      -20.8,
+      12.0
+     ],
+     [
+      -22.2,
+      9.2
+     ],
+     [
+      -28.0,
+      7.5
+     ],
+     [
+      -38.7,
+      5.1
+     ],
+     [
+      -44.0,
+      0.0
+     ],
+     [
+      -38.7,
+      -5.1
+     ],
+     [
+      -28.0,
+      -7.5
+     ],
+     [
+      -22.2,
+      -9.2
+     ],
+     [
+      -20.8,
+      -12.0
+     ],
+     [
+      -19.0,
+      -14.6
+     ],
+     [
+      -17.0,
+      -17.0
+     ],
+     [
+      -14.6,
+      -19.0
+     ],
+     [
+      -12.0,
+      -20.8
+     ],
+     [
+      -9.2,
+      -22.2
+     ],
+     [
+      -7.5,
+      -28.0
+     ],
+     [
+      -5.1,
+      -38.7
+     ],
+     [
+      -0.0,
+      -44.0
+     ],
+     [
+      5.1,
+      -38.7
+     ],
+     [
+      7.5,
+      -28.0
+     ],
+     [
+      9.2,
+      -22.2
+     ],
+     [
+      12.0,
+      -20.8
+     ],
+     [
+      14.6,
+      -19.0
+     ],
+     [
+      17.0,
+      -17.0
+     ],
+     [
+      19.0,
+      -14.6
+     ],
+     [
+      20.8,
+      -12.0
+     ],
+     [
+      22.2,
+      -9.2
+     ],
+     [
+      28.0,
+      -7.5
+     ],
+     [
+      38.7,
+      -5.1
+     ]
+    ],
+    "huecos": [
+     [
+      0,
+      0,
+      16
+     ],
+     [
+      32.0,
+      0.0,
+      3.5
+     ],
+     [
+      0.0,
+      32.0,
+      3.5
+     ],
+     [
+      -32.0,
+      0.0,
+      3.5
+     ],
+     [
+      -0.0,
+      -32.0,
+      3.5
+     ]
+    ],
+    "e": 3,
+    "material": "acero",
+    "x": 447,
+    "y": 344.5
+   },
+   "anc": [
+    417,
+    372.5
+   ],
+   "et": [
+    -70,
+    30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "29",
+   "n": "29",
+   "comun": "rodamiento",
+   "p": {
+    "r": 17,
+    "ri": 8.5,
+    "ancho": 10,
+    "x": 450,
+    "y": 346.4
+   },
+   "anc": [
+    458,
+    338.4
+   ],
+   "et": [
+    30,
+    -90
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "28",
+   "n": "28",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 5,
+    "brida": 6,
+    "largo": 10,
+    "d": 5,
+    "copias": [
+     [
+      -32.0,
+      32.0
+     ],
+     [
+      -64.0,
+      0.0
+     ],
+     [
+      -32.0,
+      -32.0
+     ]
+    ],
+    "x": 480,
+    "y": 345.1
+   },
+   "anc": [
+    480,
+    345.1
+   ],
+   "et": [
+    60,
+    10
+   ],
+   "vis": "arm"
+  }
+ ],
+ "pasos": [
+  {
+   "t": "<b>Antes.</b> Motor frío y moto en el soporte central. Drena el aceite, quita el pedal de arranque y la tapa derecha del motor, la que trae el empujador del clutch. Al armar: empaque nuevo, 900 cc de 10W-40 JASO MA/MA2 y ajuste del clutch (p. 42).",
+   "m": {}
+  },
+  {
+   "t": "<b>Tapa del clutch.</b> Afloja en cruz los cuatro [[28|tornillos]] y saca la [[2|tapa]] con su [[29|rodamiento]] y el [[3|empaque]]. Al armar: empaque nuevo, rodamiento que gire suave y tornillos en cruz (torque: manual de servicio).",
+   "m": {
+    "28": [
+     193,
+     -145
+    ],
+    "2": [
+     133,
+     -204
+    ],
+    "29": [
+     315,
+     -119
+    ],
+    "3": [
+     90,
+     -150
+    ]
+   }
+  },
+  {
+   "t": "<b>Soltar la tuerca.</b> Traba el clutch con su sujetador y afloja la [[22|tuerca]] con la llave especial (manual de servicio); saca la [[23|arandela]] y la [[24|de asiento]]. Al armar: arandelas en su orden y tuerca al torque del manual de servicio.",
+   "m": {
+    "22": [
+     300,
+     57
+    ],
+    "23": [
+     362,
+     -24
+    ],
+    "24": [
+     235,
+     27
+    ]
+   }
+  },
+  {
+   "t": "<b>Todo el clutch afuera.</b> Sácalo del cigüeñal derecho, sin golpes ni palancas, y llévalo a un banco limpio. Mira el estriado del cigüeñal. Al armar: estrías limpias y aceitadas, y que entre hasta el fondo.",
+   "m": {
+    "1": [
+     -20,
+     250
+    ],
+    "10": [
+     -20,
+     250
+    ],
+    "11": [
+     -20,
+     250
+    ],
+    "13": [
+     -20,
+     250
+    ],
+    "14": [
+     -20,
+     250
+    ],
+    "32": [
+     -20,
+     250
+    ],
+    "27": [
+     -20,
+     250
+    ],
+    "25": [
+     -20,
+     250
+    ],
+    "15": [
+     -20,
+     250
+    ],
+    "16": [
+     -20,
+     250
+    ],
+    "6": [
+     -20,
+     250
+    ],
+    "7": [
+     -20,
+     250
+    ],
+    "8": [
+     -20,
+     250
+    ],
+    "12": [
+     -20,
+     250
+    ],
+    "4": [
+     -20,
+     250
+    ],
+    "20": [
+     -20,
+     250
+    ],
+    "17": [
+     -20,
+     250
+    ],
+    "31": [
+     -20,
+     250
+    ],
+    "26": [
+     -20,
+     250
+    ]
+   }
+  },
+  {
+   "t": "<b>Piñón primario.</b> Solo si revisas el primario, todavía en la moto, saca el [[21|piñón primario]] con su [[5|buje]]. Revisa los dientes y el buje: si el buje tiene juego, el piñón suena. Al armar: buje aceitado y dientes sin picaduras.",
+   "m": {
+    "21": [
+     -129,
+     -122
+    ],
+    "5": [
+     -211,
+     -148
+    ]
+   }
+  },
+  {
+   "t": "<b>Corona.</b> Solo si revisas el primario: quita el [[18|seguro]] con pinzas y saca la [[19|corona]], que engrana con el piñón primario. Al armar: seguro nuevo o firme, bien asentado en su ranura.",
+   "m": {
+    "19": [
+     84,
+     -38
+    ],
+    "18": [
+     177,
+     -82
+    ]
+   }
+  },
+  {
+   "t": "<b>En el banco: seguro.</b> Quita el [[26|seguro]] con pinzas y saca las arandelas [[31|grande]] y [[17|de seguridad]]. Al armar: el seguro entero dentro de su ranura, sin quedar flojo.",
+   "m": {
+    "26": [
+     -317,
+     -245
+    ],
+    "31": [
+     -199,
+     -287
+    ],
+    "17": [
+     -380,
+     -77
+    ]
+   }
+  },
+  {
+   "t": "<b>En el banco: discos.</b> Saca los [[6|discos de fricción]], los discos metálicos [[7|de afuera]] y [[8|de adentro]] y los [[12|resortes separadores]], fijándote en el orden. Al armar: discos remojados en aceite del motor, en el mismo orden.",
+   "m": {
+    "6": [
+     -221,
+     -143
+    ],
+    "8": [
+     -156,
+     -129
+    ],
+    "12": [
+     -71,
+     -84
+    ],
+    "7": [
+     -64,
+     -70
+    ]
+   }
+  },
+  {
+   "t": "<b>En el banco: corona interna.</b> Saca el [[20|buje porta discos]], los [[14|pines]] y la [[4|corona interna]]. Revisa sus estrías: si tienen escalones, los discos se traban y el clutch no suelta parejo.",
+   "m": {
+    "20": [
+     -208,
+     147
+    ],
+    "14": [
+     -111,
+     126
+    ],
+    "4": [
+     -116,
+     132
+    ]
+   }
+  },
+  {
+   "t": "<b>En el banco: resortes.</b> Saca los [[32|antivibrantes]] y la [[15|arandela del porta resorte]]. Afloja en cruz los [[27|tornillos]] con sus [[25|arandelas]]: salen los [[13|resortes del clutch]] y los [[11|del centrífugo]]. Al armar: en cruz y parejo.",
+   "m": {
+    "32": [
+     39,
+     227
+    ],
+    "15": [
+     162,
+     234
+    ],
+    "27": [
+     276,
+     74
+    ],
+    "25": [
+     211,
+     27
+    ],
+    "13": [
+     184,
+     10
+    ],
+    "11": [
+     184,
+     56
+    ]
+   }
+  },
+  {
+   "t": "<b>En el banco: porta resorte.</b> Separa el [[10|porta resorte]] y la [[16|arandela de la corona]] de la [[1|corona]]. Mira las caras de apoyo y las ranuras: si están marcadas, el clutch patina o arranca a saltos.",
+   "m": {
+    "10": [
+     28,
+     227
+    ],
+    "16": [
+     215,
+     225
+    ],
+    "1": [
+     180,
+     20
+    ]
+   }
+  }
+ ],
+ "textoArmado": "El clutch va en la punta derecha del cigüeñal, bañado en aceite, detrás de la tapa derecha del motor. No tiene palanca: arranca solo con las revoluciones y se suelta al pisar el pedal de cambios. Toca un grupo para ver sus piezas.",
+ "fichas": {
+  "1": {
+   "nombre": "Corona del clutch",
+   "cat": "Corona clutch · 1 pieza · también en el kit ref. 30 (clutch completo, PGD22100A0A00)",
+   "codigo": "PGD21114A0A00",
+   "que": "La carcasa redonda de afuera del clutch completo (el catálogo la llama «corona clutch»): en sus ventanas entran las orejas de los [[6|discos de fricción]].",
+   "corto": "Es la carcasa de afuera del clutch. Lleva adentro los discos y el centrífugo, y gira siempre con el cigüeñal (aprox.).",
+   "sirve": "Encierra el paquete de discos y el centrífugo, y gira con los [[6|discos de fricción]].",
+   "sintomas": [
+    "El clutch patina o arranca a saltos.",
+    "Ruido de golpeteo en el clutch al acelerar y soltar."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Las orejas de los discos marcan escalones en las ventanas y los discos se traban."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si las ventanas están lisas, vuelve; con escalones hondos, va nueva o el clutch completo.",
+   "dif": "taller",
+   "cuando": "Revisa las ventanas cada vez que cambies discos.",
+   "arrastra": [
+    "Ventanas con escalones → los [[6|discos]] no se separan y el clutch arrastra."
+   ],
+   "conecta": [
+    "6",
+    "10",
+    "27"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 7 «Clutch» (pp. 20-21)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch centrífugos multidisco de este tipo; aprox."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "forma3d": {
+    "partes": [
+     {
+      "tipo": "torno",
+      "color": "campana",
+      "perfil": "@corona3d"
+     },
+     {
+      "tipo": "prisma",
+      "color": "acero",
+      "contorno": {
+       "n": 67,
+       "r": 110
+      },
+      "z": [
+       -48,
+       -40
+      ],
+      "huecos": [
+       {
+        "r": 94
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "20": {
+   "nombre": "Buje porta discos",
+   "cat": "Buje porta discos · 1 pieza · también en el kit ref. 30 (clutch completo, PGD22100A0A00)",
+   "codigo": "PGD21372A0A00",
+   "que": "El buje que va en el centro de la [[4|corona interna]].",
+   "corto": "Es el buje del centro de la corona interna. Deja que gire centrada sobre el cigüeñal.",
+   "sirve": "Centra la [[4|corona interna]] y la deja girar suelta mientras el clutch no pega (aprox.).",
+   "sintomas": [
+    "Ruido o vibración en el clutch en mínimo."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se le hace juego con el aceite sucio."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Con juego o rayado, va nuevo.",
+   "dif": "taller",
+   "cuando": "Revísalo cada vez que desarmes el clutch.",
+   "arrastra": [
+    "Con juego, la [[4|corona interna]] cabecea y gasta los discos disparejo."
+   ],
+   "conecta": [
+    "4"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 7 «Clutch» (pp. 20-21)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch centrífugos multidisco de este tipo; aprox."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "4": {
+   "nombre": "Corona interna del clutch",
+   "cat": "Corona interna clutch · 1 pieza · también en el kit ref. 30 (clutch completo, PGD22100A0A00)",
+   "codigo": "PGD21311A0A00",
+   "que": "El centro del clutch (el catálogo: «corona interna clutch»): por fuera engranan los [[7|discos metálicos]] y lleva el [[20|buje porta discos]].",
+   "corto": "Es el centro del clutch. Los discos metálicos van en sus estrías y, cuando el clutch pega, pasa la fuerza hacia el piñón primario.",
+   "sirve": "Recibe la fuerza de los [[7|discos metálicos]] y la pasa al [[21|piñón primario]], que la lleva a la caja.",
+   "sintomas": [
+    "El clutch no suelta parejo y los cambios entran con golpe."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Los discos marcan escalones en sus estrías y se traban."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si las estrías están lisas, vuelve; con escalones, va nueva o el clutch completo.",
+   "dif": "taller",
+   "cuando": "Revisa las estrías cada vez que cambies discos.",
+   "arrastra": [
+    "Estrías con escalones → los [[7|discos]] se traban y el clutch arrastra."
+   ],
+   "conecta": [
+    "7",
+    "20",
+    "21"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 7 «Clutch» (pp. 20-21)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch centrífugos multidisco de este tipo; aprox."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "6": {
+   "nombre": "Discos de fricción",
+   "cat": "Kit discos clutch x 3 sin separadores · 1 pieza · también en el kit ref. 9 (kit discos y separadores, KITDISCL-AD110/125) · también en el kit ref. 30 (clutch completo, PGD22100A0A00)",
+   "codigo": "PGD21170A3A00-HF",
+   "que": "Los tres discos con forro y orejas por fuera; el catálogo los vende en juego («kit discos clutch x 3 sin separadores»). También vienen en el kit 9 con los discos metálicos.",
+   "corto": "Son los discos con forro. Al apretarse contra los discos lisos pasan la fuerza del motor hacia la caja; son lo que más se gasta del clutch.",
+   "sirve": "Al apretarse contra los [[7|discos metálicos]] pasan la fuerza de la [[1|corona]] a la [[4|corona interna]].",
+   "sintomas": [
+    "El motor sube de vueltas y la moto no avanza igual (patina), sobre todo en subida.",
+    "Olor a quemado después de mucho trancón."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El forro se gasta con el uso, más con muchas salidas en subida y con pasajero."
+    ],
+    [
+     "calor",
+     "Aceite para carro (sin JASO MA) o viejo: se vitrifican y resbalan."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Gastados, o brillantes y duros (vitrificados), va el juego completo de tres.",
+   "dif": "taller",
+   "cuando": "Revísalos en taller cuando patine con el aceite y el ajuste bien.",
+   "arrastra": [
+    "Discos gastados → el clutch patina y el calor tuerce o azula los [[7|discos metálicos]]."
+   ],
+   "conecta": [
+    "1",
+    "7"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 7 «Clutch» (pp. 20-21)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch centrífugos multidisco de este tipo; aprox."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "7": {
+   "nombre": "Disco metálico de afuera",
+   "cat": "Disco metalico clutch · 1 pieza · también en el kit ref. 9 (kit discos y separadores, KITDISCL-AD110/125) · también en el kit ref. 30 (clutch completo, PGD22100A0A00)",
+   "codigo": "PGD21150A0A00",
+   "que": "Uno de los dos discos lisos de acero del paquete, el del lado de la [[4|corona interna]] (posición del plano); van entre los [[6|discos de fricción]].",
+   "corto": "Es un disco liso de acero. Va entre los discos de fricción y gira con la corona interna.",
+   "sirve": "Hace de cara de apoyo para los [[6|discos de fricción]] y gira con la [[4|corona interna]].",
+   "sintomas": [
+    "El clutch arrastra o patina."
+   ],
+   "fallas": [
+    [
+     "calor",
+     "Se tuerce o se pone azul por recalentarse."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Plano y sin color azul, vuelve; torcido o azul, va nuevo.",
+   "dif": "taller",
+   "cuando": "Revísalo sobre un vidrio cada vez que cambies discos.",
+   "arrastra": [
+    "Disco torcido → el clutch no suelta del todo y los cambios golpean."
+   ],
+   "conecta": [
+    "6",
+    "4",
+    "8"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 7 «Clutch» (pp. 20-21)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch centrífugos multidisco de este tipo; aprox."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "10": {
+   "nombre": "Porta resorte del clutch",
+   "cat": "Porta resorte clutch · 1 pieza · también en el kit ref. 30 (clutch completo, PGD22100A0A00)",
+   "codigo": "PGD21111A0A00",
+   "que": "El plato del centrífugo (el catálogo: «porta resorte clutch»): va dentro de la [[1|corona]] y es el que aprieta los discos cuando subes de vueltas (aprox., por el plano).",
+   "corto": "Es el plato del centrífugo. Con las vueltas, la fuerza centrífuga lo empuja contra los discos y así arranca la moto sin palanca de clutch.",
+   "sirve": "Con las rpm, la fuerza centrífuga lo empuja contra el paquete de [[6|discos]] y el clutch pega; en ralentí, los [[11|resortes del centrífugo]] lo devuelven.",
+   "sintomas": [
+    "La moto arranca a saltos o patina al salir.",
+    "Se arrastra en ralentí."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Las ranuras y las caras de apoyo se marcan y el plato se traba."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si las caras y las ranuras están lisas, vuelve; marcado o trabado, va nuevo o el clutch completo.",
+   "dif": "taller",
+   "cuando": "Revísalo cada vez que desarmes el clutch.",
+   "arrastra": [
+    "Plato trabado → el clutch no suelta en mínimo o no pega parejo."
+   ],
+   "conecta": [
+    "11",
+    "1",
+    "6"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 7 «Clutch» (pp. 20-21)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch centrífugos multidisco de este tipo; aprox."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "forma3d": {
+    "partes": [
+     {
+      "tipo": "prisma",
+      "color": "acero",
+      "contorno": {
+       "n": 36,
+       "r": 75
+      },
+      "z": [
+       -6,
+       0
+      ],
+      "huecos": [
+       {
+        "r": 30
+       }
+      ]
+     },
+     {
+      "tipo": "cilindro",
+      "color": "alum",
+      "r": 9,
+      "z": [
+       0,
+       14
+      ],
+      "pos": [
+       32,
+       0
+      ],
+      "repetir": 4
+     }
+    ]
+   }
+  },
+  "2": {
+   "nombre": "Tapa del clutch",
+   "cat": "Tapa porta resortes · 1 pieza",
+   "codigo": "PGD21361A0A00",
+   "que": "La tapa de afuera del clutch, con cuatro orejas (el catálogo la llama «tapa porta resortes»; no es la «tapa carcasa clutch» de la tapa derecha del motor): lleva el [[29|rodamiento]] en el centro y se sujeta con cuatro [[28|tornillos]] y su [[3|empaque]].",
+   "corto": "Es la tapa de afuera del clutch. Cuando pisas el pedal de cambios, el empujador de la tapa derecha del motor la presiona y el clutch se suelta un instante.",
+   "sirve": "Recibe el empuje del empujador de la tapa derecha del motor («Cubierta clutch» en el catálogo) por el [[29|rodamiento]] y separa los discos al cambiar.",
+   "sintomas": [
+    "Los cambios entran duro o con golpe aunque el ajuste esté bien.",
+    "Ruido o roce en la tapa derecha con el motor en mínimo."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "La cara donde apoya el empujador se marca con los años."
+    ],
+    [
+     "armado",
+     "Tornillos apretados disparejos: la tapa queda torcida y suelta el clutch a medias."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si no tiene grietas ni la cara del rodamiento marcada, vuelve a su lugar con empaque nuevo.",
+   "dif": "taller",
+   "cuando": "Revísala cada vez que abras la tapa derecha.",
+   "arrastra": [
+    "Tapa torcida → los [[6|discos]] no se separan parejo y la caja sufre en cada cambio."
+   ],
+   "conecta": [
+    "29",
+    "28"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 7 «Clutch» (pp. 20-21)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch centrífugos multidisco de este tipo; aprox."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "13": {
+   "nombre": "Resortes del clutch",
+   "cat": "Resorte clutch · 4 piezas · también en el kit ref. 30 (clutch completo, PGD22100A0A00)",
+   "codigo": "PGD21137A0A00",
+   "que": "Los cuatro resortes que los [[27|tornillos]] comprimen sobre la [[1|corona]] (el catálogo: «resorte clutch»).",
+   "corto": "Son los resortes que mantienen apretados los discos con la moto andando. Si se cansan, el clutch patina.",
+   "sirve": "Dan la fuerza con que el centrífugo aprieta el paquete de discos con la moto andando; al pisar el pedal, el empujador los vence y los discos se sueltan (aprox.).",
+   "sintomas": [
+    "El motor sube de vueltas y la moto no avanza igual, sobre todo en subida."
+   ],
+   "fallas": [
+    [
+     "fatiga",
+     "Con el calor y los años pierden largo y fuerza."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si están más cortos que el largo del manual de servicio, va el juego de cuatro: nunca uno solo.",
+   "dif": "taller",
+   "cuando": "Mídelos cada vez que cambies discos.",
+   "arrastra": [
+    "Resortes cansados → los [[6|discos]] patinan, se calientan y se vitrifican."
+   ],
+   "conecta": [
+    "27",
+    "6"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 7 «Clutch» (pp. 20-21)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch centrífugos multidisco de este tipo; aprox."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "22": {
+   "nombre": "Tuerca del cigüeñal",
+   "cat": "Tuerca · 1 pieza",
+   "codigo": "PGA22631A0A00",
+   "que": "La tuerca que sujeta el clutch completo en la punta derecha del cigüeñal.",
+   "corto": "Es la tuerca que aprieta todo el clutch en la punta del cigüeñal. Se afloja con el clutch trabado y se aprieta al torque del manual de servicio.",
+   "sirve": "Impide que el clutch se salga o baile en las estrías del cigüeñal.",
+   "sintomas": [
+    "Golpeteo en el lado derecho del motor si quedó floja."
+   ],
+   "fallas": [
+    [
+     "armado",
+     "Sin torque o sin sus arandelas, se suelta y el clutch golpea las estrías."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si la rosca está sana, vuelve con sus arandelas al torque del manual de servicio.",
+   "dif": "taller",
+   "cuando": "Revísala cada vez que saques el clutch.",
+   "arrastra": [
+    "Floja, deja bailar el clutch y daña las estrías del cigüeñal."
+   ],
+   "conecta": [
+    "23",
+    "24",
+    "1"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 7 «Clutch» (pp. 20-21)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch centrífugos multidisco de este tipo; aprox."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "16": {
+   "nombre": "Arandela de la corona",
+   "cat": "Arandela clutch · 1 pieza · también en el kit ref. 30 (clutch completo, PGD22100A0A00)",
+   "codigo": "PGD21113A0A00",
+   "que": "La arandela que va entre la [[1|corona]] y el [[10|porta resorte]] (posición del plano).",
+   "corto": "Es una arandela del interior del clutch, entre la corona y el porta resorte. Hace de apoyo para que no se rocen.",
+   "sirve": "Hace de apoyo entre la [[1|corona]] y el [[10|porta resorte]].",
+   "sintomas": [
+    "Roce o ruido dentro del clutch."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se adelgaza con el roce."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si no está marcada ni delgada, vuelve en su lugar.",
+   "dif": "taller",
+   "cuando": "Revísala cada vez que desarmes el clutch.",
+   "arrastra": [],
+   "conecta": [
+    "1",
+    "10"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 7 «Clutch» (pp. 20-21)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch centrífugos multidisco de este tipo; aprox."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "23": {
+   "nombre": "Arandela de la tuerca",
+   "cat": "Arandela · 1 pieza",
+   "codigo": "PGA22632A0A00",
+   "que": "La arandela que va debajo de la [[22|tuerca del cigüeñal]].",
+   "corto": "Es la arandela que va justo debajo de la tuerca del cigüeñal y reparte su apriete.",
+   "sirve": "Reparte el apriete de la [[22|tuerca]].",
+   "sintomas": [
+    "La tuerca del cigüeñal se afloja sola."
+   ],
+   "fallas": [
+    [
+     "armado",
+     "Si se pierde o se pone al revés, la tuerca no asienta parejo."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si está plana y sin grietas, vuelve a su lugar; deformada, va nueva.",
+   "dif": "taller",
+   "cuando": "Revísala cada vez que saques el clutch.",
+   "arrastra": [],
+   "conecta": [
+    "22",
+    "24"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 7 «Clutch» (pp. 20-21)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch centrífugos multidisco de este tipo; aprox."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "29": {
+   "nombre": "Rodamiento de la tapa del clutch",
+   "cat": "Rodamiento bolas 6000 · 1 pieza",
+   "codigo": "Q9656000",
+   "que": "El rodamiento de bolas 6000 que va en el centro de la [[2|tapa del clutch]].",
+   "corto": "Es el rodamiento del centro de la tapa del clutch. Deja que el clutch gire mientras el empujador, que no gira, lo presiona al cambiar.",
+   "sirve": "Deja que la [[2|tapa]] gire con el clutch mientras el empujador de la tapa derecha la presiona sin girar.",
+   "sintomas": [
+    "Zumbido o chillido en el lado derecho del motor que cambia al pisar el pedal.",
+    "Cambios duros."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Pierde la grasa o se le mete mugre del aceite viejo y se pone duro."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Duro, con juego o ruidoso al girarlo con el dedo, va nuevo: es un 6000 normal.",
+   "dif": "taller",
+   "cuando": "Gíralo con el dedo cada vez que saques la tapa del clutch.",
+   "arrastra": [
+    "Rodamiento duro → la [[2|tapa]] se calienta y los cambios entran con golpe."
+   ],
+   "conecta": [
+    "2"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 7 «Clutch» (pp. 20-21)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch centrífugos multidisco de este tipo; aprox."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "15": {
+   "nombre": "Arandela del porta resorte",
+   "cat": "Arandela clutch · 1 pieza · también en el kit ref. 30 (clutch completo, PGD22100A0A00)",
+   "codigo": "PGD21127A0A00",
+   "que": "La arandela que va entre el [[10|porta resorte]] y la [[4|corona interna]] (posición del plano).",
+   "corto": "Es otra arandela del interior del clutch, entre el porta resorte y la corona interna.",
+   "sirve": "Hace de apoyo entre el [[10|porta resorte]] y la [[4|corona interna]].",
+   "sintomas": [
+    "Roce o ruido dentro del clutch."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se adelgaza con el roce."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si no está marcada ni delgada, vuelve en su lugar.",
+   "dif": "taller",
+   "cuando": "Revísala cada vez que desarmes el clutch.",
+   "arrastra": [],
+   "conecta": [
+    "10",
+    "4"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 7 «Clutch» (pp. 20-21)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch centrífugos multidisco de este tipo; aprox."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "28": {
+   "nombre": "Tornillos de la tapa del clutch",
+   "cat": "Tornillo 5×10 · 4 piezas",
+   "codigo": "Q2540510F35",
+   "que": "Los cuatro tornillos M5 × 10 que sujetan la [[2|tapa del clutch]].",
+   "corto": "Son los cuatro tornillos pequeños que sujetan la tapa del clutch. Se aflojan y aprietan en cruz.",
+   "sirve": "Sujetan la [[2|tapa]] y aprietan su [[3|empaque]] parejo.",
+   "sintomas": [
+    "Tapa floja o ruido metálico en el clutch."
+   ],
+   "fallas": [
+    [
+     "armado",
+     "Apretados de más se barre la rosca; disparejos, la tapa se tuerce."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si la rosca y la cabeza están sanas, vuelven en cruz al torque del manual de servicio.",
+   "dif": "taller",
+   "cuando": "Revísalos cada vez que saques la tapa del clutch.",
+   "arrastra": [
+    "Tornillo flojo → la [[2|tapa]] se corre y suelta el clutch a medias."
+   ],
+   "conecta": [
+    "2"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 7 «Clutch» (pp. 20-21)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch centrífugos multidisco de este tipo; aprox."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "3": {
+   "nombre": "Empaque de la tapa del clutch",
+   "cat": "Empaque · 1 pieza",
+   "que": "El empaque delgado que va entre la [[2|tapa del clutch]] y la [[1|corona]].",
+   "sirve": "Sella la unión de la [[2|tapa]] con la [[1|corona]].",
+   "sintomas": [
+    "Después de armar, la tapa queda floja o no asienta pareja."
+   ],
+   "fallas": [
+    [
+     "armado",
+     "Se rompe o se aplasta al desarmar: no se reutiliza."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Es barato y se daña al soltarlo: siempre nuevo.",
+   "dif": "taller",
+   "cuando": "Cámbialo cada vez que saques la tapa del clutch.",
+   "arrastra": [],
+   "conecta": [
+    "2",
+    "1"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 7 «Clutch» (pp. 20-21)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch centrífugos multidisco de este tipo; aprox."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PGD21362A2A00",
+   "corto": "Es el empaque delgado debajo de la tapa del clutch. Sella esa unión para que el aceite trabaje por donde debe."
+  },
+  "24": {
+   "nombre": "Arandela de asiento del clutch",
+   "cat": "Arandela · 1 pieza",
+   "que": "La otra arandela de la [[22|tuerca del cigüeñal]], entre la [[23|arandela de la tuerca]] y el clutch.",
+   "sirve": "Hace de asiento para que la [[22|tuerca]] apriete el clutch sin morderlo.",
+   "sintomas": [
+    "La tuerca del cigüeñal se afloja sola o el clutch queda con juego."
+   ],
+   "fallas": [
+    [
+     "armado",
+     "Si se olvida, la tuerca aprieta mal y el clutch queda con juego."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si está plana y sin marcas, vuelve en su mismo orden.",
+   "dif": "taller",
+   "cuando": "Revísala cada vez que saques el clutch.",
+   "arrastra": [],
+   "conecta": [
+    "22",
+    "23"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 7 «Clutch» (pp. 20-21)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch centrífugos multidisco de este tipo; aprox."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PGA22633A0A00",
+   "corto": "Es la segunda arandela de la tuerca del cigüeñal: hace de asiento entre la tuerca y el clutch."
+  },
+  "27": {
+   "nombre": "Tornillos de los resortes",
+   "cat": "Tornillo 5×12 · 4 piezas · también en el kit ref. 30 (clutch completo, PGD22100A0A00)",
+   "que": "Los cuatro tornillos M5 × 12 que, con sus [[25|arandelas]], sujetan los [[13|resortes del clutch]] en la [[1|corona]] (aprox., por el plano).",
+   "sirve": "Mantienen comprimidos los [[13|resortes del clutch]] sobre la [[1|corona]], sin trabar el [[10|porta resorte]], que tiene que quedar libre para moverse (aprox.).",
+   "sintomas": [
+    "Clutch que patina después de un armado.",
+    "Ruido metálico dentro del clutch."
+   ],
+   "fallas": [
+    [
+     "armado",
+     "Apretados disparejos o de más, se barre la rosca o los resortes trabajan torcidos."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si la rosca está sana, vuelven en cruz al torque del manual de servicio.",
+   "dif": "taller",
+   "cuando": "Revísalos cada vez que desarmes el clutch.",
+   "arrastra": [
+    "Tornillo flojo → uno de los [[13|resortes]] aprieta menos y el clutch patina de un lado."
+   ],
+   "conecta": [
+    "25",
+    "13",
+    "1"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 7 «Clutch» (pp. 20-21)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch centrífugos multidisco de este tipo; aprox."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "Q2140512F35",
+   "corto": "Son los cuatro tornillos que comprimen los resortes del clutch. Se aflojan en cruz, poco a poco, para que la pieza no se tuerza."
+  },
+  "25": {
+   "nombre": "Arandelas de los tornillos de los resortes",
+   "cat": "Arandela m5 · 4 piezas · también en el kit ref. 30 (clutch completo, PGD22100A0A00)",
+   "que": "Las cuatro arandelas M5 que van debajo de los [[27|tornillos de los resortes]].",
+   "sirve": "Reparten el apriete de los [[27|tornillos]] sobre los [[13|resortes]].",
+   "sintomas": [
+    "Tornillo que se afloja o se hunde."
+   ],
+   "fallas": [
+    [
+     "armado",
+     "Si se pierde una, ese tornillo no aprieta igual que los otros."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si están planas, vuelven; deformadas, van nuevas.",
+   "dif": "taller",
+   "cuando": "Revísalas cada vez que desarmes el clutch.",
+   "arrastra": [],
+   "conecta": [
+    "27"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 7 «Clutch» (pp. 20-21)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch centrífugos multidisco de este tipo; aprox."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "Q40305F32",
+   "corto": "Son las arandelas pequeñas de los tornillos de los resortes. Reparten el apriete para que el tornillo no se hunda."
+  },
+  "11": {
+   "nombre": "Resortes del centrífugo",
+   "cat": "Resorte auto clutch · 4 piezas · también en el kit ref. 30 (clutch completo, PGD22100A0A00)",
+   "que": "Los cuatro resortes del centrífugo (el catálogo: «resorte auto clutch»), entre la [[1|corona]] y el [[10|porta resorte]] (aprox., por el plano).",
+   "sirve": "Separan los discos en ralentí: hasta que las rpm suben, ganan a la fuerza centrífuga y la moto no avanza.",
+   "sintomas": [
+    "En primera y en mínimo, la moto se arrastra o se apaga al frenar.",
+    "El clutch pega de golpe a pocas vueltas."
+   ],
+   "fallas": [
+    [
+     "fatiga",
+     "Se cansan o se parten con el uso y el calor."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Cansados o partidos, va el juego de cuatro.",
+   "dif": "taller",
+   "cuando": "Revísalos si la moto se arrastra en ralentí con el mínimo bien ajustado.",
+   "arrastra": [
+    "Resortes cansados → el clutch arrastra en mínimo y los [[6|discos]] se gastan parados."
+   ],
+   "conecta": [
+    "10",
+    "1"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 7 «Clutch» (pp. 20-21)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch centrífugos multidisco de este tipo; aprox."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PGD21133A0A00",
+   "corto": "Son los resortes que mantienen el clutch suelto en ralentí. Cuando subes de vueltas, la fuerza centrífuga les gana y el clutch pega."
+  },
+  "32": {
+   "nombre": "Antivibrantes",
+   "cat": "Antivibrante · 3 piezas · también en el kit ref. 30 (clutch completo, PGD22100A0A00)",
+   "que": "Las tres piezas pequeñas de caucho o plástico que van junto a la [[4|corona interna]] (el catálogo: «antivibrante»; aprox., por el plano).",
+   "sirve": "Amortiguan el golpe entre la [[4|corona interna]] y el [[10|porta resorte]] (aprox.).",
+   "sintomas": [
+    "Golpeteo o traqueteo en el clutch al acelerar y soltar."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se endurecen o se parten con el calor del aceite."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Duros, partidos o aplastados, van los tres nuevos.",
+   "dif": "taller",
+   "cuando": "Revísalos cada vez que desarmes el clutch.",
+   "arrastra": [
+    "Antivibrantes partidos → golpeteo dentro del clutch en cada cambio de aceleración."
+   ],
+   "conecta": [
+    "4",
+    "10"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 7 «Clutch» (pp. 20-21)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch centrífugos multidisco de este tipo; aprox."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PGD21138A0A00",
+   "corto": "Son tres topes pequeños que van dentro del clutch, junto a la corona interna. Amortiguan el golpe entre piezas para que el clutch no suene."
+  },
+  "14": {
+   "nombre": "Pines de la corona interna",
+   "cat": "Pin arandela clutch · 32 piezas · también en el kit ref. 30 (clutch completo, PGD22100A0A00)",
+   "que": "Los 32 pines pequeños que el plano dibuja junto a la [[4|corona interna]] (el catálogo: «pin arandela clutch»).",
+   "sirve": "Van entre la [[4|corona interna]] y el [[20|buje]]; su función exacta no la da el catálogo (aprox.).",
+   "sintomas": [
+    "Ruido dentro del clutch si falta alguno."
+   ],
+   "fallas": [
+    [
+     "armado",
+     "Se caen y se pierden al desarmar sobre un banco sucio."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si están completos y sin desgaste, vuelven; si falta uno, se reponen.",
+   "dif": "taller",
+   "cuando": "Cuéntalos cada vez que desarmes el clutch.",
+   "arrastra": [],
+   "conecta": [
+    "4",
+    "20"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 7 «Clutch» (pp. 20-21)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch centrífugos multidisco de este tipo; aprox."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PGD21121A0A00",
+   "corto": "Son pines muy pequeños del interior del clutch, junto a la corona interna. Se pierden fácil: cuéntalos al desarmar."
+  },
+  "12": {
+   "nombre": "Resortes separadores",
+   "cat": "Resorte separador clutch · 4 piezas · también en el kit ref. 30 (clutch completo, PGD22100A0A00)",
+   "que": "Los cuatro resortes pequeños del paquete de discos (el catálogo: «resorte separador clutch»).",
+   "sirve": "Separan los discos cuando el clutch suelta, para que no se rocen (aprox.).",
+   "sintomas": [
+    "La moto se arrastra en ralentí o los cambios entran duro."
+   ],
+   "fallas": [
+    [
+     "fatiga",
+     "Se cansan o se pierden al desarmar."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Cansados o perdidos, va el juego de cuatro.",
+   "dif": "taller",
+   "cuando": "Revísalos cada vez que cambies discos.",
+   "arrastra": [],
+   "conecta": [
+    "7",
+    "8"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 7 «Clutch» (pp. 20-21)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch centrífugos multidisco de este tipo; aprox."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PGD21136A0A00",
+   "corto": "Son resortes pequeños dentro del paquete de discos. Los separan cuando el clutch suelta, para que no arrastre."
+  },
+  "8": {
+   "nombre": "Disco metálico de adentro",
+   "cat": "Disco metalico clutch · 1 pieza · también en el kit ref. 9 (kit discos y separadores, KITDISCL-AD110/125) · también en el kit ref. 30 (clutch completo, PGD22100A0A00)",
+   "que": "El otro disco liso de acero del paquete, con otro código que el [[7|de afuera]]; va al final del paquete, junto a la [[17|arandela de seguridad]] (posición del plano).",
+   "sirve": "Hace de cara de apoyo para los [[6|discos de fricción]] y gira con la [[4|corona interna]].",
+   "sintomas": [
+    "El clutch arrastra o patina."
+   ],
+   "fallas": [
+    [
+     "calor",
+     "Se tuerce o se pone azul por recalentarse."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Plano y sin color azul, vuelve; torcido o azul, va nuevo.",
+   "dif": "taller",
+   "cuando": "Revísalo sobre un vidrio cada vez que cambies discos.",
+   "arrastra": [
+    "Disco torcido → el clutch no suelta del todo y los cambios golpean."
+   ],
+   "conecta": [
+    "6",
+    "7"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 7 «Clutch» (pp. 20-21)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch centrífugos multidisco de este tipo; aprox."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PGD21160A0A00",
+   "corto": "Es el segundo disco liso de acero, con otro código. Va en el paquete junto a los de fricción."
+  },
+  "17": {
+   "nombre": "Arandela de seguridad del paquete",
+   "cat": "Arandela seguridad · 1 pieza · también en el kit ref. 30 (clutch completo, PGD22100A0A00)",
+   "que": "La arandela grande de seguridad que va al final del paquete de discos (el catálogo: «arandela seguridad»; posición del plano).",
+   "sirve": "Junto con el [[26|seguro]], mantiene el paquete de discos dentro de la [[1|corona]] (aprox.).",
+   "sintomas": [
+    "Ruido o juego en el paquete de discos."
+   ],
+   "fallas": [
+    [
+     "armado",
+     "Se deforma si se saca a la fuerza."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Deformada, va nueva.",
+   "dif": "taller",
+   "cuando": "Revísala cada vez que desarmes el clutch.",
+   "arrastra": [],
+   "conecta": [
+    "26",
+    "31"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 7 «Clutch» (pp. 20-21)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch centrífugos multidisco de este tipo; aprox."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PGA22376A0A00",
+   "corto": "Es una arandela grande del extremo de adentro del clutch completo. Ayuda a mantener el paquete de discos en su sitio."
+  },
+  "31": {
+   "nombre": "Arandela grande del paquete",
+   "cat": "Arandela · 1 pieza · también en el kit ref. 30 (clutch completo, PGD22100A0A00)",
+   "que": "La arandela grande y gruesa que va entre la [[17|arandela de seguridad]] y el [[26|seguro]] (posición del plano).",
+   "sirve": "Hace de apoyo para el [[26|seguro]] al final del paquete (aprox.).",
+   "sintomas": [
+    "Juego en el paquete de discos."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se marca con el roce."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si no está marcada ni deformada, vuelve en su lugar.",
+   "dif": "taller",
+   "cuando": "Revísala cada vez que desarmes el clutch.",
+   "arrastra": [],
+   "conecta": [
+    "26",
+    "17"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 7 «Clutch» (pp. 20-21)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch centrífugos multidisco de este tipo; aprox."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PGD21371A0A00",
+   "corto": "Es la arandela grande del extremo de adentro del clutch completo, junto al seguro."
+  },
+  "26": {
+   "nombre": "Seguro del paquete",
+   "cat": "Pin seguridad 45 · 1 pieza · también en el kit ref. 30 (clutch completo, PGD22100A0A00)",
+   "que": "El seguro (anillo elástico) de 45 que cierra el clutch completo por dentro (el catálogo: «pin seguridad 45»).",
+   "sirve": "Mantiene adentro todo el paquete: arandelas, discos y [[4|corona interna]].",
+   "sintomas": [
+    "Ruido fuerte o clutch que se desarma por dentro (raro)."
+   ],
+   "fallas": [
+    [
+     "armado",
+     "Si no entra entero en su ranura, se sale con las vueltas."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si conserva su forma y su fuerza, vuelve; abierto o flojo, va nuevo.",
+   "dif": "taller",
+   "cuando": "Revísalo cada vez que desarmes el clutch.",
+   "arrastra": [
+    "Seguro flojo → el paquete se corre y golpea dentro de la [[1|corona]]."
+   ],
+   "conecta": [
+    "31",
+    "17",
+    "4"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 7 «Clutch» (pp. 20-21)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch centrífugos multidisco de este tipo; aprox."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "Q431B45F91",
+   "corto": "Es el anillo elástico que cierra el clutch completo. Se saca con pinzas de seguros, en el banco."
+  },
+  "21": {
+   "nombre": "Piñón primario",
+   "cat": "Piñon primario · 1 pieza",
+   "que": "El piñón pequeño que va en el cigüeñal detrás del clutch, sobre su [[5|buje]].",
+   "sirve": "Recibe el giro de la [[4|corona interna]] y lo pasa a la [[19|corona]], camino a la caja.",
+   "sintomas": [
+    "Zumbido o chillido del lado derecho del motor que sube con las rpm.",
+    "Golpeteo al acelerar y soltar."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Dientes picados por aceite sucio o falta de aceite."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Con dientes picados o despuntados, va nuevo (y revisa la [[19|corona]]).",
+   "dif": "taller",
+   "cuando": "Revísalo cada vez que saques el clutch.",
+   "arrastra": [
+    "Dientes picados → se gasta también la [[19|corona]]."
+   ],
+   "conecta": [
+    "5",
+    "19",
+    "4"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 7 «Clutch» (pp. 20-21)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch centrífugos multidisco de este tipo; aprox."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PGD22621A0A00",
+   "corto": "Es el piñón que saca la fuerza del clutch hacia la caja. Engrana con la corona grande."
+  },
+  "5": {
+   "nombre": "Buje del piñón primario",
+   "cat": "Buje · 1 pieza",
+   "que": "El buje que va dentro del [[21|piñón primario]], sobre el cigüeñal.",
+   "sirve": "Deja girar el [[21|piñón primario]] centrado sobre el cigüeñal (aprox.).",
+   "sintomas": [
+    "Zumbido en el lado derecho del motor."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se le hace juego con aceite sucio o escaso."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Con juego o rayado, va nuevo.",
+   "dif": "taller",
+   "cuando": "Revísalo cada vez que saques el piñón primario.",
+   "arrastra": [
+    "Con juego, el [[21|piñón]] cabecea y suena."
+   ],
+   "conecta": [
+    "21"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 7 «Clutch» (pp. 20-21)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch centrífugos multidisco de este tipo; aprox."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PGA22622A0A00",
+   "corto": "Es el buje sobre el que gira el piñón primario. Con aceite sucio se le hace juego."
+  },
+  "19": {
+   "nombre": "Corona del piñón primario",
+   "cat": "Piñon corona clutch · 1 pieza",
+   "que": "La corona dentada grande que engrana con el [[21|piñón primario]] (el catálogo: «piñón corona clutch»); se sujeta con su [[18|seguro]].",
+   "sirve": "Recibe el giro del [[21|piñón primario]] y lo lleva hacia la caja (aprox.).",
+   "sintomas": [
+    "Zumbido que sube con las rpm.",
+    "Golpeteo al acelerar y soltar."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Dientes picados por aceite sucio."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Con dientes picados, va nueva, y se revisa el [[21|piñón primario]].",
+   "dif": "taller",
+   "cuando": "Revísala cada vez que saques el clutch.",
+   "arrastra": [
+    "Dientes gastados → ruido y desgaste del [[21|piñón primario]]."
+   ],
+   "conecta": [
+    "21",
+    "18"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 7 «Clutch» (pp. 20-21)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch centrífugos multidisco de este tipo; aprox."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PGD22610A2A00",
+   "corto": "Es la rueda dentada grande que recibe la fuerza del piñón primario y la lleva hacia la caja de cambios."
+  },
+  "18": {
+   "nombre": "Seguro de la corona",
+   "cat": "Pin seguridad · 1 pieza",
+   "que": "El seguro (anillo elástico) que sujeta la [[19|corona del piñón primario]] (el catálogo: «pin seguridad»).",
+   "sirve": "Impide que la [[19|corona]] se salga de su eje.",
+   "sintomas": [
+    "Ruido metálico o corona que se corre."
+   ],
+   "fallas": [
+    [
+     "armado",
+     "Si no entra entero en su ranura, se sale."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si conserva su forma y su fuerza, vuelve; abierto, va nuevo.",
+   "dif": "taller",
+   "cuando": "Revísalo cada vez que saques la corona.",
+   "arrastra": [],
+   "conecta": [
+    "19"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 7 «Clutch» (pp. 20-21)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en clutch centrífugos multidisco de este tipo; aprox."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PGA22634A0A00",
+   "corto": "Es el anillo elástico que sujeta la corona grande. Se saca con pinzas de seguros."
+  }
+ },
+ "cadenas": [
+  {
+   "t": "Patina: sube de vueltas y no avanza",
+   "p": [
+    [
+     "6",
+     "Los [[6|discos de fricción]] se gastan o se vitrifican, sobre todo con aceite sin JASO MA o muy viejo."
+    ],
+    [
+     "13",
+     "Los [[13|resortes del clutch]] cansados aprietan menos el paquete."
+    ],
+    [
+     "1",
+     "Los discos resbalan dentro de la [[1|corona]]: el motor sube de rpm, la moto no responde en subidas y huele a quemado. Revisa primero el aceite y el ajuste del clutch."
+    ]
+   ]
+  },
+  {
+   "t": "Se va hacia adelante en ralentí",
+   "p": [
+    [
+     "11",
+     "Los [[11|resortes del centrífugo]] se cansan o se parten y ya no separan los discos en ralentí."
+    ],
+    [
+     "10",
+     "El [[10|porta resorte]] se queda pegado contra los discos."
+    ],
+    [
+     "4",
+     "La [[4|corona interna]] sigue arrastrada por los discos: en primera y en mínimo la moto se arrastra o se apaga al frenar. Antes de abrir, revisa que el ralentí esté en 1.500 ± 100 rpm."
+    ]
+   ]
+  },
+  {
+   "t": "Los cambios entran duro o con golpe",
+   "p": [
+    [
+     "29",
+     "El [[29|rodamiento]] de la tapa del clutch se pone duro, o el ajuste del clutch en la tapa derecha queda corrido."
+    ],
+    [
+     "2",
+     "La [[2|tapa del clutch]] no alcanza a separar los discos al pisar el pedal."
+    ],
+    [
+     "7",
+     "Los [[7|discos metálicos]] no se separan del todo: cada cambio suena «clac», la moto da un tirón y se gastan los dientes de la caja. Haz el ajuste del clutch que pide el manual en cada revisión."
+    ]
+   ]
+  }
+ ],
+ "cuando": [
+  {
+   "que": "Aceite del motor (baña el clutch)",
+   "cuando": "El primero a los <b>500 km</b> y luego cada <b>2.500 km</b>: 900 cc de 10W-40 JASO MA / MA2, API SL. Revisa el nivel cada día.",
+   "fuente": "Manual de garantía y mantenimiento Victory ONE MP, Auteco (sep-2025), https://media.autecomobility.com/recursos/pdf/manuales/manuales-combustion-septiembre-2025/Manual-de-garantia-y-mantenimiento-ONE-MP.pdf, tabla de mantenimiento (p. 41) y 'Aceite del motor'; consultado el 29-nov-2026 <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "aceite"
+  },
+  {
+   "que": "Revisar y ajustar el sistema de clutch",
+   "cuando": "A los <b>500 km</b> y luego cada <b>5.000 km</b> (también después de los 20.000). El ajuste va en la tapa derecha del motor.",
+   "fuente": "Manual del propietario Victory One MP (Auteco), tabla de mantenimiento (p. 42). <span class=\"esq-s-ok\">Seguro</span>"
+  },
+  {
+   "que": "Discos y resortes del clutch",
+   "cuando": "En taller, cuando patine o arrastre aunque el aceite y el ajuste estén bien. El manual del propietario no da un kilometraje.",
+   "fuente": "Práctica de taller. <span class=\"esq-s-ap\">Aprox.</span>"
+  }
+ ],
+ "sujeta": {
+  "28": [
+   "2",
+   "29",
+   "3"
+  ],
+  "22": [
+   "23",
+   "24",
+   "1"
+  ],
+  "18": [
+   "19"
+  ],
+  "26": [
+   "31",
+   "17",
+   "6",
+   "8",
+   "7",
+   "12",
+   "20",
+   "14",
+   "4"
+  ],
+  "27": [
+   "25",
+   "13",
+   "11",
+   "10",
+   "16"
+  ],
+  "4": [
+   "32",
+   "15",
+   "10"
+  ],
+  "1": [
+   "21",
+   "5"
+  ]
+ },
+ "v2": {
+  "grupos": [
+   {
+    "id": "tapa",
+    "nombre": "Tapa del clutch y rodamiento",
+    "corto": "Tapa",
+    "piezas": [
+     "2",
+     "29",
+     "3"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillos de la tapa del clutch",
+      "corto": "Tornillos",
+      "ids": [
+       "28"
+      ],
+      "cant": 4
+     }
+    ],
+    "pasos": [
+     1
+    ],
+    "marca": [
+     560,
+     420
+    ]
+   },
+   {
+    "id": "centrifugo",
+    "nombre": "Corona y centrífugo",
+    "corto": "Centrífugo",
+    "piezas": [
+     "1",
+     "10",
+     "11",
+     "13",
+     "32"
+    ],
+    "torn": [
+     {
+      "nombre": "Tuerca y arandelas del cigüeñal",
+      "corto": "Tuerca",
+      "ids": [
+       "22",
+       "23",
+       "24"
+      ],
+      "cant": 3
+     },
+     {
+      "nombre": "Tornillos y arandelas de los resortes",
+      "corto": "Tornillos",
+      "ids": [
+       "27",
+       "25"
+      ],
+      "cant": 8
+     },
+     {
+      "nombre": "Arandelas del porta resorte",
+      "corto": "Arandelas",
+      "ids": [
+       "15",
+       "16"
+      ],
+      "cant": 2
+     }
+    ],
+    "pasos": [
+     2,
+     3,
+     9,
+     10
+    ],
+    "marca": [
+     318,
+     262
+    ]
+   },
+   {
+    "id": "discos",
+    "nombre": "Discos y corona interna",
+    "corto": "Discos",
+    "piezas": [
+     "4",
+     "14",
+     "20",
+     "7",
+     "12",
+     "8",
+     "6"
+    ],
+    "torn": [
+     {
+      "nombre": "Seguro y arandelas del paquete",
+      "corto": "Seguro",
+      "ids": [
+       "17",
+       "31",
+       "26"
+      ],
+      "cant": 3
+     }
+    ],
+    "pasos": [
+     6,
+     7,
+     8
+    ],
+    "marca": [
+     520,
+     470
+    ]
+   },
+   {
+    "id": "primario",
+    "nombre": "Piñón primario y corona",
+    "corto": "Primario",
+    "piezas": [
+     "21",
+     "5",
+     "19"
+    ],
+    "torn": [
+     {
+      "nombre": "Seguro de la corona",
+      "corto": "Seguro",
+      "ids": [
+       "18"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     4,
+     5
+    ],
+    "marca": [
+     640,
+     300
+    ]
+   }
+  ],
+  "con3d": [
+   "1",
+   "21"
+  ],
+  "toqueExtra": [],
+  "inicio": "Piezas del clutch"
+ },
+ "perfiles": {
+  "varilla": [
+   [
+    0,
+    -30
+   ],
+   [
+    3.5,
+    -30
+   ],
+   [
+    3.5,
+    -4
+   ],
+   [
+    7,
+    -3
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    0,
+    3
+   ]
+  ],
+  "corona3d": [
+   [
+    16,
+    -36
+   ],
+   [
+    96,
+    -36
+   ],
+   [
+    96,
+    0
+   ],
+   [
+    86,
+    0
+   ],
+   [
+    86,
+    -30
+   ],
+   [
+    30,
+    -30
+   ],
+   [
+    30,
+    -26
+   ],
+   [
+    16,
+    -26
+   ]
+  ]
+ },
+ "pendientes": [
+  "Torques de la tuerca del cigüeñal y de los tornillos, largo libre de los resortes, espesor de los discos y procedimiento del ajuste del clutch: manual de servicio (no está en el del propietario).",
+  "Qué son exactamente los 32 pines 14 («pin arandela clutch»), los antivibrantes 32 y las arandelas 15, 16, 17 y 31, y el orden interno del clutch completo: deducidos del plano; confirmar en un clutch desarmado.",
+  "Los contrapesos del centrífugo no tienen número propio en la figura (vendrían con el porta resorte 10 o con el clutch completo 30).",
+  "Dónde va la corona 19 (eje de la caja u otro): el plano la dibuja aparte; aprox.",
+  "La tarea «sistema de clutch» (p. 42) no está en garaje/intervalos/victory_one.json.",
+  "El kit 9 (discos y separadores) trae 6, 7 y 8 (aprox., por su nombre); el clutch completo 30, todo lo del recuadro del plano."
+ ],
+ "hermana": "sport100-clutch",
+ "remapeo": {
+  "desde": "sport100-clutch",
+  "mapa": {
+   "14A": "1",
+   "13A": "20",
+   "8A": "4",
+   "10A": "6",
+   "10": "7",
+   "12A": "10",
+   "4": "2",
+   "3": "29",
+   "2A": "27",
+   "7A": "13",
+   "5": "22",
+   "6": "23",
+   "15": "15",
+   "16": "16",
+   "1": "x1"
+  }
+ },
+ "kits": {
+  "30": [
+   "1",
+   "4",
+   "6",
+   "7",
+   "8",
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "15",
+   "16",
+   "17",
+   "20",
+   "25",
+   "26",
+   "27",
+   "31",
+   "32"
+  ],
+  "9": [
+   "6",
+   "7",
+   "8"
+  ]
+ }
+}

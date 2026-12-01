@@ -1,4 +1,4 @@
-<!-- json ca8bd654246c -->
+<!-- json 4b18bfbedaeb -->
 # Revisión rápida · apache-clutch
 
 Clutch · TVS Apache RTR 160 4V · catálogo tvs-apache160-4v fig. 8 · página `motor/apache-clutch.html` · hermana `cb125f-clutch` (lo heredado sin cambio ya se revisó allá y va resumido)
@@ -8,7 +8,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
 ## Lo que ya midió la máquina (no lo repitas)
 - Validador: 0 errores, 1 avisos.
   - aviso: armado transparente: 21·21 y 1·1 muy juntos (0.0 px de radio); solo se ven al tocar la pieza
-- Medición: Bloqueantes: ninguno · Medible APRUEBA · Notas estimadas (criterios medibles): 6: 5 · 8: 4.7 · 9: 5.0 · 10: 5.0 · 11: 4.8 · 12: 4.8  → promedio 4.88
+- Medición: Bloqueantes: ninguno · Medible APRUEBA (faltan las notas a ojo 1-5 y 7: --ojo) · Notas estimadas (criterios medibles): 6: 5 · 8: 4.7 · 9: 5.0 · 10: 5.0 · 11: 4.8 · 12: 4.8  → promedio 4.88
 
 ## Catálogo (ref · nombre en la lámina · cantidad · código)
 - 1 Retén de la campana ×1 · 2 Campana del clutch ×1 · 3 Buje de la campana ×1 · 4 Placa de presión ×1 · 5 Discos de fricción ×2 · 6 Discos de fricción (tipo B) ×3 · 7 Discos separadores ×5 · 8 Asiento del resorte antibrinco ×1 · 9 Resorte antibrinco ×1 · 10 Resortes del clutch ×3 · 11 Arandela espaciadora ×1 · 12 Manzana del clutch ×1 · 13 Placa de los resortes ×1 · 14 Tornillos de los resortes ×3 · 15 Arandela de la tuerca ×1 · 16 Tuerca de la manzana ×1 · 17 Balinera de la placa de los resortes ×1 · 18 Pin adaptador ×1 · 19 Balín ×1 · 20 Pin empujador ×1 · 21 Arandela de atrás de la campana ×1 · 22 KIT CLUTCH COMPL. Fig.4,5,6,7,8,9,10,12,13,14) ×1
@@ -91,7 +91,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - arrastra: (heredado)
   - conecta: 12, 5, 6 · efectos: 0
 - **8 · Asiento del resorte antibrinco** · reutiliza · taller · ARANDELA ANTIBRINCO · 1 pieza · también en el kit ref. 22 (kit clutch completo, NF070010) · aprox.: sirve, sintomas, fallas, porque, cuando
-  - que: El aro plano que va en la manzana (12), debajo del resorte antibrinco (9).
+  - que: El aro plano que va en la manzana (12), debajo del resorte antibrinco (9). No es el slipper: el antirrebote lo hacen las rampas entre la manzana (12) y la placa de presión (4).
   - sirve: Le da un apoyo parejo al resorte para que no marque la manzana.
   - porque: Si no está torcido ni marcado, se vuelve a poner.
   - cuando: Revísalo cada vez que cambies los discos.
@@ -100,7 +100,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - arrastra: — falta
   - conecta: 9, 12 · efectos: 0
 - **9 · Resorte antibrinco** · cambia · taller · RESORTE ANTIBRINCO · 1 pieza · también en el kit ref. 22 (kit clutch completo, NF070010) · aprox.: sirve, sintomas, fallas, porque, cuando
-  - que: Un aro de acero curvo (como un platillo) que va con su asiento (8) en la manzana (12), antes del primer disco.
+  - que: Un aro de acero curvo (como un platillo) que va con su asiento (8) en la manzana (12), antes del primer disco. No es el slipper: el antirrebote lo hacen las rampas entre la manzana (12) y la placa de presión (4).
   - sirve: Hace que el clutch agarre suave, sin tirones ni temblor, cuando sueltas la palanca.
   - porque: Si quedó plano, va nuevo; si estaba al revés, voltéalo. Al sacarlo, fíjate de qué lado mira la curva.
   - cuando: Revísalo cada vez que cambies los discos.

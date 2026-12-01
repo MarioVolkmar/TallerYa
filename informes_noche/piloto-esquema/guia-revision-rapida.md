@@ -28,18 +28,21 @@ Validador y `mas_controles`:
 ## Mecánica (≤ 10 min): solo lo que la máquina no puede saber
 Responde ✔ / ✘ con una línea por cada ✘ (cita la ficha o el paso):
 1. **Principio:** «Cómo funciona» explica bien cómo trabaja el sistema, sin piezas inventadas ni fuerzas al revés.
-2. **Orden del desarme:** es el real (lo que de verdad queda libre en cada paso) y tiene herramienta especial o aviso donde hace falta (motor frío, sujetar, alicate de seguros…).
+2. **Orden del desarme: simúlalo paso a paso.** Lleva una lista de lo que sigue puesto: cada paso solo usa lo que sigue puesto (no pide «la barra apretada en la tijera» si ya la aflojó, ni «ver las marcas» con la tapa puesta) y nada sale mientras algo lo sujeta (la rueda no sale con el brazo o la varilla del freno puestos). Un cambio de rutina (pastillas, aceite) no debe obligar a un paso de taller (soltar la manguera y purgar): si el orden lo obliga, está mal. Mira también herramienta especial y avisos (motor frío, sujetar, alicate de seguros). **Una contradicción = hallazgo grave (categoría `desarme-orden`) y mecánica ≤ 3,5.** Los pasos marcados «(heredado)» se leen igual de completos.
 3. **Cada pieza:** qué es, dónde va fija, qué la sujeta y sobre qué corre, dicho igual en la ficha, el paso y «Cómo funciona».
 4. **Fallas y síntomas:** son de moto (no de carro), con su causa; «¿se repara o se cambia?» es lo que haría un taller.
-5. **Datos:** lo que dice «Seguro» sale de verdad del manual o del catálogo, y lo aproximado está marcado. Los `pendientes` de la creadora: ¿alguno es un error y no una duda?
+5. **Datos:** lo que dice «Seguro» sale de verdad del manual o del catálogo **con el mismo valor** (600 km citando una fila de 500 km no es «Seguro»), y lo aproximado está marcado; datos de otra versión o país lo dicen en el texto. Los `pendientes` de la creadora: ¿alguno es un error y no una duda? (texto contra dibujo, pieza que «no se puede tocar»): eso es un defecto, no un pendiente.
+8. **Plano del catálogo (1 imagen, la que el resumen nombra en «plano»):** cantidades dibujadas (2 pasadores = 2 piezas en el dibujo y «los dos» en el paso), posiciones y piezas repetidas frente a pasos, fichas y dibujo; lo que el plano muestra no va como «solo en el manual de servicio». **Lados (izquierda/derecha):** se comprueban con una foto de la moto (`manual_despiece/<moto>/fotos/`) además del plano: en ruedas, la cabeza del eje, el collar, el retén y el disco o el plato van del mismo lado; la flecha FWD sola no se deja como duda. Un lado sin comprobar es defecto, no pendiente. **Torques del dibujo del manual:** cuando el texto no dice a qué pieza va cada cifra, se sigue la línea de la cifra en el dibujo; «16 y 30 N·m sin pieza clara» no se deja como pendiente.
 6. **Cadenas «Si falla»:** cada eslabón sigue de verdad al anterior.
 7. **Camino de la fuerza (clutch y frenos):** sigue la fuerza de punta a punta y mira que cierre. En el clutch: resortes → placa → discos → manzana, y los resortes se apoyan en una pieza que no se mueve con la placa. En el freno: manigueta o pedal → líquido o cable → pistón → pastilla → disco. Si se queda encerrada en un conjunto, es grave aunque el texto «suene» bien.
 
 Nota 1-5 y una lista corta de cambios. No reescribas fichas: di qué cambiar.
 
+**Compuerta (las notas no se quedan en ~4 por inercia):** si el resumen dice «Medible NO APRUEBA», o hay un pendiente que es defecto (no se puede tocar, texto contra dibujo, orden contradictorio, lado sin comprobar, píldora que no apunta a nada visible), UX y mecánica ≤ 3,5 y la lámina no se cierra hasta corregirlo. Una lámina sin ✘ en Mecánica puede llevar 4,5-5; una con un grave de orden o de dato, no pasa de 3,5. Usa toda la escala.
+
 ## UX (≤ 10 min): solo lo que se juzga a ojo
 Con las notas medibles del resumen ya puestas:
-1. **Claridad (1) y descubribilidad (2):** en la captura se entiende qué tocar, y se ven las pestañas, «Desarmar» y «Números».
+1. **Claridad (1) y descubribilidad (2):** en la captura se entiende qué tocar, y se ven las pestañas, «Desarmar» y «Números». ¿Alguien reconoce cada pieza grande sin leer los rótulos (culata, tapa y cilindro no son tres bloques con aletas iguales)? Si no, claridad ≤ 3. ¿Alguna píldora de grupo flota sin pieza visible armada? Es defecto (UX ≤ 3,5), aunque la creadora lo anote como pendiente.
 2. **Carga cognitiva (3):** ¿las fichas del resumen se leen en 20 s cada una? ¿Hay jerga sin explicar?
 3. **A ojo en la página (un recorrido, no más):**
    - el dibujo es fiel a la forma;

@@ -1,0 +1,4 @@
+{% load static %}
+<link rel="stylesheet" href="{% static 'garaje/esquemas/esquema.css' %}">
+<link rel="stylesheet" href="{% static 'garaje/esquemas/esquema-v3.css' %}">
+<link rel="preload" as="fetch" crossorigin="anonymous" href="{% static 'garaje/esquemas/datos/'|add:lam.archivo|add:'.json' %}?v={{ lam.version }}">

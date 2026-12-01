@@ -19,7 +19,7 @@
   "laminaAria": "Dibujo de las dos bombas de freno de la NMAX 155 en el manubrio, con sus mangueras hasta la unidad ABS y los soportes. Cada número abre la ficha de su pieza.",
   "introFunciona": "Lo que pasa dentro de la bomba cuando aprietas la manigueta, en siete pasos. La bomba aparece cortada por la mitad.",
   "introCadenas": "En el freno hidráulico una falla lleva a otra. Toca un número para ver la pieza en el dibujo.",
-  "introCuando": "Lo que pide el plan de mantenimiento de la NMAX para el líquido y las mangueras."
+  "introCuando": "Plazos del manual de tu moto."
  },
  "pie": "TallerYa · piloto de esquema · 16-nov-2026 · solo local",
  "refsFigura": [
@@ -1685,7 +1685,8 @@
  ],
  "fichas": {
   "1": {
-   "que": "El cilindro de aluminio con depósito que va en el manubrio, al lado derecha.",
+   "que": "El cilindro de aluminio con depósito que va en el manubrio, al lado derecho.",
+   "corto": "Convierte el apretón de tu mano derecha en presión para frenar adelante. Es la pieza con depósito de líquido que va en el manubrio, por ese lado.",
    "sirve": "Convierte el apretón de tu mano en presión de líquido. Esa presión baja por la [[15|manguera]] y hace que el cáliper apriete el disco.",
    "sintomas": [
     "La [[7|manigueta]] se hunde hasta el puño o baja despacio con la moto quieta.",
@@ -1830,10 +1831,6 @@
     ]
    },
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1841,6 +1838,7 @@
   },
   "2": {
    "que": "Las piezas de adentro de la [[1|bomba]]: pistón, dos copas de caucho, resorte, seguro y guardapolvo.",
+   "corto": "Sirve para reparar la bomba del freno delantero cuando pierde presión. Trae las piezas que van por dentro de ella: pistón, cauchos, resorte, seguro y capuchón.",
    "sirve": "El pistón empuja el líquido cuando aprietas. Las copas sellan para que la presión no se devuelva, y el resorte regresa todo cuando sueltas.",
    "sintomas": [
     "La manigueta se siente esponjosa o se va hasta el puño.",
@@ -1981,10 +1979,6 @@
     ]
    },
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ok"
    },
@@ -1992,6 +1986,7 @@
   },
   "3": {
    "que": "La tapa de arriba del depósito de la bomba delantera. Trae marcado el tipo de líquido.",
+   "corto": "Protege el líquido del freno delantero del polvo y el agua, y marca cuál usar. Es la tapa de arriba del depósito, en la bomba derecha.",
    "sirve": "Cierra el depósito para que no entre polvo ni agua. Mira lo que dice antes de completar: así no echas un líquido equivocado.",
    "sintomas": [
     "Hay líquido seco o pegajoso alrededor de la tapa.",
@@ -2033,10 +2028,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2087,10 +2078,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2102,6 +2089,7 @@
   },
   "5": {
    "que": "Un fuelle de caucho dentro del depósito, debajo de la tapa.",
+   "corto": "Evita que el líquido del freno delantero toque el aire y acompaña el nivel cuando baja. Es un fuelle de caucho dentro del depósito, bajo la tapa.",
    "sirve": "Tapa el líquido sin dejar que toque el aire. Se estira hacia abajo a medida que las pastillas se gastan y el nivel baja.",
    "sintomas": [
     "Está rajado, duro o hinchado.",
@@ -2143,10 +2131,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2196,10 +2180,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2210,7 +2190,8 @@
    }
   },
   "7": {
-   "que": "La palanca de aluminio delante del puño derecha.",
+   "que": "La palanca de aluminio delante del puño derecho.",
+   "corto": "Es la palanca con la que frenas la rueda delantera: multiplica tu fuerza y empuja la bomba. Va en el manubrio, delante del puño derecho.",
    "sirve": "Es lo que aprietas para frenar. Multiplica la fuerza de tu mano y empuja el pistón de la [[1|bomba]].",
    "sintomas": [
     "Tiene juego de lado a lado.",
@@ -2254,10 +2235,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2269,6 +2246,7 @@
   },
   "8": {
    "que": "El eje sobre el que gira la [[7|manigueta]].",
+   "corto": "Deja que la manigueta delantera gire suave y sin juego. Es el eje sobre el que se mueve, junto a la bomba, en el lado derecho.",
    "sirve": "Deja girar la manigueta suave y sin juego.",
    "sintomas": [
     "La manigueta queda dura o regresa despacio.",
@@ -2309,10 +2287,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2324,6 +2298,7 @@
   },
   "9": {
    "que": "Una tuerca con anillo de nailon, debajo del eje de la [[7|manigueta]].",
+   "corto": "Asegura el eje de la manigueta delantera para que la vibración no lo saque. Es una tuerca con anillo plástico por dentro, en la punta de abajo.",
    "sirve": "Asegura el eje para que no se salga con la vibración.",
    "sintomas": [
     "Se suelta con la mano o gira sin frenar."
@@ -2358,10 +2333,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2373,6 +2344,7 @@
   },
   "10": {
    "que": "La media luna que abraza el manubrio por detrás de la [[1|bomba]].",
+   "corto": "Sostiene la bomba del freno de la mano derecha en el manubrio para que no se mueva. Es la media luna que la abraza por detrás, sujeta con tornillos.",
    "sirve": "Fija la bomba al manubrio. Al montarla, la marca de la abrazadera va como estaba; el orden de apriete y el torque están en el manual de servicio.",
    "sintomas": [
     "La bomba gira en el manubrio al frenar duro."
@@ -2416,10 +2388,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2461,10 +2429,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2472,6 +2436,7 @@
   },
   "12": {
    "que": "El interruptor de la luz de freno, atornillado debajo de la [[1|bomba]].",
+   "corto": "Prende la luz de atrás cuando aprietas la manigueta derecha, para que te vean frenar. Es un suiche pequeño atornillado debajo de la bomba delantera.",
    "sirve": "Prende la luz de freno cuando aprietas la [[7|manigueta]], para que el de atrás te vea frenar.",
    "sintomas": [
     "La luz de freno no prende al frenar.",
@@ -2516,10 +2481,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2561,10 +2522,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2575,7 +2532,8 @@
    }
   },
   "21": {
-   "que": "El cilindro de aluminio con depósito que va en el manubrio, al lado izquierda.",
+   "que": "El cilindro de aluminio con depósito que va en el manubrio, al lado izquierdo.",
+   "corto": "Convierte el apretón de tu mano izquierda en presión para frenar atrás. Es la pieza con depósito de líquido que va en el manubrio, por ese lado.",
    "sirve": "Convierte el apretón de tu mano en presión de líquido. Esa presión baja por la [[34|manguera]] y hace que el cáliper apriete el disco.",
    "sintomas": [
     "La [[27|manigueta]] se hunde hasta el puño o baja despacio con la moto quieta.",
@@ -2720,10 +2678,6 @@
     ]
    },
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2731,6 +2685,7 @@
   },
   "22": {
    "que": "Las piezas de adentro de la [[21|bomba]]: pistón, dos copas de caucho, resorte, seguro y guardapolvo.",
+   "corto": "Sirve para reparar la bomba del freno trasero cuando pierde presión. Trae las piezas que van por dentro de ella: pistón, cauchos, resorte, seguro y capuchón.",
    "sirve": "El pistón empuja el líquido cuando aprietas. Las copas sellan para que la presión no se devuelva, y el resorte regresa todo cuando sueltas.",
    "sintomas": [
     "La manigueta se siente esponjosa o se va hasta el puño.",
@@ -2871,10 +2826,6 @@
     ]
    },
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ok"
    },
@@ -2882,6 +2833,7 @@
   },
   "23": {
    "que": "La tapa de arriba del depósito de la bomba trasera. Trae marcado el tipo de líquido.",
+   "corto": "Protege el líquido del freno trasero del polvo y el agua, y marca cuál usar. Es la tapa de arriba del depósito, en la bomba izquierda.",
    "sirve": "Cierra el depósito para que no entre polvo ni agua. Mira lo que dice antes de completar: así no echas un líquido equivocado.",
    "sintomas": [
     "Hay líquido seco o pegajoso alrededor de la tapa.",
@@ -2923,10 +2875,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2977,10 +2925,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2992,6 +2936,7 @@
   },
   "25": {
    "que": "Un fuelle de caucho dentro del depósito, debajo de la tapa.",
+   "corto": "Evita que el líquido del freno trasero toque el aire y acompaña el nivel cuando baja. Es un fuelle de caucho dentro del depósito, bajo la tapa.",
    "sirve": "Tapa el líquido sin dejar que toque el aire. Se estira hacia abajo a medida que las pastillas se gastan y el nivel baja.",
    "sintomas": [
     "Está rajado, duro o hinchado.",
@@ -3033,10 +2978,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -3086,10 +3027,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -3100,7 +3037,8 @@
    }
   },
   "27": {
-   "que": "La palanca de aluminio delante del puño izquierda.",
+   "que": "La palanca de aluminio delante del puño izquierdo.",
+   "corto": "Es la palanca con la que frenas la rueda trasera: multiplica tu fuerza y empuja la bomba. Va en el manubrio, delante del puño izquierdo.",
    "sirve": "Es lo que aprietas para frenar. Multiplica la fuerza de tu mano y empuja el pistón de la [[21|bomba]].",
    "sintomas": [
     "Tiene juego de lado a lado.",
@@ -3144,10 +3082,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -3159,6 +3093,7 @@
   },
   "28": {
    "que": "El eje sobre el que gira la [[27|manigueta]].",
+   "corto": "Deja que la manigueta trasera gire suave y sin juego. Es el eje sobre el que se mueve, junto a la bomba, en el lado izquierdo.",
    "sirve": "Deja girar la manigueta suave y sin juego.",
    "sintomas": [
     "La manigueta queda dura o regresa despacio.",
@@ -3199,10 +3134,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -3214,6 +3145,7 @@
   },
   "29": {
    "que": "Una tuerca con anillo de nailon, debajo del eje de la [[27|manigueta]].",
+   "corto": "Asegura el eje de la manigueta trasera para que la vibración no lo saque. Es una tuerca con anillo plástico por dentro, en la punta de abajo.",
    "sirve": "Asegura el eje para que no se salga con la vibración.",
    "sintomas": [
     "Se suelta con la mano o gira sin frenar."
@@ -3248,10 +3180,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -3263,6 +3191,7 @@
   },
   "30": {
    "que": "La media luna que abraza el manubrio por detrás de la [[21|bomba]].",
+   "corto": "Sostiene la bomba del freno de la mano izquierda en el manubrio para que no se mueva. Es la media luna que la abraza por detrás, sujeta con tornillos.",
    "sirve": "Fija la bomba al manubrio. Al montarla, la marca de la abrazadera va como estaba; el orden de apriete y el torque están en el manual de servicio.",
    "sintomas": [
     "La bomba gira en el manubrio al frenar duro."
@@ -3306,10 +3235,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -3351,10 +3276,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -3362,6 +3283,7 @@
   },
   "32": {
    "que": "El interruptor de la luz de freno, atornillado debajo de la [[21|bomba]].",
+   "corto": "Prende la luz de atrás cuando aprietas la manigueta izquierda, para que te vean frenar. Es un suiche pequeño atornillado debajo de la bomba trasera.",
    "sirve": "Prende la luz de freno cuando aprietas la [[27|manigueta]], para que el de atrás te vea frenar.",
    "sintomas": [
     "La luz de freno no prende al frenar.",
@@ -3406,10 +3328,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -3451,10 +3369,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -3466,6 +3380,7 @@
   },
   "15": {
    "que": "La manguera de caucho reforzado que va de la bomba delantera a la unidad ABS.",
+   "corto": "Lleva la presión del líquido desde la bomba delantera hasta la unidad ABS sin inflarse. Es un tubo de caucho reforzado que recorre parte de la moto.",
    "sirve": "Lleva la presión del líquido sin inflarse. Así la manigueta se siente firme.",
    "sintomas": [
     "Tiene grietas, bombas o partes mojadas.",
@@ -3511,10 +3426,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -3522,6 +3433,7 @@
   },
   "34": {
    "que": "La manguera de caucho reforzado que va de la bomba trasera a la unidad ABS.",
+   "corto": "Lleva la presión del líquido desde la bomba trasera hasta la unidad ABS sin inflarse. Es un tubo de caucho reforzado que recorre parte de la moto.",
    "sirve": "Lleva la presión del líquido sin inflarse. Así la manigueta se siente firme.",
    "sintomas": [
     "Tiene grietas, bombas o partes mojadas.",
@@ -3568,10 +3480,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -3579,6 +3487,7 @@
   },
   "18": {
    "que": "La manguera de caucho reforzado que va de la unidad ABS a el cáliper delantera.",
+   "corto": "Lleva la presión del líquido desde la unidad ABS hasta el cáliper delantero sin inflarse, así la manigueta se siente firme. Es un tubo de caucho reforzado.",
    "sirve": "Lleva la presión del líquido sin inflarse. Así la manigueta se siente firme.",
    "sintomas": [
     "Tiene grietas, bombas o partes mojadas.",
@@ -3622,10 +3531,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -3633,6 +3538,7 @@
   },
   "38": {
    "que": "La manguera de caucho reforzado que va de la unidad ABS a el cáliper trasera.",
+   "corto": "Lleva la presión del líquido desde la unidad ABS hasta el cáliper trasero sin inflarse, así la manigueta se siente firme. Es un tubo de caucho reforzado.",
    "sirve": "Lleva la presión del líquido sin inflarse. Así la manigueta se siente firme.",
    "sintomas": [
     "Tiene grietas, bombas o partes mojadas.",
@@ -3680,10 +3586,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -3691,6 +3593,7 @@
   },
   "16": {
    "que": "Un perno hueco que fija la punta de la [[15|manguera]] en la bomba delantera y en la unidad ABS.",
+   "corto": "Sujeta la manguera delantera y deja pasar el líquido por su interior. Es un perno hueco que la fija en la bomba y en la unidad ABS.",
    "sirve": "Deja pasar el líquido por adentro mientras aprieta la punta de la manguera.",
    "sintomas": [
     "Gotea o hay líquido seco en la unión."
@@ -3732,10 +3635,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -3743,6 +3642,7 @@
   },
   "35": {
    "que": "Un perno hueco que fija la punta de la [[34|manguera]] en la bomba trasera y en la unidad ABS.",
+   "corto": "Sujeta la manguera trasera y deja pasar el líquido por su interior. Es un perno hueco que la fija en la bomba y en la unidad ABS.",
    "sirve": "Deja pasar el líquido por adentro mientras aprieta la punta de la manguera.",
    "sintomas": [
     "Gotea o hay líquido seco en la unión."
@@ -3784,10 +3684,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -3795,6 +3691,7 @@
   },
   "19": {
    "que": "Un perno hueco que fija la punta de la [[18|manguera]] en la unidad ABS y en el cáliper delantera.",
+   "corto": "Aprieta las puntas de la manguera delantera dejando pasar el líquido por dentro. Es un perno hueco que la fija en la unidad ABS y en el cáliper.",
    "sirve": "Deja pasar el líquido por adentro mientras aprieta la punta de la manguera.",
    "sintomas": [
     "Gotea o hay líquido seco en la unión."
@@ -3835,10 +3732,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -3846,6 +3739,7 @@
   },
   "39": {
    "que": "Un perno hueco que fija la punta de la [[38|manguera]] en la unidad ABS y en el cáliper trasera.",
+   "corto": "Aprieta las puntas de la manguera trasera dejando pasar el líquido por dentro. Es un perno hueco que la fija en la unidad ABS y en el cáliper.",
    "sirve": "Deja pasar el líquido por adentro mientras aprieta la punta de la manguera.",
    "sintomas": [
     "Gotea o hay líquido seco en la unión."
@@ -3886,10 +3780,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -3897,6 +3787,7 @@
   },
   "17": {
    "que": "Arandelas de metal blando, una arriba y otra abajo de la punta de la manguera, en cada [[16|perno hueco]].",
+   "corto": "Sellan la unión de la manguera delantera entre la bomba y el ABS para que no gotee. Son arandelas blandas, una a cada lado de la punta.",
    "sirve": "Se aplastan al apretar y sellan para que no salga el líquido.",
    "sintomas": [
     "Gotea la unión de la manguera."
@@ -3932,10 +3823,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -3943,6 +3830,7 @@
   },
   "36": {
    "que": "Arandelas de metal blando, una arriba y otra abajo de la punta de la manguera, en cada [[35|perno hueco]].",
+   "corto": "Sellan la unión de la manguera trasera entre la bomba y el ABS para que no gotee. Son arandelas blandas, una a cada lado de la punta.",
    "sirve": "Se aplastan al apretar y sellan para que no salga el líquido.",
    "sintomas": [
     "Gotea la unión de la manguera."
@@ -3978,10 +3866,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -3989,6 +3873,7 @@
   },
   "20": {
    "que": "Arandelas de metal blando, una arriba y otra abajo de la punta de la manguera, en cada [[19|perno hueco]].",
+   "corto": "Sellan la unión de la manguera delantera con el cáliper para que no gotee líquido. Son arandelas blandas, una a cada lado de la punta de la manguera.",
    "sirve": "Se aplastan al apretar y sellan para que no salga el líquido.",
    "sintomas": [
     "Gotea la unión de la manguera."
@@ -4024,10 +3909,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -4035,6 +3916,7 @@
   },
   "40": {
    "que": "Arandelas de metal blando, una arriba y otra abajo de la punta de la manguera, en cada [[39|perno hueco]].",
+   "corto": "Sellan la unión de la manguera trasera con el cáliper para que no se salga el líquido. Son arandelas blandas, una a cada lado de la punta de la manguera.",
    "sirve": "Se aplastan al apretar y sellan para que no salga el líquido.",
    "sintomas": [
     "Gotea la unión de la manguera."
@@ -4070,10 +3952,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -4121,10 +3999,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -4166,10 +4040,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -4215,10 +4085,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -4230,6 +4096,7 @@
   },
   "42": {
    "que": "Un soporte de metal con ojo de caucho por donde pasa la [[38|manguera trasera]], en el tramo del medio.",
+   "corto": "Guía la manguera trasera del freno por el chasis para que nada que se mueva la roce. Es un soporte metálico con ojo de caucho, en el tramo medio.",
    "sirve": "Guía la manguera por el chasis para que no toque nada que se mueva.",
    "sintomas": [
     "Está doblado, roto o suelto.",
@@ -4270,10 +4137,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -4319,10 +4182,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -4334,6 +4193,7 @@
   },
   "44": {
    "que": "Un soporte de metal en el recorrido de la [[38|manguera trasera]] que lleva una [[45|abrazadera]].",
+   "corto": "Sostiene la abrazadera que aguanta la manguera del freno de atrás. Es un soporte metálico ubicado a lo largo del camino que ella sigue por la moto.",
    "sirve": "Sostiene la abrazadera que aguanta la manguera.",
    "sintomas": [
     "Está doblado, roto o suelto.",
@@ -4374,10 +4234,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -4385,6 +4241,7 @@
   },
   "45": {
    "que": "La abrazadera montada en el [[44|soporte]].",
+   "corto": "Sujeta la manguera del freno de atrás contra su soporte para que no se mueva ni roce. Es una abrazadera montada en ese mismo soporte metálico.",
    "sirve": "Sujeta la [[38|manguera trasera]] contra el soporte.",
    "sintomas": [
     "Está abierta o la manguera se mueve."
@@ -4420,10 +4277,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -4435,6 +4288,7 @@
   },
   "46": {
    "que": "El soporte de la bobina de encendido. También guía la [[38|manguera trasera]].",
+   "corto": "Sostiene la bobina que da la chispa y de paso guía la manguera del freno trasero por su camino. Es un soporte pegado al chasis.",
    "sirve": "Sostiene la bobina y mantiene la manguera en su ruta.",
    "sintomas": [
     "Está doblado, roto o suelto.",
@@ -4476,10 +4330,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -4525,10 +4375,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -4540,6 +4386,7 @@
   },
   "48": {
    "que": "Un soporte de metal con ojo de caucho para la [[38|manguera trasera]], en el último tramo antes del cáliper.",
+   "corto": "Mantiene la manguera del freno trasero lejos de la rueda y del basculante. Es un soporte metálico con ojo de caucho, justo antes de llegar al cáliper.",
    "sirve": "Mantiene la manguera lejos de la rueda y del basculante.",
    "sintomas": [
     "Está doblado, roto o suelto.",
@@ -4580,10 +4427,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -4629,10 +4472,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -4648,20 +4487,17 @@
    "cat": "Otra lámina del catálogo",
    "que": "Un bloque con válvulas y una bomba eléctrica, entre las bombas y los cálipers.",
    "sirve": "Si una rueda está a punto de bloquearse, afloja y vuelve a dar la presión varias veces por segundo. Las mangueras 1 y 3 llegan a ella; las 2 y 4 salen a los cálipers.",
-   "certezaDe": {
-    "que": "ap",
-    "sirve": "ap"
-   }
+   "certezaDe": {}
   },
   "liquido": {
    "ctx": true,
    "nombre": "Líquido de frenos DOT 4",
    "cat": "Se compra aparte (no tiene número en la lámina)",
    "que": "El líquido que llena bombas, mangueras, unidad ABS y cálipers.",
+   "corto": "Lleva la fuerza de la manigueta hasta las pastillas porque no se comprime. Llena la bomba, la manguera y el cáliper; como atrapa humedad, se cambia periódicamente.",
    "sirve": "No se deja comprimir, así que lleva la fuerza de la manigueta hasta las pastillas. Chupa humedad del aire: por eso se cambia cada 2 años aunque se vea bien.",
    "conecta": [],
    "certezaDe": {
-    "que": "ap",
     "sirve": "ap"
    }
   }
@@ -4851,26 +4687,34 @@
  ],
  "cuando": [
   {
-   "que": "Líquido de frenos DOT 4: cambiar",
-   "cuando": "Cada <b>2 años</b>, ruede lo que ruede",
+   "que": "Cambiar líquido de frenos DOT 4",
+   "cuando": "<b>Cada 2 años</b>. Aunque ruedes poco.",
    "tarea": "liquido-frenos",
-   "fuente": "Plan de la NMAX en TallerYa = manual del propietario (cuadro de mantenimiento y sección «Líquido de frenos»). <span class=\"esq-s-ok\">Seguro</span>"
+   "fuente": "Plan de la NMAX en TallerYa = manual del propietario (cuadro de mantenimiento y sección «Líquido de frenos»). <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "Cada 2 años",
+   "detalle": "Aunque ruedes poco."
   },
   {
-   "que": "Kits de reparación: cambiar",
-   "cuando": "Cada <b>2 años</b>, junto con el líquido, o antes si la manigueta se hunde",
+   "que": "Cambiar kits de reparación de las bombas",
+   "cuando": "<b>Cada 2 años</b>. Con el líquido, o antes si la manigueta se hunde.",
    "tarea": "liquido-frenos",
-   "fuente": "Manual del propietario Yamaha NM-X, pp. 9-7 y 9-25 (componentes internos de las bombas). <span class=\"esq-s-ok\">Seguro</span>"
+   "fuente": "Manual del propietario Yamaha NM-X, pp. 9-7 y 9-25 (componentes internos de las bombas). <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "Cada 2 años",
+   "detalle": "Con el líquido, o antes si la manigueta se hunde."
   },
   {
-   "que": "Mangueras de freno: cambiar",
-   "cuando": "Cada <b>4 años</b>",
-   "fuente": "Nota del plan de la NMAX en TallerYa (tarea «liquido-frenos»): las mangueras se cambian cada 4 años. <span class=\"esq-s-ok\">Seguro</span>"
+   "que": "Cambiar mangueras de freno",
+   "cuando": "<b>Cada 4 años</b>.",
+   "fuente": "Nota del plan de la NMAX en TallerYa (tarea «liquido-frenos»): las mangueras se cambian cada 4 años. <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "Cada 4 años",
+   "detalle": ""
   },
   {
-   "que": "Nivel del líquido en los dos depósitos: mirar",
-   "cuando": "<b>Antes de cada salida</b>, por el visor, con el manubrio recto",
-   "fuente": "Manual del propietario Yamaha NM-X: comprobaciones previas a la utilización (líquido de frenos). <span class=\"esq-s-ok\">Seguro</span>"
+   "que": "Revisar nivel de los dos depósitos",
+   "cuando": "<b>Antes de cada salida</b>. Por el visor, con el manubrio recto.",
+   "fuente": "Manual del propietario Yamaha NM-X: comprobaciones previas a la utilización (líquido de frenos). <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "Antes de cada salida",
+   "detalle": "Por el visor, con el manubrio recto."
   }
  ],
  "funciona": {

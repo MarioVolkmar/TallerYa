@@ -1,0 +1,1815 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · lámina 28",
+  "titulo": "Rueda trasera · tvs-apache160-4v",
+  "aviso": "Prototipo local. Dibujos propios."
+ },
+ "visor": {
+  "titulo": "Rueda trasera",
+  "sub": "Lámina 28 · 30 piezas"
+ },
+ "textos": {
+  "pestanasAria": "Vistas de la lámina",
+  "laminaAria": "Dibujo de la lámina 28",
+  "introFunciona": "",
+  "introCadenas": "",
+  "introCuando": ""
+ },
+ "pie": "",
+ "encuadreArmado": [
+  0,
+  0,
+  900,
+  700
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 470 560",
+  "vbEscritorio": "0 0 900 320",
+  "pasos": []
+ },
+ "fuentes": {
+  "seguro": [],
+  "aproximado": [],
+  "lista": []
+ },
+ "comun": {
+  "atras": [
+   0.5,
+   -0.32
+  ],
+  "colores": {}
+ },
+ "lamina": "apache-rueda-trasera",
+ "moto": "tvs-apache160-4v",
+ "figura": 28,
+ "catalogo": "tvs-apache160-4v",
+ "intervalos": "tvs_apache_rtr_160_4v",
+ "arte": "apache-rueda-trasera",
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "24A",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30"
+ ],
+ "nombres": {
+  "1": "Válvula Llanta",
+  "2": "Tuerca m14x1.5",
+  "3": "Tornillo m8x45",
+  "4": "Tensor De Cadena (eje y tensores)",
+  "5": "Eje Rueda Trasera",
+  "6": "Buje rueda trasera",
+  "8": "Disco de freno trasero",
+  "9": "Tornillo disco freno trasero m8",
+  "10": "Sprocket",
+  "11": "Tuerca 10x1.25",
+  "12": "Retenedor",
+  "13": "Rodamiento (arrastre (cadena, piñón y corona))",
+  "14": "Porta Sprocket",
+  "15": "Tornillo m10x1.25x35",
+  "16": "Buje sprocket",
+  "17": "Caucho porta sprocket",
+  "18": "Rodamiento (arrastre (cadena, piñón y corona), otro)",
+  "19": "Buje (arrastre (cadena, piñón y corona))",
+  "20": "Rodamiento 15x35x11",
+  "21": "Protector Rin",
+  "22": "Buje (rueda)",
+  "23": "Rin Trasero17",
+  "24": "Llanta 130X70 R17 M/C 62P Acr 3105 Tl",
+  "24A": "Llanta 130X70 R17 62P Att 455R Tubeless",
+  "25": "Platina de tensor cadena",
+  "26": "Arandela m8",
+  "27": "Arandela 21.6x32x3",
+  "28": "Tensor De Cadena (eje y tensores, otro)",
+  "29": "Kit Arrastre 13/44X136L",
+  "30": "Kit arrastre pernos sproket 8mm"
+ },
+ "ordenChips": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "24A",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30"
+ ],
+ "ocultas": [],
+ "piezas": [
+  {
+   "id": "1",
+   "n": "1",
+   "anc": [
+    70,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "anc": [
+    130,
+    255
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tuerca",
+   "p": {
+    "r": 12,
+    "x": 130,
+    "y": 255
+   }
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "anc": [
+    70,
+    310
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 10,
+    "largo": 40,
+    "d": 10,
+    "x": 70,
+    "y": 310
+   }
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "anc": [
+    210,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm",
+   "comun": "tensor",
+   "p": {
+    "w": 34,
+    "h": 24,
+    "x": 210,
+    "y": 90
+   }
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "anc": [
+    270,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "eje",
+   "p": {
+    "cabeza": 12,
+    "d": 14,
+    "largo": 160,
+    "x": 270,
+    "y": 90
+   }
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "anc": [
+    130,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "buje",
+   "p": {
+    "r": 9,
+    "ri": 5,
+    "largo": 18,
+    "x": 130,
+    "y": 90
+   }
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "anc": [
+    350,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "placa",
+   "p": {
+    "contorno": [
+     [
+      -24,
+      -16
+     ],
+     [
+      24,
+      -16
+     ],
+     [
+      24,
+      16
+     ],
+     [
+      -24,
+      16
+     ]
+    ],
+    "huecos": [
+     [
+      0,
+      0,
+      9
+     ]
+    ],
+    "x": 350,
+    "y": 90
+   }
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "anc": [
+    410,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 10,
+    "largo": 40,
+    "d": 10,
+    "x": 410,
+    "y": 90
+   }
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "anc": [
+    490,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm",
+   "comun": "pinon",
+   "p": {
+    "r": 40,
+    "dientes": 15,
+    "x": 490,
+    "y": 90
+   }
+  },
+  {
+   "id": "11",
+   "n": "11",
+   "anc": [
+    490,
+    365
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tuerca",
+   "p": {
+    "r": 12,
+    "x": 490,
+    "y": 365
+   }
+  },
+  {
+   "id": "12",
+   "n": "12",
+   "anc": [
+    550,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "reten",
+   "p": {
+    "r": 18,
+    "ri": 10,
+    "x": 550,
+    "y": 90
+   }
+  },
+  {
+   "id": "13",
+   "n": "13",
+   "anc": [
+    490,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "rodamiento",
+   "p": {
+    "r": 18,
+    "ri": 9,
+    "x": 490,
+    "y": 145
+   }
+  },
+  {
+   "id": "14",
+   "n": "14",
+   "anc": [
+    550,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "15",
+   "n": "15",
+   "anc": [
+    550,
+    365
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 10,
+    "largo": 40,
+    "d": 10,
+    "x": 550,
+    "y": 365
+   }
+  },
+  {
+   "id": "16",
+   "n": "16",
+   "anc": [
+    490,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "buje",
+   "p": {
+    "r": 9,
+    "ri": 5,
+    "largo": 18,
+    "x": 490,
+    "y": 200
+   }
+  },
+  {
+   "id": "17",
+   "n": "17",
+   "anc": [
+    490,
+    420
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "arandela",
+   "p": {
+    "r": 10,
+    "ri": 4,
+    "e": 6,
+    "material": "plast",
+    "x": 490,
+    "y": 420
+   }
+  },
+  {
+   "id": "18",
+   "n": "18",
+   "anc": [
+    550,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "rodamiento",
+   "p": {
+    "r": 18,
+    "ri": 9,
+    "x": 550,
+    "y": 200
+   }
+  },
+  {
+   "id": "19",
+   "n": "19",
+   "anc": [
+    490,
+    255
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "buje",
+   "p": {
+    "r": 9,
+    "ri": 5,
+    "largo": 18,
+    "x": 490,
+    "y": 255
+   }
+  },
+  {
+   "id": "20",
+   "n": "20",
+   "anc": [
+    550,
+    255
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "rodamiento",
+   "p": {
+    "r": 18,
+    "ri": 9,
+    "x": 550,
+    "y": 255
+   }
+  },
+  {
+   "id": "21",
+   "n": "21",
+   "anc": [
+    70,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "22",
+   "n": "22",
+   "anc": [
+    130,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "buje",
+   "p": {
+    "r": 9,
+    "ri": 5,
+    "largo": 18,
+    "x": 130,
+    "y": 145
+   }
+  },
+  {
+   "id": "23",
+   "n": "23",
+   "anc": [
+    70,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm",
+   "comun": "rin",
+   "p": {
+    "r": 110,
+    "ri": 26,
+    "x": 70,
+    "y": 200
+   }
+  },
+  {
+   "id": "24",
+   "n": "24",
+   "anc": [
+    130,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm",
+   "comun": "llanta",
+   "p": {
+    "r": 140,
+    "ri": 112,
+    "x": 130,
+    "y": 200
+   }
+  },
+  {
+   "id": "24A",
+   "n": "24A",
+   "anc": [
+    70,
+    255
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm",
+   "comun": "llanta",
+   "p": {
+    "r": 140,
+    "ri": 112,
+    "x": 70,
+    "y": 255
+   }
+  },
+  {
+   "id": "25",
+   "n": "25",
+   "anc": [
+    210,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "placa",
+   "p": {
+    "contorno": [
+     [
+      -24,
+      -16
+     ],
+     [
+      24,
+      -16
+     ],
+     [
+      24,
+      16
+     ],
+     [
+      -24,
+      16
+     ]
+    ],
+    "huecos": [
+     [
+      0,
+      0,
+      9
+     ]
+    ],
+    "x": 210,
+    "y": 145
+   }
+  },
+  {
+   "id": "26",
+   "n": "26",
+   "anc": [
+    210,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "arandela",
+   "p": {
+    "r": 12,
+    "ri": 6,
+    "x": 210,
+    "y": 200
+   }
+  },
+  {
+   "id": "27",
+   "n": "27",
+   "anc": [
+    270,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "arandela",
+   "p": {
+    "r": 12,
+    "ri": 6,
+    "x": 270,
+    "y": 200
+   }
+  },
+  {
+   "id": "28",
+   "n": "28",
+   "anc": [
+    270,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm",
+   "comun": "tensor",
+   "p": {
+    "w": 34,
+    "h": 24,
+    "x": 270,
+    "y": 145
+   }
+  },
+  {
+   "id": "29",
+   "n": "29",
+   "anc": [
+    490,
+    310
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm",
+   "comun": "cadena",
+   "p": {
+    "c1": [
+     -120,
+     0
+    ],
+    "r1": 22,
+    "c2": [
+     120,
+     0
+    ],
+    "r2": 55,
+    "x": 490,
+    "y": 310
+   }
+  },
+  {
+   "id": "30",
+   "n": "30",
+   "anc": [
+    550,
+    310
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm",
+   "comun": "cadena",
+   "p": {
+    "c1": [
+     -120,
+     0
+    ],
+    "r1": 22,
+    "c2": [
+     120,
+     0
+    ],
+    "r2": 55,
+    "x": 550,
+    "y": 310
+   }
+  }
+ ],
+ "pasos": [
+  {
+   "t": "<b>Rueda.</b> (texto del paso)",
+   "m": {
+    "1": [
+     0,
+     0
+    ],
+    "6": [
+     0,
+     0
+    ],
+    "21": [
+     0,
+     0
+    ],
+    "22": [
+     0,
+     0
+    ],
+    "23": [
+     0,
+     0
+    ],
+    "24": [
+     0,
+     0
+    ],
+    "24A": [
+     0,
+     0
+    ],
+    "2": [
+     0,
+     0
+    ],
+    "3": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Eje y tensores.</b> (texto del paso)",
+   "m": {
+    "4": [
+     0,
+     0
+    ],
+    "5": [
+     0,
+     0
+    ],
+    "25": [
+     0,
+     0
+    ],
+    "28": [
+     0,
+     0
+    ],
+    "26": [
+     0,
+     0
+    ],
+    "27": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Freno.</b> (texto del paso)",
+   "m": {
+    "8": [
+     0,
+     0
+    ],
+    "9": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Arrastre (cadena, piñón y corona).</b> (texto del paso)",
+   "m": {
+    "10": [
+     0,
+     0
+    ],
+    "12": [
+     0,
+     0
+    ],
+    "13": [
+     0,
+     0
+    ],
+    "14": [
+     0,
+     0
+    ],
+    "16": [
+     0,
+     0
+    ],
+    "18": [
+     0,
+     0
+    ],
+    "19": [
+     0,
+     0
+    ],
+    "20": [
+     0,
+     0
+    ],
+    "29": [
+     0,
+     0
+    ],
+    "30": [
+     0,
+     0
+    ],
+    "11": [
+     0,
+     0
+    ],
+    "15": [
+     0,
+     0
+    ],
+    "17": [
+     0,
+     0
+    ]
+   }
+  }
+ ],
+ "textoArmado": "",
+ "fichas": {
+  "1": {
+   "nombre": "Válvula Llanta",
+   "cat": "VÁLVULA LLANTA · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-apache160-4v, fig. 28."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "N9112880"
+  },
+  "2": {
+   "nombre": "Tuerca m14x1.5",
+   "cat": "TUERCA M14X1.5 · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-apache160-4v, fig. 28."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "K200410"
+  },
+  "3": {
+   "nombre": "Tornillo m8x45",
+   "cat": "TORNILLO M8X45 · 2 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-apache160-4v, fig. 28."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "N3090240"
+  },
+  "4": {
+   "nombre": "Tensor De Cadena (eje y tensores)",
+   "cat": "TENSOR DE CADENA · 2 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-apache160-4v, fig. 28."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "N9092450"
+  },
+  "5": {
+   "nombre": "Eje Rueda Trasera",
+   "cat": "EJE RUEDA TRASERA · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-apache160-4v, fig. 28."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "N9110700"
+  },
+  "6": {
+   "nombre": "Buje rueda trasera",
+   "cat": "BUJE RUEDA TRASERA · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-apache160-4v, fig. 28."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "N9112190"
+  },
+  "8": {
+   "nombre": "Disco de freno trasero",
+   "cat": "DISCO DE FRENO TRASERO · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-apache160-4v, fig. 28."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "N9111340"
+  },
+  "9": {
+   "nombre": "Tornillo disco freno trasero m8",
+   "cat": "TORNILLO DISCO FRENO TRASERO M8 · 3 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-apache160-4v, fig. 28."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "M7110090"
+  },
+  "10": {
+   "nombre": "Sprocket",
+   "cat": "SPROCKET · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-apache160-4v, fig. 28."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "NF110010"
+  },
+  "11": {
+   "nombre": "Tuerca 10x1.25",
+   "cat": "TUERCA 10X1.25 · 4 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-apache160-4v, fig. 28."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "K200570"
+  },
+  "12": {
+   "nombre": "Retenedor",
+   "cat": "RETENEDOR · 2 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-apache160-4v, fig. 28."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "N9114160"
+  },
+  "13": {
+   "nombre": "Rodamiento (arrastre (cadena, piñón y corona))",
+   "cat": "RODAMIENTO 25X52X15RS1C36205 · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-apache160-4v, fig. 28."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "1339120"
+  },
+  "14": {
+   "nombre": "Porta Sprocket",
+   "cat": "PORTA SPROCKET · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-apache160-4v, fig. 28."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "N91140202P"
+  },
+  "15": {
+   "nombre": "Tornillo m10x1.25x35",
+   "cat": "TORNILLO M10X1.25X35 · 4 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-apache160-4v, fig. 28."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "S1200630"
+  },
+  "16": {
+   "nombre": "Buje sprocket",
+   "cat": "BUJE SPROCKET · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-apache160-4v, fig. 28."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "N9113990"
+  },
+  "17": {
+   "nombre": "Caucho porta sprocket",
+   "cat": "CAUCHO PORTA SPROCKET · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-apache160-4v, fig. 28."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "1181150"
+  },
+  "18": {
+   "nombre": "Rodamiento (arrastre (cadena, piñón y corona), otro)",
+   "cat": "RODAMIENTO 15X42X13C36302Z · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-apache160-4v, fig. 28."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "1339510"
+  },
+  "19": {
+   "nombre": "Buje (arrastre (cadena, piñón y corona))",
+   "cat": "BUJE · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-apache160-4v, fig. 28."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "1182200"
+  },
+  "20": {
+   "nombre": "Rodamiento 15x35x11",
+   "cat": "RODAMIENTO 15X35X11 · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-apache160-4v, fig. 28."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "1339520"
+  },
+  "21": {
+   "nombre": "Protector Rin",
+   "cat": "PROTECTOR RIN · 2 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-apache160-4v, fig. 28."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "N9220840"
+  },
+  "22": {
+   "nombre": "Buje (rueda)",
+   "cat": "BUJE · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-apache160-4v, fig. 28."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "N9114140"
+  },
+  "23": {
+   "nombre": "Rin Trasero17",
+   "cat": "RIN TRASERO17 · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-apache160-4v, fig. 28."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "N9114080"
+  },
+  "24": {
+   "nombre": "Llanta 130X70 R17 M/C 62P Acr 3105 Tl",
+   "cat": "LLANTA 130X70 R17 M/C 62P ACR 3105 TL · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-apache160-4v, fig. 28."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "3MCY5037731P31"
+  },
+  "24A": {
+   "nombre": "Llanta 130X70 R17 62P Att 455R Tubeless",
+   "cat": "LLANTA 130X70 R17 62P ATT 455R TUBELESS · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-apache160-4v, fig. 28."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "3MCY5037713R11"
+  },
+  "25": {
+   "nombre": "Platina de tensor cadena",
+   "cat": "PLATINA DE TENSOR CADENA · 2 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-apache160-4v, fig. 28."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "N9092460"
+  },
+  "26": {
+   "nombre": "Arandela m8",
+   "cat": "ARANDELA M8 · 2 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-apache160-4v, fig. 28."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "330318"
+  },
+  "27": {
+   "nombre": "Arandela 21.6x32x3",
+   "cat": "ARANDELA 21.6X32X3 · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-apache160-4v, fig. 28."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "M7200020"
+  },
+  "28": {
+   "nombre": "Tensor De Cadena (eje y tensores, otro)",
+   "cat": "TENSOR DE CADENA · 2 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-apache160-4v, fig. 28."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "N9092470"
+  },
+  "29": {
+   "nombre": "Kit Arrastre 13/44X136L",
+   "cat": "KIT ARRASTRE 13/44X136L · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-apache160-4v, fig. 28."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "N9326260"
+  },
+  "30": {
+   "nombre": "Kit arrastre pernos sproket 8mm",
+   "cat": "KIT ARRASTRE - PERNOS SPROKET 8mm · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo tvs-apache160-4v, fig. 28."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "NF321280"
+  }
+ },
+ "cadenas": [],
+ "cuando": [
+  {
+   "que": "Cadena lubricar",
+   "cuando": "Cada <b>500 km</b>.",
+   "fuente": "Manual de usuario TVS Apache RTR 160 4V TFT (TVS Motor Company, India, en inglés; versión de inyección), copia entregada por el usuario; 'Periodic Maintenance Schedule' (págs. 91-94 del PDF; servicios a 500-750, 5.000-6.000, 11.500-12.000 km y luego cada 6.000 km o 6 meses), fila 'Drive chain' y pág. 112 (limpiar y lubricar cada 500 km); consultado el 28-nov-2026 <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "cadena-lubricar"
+  },
+  {
+   "que": "Pastillas tras",
+   "cuando": "Cada <b>6.000 km</b> o 0 años.",
+   "fuente": "Manual de usuario TVS Apache RTR 160 4V TFT (India, en inglés), 'Periodic Maintenance Schedule' (págs. 92-93 del PDF), fila 'Brake shoe / pad wear' (se inspecciona en los servicios de cada 6.000 km o 6 meses); consultado el 29-nov-2026 <span class=\"esq-s-ap\">Aproximado</span>",
+   "tarea": "pastillas-tras"
+  }
+ ],
+ "sujeta": {},
+ "v2": {
+  "grupos": [
+   {
+    "id": "rueda",
+    "nombre": "Rueda",
+    "piezas": [
+     "1",
+     "6",
+     "21",
+     "22",
+     "23",
+     "24",
+     "24A"
+    ],
+    "torn": [
+     {
+      "nombre": "Tuerca m14x1.5",
+      "corto": "Tuerca",
+      "ids": [
+       "2"
+      ],
+      "cant": 1
+     },
+     {
+      "nombre": "Tornillo m8x45s",
+      "corto": "Tornillo",
+      "ids": [
+       "3"
+      ],
+      "cant": 2
+     }
+    ],
+    "pasos": [
+     0
+    ]
+   },
+   {
+    "id": "eje",
+    "nombre": "Eje y tensores",
+    "piezas": [
+     "4",
+     "5",
+     "25",
+     "28"
+    ],
+    "torn": [
+     {
+      "nombre": "Arandela m8s",
+      "corto": "Arandela",
+      "ids": [
+       "26"
+      ],
+      "cant": 2
+     },
+     {
+      "nombre": "Arandela 21.6x32x3",
+      "corto": "Arandela",
+      "ids": [
+       "27"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     1
+    ]
+   },
+   {
+    "id": "freno",
+    "nombre": "Freno",
+    "piezas": [
+     "8"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillo disco freno trasero m8s",
+      "corto": "Tornillo",
+      "ids": [
+       "9"
+      ],
+      "cant": 3
+     }
+    ],
+    "pasos": [
+     2
+    ]
+   },
+   {
+    "id": "arrastre",
+    "nombre": "Arrastre (cadena, piñón y corona)",
+    "piezas": [
+     "10",
+     "12",
+     "13",
+     "14",
+     "16",
+     "18",
+     "19",
+     "20",
+     "29",
+     "30"
+    ],
+    "torn": [
+     {
+      "nombre": "Tuerca 10x1.25s",
+      "corto": "Tuerca",
+      "ids": [
+       "11"
+      ],
+      "cant": 4
+     },
+     {
+      "nombre": "Tornillo m10x1.25x35s",
+      "corto": "Tornillo",
+      "ids": [
+       "15"
+      ],
+      "cant": 4
+     },
+     {
+      "nombre": "Caucho porta sprocket",
+      "corto": "Caucho",
+      "ids": [
+       "17"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     3
+    ]
+   }
+  ],
+  "con3d": [],
+  "toqueExtra": [],
+  "inicio": "Piezas: rueda trasera"
+ }
+}

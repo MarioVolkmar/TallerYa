@@ -20,6 +20,9 @@
       {% if t.ultimo_km is not None %}Último: {{ t.ultimo_km|intcomma }} km · {{ t.ultima_fecha|date:"j M Y"|lower }}{% elif t.supuesto %}Contamos desde que la moto era nueva.{% elif t.estimado %}<span class="tarea-estimado">Estimado</span>: sin registro, contamos desde que la moto era nueva.{% else %}Sin registros todavía.{% endif %}
       {% if t.intervalo %} · {{ t.intervalo }}{% endif %}{% if t.tarea.fuente_intervalo %} · <span class="tarea-fuente" title="{{ t.tarea.fuente_intervalo }}">{% if t.tarea.intervalo_aproximado %}Aproximado{% else %}Según el manual{% if t.tarea.especificacion %}: {{ t.tarea.especificacion }}{% endif %}{% endif %}</span>{% endif %}
     </p>
+    {% if t.prediccion %}
+    <p class="parte-ayuda tarea-prediccion"><span class="tarea-prediccion-dato">{{ t.prediccion.texto }}</span> {{ t.prediccion.comparacion }}</p>
+    {% endif %}
 
     <div class="accion-grid">
       {% if t.por_que %}

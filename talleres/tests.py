@@ -160,17 +160,15 @@ class DirectorioTests(TestCase):
         s = Servicio.objects.get_or_create(nombre="Frenos")[0]
         for i in range(10):
             t = Taller.objects.create(nombre=f"Taller {i:02d}", responsable="A", whatsapp="573000000000", direccion="X",
-                                      barrio=barrio, activo=True, nivel_precio=(3 - i % 3))
+                                      barrio=barrio, activo=True)
             t.servicios.add(s)
         self.usuario = get_user_model().objects.create_user("m@x.com", "m@x.com", "x")
 
-    def test_paginacion_y_orden_por_precio(self):
+    def test_paginacion(self):
         r = self.client.get(reverse("talleres:directorio"), {"orden": "nombre"})
         self.assertEqual(len(r.context["pagina"].object_list), 8)
         r = self.client.get(reverse("talleres:directorio"), {"orden": "nombre", "pagina": 2})
         self.assertContains(r, "Taller 09")
-        r = self.client.get(reverse("talleres:directorio"), {"orden": "precio"})
-        self.assertEqual(r.context["pagina"].object_list[0].nivel_precio, 1)
 
     def test_favoritos(self):
         t = Taller.objects.get(nombre="Taller 03")

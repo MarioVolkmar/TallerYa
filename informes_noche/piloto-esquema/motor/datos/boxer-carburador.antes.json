@@ -328,26 +328,6 @@
    ]
   },
   {
-   "id": "5b",
-   "n": "5",
-   "anc": [
-    458,
-    210
-   ],
-   "et": [
-    60,
-    -30
-   ],
-   "vis": "exp",
-   "arte": "arteAnilloH",
-   "args": [
-    430,
-    210,
-    28,
-    1
-   ]
-  },
-  {
    "id": "17",
    "n": "17",
    "anc": [
@@ -599,15 +579,11 @@
  ],
  "pasos": [
   {
-   "t": "<b>Antes.</b> Motor frío, llave de gasolina en OFF y sin chispas cerca. Afloja la [[16|tapa]] y saca con el cable la [[12|cortina]], el [[17|resorte]] y la [[18|aguja]], sin doblarla. Al armar, revisa que nada gotee.",
+   "t": "<b>Antes.</b> Motor frío, llave de gasolina en OFF y sin chispas cerca. Afloja la [[16|tapa]] y saca con el cable la [[12|cortina]], el [[17|resorte]] y la [[18|aguja]], sin doblarla. Al armar, la cortina entra en su guía, el acelerador vuelve solo y nada gotea.",
    "m": {
     "16": [
      -280,
      -86
-    ],
-    "5b": [
-     -294,
-     -69
     ],
     "17": [
      -280,
@@ -624,11 +600,11 @@
    }
   },
   {
-   "t": "<b>Carburador fuera.</b> Suelta la manguera de gasolina sobre un trapo (sin chispas), el ducto del filtro y el [[14|conector del sensor]]. Quita los [[9|tornillos]]: el [[2|aislador]] y su [[3|o-ring]] quedan. Al armar, que no gotee.",
+   "t": "<b>Carburador fuera.</b> Suelta la manguera de gasolina sobre un trapo (sin chispas), el ducto del filtro y el [[14|conector del sensor]]. Quita los [[9|tornillos]]: el [[2|aislador]] y su [[3|o-ring]] quedan en el motor. Al armar, que no gotee.",
    "m": {
     "9": [
-     -26,
-     -99
+     -40,
+     -110
     ],
     "2": [
      -55,
@@ -678,7 +654,7 @@
     ],
     "20": [
      212,
-     -26
+     -50
     ]
    }
   },
@@ -696,7 +672,7 @@
    }
   },
   {
-   "t": "<b>Ajuste.</b> Cierra el [[7|tornillo de la mezcla]] contando las vueltas y anótalas antes de sacarlo. Al armar: mismas vueltas, empaques nuevos, sin fugas y ralentí a 1.300 rpm con el [[8|tornillo del ralentí]].",
+   "t": "<b>Ajuste.</b> Cierra el [[7|tornillo de la mezcla]] suave, sin forzar, contando las vueltas y anótalas antes de sacarlo. Al armar: mismas vueltas, empaques nuevos, sin fugas y ralentí a 1.300 rpm en caliente con el [[8|tornillo del ralentí]].",
    "m": {
     "7": [
      -51,
@@ -914,7 +890,7 @@
   "7": {
    "nombre": "Tornillo de la mezcla",
    "cat": "Tornillo Carburador · 1 pieza",
-   "que": "El tornillo con resorte del lado del motor, cerca del chiclé de alta.",
+   "que": "El tornillo pequeño con resorte en el costado del cuerpo: regula el aire del circuito de baja (el manual lo llama tornillo de aire).",
    "sirve": "Regula cuánta mezcla pasa en ralentí: al cerrarlo o abrirlo cambias qué tan rica queda la mezcla con la cortina casi cerrada.",
    "sintomas": [
     "El ralentí queda inestable después de una limpieza.",
@@ -1064,7 +1040,7 @@
    "que": "El chiclé de bronce con su difusor, debajo de la torre: el difusor es el tubo con huecos por donde entra la aguja.",
    "sirve": "Mide la gasolina que pasa con media y mucha aceleración: el orificio calibrado pone el tope.",
    "sintomas": [
-    "La moto se ahoga o no tiene fuerza arriba.",
+    "No tiene fuerza arriba y no pasa de cierta velocidad.",
     "Se apaga al abrir el acelerador de golpe."
    ],
    "fallas": [
@@ -1170,7 +1146,7 @@
   "12": {
    "nombre": "Cortina",
    "cat": "Cortina Carburador · 1 pieza",
-   "que": "El cilindro de acero que sube y baja dentro de la torre, colgado del cable del acelerador.",
+   "que": "El cilindro metálico que sube y baja dentro de la torre, colgado del cable del acelerador.",
    "sirve": "Abre y cierra el paso del aire: con ella dosificas la potencia. Lleva la aguja en el centro.",
    "sintomas": [
     "El acelerador se queda pegado o vuelve lento.",
@@ -1245,7 +1221,7 @@
    "decision": "cambia",
    "porque": "Roto no se repara: se pide solo o con el sensor completo.",
    "dif": "taller",
-   "cuando": "Revísalo si el testigo del motor prende.",
+   "cuando": "Revísalo si el testigo del motor prende (si tu versión lo trae) o la moto falla a media aceleración.",
    "arrastra": [
     "suelto → el encendido no sabe cuánto aceleras"
    ],
@@ -1295,7 +1271,7 @@
    "decision": "repara",
    "porque": "Un conector sucio se limpia; un cable pelado se cambia.",
    "dif": "taller",
-   "cuando": "Revísalo si el testigo del motor prende.",
+   "cuando": "Revísalo si el testigo del motor prende (si tu versión lo trae) o la moto falla al pasar baches.",
    "arrastra": [
     "conector sulfatado → la moto falla al acelerar"
    ],
@@ -1468,7 +1444,7 @@
    "nombre": "Aguja de la cortina",
    "cat": "Aguja Cortina Carburador · 1 pieza · también en el kit ref. 4 (kit del carburador, 36DU1206)",
    "que": "La aguja cónica que cuelga de la cortina y entra en el difusor. Arriba tiene ranuras para su seguro.",
-   "sirve": "Al subir con la cortina destapa más el chiclé: así la gasolina crece con el aire a media aceleración.",
+   "sirve": "Al subir con la cortina destapa más el difusor, encima del chiclé: así la gasolina crece con el aire a media aceleración.",
    "sintomas": [
     "La moto tironea a media aceleración.",
     "Humo negro o consumo alto."
@@ -1627,7 +1603,7 @@
    "sirve": "Suben con la gasolina y cierran la aguja de corte: guardan el nivel siempre igual.",
    "sintomas": [
     "La taza rebosa.",
-    "La moto se apaga en subidas largas."
+    "La moto se ahoga, la bujía sale negra y el consumo sube."
    ],
    "fallas": [
     [
@@ -1698,7 +1674,7 @@
     ],
     [
      "21",
-     "La flota ya no alcanza a cerrar: la taza rebosa."
+     "Aunque la flota suba y empuje, la aguja rayada no sella: la taza rebosa."
     ],
     [
      "5",
@@ -1715,7 +1691,7 @@
     ],
     [
      "3",
-     "Entra aire sin pasar por el carburador."
+     "Aunque el o-ring esté nuevo, el aire entra por la grieta del aislador sin pasar por el carburador."
     ],
     [
      "7",
@@ -1732,7 +1708,7 @@
    "tarea": "filtro-aire"
   },
   {
-   "que": "Bujia",
+   "que": "Bujía",
    "cuando": "Cada <b>30.000 km</b>.",
    "fuente": "Owner's Manual Bajaj CT 100 / CT 110 BS VI, Bajaj Auto India, cuadro de mantenimiento, fila 8 'Spark plug clean & check gap' (CL,A a los 10.000 y 20.000 km; R a los 30.000); consultado el 14-nov-2026 <span class=\"esq-s-ap\">Aproximado</span>",
    "tarea": "bujia"
@@ -1773,7 +1749,6 @@
     "corto": "Cortina",
     "piezas": [
      "16",
-     "5b",
      "17",
      "12",
      "18"
@@ -1783,8 +1758,8 @@
      0
     ],
     "marca": [
-     430,
-     178
+     362,
+     204
     ]
    },
    {
@@ -1923,7 +1898,9 @@
    "18",
    "10"
   ],
-  "toqueExtra": [],
+  "toqueExtra": [
+   "20"
+  ],
   "inicio": "Piezas del carburador"
  },
  "carcasas": [
@@ -2030,7 +2007,7 @@
  "pendientes": [
   "Número del chiclé de alta y del boquerel de baja, vueltas del tornillo de la mezcla y nivel de la flota: sin manual de servicio de la Boxer CT100.",
   "Función exacta del imán 13 («imán swiche gato lateral» en el catálogo) y del cable 14: sin dato en el manual.",
-  "La taza va dibujada aparte (número 1, parte del carburador completo); el plano no le da número propio.",
+  "El o-ring de la tapa (parte del kit 5) no se dibuja aparte: lo nombra la ficha 5. La taza va dibujada aparte (número 1, parte del carburador completo); el plano no le da número propio, y por eso el grupo «Cuerpo y taza» lista el 1 dos veces.",
   "El extractor de catálogo no reconoce la fig. 16 por el «(TEC-S1D)» del título; se agregó con un parser del scratchpad."
  ]
 }

@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% load seo %}
+{% load seo static %}
 {% block title %}{{ lam.nombre }} de la {{ moto }}: despiece y cómo funciona · TallerYa{% endblock %}
 {% block seo %}{% with t=lam.nombre|add:" de la "|add:moto|add:": despiece y cómo funciona · TallerYa" %}{% seo titulo=t descripcion=seo_desc %}{% endwith %}{% endblock %}
 {% block content %}
@@ -8,50 +8,70 @@
   <p class="etiqueta">Despiece · {{ moto }} · {{ lam.sistema }}</p>
   <h1 class="titulo text-4xl md:text-5xl mt-3">{{ lam.nombre }} <span class="text-lava">de la {{ moto }}</span></h1>
 
-  <div class="dp-ficha">
-    <figure class="dp-dibujo">
-      <img src="{{ lam.imagen }}" alt="Dibujo del despiece: {{ lam.nombre|lower }} de la {{ moto }}, con el número de cada pieza" width="640" height="640">
-      <figcaption>Dibujo propio de TallerYa. Los números corresponden a la lista de piezas.</figcaption>
+  <div class="dc" data-dc>
+    <figure class="dc-dibujo">
+      <div class="dc-lienzo" data-dc-lienzo>
+        <img src="{{ lam.imagen }}" alt="Despiece: {{ lam.nombre|lower }} de la {{ moto }}" width="640" height="640" fetchpriority="high">
+        <svg class="dc-lineas" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">{% for p in piezas %}{% if p.pos and p.pos.ax != p.pos.x %}<line data-ref="{{ p.ref }}" x1="{{ p.pos.x }}" y1="{{ p.pos.y }}" x2="{{ p.pos.ax }}" y2="{{ p.pos.ay }}" vector-effect="non-scaling-stroke"/>{% endif %}{% endfor %}{% for p in tornilleria %}{% if p.pos and p.pos.ax != p.pos.x %}<line data-ref="{{ p.ref }}" x1="{{ p.pos.x }}" y1="{{ p.pos.y }}" x2="{{ p.pos.ax }}" y2="{{ p.pos.ay }}" vector-effect="non-scaling-stroke"/>{% endif %}{% endfor %}</svg>
+        {% for p in piezas %}{% if p.pos %}<a class="dc-num" href="#pieza-{{ p.ref }}" data-ref="{{ p.ref }}" style="left:{{ p.pos.x }}%;top:{{ p.pos.y }}%" data-ax="{{ p.pos.ax }}" data-ay="{{ p.pos.ay }}" aria-label="{{ p.ref }}. {{ p.nombre }}">{{ p.ref }}</a>{% endif %}{% endfor %}
+        {% for p in tornilleria %}{% if p.pos %}<a class="dc-num{% if p.pos.ax == p.pos.x %} dc-num-t{% endif %}" href="#pieza-{{ p.ref }}" data-ref="{{ p.ref }}" style="left:{{ p.pos.x }}%;top:{{ p.pos.y }}%" data-ax="{{ p.pos.ax }}" data-ay="{{ p.pos.ay }}" aria-label="{{ p.ref }}. {{ p.nombre }}">{{ p.ref }}</a>{% endif %}{% endfor %}
+        <span class="dc-anillo" data-dc-anillo hidden></span>
+        {% if esquema %}<a class="boton-funciona" href="{% url 'garaje:despiece_esquema' d.slug esquema.slug %}" data-nombre="{{ lam.nombre }}" aria-haspopup="dialog"><span aria-hidden="true">▶</span> Cómo funciona</a>{% endif %}
+      </div>
+      <figcaption>Dibujo propio de TallerYa.</figcaption>
     </figure>
-    <section aria-labelledby="dp-piezas">
-      <h2 class="dp-marca-titulo" id="dp-piezas">Piezas ({{ lam.partes|length }})</h2>
-      <ol class="dp-piezas">
-        {% for p in lam.partes %}<li><span class="dp-ref">{{ p.ref }}</span><span>{{ p.nombre }}{% if p.cantidad > 1 %} <small>×{{ p.cantidad }}</small>{% endif %}{% if p.ayuda %}<small class="dp-ayuda">{{ p.ayuda }}</small>{% endif %}</span></li>{% endfor %}
-      </ol>
+    <section class="dc-lista" aria-labelledby="dp-piezas">
+      <h2 class="dp-marca-titulo" id="dp-piezas">Piezas <span class="dc-cuenta">{{ lam.partes|length }}</span></h2>
+      <ol class="dc-piezas">{% for p in piezas %}{% include "garaje/despiece_publico/_pieza.html" %}{% endfor %}</ol>
+      {% if tornilleria %}
+      <details class="dc-grupo">
+        <summary>Tornillería y empaques <span class="seccion-dato">{{ tornilleria|length }}</span></summary>
+        <ol class="dc-piezas">{% for p in tornilleria %}{% include "garaje/despiece_publico/_pieza.html" %}{% endfor %}</ol>
+      </details>
+      {% endif %}
     </section>
   </div>
 
-  {% if lam.guias %}
-  <section class="dp-guias" aria-labelledby="dp-guias">
-    <h2 class="dp-marca-titulo" id="dp-guias">Qué hace cada pieza y cuándo revisarla</h2>
-    {% for g in lam.guias %}
-    <details class="dp-guia"{% if forloop.first %} open{% endif %}>
-      <summary><span class="dp-guia-nombre">{{ g.nombre }}</span>{% if g.dificultad_texto %}<span class="dp-dificultad dp-{{ g.dificultad|default:'taller' }}">{{ g.dificultad_texto }}</span>{% endif %}</summary>
-      <p>{{ g.que_hace }}</p>
-      {% if g.cada_cuanto %}<p><strong>Cada cuánto:</strong> {{ g.cada_cuanto }}</p>{% endif %}
-      {% if g.senales %}<p class="dp-sub">Señales de que está fallando</p><ul>{% for s in g.senales %}<li>{{ s }}</li>{% endfor %}</ul>{% endif %}
-      {% if g.tips %}<p class="dp-sub">Consejos</p><ul>{% for s in g.tips %}<li>{{ s }}</li>{% endfor %}</ul>{% endif %}
-      {% if g.slug %}<p class="mt-4"><a class="dp-moto" href="{% url 'garaje:despiece_pieza' d.slug g.slug %}">Abrir la página de esta pieza</a></p>{% endif %}
-    </details>
-    {% endfor %}
-  </section>
-  {% endif %}
-
   <aside class="dp-cta">
-    <p><strong>¿Necesitas revisar el {{ lam.nombre|lower }}?</strong> Encuentra talleres en Medellín que trabajan {{ d.linea.marca }}.</p>
+    <p><strong>¿Hay que revisarlo?</strong> Talleres en Medellín que trabajan {{ d.linea.marca }}.</p>
     <a href="{% url 'talleres:directorio' %}?marca={{ d.linea.marca_id }}" class="btn btn-lava text-xs px-6 py-3">Ver talleres {{ d.linea.marca }}</a>
   </aside>
 
-  {% if vecinas %}
-  <nav class="dp-vecinas" aria-label="Más de {{ lam.sistema|lower }}">
-    <h2 class="dp-marca-titulo">Más de {{ lam.sistema|lower }}</h2>
-    <ul class="dp-motos">{% for l in vecinas %}<li><a href="{% url 'garaje:despiece_sistema' d.slug l.slug %}" class="dp-moto">{{ l.nombre }}</a></li>{% endfor %}</ul>
+  {% if anterior or siguiente %}
+  <nav class="dp-pasos" aria-label="Dibujo anterior y siguiente">
+    {% if anterior %}<a class="dp-paso" href="{% url 'garaje:despiece_sistema' d.slug anterior.slug %}" rel="prev">
+      <span class="dp-paso-flecha" aria-hidden="true">‹</span>
+      <img src="{{ anterior.imagen }}" alt="" width="72" height="72" loading="lazy">
+      <span class="dp-paso-texto"><small>Anterior</small>{{ anterior.nombre }}</span>
+    </a>{% endif %}
+    {% if siguiente %}<a class="dp-paso dp-paso-sig" href="{% url 'garaje:despiece_sistema' d.slug siguiente.slug %}" rel="next">
+      <span class="dp-paso-texto"><small>Siguiente</small>{{ siguiente.nombre }}</span>
+      <img src="{{ siguiente.imagen }}" alt="" width="72" height="72" loading="lazy">
+      <span class="dp-paso-flecha" aria-hidden="true">›</span>
+    </a>{% endif %}
   </nav>
   {% endif %}
-  <nav class="dp-pasos" aria-label="Otros sistemas">
-    {% if anterior %}<a href="{% url 'garaje:despiece_sistema' d.slug anterior.slug %}"><span aria-hidden="true">←</span> {{ anterior.nombre }}</a>{% else %}<span></span>{% endif %}
-    {% if siguiente %}<a href="{% url 'garaje:despiece_sistema' d.slug siguiente.slug %}">{{ siguiente.nombre }} <span aria-hidden="true">→</span></a>{% endif %}
-  </nav>
 </article>
+{# Ventana «Ver más» de una pieza: despiece-conjunto.js la llena con la página de la pieza (sin JS, el enlace lleva a ella) #}
+<dialog id="dc-modal" class="dialogo-eliminar dialogo-registrar dx-falla" aria-labelledby="dc-modal-titulo">
+  <div class="dx-cuerpo">
+    <div class="dx-cabeza">
+      <div>
+        <p class="etiqueta">Pieza · {{ moto }}</p>
+        <h2 class="titulo text-2xl mt-1" id="dc-modal-titulo"></h2>
+      </div>
+      <button type="button" class="dx-cerrar" data-cierra-dialogo aria-label="Cerrar">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="dc-modal-info" data-dc-info aria-live="polite"></div>
+    <div class="dx-pie">
+      <a href="{% url 'talleres:directorio' %}?marca={{ d.linea.marca_id }}" class="btn btn-lava text-xs px-6 py-3">Ver talleres {{ d.linea.marca }}</a>
+      <a class="btn btn-borde text-xs px-6 py-3" href="#" data-dc-funciona hidden>Ver cómo funciona</a>
+    </div>
+  </div>
+</dialog>
+<script src="{% static 'garaje/js/despiece-conjunto.js' %}" defer></script>
+{% if esquema %}<script src="{% static 'garaje/js/esquema-abrir.js' %}" defer></script>{% endif %}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Despiece","item":"{{ request.scheme }}://{{ request.get_host }}{% url 'garaje:despiece_indice' %}"},{"@type":"ListItem","position":2,"name":"{{ moto|escapejs }}","item":"{{ request.scheme }}://{{ request.get_host }}{{ d.url_publica }}"},{"@type":"ListItem","position":3,"name":"{{ lam.nombre|escapejs }}"}]}</script>
 {% endblock %}

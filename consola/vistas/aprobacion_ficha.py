@@ -45,7 +45,7 @@ def _ficha(tipo, pk):
                  ("Horario", t.horario), ("24 horas", "Sí" if t.abierto_24h else ""),
                  ("Servicios", ", ".join(s.nombre for s in t.servicios.all())),
                  ("Marcas", "Multimarca" if t.multimarca else ", ".join(m.nombre for m in t.marcas.all())),
-                 ("Descripción", t.descripcion), ("Rango de precios", t.get_nivel_precio_display() if t.nivel_precio else ""),
+                 ("Descripción", t.descripcion),
                  ("Precios cargados", "; ".join(precios)), ("Origen del alta", t.get_origen_alta_display()),
                  ("Aprobó su ficha", f"{t.aprobado_por_taller:%d/%m/%Y %H:%M}" if t.aprobado_por_taller else "")]
         return t, t.nombre, datos, _fotos(t.foto, *[f.imagen for f in t.fotos.all()])

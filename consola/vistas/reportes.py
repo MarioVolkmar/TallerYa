@@ -4,6 +4,7 @@ from datetime import date
 
 from django.db.models import Q, Sum
 from django.shortcuts import get_object_or_404
+from django.utils import timezone
 
 from talleres.models import EventoDiario, Taller
 
@@ -69,6 +70,7 @@ def _detalle_mecanico(request, pk):
                (CodigoCupon.objects.filter(canjeado_mecanico=m, canjeado_en__date__gte=desde), "canjeado_en", "canjes"))
     for qs, campo, col in fuentes:
         for e in qs.values_list(campo, flat=True):
+            e = timezone.localtime(e)  # el mes en hora de Colombia, no en UTC (de noche ya es el mes siguiente)
             d = acum.setdefault((e.year, e.month), {})
             d[col] = d.get(col, 0) + 1
     cols = ("solicitudes", "resenas", "descuentos", "canjes")

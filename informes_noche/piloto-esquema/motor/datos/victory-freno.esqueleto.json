@@ -1,0 +1,624 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · lámina 30",
+  "titulo": "Bomba de freno - caliper delantero · victory-one",
+  "aviso": "Prototipo local. Dibujos propios."
+ },
+ "visor": {
+  "titulo": "Bomba de freno - caliper delantero",
+  "sub": "Lámina 30 · 10 piezas"
+ },
+ "textos": {
+  "pestanasAria": "Vistas de la lámina",
+  "laminaAria": "Dibujo de la lámina 30",
+  "introFunciona": "",
+  "introCadenas": "",
+  "introCuando": ""
+ },
+ "pie": "",
+ "encuadreArmado": [
+  0,
+  0,
+  900,
+  700
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 470 560",
+  "vbEscritorio": "0 0 900 320",
+  "pasos": []
+ },
+ "fuentes": {
+  "seguro": [],
+  "aproximado": [],
+  "lista": []
+ },
+ "comun": {
+  "atras": [
+   0.5,
+   -0.32
+  ],
+  "colores": {}
+ },
+ "lamina": "victory-freno",
+ "moto": "victory-one",
+ "figura": 30,
+ "catalogo": "victory-one",
+ "intervalos": "victory_one",
+ "arte": "victory-freno",
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10"
+ ],
+ "nombres": {
+  "1": "Freno delantero completo",
+  "2": "Pastas freno del",
+  "3": "Tapon",
+  "4": "Pin",
+  "5": "Tornillo 8×25",
+  "6": "Bomba freno delantero",
+  "7": "Caliper delantero",
+  "8": "Manguera freno delantero",
+  "9": "Leva freno delantero",
+  "10": "Switch freno delantero"
+ },
+ "ordenChips": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10"
+ ],
+ "ocultas": [],
+ "piezas": [
+  {
+   "id": "1",
+   "n": "1",
+   "anc": [
+    70,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "anc": [
+    210,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "anc": [
+    270,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "anc": [
+    210,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "pasador",
+   "p": {
+    "r": 4,
+    "largo": 28,
+    "x": 210,
+    "y": 145
+   }
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "anc": [
+    210,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 10,
+    "largo": 40,
+    "d": 10,
+    "x": 210,
+    "y": 200
+   }
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "anc": [
+    270,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "anc": [
+    350,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "anc": [
+    410,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm",
+   "comun": "manguera",
+   "p": {
+    "g": 9,
+    "puntos": [
+     [
+      0,
+      0
+     ],
+     [
+      40,
+      20
+     ],
+     [
+      80,
+      20
+     ]
+    ],
+    "x": 410,
+    "y": 90
+   }
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "anc": [
+    350,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "anc": [
+    410,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  }
+ ],
+ "pasos": [
+  {
+   "t": "<b>Freno delantero completo.</b> (texto del paso)",
+   "m": {
+    "1": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Pastas freno del.</b> (texto del paso)",
+   "m": {
+    "2": [
+     0,
+     0
+    ],
+    "3": [
+     0,
+     0
+    ],
+    "4": [
+     0,
+     0
+    ],
+    "6": [
+     0,
+     0
+    ],
+    "5": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Caliper delantero.</b> (texto del paso)",
+   "m": {
+    "7": [
+     0,
+     0
+    ],
+    "8": [
+     0,
+     0
+    ],
+    "9": [
+     0,
+     0
+    ],
+    "10": [
+     0,
+     0
+    ]
+   }
+  }
+ ],
+ "textoArmado": "",
+ "fichas": {
+  "1": {
+   "nombre": "Freno delantero completo",
+   "cat": "Freno delantero completo · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo victory-one, fig. 30."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "XGE56010A0B03"
+  },
+  "2": {
+   "nombre": "Pastas freno del",
+   "cat": "Pastas freno del · 2 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo victory-one, fig. 30."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "RHB56520A0A00"
+  },
+  "3": {
+   "nombre": "Tapon",
+   "cat": "Tapon · 2 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo victory-one, fig. 30."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "XIF56551A0A00"
+  },
+  "4": {
+   "nombre": "Pin",
+   "cat": "Pin · 2 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo victory-one, fig. 30."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "XIF56552A0A00"
+  },
+  "5": {
+   "nombre": "Tornillo 8×25",
+   "cat": "Tornillo 8×25 · 2 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo victory-one, fig. 30."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "Q1840825F37"
+  },
+  "6": {
+   "nombre": "Bomba freno delantero",
+   "cat": "Bomba freno delantero · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo victory-one, fig. 30."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "XIF56400A1A00"
+  },
+  "7": {
+   "nombre": "Caliper delantero",
+   "cat": "Caliper delantero · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo victory-one, fig. 30."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "XIF56500A1A00"
+  },
+  "8": {
+   "nombre": "Manguera freno delantero",
+   "cat": "Manguera freno delantero · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo victory-one, fig. 30."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "XGE56700A0A00"
+  },
+  "9": {
+   "nombre": "Leva freno delantero",
+   "cat": "Leva freno delantero · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo victory-one, fig. 30."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "XIF47511A0B01"
+  },
+  "10": {
+   "nombre": "Switch freno delantero",
+   "cat": "Switch freno delantero · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo victory-one, fig. 30."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "XIF35310A0A00"
+  }
+ },
+ "cadenas": [],
+ "cuando": [
+  {
+   "que": "Pastillas del",
+   "cuando": "Cada <b>5.000 km</b>.",
+   "fuente": "Manual de garantía y mantenimiento Victory ONE MP, Auteco (sep-2025), https://media.autecomobility.com/recursos/pdf/manuales/manuales-combustion-septiembre-2025/Manual-de-garantia-y-mantenimiento-ONE-MP.pdf, tabla p. 41, 'Bandas y pastillas de freno'; consultado el 29-nov-2026 <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "pastillas-del"
+  },
+  {
+   "que": "Liquido frenos",
+   "cuando": "Cada <b>20.000 km</b>.",
+   "fuente": "Manual de garantía y mantenimiento Victory ONE MP, Auteco (sep-2025), https://media.autecomobility.com/recursos/pdf/manuales/manuales-combustion-septiembre-2025/Manual-de-garantia-y-mantenimiento-ONE-MP.pdf, tabla p. 42; consultado el 29-nov-2026 <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "liquido-frenos"
+  }
+ ],
+ "sujeta": {},
+ "v2": {
+  "grupos": [
+   {
+    "id": "freno-delanter",
+    "nombre": "Freno delantero completo",
+    "piezas": [
+     "1"
+    ],
+    "torn": [],
+    "pasos": [
+     0
+    ]
+   },
+   {
+    "id": "pastas-freno-d",
+    "nombre": "Pastas freno del",
+    "piezas": [
+     "2",
+     "3",
+     "4",
+     "6"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillo 8×25s",
+      "corto": "Tornillo",
+      "ids": [
+       "5"
+      ],
+      "cant": 2
+     }
+    ],
+    "pasos": [
+     1
+    ]
+   },
+   {
+    "id": "caliper-delant",
+    "nombre": "Caliper delantero",
+    "piezas": [
+     "7",
+     "8",
+     "9",
+     "10"
+    ],
+    "torn": [],
+    "pasos": [
+     2
+    ]
+   }
+  ],
+  "con3d": [],
+  "toqueExtra": [],
+  "inicio": "Piezas: bomba de freno - caliper delantero"
+ }
+}

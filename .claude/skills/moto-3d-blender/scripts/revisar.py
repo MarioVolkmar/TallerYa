@@ -4,7 +4,7 @@
 # placa, luces con emisivo (faro, stop y 4 direccionales), modo «modelo completo», nombres únicos y gltf-transform validate.
 import sys, os, json, subprocess, numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import glbio
+import glbio, eje_rueda
 
 ruta = sys.argv[1]; g, ms = glbio.mallas(ruta)
 fallas, avisos = [], []
@@ -65,10 +65,11 @@ for lado in ("del", "tras"):
     print(f"rueda {lado}: borde de la llanta {rb.min():.3f}-{rb.max():.3f} (redondez {redondez*1000:.1f} mm)  vértices fuera del radio {sobra}")
     if redondez > 0.008: falla(f"rueda {lado}: la llanta no es redonda alrededor del pivote ({redondez*1000:.0f} mm): pivote descentrado o restos pegados")
     if sobra: falla(f"rueda {lado}: {sobra} vértices del nodo que gira por fuera de la llanta (restos de otra pieza)")
-    # Eje real: normal del plano de la llanta (PCA). El visor gira sobre z: inclinado, la rueda cabecea al girar.
-    c0 = p_ - p_.mean(0); n_ = np.linalg.svd(c0, full_matrices=False)[2][2]; incl = float(np.degrees(np.arccos(min(1, abs(n_[2])))))
+    # Eje real: plano de los centros por sector de la llanta (eje_rueda.plano_sectores; el PCA de la malla entera daba
+    # 2-4° falsos en ruedas rectas con huecos, 29-nov-2026). El visor gira sobre z: inclinado, la rueda cabecea al girar.
+    incl = eje_rueda.plano_sectores(p_, e)[2]
     print(f"rueda {lado}: eje real inclinado {incl:.2f}° respecto a z")
-    if incl > 1.5: falla(f"rueda {lado}: el eje real de la llanta está inclinado {incl:.1f}° (el visor gira sobre z: cabecea)")
+    if incl > 1.0: falla(f"rueda {lado}: el eje real de la llanta está inclinado {incl:.1f}° (el visor gira sobre z: cabecea)")
     # Todo lo que gira debe ser de revolución (un hueco o un bulto da vueltas a la vista): llanta, rin y disco
     for m in vis:
         if m["extras"].get("rueda") != lado: continue

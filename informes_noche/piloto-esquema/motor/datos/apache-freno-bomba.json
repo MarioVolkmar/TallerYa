@@ -1,0 +1,2211 @@
+{
+ "lamina": "apache-freno-bomba",
+ "moto": "crypton-bf24",
+ "figura": 28,
+ "catalogo": "crypton-bf24",
+ "intervalos": "yamaha_crypton_fi_115",
+ "arte": "apache-freno-bomba",
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · Crypton FI 115 · fig. 28",
+  "titulo": "Bomba del freno delantero · Yamaha Crypton FI 115",
+  "aviso": "Prototipo local. Dibujos propios; números de la figura 28 del catálogo Crypton FI 115 (BF24). El freno trasero es de tambor (cable): no lleva bomba."
+ },
+ "visor": {
+  "titulo": "Bomba, manguera y líquido",
+  "sub": "Figura 28 · 17 números · visto desde el asiento"
+ },
+ "textos": {
+  "pestanasAria": "Qué ver de la bomba de freno",
+  "laminaAria": "Dibujo de la bomba del freno delantero de la Crypton FI 115 en el manubrio derecho, con su manigueta, su interruptor y la manguera que baja al cáliper. Cada número abre la ficha de su pieza.",
+  "introFunciona": "Lo que pasa dentro de la bomba cuando aprietas la manigueta, en siete pasos. La bomba aparece cortada por la mitad.",
+  "introCadenas": "En el freno hidráulico una falla lleva a otra. Toca un número para ver la pieza en el dibujo.",
+  "introCuando": "Plazos del manual de tu moto."
+ },
+ "pie": "TallerYa · piloto de esquema · 28-nov-2026 · solo local",
+ "refsFigura": [
+  "20",
+  "22",
+  "21",
+  "x4",
+  "14",
+  "1",
+  "10",
+  "9",
+  "8",
+  "23",
+  "12",
+  "15",
+  "7",
+  "16",
+  "17",
+  "13",
+  "18"
+ ],
+ "encuadreArmado": [
+  460,
+  -20,
+  640,
+  497.8
+ ],
+ "radioToqueMin": 9,
+ "piezas": [
+  {
+   "id": "1",
+   "n": "1",
+   "arte": "arteKit",
+   "args": [
+    1
+   ],
+   "anc": [
+    780,
+    138
+   ],
+   "et": [
+    30,
+    -60
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "14",
+   "n": "14",
+   "arte": "arteBomba",
+   "args": [
+    1
+   ],
+   "anc": [
+    760,
+    137
+   ],
+   "et": [
+    -80,
+    93
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "arte": "arteDiafragma",
+   "args": [
+    1
+   ],
+   "anc": [
+    730,
+    71
+   ],
+   "et": [
+    -70,
+    4
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "23",
+   "n": "23",
+   "arte": "artePlaca",
+   "args": [
+    1
+   ],
+   "anc": [
+    774,
+    55
+   ],
+   "et": [
+    -74,
+    0
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "arte": "arteTapa",
+   "args": [
+    1
+   ],
+   "anc": [
+    744,
+    63
+   ],
+   "et": [
+    16,
+    -41
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "comun": "tornillo",
+   "p": {
+    "x": 720,
+    "y": 60,
+    "cabeza": 6,
+    "largo": 14,
+    "d": 5,
+    "copias": [
+     [
+      66,
+      0
+     ]
+    ]
+   },
+   "anc": [
+    720,
+    60
+   ],
+   "et": [
+    -60,
+    -30
+   ],
+   "vis": "arm",
+   "chica": 1
+  },
+  {
+   "id": "12",
+   "n": "12",
+   "arte": "arteAbrazadera",
+   "args": [
+    1
+   ],
+   "anc": [
+    770,
+    197
+   ],
+   "et": [
+    0,
+    73
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "13",
+   "n": "13",
+   "comun": "tornillo",
+   "p": {
+    "x": 748,
+    "y": 191,
+    "cabeza": 7,
+    "largo": 30,
+    "d": 7,
+    "copias": [
+     [
+      44,
+      0
+     ]
+    ]
+   },
+   "anc": [
+    748,
+    191
+   ],
+   "et": [
+    112,
+    79
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "17",
+   "n": "17",
+   "arte": "arteInterruptor",
+   "args": [
+    1
+   ],
+   "anc": [
+    816,
+    172
+   ],
+   "et": [
+    134,
+    18
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "18",
+   "n": "18",
+   "comun": "tornillo",
+   "p": {
+    "x": 826,
+    "y": 172,
+    "cabeza": 4,
+    "brida": 5,
+    "largo": 12,
+    "d": 4
+   },
+   "anc": [
+    826,
+    172
+   ],
+   "et": [
+    124,
+    108
+   ],
+   "vis": "arm",
+   "chica": 1
+  },
+  {
+   "id": "16",
+   "n": "16",
+   "comun": "tuerca",
+   "p": {
+    "x": 830,
+    "y": 129,
+    "r": 7,
+    "alto": 6
+   },
+   "anc": [
+    830,
+    129
+   ],
+   "et": [
+    30,
+    40
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "15",
+   "n": "15",
+   "arte": "arteManigueta",
+   "args": [
+    1
+   ],
+   "anc": [
+    920,
+    125
+   ],
+   "et": [
+    40,
+    -80
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "comun": "tornillo",
+   "p": {
+    "x": 830,
+    "y": 129,
+    "cabeza": 7,
+    "largo": 30,
+    "d": 6
+   },
+   "anc": [
+    830,
+    129
+   ],
+   "et": [
+    30,
+    -99
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "20",
+   "n": "20",
+   "arte": "arteManguera1",
+   "anc": [
+    602,
+    285
+   ],
+   "et": [
+    88,
+    40
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "21a",
+   "n": "21",
+   "comun": "arandela",
+   "p": {
+    "x": 686,
+    "y": 139,
+    "copias": [
+     [
+      6,
+      -10
+     ]
+    ],
+    "r": 11,
+    "ri": 5.5,
+    "e": 2,
+    "material": "cobre",
+    "lado": "#6b3d1e"
+   },
+   "anc": [
+    686,
+    139
+   ],
+   "et": [
+    -43.0,
+    34
+   ],
+   "vis": "exp",
+   "chica": 1
+  },
+  {
+   "id": "22a",
+   "n": "22",
+   "comun": "tornillo",
+   "p": {
+    "x": 686,
+    "y": 139,
+    "cabeza": 9,
+    "largo": 26,
+    "d": 10
+   },
+   "anc": [
+    686,
+    139
+   ],
+   "et": [
+    -86,
+    -14
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "21b",
+   "n": "21",
+   "comun": "arandela",
+   "p": {
+    "x": 668,
+    "y": 430,
+    "copias": [
+     [
+      6,
+      -10
+     ]
+    ],
+    "r": 11,
+    "ri": 5.5,
+    "e": 2,
+    "material": "cobre",
+    "lado": "#6b3d1e"
+   },
+   "anc": [
+    668,
+    430
+   ],
+   "et": [
+    30.0,
+    34
+   ],
+   "vis": "exp",
+   "chica": 1
+  },
+  {
+   "id": "22b",
+   "n": "22",
+   "comun": "tornillo",
+   "p": {
+    "x": 668,
+    "y": 430,
+    "cabeza": 9,
+    "largo": 26,
+    "d": 10
+   },
+   "anc": [
+    668,
+    430
+   ],
+   "et": [
+    60,
+    -28
+   ],
+   "vis": "exp"
+  }
+ ],
+ "nombres": {
+  "14": "Bomba del freno",
+  "1": "Kit de reparación de la bomba",
+  "9": "Tapa del depósito",
+  "23": "Soporte del diafragma",
+  "10": "Diafragma del depósito",
+  "8": "Tornillos de la tapa",
+  "15": "Manigueta del freno",
+  "7": "Perno de la manigueta",
+  "16": "Tuerca de la manigueta",
+  "12": "Abrazadera de la bomba",
+  "13": "Tornillos de la abrazadera",
+  "17": "Interruptor de la luz de freno",
+  "18": "Tornillo del interruptor",
+  "20": "Manguera del freno",
+  "22": "Pernos de unión",
+  "21": "Arandelas de cobre",
+  "liquido": "Líquido de frenos DOT 4"
+ },
+ "ocultas": [
+  "1",
+  "23",
+  "10",
+  "16"
+ ],
+ "ordenChips": [
+  "14",
+  "1",
+  "9",
+  "23",
+  "10",
+  "8",
+  "15",
+  "7",
+  "16",
+  "12",
+  "13",
+  "17",
+  "18",
+  "20",
+  "22",
+  "21"
+ ],
+ "textoArmado": "<b>Armado.</b> Así ves el manubrio desde el asiento: la bomba va a la derecha, con la manigueta adelante, y de ella baja la manguera al cáliper delantero. Lo de adentro de la bomba no se ve: elige «Transparente» o tócalo en la lista.",
+ "pasos": [
+  {
+   "t": "<b>Tapa del depósito.</b> Quitas carenado del manubrio, faro e instrumentos (otra lámina) y dejas el manubrio recto; trapo sobre la pintura: el líquido la mancha. Salen dos tornillos, tapa, soporte y diafragma; sacas el líquido con jeringa o purgando.",
+   "m": {
+    "8": [
+     0,
+     -160
+    ],
+    "9": [
+     19,
+     -137
+    ],
+    "23": [
+     17,
+     -102
+    ],
+    "10": [
+     18,
+     -39
+    ]
+   }
+  },
+  {
+   "t": "<b>Unión de la manguera.</b> Con el depósito vacío y un trapo debajo, sueltas el perno hueco: salen el perno y sus dos arandelas de cobre. Tapa la punta de la manguera con una bolsa. Al armar: arandelas nuevas y 26 N·m.",
+   "m": {
+    "22a": [
+     -10,
+     -63
+    ],
+    "21a": [
+     -14,
+     -29
+    ]
+   }
+  },
+  {
+   "t": "<b>Manigueta.</b> Primero la tuerca de abajo, después el perno, y la manigueta sale hacia adelante. Al armar: grasa en el perno y tuerca autoblocante nueva a 7 N·m.",
+   "m": {
+    "16": [
+     10,
+     60
+    ],
+    "7": [
+     0,
+     -70
+    ],
+    "15": [
+     60,
+     -20
+    ]
+   }
+  },
+  {
+   "t": "<b>Interruptor de la luz de freno.</b> Desconectas el cable, sueltas su tornillo y sale. Al armar, prueba que la luz prenda apenas aprietas la manigueta.",
+   "m": {
+    "18": [
+     60,
+     40
+    ],
+    "17": [
+     40,
+     26
+    ]
+   }
+  },
+  {
+   "t": "<b>Abrazadera y bomba.</b> Sueltas los dos tornillos allen de la abrazadera y la bomba sale del manubrio. Al montarla: la marca «UP» de la abrazadera hacia arriba, 11 N·m y primero el tornillo de arriba.",
+   "m": {
+    "13": [
+     13,
+     76
+    ],
+    "12": [
+     23,
+     31
+    ],
+    "14": [
+     11,
+     -18
+    ],
+    "1": [
+     0,
+     -20
+    ]
+   }
+  },
+  {
+   "t": "<b>Kit de adentro.</b> En el banco: quitas el guardapolvo y el seguro, y salen pistón, copas y resorte. El kit va completo y nuevo, lubricado con líquido de frenos DOT 4 nuevo. Al terminar, con la bomba montada: llenar y purgar.",
+   "m": {
+    "1": [
+     120,
+     38
+    ]
+   }
+  },
+  {
+   "t": "<b>Manguera al cáliper.</b> Sueltas la unión en el cáliper (lámina del freno delantero, fig. 25) y la manguera sale. Tapa las puntas para que no entre mugre. Al armar: arandelas nuevas, 26 N·m y purgar.",
+   "m": {
+    "22b": [
+     40,
+     30
+    ],
+    "21b": [
+     -10,
+     20
+    ],
+    "20": [
+     11,
+     -22
+    ]
+   }
+  }
+ ],
+ "fichas": {
+  "14": {
+   "que": "El cilindro de aluminio con depósito que va en el manubrio, al lado derecho.",
+   "corto": "Convierte el apretón de tu mano en presión que hace que el cáliper agarre el disco. Va en el manubrio, al lado derecho, con su depósito de líquido.",
+   "sirve": "Convierte el apretón de tu mano en presión de líquido. Esa presión baja por la [[20|manguera]] y hace que el cáliper apriete el disco.",
+   "sintomas": [
+    "La [[15|manigueta]] se hunde hasta el puño o baja despacio con la moto quieta.",
+    "Ves gotas o manchas de líquido debajo de la bomba o en el puño.",
+    "El freno queda pegado y la rueda se calienta.",
+    "El líquido del depósito está oscuro."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Si el líquido trae mugre o lleva años sin cambiarse, el cilindro se raya por dentro. Ahí ni las copas nuevas sellan."
+    ],
+    [
+     "humedad",
+     "El líquido chupa humedad del aire. Con los años esa agua oxida el cilindro y tapa el orificio que deja volver el líquido."
+    ],
+    [
+     "golpe",
+     "En una caída la bomba se puede rajar o doblar donde gira la manigueta."
+    ]
+   ],
+   "porque": "Si el cilindro está liso, basta con cambiar el [[1|kit de adentro]]. Si está rayado, oxidado o rajado, va la bomba completa.",
+   "cuando": "Revísala cada vez que cambies el [[liquido|líquido]], cada 2 años: que no gotee, que el líquido se vea claro y que la manigueta quede firme.",
+   "arrastra": [
+    "Cilindro rayado → corta las copas del [[1|kit nuevo]] en pocos días.",
+    "Bomba sin presión → la [[20|manguera]] y el cáliper no frenan."
+   ],
+   "nombre": "Bomba del freno",
+   "cat": "CILINDRO MAESTRO COMPLETO · 1 pieza · también en el kit ref. 4 (bomba completa con manigueta, abrazadera e interruptor, 1FD-F583T-00)",
+   "codigo": "1FD-F5870-00",
+   "decision": "repara",
+   "dif": "taller",
+   "conecta": [
+    "1",
+    "15",
+    "12",
+    "20",
+    "liquido"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 28."
+    ],
+    [
+     "ok",
+     "Qué trae la bomba completa: piezas con punto debajo de «MASTER CYLINDER ASSY» en el catálogo (refs. 2 a 13 y 22 a 33)."
+    ],
+    [
+     "ap",
+     "Cómo se raya y cómo se oxida: Práctica de taller (no sale del manual del propietario)."
+    ]
+   ],
+   "forma3d": {
+    "partes": [
+     {
+      "tipo": "cilindro",
+      "color": "oscuro",
+      "r": 13,
+      "z": [
+       -62,
+       50
+      ]
+     },
+     {
+      "tipo": "caja",
+      "color": "oscuro",
+      "tam": [
+       40,
+       34,
+       84
+      ],
+      "pos": [
+       0,
+       26,
+       -14
+      ]
+     },
+     {
+      "tipo": "caja",
+      "color": "aceroOsc",
+      "tam": [
+       44,
+       6,
+       88
+      ],
+      "pos": [
+       0,
+       45,
+       -14
+      ]
+     },
+     {
+      "tipo": "cilindro",
+      "color": "oscuro",
+      "r": 9,
+      "z": [
+       -74,
+       -60
+      ],
+      "pos": [
+       0,
+       -6
+      ]
+     },
+     {
+      "tipo": "caja",
+      "color": "oscuro",
+      "tam": [
+       22,
+       30,
+       22
+      ],
+      "pos": [
+       20,
+       -2,
+       52
+      ]
+     },
+     {
+      "tipo": "caja",
+      "color": "oscuro",
+      "tam": [
+       48,
+       14,
+       50
+      ],
+      "pos": [
+       0,
+       -18,
+       -4
+      ]
+     }
+    ]
+   },
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "rodar": "no"
+  },
+  "1": {
+   "que": "Las piezas de adentro de la [[14|bomba]]: pistón, dos copas de caucho, resorte, seguro y guardapolvo.",
+   "corto": "Sirve para recuperar la bomba cuando pierde presión: trae lo que empuja y sella el líquido. Son las piezas que van por dentro de ella, en el manubrio.",
+   "sirve": "El pistón empuja el líquido cuando aprietas. Las copas sellan para que la presión no se devuelva, y el resorte regresa todo cuando sueltas.",
+   "sintomas": [
+    "La manigueta se siente esponjosa o se va hasta el puño.",
+    "Hay líquido en el guardapolvo o en el puño.",
+    "Frenas menos aunque las pastillas estén bien."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho de las copas se endurece con los años y deja de sellar."
+    ],
+    [
+     "humedad",
+     "El líquido viejo con agua hincha las copas."
+    ],
+    [
+     "desgaste",
+     "Si el cilindro está rayado, las copas se cortan con el roce."
+    ]
+   ],
+   "porque": "El caucho no se repara. Se cambia todo el kit, nunca una copa suelta.",
+   "cuando": "Cámbialo cada 2 años, junto con el [[liquido|líquido]], o antes si la manigueta se hunde.",
+   "arrastra": [
+    "Copas sin sellar → la [[15|manigueta]] se hunde y frenas menos."
+   ],
+   "nombre": "Kit de reparación de la bomba",
+   "cat": "JUEGO DE CILINDRO MAESTRO · 1 pieza · también en el kit ref. 4 (bomba completa con manigueta, abrazadera e interruptor, 1FD-F583T-00)",
+   "codigo": "5P0-F580A-00",
+   "decision": "cambia",
+   "dif": "taller",
+   "conecta": [
+    "14",
+    "15"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 28."
+    ],
+    [
+     "ok",
+     "Cambio cada 2 años con el líquido: manual del propietario Yamaha NM-X, pp. 9-7 y 9-25."
+    ],
+    [
+     "ap",
+     "Qué trae el kit y cómo falla: Práctica de taller (no sale del manual del propietario)."
+    ],
+    [
+     "ok",
+     "Componentes internos de la bomba cada 2 años: manual del propietario Crypton FI (cuadro de mantenimiento, p. 41, y p. 43 y 57); lubricarlos con líquido nuevo al armar: manual de taller Crypton FI 115, «Bomba de freno delantero» (PDF p. 112-117, impresas 6-33 a 6-38)."
+    ]
+   ],
+   "forma3d": {
+    "partes": [
+     {
+      "tipo": "torno",
+      "color": "acero",
+      "perfil": "@piston26"
+     },
+     {
+      "tipo": "torno",
+      "color": "caucho",
+      "perfil": [
+       [
+        3.5,
+        -5
+       ],
+       [
+        9,
+        -5
+       ],
+       [
+        9,
+        3
+       ],
+       [
+        3.5,
+        3
+       ]
+      ]
+     },
+     {
+      "tipo": "torno",
+      "color": "caucho",
+      "perfil": [
+       [
+        5,
+        25
+       ],
+       [
+        9,
+        25
+       ],
+       [
+        9,
+        31
+       ],
+       [
+        5,
+        31
+       ]
+      ]
+     },
+     {
+      "tipo": "torno",
+      "color": "caucho",
+      "perfil": [
+       [
+        3,
+        40
+       ],
+       [
+        8,
+        37
+       ],
+       [
+        10,
+        43
+       ],
+       [
+        9,
+        47
+       ],
+       [
+        3,
+        48
+       ]
+      ]
+     },
+     {
+      "tipo": "resorte",
+      "color": "acero",
+      "r": 5,
+      "largo": 34,
+      "vueltas": 6,
+      "alambre": 1.4
+     }
+    ]
+   },
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ok"
+   },
+   "rodar": "no"
+  },
+  "9": {
+   "que": "La tapa de arriba del depósito de la bomba. Trae marcado el tipo de líquido.",
+   "corto": "Cierra el depósito para que no entre polvo ni agua, y dice qué líquido usar antes de completar. Es la tapa de arriba de la bomba.",
+   "sirve": "Cierra el depósito para que no entre polvo ni agua. Mira lo que dice antes de completar: así no echas un líquido equivocado.",
+   "sintomas": [
+    "Hay líquido seco o pegajoso alrededor de la tapa.",
+    "La tapa está rajada o los tornillos tienen la cabeza dañada."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "Se raja en una caída."
+    ],
+    [
+     "maluso",
+     "Si aprietas de más los tornillos, la tapa se tuerce y deja de sellar."
+    ]
+   ],
+   "porque": "Si se raja, se cambia; no se pega.",
+   "cuando": "Ábrela solo para completar o cambiar el líquido, con el manubrio recto. Límpiala antes y tapa la pintura con un trapo: el líquido de frenos la mancha.",
+   "arrastra": [
+    "Tapa rajada → entra agua y el [[liquido|líquido]] se daña antes de tiempo."
+   ],
+   "nombre": "Tapa del depósito",
+   "cat": "TAPA DE TANQUE DE RESERVA · 1 pieza · también en el kit ref. 4 (bomba completa con manigueta, abrazadera e interruptor, 1FD-F583T-00)",
+   "codigo": "1FD-F5852-00",
+   "decision": "cambia",
+   "dif": "facil",
+   "conecta": [
+    "8",
+    "23",
+    "10"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 28."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "rodar": "pronto",
+   "hazlo": {
+    "herr": "Destornillador de estrella y un trapo (el líquido daña la pintura)",
+    "min": 10
+   }
+  },
+  "23": {
+   "que": "Una lámina delgada entre la [[9|tapa]] y el [[10|diafragma]].",
+   "sirve": "Reparte el apriete de la tapa sobre el diafragma para que selle parejo.",
+   "sintomas": [
+    "Está doblada o tiene óxido."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se dobla si la tapa se aprieta torcida."
+    ],
+    [
+     "humedad",
+     "Se oxida si el líquido viejo tiene agua."
+    ]
+   ],
+   "porque": "Es barata y no se endereza bien: si está doblada, cámbiala.",
+   "cuando": "Mírala cada vez que abras el depósito.",
+   "arrastra": [
+    "Placa doblada → el [[10|diafragma]] no sella y entra humedad."
+   ],
+   "nombre": "Soporte del diafragma",
+   "cat": "BUJE DE DIAFRAGMA · 1 pieza · también en el kit ref. 4 (bomba completa con manigueta, abrazadera e interruptor, 1FD-F583T-00)",
+   "codigo": "2ND-F5855-00",
+   "decision": "cambia",
+   "dif": "facil",
+   "conecta": [
+    "9",
+    "10"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 28."
+    ],
+    [
+     "ap",
+     "Función: Práctica de taller (no sale del manual del propietario)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "rodar": "pronto",
+   "hazlo": {
+    "herr": "Destornillador de estrella y un trapo (el líquido daña la pintura)",
+    "min": 10
+   }
+  },
+  "10": {
+   "que": "Un fuelle de caucho dentro del depósito, debajo de la tapa.",
+   "corto": "Protege el líquido del aire y baja a medida que las pastillas se gastan y el nivel cae. Es un fuelle de caucho dentro del depósito, bajo la tapa.",
+   "sirve": "Tapa el líquido sin dejar que toque el aire. Se estira hacia abajo a medida que las pastillas se gastan y el nivel baja.",
+   "sintomas": [
+    "Está rajado, duro o hinchado.",
+    "El líquido se oscurece rápido."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se endurece y se raja con los años."
+    ],
+    [
+     "humedad",
+     "El líquido viejo lo hincha."
+    ]
+   ],
+   "porque": "Si está rajado, cámbialo. Si está bien, lávalo y vuelve a ponerlo con el fuelle recogido.",
+   "cuando": "Revísalo cada vez que cambies el [[liquido|líquido]].",
+   "arrastra": [
+    "Diafragma rajado → el [[liquido|líquido]] chupa humedad y pierde fuerza."
+   ],
+   "nombre": "Diafragma del depósito",
+   "cat": "EMPAQUE,DIAFRAGMA · 1 pieza · también en el kit ref. 4 (bomba completa con manigueta, abrazadera e interruptor, 1FD-F583T-00)",
+   "codigo": "2ND-F5854-00",
+   "decision": "cambia",
+   "dif": "facil",
+   "conecta": [
+    "9",
+    "23",
+    "liquido"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 28."
+    ],
+    [
+     "ap",
+     "Por qué baja con el nivel y cómo se monta: Práctica de taller (no sale del manual del propietario)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "rodar": "pronto",
+   "hazlo": {
+    "herr": "Destornillador de estrella y un trapo (el líquido daña la pintura)",
+    "min": 10
+   }
+  },
+  "8": {
+   "que": "Dos tornillos chiquitos de cabeza plana que sujetan la [[9|tapa]].",
+   "sirve": "Mantienen la tapa cerrada y apretada sobre el diafragma.",
+   "sintomas": [
+    "La cabeza está barrida y el destornillador no agarra."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se barren con un destornillador que no es el de la medida."
+    ],
+    [
+     "humedad",
+     "Se pegan por el óxido."
+    ]
+   ],
+   "porque": "Son baratos: si la cabeza está dañada, cámbialos.",
+   "cuando": "Revísalos cada vez que abras el depósito. Al armar: 2 N·m, suaves.",
+   "arrastra": [
+    "Tornillo barrido → no puedes abrir el depósito para cambiar el líquido."
+   ],
+   "nombre": "Tornillos de la tapa",
+   "cat": "TORNILLO · 2 piezas · también en el kit ref. 4 (bomba completa con manigueta, abrazadera e interruptor, 1FD-F583T-00)",
+   "codigo": "36Y-2589H-00",
+   "decision": "cambia",
+   "dif": "facil",
+   "conecta": [
+    "9"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 28."
+    ],
+    [
+     "ok",
+     "2 N·m en el tornillo de la tapa: dibujo de la p. 6-33 del manual de taller Crypton FI 115, «Bomba de freno delantero» (PDF p. 112-117, impresas 6-33 a 6-38)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "rodar": "pronto",
+   "hazlo": {
+    "herr": "Destornillador de estrella",
+    "min": 5
+   }
+  },
+  "15": {
+   "que": "La palanca de aluminio delante del puño derecho.",
+   "corto": "Es la palanca que aprietas para frenar; multiplica la fuerza de tu mano y empuja la bomba. Va en el manubrio, delante del puño derecho.",
+   "sirve": "Es lo que aprietas para frenar. Multiplica la fuerza de tu mano y empuja el pistón de la [[14|bomba]].",
+   "sintomas": [
+    "Tiene juego de lado a lado.",
+    "Está doblada o con la punta partida.",
+    "Queda dura o regresa despacio."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "Se dobla o se parte en una caída."
+    ],
+    [
+     "desgaste",
+     "Sin grasa, el agujero del eje se agranda y queda con juego."
+    ]
+   ],
+   "porque": "Una manigueta doblada no se endereza: el aluminio se debilita y se puede partir frenando. Al cambiarla, la [[16|tuerca autoblocante]] va nueva; el [[7|perno]] se reutiliza si no está gastado.",
+   "cuando": "Revisa el juego en cada servicio, y después de cualquier caída.",
+   "arrastra": [
+    "Manigueta doblada → la luz de freno queda prendida o el freno queda pegado."
+   ],
+   "nombre": "Manigueta del freno",
+   "cat": "PALANCA 2 · 1 pieza · también en el kit ref. 4 (bomba completa con manigueta, abrazadera e interruptor, 1FD-F583T-00)",
+   "codigo": "2PV-H3922-00",
+   "decision": "cambia",
+   "dif": "facil",
+   "conecta": [
+    "7",
+    "16",
+    "1",
+    "17"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 28."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "rodar": "no",
+   "hazlo": {
+    "herr": "Llave fija, destornillador y grasa de silicona",
+    "min": 20
+   }
+  },
+  "7": {
+   "que": "El eje sobre el que gira la [[15|manigueta]].",
+   "corto": "Deja que la manigueta gire suave y sin juego. Es el eje sobre el que ella se mueve, atravesado en la bomba del freno, en el manubrio.",
+   "sirve": "Deja girar la manigueta suave y sin juego.",
+   "sintomas": [
+    "La manigueta queda dura o regresa despacio.",
+    "Chirría al frenar."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Sin grasa se gasta y la manigueta queda con juego."
+    ],
+    [
+     "humedad",
+     "Se oxida y la manigueta no regresa sola."
+    ]
+   ],
+   "porque": "Si está gastado u oxidado, cámbialo; es barato.",
+   "cuando": "Límpialo y engrásalo con grasa de silicona en cada servicio.",
+   "arrastra": [
+    "Eje gastado → la [[15|manigueta]] queda con juego."
+   ],
+   "nombre": "Perno de la manigueta",
+   "cat": "PERNO · 1 pieza · también en el kit ref. 4 (bomba completa con manigueta, abrazadera e interruptor, 1FD-F583T-00)",
+   "codigo": "90109-06255",
+   "decision": "cambia",
+   "dif": "facil",
+   "conecta": [
+    "15",
+    "16"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 28."
+    ],
+    [
+     "ap",
+     "Grasa y frecuencia: Práctica de taller (no sale del manual del propietario)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "rodar": "no",
+   "hazlo": {
+    "herr": "Llave fija, destornillador y grasa de silicona",
+    "min": 20
+   }
+  },
+  "16": {
+   "que": "Una tuerca con anillo de nailon, debajo del eje de la [[15|manigueta]].",
+   "corto": "Asegura el eje de la manigueta para que no se salga con la vibración. Es una tuerca con anillo plástico por dentro, justo debajo de ella.",
+   "sirve": "Asegura el eje para que no se salga con la vibración.",
+   "sintomas": [
+    "Se suelta con la mano o gira sin frenar."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El anillo de nailon pierde agarre cada vez que se quita."
+    ]
+   ],
+   "porque": "Al quitarla pierde el agarre: pon una nueva cada vez.",
+   "cuando": "Cámbiala cada vez que desarmes la manigueta. Al armar: 7 N·m.",
+   "arrastra": [
+    "Tuerca floja → el eje se sale y la [[15|manigueta]] queda suelta."
+   ],
+   "nombre": "Tuerca de la manigueta",
+   "cat": "TUERCA AUTOBLOCANTE · 1 pieza · también en el kit ref. 4 (bomba completa con manigueta, abrazadera e interruptor, 1FD-F583T-00)",
+   "codigo": "95602-06100",
+   "decision": "cambia",
+   "dif": "facil",
+   "conecta": [
+    "7"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 28."
+    ],
+    [
+     "ap",
+     "Cambiarla en cada desarme: Práctica de taller (no sale del manual del propietario)."
+    ],
+    [
+     "ok",
+     "7 N·m en la tuerca de la manigueta: dibujo de la p. 6-33 del manual de taller Crypton FI 115, «Bomba de freno delantero» (PDF p. 112-117, impresas 6-33 a 6-38)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "rodar": "no",
+   "hazlo": {
+    "herr": "Llave fija y tuerca nueva",
+    "min": 15
+   }
+  },
+  "12": {
+   "que": "La media luna que abraza el manubrio por detrás de la [[14|bomba]].",
+   "corto": "Sostiene la bomba del freno firme en el manubrio. Es la media luna que la abraza por detrás; al montarla, la marca «UP» queda hacia arriba.",
+   "sirve": "Fija la bomba al manubrio. Al montarla, la marca «UP» va hacia arriba y sus [[13|tornillos]] a 11 N·m.",
+   "sintomas": [
+    "La bomba gira en el manubrio al frenar duro."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se raja si se aprieta de más o en desorden."
+    ],
+    [
+     "golpe",
+     "Se dobla en una caída."
+    ]
+   ],
+   "porque": "Si está rajada, cámbiala; no aguanta el apriete.",
+   "cuando": "Revisa el apriete en cada servicio.",
+   "arrastra": [
+    "Abrazadera floja → la bomba gira y la [[15|manigueta]] queda en mal ángulo."
+   ],
+   "nombre": "Abrazadera de la bomba",
+   "cat": "SOPORTE DE CILINDRO MAESTRO · 1 pieza · también en el kit ref. 4 (bomba completa con manigueta, abrazadera e interruptor, 1FD-F583T-00)",
+   "codigo": "5TL-F5867-01",
+   "decision": "cambia",
+   "dif": "taller",
+   "conecta": [
+    "13",
+    "14"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 28."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "rodar": "no"
+  },
+  "13": {
+   "que": "Los dos pernos que cierran la [[12|abrazadera]] de la bomba.",
+   "corto": "Aprietan la abrazadera de la bomba para que quede firme en el manubrio. Son dos pernos que la cierran por detrás, abrazando bien el manubrio.",
+   "sirve": "Aprietan la abrazadera contra el manubrio.",
+   "sintomas": [
+    "La bomba se mueve en el manubrio."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se barren si se aprietan de más."
+    ]
+   ],
+   "porque": "Si la rosca está dañada, cámbialos.",
+   "cuando": "Al armar: la marca «UP» de la abrazadera hacia arriba y 11 N·m; primero el de arriba y luego el de abajo.",
+   "arrastra": [
+    "Perno flojo → la bomba se mueve al frenar."
+   ],
+   "nombre": "Tornillos de la abrazadera",
+   "cat": "TORNILLO ALLEN · 2 piezas · también en el kit ref. 4 (bomba completa con manigueta, abrazadera e interruptor, 1FD-F583T-00)",
+   "codigo": "91312-06025",
+   "decision": "cambia",
+   "dif": "taller",
+   "conecta": [
+    "12"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 28."
+    ],
+    [
+     "ok",
+     "11 N·m y marca «UP»: manual de taller Crypton FI 115, «Bomba de freno delantero» (PDF p. 112-117, impresas 6-33 a 6-38)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "rodar": "no"
+  },
+  "17": {
+   "que": "El interruptor de la luz de freno, atornillado debajo de la [[14|bomba]].",
+   "corto": "Prende la luz de atrás cuando frenas, para que quien viene detrás te vea. Es un suiche pequeño atornillado debajo de la bomba, junto a la manigueta.",
+   "sirve": "Prende la luz de freno cuando aprietas la [[15|manigueta]], para que el de atrás te vea frenar.",
+   "sintomas": [
+    "La luz de freno no prende al frenar.",
+    "La luz queda prendida todo el tiempo."
+   ],
+   "fallas": [
+    [
+     "humedad",
+     "El agua de las lavadas oxida el contacto."
+    ],
+    [
+     "golpe",
+     "Un golpe en la manigueta lo deja hundido."
+    ]
+   ],
+   "porque": "No se abre: si falla, se cambia completo.",
+   "cuando": "Pruébalo antes de salir: aprieta la manigueta y mira que prenda la luz. Si lo cambias, vuelve a probarlo antes de rodar.",
+   "arrastra": [
+    "Interruptor dañado → la luz de freno no avisa y te pueden chocar por detrás."
+   ],
+   "nombre": "Interruptor de la luz de freno",
+   "cat": "INTERRUP. DE PARADA DELANTERO · 1 pieza · también en el kit ref. 4 (bomba completa con manigueta, abrazadera e interruptor, 1FD-F583T-00)",
+   "codigo": "2DP-H3980-00",
+   "decision": "cambia",
+   "dif": "facil",
+   "conecta": [
+    "15",
+    "18"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 28."
+    ],
+    [
+     "ap",
+     "Cómo actúa el émbolo: Práctica de taller (no sale del manual del propietario)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "rodar": "pronto",
+   "hazlo": {
+    "herr": "Destornillador de estrella",
+    "min": 10
+   }
+  },
+  "18": {
+   "que": "Un tornillo chiquito con arandela que sujeta el [[17|interruptor]].",
+   "sirve": "Mantiene el interruptor en su sitio, tocando la manigueta.",
+   "sintomas": [
+    "El interruptor se mueve y la luz falla a ratos."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se barre si se aprieta de más."
+    ]
+   ],
+   "porque": "Si está barrido, cámbialo.",
+   "cuando": "Revísalo al cambiar el interruptor.",
+   "arrastra": [
+    "Tornillo flojo → la luz de freno prende a ratos."
+   ],
+   "nombre": "Tornillo del interruptor",
+   "cat": "TORNILLO CON RONDONA · 1 pieza · también en el kit ref. 4 (bomba completa con manigueta, abrazadera e interruptor, 1FD-F583T-00)",
+   "codigo": "97602-04312",
+   "decision": "cambia",
+   "dif": "facil",
+   "conecta": [
+    "17"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 28."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "rodar": "pronto",
+   "hazlo": {
+    "herr": "Destornillador de estrella",
+    "min": 10
+   }
+  },
+  "20": {
+   "que": "La manguera de caucho reforzado que lleva el líquido de la bomba al cáliper delantero.",
+   "corto": "Lleva la presión del líquido desde la bomba hasta el cáliper de adelante sin inflarse, para que la manigueta se sienta firme. Es un tubo de caucho reforzado.",
+   "sirve": "Lleva la presión del líquido sin inflarse. Así la manigueta se siente firme.",
+   "sintomas": [
+    "Tiene grietas, bombas o partes mojadas.",
+    "La manigueta se siente esponjosa.",
+    "Gotea en las puntas."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se agrieta con el sol y los años."
+    ],
+    [
+     "golpe",
+     "Se pellizca en una caída o roza con el giro del manubrio."
+    ]
+   ],
+   "porque": "Si está agrietada, hinchada o con una gota en el casquillo, se cambia. Después hay que purgar el freno.",
+   "cuando": "Cámbiala cada 4 años. Revísala en cada servicio, girando el manubrio de lado a lado.",
+   "arrastra": [
+    "Manguera inflada → la [[15|manigueta]] se siente esponjosa y frenas menos.",
+    "Fuga en la punta → si cambias el [[22|perno]], pon [[21|arandelas]] nuevas."
+   ],
+   "nombre": "Manguera del freno",
+   "cat": "MANGUERA DE FRENO 1 · 1 pieza",
+   "codigo": "1FD-F5872-10",
+   "decision": "cambia",
+   "dif": "taller",
+   "conecta": [
+    "22",
+    "21",
+    "14"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 28."
+    ],
+    [
+     "ok",
+     "Cambio cada 4 años: manual del propietario Crypton FI (cuadro de mantenimiento, p. 41, y p. 43 y 57)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "rodar": "no"
+  },
+  "22": {
+   "que": "El perno hueco que fija cada punta de la [[20|manguera]]: uno en la bomba y otro en el cáliper.",
+   "corto": "Fija cada punta de la manguera del freno y deja pasar el líquido por dentro. Es un perno hueco, uno en la bomba y otro en el cáliper.",
+   "sirve": "Deja pasar el líquido por adentro mientras aprieta la punta de la manguera.",
+   "sintomas": [
+    "Gotea o hay líquido seco en la unión."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Si se aprieta de más se parte o se barre la rosca."
+    ],
+    [
+     "humedad",
+     "Por el hueco pasa líquido viejo y se tapa con óxido."
+    ]
+   ],
+   "porque": "Si está sano y sin daño en la rosca, se vuelve a usar. Las [[21|arandelas]] van nuevas siempre.",
+   "cuando": "Al armar: arandelas de cobre nuevas y 26 N·m.",
+   "arrastra": [
+    "Perno flojo → entra aire y la [[15|manigueta]] se hunde."
+   ],
+   "nombre": "Pernos de unión",
+   "cat": "PERNO DE UNION · 2 piezas",
+   "codigo": "90401-10812",
+   "decision": "reutiliza",
+   "dif": "taller",
+   "conecta": [
+    "21",
+    "20",
+    "14"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 28."
+    ],
+    [
+     "ap",
+     "Arandelas nuevas en cada desarme y torque según manual: Práctica de taller (no sale del manual del propietario)."
+    ],
+    [
+     "ok",
+     "26 N·m: manual de taller Crypton FI 115, «Bomba de freno delantero» (PDF p. 112-117, impresas 6-33 a 6-38)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "rodar": "no"
+  },
+  "21": {
+   "que": "Las arandelas de cobre que sellan los [[22|pernos de unión]]: dos en cada perno, cuatro en total.",
+   "corto": "Se aplastan al apretar y sellan para que no se salga el líquido de frenos. Son arandelas de cobre en cada perno de unión, a ambos lados de la manguera.",
+   "sirve": "Se aplastan al apretar y sellan para que no salga el líquido.",
+   "sintomas": [
+    "Gotea la unión de la manguera."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Ya aplastadas no vuelven a sellar si las reutilizas."
+    ]
+   ],
+   "porque": "Siempre nuevas: una arandela usada ya no sella.",
+   "cuando": "Nuevas cada vez que sueltes un perno de unión.",
+   "arrastra": [
+    "Arandela reutilizada → gotea la unión y entra aire."
+   ],
+   "nombre": "Arandelas de cobre",
+   "cat": "ARANDELA PLANA · 4 piezas",
+   "codigo": "90201-10118",
+   "decision": "cambia",
+   "dif": "taller",
+   "conecta": [
+    "22",
+    "20"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Crypton FI 115 (BF24), fig. 28."
+    ],
+    [
+     "ap",
+     "Arandelas nuevas en cada desarme y torque según manual: Práctica de taller (no sale del manual del propietario)."
+    ],
+    [
+     "ok",
+     "Arandelas nuevas al armar: manual de taller Crypton FI 115, «Bomba de freno delantero» (PDF p. 112-117, impresas 6-33 a 6-38)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "rodar": "no"
+  },
+  "liquido": {
+   "ctx": true,
+   "nombre": "Líquido de frenos DOT 4",
+   "cat": "Se compra aparte (no tiene número en la lámina)",
+   "que": "El líquido que llena la bomba, la manguera y el cáliper.",
+   "corto": "Lleva la fuerza de la manigueta hasta las pastillas porque no se comprime. Llena la bomba, la manguera y el cáliper; como atrapa humedad, se cambia periódicamente.",
+   "sirve": "No se deja comprimir, así que lleva la fuerza de la manigueta hasta las pastillas. Chupa humedad del aire: por eso se cambia cada 2 años aunque se vea bien.",
+   "conecta": [],
+   "certezaDe": {
+    "sirve": "ap"
+   },
+   "certeza": [
+    [
+     "ok",
+     "DOT 4 (si no hay, DOT 3), cambio cada 2 años y nivel antes de salir: manual del propietario Crypton FI (cuadro de mantenimiento, p. 41, y p. 43 y 57)."
+    ]
+   ]
+  }
+ },
+ "sujeta": {
+  "8": [
+   "9"
+  ],
+  "9": [
+   "23",
+   "10"
+  ],
+  "22a": [
+   "20"
+  ],
+  "18": [
+   "17"
+  ],
+  "16": [
+   "7"
+  ],
+  "7": [
+   "15"
+  ],
+  "13": [
+   "12"
+  ],
+  "12": [
+   "14"
+  ],
+  "22b": [
+   "20"
+  ]
+ },
+ "cadenas": [
+  {
+   "t": "Líquido viejo",
+   "p": [
+    [
+     "liquido",
+     "El DOT 4 pasa de 2 años y ya chupó agua."
+    ],
+    [
+     "1",
+     "El agua hincha las copas y oxida el cilindro."
+    ],
+    [
+     "14",
+     "El óxido raya el cilindro y las copas se cortan al pasar."
+    ],
+    [
+     "15",
+     "Las copas ya no sellan: la manigueta se hunde y el freno pierde fuerza."
+    ]
+   ]
+  },
+  {
+   "t": "Orificio de compensación tapado",
+   "p": [
+    [
+     "14",
+     "El orificio de compensación se tapa con mugre u óxido."
+    ],
+    [
+     "1",
+     "Al soltar, el líquido no puede regresar al depósito."
+    ],
+    [
+     "20",
+     "Con el calor el líquido de la manguera se dilata y no tiene a dónde ir."
+    ],
+    [
+     "liquido",
+     "La presión sigue llegando al cáliper: el freno queda pegado y se calienta."
+    ]
+   ]
+  },
+  {
+   "t": "Arandelas reusadas",
+   "p": [
+    [
+     "21",
+     "Se ponen las arandelas viejas, ya aplastadas."
+    ],
+    [
+     "22",
+     "El perno queda bien apretado pero gotea."
+    ],
+    [
+     "liquido",
+     "Al soltar la manigueta entra aire por ahí."
+    ],
+    [
+     "15",
+     "La manigueta se siente esponjosa y hay que volver a purgar."
+    ]
+   ]
+  },
+  {
+   "t": "Abrazadera floja",
+   "p": [
+    [
+     "13",
+     "Los tornillos de la abrazadera quedan sin su torque después de mover el manubrio."
+    ],
+    [
+     "12",
+     "La bomba gira en el manubrio cuando frenas fuerte."
+    ],
+    [
+     "15",
+     "La manigueta queda corrida o choca con el puño: frenas tarde."
+    ]
+   ]
+  }
+ ],
+ "cuando": [
+  {
+   "que": "Cambiar líquido de frenos DOT 4",
+   "cuando": "<b>Cada 2 años</b>. Aunque ruedes poco.",
+   "tarea": "liquido-frenos",
+   "fuente": "Manual del propietario Crypton FI, cuadro de mantenimiento (p. 41). <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "Cada 2 años",
+   "detalle": "Aunque ruedes poco."
+  },
+  {
+   "que": "Cambiar kit de reparación de la bomba",
+   "cuando": "<b>Cada 2 años</b>. Con el líquido, o antes si la manigueta se hunde.",
+   "tarea": "liquido-frenos",
+   "fuente": "Manual del propietario Crypton FI, p. 7-21 (juntas de estanqueidad, cada dos años). <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "Cada 2 años",
+   "detalle": "Con el líquido, o antes si la manigueta se hunde."
+  },
+  {
+   "que": "Cambiar manguera del freno",
+   "cuando": "<b>Cada 4 años</b>.",
+   "fuente": "Manual del propietario Crypton FI, cuadro de mantenimiento (p. 41). <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "Cada 4 años",
+   "detalle": ""
+  },
+  {
+   "que": "Revisar nivel de líquido",
+   "cuando": "<b>Antes de cada salida</b>. Con el manubrio recto, sobre la marca mínima.",
+   "fuente": "Manual del propietario Crypton FI, p. 57 (marca de nivel mínimo). <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "Antes de cada salida",
+   "detalle": "Con el manubrio recto, sobre la marca mínima."
+  }
+ ],
+ "funciona": {
+  "vbCelular": "0 0 470 712",
+  "vbEscritorio": "0 0 900 440",
+  "pasos": [
+   {
+    "t": "<b>1 · En reposo.</b> El resorte tiene el pistón atrás. El orificio de compensación está destapado: la bomba y el depósito se comunican y no hay presión.",
+    "s": {
+     "lever": 0,
+     "pist": 0,
+     "luz": false,
+     "presion": false,
+     "nivel": 0,
+     "cal": 0,
+     "aire": false,
+     "flujo": ""
+    }
+   },
+   {
+    "t": "<b>2 · Aprietas la manigueta.</b> La manigueta es una palanca: empuja el pistón con más fuerza que tus dedos. El émbolo del interruptor queda libre y se prende la luz de freno. Al primer milímetro, un poco de líquido regresa al depósito.",
+    "s": {
+     "lever": 10,
+     "pist": 5,
+     "luz": true,
+     "presion": false,
+     "nivel": 0,
+     "cal": 0,
+     "aire": false,
+     "flujo": "sube"
+    }
+   },
+   {
+    "t": "<b>3 · La copa tapa el orificio.</b> Cuando la copa primaria pasa el orificio de compensación, el líquido queda encerrado. Desde ahí todo el empuje se vuelve presión, que baja por la manguera.",
+    "s": {
+     "lever": 20,
+     "pist": 14,
+     "luz": true,
+     "presion": true,
+     "nivel": 0,
+     "cal": 2,
+     "aire": false,
+     "flujo": ""
+    }
+   },
+   {
+    "t": "<b>4 · El cáliper aprieta.</b> La presión llega al cáliper por la manguera. Su pistón es mucho más grande que el de la bomba, así que tu fuerza se multiplica varias veces (aprox.) y las pastillas pellizcan el disco.",
+    "s": {
+     "lever": 22,
+     "pist": 15,
+     "luz": true,
+     "presion": true,
+     "nivel": 0,
+     "cal": 6,
+     "aire": false,
+     "flujo": ""
+    }
+   },
+   {
+    "t": "<b>5 · Sueltas.</b> El resorte devuelve el pistón y la copa destapa el orificio. El líquido que sobra regresa al depósito, la presión cae y la luz se apaga.",
+    "s": {
+     "lever": 0,
+     "pist": 0,
+     "luz": false,
+     "presion": false,
+     "nivel": 0,
+     "cal": 0,
+     "aire": false,
+     "flujo": "sube"
+    }
+   },
+   {
+    "t": "<b>6 · Las pastillas se gastan.</b> Con pastillas delgadas, el pistón del cáliper sale más y guarda más líquido, que viene del depósito: el nivel y el diafragma bajan juntos, sin dejar entrar aire. Por eso no se rellena hasta arriba con pastillas gastadas.",
+    "s": {
+     "lever": 0,
+     "pist": 0,
+     "luz": false,
+     "presion": false,
+     "nivel": 14,
+     "cal": 4,
+     "aire": false,
+     "flujo": ""
+    }
+   },
+   {
+    "t": "<b>7 · Si entra aire.</b> El aire sí se deja comprimir: la manigueta se hunde casi hasta el puño antes de frenar y se siente blanda. La solución es purgar el sistema con líquido nuevo.",
+    "s": {
+     "lever": 26,
+     "pist": 22,
+     "luz": true,
+     "presion": false,
+     "nivel": 0,
+     "cal": 2,
+     "aire": true,
+     "flujo": ""
+    }
+   }
+  ]
+ },
+ "fuentes": {
+  "seguro": [
+   "Catálogo de partes Yamaha Crypton FI 115 (BF24, Colombia 2019), fig. 28 «Cilindro maestro delantero»: números, nombres, cantidades y códigos.",
+   "Torques 26, 11, 7 (tuerca de la manigueta) y 2 N·m (tornillos de la tapa), marca «UP», orden del desarme, DOT 4: manual de taller Crypton FI 115, «Bomba de freno delantero» (PDF p. 112-117, impresas 6-33 a 6-38).",
+   "Líquido cada 2 años, kit cada 2 años, manguera cada 4 años y nivel antes de salir: manual del propietario Crypton FI (cuadro de mantenimiento, p. 41, y p. 43 y 57)."
+  ],
+  "aproximado": [
+   "Forma de las piezas: dibujos propios de TallerYa, no a escala (parten de otra bomba Yamaha del mismo tipo).",
+   "Funcionamiento y fallas: práctica de taller."
+  ],
+  "lista": [
+   "Catálogo de partes Crypton FI 115 BF24 (uso local).",
+   "Manual de taller Crypton FI 115 (uso local).",
+   "Manual del propietario Crypton FI (uso local)."
+  ]
+ },
+ "perfiles": {
+  "piston26": [
+   [
+    0,
+    -4
+   ],
+   [
+    6.5,
+    -4
+   ],
+   [
+    6.5,
+    33
+   ],
+   [
+    3,
+    34
+   ],
+   [
+    3,
+    52
+   ],
+   [
+    0,
+    52
+   ]
+  ]
+ },
+ "pendientes": [
+  "Las cubiertas del manubrio (se quitan primero) van en otra lámina."
+ ],
+ "sistema": "Frenos",
+ "comun": {
+  "atras": [
+   0.3,
+   -0.5
+  ],
+  "sombra": "url(#b26Sombra)",
+  "colores": {
+   "acero": "url(#b26Acero)",
+   "cromo": "url(#b26Cromo)",
+   "rosca": "url(#b26Rosca)",
+   "cobre": "url(#b26Cobre)"
+  }
+ },
+ "carcasas": [
+  {
+   "id": "14",
+   "transparente": 0.35,
+   "rayosx": 0.22
+  },
+  {
+   "id": "9",
+   "transparente": 0.4,
+   "rayosx": 0.25
+  }
+ ],
+ "contexto": [
+  {
+   "arte": "arteManubrio",
+   "despuesDe": "x22"
+  }
+ ],
+ "v2": {
+  "toqueExtra": [],
+  "grupos": [
+   {
+    "id": "bomba",
+    "nombre": "Bomba",
+    "piezas": [
+     "14",
+     "1",
+     "9",
+     "23",
+     "10",
+     "12"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillos de la tapa",
+      "ids": [
+       "8"
+      ],
+      "ancla": [
+       720,
+       60
+      ],
+      "cant": 2,
+      "corto": "Tornillos"
+     },
+     {
+      "nombre": "Tornillos de la abrazadera",
+      "ids": [
+       "13"
+      ],
+      "ancla": [
+       748,
+       191
+      ],
+      "cant": 2,
+      "corto": "Pernos"
+     }
+    ],
+    "pasos": [
+     0,
+     4,
+     5
+    ],
+    "marca": [
+     745,
+     16
+    ]
+   },
+   {
+    "id": "manigueta",
+    "nombre": "Manigueta e interruptor",
+    "corto": "Manigueta",
+    "piezas": [
+     "15",
+     "17"
+    ],
+    "torn": [
+     {
+      "nombre": "Eje y tuerca de la manigueta",
+      "ids": [
+       "7",
+       "16"
+      ],
+      "cant": 2,
+      "ancla": [
+       830,
+       129
+      ],
+      "corto": "Eje y tuerca"
+     },
+     {
+      "nombre": "Tornillo del interruptor",
+      "ids": [
+       "18"
+      ],
+      "cant": 1,
+      "ancla": [
+       826,
+       172
+      ],
+      "corto": "Tornillo"
+     }
+    ],
+    "pasos": [
+     2,
+     3
+    ],
+    "marca": [
+     975,
+     78
+    ]
+   },
+   {
+    "id": "manguera",
+    "nombre": "Manguera al cáliper",
+    "corto": "Manguera",
+    "piezas": [
+     "20"
+    ],
+    "torn": [
+     {
+      "nombre": "Unión en la bomba",
+      "ids": [
+       "22a",
+       "21a"
+      ],
+      "cant": 3,
+      "ancla": [
+       686,
+       139
+      ],
+      "corto": "Unión"
+     },
+     {
+      "nombre": "Unión en el cáliper",
+      "ids": [
+       "22b",
+       "21b"
+      ],
+      "cant": 3,
+      "ancla": [
+       668,
+       430
+      ],
+      "corto": "Unión"
+     }
+    ],
+    "pasos": [
+     1,
+     6
+    ],
+    "marca": [
+     640,
+     250
+    ]
+   }
+  ],
+  "con3d": [
+   "14",
+   "1"
+  ],
+  "conjunto3d": {
+   "bomba": {
+    "titulo": "La bomba armada",
+    "partes": [
+     {
+      "tipo": "cilindro",
+      "color": "oscuro",
+      "r": 13,
+      "z": [
+       -62,
+       50
+      ]
+     },
+     {
+      "tipo": "caja",
+      "color": "oscuro",
+      "tam": [
+       40,
+       34,
+       84
+      ],
+      "pos": [
+       0,
+       26,
+       -14
+      ]
+     },
+     {
+      "tipo": "caja",
+      "color": "aceroOsc",
+      "tam": [
+       44,
+       6,
+       88
+      ],
+      "pos": [
+       0,
+       45,
+       -14
+      ]
+     },
+     {
+      "tipo": "cilindro",
+      "color": "oscuro",
+      "r": 9,
+      "z": [
+       -74,
+       -60
+      ],
+      "pos": [
+       0,
+       -6
+      ]
+     },
+     {
+      "tipo": "caja",
+      "color": "oscuro",
+      "tam": [
+       22,
+       30,
+       22
+      ],
+      "pos": [
+       20,
+       -2,
+       52
+      ]
+     },
+     {
+      "tipo": "caja",
+      "color": "oscuro",
+      "tam": [
+       48,
+       14,
+       50
+      ],
+      "pos": [
+       0,
+       -18,
+       -4
+      ]
+     },
+     {
+      "tipo": "caja",
+      "color": "alum",
+      "tam": [
+       12,
+       8,
+       92
+      ],
+      "pos": [
+       30,
+       -22,
+       30
+      ],
+      "rot": [
+       0,
+       18,
+       0
+      ]
+     },
+     {
+      "tipo": "cilindro",
+      "color": "aceroOsc",
+      "r": 4,
+      "z": [
+       -12,
+       12
+      ],
+      "pos": [
+       22,
+       -20
+      ]
+     },
+     {
+      "tipo": "caja",
+      "color": "plast",
+      "tam": [
+       14,
+       10,
+       18
+      ],
+      "pos": [
+       -6,
+       -30,
+       30
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "hermana": "crypton-bomba-freno",
+ "remapeo": {
+  "desde": "crypton-bomba-freno",
+  "mapa": {
+   "5": "14",
+   "6": "1",
+   "8": "9",
+   "10": "23",
+   "7": "10",
+   "9": "8",
+   "12": "15",
+   "13": "7",
+   "14": "16",
+   "11": "12",
+   "16": "13",
+   "15": "17",
+   "17": "18",
+   "1": "20",
+   "2": "22",
+   "3": "21",
+   "4": "x4"
+  }
+ },
+ "kits": {
+  "x4": [
+   "14",
+   "1",
+   "10",
+   "9",
+   "8",
+   "23",
+   "12",
+   "15",
+   "7",
+   "16",
+   "17",
+   "13",
+   "18"
+  ]
+ }
+}

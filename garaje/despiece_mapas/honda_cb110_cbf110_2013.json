@@ -1,0 +1,222 @@
+{
+  "marca": "Honda",
+  "linea": "CB 110",
+  "version": "CBF110 (CB Twister / CB 110, tipos Colombia) 2011-2014",
+  "anio": 2013,
+  "formato": "honda",
+  "fuente": "Catálogo de partes Honda CBF110 (18KWSA05, 2013) de accesoparts.com.bo; incluye los tipos con código de área CO (Colombia), motor JC47E",
+  "variante": "Frenos de tambor adelante y atrás",
+  "especificaciones": {
+    "freno_delantero": "tambor",
+    "freno_trasero": "tambor"
+  },
+  "laminas": [
+    {
+      "figura": "F-13",
+      "titulo_es": "Freno delantero de tambor",
+      "pieza": "freno_del",
+      "diagrama": "freno_tambor",
+      "reglas": {
+        "SHOE SET, BRAKE": "bandas-del"
+      },
+      "descripciones": {
+        "45010-KWF-901Z": "PANEL SUB COMP., FR. BRAKE"
+      }
+    },
+    {
+      "figura": "F-14-30",
+      "titulo_es": "Rueda delantera (tambor)",
+      "pieza": "llanta_del",
+      "diagrama": "rueda",
+      "reglas": {
+        "TIRE, FR": "llanta-del"
+      }
+    },
+    {
+      "figura": "F-11",
+      "titulo_es": "Suspensión delantera",
+      "pieza": "suspension_del",
+      "diagrama": "suspension_delantera",
+      "reglas": {
+        "SPRING, FR. FORK": "suspension-del",
+        "SEAL SET, FR. FORK": "suspension-del"
+      }
+    },
+    {
+      "figura": "F-18",
+      "titulo_es": "Freno trasero de tambor",
+      "pieza": "freno_tras",
+      "diagrama": "freno_tambor",
+      "reglas": {
+        "SHOE SET, BRAKE": "bandas-tras"
+      },
+      "descripciones": {
+        "43100-KWS-900Z": "PANEL COMP., RR. BRAKE"
+      }
+    },
+    {
+      "figura": "F-19-30",
+      "titulo_es": "Rueda trasera y corona",
+      "pieza": "llanta_tras",
+      "diagrama": "rueda_tambor",
+      "reglas": {
+        "TIRE, RR": "llanta-tras",
+        "SPROCKET COMP., FINAL DRIVEN": "kit-arrastre",
+        "SPROCKET, FINAL DRIVEN": "kit-arrastre"
+      },
+      "descripciones": {
+        "42615-KWS-900Z": "FLANGE SUB ASSY., FINAL DRIVEN",
+        "42615-KWS-B00Z": "FLANGE SUB ASSY., FINAL DRIVEN"
+      }
+    },
+    {
+      "figura": "F-32",
+      "titulo_es": "Basculante, cadena y cárter de cadena",
+      "pieza": "cadena",
+      "diagrama": "amortiguadores",
+      "reglas": {
+        "CHAIN, DRIVE": "kit-arrastre",
+        "JOINT, DRIVE CHAIN": "kit-arrastre",
+        "ADJUSTER COMP., R. CHAIN": "cadena-lubricar",
+        "ADJUSTER COMP., L. CHAIN": "cadena-lubricar",
+        "ADJUSTER, CHAIN": "cadena-lubricar"
+      }
+    },
+    {
+      "figura": "F-33",
+      "titulo_es": "Amortiguadores traseros",
+      "pieza": "suspension_tras",
+      "diagrama": "amortiguadores",
+      "reglas": {
+        "CUSHION ASSY": "suspension-tras"
+      }
+    },
+    {
+      "figura": "E-17",
+      "titulo_es": "Transmisión y piñón de salida",
+      "pieza": "cadena",
+      "diagrama": "transmision",
+      "reglas": {
+        "SPROCKET, DRIVE": "kit-arrastre"
+      }
+    },
+    {
+      "figura": "E-14",
+      "titulo_es": "Bomba de aceite, malla y filtro centrífugo",
+      "pieza": "aceite",
+      "diagrama": "aceite",
+      "reglas": {
+        "SCREEN, OIL FILTER": "aceite"
+      }
+    },
+    {
+      "figura": "E-15",
+      "titulo_es": "Cárter y tapón de drenaje",
+      "pieza": "aceite",
+      "diagrama": "carcasa",
+      "reglas": {
+        "BOLT, DRAIN PLUG": "aceite"
+      }
+    },
+    {
+      "figura": "E-6",
+      "titulo_es": "Tapa derecha del cárter",
+      "pieza": "aceite",
+      "diagrama": "carcasa",
+      "reglas": {}
+    },
+    {
+      "figura": "E-8",
+      "titulo_es": "Clutch",
+      "pieza": "motor",
+      "diagrama": "clutch",
+      "reglas": {}
+    },
+    {
+      "figura": "F-25",
+      "titulo_es": "Filtro de aire",
+      "pieza": "filtro_aire",
+      "diagrama": "admision",
+      "reglas": {
+        "ELEMENT COMP., AIR CLEANER": "filtro-aire"
+      }
+    },
+    {
+      "figura": "E-22",
+      "titulo_es": "Carburador",
+      "pieza": "motor",
+      "diagrama": "carburador",
+      "reglas": {}
+    },
+    {
+      "figura": "E-2",
+      "titulo_es": "Culata y bujía",
+      "pieza": "bujia",
+      "diagrama": "culata",
+      "reglas": {
+        "PLUG, SPARK": "bujia"
+      }
+    },
+    {
+      "figura": "E-3",
+      "titulo_es": "Árbol de levas y válvulas",
+      "pieza": "motor",
+      "diagrama": "valvulas",
+      "reglas": {
+        "VALVE, IN.": "valvulas",
+        "VALVE, EX.": "valvulas"
+      }
+    },
+    {
+      "figura": "E-4",
+      "titulo_es": "Cadenilla de distribución y tensor",
+      "pieza": "motor",
+      "diagrama": "distribucion",
+      "reglas": {}
+    },
+    {
+      "figura": "E-5",
+      "titulo_es": "Cilindro",
+      "pieza": "motor",
+      "diagrama": "cilindro_piston",
+      "reglas": {}
+    },
+    {
+      "figura": "E-16",
+      "titulo_es": "Cigüeñal y pistón",
+      "pieza": "motor",
+      "diagrama": "cilindro_piston",
+      "reglas": {}
+    },
+    {
+      "figura": "E-11",
+      "titulo_es": "Generador (magneto)",
+      "pieza": "bateria",
+      "diagrama": "encendido",
+      "reglas": {}
+    },
+    {
+      "figura": "F-27",
+      "titulo_es": "Escape y silenciador",
+      "pieza": "motor",
+      "diagrama": "escape",
+      "reglas": {}
+    },
+    {
+      "figura": "F-38",
+      "titulo_es": "Sistema eléctrico",
+      "pieza": "bateria",
+      "diagrama": "electrico",
+      "reglas": {}
+    },
+    {
+      "figura": "F-37",
+      "titulo_es": "Batería",
+      "pieza": "bateria",
+      "diagrama": "electrico",
+      "reglas": {
+        "BATTERY": "bateria"
+      }
+    }
+  ]
+}

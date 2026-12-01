@@ -1,0 +1,17 @@
+{# Ventana de un mantenimiento en la página de la moto (dx-falla.js la pide con ?ventana=1; sin JS, el enlace abre su página) #}
+{% load humanize %}<dialog id="dx-falla" class="dialogo-eliminar dialogo-registrar dx-falla" aria-labelledby="dx-falla-titulo">
+  <div class="dx-cuerpo">
+    <div class="dx-cabeza">
+      <div>
+        <p class="etiqueta">Mantenimiento · {{ moto }}</p>
+        <h2 class="titulo text-2xl mt-1" id="dx-falla-titulo">{{ pregunta }}</h2>
+      </div>
+      <button type="button" class="dx-cerrar" data-cierra-dialogo aria-label="Cerrar">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="dx-tarea">
+  {% include "garaje/motos_publico/_tarea_cuerpo.html" with costos_id="mp-costos-ventana" %}
+    </div>
+  </div>
+</dialog>

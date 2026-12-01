@@ -13,7 +13,7 @@
   "laminaAria": "Dibujo simplificado del cárter de la NMAX 155 con sus tapones de aceite, tapas, soportes y respiradero. Cada grupo abre sus piezas.",
   "introFunciona": "El cárter guarda dos aceites distintos, cada uno con su tapón de llenado y su perno de drenaje.",
   "introCadenas": "Un tapón sin su junta nueva se nota primero en el piso.",
-  "introCuando": "Lo que pide el manual para los dos aceites, y cada cuánto."
+  "introCuando": "Plazos del manual de tu moto."
  },
  "pie": "TallerYa · piloto de esquema v2 · 16-nov-2026 · solo local",
  "encuadreArmado": [
@@ -1186,6 +1186,7 @@
    "nombre": "Cárter",
    "cat": "CRANKCASE ASSY · 1 pieza",
    "que": "La caja de aluminio del motor, en dos mitades: adelante guarda el cigüeñal y el aceite del motor; atrás, la caja de la transmisión final.",
+   "corto": "Sostiene el cigüeñal, la caja de cambios y la bomba, y guarda el aceite del motor. Es la caja de aluminio del motor, partida en dos mitades.",
    "sirve": "Sostiene todas las piezas del motor y guarda los dos aceites.",
    "sintomas": [
     "Aceite o humedad en la unión de las dos mitades.",
@@ -1222,10 +1223,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1261,10 +1258,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1275,6 +1268,7 @@
    "nombre": "Bujes de los soportes",
    "cat": "BUSH · 2 piezas",
    "que": "Dos bujes de acero dentro de los [[4|cauchos]] de los soportes del motor.",
+   "corto": "Sostienen el motor en el chasis y ayudan a que vibren menos el manubrio y el asiento. Son dos bujes de acero dentro de los cauchos de los soportes.",
    "sirve": "Sostienen el motor en el chasis y le quitan vibración al manubrio y al asiento.",
    "sintomas": [
     "Vibra más el manubrio o el asiento.",
@@ -1303,10 +1297,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1317,6 +1307,7 @@
    "nombre": "Cauchos de los soportes",
    "cat": "DAMPER · 2 piezas",
    "que": "Dos cauchos en los soportes del motor, con un [[3|buje]] por dentro.",
+   "corto": "Se tragan la vibración del motor para que no llegue tanto al manubrio y al asiento. Son cauchos en los puntos donde el motor se agarra al chasis.",
    "sirve": "Sostienen el motor en el chasis y le quitan vibración al manubrio y al asiento.",
    "sintomas": [
     "Vibra más el manubrio o el asiento.",
@@ -1345,10 +1336,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1387,10 +1374,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1431,10 +1414,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1475,12 +1454,8 @@
     ]
    ],
    "certezaDe": {
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap",
-    "que": "ok"
+    "cuando": "ap"
    },
    "codigo": "95E32-06060",
    "rodar": "pronto"
@@ -1519,12 +1494,8 @@
     ]
    ],
    "certezaDe": {
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap",
-    "que": "ok"
+    "cuando": "ap"
    },
    "codigo": "95E32-06110",
    "rodar": "pronto"
@@ -1564,10 +1535,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1578,6 +1545,7 @@
    "nombre": "Perno de drenaje A",
    "cat": "BOLT, STRAIGHT SCREW · 1 pieza",
    "que": "El perno del fondo del cárter, adelante. El manual lo llama perno de drenaje del aceite del motor A.",
+   "corto": "Sirve para sacar el aceite viejo del motor, junto con el otro tapón de drenaje. Es un perno en el fondo del cárter, hacia adelante.",
    "sirve": "Por aquí sale el aceite viejo, junto con el tapón B (fig. 7).",
    "sintomas": [
     "Gotea aceite por el perno.",
@@ -1615,10 +1583,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ok",
     "cuando": "ok"
    },
@@ -1633,6 +1597,7 @@
    "nombre": "Junta del perno A",
    "cat": "GASKET · 1 pieza",
    "que": "La arandela de sello del [[10|perno de drenaje A]].",
+   "corto": "Sella el perno de drenaje para que no gotee aceite. Es la arandela que va debajo de ese perno, en el cárter; conviene ponerla nueva en cada cambio.",
    "sirve": "Sella el perno contra el cárter.",
    "sintomas": [
     "Gotea aceite por el perno A."
@@ -1664,10 +1629,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ok",
     "cuando": "ok"
    },
@@ -1682,6 +1643,7 @@
    "nombre": "Perno de drenaje de la transmisión final",
    "cat": "BOLT, FLANGE DEEP RECESS · 1 pieza",
    "que": "El perno de abajo de la caja de la transmisión final.",
+   "corto": "Sirve para sacar el aceite viejo de los engranajes de atrás. Es el perno de abajo de la caja de la transmisión final, junto a la rueda.",
    "sirve": "Por aquí sale el aceite viejo de los engranajes.",
    "sintomas": [
     "Gotea aceite debajo de la caja, cerca de la rueda trasera."
@@ -1719,10 +1681,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ok",
     "cuando": "ok"
    },
@@ -1737,6 +1695,7 @@
    "nombre": "Junta del perno de drenaje de la transmisión final",
    "cat": "GASKET · 1 pieza",
    "que": "La arandela de sello del [[12|perno de drenaje]].",
+   "corto": "Sella el perno de drenaje de la transmisión para que no gotee. Es la arandela que va debajo de él, atrás, junto a la rueda trasera.",
    "sirve": "Sella el perno.",
    "sintomas": [
     "Gotea por el perno."
@@ -1768,10 +1727,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ok",
     "cuando": "ok"
    },
@@ -1786,6 +1741,7 @@
    "nombre": "Varilla del aceite",
    "cat": "PLUG, OIL LEVEL · 1 pieza",
    "que": "El tapón de llenado del aceite del motor, con la varilla para medir el nivel.",
+   "corto": "Sirve para echar el aceite del motor y revisar cuánto queda. Es el tapón con varilla: el nivel debe estar entre la punta y la marca de máximo.",
    "sirve": "Por aquí entra el aceite nuevo y con ella mides el nivel: debe quedar entre la punta y la marca de máximo.",
    "sintomas": [
     "El nivel queda por debajo de la punta de la varilla.",
@@ -1823,10 +1779,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ok"
    },
@@ -1915,6 +1867,7 @@
    "nombre": "Junta tórica de la varilla",
    "cat": "O-RING · 1 pieza",
    "que": "El anillo de caucho del tapón de la [[14|varilla]].",
+   "corto": "Sella la boca por donde se echa el aceite para que no se salga ni entre mugre. Es un anillo de caucho en el tapón con varilla.",
    "sirve": "Sella la boca de llenado.",
    "sintomas": [
     "Aceite alrededor de la boca de llenado."
@@ -1942,10 +1895,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1960,6 +1909,7 @@
    "nombre": "Tapón de llenado de la transmisión final",
    "cat": "PLUG, OIL · 1 pieza",
    "que": "El tapón de arriba de la caja de la transmisión final, atrás en el [[1|cárter]].",
+   "corto": "Por aquí se echa el aceite de los engranajes de la rueda trasera. Es el tapón de arriba de la caja de la transmisión final, atrás en el motor.",
    "sirve": "Por aquí entra el aceite de los engranajes de la rueda trasera: 0,10 L de 10W-40.",
    "sintomas": [
     "Aceite alrededor del tapón."
@@ -1997,10 +1947,7 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
     "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ok",
     "cuando": "ok"
    },
@@ -2042,10 +1989,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2060,6 +2003,7 @@
    "nombre": "Tapa de la caja de la transmisión final",
    "cat": "COVER 2 · 1 pieza",
    "que": "Una tapa de aluminio atrás en el [[1|cárter]], alrededor del eje de la rueda, con su [[19|retén]].",
+   "corto": "Cierra por fuera la caja de los engranajes de la rueda trasera. Es una tapa de aluminio atrás en el motor, alrededor del eje, con su sello.",
    "sirve": "Cierra la caja de la transmisión final por fuera.",
    "sintomas": [
     "Aceite alrededor del eje de la rueda trasera."
@@ -2093,10 +2037,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2107,6 +2047,7 @@
    "nombre": "Retén del eje trasero",
    "cat": "OIL SEAL · 1 pieza",
    "que": "El retén en el centro de la [[18|tapa de la transmisión final]], donde sale el eje de la rueda.",
+   "corto": "Evita que el aceite de la transmisión se salga por donde sale el eje de la rueda. Es un sello de caucho en el centro de la tapa de atrás.",
    "sirve": "No deja salir el aceite de la transmisión final por el eje.",
    "sintomas": [
     "Aceite en el rin o en el disco trasero (van del mismo lado)."
@@ -2139,10 +2080,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ok"
    },
@@ -2153,6 +2090,7 @@
    "nombre": "Junta tórica de la tapa de la transmisión final",
    "cat": "O-RING · 1 pieza",
    "que": "El anillo grande de caucho entre la [[18|tapa de la transmisión final]] y el cárter.",
+   "corto": "Sella la tapa de la transmisión final para que no se salga el aceite. Es un anillo grande de caucho entre esa tapa y el cárter.",
    "sirve": "Sella la tapa.",
    "sintomas": [
     "Aceite en el borde de la tapa."
@@ -2180,10 +2118,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2225,10 +2159,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2269,12 +2199,8 @@
     ]
    ],
    "certezaDe": {
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap",
-    "que": "ok"
+    "cuando": "ap"
    },
    "codigo": "95E32-06020",
    "rodar": "pronto",
@@ -2317,12 +2243,8 @@
     ]
    ],
    "certezaDe": {
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap",
-    "que": "ok"
+    "cuando": "ap"
    },
    "codigo": "95E32-06030",
    "rodar": "pronto",
@@ -2335,6 +2257,7 @@
    "nombre": "Tapa del respiradero",
    "cat": "COVER, CRANKCASE 2 · 1 pieza",
    "que": "Una tapa de aluminio arriba, en el medio del [[1|cárter]], con el [[29|respiradero]].",
+   "corto": "Cierra una cámara del motor por donde salen los vapores. Es una tapa de aluminio arriba, en el medio del cárter, que lleva el respiradero.",
    "sirve": "Cierra una cámara del cárter y lleva la salida del respiradero.",
    "sintomas": [
     "Aceite en el borde de la tapa."
@@ -2368,10 +2291,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2382,6 +2301,7 @@
    "nombre": "Empaque de la tapa del respiradero",
    "cat": "GASKET, CRANKCASE COVER 2 · 1 pieza",
    "que": "El empaque entre la [[24|tapa del respiradero]] y el cárter.",
+   "corto": "Sella la tapa del respiradero para que no se salga aceite. Es un empaque delgado que va entre esa tapa y el cárter, arriba del motor.",
    "sirve": "Sella la tapa.",
    "sintomas": [
     "Aceite en el borde de la tapa del respiradero."
@@ -2409,10 +2329,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2458,10 +2374,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2502,12 +2414,8 @@
     ]
    ],
    "certezaDe": {
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap",
-    "que": "ok"
+    "cuando": "ap"
    },
    "codigo": "95E32-08045",
    "rodar": "sigue",
@@ -2550,12 +2458,8 @@
     ]
    ],
    "certezaDe": {
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap",
-    "que": "ok"
+    "cuando": "ap"
    },
    "codigo": "95E32-08035",
    "rodar": "sigue",
@@ -2568,6 +2472,7 @@
    "nombre": "Respiradero del cárter",
    "cat": "BREATHER · 1 pieza",
    "que": "Una boquilla en la [[24|tapa del respiradero]], de donde sale el [[30|tubo del respiradero]].",
+   "corto": "Deja salir los vapores y la presión del motor para que no boten aceite los empaques. Es un codo metálico arriba del cárter izquierdo, de donde sale una manguera.",
    "sirve": "Deja salir los gases y la presión del cárter para que no empujen el aceite por los retenes.",
    "sintomas": [
     "El tubo está suelto o tapado.",
@@ -2597,10 +2502,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2615,6 +2516,7 @@
    "nombre": "Tubo del respiradero",
    "cat": "PIPE, BREATHER · 1 pieza",
    "que": "El tubo de caucho que sale del [[29|respiradero]].",
+   "corto": "Lleva los vapores del motor a la caja del filtro para que se quemen en vez de salir al aire. Es la manguera de caucho entre ambos.",
    "sirve": "Lleva los gases del cárter lejos del motor.",
    "sintomas": [
     "El tubo está rajado, doblado o suelto."
@@ -2642,10 +2544,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2686,12 +2584,8 @@
     ]
    ],
    "certezaDe": {
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap",
-    "que": "ok"
+    "cuando": "ap"
    },
    "codigo": "90467-10008",
    "rodar": "sigue",
@@ -2730,12 +2624,8 @@
     ]
    ],
    "certezaDe": {
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap",
-    "que": "ok"
+    "cuando": "ap"
    },
    "codigo": "90467-11825",
    "rodar": "sigue",
@@ -2800,31 +2690,41 @@
  ],
  "cuando": [
   {
-   "que": "Aceite del motor: cambiar",
-   "cuando": "A los <b>1.000 km</b> y después cada <b>6.000 km</b>.",
+   "que": "Cambiar aceite del motor",
+   "cuando": "<b>A los 1.000 km y luego cada 6.000 km</b>.",
    "fuente": "Plan de la NMAX en TallerYa = manual del propietario Yamaha NM-X 2022 (B6Y-F8199-S0), cuadro de mantenimiento y pág. 9-12. <span class=\"esq-s-ok\">Seguro</span>",
-   "tarea": "aceite"
+   "tarea": "aceite",
+   "plazo": "A los 1.000 km y luego cada 6.000 km",
+   "detalle": ""
   },
   {
-   "que": "Nivel del aceite del motor: revisar",
-   "cuando": "Antes de cada salida, con la varilla.",
-   "fuente": "manual del propietario Yamaha NM-X 2022 (B6Y-F8199-S0), pág. 9-12. <span class=\"esq-s-ok\">Seguro</span>"
+   "que": "Revisar nivel de aceite del motor",
+   "cuando": "<b>Antes de cada salida</b>. Con la varilla.",
+   "fuente": "manual del propietario Yamaha NM-X 2022 (B6Y-F8199-S0), pág. 9-12. <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "Antes de cada salida",
+   "detalle": "Con la varilla."
   },
   {
-   "que": "Aceite de la transmisión final: cambiar",
-   "cuando": "A los <b>1.000 km</b> y después cada <b>12.000 km</b> o <b>1 año</b>.",
+   "que": "Cambiar aceite de la transmisión final",
+   "cuando": "<b>A los 1.000 km y luego cada 12.000 km o 1 año</b>.",
    "fuente": "Plan de la NMAX en TallerYa = manual del propietario Yamaha NM-X 2022 (B6Y-F8199-S0), cuadro de mantenimiento y págs. 9-14 y 9-15. <span class=\"esq-s-ok\">Seguro</span>",
-   "tarea": "aceite-caja"
+   "tarea": "aceite-caja",
+   "plazo": "A los 1.000 km y luego cada 12.000 km o 1 año",
+   "detalle": ""
   },
   {
-   "que": "Fugas de la caja de la transmisión final",
-   "cuando": "Antes de cada salida.",
-   "fuente": "manual del propietario Yamaha NM-X 2022 (B6Y-F8199-S0), pág. 9-14. <span class=\"esq-s-ok\">Seguro</span>"
+   "que": "Revisar fugas de la transmisión final",
+   "cuando": "<b>Antes de cada salida</b>.",
+   "fuente": "manual del propietario Yamaha NM-X 2022 (B6Y-F8199-S0), pág. 9-14. <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "Antes de cada salida",
+   "detalle": ""
   },
   {
-   "que": "Juntas del perno A y del perno de la transmisión final",
-   "cuando": "Nuevas en cada cambio de aceite.",
-   "fuente": "manual del propietario Yamaha NM-X 2022 (B6Y-F8199-S0), págs. 9-13 y 9-15. <span class=\"esq-s-ok\">Seguro</span>"
+   "que": "Cambiar juntas de los pernos de aceite",
+   "cuando": "<b>En cada cambio de aceite</b>. Van nuevas: la del perno A y la del perno de la transmisión final.",
+   "fuente": "manual del propietario Yamaha NM-X 2022 (B6Y-F8199-S0), págs. 9-13 y 9-15. <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "En cada cambio de aceite",
+   "detalle": "Van nuevas: la del perno A y la del perno de la transmisión final."
   }
  ],
  "sujeta": {

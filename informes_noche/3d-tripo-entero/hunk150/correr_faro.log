@@ -1,0 +1,23 @@
+rueda tras: eje [-0.6594, 0.3037] R 0.302  restos fuera del nodo que gira: 259 tri (fijo)
+rueda del: disco de revolución 0.23 -> FIJO (incompleto)
+rueda del: eje [0.6665, 0.2934] R 0.291  restos fuera del nodo que gira: 99 tri (fijo)
+  recorte mica: y = -0.006·z + 0.925 (37/50 columnas); contorno no; huecos a mica 0 tri
+C:\dev\TallerYa\garaje/static/garaje/modelos/hunk150_tripo1.glb: 1.133 MB, 83156 tri, 37 nodos
+C:\dev\TallerYa\garaje/static/garaje/modelos/hunk150_tripo1.glb: 0.983 MB, 70856 tri, 37 nodos
+escala 1.0048 ejes {'tras': [-0.6594, 0.3037], 'del': [0.6665, 0.2934]} nodos 37
+rueda del: talón llanta r=0.248  pestaña rin r=0.254  hueco -6 mm  rin descentrado 2.7 mm
+rueda del: borde de la llanta 0.283-0.295 (redondez 11.9 mm)  vértices fuera del radio 0
+rueda del: eje real inclinado 0.05° respecto a z
+rueda del: caucho.llanta_del de revolución 0.82
+rueda del: rin.rin_del de revolución 0.84
+rueda tras: talón llanta r=0.251  pestaña rin r=0.262  hueco -11 mm  rin descentrado 5.1 mm
+rueda tras: borde de la llanta 0.297-0.306 (redondez 8.6 mm)  vértices fuera del radio 0
+rueda tras: eje real inclinado 0.08° respecto a z
+rueda tras: caucho.llanta_tras de revolución 0.86
+rueda tras: rin.rin_tras de revolución 0.80
+gltf-transform validate: sin errores
+hunk150_tripo1.glb: 0.98 MB, 70856 triángulos, 37 nodos, luces {'faro': 2, 'stop': 1, 'direccional': 4}
+FALLA: rueda del: la llanta no es redonda alrededor del pivote (12 mm): pivote descentrado o restos pegados
+FALLA: rueda tras: la llanta no es redonda alrededor del pivote (9 mm): pivote descentrado o restos pegados
+REVISIÓN CON 2 FALLAS
+resumen: C:\dev\TallerYa\informes_noche/3d-tripo-entero/hunk150\resumen.png | revisión: CON FALLAS

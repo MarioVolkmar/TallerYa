@@ -1,4 +1,4 @@
-<!-- json 05cee0e680bc -->
+<!-- json 6115727c8ea9 -->
 # Revisión rápida · boxer-carburador
 
 Carburador · Bajaj Boxer CT100 · catálogo boxer-ct100 fig. 16 · página `motor/boxer-carburador.html`
@@ -11,7 +11,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - aviso: v2.grupos[cuerpo]: «Desarmar» no mueve 1
   - aviso: v2.grupos[flota]: la píldora del grupo apunta a piezas que no se ven armadas (¿kit sin cuerpo? va en «kits», sin grupo)
   - aviso: v2.grupos[chicles]: la píldora del grupo apunta a piezas que no se ven armadas (¿kit sin cuerpo? va en «kits», sin grupo)
-- Medición: Bloqueantes: ninguno · Medible APRUEBA · Notas estimadas (criterios medibles): 6: 5 · 8: 4.3 · 9: 5.0 · 10: 5.0 · 11: 4.8 · 12: 4.8  → promedio 4.82
+- Medición: Bloqueantes: ninguno · Medible APRUEBA (faltan las notas a ojo 1-5 y 7: --ojo) · Notas estimadas (criterios medibles): 6: 5 · 8: 4.3 · 9: 5.0 · 10: 5.0 · 11: 4.8 · 12: 4.8  → promedio 4.82
 
 ## Catálogo (ref · nombre en la lámina · cantidad · código)
 - 1 Cuerpo del carburador ×1 · 2 Aislador del carburador ×1 · 3 O-ring del aislador ×1 · 4 Kit Carburador ×1 · 5 Empaques de la taza y la tapa ×1 · 6 Kit Flota y Aguja Paso Gasolina ×1 · 7 Tornillo de la mezcla ×1 · 8 Tornillo del ralentí ×1 · 9 Tornillos del carburador ×2 · 10 Chiclé de alta ×1 · 11 Tornillos de la taza ×2 · 12 Cortina ×1 · 13 Imán del sensor ×1 · 14 Cable del sensor ×1 · 15 Tornillo del imán ×1 · 16 Tapa del carburador ×1 · 17 Resorte de la cortina ×1 · 18 Aguja de la cortina ×1 · 19 Boquerel de baja ×1 · 20 Aguja de corte de la flota ×1 · 21 Flota ×1
@@ -220,8 +220,8 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
 - **Aislador rajado**: Aislador del carburador: El caucho del aislador se raja con el calor del motor. → O-ring del aislador: Aunque el o-ring esté nuevo, el aire entra por la grieta del aislador sin pasar por el carburador. → Tornillo de la mezcla: La mezcla queda pobre: el ralentí sube y baja y ningún ajuste del tornillo lo arregla.
 
 ## Cuándo
-- Filtro aire: Cada 15.000 km. · Owner's Manual Bajaj CT 100 / CT 110 BS VI, Bajaj Auto India, cuadro de mantenimiento; consultado el 14-nov-2026 Aproximado
-- Bujía: Cada 30.000 km. · Owner's Manual Bajaj CT 100 / CT 110 BS VI, Bajaj Auto India, cuadro de mantenimiento, fila 8 'Spark plug clean & check gap' (CL,A a los 10.000 y 20.000 km; R a los 30.000); consultado el 14-nov-2026 Aproximado
+- Filtro aire: El manual de la CT 100 de India (otra versión) dice cada 15.000 km; con el polvo de la ciudad, límpialo antes y cámbialo si está roto o empapado. · Owner's Manual Bajaj CT 100 / CT 110 BS VI, Bajaj Auto India, cuadro de mantenimiento; consultado el 14-nov-2026 Aproximado
+- Bujía: Límpiala y calibra cada 10.000 km y cámbiala a los 30.000 km (manual de la CT 100 de India, otra versión); antes, si la moto prende mal. · Owner's Manual Bajaj CT 100 / CT 110 BS VI, Bajaj Auto India, cuadro de mantenimiento, fila 8 'Spark plug clean & check gap' (CL,A a los 10.000 y 20.000 km; R a los 30.000); consultado el 14-nov-2026 Aproximado
 - Limpiar la taza del carburador: En los mantenimientos de la tabla del manual («Carburettor float chamber cleaning»). En taller, también cuando la moto prenda mal o se apague. · Manual del propietario Bajaj CT 100 BS VI (India, otra versión), tabla de mantenimiento, p. 30. Los km de esa fila no se leen del texto. Aprox.
 - Revisar el ralentí: Con el motor caliente: 1.300 ± 100 rpm. · Manual del propietario Bajaj CT 100 BS VI (India, otra versión), p. 5. Aprox.
 
@@ -233,7 +233,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
 - Aprox.: Función del imán y el cable del sensor (13, 14): práctica de taller; el catálogo no la describe.
 
 ## Páginas del manual que aplican (para la mecánica: lee solo estas)
-- `bajaj-ct100-bs6-manual-propietario.pdf` (48 págs.): págs. del PDF contando desde 1 (Read pages=N; en pymupdf, d[N-1]) 24 (impresa -, 2 piezas), 36 (impresa -, 1 piezas), 38 (impresa -, 2 piezas), 39 (impresa -, 2 piezas), 40 (impresa -, 1 piezas), 42 (impresa -, 1 piezas)
+- `bajaj-ct100-bs6-manual-propietario.pdf` (manual de propietario, sin torques de chasis ni motor; 48 págs.): págs. del PDF contando desde 1 (Read pages=N; en pymupdf, d[N-1]) 24 (impresa -, 2 piezas), 36 (impresa -, 1 piezas), 38 (impresa -, 2 piezas), 39 (impresa -, 2 piezas), 40 (impresa -, 1 piezas), 42 (impresa -, 1 piezas)
   claves buscadas: aguja, aislador, bajaj, boquerel, cable, carburador, chiclé, cortina, cuerpo, empaques, flota, resorte, sensor, tornillo, tornillos · para más: `buscar_manual.py boxer-ct100 "palabra,otra" --paginas N-M`
 
 ## Pendientes de la creadora

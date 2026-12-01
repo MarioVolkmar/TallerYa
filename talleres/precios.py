@@ -1,12 +1,18 @@
 """Precios de referencia: rangos que publican los talleres y mediana de Medellín (solo con 3 o más talleres)."""
 from datetime import timedelta
-from statistics import median
+from statistics import mean, median
 
 from django.utils import timezone
+
+from consola.ajustes import ajuste
 
 from .models import CILINDRAJES, PrecioServicio
 
 MINIMO_TALLERES = 3
+# Indicador $ / $$ / $$$ de las tarjetas: se calcula, no lo declara el taller
+NIVEL_MIN_TALLERES = 5   # talleres con precio en un servicio para poder compararlo
+NIVEL_MIN_SERVICIOS = 3  # servicios comparables que debe tener el taller
+NIVEL_BAJO, NIVEL_ALTO = 0.85, 1.15  # frente a la mediana: menos de esto es $, más es $$$
 NOMBRE_CILINDRAJE = dict(CILINDRAJES)
 
 
@@ -31,6 +37,38 @@ def medianas_medellin(servicio_id=None):
                           "desde": _redondear(median(d for d, _ in rangos)),
                           "hasta": _redondear(median(h for _, h in rangos)), "talleres": len(rangos)})
     return resultado
+
+
+def niveles_precio():
+    """{taller_id: 1, 2 o 3} comparando los precios publicados con la mediana de los mismos servicios entre talleres
+    activos de Medellín. Vacío con el interruptor `precio_tipico` apagado; un taller sin datos suficientes no sale.
+
+    Cada precio es el punto medio de su rango y solo se compara con el mismo servicio y cilindraje. Si un taller
+    tiene varios cilindrajes de un servicio se promedian (el servicio cuenta una vez) y su nivel es la mediana de
+    sus servicios. Una consulta."""
+    if not ajuste("precio_tipico"):
+        return {}
+    grupos = {}
+    for tid, sid, cil, desde, hasta in (PrecioServicio.objects
+                                        .filter(taller__activo=True, taller__barrio__ciudad="Medellín")
+                                        .values_list("taller_id", "servicio_id", "cilindraje", "desde", "hasta")):
+        grupos.setdefault((sid, cil), {})[tid] = (desde + hasta) / 2
+    razones = {}
+    for (sid, _), precios in grupos.items():
+        if len(precios) < NIVEL_MIN_TALLERES:
+            continue
+        mediana = median(precios.values())
+        if not mediana:
+            continue
+        for tid, valor in precios.items():
+            razones.setdefault(tid, {}).setdefault(sid, []).append(valor / mediana)
+    niveles = {}
+    for tid, servicios in razones.items():
+        if len(servicios) < NIVEL_MIN_SERVICIOS:
+            continue
+        razon = round(median(mean(r) for r in servicios.values()), 6)  # sin ruido de decimales en los bordes
+        niveles[tid] = 1 if razon < NIVEL_BAJO else 3 if razon > NIVEL_ALTO else 2
+    return niveles
 
 
 def agrupar_formset(formset):

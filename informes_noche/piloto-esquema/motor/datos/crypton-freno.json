@@ -19,7 +19,7 @@
   "laminaAria": "Dibujo del freno delantero de la Crypton FI 115. Cada número abre la ficha de su pieza.",
   "introFunciona": "De la mano al disco en siete pasos. El cáliper aparece cortado por la mitad, como si lo miraras desde arriba.",
   "introCadenas": "En un freno nada falla solo. Toca un número para ver la pieza en el dibujo.",
-  "introCuando": "Lo mismo que pide el plan de mantenimiento de TallerYa para esta moto."
+  "introCuando": "Plazos del manual de tu moto."
  },
  "pie": "Dibujos propios de TallerYa a partir del catálogo de partes Crypton FI 115 (BF24), fig. 25. Datos: manual de taller y manual del propietario.",
  "refsFigura": [
@@ -765,6 +765,7 @@
    "nombre": "Disco de freno",
    "cat": "DISK, BRAKE (RIGHT) · 1 pieza",
    "que": "Una placa redonda de acero, atornillada al cubo de la rueda con su [[1|placa]]. Gira siempre con la rueda.",
+   "corto": "Gira con la rueda y las pastillas lo aprietan para frenar, soltando calor. Es el disco de acero atornillado al centro de la rueda delantera.",
    "sirve": "Es lo que aprietan las [[10|pastillas]]. Convierte el movimiento de la moto en calor y lo bota al aire; los huecos lo enfrían y sacan el agua y el polvo.",
    "fallas": [
     [
@@ -819,10 +820,6 @@
     "Disco untado de aceite → las pastillas se untan y hay que cambiarlas."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ok"
    },
@@ -833,6 +830,7 @@
    "nombre": "Tornillos del disco",
    "cat": "BOLT,HEX. SOCKET BUTTON · 4 piezas",
    "que": "Los cuatro tornillos que unen el [[2|disco]] y su [[1|placa]] al cubo de la rueda.",
+   "corto": "Pasan toda la fuerza de la frenada del disco a la rueda, así que son de seguridad. Son los tornillos que lo sujetan al centro de ella.",
    "sirve": "Pasan toda la fuerza del frenado del disco a la rueda. Son pocos y trabajan mucho.",
    "fallas": [
     [
@@ -866,15 +864,11 @@
      "Nombre y cantidad: catálogo crypton-bf24, fig. 25."
     ]
    ],
-   "porque": "Si están barridos van nuevos. Al armar: fijador de rosca (LOCTITE), en cruz y a 23 N·m (manual de taller Crypton FI 115, p. 6-7).",
+   "porque": "Si están barridos van nuevos. Al armar: fijador de rosca (Loctite), en cruz y a 23 N·m (manual de taller Crypton FI 115, p. 6-7).",
    "arrastra": [
     "Tornillo flojo → el [[2|disco]] se mueve y suena al frenar."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ok",
     "cuando": "ap"
    },
@@ -885,6 +879,7 @@
    "nombre": "Cáliper (cuerpo)",
    "cat": "CALIPER ASSY (RIGHT) · 1 pieza",
    "que": "La «pinza» del freno: un cuerpo de aluminio con un cilindro adentro. En la Crypton es flotante y de un solo pistón.",
+   "corto": "Aprieta las pastillas contra el disco usando la presión del líquido. Es la «pinza» del freno que abraza el disco, con sus pistones por dentro.",
    "sirve": "Convierte la presión del [[liquido|líquido]] en fuerza sobre las [[10|pastillas]]. El [[5|pistón]] empuja una pastilla y el cuerpo se corre en sus pasadores para jalar la otra.",
    "fallas": [
     [
@@ -942,10 +937,6 @@
     "Cilindro oxidado → el [[5|pistón]] se pega y el freno queda arrastrando."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ok"
    },
@@ -956,6 +947,7 @@
    "nombre": "Pistón del cáliper",
    "cat": "PISTON ASSY, CALIPER · 1 pieza",
    "que": "Un cilindro metálico, hueco por delante, que vive dentro del [[4|cáliper]].",
+   "corto": "El líquido lo empuja por detrás y él aprieta la pastilla contra el disco. Es un cilindro metálico hueco que vive dentro del cáliper del freno.",
    "sirve": "El líquido lo empuja por detrás y él empuja la [[10|pastilla]]. Como es mucho más grande que el pistón de la bomba, multiplica la fuerza de tu mano.",
    "fallas": [
     [
@@ -999,10 +991,6 @@
     "Pistón sucio o picado → rompe el [[6|sello]] y el cáliper bota líquido."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1013,6 +1001,7 @@
    "nombre": "Empaques del cáliper",
    "cat": "CALIPER SEAL KIT · 1 pieza",
    "que": "Dos anillos de caucho: el sello del pistón (adentro) y el guardapolvo (afuera).",
+   "corto": "No dejan salir el líquido, protegen del mugre y ayudan a que el pistón regrese al soltar el freno. Son anillos de caucho dentro del cáliper.",
    "sirve": "El sello no deja salir el líquido y, al soltar el freno, jala el [[5|pistón]] de vuelta: se tuerce un poquito al frenar y regresa. El guardapolvo no deja entrar agua ni mugre.",
    "fallas": [
     [
@@ -1059,10 +1048,6 @@
     "Sello endurecido → el [[5|pistón]] no regresa y las pastillas rozan el disco."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ok"
    },
@@ -1073,6 +1058,7 @@
    "nombre": "Guardapolvo de un pasador del cáliper",
    "cat": "BOOT, CALIPER · 1 pieza",
    "que": "Un fuelle de caucho entre el cuerpo del [[4|cáliper]] y uno de los pasadores del [[12|soporte]].",
+   "corto": "Protege un pasador del agua y la mugre para que el cáliper siga deslizando. Es un fuelle de caucho entre el cuerpo del cáliper y su soporte.",
    "sirve": "Protege el pasador para que el cáliper siga deslizándose (flotando) sin oxidarse.",
    "fallas": [
     [
@@ -1115,10 +1101,6 @@
     "Guardapolvo roto → entra agua, el pasador del [[12|soporte]] se oxida y el cáliper deja de flotar."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1163,10 +1145,6 @@
     "Guardapolvo roto → el pasador se oxida y el [[4|cáliper]] se traba."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1211,10 +1189,6 @@
     "Purgador tapado → no sale el aire y la manigueta queda esponjosa."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ok"
    },
@@ -1225,6 +1199,7 @@
    "nombre": "Pastillas de freno (juego)",
    "cat": "BRAKE PAD KIT · 1 pieza",
    "que": "El juego trae dos pastillas: placas de acero con un bloque de fricción pegado y ranuras que avisan el desgaste. Trae también la lámina antirruido (cuña) que va detrás.",
+   "corto": "Rozan el disco para frenar la moto y se gastan para que él dure más. Son dos placas dentro del cáliper, con una ranura que avisa el desgaste.",
    "sirve": "Son las que rozan el [[2|disco]]. Se gastan a propósito para que el disco dure.",
    "fallas": [
     [
@@ -1275,10 +1250,6 @@
     "Pastillas untadas → frenas menos y toca cambiarlas."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ok",
-    "fallas": "ap",
     "porque": "ok",
     "cuando": "ok"
    },
@@ -1325,10 +1296,6 @@
     "Grapa floja → el [[15|pasador]] se sale y las pastillas quedan sueltas."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1343,6 +1310,7 @@
    "nombre": "Resorte de las pastillas",
    "cat": "SUPPORT, PAD · 1 pieza",
    "que": "Una lámina de acero doblada que hace de resorte sobre las [[10|pastillas]].",
+   "corto": "Sostiene las pastillas contra su pasador para que no traqueteen ni vibren. Es una lámina de acero doblada que va puesta sobre ellas, dentro del cáliper.",
    "sirve": "Las mantiene firmes contra el pasador para que no traqueteen ni vibren.",
    "fallas": [
     [
@@ -1381,10 +1349,6 @@
     "Resorte flojo → las [[10|pastillas]] traquetean y se gastan en cuña."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ok",
     "cuando": "ap"
    },
@@ -1395,6 +1359,7 @@
    "nombre": "Pasador de las pastillas",
    "cat": "PIN, PAD · 1 pieza",
    "que": "Una varilla de acero que atraviesa el [[4|cáliper]] y las orejas de las [[10|pastillas]].",
+   "corto": "Sostiene las pastillas y las deja moverse hacia el disco y de regreso. Es una varillita de acero que atraviesa el cáliper y sus orejas.",
    "sirve": "Sostiene las pastillas y las deja deslizarse hacia el disco y de regreso.",
    "fallas": [
     [
@@ -1434,10 +1399,6 @@
     "Pasador oxidado → una pastilla queda pegada al [[2|disco]] y se calienta."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ok"
    },
@@ -1448,6 +1409,7 @@
    "nombre": "Soporte del cáliper",
    "cat": "SUPPORT BRACKET ASSY · 1 pieza",
    "que": "Una pieza fundida que se atornilla a la barra. En sus dos pasadores se desliza el cuerpo del [[4|cáliper]].",
+   "corto": "Aguanta la fuerza de la frenada y deja que el cáliper se mueva para apretar parejo. Es la pieza fundida atornillada a una barra, donde él desliza.",
    "sirve": "Aguanta la fuerza del frenado y deja flotar el cáliper para que las dos pastillas aprieten parejo.",
    "fallas": [
     [
@@ -1493,10 +1455,6 @@
     "Pasadores oxidados → el [[4|cáliper]] deja de flotar y una sola pastilla trabaja."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1507,6 +1465,7 @@
    "nombre": "Tornillos del soporte del cáliper",
    "cat": "SCREW · 2 piezas",
    "que": "Los dos tornillos que fijan el [[12|soporte]] a las orejas de la barra.",
+   "corto": "Sostienen el soporte del cáliper con toda la fuerza del frenado de adelante. Son dos tornillos de seguridad que lo fijan a las orejas de la barra.",
    "sirve": "Aguantan toda la fuerza del frenado de la rueda delantera. Son de seguridad.",
    "fallas": [
     [
@@ -1541,10 +1500,6 @@
     "Tornillo flojo → el [[12|soporte]] golpea al frenar y el cáliper puede morder el disco."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ok",
     "cuando": "ap"
    },
@@ -1580,10 +1535,6 @@
     "Retenedor que bota aceite → [[2|disco]] y pastillas untados."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1621,10 +1572,6 @@
     "Manguera inflada → la manigueta se siente esponjosa y el [[4|cáliper]] recibe menos presión."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ok",
     "cuando": "ok"
    }
@@ -1645,15 +1592,14 @@
     "3"
    ],
    "certeza": [],
-   "certezaDe": {
-    "que": "ok"
-   }
+   "certezaDe": {}
   },
   "liquido": {
    "ctx": true,
    "nombre": "Líquido de frenos DOT 3 o DOT 4",
    "cat": "Lámina 26 · plan de TallerYa",
    "que": "El líquido que llena la bomba, la manguera y el [[4|cáliper]].",
+   "corto": "Pasa la fuerza de tu mano hasta las pastillas al instante, porque no se comprime. Llena la bomba, la manguera y el cáliper, y se cambia periódicamente.",
    "sirve": "No se deja comprimir: por eso pasa la fuerza de tu mano al cáliper al instante.",
    "fallas": [
     [
@@ -1688,9 +1634,6 @@
     "Líquido con agua → hierve antes y el [[5|pistón]] se oxida por dentro."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
     "fallas": "ok",
     "porque": "ap",
     "cuando": "ok"
@@ -1701,6 +1644,7 @@
    "codigo": "1DY-F518A-10",
    "nombre": "Placa del disco",
    "que": "Una placa delgada de acero con cuatro agujeros que va entre el [[2|disco]] y el cubo de la rueda.",
+   "corto": "Reparte el apriete de los tornillos y deja el disco derecho sobre el centro de la rueda. Es una placa delgada de acero entre ambos.",
    "sirve": "Reparte el apriete de los [[3|tornillos]] y deja el disco bien asentado y derecho sobre el cubo.",
    "sintomas": [
     "El disco se ve torcido o vibra la manigueta al frenar después de cambiarlo.",
@@ -1735,10 +1679,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1749,6 +1689,7 @@
    "codigo": "2BM-F5939-00",
    "nombre": "Guía de las pastillas",
    "que": "Una lámina pequeña de acero que se encaja en el [[12|soporte]] del cáliper, donde se apoyan las [[10|pastillas]].",
+   "corto": "Deja que las pastillas se muevan sin traquetear ni rayar el aluminio. Es una laminita de acero encajada en el soporte del cáliper, donde ellas se apoyan.",
    "sirve": "Deja que las pastillas se deslicen sin traquetear contra el aluminio del soporte.",
    "sintomas": [
     "Ruido metálico o traqueteo al pasar huecos.",
@@ -1782,10 +1723,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ok",
     "cuando": "ap"
    },
@@ -1897,30 +1834,40 @@
  ],
  "cuando": [
   {
-   "que": "Pastillas: revisar el desgaste",
-   "cuando": "En cada servicio. Cámbialas con 0,8 mm de material o cuando la ranura casi desaparezca.",
-   "fuente": "Manual del propietario, cuadro de mantenimiento (p. 7-4) y p. 7-19; límite: manual de taller Crypton FI 115, p. 6-26. <span class=\"esq-s-ok\">Seguro</span>"
+   "que": "Revisar pastillas",
+   "cuando": "<b>En cada servicio</b>. Cámbialas con 0,8 mm de material o cuando la ranura casi desaparezca.",
+   "fuente": "Manual del propietario, cuadro de mantenimiento (p. 7-4) y p. 7-19; límite: manual de taller Crypton FI 115, p. 6-26. <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "En cada servicio",
+   "detalle": "Cámbialas con 0,8 mm de material o cuando la ranura casi desaparezca."
   },
   {
-   "que": "Líquido de frenos DOT 3 o DOT 4: cambiar",
-   "cuando": "Cada <b>2 años</b>, ruede lo que ruede.",
+   "que": "Cambiar líquido de frenos DOT 3 o DOT 4",
+   "cuando": "<b>Cada 2 años</b>. Aunque ruedes poco.",
    "fuente": "Manual del propietario Yamaha Crypton FI (T115FL-5, códigos BF2), copia entregada por el usuario, cuadro de mantenimiento y sección 'Líquido de frenos'; consultado el 14-nov-2026 <span class=\"esq-s-ok\">Seguro</span>",
-   "tarea": "liquido-frenos"
+   "tarea": "liquido-frenos",
+   "plazo": "Cada 2 años",
+   "detalle": "Aunque ruedes poco."
   },
   {
-   "que": "Manguera del freno: cambiar",
-   "cuando": "Cada <b>4 años</b>, y revisa grietas en cada servicio.",
-   "fuente": "Manual del propietario, p. 7-4. <span class=\"esq-s-ok\">Seguro</span>"
+   "que": "Cambiar manguera del freno",
+   "cuando": "<b>Cada 4 años</b>. Busca grietas en cada servicio.",
+   "fuente": "Manual del propietario, p. 7-4. <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "Cada 4 años",
+   "detalle": "Busca grietas en cada servicio."
   },
   {
-   "que": "Disco: medir grosor y mirar si está torcido",
-   "cuando": "En cada cambio de pastillas: mínimo 3,0 mm y torcido máximo 0,15 mm.",
-   "fuente": "manual de taller Crypton FI 115, p. 6-6. <span class=\"esq-s-ok\">Seguro</span>"
+   "que": "Medir disco",
+   "cuando": "<b>En cada cambio de pastillas</b>. Grosor mínimo 3,0 mm; torcido máximo 0,15 mm.",
+   "fuente": "manual de taller Crypton FI 115, p. 6-6. <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "En cada cambio de pastillas",
+   "detalle": "Grosor mínimo 3,0 mm; torcido máximo 0,15 mm."
   },
   {
-   "que": "Cáliper, pasadores y guardapolvos: limpiar y revisar",
-   "cuando": "En cada cambio de pastillas.",
-   "fuente": "Práctica de taller (el manual no da intervalo para estas piezas). <span class=\"esq-s-ap\">Práctica de taller</span>"
+   "que": "Limpiar cáliper, pasadores y guardapolvos",
+   "cuando": "<b>En cada cambio de pastillas</b>.",
+   "fuente": "Práctica de taller (el manual no da intervalo para estas piezas). <span class=\"esq-s-ap\">Práctica de taller</span>",
+   "plazo": "En cada cambio de pastillas",
+   "detalle": ""
   }
  ],
  "funciona": {

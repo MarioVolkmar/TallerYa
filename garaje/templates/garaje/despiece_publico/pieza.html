@@ -7,6 +7,7 @@
 <article class="dp max-w-5xl mx-auto mt-6">
   <p class="etiqueta">Pieza · {{ moto }}</p>
   <h1 class="titulo text-3xl md:text-5xl mt-3">{{ p.nombre }} <span class="text-lava">de la {{ moto }}</span></h1>
+  {% if url_funciona %}<p class="mt-4"><a class="dp-funciona-enlace" href="{{ url_funciona }}">Ver cómo funciona <span aria-hidden="true">›</span></a></p>{% endif %}
 
   <div class="dp-ficha">
     <div>

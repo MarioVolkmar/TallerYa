@@ -292,6 +292,17 @@ class DespieceTests(TestCase):
         r = self.client.get(reverse("garaje:despiece_json", args=[self.moto.pk]))
         self.assertContains(r, "2DP-F5805-00")
 
+    def test_pedir_repuesto_segun_el_interruptor(self):
+        from django.core.cache import cache
+        from consola.models import Ajuste
+        self.client.force_login(self.usuario)
+        self.addCleanup(cache.clear)
+        cache.clear()
+        self.assertNotContains(self.client.get(self.moto.get_absolute_url()), 'data-pedir="1"')  # apagado por defecto
+        Ajuste.objects.update_or_create(clave="pedir_repuestos_activo", defaults={"valor": True})
+        cache.clear()
+        self.assertContains(self.client.get(self.moto.get_absolute_url()), 'data-pedir="1"')
+
     def test_json_sin_guias_guias_aparte_y_etag(self):
         """despiece.json trae una marca en vez de la guía (pesa más de la mitad); ?guias=1 las trae; con ETag responde 304."""
         self.client.force_login(self.usuario)
@@ -364,6 +375,33 @@ class DespieceTests(TestCase):
         filas = _filas_auteco(palabras, enc)
         self.assertEqual([(f["ref"], f["codigo"], f["descripcion"], f["cantidad"]) for f in filas],
                          [(6, "JW131807", "Pastas Freno Delantero", 1), (6, "JW131899", "Pastas Freno", 2)])
+
+    def test_auteco_subreferencia_no_es_el_codigo(self):
+        """TVS Sport 100: «14A 20021972 BATERIA…» es otra versión de la ref. 14; el código es 20021972."""
+        from .management.commands.importar_despiece import _filas_auteco
+        w = lambda x, y, texto: (x, y, x + 10, y + 8, texto, 0, 0, 0)
+        palabras = [w(333, 45, "FIG."), w(353, 45, "REFERENCIA"), w(452, 45, "DESCRIPCIÓN"), w(552, 45, "CANT."),
+                    w(335, 65, "14"), w(351, 65, "20021970"), w(416, 65, "BATERIA"), w(446, 65, "MTX5L"), w(563, 65, "1"),
+                    w(335, 78, "14A"), w(351, 78, "20021972"), w(416, 78, "BATERIA"), w(446, 78, "GEL"), w(563, 78, "1")]
+        enc = {p[4].upper().rstrip("."): p for p in palabras[:4]}
+        filas = _filas_auteco(palabras, enc)
+        self.assertEqual([(f["ref"], f["codigo"], f["descripcion"]) for f in filas],
+                         [(14, "20021970", "BATERIA MTX5L"), (14, "20021972", "BATERIA GEL")])
+
+    def test_yamaha_pagina_girada(self):
+        """Libero 125 (1BV3): páginas con /Rotate 90; las palabras se giran y «REF.» queda en la columna esperada."""
+        import pymupdf
+        from .management.commands.importar_despiece import COL_REF, _palabras_derechas
+        doc = pymupdf.open()
+        pagina = doc.new_page(width=595, height=842)
+        pagina.set_rotation(90)
+        giro = pagina.derotation_matrix
+        for x, y, texto in [(424, 30, "FIG."), (453, 30, "1"), (466, 30, "CILINDRO"), (424, 46, "REF.")]:
+            pagina.insert_text(pymupdf.Point(x, y) * giro, texto, fontsize=8, rotate=90)
+        palabras = _palabras_derechas(pagina)
+        self.assertEqual([p[4] for p in palabras[:4]], ["FIG.", "1", "CILINDRO", "REF."])
+        ref = next(p for p in palabras if p[4] == "REF.")
+        self.assertTrue(COL_REF[0] <= ref[0] < COL_REF[1])
 
     def test_glosario(self):
         from .despiece_glosario import ayuda_para, traducir

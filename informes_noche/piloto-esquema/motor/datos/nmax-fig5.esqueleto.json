@@ -1,0 +1,1145 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · lámina 5",
+  "titulo": "Water pump · nmax-bbe4",
+  "aviso": "Prototipo local. Dibujos propios."
+ },
+ "visor": {
+  "titulo": "Water pump",
+  "sub": "Lámina 5 · 14 piezas"
+ },
+ "textos": {
+  "pestanasAria": "Vistas de la lámina",
+  "laminaAria": "Dibujo de la lámina 5",
+  "introFunciona": "",
+  "introCadenas": "",
+  "introCuando": ""
+ },
+ "pie": "",
+ "encuadreArmado": [
+  0,
+  0,
+  900,
+  700
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 470 560",
+  "vbEscritorio": "0 0 900 320",
+  "pasos": []
+ },
+ "fuentes": {
+  "seguro": [],
+  "aproximado": [],
+  "lista": []
+ },
+ "comun": {
+  "atras": [
+   0.5,
+   -0.32
+  ],
+  "colores": {}
+ },
+ "lamina": "nmax-fig5",
+ "moto": "nmax-bbe4",
+ "figura": 5,
+ "catalogo": "nmax-bbe4",
+ "intervalos": "yamaha_nmax_155",
+ "arte": "nmax-fig5",
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14"
+ ],
+ "nombres": {
+  "1": "Tapa",
+  "2": "Sello",
+  "3": "O-ring (tapa)",
+  "4": "Tapa de la culata",
+  "5": "Bomba de agua",
+  "6": "Seguro",
+  "7": "Rodamiento",
+  "8": "Tornillo (refrigeración)",
+  "9": "Empaque",
+  "10": "Pasador guía",
+  "11": "O-ring (refrigeración)",
+  "12": "Tornillo (refrigeración, otro)",
+  "13": "Tornillo (refrigeración, otro)",
+  "14": "O-ring (refrigeración, otro)"
+ },
+ "ordenChips": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14"
+ ],
+ "ocultas": [],
+ "piezas": [
+  {
+   "id": "1",
+   "n": "1",
+   "anc": [
+    70,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "anc": [
+    130,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "anc": [
+    70,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "oring",
+   "p": {
+    "r": 12,
+    "g": 3,
+    "x": 70,
+    "y": 145
+   }
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "anc": [
+    210,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "anc": [
+    350,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "anc": [
+    410,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "seguro",
+   "p": {
+    "r": 12,
+    "x": 410,
+    "y": 200
+   }
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "anc": [
+    410,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "rodamiento",
+   "p": {
+    "r": 18,
+    "ri": 9,
+    "x": 410,
+    "y": 90
+   }
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "anc": [
+    350,
+    255
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 10,
+    "largo": 40,
+    "d": 10,
+    "x": 350,
+    "y": 255
+   }
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "anc": [
+    350,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "placa",
+   "p": {
+    "contorno": [
+     [
+      -24,
+      -16
+     ],
+     [
+      24,
+      -16
+     ],
+     [
+      24,
+      16
+     ],
+     [
+      -24,
+      16
+     ]
+    ],
+    "huecos": [
+     [
+      0,
+      0,
+      9
+     ]
+    ],
+    "x": 350,
+    "y": 145
+   }
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "anc": [
+    410,
+    255
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "pasador",
+   "p": {
+    "r": 4,
+    "largo": 28,
+    "x": 410,
+    "y": 255
+   }
+  },
+  {
+   "id": "11",
+   "n": "11",
+   "anc": [
+    410,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "oring",
+   "p": {
+    "r": 12,
+    "g": 3,
+    "x": 410,
+    "y": 145
+   }
+  },
+  {
+   "id": "12",
+   "n": "12",
+   "anc": [
+    350,
+    310
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 10,
+    "largo": 40,
+    "d": 10,
+    "x": 350,
+    "y": 310
+   }
+  },
+  {
+   "id": "13",
+   "n": "13",
+   "anc": [
+    410,
+    310
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 10,
+    "largo": 40,
+    "d": 10,
+    "x": 410,
+    "y": 310
+   }
+  },
+  {
+   "id": "14",
+   "n": "14",
+   "anc": [
+    350,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "oring",
+   "p": {
+    "r": 12,
+    "g": 3,
+    "x": 350,
+    "y": 200
+   }
+  }
+ ],
+ "pasos": [
+  {
+   "t": "<b>Tapa.</b> (texto del paso)",
+   "m": {
+    "1": [
+     0,
+     0
+    ],
+    "2": [
+     0,
+     0
+    ],
+    "3": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Tapa de la culata.</b> (texto del paso)",
+   "m": {
+    "4": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Refrigeración.</b> (texto del paso)",
+   "m": {
+    "5": [
+     0,
+     0
+    ],
+    "7": [
+     0,
+     0
+    ],
+    "9": [
+     0,
+     0
+    ],
+    "11": [
+     0,
+     0
+    ],
+    "14": [
+     0,
+     0
+    ],
+    "6": [
+     0,
+     0
+    ],
+    "8": [
+     0,
+     0
+    ],
+    "10": [
+     0,
+     0
+    ],
+    "12": [
+     0,
+     0
+    ],
+    "13": [
+     0,
+     0
+    ]
+   }
+  }
+ ],
+ "textoArmado": "",
+ "fichas": {
+  "1": {
+   "nombre": "Tapa",
+   "cat": "COVER, HOUSING · 1 pieza",
+   "que": "La tapa que cierra la tapa.",
+   "sirve": "Cierra la caja y protege lo de adentro del agua y el polvo.",
+   "sintomas": [
+    "Está rajada o no cierra parejo.",
+    "Faltan tornillos o tienen la rosca dañada."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "Se raja en una caída."
+    ],
+    [
+     "maluso",
+     "Los tornillos apretados de más rompen la rosca del plástico."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si está rajada, va nueva; no se pega. Sus tornillos se aprietan suave, sin barrer la rosca.",
+   "dif": "facil",
+   "cuando": "Ábrela solo para revisar o cambiar lo de adentro, y ciérrala pareja.",
+   "arrastra": [
+    "Tapa rajada → entra agua y polvo."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 5."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "B6H-E2422-00"
+  },
+  "2": {
+   "nombre": "Sello",
+   "cat": "SEAL · 1 pieza",
+   "que": "El sello de caucho que va en la tapa.",
+   "sirve": "Cierra la unión contra el polvo, el agua y el aire.",
+   "sintomas": [
+    "Está rajado, duro o fuera de su canal.",
+    "Entra polvo o agua donde no debe."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se endurece y se raja con los años."
+    ],
+    [
+     "maluso",
+     "Se tuerce o se corta al montarlo mal."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "El caucho no se repara: si está duro, rajado o deformado, va nuevo.",
+   "dif": "facil",
+   "cuando": "Míralo cada vez que abras la tapa y cámbialo si no está blando y entero.",
+   "arrastra": [
+    "Sello roto → entra polvo y desgasta lo de adentro."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 5."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "B6H-E2223-00"
+  },
+  "3": {
+   "nombre": "O-ring (tapa)",
+   "cat": "O-RING · 1 pieza",
+   "que": "El anillo de caucho (O-ring) que sella la tapa.",
+   "sirve": "Sella la unión para que no se escape líquido ni entre aire o polvo.",
+   "sintomas": [
+    "Hay humedad, gotas o mugre pegada en la unión.",
+    "El motor aspira aire falso: ralentí inestable."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se endurece y se aplana con los años; deja de sellar."
+    ],
+    [
+     "calor",
+     "El calor del motor lo reseca y lo agrieta."
+    ],
+    [
+     "maluso",
+     "Se corta si se monta seco o torcido."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "El caucho no se repara. Cada vez que lo sueltes, va uno nuevo. Móntalo untado con el lubricante que indique el manual.",
+   "dif": "taller",
+   "cuando": "Cámbialo cada vez que desarmes esa unión.",
+   "arrastra": [
+    "O-ring vencido → fuga o entrada de aire en la unión."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 5."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "B6H-E2439-00"
+  },
+  "4": {
+   "nombre": "Tapa de la culata",
+   "cat": "COVER, CYLINDER HEAD SIDE 3 · 1 pieza",
+   "que": "La tapa que cierra la tapa de la culata.",
+   "sirve": "Cierra la caja y protege lo de adentro del agua y el polvo.",
+   "sintomas": [
+    "Está rajada o no cierra parejo.",
+    "Faltan tornillos o tienen la rosca dañada."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "Se raja en una caída."
+    ],
+    [
+     "maluso",
+     "Los tornillos apretados de más rompen la rosca del plástico."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si está rajada, va nueva; no se pega. Sus tornillos se aprietan suave, sin barrer la rosca.",
+   "dif": "facil",
+   "cuando": "Ábrela solo para revisar o cambiar lo de adentro, y ciérrala pareja.",
+   "arrastra": [
+    "Tapa rajada → entra agua y polvo."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 5."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "B6H-E1185-00"
+  },
+  "5": {
+   "nombre": "Bomba de agua",
+   "cat": "IMPELLER SHAFT ASSY · 1 pieza",
+   "que": "El conjunto de la refrigeración.",
+   "sirve": "(Escribe para qué sirve este conjunto en una o dos frases.)",
+   "sintomas": [
+    "(Señales propias de este conjunto.)"
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "(Por qué se daña.)"
+    ]
+   ],
+   "decision": "repara",
+   "porque": "(Qué se cambia por separado y cuándo va el conjunto completo.)",
+   "dif": "taller",
+   "cuando": "(Cuándo revisarlo.)",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 5."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "B6H-E2450-00"
+  },
+  "6": {
+   "nombre": "Seguro",
+   "cat": "CIRCLIP · 1 pieza",
+   "que": "El seguro (anillo elástico) que traba la refrigeración.",
+   "sirve": "Impide que la pieza se salga de su eje o de su alojamiento.",
+   "sintomas": [
+    "Está abierto, torcido o fuera de su canal."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se abre de más al sacarlo y ya no aprieta."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Cada vez que lo saques, va uno nuevo. Un seguro abierto puede soltarse andando.",
+   "dif": "taller",
+   "cuando": "Cámbialo cada vez que lo saques.",
+   "arrastra": [
+    "Seguro flojo → la pieza se sale de su sitio."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 5."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "99009-08400"
+  },
+  "7": {
+   "nombre": "Rodamiento",
+   "cat": "BEARING · 2 piezas",
+   "que": "El rodamiento que sostiene el eje en la refrigeración.",
+   "sirve": "Deja girar el eje suave y centrado, con poco roce.",
+   "sintomas": [
+    "Zumbido o ronquido que sube con la velocidad.",
+    "Juego o aspereza al girarlo con la mano."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Las bolas y las pistas se gastan con los kilómetros."
+    ],
+    [
+     "humedad",
+     "El agua lo oxida y lo vuelve áspero."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Un rodamiento áspero o con juego no se repara: va nuevo, montado a presión y derecho.",
+   "dif": "taller",
+   "cuando": "Gíralo con la mano cada vez que desarmes la refrigeración.",
+   "arrastra": [
+    "Rodamiento con juego → el eje se descentra y gasta sellos y piezas vecinas."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 5."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "93300-608X0"
+  },
+  "8": {
+   "nombre": "Tornillo (refrigeración)",
+   "cat": "BOLT, FLANGE · 3 piezas",
+   "que": "Los tornillos que sujetan la refrigeración.",
+   "sirve": "Mantienen la pieza firme y en su sitio, con la presión justa.",
+   "sintomas": [
+    "Ves la pieza floja o con juego.",
+    "Un tornillo tiene la cabeza redondeada o le falta."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Si se aprietan de más, la rosca se estira o se barre; si quedan flojos, la pieza vibra y se suelta."
+    ],
+    [
+     "humedad",
+     "El óxido los pega y la cabeza se daña al soltarlos."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si la rosca y la cabeza están sanas, se vuelven a poner. Si están barridos u oxidados, van nuevos. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
+   "dif": "facil",
+   "cuando": "Revísalos cuando desarmes la refrigeración. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
+   "arrastra": [
+    "Tornillo flojo → la pieza vibra y se daña la rosca de su base."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 5."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "95027-06020"
+  },
+  "9": {
+   "nombre": "Empaque",
+   "cat": "GASKET · 1 pieza",
+   "que": "El empaque que sella la refrigeración.",
+   "sirve": "Llena la unión entre dos piezas para que no se escape nada ni entre aire.",
+   "sintomas": [
+    "Hay fuga o mugre húmeda en la unión.",
+    "Ralentí inestable o silbido (aire falso), si es de admisión."
+   ],
+   "fallas": [
+    [
+     "calor",
+     "Con el calor se aplasta y pierde elasticidad."
+    ],
+    [
+     "edad",
+     "Se reseca y se parte."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Un empaque aplastado ya no sella. Cada vez que lo sueltes, va uno nuevo.",
+   "dif": "taller",
+   "cuando": "Cámbialo cada vez que separes esas dos piezas.",
+   "arrastra": [
+    "Empaque roto → entra aire o sale líquido por la unión."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 5."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "90430-06803"
+  },
+  "10": {
+   "nombre": "Pasador guía",
+   "cat": "PIN, DOWEL · 2 piezas",
+   "que": "El conjunto de la refrigeración.",
+   "sirve": "(Escribe para qué sirve este conjunto en una o dos frases.)",
+   "sintomas": [
+    "(Señales propias de este conjunto.)"
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "(Por qué se daña.)"
+    ]
+   ],
+   "decision": "repara",
+   "porque": "(Qué se cambia por separado y cuándo va el conjunto completo.)",
+   "dif": "taller",
+   "cuando": "(Cuándo revisarlo.)",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 5."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "99530-08012"
+  },
+  "11": {
+   "nombre": "O-ring (refrigeración)",
+   "cat": "O-RING · 1 pieza",
+   "que": "El anillo de caucho (O-ring) que sella la refrigeración.",
+   "sirve": "Sella la unión para que no se escape líquido ni entre aire o polvo.",
+   "sintomas": [
+    "Hay humedad, gotas o mugre pegada en la unión.",
+    "El motor aspira aire falso: ralentí inestable."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se endurece y se aplana con los años; deja de sellar."
+    ],
+    [
+     "calor",
+     "El calor del motor lo reseca y lo agrieta."
+    ],
+    [
+     "maluso",
+     "Se corta si se monta seco o torcido."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "El caucho no se repara. Cada vez que lo sueltes, va uno nuevo. Móntalo untado con el lubricante que indique el manual.",
+   "dif": "taller",
+   "cuando": "Cámbialo cada vez que desarmes esa unión.",
+   "arrastra": [
+    "O-ring vencido → fuga o entrada de aire en la unión."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 5."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "93210-39803"
+  },
+  "12": {
+   "nombre": "Tornillo (refrigeración, otro)",
+   "cat": "BOLT, FLANGE DEEP RECESS · 1 pieza",
+   "que": "Los tornillos que sujetan la refrigeración.",
+   "sirve": "Mantienen la pieza firme y en su sitio, con la presión justa.",
+   "sintomas": [
+    "Ves la pieza floja o con juego.",
+    "Un tornillo tiene la cabeza redondeada o le falta."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Si se aprietan de más, la rosca se estira o se barre; si quedan flojos, la pieza vibra y se suelta."
+    ],
+    [
+     "humedad",
+     "El óxido los pega y la cabeza se daña al soltarlos."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si la rosca y la cabeza están sanas, se vuelven a poner. Si están barridos u oxidados, van nuevos. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
+   "dif": "facil",
+   "cuando": "Revísalos cuando desarmes la refrigeración. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
+   "arrastra": [
+    "Tornillo flojo → la pieza vibra y se daña la rosca de su base."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 5."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "95E32-06025"
+  },
+  "13": {
+   "nombre": "Tornillo (refrigeración, otro)",
+   "cat": "BOLT, FLANGE DEEP RECESS · 2 piezas",
+   "que": "Los tornillos que sujetan la refrigeración.",
+   "sirve": "Mantienen la pieza firme y en su sitio, con la presión justa.",
+   "sintomas": [
+    "Ves la pieza floja o con juego.",
+    "Un tornillo tiene la cabeza redondeada o le falta."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Si se aprietan de más, la rosca se estira o se barre; si quedan flojos, la pieza vibra y se suelta."
+    ],
+    [
+     "humedad",
+     "El óxido los pega y la cabeza se daña al soltarlos."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si la rosca y la cabeza están sanas, se vuelven a poner. Si están barridos u oxidados, van nuevos. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
+   "dif": "facil",
+   "cuando": "Revísalos cuando desarmes la refrigeración. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
+   "arrastra": [
+    "Tornillo flojo → la pieza vibra y se daña la rosca de su base."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 5."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "95E32-06045"
+  },
+  "14": {
+   "nombre": "O-ring (refrigeración, otro)",
+   "cat": "O-RING · 1 pieza",
+   "que": "El anillo de caucho (O-ring) que sella la refrigeración.",
+   "sirve": "Sella la unión para que no se escape líquido ni entre aire o polvo.",
+   "sintomas": [
+    "Hay humedad, gotas o mugre pegada en la unión.",
+    "El motor aspira aire falso: ralentí inestable."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se endurece y se aplana con los años; deja de sellar."
+    ],
+    [
+     "calor",
+     "El calor del motor lo reseca y lo agrieta."
+    ],
+    [
+     "maluso",
+     "Se corta si se monta seco o torcido."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "El caucho no se repara. Cada vez que lo sueltes, va uno nuevo. Móntalo untado con el lubricante que indique el manual.",
+   "dif": "taller",
+   "cuando": "Cámbialo cada vez que desarmes esa unión.",
+   "arrastra": [
+    "O-ring vencido → fuga o entrada de aire en la unión."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 5."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "93210-19809"
+  }
+ },
+ "cadenas": [],
+ "cuando": [
+  {
+   "que": "Refrigerante",
+   "cuando": "Cada <b>24.000 km</b> o 2 años.",
+   "fuente": "Manual del propietario Yamaha NM-X 2022 B6Y4 (B6Y-F8199-S0), Yamaha Motor Argentina, cuadro general de mantenimiento (pág. 9-2 a 9-6; cada columna es 'X km o N meses'), fila 'Cambiar refrigerante' (marca en 24.000 km o 24 meses); consultado el 14-nov-2026 <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "refrigerante"
+  }
+ ],
+ "sujeta": {},
+ "v2": {
+  "grupos": [
+   {
+    "id": "tapa",
+    "nombre": "Tapa",
+    "piezas": [
+     "1",
+     "2",
+     "3"
+    ],
+    "torn": [],
+    "pasos": [
+     0
+    ]
+   },
+   {
+    "id": "tapa-culata",
+    "nombre": "Tapa de la culata",
+    "piezas": [
+     "4"
+    ],
+    "torn": [],
+    "pasos": [
+     1
+    ]
+   },
+   {
+    "id": "refrigeracion",
+    "nombre": "Refrigeración",
+    "piezas": [
+     "5",
+     "7",
+     "9",
+     "11",
+     "14"
+    ],
+    "torn": [
+     {
+      "nombre": "Seguro",
+      "corto": "Seguro",
+      "ids": [
+       "6"
+      ],
+      "cant": 1
+     },
+     {
+      "nombre": "Tornillos",
+      "corto": "Tornillos",
+      "ids": [
+       "8"
+      ],
+      "cant": 3
+     },
+     {
+      "nombre": "Pasador guías",
+      "corto": "Pasador",
+      "ids": [
+       "10"
+      ],
+      "cant": 2
+     },
+     {
+      "nombre": "Tornillo",
+      "corto": "Tornillo",
+      "ids": [
+       "12"
+      ],
+      "cant": 1
+     },
+     {
+      "nombre": "Tornillos",
+      "corto": "Tornillos",
+      "ids": [
+       "13"
+      ],
+      "cant": 2
+     }
+    ],
+    "pasos": [
+     2
+    ]
+   }
+  ],
+  "con3d": [],
+  "toqueExtra": [],
+  "inicio": "Piezas: water pump"
+ }
+}

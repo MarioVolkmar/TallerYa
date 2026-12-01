@@ -85,7 +85,7 @@
         <div class="fo-filas">
           {% for p in g.temas %}{% include "foro/_fila.html" %}{% empty %}<p class="fo-grupo-vacio">Aún no hay temas aquí. <a href="{% url 'foro:preguntar' %}">Abre el primero</a>.</p>{% endfor %}
         </div>
-        {% if g.total %}<a class="fo-ver-todos" href="?categoria={{ g.clave }}">Ver todos ({{ g.total }}) →</a>{% endif %}
+        {% if g.total %}<a class="fo-ver-todos enlace-accion" href="?categoria={{ g.clave }}">Ver todos ({{ g.total }}) <span aria-hidden="true">→</span></a>{% endif %}
       </details>
       {% endfor %}
     </div>

@@ -1,0 +1,70 @@
+{
+"nota": {
+"mecanica": 4.0,
+"ux": 3.5
+},
+"hallazgos": [
+{
+"gravedad": "grave",
+"lado": "ux",
+"categoria": "dibujo",
+"campo": "",
+"texto": "En el desarme la manguera (data-ctx manguera) sigue visible (opacidad 1 en el paso final): queda un arco negro suelto cruzando el cáliper ya corrido, contra pasos.1.manguera=false y el CSS .esq-sinmanguera. El svg #lamina no conserva esa clase (esquema.js ~421). A MANO: ocultarla desde el paso 2."
+},
+{
+"gravedad": "grave",
+"lado": "ux",
+"categoria": "desarme-orden",
+"campo": "pasos.11.m",
+"texto": "Tornillos del disco (2): en el paso de aflojar casi no se mueven ([40,14]) y en 'Disco' vuelven a moverse con el disco, quedando corridos fuera de sus 5 huecos (uno en el vacío central): no se lee que hayan salido. A MANO: en pasos.11.m sacar '2' bien lejos del disco (p. ej. [-190,60], comprobar sin solapes) y quitar '2' de pasos.12.m."
+},
+{
+"gravedad": "menor",
+"lado": "mecanica",
+"categoria": "dato-tecnico",
+"campo": "pasos.5.t",
+"reemplazar": "Hasta aquí llega un cambio de pastillas normal. Al armar: tornillos del soporte al torque del manual de servicio, y bombea la manigueta hasta que quede firme antes de rodar.",
+"por": "Fin del cambio de pastillas. Al armar: limpia y empuja el pistón (vigila el depósito), aprieta al torque del manual de servicio y bombea la manigueta hasta que quede firme.",
+"texto": "El cambio de pastillas no dice limpiar y empujar el pistón antes de montar las nuevas (la cadena 'Si falla' sí); sin eso el cáliper no entra en el disco."
+},
+{
+"gravedad": "menor",
+"lado": "ux",
+"categoria": "dibujo",
+"campo": "",
+"texto": "Guía de las pastillas (10): es un rectángulo liso de 20x12 (comun 'placa'); en el plano es una presilla elástica doblada. No se reconoce. A MANO: dibujar la presilla."
+},
+{
+"gravedad": "menor",
+"lado": "mecanica",
+"categoria": "desarme-orden",
+"campo": "",
+"texto": "La guía (10) viaja con el soporte en los pasos 2 y 7 y ningún paso la retira, aunque queda suelta en el dibujo y las fichas piden cambiarla con las pastillas. A MANO: nombrarla y moverla en el paso de 'Soporte de las pastillas' (o decir dónde sigue puesta)."
+},
+{
+"gravedad": "menor",
+"lado": "ux",
+"categoria": "sinonimo",
+"campo": "pasos.7.t",
+"reemplazar": "<b>Guardapolvos de los pasadores.</b>",
+"por": "<b>Fundas de los pasadores.</b>",
+"texto": "El paso dice 'Guardapolvos'; lista y fichas dicen 'Funda'."
+},
+{
+"gravedad": "menor",
+"lado": "ux",
+"categoria": "sinonimo",
+"campo": "pasos.9.t",
+"reemplazar": "<b>Empaques.</b>",
+"por": "<b>Sellos del pistón.</b>",
+"texto": "El paso dice 'Empaques'; la ficha 5 es 'Sellos del pistón (juego)'."
+},
+{
+"gravedad": "menor",
+"lado": "ux",
+"categoria": "claridad",
+"campo": "",
+"texto": "'Cómo funciona' a 375 px: el rótulo '(lo devuelve)' sale cortado por la izquierda (sin el paréntesis inicial). A MANO en -arte.js ~331: correrlo unos 10 px o ampliar vbCelular."
+}
+]
+}

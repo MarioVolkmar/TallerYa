@@ -6,5 +6,5 @@
   <p class="fo-diag-causa">{{ d.causa }}</p>
   <p class="fo-diag-sistema">{{ d.sistema }}{% if d.subgrupo %} · {{ d.subgrupo }}{% endif %} · <span class="fo-diag-urg">{% if d.urgencia == "parar" %}No la ruedes{% elif d.urgencia == "pronto" %}Revísalo pronto{% else %}Puedes seguir rodando{% endif %}</span></p>
   {% if d.piezas %}<ul class="fo-diag-piezas" aria-label="Piezas a revisar">{% for p in d.piezas %}<li>{{ p }}</li>{% endfor %}</ul>{% endif %}
-  <p class="fo-diag-ver">Ver el diagnóstico →</p>
+  <p class="fo-diag-ver enlace-accion">Ver el diagnóstico <span aria-hidden="true">→</span></p>
 </aside>

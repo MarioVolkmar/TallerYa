@@ -1,8 +1,8 @@
 {
   "linea": "Hero Hunk 150",
   "tipo": "calle",
-  "revisado": "2026-11-18",
-  "nota": "Generado con manage.py esqueleto_fallas: alcance «tipo» con los datos del manual. Agregar fallas propias del modelo solo con fuente (skill fallas-modelo).",
+  "revisado": "2026-11-29",
+  "nota": "Las fallas del modelo salen de opiniones de dueños en Argentina (versión de carburador); tu moto puede ser de otra versión o año. Las demás son las comunes en motos de su tipo (alcance «tipo»).",
   "fuentes": {
     "manual": {
       "nombre": "Sin manual del propietario de la Hunk 150: intervalo tomado del manual de la Hero Hunk 125R (datos en garaje/intervalos/hero_hunk_150.json)",
@@ -11,16 +11,87 @@
     "diagnostico": {
       "nombre": "Diagnóstico guiado de TallerYa (garaje/diagnostico.py): causas usuales por síntoma",
       "url": ""
+    },
+    "motos0km": {
+      "nombre": "Opiniones de dueños en Argentina, Hunk 150 de carburador (motos0km)",
+      "url": "https://motos0km.com.ar/fichas-tecnicas/hero/hunk-150/"
     }
   },
   "fallas": [
+    {
+      "clave": "cambios-duros",
+      "titulo": "La caja de cambios se siente dura",
+      "sintoma": "Cuesta meter los cambios, sobre todo la segunda, o la palanca queda con juego.",
+      "causa": "Es la queja que más repiten los dueños. Puede ser el ajuste del clutch, el aceite viejo o distinto al indicado, o la palanca de cambios floja.",
+      "gravedad": "molestia",
+      "que_hacer": "Revisa el juego de la manigueta del clutch, que el aceite esté al día y que la palanca y su tornillo estén firmes. Si un cambio se sale o la caja suena fuerte, llévala al taller.",
+      "tareas": [
+        "aceite"
+      ],
+      "pieza": "motor",
+      "diagnostico": {
+        "s": "cambios",
+        "que": "duro"
+      },
+      "taller": "Mantenimiento general",
+      "domicilio": "Mantenimiento general",
+      "alcance": "modelo",
+      "fuentes": [
+        "motos0km"
+      ]
+    },
+    {
+      "clave": "vibracion",
+      "titulo": "Vibra en el manubrio o en los reposapiés",
+      "sintoma": "Sientes la vibración en el manubrio o en los apoyapiés, más al subir de revoluciones.",
+      "causa": "Reporte repetido de dueños. Tornillos y soportes flojos, la cadena destensada o las llantas desbalanceadas la hacen peor.",
+      "gravedad": "molestia",
+      "que_hacer": "Haz apretar tornillería y soportes del motor y revisar cadena y llantas. Si la vibración apareció de golpe o la moto se siente inestable, no sigas rodando rápido: llévala al taller.",
+      "tareas": [
+        "cadena-lubricar"
+      ],
+      "pieza": "motor",
+      "diagnostico": {
+        "s": "vibracion",
+        "cuando": "velocidad"
+      },
+      "taller": "Mantenimiento general",
+      "domicilio": "Mantenimiento general",
+      "alcance": "modelo",
+      "fuentes": [
+        "motos0km"
+      ]
+    },
+    {
+      "clave": "se-apaga",
+      "titulo": "Se apaga sola",
+      "sintoma": "El motor se apaga en mínimo, al frenar en un semáforo o recién prendido.",
+      "causa": "Algunos dueños de la versión de carburador cuentan que se les apaga. Revisa el mínimo, el carburador, la bujía y el filtro de aire.",
+      "gravedad": "cuidado",
+      "que_hacer": "Pide ajustar el mínimo y limpiar el carburador, y revisar bujía y filtro. Si se apaga andando, oríllate y no sigas hasta revisarla. Si hueles gasolina, no la prendas.",
+      "tareas": [
+        "bujia",
+        "filtro-aire"
+      ],
+      "pieza": "bujia",
+      "diagnostico": {
+        "s": "se_apaga",
+        "cuando": "minimo"
+      },
+      "taller": "Sincronización",
+      "domicilio": "Carburación",
+      "alcance": "modelo",
+      "fuentes": [
+        "motos0km"
+      ]
+    },
     {
       "clave": "arrastre-gastado",
       "titulo": "Traqueteo de la cadena o tirones al acelerar",
       "sintoma": "La cadena suena, cuelga o da golpecitos al soltar y dar acelerador.",
       "causa": "Kit de arrastre gastado por falta de lubricar y tensar; con lluvia, parrillero y lomas se gasta más rápido.",
       "gravedad": "cuidado",
-      "que_hacer": "Lubrica y tensa ya. Deja el juego de la cadena en 20–25 mm, como pide el manual. Si la corona tiene los dientes en punta, cambia el kit completo.",
+      "que_hacer": "Con el motor apagado, lubrica y tensa ya. Deja el juego de la cadena en 20–25 mm (cifra orientativa: confírmala en el manual de tu moto). Si la corona tiene los dientes en punta, cambia el kit completo.",
       "tareas": [
         "cadena-lubricar",
         "kit-arrastre"
@@ -44,7 +115,7 @@
       "sintoma": "Tienes que pisar o apretar más para que frene, o chilla al frenar.",
       "causa": "Bandas gastadas o freno desajustado. En las bajadas de Medellín se gastan rápido.",
       "gravedad": "peligro",
-      "que_hacer": "Ajusta el freno y revisa el indicador de desgaste; si las bandas llegaron al límite, cámbialas ya.",
+      "que_hacer": "Ajusta el freno y revisa el indicador de desgaste; si las bandas llegaron al límite, cámbialas ya. Si sigue frenando poco o el pedal o la manigueta llegan al fondo, no la ruedes: llévala al taller.",
       "tareas": [
         "bandas-tras"
       ],
@@ -67,7 +138,7 @@
       "sintoma": "Con el motor caliente oyes un golpeteo rápido y parejo que sube con las revoluciones.",
       "causa": "Válvulas descalibradas: se abren con el uso normal y hay que ajustarlas.",
       "gravedad": "molestia",
-      "que_hacer": "Pide calibración de válvulas en frío cada 3.000 km, como pide el manual.",
+      "que_hacer": "Pide calibración de válvulas en frío cada 3.000 km (cifra de referencia del manual de la Hunk 125R).",
       "tareas": [
         "valvulas"
       ],

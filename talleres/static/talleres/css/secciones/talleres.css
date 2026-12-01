@@ -32,7 +32,7 @@
 .ib-rapidos-titulo { font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .16em; color: #949b9d; margin-right: .3rem; }
 .ib-rapidos a::before { content: ""; width: .32rem; height: .32rem; border-radius: 999px; background: var(--lava); }
 .ib-rapidos a:hover { border-color: rgba(227, 167, 47, .6); color: var(--mostaza); background: rgba(227, 167, 47, .08); }
-.inicio-ver-todos { font-family: "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .14em; font-size: .78rem; color: var(--lava); white-space: nowrap; }
+.inicio-ver-todos { white-space: nowrap; }
 @media (min-width: 768px) {
   .ib { padding: 1.2rem 1.3rem 1.25rem; }
 }
@@ -122,6 +122,7 @@
 .pt-vacio svg { color: var(--mostaza); opacity: .7; }
 .pt-vacio-chico { font-size: .82rem; color: #8d9496; }
 .pt-resenas { display: grid; gap: .7rem; }
+@media (max-width: 767px) { .pt-resena summary { display: flex; align-items: center; gap: .35rem; min-height: 44px; } .lt-buscar { height: auto; min-height: 44px; } .lt-buscar input { min-height: 44px; } }
 .pt-resena { padding-bottom: .7rem; border-bottom: 1px solid rgba(255, 255, 255, .06); }
 .pt-resena:last-child { border-bottom: 0; padding-bottom: 0; }
 .pt-resena-cabeza { display: flex; align-items: center; gap: .5rem; font-size: .85rem; color: var(--crema); }
@@ -341,7 +342,8 @@
 /* Talleres que también van a domicilio (app domicilio) */
 .tc-chapa-dom { background: var(--mostaza); color: #2a1d02; }
 /* Panel del taller: interruptor «Va a domicilio» (un toque, sin salir del panel) */
-.tp-diag { grid-column: 1 / -1; }
+.tp-diag, .tp-guias { grid-column: 1 / -1; }
+.tp-guias .tp-icono { flex-shrink: 0; }
 
 /* Cotización en la solicitud (_dialogo_cotizar.html, _solicitud.html y cita_publica.html) */
 .pt-boton-lava { color: #ff9a6a; border-color: rgba(242, 97, 29, .5); }
@@ -349,7 +351,7 @@
 
 /* Paso 3: confirmar precios y fichas de alta sin cuenta */
 .tf-confirmar { border: 1px solid var(--linea, #d9d4c8); border-radius: 12px; padding: .75rem 1rem; }
-.sello-verificada { display: inline-block; font-size: .7rem; font-weight: 700; color: #1f7a4a; border: 1px solid currentColor; border-radius: 999px; padding: 0 .5rem; white-space: nowrap; }
+.sello-verificada { display: inline-block; font-size: .7rem; font-weight: 700; color: #86dba6; border: 1px solid currentColor; border-radius: 999px; padding: 0 .5rem; white-space: nowrap; }
 
 
 /* Franja compacta de cifras de los paneles de aliados (talleres/_franja_cifras.html) */
@@ -377,7 +379,8 @@ a.pt-fr:hover, a.pt-fr:focus-visible { border-color: color-mix(in srgb, var(--c,
 .pt-hacer .pt-fila-texto { display: flex; flex-wrap: wrap; align-items: center; gap: 0 .9rem; }
 .pt-hacer .pt-fila-texto > * { margin: 0; }
 .pt-hacer .pt-fila-acciones { flex-direction: row; align-items: center; gap: .5rem; }
-.pt-fila-mini { color: var(--mostaza); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+.pt-fila-mini { display: inline-flex; align-items: center; min-height: 1.75rem; padding: 0 .65rem; border: 1px solid rgba(227, 167, 47, .5); border-radius: 999px; color: var(--mostaza); font-weight: 700; text-decoration: none; white-space: nowrap; }
+.pt-fila-mini:hover { background: var(--mostaza); color: #1a0d05; }
 .pt-perfil .pt-perfil-texto { flex: 1; min-width: 0; display: grid; gap: .35rem; font-size: .88rem; }
 .pt-perfil small { font-size: .78rem; color: #9ba2a4; }
 .pt-perfil .pt-barra-fina { height: 4px; max-width: 16rem; }

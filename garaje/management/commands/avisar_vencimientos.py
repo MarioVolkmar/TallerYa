@@ -19,3 +19,7 @@ class Command(BaseCommand):
 
     def handle(self, *args, **opciones):
         self.stdout.write(f"Avisos nuevos: {notificar_todas(opciones['fecha'])}")
+        # De paso, el plan que aprende (una vez al día, sin otro cron); apagado no hace nada
+        from garaje import intervalo_real
+        if intervalo_real.activo():
+            self.stdout.write(f"Grupos con intervalo real: {intervalo_real.recalcular()}")

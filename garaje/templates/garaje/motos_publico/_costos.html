@@ -1,0 +1,9 @@
+{% load humanize %}{% if costos %}
+<section class="dp-sistema" aria-labelledby="{% firstof costos_id 'mp-costos' %}">
+  <h2 class="dp-marca-titulo" id="{% firstof costos_id 'mp-costos' %}">Cuánto cobran en Medellín</h2>
+  <ul class="dp-lista">
+    {% for c in costos %}<li><a href="{% url 'talleres:directorio' %}?marca={{ linea.marca_id }}">{{ c.servicio }}: ${{ c.desde|intcomma }} a ${{ c.hasta|intcomma }}<small>Motos {{ c.cilindraje }} · {{ c.publican }} precios publicados</small></a></li>{% endfor %}
+  </ul>
+  <p class="dp-nota">Precios publicados en TallerYa (mediana). Pregunta si incluyen repuestos.</p>
+</section>
+{% endif %}

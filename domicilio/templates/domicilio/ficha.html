@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% load seo static %}
+{% load seo static garaje_extras %}
 {% block title %}{{ m.nombre }} · Mecánico de motos a domicilio · TallerYa{% endblock %}
 {% block seo %}{% if m.publicado %}{% seo titulo=m.nombre|add:" · Mecánico a domicilio · TallerYa" descripcion=m.descripcion|default:"Mecánico de motos a domicilio en Medellín y el Valle de Aburrá."|truncatechars:155 %}{% else %}<meta name="robots" content="noindex">{% endif %}{% endblock %}
 
@@ -193,6 +193,7 @@
       <button type="button" class="dialogo-cerrar" data-cerrar aria-label="Cerrar">×</button>
     </div>
     <p class="text-sm text-suave">Elige lo que necesitas y te abrimos WhatsApp con el mensaje listo. El mecánico también la recibe en TallerYa y te puede enviar una cotización para aceptarla con un toque.</p>
+    {% descripcion_falla 300 as desc_falla %}
     <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
       <label class="campo-label">Tu nombre<input type="text" name="nombre" maxlength="80" class="campo" required autocomplete="given-name" value="{{ user.first_name }}"></label>
       <label class="campo-label">Tu celular<input type="tel" name="telefono" maxlength="15" class="campo" required inputmode="tel" autocomplete="tel" placeholder="300 123 4567" value="{{ celular_usuario|default:'' }}"></label>
@@ -200,7 +201,7 @@
       <label class="campo-label">¿Dónde está la moto?<select name="zona" class="campo"><option value="">Otra zona</option>{% for z in zonas %}<option value="{{ z.pk }}">{{ z }}</option>{% endfor %}</select></label>
       <label class="campo-label">Moto<input type="text" name="moto" maxlength="60" class="campo" placeholder="Ej: Yamaha NMAX 2022" value="{{ moto_usuario }}"></label>
       <label class="campo-label">¿Cuándo?<select name="cuando" class="campo">{% for clave, texto in cuando %}{% if clave != "ahora" or m.urgencias %}<option value="{{ clave }}"{% if clave == "hoy" %} selected{% endif %}>{{ texto }}</option>{% endif %}{% endfor %}</select></label>
-      <label class="campo-label sm:col-span-2">¿Qué le pasa? (opcional)<textarea name="detalle" rows="2" maxlength="300" class="campo" placeholder="Ej: no prende, hace ruido al frenar…"></textarea></label>
+      <label class="campo-label sm:col-span-2">¿Qué le pasa? (opcional)<textarea name="detalle" rows="2" maxlength="300" class="campo" placeholder="Ej: no prende, hace ruido al frenar…">{{ desc_falla }}</textarea>{% if desc_falla %}<span class="text-xs text-suave">Es lo que escribiste en el diagnóstico: lo verá el mecánico.</span>{% endif %}</label>
     </div>
     <p class="dom-aviso-visita" role="note">{% include "domicilio/_aviso_texto.html" %}</p>
     <div class="flex flex-wrap justify-end gap-3 dialogo-pie">

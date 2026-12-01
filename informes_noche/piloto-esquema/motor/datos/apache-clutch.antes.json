@@ -76,7 +76,7 @@
     }
    },
    {
-    "t": "<b>5 · Palanca suelta y aceleras.</b> Los resortes aprietan los discos y las rampas entre la manzana y la placa de presión aprietan más: por eso la palanca es suave. El eje gira con la campana.",
+    "t": "<b>5 · Palanca suelta y aceleras.</b> Los resortes aprietan los discos y las rampas entre la manzana y la placa de presión aprietan más; así bastan resortes blandos y la palanca es suave. El eje gira con la campana.",
     "s": {
      "palanca": 0,
      "luz": "0 mm",
@@ -88,7 +88,7 @@
     }
    },
    {
-    "t": "<b>6 · Reduces de golpe.</b> La rueda empuja al motor y las rampas corren al revés: alejan un poco la placa de presión y los discos patinan. La rueda de atrás no brinca ni se bloquea.",
+    "t": "<b>6 · Reduces de golpe.</b> La rueda empuja al motor y las rampas corren al revés: alejan un poco la placa de presión y los discos patinan. La rueda de atrás brinca mucho menos.",
     "s": {
      "palanca": 0,
      "luz": "casi 0",
@@ -1765,7 +1765,7 @@
    "que": "La arandela que va en el eje de la caja, detrás de la [[2|campana]] (posición aprox.).",
    "sirve": "Hace de tope para que la campana no roce contra la carcasa.",
    "sintomas": [
-    "Ruido de roce con el clutch apretado."
+    "Ruido de roce con la palanca apretada."
    ],
    "fallas": [
     [
@@ -1805,19 +1805,19 @@
   },
   "1": {
    "nombre": "Retén de la campana",
-   "que": "El anillo que el catálogo llama retén de la corona; en el plano va junto al cubo de la [[2|campana]] (posición aprox.).",
-   "sirve": "Sella y centra el cubo de la campana sobre su [[3|buje]].",
+   "que": "El aro que va junto al cubo de la [[2|campana]] (posición aprox.).",
+   "sirve": "Mantiene la campana y su [[3|buje]] en su sitio sobre el eje (posición aprox.).",
    "sintomas": [
     "Campana con juego o que suena al soltar la palanca."
    ],
    "fallas": [
     [
      "calor",
-     "Se endurece y se agrieta con el calor y el aceite viejo."
+     "Se gasta o se deforma y deja juego a la campana."
     ]
    ],
    "decision": "cambia",
-   "porque": "Es de goma y barato: si lo sacas, va nuevo.",
+   "porque": "Es barato: si está gastado, marcado o deformado, va nuevo.",
    "dif": "taller",
    "cuando": "Revísalo cada vez que saques la campana.",
    "arrastra": [],
@@ -2164,7 +2164,7 @@
     ]
    ],
    "decision": "cambia",
-   "porque": "Si quedó plano o lo pusiste al revés, va nuevo o al derecho; fíjate de qué lado mira la curva al sacarlo.",
+   "porque": "Si quedó plano, va nuevo; si estaba al revés, voltéalo. Al sacarlo, fíjate de qué lado mira la curva.",
    "dif": "taller",
    "cuando": "Revísalo cada vez que cambies los discos.",
    "arrastra": [
@@ -2219,7 +2219,7 @@
    "decision": "cambia",
    "porque": "Gastados, o brillantes y duros (vitrificados), van nuevos, el juego completo de los dos tipos.",
    "dif": "taller",
-   "cuando": "Revísalos cuando patine con el juego libre bien ajustado.",
+   "cuando": "Revísalos cada 24.000 km, o antes si patina con el juego libre bien ajustado.",
    "arrastra": [
     "Discos gastados → los [[10|resortes]] se calientan y se cansan."
    ],
@@ -2251,7 +2251,7 @@
    "nombre": "Discos de fricción (tipo B)",
    "cat": "DISCOS CLUTCH (LLEGA 3 UNDS X EMPAQUE) · 3 piezas · también en el kit ref. 22 (kit clutch completo, NF070010)",
    "codigo": "N9070190",
-   "que": "El segundo tipo de disco de fricción que trae el catálogo, con otro código; van tres.",
+   "que": "El otro tipo de disco de fricción; van tres, en los puestos que indica el manual de servicio.",
    "sirve": "Trabaja igual que los [[5|discos de fricción]] del otro tipo; va en el lugar que indica el manual de servicio.",
    "sintomas": [
     "Puede agarrar a saltos si quedó en el puesto equivocado."
@@ -2636,7 +2636,7 @@
    "dif": "taller",
    "cuando": "Revísala cada vez que abras el clutch.",
    "arrastra": [
-    "Balinera trabada → la [[18|pin adaptador]] se gasta en la punta."
+    "Balinera trabada → el [[18|pin adaptador]] se gasta en la punta."
    ],
    "conecta": [
     "13",
@@ -2858,12 +2858,12 @@
  "cuando": [
   {
    "que": "Cambiar el aceite del motor (baña el clutch)",
-   "cuando": "A los <b>500-750 km</b>, a los <b>5.000-6.000 km</b>, a los <b>11.500-12.000 km</b> y después cada <b>6.000 km</b> o <b>6 meses</b>. <b>10W-30</b> API SL, JASO MA2: <b>1,2 L</b> (1,4 L si se desarma el motor).",
+   "cuando": "A los <b>500-750 km</b>, a los <b>5.000-6.000 km</b>, a los <b>11.500-12.000 km</b> y después cada <b>6.000 km</b> o <b>6 meses</b>. <b>10W-30</b> sintético API SL, JASO MA2: <b>1,2 L</b> (1,4 L si se desarma el motor).",
    "fuente": "manual del propietario TVS Apache RTR 160 4V (inglés), cuadro de mantenimiento (p. 84 impresa, 91 del PDF) y lubricantes (p. 88 impresa, 95 del PDF). <span class=\"esq-s-ok\">Seguro</span>"
   },
   {
    "que": "Revisar el juego libre de la palanca",
-   "cuando": "<b>8 - 13 mm</b> en la punta de la palanca, con el motor frío; ajústalo con la tuerca del cable.",
+   "cuando": "<b>8 - 13 mm</b> en la punta de la palanca, con el motor frío; ajústalo con el ajustador del cable en el brazo del clutch y aprieta la contratuerca.",
    "fuente": "manual del propietario TVS Apache RTR 160 4V (inglés), «Clutch adjustment» (pp. 95-96 impresas, 102-103 del PDF). <span class=\"esq-s-ok\">Seguro</span>"
   },
   {

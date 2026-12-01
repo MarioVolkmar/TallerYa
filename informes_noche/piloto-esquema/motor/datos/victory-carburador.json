@@ -1,0 +1,3355 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · lámina 17",
+  "titulo": "Carburador · Victory One MP",
+  "aviso": "Prototipo local. Dibujos propios de TallerYa; números de la fig. 17 del catálogo Auteco. La palanca del choke del manubrio y el múltiple van en otras figuras."
+ },
+ "visor": {
+  "titulo": "Carburador: cortina, aguja, chiclés, flota, filtro y grifo",
+  "sub": "Fig. 17 · 40 números · dibujo TallerYa"
+ },
+ "textos": {
+  "pestanasAria": "Qué ver del carburador",
+  "laminaAria": "Dibujo de lado del carburador de la Victory One MP: paso del aire, torre de la cortina, taza con su grifo y su filtro, y tornillos de ajuste. Cada número abre la ficha de su pieza.",
+  "introFunciona": "Cómo mezcla el carburador la gasolina con el aire, en seis pasos: la flota guarda el nivel y la cortina con su aguja dosifican.",
+  "introCadenas": "Tres fallas que empiezan chiquitas y terminan en una moto que no prende, se apaga o huele a gasolina.",
+  "introCuando": "Qué revisar y cuándo, según el manual de la Victory One MP y la práctica de taller."
+ },
+ "pie": "TallerYa · piloto del esquema · carburador Victory One MP · 30-nov-2026 · solo local",
+ "encuadreArmado": [
+  195,
+  120,
+  500,
+  389
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "-6 0 482 760",
+  "vbEscritorio": "0 0 900 440",
+  "pasos": [
+   {
+    "t": "<b>1 · Abres el grifo.</b> Con el [[37|grifo]] en ON, la gasolina baja del tanque, pasa por el [[32|filtro]] y entra por la [[24|aguja de corte]], abierta porque la [[25|flota]] está abajo. La taza se va llenando.",
+    "s": {
+     "acel": 0,
+     "nivel": 0.45,
+     "entra": true,
+     "aire": false,
+     "estado": "Llenando la taza"
+    }
+   },
+   {
+    "t": "<b>2 · Taza llena.</b> La flota sube con la gasolina y empuja la aguja contra su asiento: cierra la entrada. Así el nivel queda siempre igual, como el flotador de un tanque de agua.",
+    "s": {
+     "acel": 0,
+     "nivel": 1,
+     "aire": false,
+     "estado": "Nivel justo: entrada cerrada"
+    }
+   },
+   {
+    "t": "<b>3 · Ralentí.</b> La [[9|cortina]] está casi cerrada. El aire que pasa por debajo chupa gasolina por el [[21|boquerel de baja]]: poca, la justa para unas 1.500 rpm.",
+    "s": {
+     "acel": 0.08,
+     "nivel": 1,
+     "baja": true,
+     "estado": "Ralentí"
+    }
+   },
+   {
+    "t": "<b>4 · Aceleras.</b> El cable sube la cortina y con ella la [[8|aguja]]. Entra más aire y la aguja, que es cónica, destapa más el [[18|difusor]]: pasa más gasolina del [[20|chiclé de alta]] en la misma proporción.",
+    "s": {
+     "acel": 0.5,
+     "nivel": 0.9,
+     "baja": true,
+     "alta": true,
+     "entra": true,
+     "estado": "Media aceleración"
+    }
+   },
+   {
+    "t": "<b>5 · A fondo.</b> La cortina queda arriba y la aguja casi afuera: ahora manda el tamaño del chiclé. El nivel baja un poco, la flota cae y la aguja de corte abre para reponer.",
+    "s": {
+     "acel": 1,
+     "nivel": 0.78,
+     "alta": true,
+     "entra": true,
+     "estado": "A fondo"
+    }
+   },
+   {
+    "t": "<b>6 · Aguja de corte gastada.</b> Ya no sella: la gasolina sigue entrando con la taza llena, rebosa y moja el motor. Huele a gasolina, la bujía se ahoga y el consumo sube.",
+    "s": {
+     "acel": 0.08,
+     "nivel": 1.15,
+     "baja": true,
+     "entra": true,
+     "rebose": true,
+     "estado": "Rebose de gasolina"
+    }
+   }
+  ]
+ },
+ "fuentes": {
+  "seguro": [
+   "Números, nombres, códigos y cantidades de las 40 piezas: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34).",
+   "Ralentí 1.500 ± 100 rpm y tornillo del aire a 1 vuelta (0-1.000 m), 1½ (1.000-2.000 m) o 2 (2.000-3.000 m), ± ¼: Manual de garantía y mantenimiento Victory ONE MP (Auteco, sep. 2025), p. 40. Carburador: revisar, limpiar y ajustar; filtro de combustible: limpiar; choke y línea de combustible: revisar, a los 500 km y cada 5.000 km; filtro de aire: limpiar cada 5.000 y cambiar cada 10.000 km: tabla, p. 41.",
+   "Grifo de gasolina en un costado del carburador, con ON y OFF: Manual de garantía y mantenimiento Victory ONE MP (Auteco, sep. 2025), p. 25. Choke con palanca en el comando izquierdo: p. 23."
+  ],
+  "aproximado": [
+   "Vista, proporciones y lugar de cada pieza dentro del cuerpo: deducidos del plano; el arte parte del carburador de otra lámina TallerYa del mismo tipo.",
+   "La pieza 37 el catálogo la nombra como leva del choke; por el plano (atornillada a la taza, con la boquilla de la manguera 35) y el manual (p. 25) es el grifo. La función del buje 22: por el plano.",
+   "Número de los chiclés y nivel de la flota: no están en el manual del propietario; van como «manual de servicio»."
+  ],
+  "lista": [
+   "Catálogo de partes Victory One MP 2026, Auteco (manual_despiece/victory-one, solo local).",
+   "Manual de garantía y mantenimiento Victory ONE MP (Auteco, sep. 2025) (solo local)."
+  ]
+ },
+ "comun": {
+  "atras": [
+   0.5,
+   -0.32
+  ],
+  "sombra": "url(#cbSombra)",
+  "colores": {
+   "acero": "url(#cbAcero)"
+  }
+ },
+ "lamina": "victory-carburador",
+ "moto": "victory-one",
+ "figura": 17,
+ "catalogo": "victory-one",
+ "intervalos": "victory_one",
+ "arte": "victory-carburador",
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "31",
+  "32",
+  "33",
+  "34",
+  "35",
+  "36",
+  "37",
+  "38",
+  "39",
+  "40"
+ ],
+ "nombres": {
+  "10": "Cuerpo del carburador",
+  "26": "Empaque de la taza",
+  "11": "Aguja del aire",
+  "13": "Tornillo del ralentí",
+  "20": "Chiclé de alta",
+  "9": "Cortina",
+  "3": "Tapa del carburador",
+  "5": "Resorte de la cortina",
+  "8": "Aguja de la cortina",
+  "21": "Boquerel de baja",
+  "24": "Aguja de la flota",
+  "25": "Flota",
+  "6": "Soporte de la aguja",
+  "7": "Pin de seguridad de la aguja",
+  "40": "Arandela de la aguja del aire",
+  "12": "Resorte de la aguja del aire",
+  "18": "Difusor",
+  "19": "Base del chiclé de alta",
+  "23": "Pasador de la flota",
+  "27": "Taza del carburador",
+  "29": "Tornillo de drenaje",
+  "28": "Arandela del tornillo de drenaje",
+  "15": "O-ring del carburador",
+  "17": "Manguera del cuerpo",
+  "35": "Manguera de gasolina",
+  "34": "Abrazadera de la manguera de gasolina",
+  "2": "Manguera de la tapa",
+  "4": "Empaque de la tapa",
+  "14": "Resorte del tornillo del ralentí",
+  "16": "Abrazadera de la manguera del cuerpo",
+  "22": "Buje del carburador",
+  "30": "O-ring de arriba del filtro",
+  "31": "O-ring del tapón del filtro",
+  "32": "Filtro de gasolina",
+  "33": "Tapón del filtro",
+  "36": "O-ring del grifo",
+  "37": "Grifo de gasolina",
+  "38": "Arandelas del grifo",
+  "39": "Tornillos del grifo"
+ },
+ "ordenChips": [
+  "3",
+  "2",
+  "4",
+  "5",
+  "9",
+  "8",
+  "6",
+  "7",
+  "37",
+  "36",
+  "35",
+  "34",
+  "39",
+  "38",
+  "10",
+  "15",
+  "17",
+  "16",
+  "22",
+  "18",
+  "19",
+  "20",
+  "21",
+  "27",
+  "26",
+  "25",
+  "24",
+  "23",
+  "33",
+  "31",
+  "32",
+  "30",
+  "29",
+  "28",
+  "11",
+  "12",
+  "40",
+  "13",
+  "14"
+ ],
+ "ocultas": [
+  "5",
+  "9",
+  "8",
+  "20",
+  "21",
+  "25",
+  "24"
+ ],
+ "piezas": [
+  {
+   "id": "10",
+   "n": "10",
+   "anc": [
+    330,
+    300
+   ],
+   "et": [
+    14,
+    -64
+   ],
+   "vis": "arm",
+   "arte": "arteCuerpo",
+   "args": [
+    430,
+    320
+   ]
+  },
+  {
+   "id": "27",
+   "n": "27",
+   "anc": [
+    474,
+    440
+   ],
+   "et": [
+    48,
+    12
+   ],
+   "vis": "arm",
+   "arte": "arteTaza",
+   "args": [
+    430,
+    425
+   ]
+  },
+  {
+   "id": "26",
+   "n": "26",
+   "anc": [
+    484,
+    390
+   ],
+   "et": [
+    40,
+    -12
+   ],
+   "vis": "arm",
+   "arte": "arteAnilloH",
+   "args": [
+    430,
+    390,
+    54
+   ]
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "anc": [
+    446,
+    242
+   ],
+   "et": [
+    40,
+    0
+   ],
+   "vis": "exp",
+   "comun": "resorte",
+   "p": {
+    "x": 430,
+    "y": 242,
+    "r": 14,
+    "largo": 46,
+    "vueltas": 7,
+    "eje": "vertical"
+   },
+   "oculto": true
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "anc": [
+    452,
+    285
+   ],
+   "et": [
+    40,
+    0
+   ],
+   "vis": "exp",
+   "arte": "arteCortina",
+   "args": [
+    430,
+    285
+   ]
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "anc": [
+    432,
+    330
+   ],
+   "et": [
+    40,
+    0
+   ],
+   "vis": "exp",
+   "arte": "arteAguja",
+   "args": [
+    430,
+    330
+   ]
+  },
+  {
+   "id": "20",
+   "n": "20",
+   "anc": [
+    440,
+    400
+   ],
+   "et": [
+    48,
+    0
+   ],
+   "vis": "exp",
+   "arte": "arteChicle",
+   "args": [
+    430,
+    404
+   ]
+  },
+  {
+   "id": "21",
+   "n": "21",
+   "anc": [
+    458,
+    372
+   ],
+   "et": [
+    40,
+    -10
+   ],
+   "vis": "exp",
+   "arte": "arteBoquerel",
+   "args": [
+    454,
+    382
+   ]
+  },
+  {
+   "id": "25",
+   "n": "25",
+   "anc": [
+    474,
+    432
+   ],
+   "et": [
+    48,
+    -24
+   ],
+   "vis": "exp",
+   "arte": "arteFlota",
+   "args": [
+    430,
+    432
+   ]
+  },
+  {
+   "id": "24",
+   "n": "24",
+   "anc": [
+    404,
+    396
+   ],
+   "et": [
+    -40,
+    0
+   ],
+   "vis": "exp",
+   "arte": "arteAgujaFlota",
+   "args": [
+    408,
+    396
+   ]
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "anc": [
+    410,
+    190
+   ],
+   "et": [
+    -50,
+    -22
+   ],
+   "vis": "arm",
+   "arte": "arteTapa",
+   "args": [
+    430,
+    196
+   ]
+  },
+  {
+   "id": "11",
+   "n": "11",
+   "anc": [
+    354,
+    372
+   ],
+   "et": [
+    -40,
+    10
+   ],
+   "vis": "arm",
+   "arte": "arteTornillo",
+   "args": [
+    360,
+    372,
+    1,
+    36,
+    1
+   ]
+  },
+  {
+   "id": "13",
+   "n": "13",
+   "anc": [
+    506,
+    262
+   ],
+   "et": [
+    30,
+    -20
+   ],
+   "vis": "arm",
+   "arte": "arteTornillo",
+   "args": [
+    500,
+    262,
+    -1,
+    38,
+    1
+   ]
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "arte": "arteSoporte",
+   "args": [
+    430,
+    262
+   ],
+   "anc": [
+    430,
+    262
+   ],
+   "et": [
+    -40,
+    -10
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "comun": "pasador",
+   "p": {
+    "x": 430,
+    "y": 294,
+    "r": 2,
+    "largo": 10,
+    "eje": "horizontal"
+   },
+   "anc": [
+    430,
+    294
+   ],
+   "et": [
+    -40,
+    16
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "40",
+   "n": "40",
+   "comun": "arandela",
+   "p": {
+    "x": 346,
+    "y": 372,
+    "r": 6,
+    "ri": 3,
+    "e": 1.5,
+    "eje": "horizontal"
+   },
+   "anc": [
+    346,
+    372
+   ],
+   "et": [
+    -30,
+    26
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "12",
+   "n": "12",
+   "comun": "resorte",
+   "p": {
+    "x": 352,
+    "y": 372,
+    "r": 5,
+    "largo": 14,
+    "vueltas": 5,
+    "eje": "horizontal"
+   },
+   "anc": [
+    352,
+    372
+   ],
+   "et": [
+    -30,
+    54
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "18",
+   "n": "18",
+   "arte": "artePulv",
+   "args": [
+    430,
+    360
+   ],
+   "anc": [
+    430,
+    360
+   ],
+   "et": [
+    -44,
+    -8
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "19",
+   "n": "19",
+   "arte": "arteBaseBoq",
+   "args": [
+    430,
+    392
+   ],
+   "anc": [
+    430,
+    392
+   ],
+   "et": [
+    -44,
+    8
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "23",
+   "n": "23",
+   "arte": "artePasadorH",
+   "args": [
+    430,
+    414,
+    40
+   ],
+   "anc": [
+    440,
+    414
+   ],
+   "et": [
+    50,
+    0
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "16",
+   "n": "16",
+   "comun": "abrazadera",
+   "p": {
+    "x": 538,
+    "y": 304,
+    "r": 6
+   },
+   "anc": [
+    538,
+    304
+   ],
+   "et": [
+    34,
+    -14
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "17",
+   "n": "17",
+   "comun": "manguera",
+   "p": {
+    "x": 536,
+    "y": 300,
+    "g": 6,
+    "puntos": [
+     [
+      0,
+      0
+     ],
+     [
+      24,
+      10
+     ],
+     [
+      36,
+      56
+     ],
+     [
+      30,
+      100
+     ]
+    ]
+   },
+   "anc": [
+    568,
+    380
+   ],
+   "et": [
+    30,
+    0
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "15",
+   "n": "15",
+   "arte": "arteOringLado",
+   "args": [
+    290,
+    320
+   ],
+   "anc": [
+    290,
+    352
+   ],
+   "et": [
+    -30,
+    30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "29",
+   "n": "29",
+   "arte": "arteTornillo",
+   "args": [
+    494,
+    444,
+    -1,
+    20,
+    0,
+    6
+   ],
+   "anc": [
+    496,
+    446
+   ],
+   "et": [
+    20,
+    50
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "28",
+   "n": "28",
+   "comun": "oring",
+   "p": {
+    "x": 486,
+    "y": 444,
+    "r": 5,
+    "g": 2,
+    "eje": "horizontal"
+   },
+   "anc": [
+    486,
+    444
+   ],
+   "et": [
+    60,
+    14
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "34",
+   "n": "34",
+   "comun": "abrazadera",
+   "p": {
+    "x": 542,
+    "y": 418,
+    "r": 5
+   },
+   "anc": [
+    542,
+    418
+   ],
+   "et": [
+    10,
+    34
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "35",
+   "n": "35",
+   "comun": "manguera",
+   "p": {
+    "x": 534,
+    "y": 416,
+    "g": 6,
+    "puntos": [
+     [
+      0,
+      0
+     ],
+     [
+      24,
+      8
+     ],
+     [
+      56,
+      6
+     ],
+     [
+      76,
+      -30
+     ],
+     [
+      80,
+      -80
+     ]
+    ]
+   },
+   "anc": [
+    610,
+    380
+   ],
+   "et": [
+    24,
+    -10
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "comun": "manguera",
+   "p": {
+    "x": 430,
+    "y": 178,
+    "g": 6,
+    "puntos": [
+     [
+      0,
+      0
+     ],
+     [
+      6,
+      -16
+     ],
+     [
+      24,
+      -30
+     ]
+    ]
+   },
+   "anc": [
+    440,
+    160
+   ],
+   "et": [
+    34,
+    -10
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "comun": "arandela",
+   "p": {
+    "x": 430,
+    "y": 214,
+    "r": 14,
+    "ri": 9,
+    "e": 2,
+    "material": "plast",
+    "eje": "vertical"
+   },
+   "anc": [
+    430,
+    214
+   ],
+   "et": [
+    -50,
+    4
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "14",
+   "n": "14",
+   "comun": "resorte",
+   "p": {
+    "x": 480,
+    "y": 262,
+    "r": 5,
+    "largo": 14,
+    "vueltas": 5,
+    "eje": "horizontal"
+   },
+   "anc": [
+    480,
+    262
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "22",
+   "n": "22",
+   "comun": "buje",
+   "p": {
+    "x": 478,
+    "y": 356,
+    "r": 7,
+    "ri": 3,
+    "largo": 12,
+    "eje": "vertical"
+   },
+   "anc": [
+    478,
+    356
+   ],
+   "et": [
+    -6,
+    40
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "30",
+   "n": "30",
+   "comun": "oring",
+   "p": {
+    "x": 430,
+    "y": 446,
+    "r": 6,
+    "g": 2,
+    "eje": "vertical"
+   },
+   "anc": [
+    430,
+    446
+   ],
+   "et": [
+    -40,
+    0
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "32",
+   "n": "32",
+   "arte": "arteFiltro",
+   "args": [
+    430,
+    448
+   ],
+   "anc": [
+    430,
+    448
+   ],
+   "et": [
+    -40,
+    6
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "31",
+   "n": "31",
+   "comun": "oring",
+   "p": {
+    "x": 430,
+    "y": 455,
+    "r": 6,
+    "g": 2,
+    "eje": "vertical"
+   },
+   "anc": [
+    430,
+    455
+   ],
+   "et": [
+    -40,
+    12
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "33",
+   "n": "33",
+   "arte": "arteTaponHex",
+   "args": [
+    430,
+    458
+   ],
+   "anc": [
+    430,
+    463
+   ],
+   "et": [
+    -30,
+    30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "36",
+   "n": "36",
+   "comun": "oring",
+   "p": {
+    "x": 498,
+    "y": 408,
+    "r": 7,
+    "g": 2,
+    "eje": "horizontal"
+   },
+   "anc": [
+    498,
+    408
+   ],
+   "et": [
+    -20,
+    -30
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "37",
+   "n": "37",
+   "arte": "arteLeva",
+   "args": [
+    512,
+    408
+   ],
+   "anc": [
+    512,
+    408
+   ],
+   "et": [
+    44,
+    -38
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "38",
+   "n": "38",
+   "comun": "arandela",
+   "p": {
+    "x": 502,
+    "y": 400,
+    "r": 5,
+    "ri": 2,
+    "e": 1.2,
+    "eje": "horizontal",
+    "copias": [
+     [
+      0,
+      16
+     ]
+    ]
+   },
+   "anc": [
+    502,
+    400
+   ],
+   "et": [
+    40,
+    -6
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "39",
+   "n": "39",
+   "comun": "tornillo",
+   "p": {
+    "x": 504,
+    "y": 400,
+    "cabeza": 5,
+    "largo": 12,
+    "d": 4,
+    "eje": "horizontal",
+    "copias": [
+     [
+      0,
+      16
+     ]
+    ]
+   },
+   "anc": [
+    504,
+    416
+   ],
+   "et": [
+    -44,
+    26
+   ],
+   "vis": "arm"
+  }
+ ],
+ "pasos": [
+  {
+   "t": "<b>Antes.</b> Afloja el acelerador y suelta el cable del choke. Motor frío, grifo en OFF, sin chispas y un trapo debajo. Saca la [[2|manguera]], la [[3|tapa]] con su [[4|empaque]], la [[9|cortina]] y su [[5|resorte]]. Al armar: acelerador que vuelve solo y sin goteo antes de prender.",
+   "m": {
+    "2": [
+     40,
+     -130
+    ],
+    "3": [
+     0,
+     -120
+    ],
+    "4": [
+     -2,
+     -95
+    ],
+    "5": [
+     -34,
+     -60
+    ],
+    "9": [
+     -16,
+     -45
+    ]
+   }
+  },
+  {
+   "t": "<b>Aguja.</b> Con la cortina fuera, comprime su resorte y suelta el cable. Saca el [[6|soporte]] y la [[8|aguja]] con su [[7|pin de seguridad]]. Al armar: el pin en la misma ranura de la aguja.",
+   "m": {
+    "6": [
+     39,
+     -165
+    ],
+    "8": [
+     91,
+     -121
+    ],
+    "7": [
+     123,
+     -141
+    ]
+   }
+  },
+  {
+   "t": "<b>Filtro, en la moto.</b> Motor frío, grifo en OFF, sin chispas y un trapo debajo: vacía la taza por el [[29|drenaje]] en un recipiente. Desenrosca el [[33|tapón]] y saca el [[32|filtro]] y sus o-rings ([[30|arriba]] y [[31|del tapón]]). Al armar: que no gotee antes de prender.",
+   "m": {
+    "30": [
+     57,
+     99
+    ],
+    "32": [
+     64,
+     154
+    ],
+    "31": [
+     36,
+     197
+    ],
+    "33": [
+     75,
+     210
+    ]
+   }
+  },
+  {
+   "t": "<b>Bajarlo.</b> Motor frío, grifo en OFF, sin chispas, trapo debajo: suelta la [[35|manguera de gasolina]] pinzada ([[34|abrazadera]]). Suelta la [[17|manguera del cuerpo]] ([[16|abrazadera]]), el ducto del filtro y las tuercas; saca el [[15|o-ring]]. Al armar: o-ring nuevo, sin goteo.",
+   "m": {
+    "35": [
+     54,
+     111
+    ],
+    "34": [
+     59,
+     115
+    ],
+    "17": [
+     124,
+     24
+    ],
+    "16": [
+     85,
+     34
+    ],
+    "15": [
+     -20,
+     -42
+    ]
+   }
+  },
+  {
+   "t": "<b>Grifo.</b> Ya en el banco, sin chispas y con un trapo debajo. Si gotea o no cierra, quita los dos [[39|tornillos]] con sus [[38|arandelas]] y saca el [[37|grifo]] con su [[36|o-ring]]. Al armar: o-ring nuevo y revisa que no gotee en ON ni en OFF antes de prender.",
+   "m": {
+    "37": [
+     60,
+     1
+    ],
+    "36": [
+     52,
+     14
+    ],
+    "38": [
+     115,
+     32
+    ],
+    "39": [
+     111,
+     47
+    ]
+   }
+  },
+  {
+   "t": "<b>Taza.</b> Ya en el banco, sin chispas y con un trapo debajo. Quita los tornillos de la [[27|taza]] y bájala (con el grifo, si no lo sacaste) con su [[26|empaque]] y su [[29|tornillo de drenaje]] con su [[28|arandela]]. Al armar: empaque nuevo y revisa que no gotee antes de prender.",
+   "m": {
+    "27": [
+     -9,
+     133
+    ],
+    "26": [
+     -5,
+     76
+    ],
+    "29": [
+     72,
+     143
+    ],
+    "28": [
+     126,
+     128
+    ]
+   }
+  },
+  {
+   "t": "<b>Flota y aguja de corte.</b> Saca el [[23|pasador]] y levanta la [[25|flota]] con la [[24|aguja]] colgada. Mira la punta de la aguja: con un escalón o rayas no sella y la taza rebosa.",
+   "m": {
+    "23": [
+     -175,
+     126
+    ],
+    "25": [
+     -173,
+     50
+    ],
+    "24": [
+     -207,
+     58
+    ]
+   }
+  },
+  {
+   "t": "<b>Chiclés.</b> Desenrosca el [[20|chiclé de alta]], su [[19|base]], el [[18|difusor]] y el [[21|boquerel de baja]], y saca el [[22|buje]]. Límpialos con limpiador y aire, nunca con alambre: agranda el orificio.",
+   "m": {
+    "20": [
+     -112,
+     116
+    ],
+    "19": [
+     -147,
+     126
+    ],
+    "18": [
+     -209,
+     163
+    ],
+    "21": [
+     133,
+     145
+    ],
+    "22": [
+     122,
+     34
+    ]
+   }
+  },
+  {
+   "t": "<b>Ajuste.</b> Cierra la [[11|aguja del aire]] suave contando vueltas y sácala con su [[12|resorte]] y [[40|arandela]]; igual el [[13|tornillo]] y su [[14|resorte]]. Al armar: 1½ vueltas en Medellín; ralentí 1.500 ± 100 rpm en caliente.",
+   "m": {
+    "11": [
+     -24,
+     -5
+    ],
+    "12": [
+     -66,
+     12
+    ],
+    "40": [
+     -126,
+     -19
+    ],
+    "13": [
+     72,
+     11
+    ],
+    "14": [
+     55,
+     33
+    ]
+   }
+  }
+ ],
+ "textoArmado": "<b>Armado, fuera de la moto.</b> El carburador visto de lado: el aire entra por la derecha y sale al motor por la izquierda. Lo de adentro (cortina, aguja, chiclés, flota y filtro; el grifo va en el costado de la taza) no se ve: elige «Transparente» o tócalo en la lista.",
+ "fichas": {
+  "10": {
+   "nombre": "Cuerpo del carburador",
+   "cat": "Cuerpo carburador · 1 pieza · también en el kit ref. 1 (carburador completo, PGC16100A2A00)",
+   "que": "El bloque de aluminio del carburador: el paso del aire, la torre de la cortina y los conductos de gasolina. Abajo lleva la taza.",
+   "corto": "Junta el aire del filtro con la gasolina y le manda la mezcla al motor. Es el bloque de aluminio del carburador, donde van la cortina y la taza.",
+   "sirve": "Junta el aire que entra del filtro con la gasolina de la taza y le manda la mezcla al motor.",
+   "sintomas": [
+    "La moto no prende o se apaga en ralentí.",
+    "Huele a gasolina cerca del carburador.",
+    "Gotea gasolina por la taza."
+   ],
+   "fallas": [
+    [
+     "mugre",
+     "La gasolina vieja deja barniz y tapa los conductos finos."
+    ],
+    [
+     "golpe",
+     "Una caída tuerce la torre y la cortina se pega."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Casi siempre basta limpiarlo y cambiar empaques; si la torre está rayada o torcida, se cambia completo.",
+   "dif": "taller",
+   "cuando": "Límpialo cuando la moto prenda mal o cada vez que limpies la taza.",
+   "arrastra": [
+    "Si se tapan los conductos del cuerpo → el [[21|boquerel de baja]] no chupa → el ralentí se cae."
+   ],
+   "conecta": [
+    "9",
+    "20",
+    "25"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PGC16140A1A00"
+  },
+  "26": {
+   "nombre": "Empaque de la taza",
+   "cat": "Empaque taza carburador · 1 pieza · también en el kit ref. 1 (carburador completo, PGC16100A2A00)",
+   "que": "El empaque de caucho entre la [[27|taza]] y el cuerpo.",
+   "corto": "Sella la taza del carburador para que no gotee gasolina. Es un empaque de caucho que va justo entre la taza y el cuerpo, en la parte de abajo.",
+   "sirve": "Sellan la taza para que no gotee gasolina y la tapa para que no entre agua ni mugre a la cortina.",
+   "sintomas": [
+    "Gotea gasolina por la unión de la taza.",
+    "Huele a gasolina con la moto parada."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "La gasolina lo hincha o lo endurece."
+    ],
+    [
+     "mal armado",
+     "Si queda mordido al cerrar la taza, gotea desde el primer día."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Un empaque que gotea gasolina es riesgo de incendio: va nuevo siempre que abras la taza.",
+   "dif": "taller",
+   "cuando": "Cámbialo cada vez que abras la taza.",
+   "arrastra": [
+    "empaque duro → gotea gasolina sobre el motor caliente"
+   ],
+   "conecta": [
+    "10"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PHM16219A0A00"
+  },
+  "11": {
+   "nombre": "Aguja del aire",
+   "cat": "Tornillo aire · 1 pieza · también en el kit ref. 1 (carburador completo, PGC16100A2A00)",
+   "que": "El tornillo pequeño con resorte en el costado del cuerpo: regula el aire del circuito de baja (el manual lo llama tornillo de aire).",
+   "corto": "Ajusta qué tan rica queda la mezcla cuando la moto está en mínimo o casi sin acelerar. Es un tornillito con resorte en un costado del carburador.",
+   "sirve": "Regula cuánta mezcla pasa en ralentí: al cerrarlo o abrirlo cambias qué tan rica queda la mezcla con la cortina casi cerrada.",
+   "sintomas": [
+    "El ralentí queda inestable después de una limpieza.",
+    "La moto se apaga al soltar el acelerador."
+   ],
+   "fallas": [
+    [
+     "mal ajuste",
+     "Alguien lo movió sin contar vueltas."
+    ],
+    [
+     "golpe",
+     "Apretarlo a fondo daña la punta y su asiento."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sano se vuelve a usar; si la punta está marcada, se cambia.",
+   "dif": "taller",
+   "cuando": "Ajústalo solo si el ralentí queda mal después de limpiar el carburador.",
+   "arrastra": [
+    "mal ajustado → el ralentí se cae o el motor queda rico"
+   ],
+   "conecta": [
+    "13",
+    "21"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PHM16425A0A00"
+  },
+  "13": {
+   "nombre": "Tornillo del ralentí",
+   "cat": "Tornillo ralenti · 1 pieza · también en el kit ref. 1 (carburador completo, PGC16100A2A00)",
+   "que": "El tornillo con resorte de la torre, con la cabeza moleteada para girarlo con los dedos.",
+   "corto": "Define a qué vueltas queda el motor en mínimo, porque no deja cerrar del todo la cortina. Es el tornillo con resorte y cabeza estriada que giras con los dedos.",
+   "sirve": "Topa la cortina para que no cierre del todo: fija las vueltas del motor en ralentí.",
+   "sintomas": [
+    "El motor se apaga en los semáforos.",
+    "El ralentí queda muy acelerado."
+   ],
+   "fallas": [
+    [
+     "vibración",
+     "Se va aflojando y el ralentí baja."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sano se vuelve a usar; el resorte lo mantiene en su sitio.",
+   "dif": "taller",
+   "cuando": "Ajusta el ralentí a 1.300 rpm aprox. con el motor caliente.",
+   "arrastra": [
+    "muy bajo → la moto se apaga al frenar"
+   ],
+   "conecta": [
+    "9",
+    "11"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PHM16421A0A00"
+  },
+  "20": {
+   "nombre": "Chiclé de alta",
+   "cat": "Boquerel deta · 1 pieza · también en el kit ref. 1 (carburador completo, PGC16100A2A00)",
+   "que": "El chiclé grande, abajo del [[19|boquerel]]: mide la gasolina a media y alta aceleración. Su número no lo da el catálogo.",
+   "corto": "Controla cuánta gasolina pasa cuando aceleras a media o a fondo. Es una pieza de bronce con un huequito preciso, en la parte baja del carburador.",
+   "sirve": "Mide la gasolina que pasa con media y mucha aceleración: el orificio calibrado pone el tope.",
+   "sintomas": [
+    "No tiene fuerza arriba y no pasa de cierta velocidad.",
+    "Se apaga al abrir el acelerador de golpe."
+   ],
+   "fallas": [
+    [
+     "mugre",
+     "La gasolina vieja o con agua lo tapa."
+    ],
+    [
+     "mal limpiado",
+     "Un alambre agranda el orificio y la mezcla queda rica."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Tapado se limpia con limpiador y aire; agrandado o rayado se cambia por uno del mismo número.",
+   "dif": "taller",
+   "cuando": "Límpialo cada vez que limpies la taza.",
+   "arrastra": [
+    "tapado → sin fuerza al acelerar"
+   ],
+   "conecta": [
+    "8",
+    "21",
+    "10"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PGC16273A2A00",
+   "forma3d": {
+    "partes": [
+     {
+      "tipo": "torno",
+      "perfil": "@chicle10",
+      "color": "#d9a441"
+     }
+    ]
+   }
+  },
+  "9": {
+   "nombre": "Cortina",
+   "cat": "Cortina carburador · 1 pieza · también en el kit ref. 1 (carburador completo, PGC16100A2A00)",
+   "que": "El cilindro metálico que sube y baja dentro de la torre, colgado del cable del acelerador.",
+   "corto": "Deja pasar más o menos aire cuando mueves el acelerador, y así decides la potencia. Es el cilindro metálico que sube y baja dentro del carburador, colgado del cable.",
+   "sirve": "Abre y cierra el paso del aire: con ella dosificas la potencia. Lleva la aguja en el centro.",
+   "sintomas": [
+    "El acelerador se queda pegado o vuelve lento.",
+    "Ralentí alto que no baja."
+   ],
+   "fallas": [
+    [
+     "mugre",
+     "Barniz de gasolina vieja en la torre."
+    ],
+    [
+     "desgaste",
+     "Rayas por polvo que entra sin filtro."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Pegada se limpia; rayada o con juego se cambia.",
+   "dif": "facil",
+   "cuando": "Revísala si el acelerador no vuelve solo.",
+   "arrastra": [
+    "pegada → el acelerador no cierra: peligro al frenar"
+   ],
+   "conecta": [
+    "3",
+    "5",
+    "8"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PHM16261A0A00",
+   "forma3d": {
+    "partes": [
+     {
+      "tipo": "torno",
+      "perfil": "@cortina12",
+      "color": "acero"
+     }
+    ]
+   }
+  },
+  "3": {
+   "nombre": "Tapa del carburador",
+   "cat": "Tapa carburador · 1 pieza · también en el kit ref. 1 (carburador completo, PGC16100A2A00)",
+   "que": "La tapa roscada de la torre, con el codo por donde entra el cable del acelerador.",
+   "corto": "Cierra la parte de arriba del carburador y guía el cable del acelerador hasta la cortina. Es la tapa con rosca por donde entra ese cable.",
+   "sirve": "Cierra la torre y guía el cable hasta la cortina.",
+   "sintomas": [
+    "El acelerador se siente duro.",
+    "Entra agua a la torre al lavar la moto."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "El codo se parte."
+    ],
+    [
+     "roscas",
+     "Se barre si la enroscas torcida."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sana se vuelve a usar con su [[4|empaque]] en buen estado.",
+   "dif": "facil",
+   "cuando": "Revísala cuando saques la cortina.",
+   "arrastra": [
+    "rosca torcida → entra agua y mugre"
+   ],
+   "conecta": [
+    "9",
+    "5"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PHM16270A0A00"
+  },
+  "5": {
+   "nombre": "Resorte de la cortina",
+   "cat": "Resorte valvula carburador · 1 pieza · también en el kit ref. 1 (carburador completo, PGC16100A2A00)",
+   "que": "El resorte largo entre la tapa y la cortina.",
+   "corto": "Baja la cortina para que el motor desacelere solo cuando sueltas el acelerador. Es el resorte largo entre la tapa y la cortina del carburador.",
+   "sirve": "Empuja la cortina abajo para que el acelerador cierre solo al soltarlo.",
+   "sintomas": [
+    "El acelerador no vuelve solo.",
+    "El ralentí queda alto."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Se cansa y pierde fuerza."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si el acelerador no vuelve solo, es un riesgo al frenar: se cambia.",
+   "dif": "facil",
+   "cuando": "Revísalo cuando saques la cortina.",
+   "arrastra": [
+    "cansado → la cortina no cierra"
+   ],
+   "conecta": [
+    "9",
+    "3"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PHM16283A0A00"
+  },
+  "8": {
+   "nombre": "Aguja de la cortina",
+   "cat": "Aguja cortina carburador · 1 pieza · también en el kit ref. 1 (carburador completo, PGC16100A2A00)",
+   "que": "La aguja cónica que cuelga de la [[9|cortina]] y entra en el [[18|difusor]]. Arriba tiene ranuras para su [[7|pin]].",
+   "corto": "Dosifica la gasolina a medida que aceleras: al subir destapa más el paso. Es una aguja en forma de cono que cuelga de la cortina, dentro del carburador.",
+   "sirve": "Al subir con la cortina destapa más el difusor, encima del chiclé: así la gasolina crece con el aire a media aceleración.",
+   "sintomas": [
+    "La moto tironea a media aceleración.",
+    "Humo negro o consumo alto."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se gasta por el roce con el difusor."
+    ],
+    [
+     "golpe",
+     "Se dobla al sacarla."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Doblada o gastada no se repara: va nueva, con el [[7|pin]] en la misma ranura.",
+   "dif": "facil",
+   "cuando": "Revísala cuando saques la cortina.",
+   "arrastra": [
+    "gastada → mezcla rica a media aceleración"
+   ],
+   "conecta": [
+    "9",
+    "18"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PGC16251A1A00",
+   "forma3d": {
+    "partes": [
+     {
+      "tipo": "torno",
+      "perfil": "@aguja18",
+      "color": "acero"
+     }
+    ]
+   }
+  },
+  "21": {
+   "nombre": "Boquerel de baja",
+   "cat": "Boquerel de baja · 1 pieza · también en el kit ref. 1 (carburador completo, PGC16100A2A00)",
+   "que": "El chiclé fino del ralentí. Su número no lo da el catálogo.",
+   "corto": "Controla la gasolina del mínimo y del primer toque del acelerador. Es el chiclé fino del carburador; si se tapa, la moto se apaga o no sostiene el ralentí.",
+   "sirve": "Mide la gasolina del ralentí y del primer toque del acelerador.",
+   "sintomas": [
+    "La moto no queda prendida en ralentí.",
+    "Prende solo con el choke."
+   ],
+   "fallas": [
+    [
+     "mugre",
+     "Es el orificio más fino: se tapa primero con gasolina vieja."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se limpia con limpiador y aire; si no queda limpio, se cambia.",
+   "dif": "taller",
+   "cuando": "Límpialo cada vez que limpies la taza.",
+   "arrastra": [
+    "tapado → la moto se apaga en ralentí"
+   ],
+   "conecta": [
+    "11",
+    "20"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PGC16412A1A00"
+  },
+  "24": {
+   "nombre": "Aguja de la flota",
+   "cat": "Aguja flota carburador · 1 pieza · también en el kit ref. 1 (carburador completo, PGC16100A2A00)",
+   "que": "La aguja pequeña con punta de caucho que cuelga de la flota: es la válvula que corta la entrada de gasolina.",
+   "corto": "Cierra la entrada de gasolina cuando la taza se llena, para que el carburador no rebose. Es una aguja pequeña con punta de caucho colgada de la flota.",
+   "sirve": "Cuando la taza se llena, la flota la empuja contra su asiento y cierra el paso de gasolina.",
+   "sintomas": [
+    "Gotea gasolina por el rebose.",
+    "La moto se ahoga y huele a gasolina.",
+    "Bujía negra."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "La punta se marca y deja de sellar."
+    ],
+    [
+     "mugre",
+     "Un grano de mugre la deja abierta."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Marcada no sella: va nueva; revisa la flota en el mismo desarme.",
+   "dif": "taller",
+   "cuando": "Revísala cada vez que abras la taza.",
+   "arrastra": [
+    "no sella → la taza rebosa y moja el motor"
+   ],
+   "conecta": [
+    "25",
+    "10"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PHM16240A0A00"
+  },
+  "25": {
+   "nombre": "Flota",
+   "cat": "Flota carburador · 1 pieza · también en el kit ref. 1 (carburador completo, PGC16100A2A00)",
+   "que": "Los dos flotadores de plástico unidos, dentro de la taza.",
+   "corto": "Mantiene siempre igual el nivel de gasolina: al subir con ella cierra la entrada. Son dos flotadores de plástico unidos, dentro de la taza del carburador.",
+   "sirve": "Suben con la gasolina y cierran la aguja de corte: guardan el nivel siempre igual.",
+   "sintomas": [
+    "La taza rebosa.",
+    "La moto se ahoga, la bujía sale negra y el consumo sube."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "El plástico se raja y le entra gasolina: pesa más y no sube."
+    ],
+    [
+     "desgaste",
+     "El pasador gasta su bisagra."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Una flota con gasolina adentro no se repara: va nueva con su aguja.",
+   "dif": "taller",
+   "cuando": "Revísala cada vez que abras la taza: sacúdela, no debe sonar líquido adentro.",
+   "arrastra": [
+    "rajada → no sube, la aguja no cierra y la taza rebosa"
+   ],
+   "conecta": [
+    "24",
+    "10"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PHM16230A0A00"
+  },
+  "6": {
+   "nombre": "Soporte de la aguja",
+   "cat": "Pin · 1 pieza · también en el kit ref. 1 (carburador completo, PGC16100A2A00)",
+   "que": "La pieza que el catálogo llama «pin»: va dentro de la [[9|cortina]] y aprieta la [[8|aguja]] en su sitio.",
+   "corto": "Sostiene la aguja en su puesto y recibe el cable del acelerador. Es una pieza pequeña que va por dentro de la cortina del carburador.",
+   "sirve": "Sostiene la aguja y recibe el cable del acelerador.",
+   "sintomas": [
+    "La moto falla a media aceleración aunque la aguja esté sana."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se gasta o se deforma y la aguja queda floja."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutiliza si sostiene firme la aguja; si está gastado o deformado y la aguja baila, va nuevo.",
+   "dif": "medio",
+   "cuando": "Revísalo al limpiar el carburador.",
+   "arrastra": [
+    "Soporte gastado → la [[8|aguja]] baila y la mezcla cambia a media aceleración."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PHM16288A0A00"
+  },
+  "7": {
+   "nombre": "Pin de seguridad de la aguja",
+   "cat": "Pin seguridad · 1 pieza · también en el kit ref. 1 (carburador completo, PGC16100A2A00)",
+   "que": "El pin que va en una de las ranuras de la [[8|aguja]].",
+   "corto": "Fija la altura de la aguja dentro de la cortina: moverlo de ranura cambia la mezcla a media aceleración. Es una pieza pequeña metida en una ranura de la aguja.",
+   "sirve": "Fija la altura de la aguja: cambiarlo de ranura cambia la mezcla a media aceleración.",
+   "sintomas": [
+    "La mezcla cambia sola a media aceleración."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se abre o se afloja y se sale de la ranura."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutiliza si agarra firme en la ranura; si está abierto o flojo, va nuevo. Al armar, va en la misma ranura.",
+   "dif": "medio",
+   "cuando": "Revísalo al limpiar el carburador.",
+   "arrastra": [
+    "Si el pin de seguridad se afloja → la [[8|aguja]] baja de ranura → la mezcla cambia a media aceleración."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PHM16253A0A00"
+  },
+  "40": {
+   "nombre": "Arandela de la aguja del aire",
+   "cat": "Arandela · 1 pieza · también en el kit ref. 1 (carburador completo, PGC16100A2A00)",
+   "que": "La arandela que va con el resorte de la [[11|aguja del aire]].",
+   "corto": "Asienta el resorte de la aguja del aire para que trabaje parejo. Es una arandela pequeña de ese tornillo, en un costado del carburador.",
+   "sirve": "Asienta el resorte de la aguja del aire.",
+   "sintomas": [
+    "El tornillo de ajuste se corre solo con la vibración."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se deforma si el tornillo se aprieta de más."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutiliza si está plana y sana; si está doblada o falta, va nueva: sin ella el resorte no asienta.",
+   "dif": "taller",
+   "cuando": "Mírala cuando sueltes su tornillo.",
+   "arrastra": [
+    "Si falta, el resorte no asienta y el tornillo se corre con la vibración."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PGC16433A1A00"
+  },
+  "12": {
+   "nombre": "Resorte de la aguja del aire",
+   "cat": "Resorte tornillo aire · 1 pieza · también en el kit ref. 1 (carburador completo, PGC16100A2A00)",
+   "que": "El resorte de la [[11|aguja del aire]].",
+   "corto": "Frena la aguja del aire para que la vibración no la mueva y se desajuste el ralentí. Es el resorte de ese tornillito, en un costado del carburador.",
+   "sirve": "Frena la aguja para que no se mueva con la vibración.",
+   "sintomas": [
+    "El ralentí se desajusta solo al poco tiempo."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Con los años pierde fuerza (se vence)."
+    ],
+    [
+     "humedad",
+     "El óxido lo debilita y lo puede partir."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutiliza si no está vencido ni oxidado; si quedó más corto o ya no frena el tornillo, va nuevo.",
+   "dif": "taller",
+   "cuando": "Revísalo cada vez que desarmes los tornillos de ajuste.",
+   "arrastra": [
+    "Si el resorte se vence → la aguja del aire se corre con la vibración → la mezcla del ralentí cambia sola."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PHM16426A0A00"
+  },
+  "18": {
+   "nombre": "Difusor",
+   "cat": "Difusor · 1 pieza · también en el kit ref. 1 (carburador completo, PGC16100A2A00)",
+   "que": "El tubo de latón con agujeros por donde sube la gasolina del chiclé de alta; en él entra la punta de la [[8|aguja]].",
+   "corto": "Mezcla la gasolina con aire antes de mandarla al motor. Es un tubito de latón con huecos, dentro del carburador, donde entra la punta de la aguja.",
+   "sirve": "Mezcla la gasolina con aire antes de que salga al paso del aire.",
+   "sintomas": [
+    "Se ahoga o falla a media aceleración aunque el chiclé esté limpio."
+   ],
+   "fallas": [
+    [
+     "mugre",
+     "Sus agujeros finos se tapan con gasolina vieja."
+    ],
+    [
+     "desgaste",
+     "La [[8|aguja]] lo ovala por dentro con los años y la mezcla se enriquece."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se limpia con limpiador y aire, sin alambre; si está ovalado, va nuevo junto con la aguja.",
+   "dif": "taller",
+   "cuando": "Revísalo cada vez que limpies el chiclé y el boquerel.",
+   "arrastra": [
+    "Si el difusor se ovala → mezcla rica, humo negro y bujía con hollín."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PGC16277A1A00"
+  },
+  "19": {
+   "nombre": "Base del chiclé de alta",
+   "cat": "Boquerel · 1 pieza · también en el kit ref. 1 (carburador completo, PGC16100A2A00)",
+   "que": "La pieza roscada que el catálogo llama «boquerel»: une el [[20|chiclé de alta]] con el [[18|difusor]].",
+   "corto": "Sostiene el chiclé de alta en su sitio dentro del carburador. Es la pieza con rosca que une ese chiclé con el tubo por donde sale la gasolina.",
+   "sirve": "Sostiene el chiclé en el cuerpo.",
+   "sintomas": [
+    "Falla a media y alta aceleración."
+   ],
+   "fallas": [
+    [
+     "mugre",
+     "Se tapa por dentro igual que el chiclé."
+    ],
+    [
+     "rosca",
+     "Apretarla de más daña la rosca del cuerpo."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se limpia y se reutiliza; si la rosca está dañada, va nueva.",
+   "dif": "taller",
+   "cuando": "Revísala cada vez que saques el chiclé de alta.",
+   "arrastra": [
+    "Base floja → pasa gasolina sin dosificar y la mezcla se enriquece."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PHM16271A0A00"
+  },
+  "23": {
+   "nombre": "Pasador de la flota",
+   "cat": "Pasador flota carburador · 1 pieza · también en el kit ref. 1 (carburador completo, PGC16100A2A00)",
+   "que": "El eje fino sobre el que gira la [[25|flota]].",
+   "corto": "Deja que la flota suba y baje libre según el nivel de gasolina. Es el eje delgado sobre el que gira la flota, dentro de la taza del carburador.",
+   "sirve": "Deja que la flota suba y baje con el nivel.",
+   "sintomas": [
+    "La taza rebosa o se queda sin gasolina aunque la aguja esté sana."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se gasta o se tuerce y la [[25|flota]] se traba."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si está recto y la flota gira libre, se vuelve a poner.",
+   "dif": "taller",
+   "cuando": "Revísalo cada vez que bajes la taza.",
+   "arrastra": [
+    "Pasador torcido → la [[25|flota]] se traba y la taza rebosa."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PHM16238A0A00"
+  },
+  "17": {
+   "nombre": "Manguera del cuerpo",
+   "cat": "Manguera · 1 pieza",
+   "que": "La manguera que sale de la boquilla del [[10|cuerpo]] hacia abajo.",
+   "corto": "Deja respirar el carburador para que la gasolina baje pareja y la moto no se ahogue. Es una manguera delgada que sale de la boquilla del cuerpo del carburador.",
+   "sirve": "Deja respirar la taza y saca lejos del motor la gasolina que sobra si rebosa (aprox., por el plano).",
+   "sintomas": [
+    "Está rajada, inflada, dura o doblada.",
+    "Hay fuga o mugre húmeda en sus puntas."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se agrieta con los años."
+    ],
+    [
+     "calor",
+     "El calor del motor la reseca."
+    ],
+    [
+     "maluso",
+     "Se dobla o se pellizca si se monta mal."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Una manguera rajada no se repara con cinta: va nueva, con su [[16|abrazadera]] en buen estado.",
+   "dif": "facil",
+   "cuando": "Revísala en cada servicio: sin grietas y bien asentada en sus puntas.",
+   "arrastra": [
+    "Si la manguera del cuerpo se tapa o se dobla → la taza no respira y la gasolina no baja pareja: la moto falla."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap"
+   },
+   "codigo": "PHM16154A0A00"
+  },
+  "15": {
+   "nombre": "O-ring del carburador",
+   "cat": "O_ring · 1 pieza · también en el kit ref. 1 (carburador completo, PGC16100A2A00)",
+   "que": "El anillo de caucho grande entre el carburador y el múltiple de admisión.",
+   "corto": "Evita que el motor chupe aire por donde no debe. Es el anillo de caucho grande que va entre el carburador y el múltiple de admisión.",
+   "sirve": "Sella para que el motor no chupe aire falso.",
+   "sintomas": [
+    "Hay humedad, gotas o mugre pegada en la unión.",
+    "El motor aspira aire falso: ralentí inestable."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se endurece y se aplana con los años; deja de sellar."
+    ],
+    [
+     "calor",
+     "El calor del motor lo reseca y lo agrieta."
+    ],
+    [
+     "maluso",
+     "Se corta si se monta seco o torcido."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "El caucho no se repara. Cada vez que lo sueltes, va uno nuevo. Móntalo untado con el lubricante que indique el manual.",
+   "dif": "taller",
+   "cuando": "Cámbialo cada vez que desarmes esa unión.",
+   "arrastra": [
+    "O-ring vencido → fuga o entrada de aire en la unión."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PHM16178A0A00"
+  },
+  "29": {
+   "nombre": "Tornillo de drenaje",
+   "cat": "Tornillo drenaje · 1 pieza · también en el kit ref. 1 (carburador completo, PGC16100A2A00)",
+   "que": "El tornillo del costado de la [[27|taza]] que se afloja para vaciarla.",
+   "corto": "Sirve para botar gasolina vieja, agua o mugre sin desarmar nada. Es el tornillo del costado de la taza del carburador: al aflojarlo se vacía.",
+   "sirve": "Saca la gasolina vieja, el agua y la mugre sin desarmar.",
+   "sintomas": [
+    "Gotea gasolina por el tornillo de drenaje.",
+    "La ranura de la cabeza está barrida y no deja aflojarlo."
+   ],
+   "fallas": [
+    [
+     "rosca",
+     "Apretado de más, barre la rosca blanda de la taza; flojo, gotea gasolina."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutiliza si la ranura y la rosca están sanas. Al armar, apriétalo suave con el destornillador: la rosca de la taza es blanda.",
+   "dif": "taller",
+   "cuando": "Revísalo cada vez que drenes la taza.",
+   "arrastra": [
+    "Tornillo flojo → gotea gasolina sobre el motor caliente."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PHM16215A0A00"
+  },
+  "28": {
+   "nombre": "Arandela del tornillo de drenaje",
+   "cat": "Arandela · 1 pieza · también en el kit ref. 1 (carburador completo, PGC16100A2A00)",
+   "que": "La arandela del [[29|tornillo de drenaje]].",
+   "corto": "No deja gotear gasolina por el tornillo con el que se vacía la taza. Es el anillito de caucho de ese tornillo, abajo en el carburador.",
+   "sirve": "Sella el tornillo para que la taza no gotee.",
+   "sintomas": [
+    "La taza gotea gasolina por el tornillo de drenaje."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se endurece y se aplana con los años; deja de sellar."
+    ],
+    [
+     "calor",
+     "El calor del motor la reseca y la agrieta."
+    ],
+    [
+     "maluso",
+     "Se corta si se monta seco o torcido."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "No se repara: cada vez que saques el tornillo de drenaje, va una nueva; si solo lo aflojaste para vaciar la taza y no gotea, sigue.",
+   "dif": "taller",
+   "cuando": "Cámbiala cada vez que saques el tornillo de drenaje.",
+   "arrastra": [
+    "Si la arandela del drenaje se vence → gotea gasolina sobre el motor caliente."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PHM16216A0A00"
+  },
+  "35": {
+   "nombre": "Manguera de gasolina",
+   "cat": "Manguera · 1 pieza",
+   "que": "La manguera que baja del tanque y entra en la boquilla del [[37|grifo]].",
+   "corto": "Lleva la gasolina del tanque al carburador. Es la manguera que baja del tanque y entra en la boquilla del grifo, al costado de la taza.",
+   "sirve": "Lleva la gasolina del tanque al carburador.",
+   "sintomas": [
+    "Olor a gasolina o gotas en la manguera.",
+    "La moto se apaga por falta de gasolina."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Se reseca y se raja con el calor y los años."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Rajada, dura o hinchada, va nueva.",
+   "dif": "basico",
+   "cuando": "Revísala a los 500 km y luego cada 5.000 km (manual, p. 41).",
+   "arrastra": [
+    "Si la manguera de gasolina se raja → gotea sobre el motor caliente: riesgo de incendio."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ap",
+    "sirve": "ap"
+   },
+   "codigo": "PHM16153A0A00"
+  },
+  "27": {
+   "nombre": "Taza del carburador",
+   "cat": "Taza carburador · 1 pieza · también en el kit ref. 1 (carburador completo, PGC16100A2A00)",
+   "que": "El vaso de abajo donde se guarda la gasolina; adentro van la [[25|flota]] y su [[24|aguja]], y en su base, el [[32|filtro]].",
+   "corto": "Guarda la gasolina que usa el carburador, siempre al mismo nivel, para que no falte. Es el vasito de abajo, donde van la flota y su aguja.",
+   "sirve": "Mantiene una reserva de gasolina al nivel justo para el chiclé y el boquerel.",
+   "sintomas": [
+    "Gotea por la unión o la moto se apaga por mugre al fondo."
+   ],
+   "fallas": [
+    [
+     "mugre",
+     "Se le junta agua y sedimento de la gasolina."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se lava y se vuelve a poner; si está rajada o con la rosca del drenaje dañada, va nueva.",
+   "dif": "taller",
+   "cuando": "Límpiala cada vez que revises el carburador.",
+   "arrastra": [
+    "Mugre o agua al fondo de la taza → se tapa el [[21|boquerel de baja]] → el ralentí se cae."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PHM16210A0A00"
+  },
+  "34": {
+   "nombre": "Abrazadera de la manguera de gasolina",
+   "cat": "Abrazadera · 1 pieza",
+   "que": "La abrazadera que aprieta la [[35|manguera de gasolina]] en la boquilla del [[37|grifo]].",
+   "corto": "Aprieta la manguera de gasolina en la boquilla del grifo para que no se salga ni gotee. Es una abrazadera pequeña, al costado de la taza.",
+   "sirve": "No deja que la manguera se salga ni gotee.",
+   "sintomas": [
+    "Gotea gasolina por la boquilla del grifo, donde entra la manguera."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Pierde tensión con el calor y la manguera se afloja."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si aprieta firme, se vuelve a poner; si quedó abierta, va nueva.",
+   "dif": "basico",
+   "cuando": "Revísala cada vez que sueltes la manguera de gasolina.",
+   "arrastra": [
+    "Si la abrazadera se afloja → la manguera gotea gasolina sobre el motor."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "PHM16152A0A00"
+  },
+  "2": {
+   "nombre": "Manguera de la tapa",
+   "cat": "Manguera · 1 pieza",
+   "que": "El tubo de caucho que sale de la [[3|tapa]] y guía el cable del acelerador.",
+   "sirve": "Protege el cable a la entrada de la tapa y no deja entrar agua ni polvo a la cortina.",
+   "sintomas": [
+    "Acelerador duro o que no vuelve bien después de lavar la moto."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El caucho se reseca y se raja con el sol y el calor."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Rajada o suelta, va nueva: es barata.",
+   "dif": "basico",
+   "cuando": "Revísala cada vez que quites la tapa o cambies el cable.",
+   "arrastra": [
+    "Si la manguera de la tapa se raja → entra agua → la [[9|cortina]] se pega y el acelerador no vuelve."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap"
+   },
+   "codigo": "PHM16198A0A00"
+  },
+  "4": {
+   "nombre": "Empaque de la tapa",
+   "cat": "Empaque tapa carburador · 1 pieza · también en el kit ref. 1 (carburador completo, PGC16100A2A00)",
+   "que": "El anillo que sella la [[3|tapa]] sobre la torre del cuerpo.",
+   "sirve": "No deja entrar agua ni aire falso por arriba de la cortina.",
+   "sintomas": [
+    "Entra agua a la torre de la cortina.",
+    "La tapa queda floja aunque esté apretada."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Se aplasta y se endurece con el calor."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si está aplastado, roto o duro, va nuevo cuando abras la tapa.",
+   "dif": "basico",
+   "cuando": "Revísalo cada vez que quites la tapa.",
+   "arrastra": [
+    "Empaque aplastado → entra agua → la [[9|cortina]] se oxida y se pega."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap"
+   },
+   "codigo": "PHM16285A0A00"
+  },
+  "37": {
+   "nombre": "Grifo de gasolina",
+   "cat": "Leva choke · 1 pieza · también en el kit ref. 1 (carburador completo, PGC16100A2A00)",
+   "que": "La llave de la gasolina, atornillada al costado de la [[27|taza]] con dos [[39|tornillos]]; a su boquilla llega la [[35|manguera de gasolina]]. El catálogo lo nombra como leva del choke.",
+   "sirve": "Abre (ON) o cierra (OFF) el paso de la gasolina del tanque al carburador (manual, p. 25).",
+   "sintomas": [
+    "Gotea gasolina por el grifo.",
+    "Con el grifo en OFF la taza se sigue llenando y rebosa.",
+    "La moto se apaga por falta de gasolina aunque haya en el tanque."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El sello de adentro se gasta y ya no cierra en OFF."
+    ],
+    [
+     "mugre",
+     "Se tapa con mugre del tanque."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si gotea o no cierra, va nuevo: no se repara por dentro.",
+   "dif": "taller",
+   "cuando": "Revísalo a los 500 km y luego cada 5.000 km (manual, p. 41).",
+   "arrastra": [
+    "Grifo que no cierra → la taza rebosa con la moto parada → riesgo de incendio."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ap",
+    "sirve": "ok"
+   },
+   "codigo": "PHM16180A0A00"
+  },
+  "36": {
+   "nombre": "O-ring del grifo",
+   "cat": "O_ring · 1 pieza · también en el kit ref. 1 (carburador completo, PGC16100A2A00)",
+   "que": "El anillo de caucho entre el [[37|grifo]] y la [[27|taza]].",
+   "sirve": "Sella la unión para que no gotee la gasolina.",
+   "sintomas": [
+    "Gotea gasolina por la unión del grifo con la taza."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Se endurece y se aplasta con la gasolina."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Va nuevo cada vez que saques el grifo.",
+   "dif": "taller",
+   "cuando": "Cámbialo cada vez que saques el grifo.",
+   "arrastra": [
+    "O-ring duro → gotea gasolina sobre el motor caliente: riesgo de incendio."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ap",
+    "sirve": "ap"
+   },
+   "codigo": "PHM16185A0A00"
+  },
+  "39": {
+   "nombre": "Tornillos del grifo",
+   "cat": "Tornillo 4×12 · 2 piezas · también en el kit ref. 1 (carburador completo, PGC16100A2A00)",
+   "que": "Los dos tornillos que sujetan el [[37|grifo]] a la taza (la medida va en «Para pedirla»).",
+   "sirve": "Aprietan el grifo contra su [[36|o-ring]].",
+   "sintomas": [
+    "El grifo está flojo o gotea por la unión."
+   ],
+   "fallas": [
+    [
+     "rosca",
+     "Apretados de más barren la rosca blanda de la taza."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutilizan si la rosca y la cabeza están sanas; apriétalos suave.",
+   "dif": "taller",
+   "cuando": "Revísalos cada vez que saques el grifo.",
+   "arrastra": [
+    "Tornillo flojo → el [[36|o-ring]] no aprieta y gotea gasolina."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap"
+   },
+   "codigo": "Q2140412F3"
+  },
+  "38": {
+   "nombre": "Arandelas del grifo",
+   "cat": "Arandela 4mm · 2 piezas · también en el kit ref. 1 (carburador completo, PGC16100A2A00)",
+   "que": "Las dos arandelas de los [[39|tornillos del grifo]] (la medida va en «Para pedirla»).",
+   "sirve": "Reparten el apriete para no marcar el grifo.",
+   "sintomas": [
+    "Tornillo del grifo flojo."
+   ],
+   "fallas": [
+    [
+     "falta",
+     "Se pierden al desarmar."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutilizan si están planas; si faltan, van nuevas.",
+   "dif": "taller",
+   "cuando": "Míralas cada vez que saques el grifo.",
+   "arrastra": [
+    "Sin arandela → el tornillo se afloja con la vibración."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap"
+   },
+   "codigo": "Q40304F92"
+  },
+  "16": {
+   "nombre": "Abrazadera de la manguera del cuerpo",
+   "cat": "Abrazadera · 1 pieza",
+   "que": "La abrazadera que aprieta la [[17|manguera]] en la boquilla del cuerpo.",
+   "sirve": "No deja que la manguera se salga con la vibración.",
+   "sintomas": [
+    "La manguera del cuerpo está suelta o se sale."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Pierde tensión con el calor."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si aprieta firme, se vuelve a poner; si quedó abierta, va nueva.",
+   "dif": "basico",
+   "cuando": "Revísala cada vez que sueltes la manguera.",
+   "arrastra": [
+    "Si la abrazadera se afloja → la [[17|manguera]] se sale."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap"
+   },
+   "codigo": "PHM16155A0A00"
+  },
+  "22": {
+   "nombre": "Buje del carburador",
+   "cat": "Buje carburador · 1 pieza · también en el kit ref. 1 (carburador completo, PGC16100A2A00)",
+   "que": "El buje en forma de copa que va en el [[10|cuerpo]], junto al chiclé y el boquerel.",
+   "sirve": "Tapa un conducto del cuerpo (aprox., por el plano).",
+   "sintomas": [
+    "Falta o está roto al desarmar."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Se endurece o se raja con los años."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si está roto o falta, va nuevo: es barato.",
+   "dif": "taller",
+   "cuando": "Míralo cada vez que desarmes el carburador.",
+   "arrastra": [
+    "Buje roto → puede entrar aire falso o mugre al cuerpo."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ap",
+    "sirve": "ap"
+   },
+   "codigo": "PHM16339A0A00"
+  },
+  "33": {
+   "nombre": "Tapón del filtro",
+   "cat": "Tapon filtro gasolina · 1 pieza · también en el kit ref. 1 (carburador completo, PGC16100A2A00)",
+   "que": "El tapón roscado de la base de la [[27|taza]] que guarda el [[32|filtro]].",
+   "sirve": "Cierra la taza por abajo y deja sacar el filtro para limpiarlo.",
+   "sintomas": [
+    "Gotea gasolina por la base de la taza."
+   ],
+   "fallas": [
+    [
+     "rosca",
+     "Apretado de más, daña la rosca blanda de la taza."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutiliza si la rosca está sana; apriétalo suave a mano y un poco más con la llave.",
+   "dif": "basico",
+   "cuando": "Quítalo cada vez que limpies el filtro.",
+   "arrastra": [
+    "Tapón flojo → gotea gasolina sobre el motor: riesgo de incendio."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap"
+   },
+   "codigo": "PHM16188A0A00"
+  },
+  "31": {
+   "nombre": "O-ring del tapón del filtro",
+   "cat": "O_ring · 1 pieza · también en el kit ref. 1 (carburador completo, PGC16100A2A00)",
+   "que": "El anillo de caucho que sella el [[33|tapón]] contra la base de la [[27|taza]].",
+   "sirve": "No deja gotear la gasolina por el tapón.",
+   "sintomas": [
+    "Gotea gasolina por el tapón de la taza."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Se endurece y se aplasta con la gasolina."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si está aplastado, duro o roto, va nuevo cuando saques el tapón.",
+   "dif": "basico",
+   "cuando": "Revísalo cada vez que limpies el filtro.",
+   "arrastra": [
+    "O-ring duro → gotea gasolina sobre el motor caliente: riesgo de incendio."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap"
+   },
+   "codigo": "PHM16187A0A00"
+  },
+  "32": {
+   "nombre": "Filtro de gasolina",
+   "cat": "Filtro gasolina · 1 pieza · también en el kit ref. 1 (carburador completo, PGC16100A2A00)",
+   "que": "La malla fina que va en la base de la [[27|taza]], debajo de su [[33|tapón]].",
+   "sirve": "Atrapa la mugre de la gasolina para que no tape el chiclé ni el boquerel.",
+   "sintomas": [
+    "La moto se apaga o pierde fuerza a media aceleración.",
+    "El ralentí se cae y hay mugre al fondo de la taza."
+   ],
+   "fallas": [
+    [
+     "mugre",
+     "Se tapa con óxido del tanque y mugre de la gasolina."
+    ],
+    [
+     "desgaste",
+     "La malla se rompe y deja pasar la mugre."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se lava con gasolina limpia y aire; si la malla está rota, va nuevo.",
+   "dif": "basico",
+   "cuando": "Límpialo a los 500 km y luego cada 5.000 km (manual, p. 41).",
+   "arrastra": [
+    "Filtro tapado → llega poca gasolina al chiclé y el boquerel → la moto se apaga al acelerar."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap"
+   },
+   "codigo": "PHM16186A0A00"
+  },
+  "30": {
+   "nombre": "O-ring de arriba del filtro",
+   "cat": "O_ring · 1 pieza · también en el kit ref. 1 (carburador completo, PGC16100A2A00)",
+   "que": "El anillo de caucho que va arriba del [[32|filtro]], contra la [[27|taza]].",
+   "sirve": "Sella el filtro en su asiento para que la gasolina no pase por un lado.",
+   "sintomas": [
+    "Mugre al fondo de la taza o chiclés tapados aunque el filtro esté limpio."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Se endurece y se aplasta con la gasolina."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si está aplastado, duro o roto, va nuevo cuando saques el filtro.",
+   "dif": "basico",
+   "cuando": "Revísalo cada vez que limpies el filtro.",
+   "arrastra": [
+    "O-ring aplastado → la mugre pasa por un lado del [[32|filtro]] → se tapan el chiclé y el boquerel."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap"
+   },
+   "codigo": "PHM16189A0A00"
+  },
+  "14": {
+   "nombre": "Resorte del tornillo del ralentí",
+   "cat": "Resorte · 1 pieza · también en el kit ref. 1 (carburador completo, PGC16100A2A00)",
+   "que": "El resorte que va en el [[13|tornillo del ralentí]].",
+   "sirve": "Frena el tornillo para que no se mueva con la vibración.",
+   "sintomas": [
+    "El ralentí se desajusta solo al poco tiempo."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Se vence o se oxida y deja de frenar el tornillo."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutiliza si frena firme; si está vencido u oxidado, va nuevo.",
+   "dif": "taller",
+   "cuando": "Míralo cada vez que saques el tornillo del ralentí.",
+   "arrastra": [
+    "Si el resorte se vence → el [[13|tornillo]] se corre → el ralentí cambia solo."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Victory One MP 2026 (Auteco), fig. 17 «Carburador» (pp. 33-34)."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap"
+   },
+   "codigo": "PHM16422A0A00"
+  }
+ },
+ "cadenas": [
+  {
+   "t": "Agua en la gasolina",
+   "p": [
+    [
+     "10",
+     "El agua pesa más que la gasolina: entra al carburador y se junta al fondo de la [[27|taza]], debajo del [[10|cuerpo]]."
+    ],
+    [
+     "21",
+     "Tapa primero el boquerel de baja, el más fino: el ralentí se cae."
+    ],
+    [
+     "20",
+     "Si sigue, llega al chiclé de alta: la moto se apaga al acelerar."
+    ]
+   ]
+  },
+  {
+   "t": "Aguja de corte rayada",
+   "p": [
+    [
+     "24",
+     "La punta se marca con los años y deja de sellar."
+    ],
+    [
+     "25",
+     "Aunque la flota suba y empuje, la aguja rayada no sella: la taza rebosa."
+    ],
+    [
+     "17",
+     "La gasolina que sobra sale por la [[17|manguera del cuerpo]] y puede caer sobre el motor caliente: riesgo de incendio."
+    ]
+   ]
+  },
+  {
+   "t": "Grifo que no cierra",
+   "p": [
+    [
+     "37",
+     "El [[37|grifo]] se gasta por dentro y ya no cierra en OFF."
+    ],
+    [
+     "24",
+     "Con la moto parada la gasolina sigue llegando y, si la [[24|aguja de corte]] no sella del todo, la taza se llena de más."
+    ],
+    [
+     "17",
+     "La taza rebosa por la [[17|manguera del cuerpo]]: charco y olor a gasolina donde parqueas; riesgo de incendio."
+    ]
+   ]
+  }
+ ],
+ "cuando": [
+  {
+   "que": "Filtro de aire",
+   "cuando": "Límpialo cada <b>5.000 km</b> y cámbialo cada <b>10.000 km</b>; con polvo, antes.",
+   "fuente": "Manual de garantía y mantenimiento Victory ONE MP, Auteco (sep-2025), https://media.autecomobility.com/recursos/pdf/manuales/manuales-combustion-septiembre-2025/Manual-de-garantia-y-mantenimiento-ONE-MP.pdf, tabla p. 41; consultado el 29-nov-2026 <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "filtro-aire"
+  },
+  {
+   "que": "Revisar, limpiar y ajustar el carburador",
+   "cuando": "En el servicio de los 500 km y luego cada <b>5.000 km</b>. En taller, antes si prende mal o se apaga.",
+   "fuente": "Manual de garantía y mantenimiento Victory ONE MP (Auteco, sep. 2025), tabla (p. 41). <span class=\"esq-s-ok\">Seguro</span>"
+  },
+  {
+   "que": "Ralentí y aguja del aire",
+   "cuando": "Con el motor caliente: <b>1.500 ± 100 rpm</b>; aguja del aire a 1½ vueltas entre 1.000 y 2.000 m. Cada 5.000 km.",
+   "fuente": "Manual de garantía y mantenimiento Victory ONE MP (Auteco, sep. 2025), pp. 40-41. <span class=\"esq-s-ok\">Seguro</span>"
+  },
+  {
+   "que": "Filtro de gasolina",
+   "cuando": "Límpialo en el servicio de los 500 km y luego cada <b>5.000 km</b>; si llega mugre a la taza, antes.",
+   "fuente": "Manual de garantía y mantenimiento Victory ONE MP (Auteco, sep. 2025), tabla (p. 41). <span class=\"esq-s-ok\">Seguro</span>"
+  },
+  {
+   "que": "Grifo y mangueras de gasolina",
+   "cuando": "Revisa que no goteen y que el grifo cierre a los 500 km y luego cada <b>5.000 km</b>. El choke, igual.",
+   "fuente": "Manual de garantía y mantenimiento Victory ONE MP (Auteco, sep. 2025), tabla: línea de combustible y choke (p. 41). <span class=\"esq-s-ok\">Seguro</span>"
+  }
+ ],
+ "sujeta": {
+  "3": [
+   "4",
+   "5",
+   "9",
+   "8"
+  ],
+  "9": [
+   "8"
+  ],
+  "7": [
+   "8"
+  ],
+  "6": [
+   "7",
+   "8"
+  ],
+  "39": [
+   "37",
+   "36"
+  ],
+  "37": [
+   "36"
+  ],
+  "16": [
+   "17"
+  ],
+  "34": [
+   "35"
+  ],
+  "33": [
+   "31",
+   "32",
+   "30"
+  ],
+  "27": [
+   "25",
+   "23",
+   "24",
+   "20",
+   "19",
+   "18",
+   "21"
+  ],
+  "23": [
+   "25",
+   "24"
+  ],
+  "20": [
+   "19"
+  ],
+  "19": [
+   "18"
+  ]
+ },
+ "v2": {
+  "grupos": [
+   {
+    "id": "tapa",
+    "nombre": "Tapa, cortina y aguja",
+    "corto": "Cortina",
+    "piezas": [
+     "3",
+     "2",
+     "4",
+     "5",
+     "9",
+     "8",
+     "6",
+     "7"
+    ],
+    "torn": [],
+    "pasos": [
+     0,
+     1
+    ],
+    "marca": [
+     470,
+     200
+    ]
+   },
+   {
+    "id": "grifo",
+    "nombre": "Grifo y manguera de gasolina",
+    "corto": "Grifo",
+    "piezas": [
+     "37",
+     "36",
+     "35"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillos y arandelas del grifo",
+      "corto": "Tornillos",
+      "ids": [
+       "39",
+       "38"
+      ],
+      "cant": 4
+     },
+     {
+      "nombre": "Abrazadera de la manguera de gasolina",
+      "corto": "Abrazadera",
+      "ids": [
+       "34"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     3,
+     4
+    ],
+    "marca": [
+     552,
+     440
+    ]
+   },
+   {
+    "id": "cuerpo",
+    "nombre": "Cuerpo, chiclés y mangueras",
+    "corto": "Cuerpo",
+    "piezas": [
+     "10",
+     "15",
+     "17",
+     "22",
+     "18",
+     "19",
+     "20",
+     "21"
+    ],
+    "torn": [
+     {
+      "nombre": "Abrazadera de la manguera del cuerpo",
+      "corto": "Abrazadera",
+      "ids": [
+       "16"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     3,
+     7
+    ],
+    "marca": [
+     300,
+     300
+    ]
+   },
+   {
+    "id": "taza",
+    "nombre": "Taza, flota y filtro",
+    "corto": "Taza",
+    "piezas": [
+     "27",
+     "26",
+     "25",
+     "24",
+     "23",
+     "33",
+     "31",
+     "32",
+     "30"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillo de drenaje y su arandela",
+      "corto": "Drenaje",
+      "ids": [
+       "29",
+       "28"
+      ],
+      "cant": 2
+     }
+    ],
+    "pasos": [
+     2,
+     5,
+     6
+    ],
+    "marca": [
+     392,
+     452
+    ]
+   },
+   {
+    "id": "ajuste",
+    "nombre": "Tornillos de ajuste",
+    "corto": "Ajuste",
+    "piezas": [
+     "11",
+     "13"
+    ],
+    "torn": [
+     {
+      "nombre": "Resortes y arandela de los tornillos de ajuste",
+      "corto": "Resortes",
+      "ids": [
+       "12",
+       "14",
+       "40"
+      ],
+      "cant": 3
+     }
+    ],
+    "pasos": [
+     8
+    ],
+    "marca": [
+     520,
+     262
+    ]
+   }
+  ],
+  "con3d": [
+   "9",
+   "8",
+   "20"
+  ],
+  "toqueExtra": [
+   "24"
+  ],
+  "inicio": "Piezas del carburador"
+ },
+ "carcasas": [
+  {
+   "id": "10",
+   "transparente": 0.3,
+   "rayosx": 0.2
+  },
+  {
+   "id": "27",
+   "transparente": 0.3,
+   "rayosx": 0.2
+  }
+ ],
+ "perfiles": {
+  "cortina12": [
+   [
+    0,
+    0
+   ],
+   [
+    11,
+    0
+   ],
+   [
+    11,
+    30
+   ],
+   [
+    0,
+    30
+   ]
+  ],
+  "aguja18": [
+   [
+    0,
+    0
+   ],
+   [
+    0.4,
+    0
+   ],
+   [
+    1.6,
+    22
+   ],
+   [
+    1.6,
+    32
+   ],
+   [
+    0,
+    32
+   ]
+  ],
+  "chicle10": [
+   [
+    0,
+    0
+   ],
+   [
+    3.5,
+    0
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    7
+   ],
+   [
+    2.5,
+    7
+   ],
+   [
+    2.5,
+    22
+   ],
+   [
+    0,
+    22
+   ]
+  ]
+ },
+ "pendientes": [
+  "Número de los chiclés de alta y de baja y nivel de la flota: manual de servicio (el catálogo no los da).",
+  "Los tornillos de la taza no tienen fila en la tabla del catálogo (vendrían con el cuerpo).",
+  "Contenido del carburador completo (kit 1): aprox., todas las piezas menos mangueras y abrazaderas.",
+  "Pieza 37: el catálogo dice leva del choke y aquí va como grifo (plano y manual p. 25): confirmarlo en una moto. El choke de cable actúa en el cuerpo, sin repuesto propio en esta figura.",
+  "Función exacta del buje 22: por el plano."
+ ],
+ "hermana": "sport100-carburador",
+ "remapeo": {
+  "desde": "sport100-carburador",
+  "mapa": {
+   "1A": "10",
+   "3": "3",
+   "4A": "5",
+   "15": "9",
+   "9A": "8",
+   "8": "7",
+   "5": "6",
+   "20A": "18",
+   "25A": "19",
+   "26A": "20",
+   "24": "21",
+   "28": "23",
+   "29A": "24",
+   "30": "25",
+   "31": "26",
+   "32": "27",
+   "27": "29",
+   "22": "28",
+   "35": "35",
+   "34A": "34",
+   "21": "17",
+   "23": "15",
+   "18": "11",
+   "19": "13",
+   "17": "12",
+   "10": "40",
+   "2": "x2",
+   "6": "x6",
+   "7": "x7",
+   "11": "x11",
+   "12": "x12",
+   "13A": "x13",
+   "14": "x14",
+   "16": "x16",
+   "33": "x33"
+  }
+ },
+ "kits": {
+  "1": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "15",
+   "18",
+   "19",
+   "20",
+   "21",
+   "22",
+   "23",
+   "24",
+   "25",
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "36",
+   "37",
+   "38",
+   "39",
+   "40"
+  ]
+ }
+}

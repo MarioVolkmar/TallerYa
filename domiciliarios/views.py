@@ -307,16 +307,19 @@ def moto_trabajo(request, pk):
     moto = motociclista.motos.filter(pk=pk).first() if motociclista else None  # solo sus motos (sin IDOR)
     if not moto:
         raise Http404
-    perfil = _perfil(motociclista)
+    # El dato es el uso de la moto (el mismo «¿Cómo la usas?»); domiciliarios/senales.py acomoda la moto de Ruta
     if request.POST.get("valor") == "1":
+        moto.perfil_uso = "trabajo"
+        moto.save(update_fields=["perfil_uso"])
+        perfil = _perfil(motociclista)
         if not perfil:
             perfil = PerfilDomiciliario(motociclista=motociclista, km_semana=km_semana_sugerido(moto))
         perfil.moto = moto
         perfil.save()
         messages.success(request, "Listo: esta moto lleva el plan de uso intensivo y su tarjeta Mi ruta.")
-    elif perfil and perfil.moto_id == moto.pk:
-        perfil.moto = None
-        perfil.save(update_fields=["moto", "actualizado"])
+    elif moto.perfil_uso == "trabajo":
+        moto.perfil_uso = ""
+        moto.save(update_fields=["perfil_uso"])
         messages.success(request, "Esta moto vuelve al plan normal. Tus jornadas quedan guardadas.")
     if request.POST.get("volver") == "garaje":  # desde el modo «Editar» de Mi garaje (valor fijo, sin redirección abierta)
         return redirect(reverse("garaje:garaje") + "?lista=1")

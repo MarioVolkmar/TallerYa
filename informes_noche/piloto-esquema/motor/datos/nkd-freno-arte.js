@@ -198,7 +198,7 @@ const P_TAPA="M-62,-128 Q-62,-136 -54,-136 L20,-136 Q28,-136 28,-128 L28,-100 Q2
 const arteTapa=s=>`<g transform="${G(s)}" filter="url(#b26Sombra)">${extruir26(P_TAPA,3,"#0f1112",.6)}<path d="${P_TAPA}" fill="url(#b26Tapa)"/>
     <path d="M-54,-133 L20,-133" stroke="#fff" stroke-opacity=".28" stroke-width="1.4"/>
     <rect x="-34" y="-122" width="36" height="14" rx="3" fill="none" stroke="#3d4448" stroke-width="1.2"/>
-    <text x="-16" y="-111.5" font-size="8" font-family="Archivo" font-weight="700" fill="#7c858a" text-anchor="middle" transform="scale(${s} 1)" style="transform-box:fill-box;transform-origin:center">DOT 3/4</text></g>`;
+    <text x="-16" y="-111.5" font-size="8" font-family="Archivo" font-weight="700" fill="#7c858a" text-anchor="middle" transform="scale(${s} 1)" style="transform-box:fill-box;transform-origin:center">DOT</text></g>`;
 const P_MAN="M48,-58 Q60,-66 74,-60 L118,-58 Q160,-58 200,-50 Q214,-47 214,-38 Q213,-30 200,-32 Q156,-38 118,-40 L80,-38 Q70,-32 60,-34 L46,-40 Z";
 const arteManigueta=s=>`<g transform="${G(s)}" filter="url(#b26Sombra)">${extruir26(P_MAN,3,"#4f575c",.7)}
     <path d="${P_MAN}" fill="url(#b26Alum)" stroke="#40474c" stroke-width="1"/>
@@ -293,7 +293,7 @@ const FN_SVG=`<svg id="fn" viewBox="0 0 900 440" role="img" aria-labelledby="fnT
         <rect x="172" y="48" width="70" height="30" rx="5" fill="#e8a92a" opacity=".85"/>
         <rect x="164" y="24" width="86" height="10" rx="4" fill="#1b1f22"/>
         <text class="esq-fn-et" x="256" y="44">Depósito</text>
-        <text class="esq-fn-et" x="256" y="60" data-ym="68">DOT 3/4</text>
+        <text class="esq-fn-et" x="256" y="60" data-ym="68">líquido</text>
         <!-- cuerpo de la bomba cortado -->
         <rect x="140" y="132" width="132" height="48" rx="10" fill="url(#fnCuerpo)"/>
         <rect id="fn-camara" x="150" y="144" width="112" height="24" rx="3" fill="#e8a92a" opacity=".9"/>

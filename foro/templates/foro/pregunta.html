@@ -50,7 +50,7 @@
 <section class="mt-10" aria-labelledby="fo-parecidos">
   <h2 class="titulo text-xl" id="fo-parecidos">Diagnósticos parecidos en el foro</h2>
   <ul class="fo-parecidos">{% for p in diag_parecidos %}<li><a href="{{ p.get_absolute_url }}">{{ p.titulo }}</a></li>{% endfor %}</ul>
-  <a href="{% url 'foro:lista' %}?sistema={{ pregunta.diagnostico.sistema|urlencode }}" class="boton-seccion mt-3">Ver temas con diagnósticos de {{ pregunta.diagnostico.sistema|lower }} →</a>
+  <a href="{% url 'foro:lista' %}?sistema={{ pregunta.diagnostico.sistema|urlencode }}" class="enlace-accion mt-3">Ver temas con diagnósticos de {{ pregunta.diagnostico.sistema|lower }} <span aria-hidden="true">→</span></a>
 </section>
 {% endif %}
 {% load static %}<script src="{% static 'foro/js/hilo.js' %}" defer data-sugerir="{% url 'foro:sugerir_usuarios' %}" data-pregunta="{{ pregunta.pk }}"></script>

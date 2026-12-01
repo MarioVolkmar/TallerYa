@@ -1,3 +1,68 @@
+# Revisión mecánica de fallas, intervalos, fichas y diagnóstico (2026-11-28, noche)
+
+Alcance: 32 archivos de fallas frecuentes (sin la Apache RTR 160 4V, que otra sesión estaba creando), intervalos (resumen por moto; en detalle solo las cifras dudosas), fichas, glosario y guía del despiece (por búsqueda y muestreo; ya revisados el 15-nov) y textos de `diagnostico.py`.
+Pruebas: tests_diagnostico + tests_fallas 36 OK (antes del último ajuste de la guía); suite rápida 1117 OK. Sin commit.
+
+## Corregido
+
+| Archivo | Qué estaba mal | Corrección | Fuente |
+|---|---|---|---|
+| fallas KTM Duke 200 y RC 200 | **Peligroso:** «deja el juego de la cadena en 5–7 mm»; medido como juego normal deja la cadena templadísima | Explica el método KTM (rueda en el aire, neutro, empujar hacia el basculante detrás del deslizador) y manda al taller si no se conoce | Manual KTM Duke 200, §12.12, p. 59; RC 200, §12.10, p. 57 |
+| intervalos KTM Duke y RC | «Tensión 5–7 mm (medida KTM)» sin explicar | Misma aclaración en la especificación | Igual |
+| diagnostico.py (kit de arrastre) y guía mecánica (cadena) | «2 a 3 cm» como medida de todas | «En muchas 2 a 3 cm; cambia según el modelo; KTM usa otro método», con motor apagado | Manuales por moto en `garaje/intervalos/` |
+| fallas, 28 archivos (frenos) | Gravedad «peligro» sin decir cuándo no rodar | «Si sigue frenando poco o llega al fondo, no la ruedes: taller» | Skill mecánico, «Límites» |
+| fallas, 28 archivos (cadena) | Lubricar o tensar sin avisar motor apagado (riesgo de atraparse los dedos) | «Con el motor apagado…» | Práctica de taller |
+| fallas NS 200, RS 200, Duke, RC, Aerox, MT-03 y diagnostico.py | Revisar refrigerante sin advertir la tapa caliente | «Nunca abras la tapa del radiador caliente» | Ficha «tapa del radiador» de TallerYa |
+| fallas NMAX y Aerox (barras) y diagnostico.py (retenedores) | «Límpialo» con aceite en el disco; las pastillas untadas quedaban en uso | No rodar; limpiar disco y cambiar pastillas | Coherente con `frenos_gastados` |
+| diagnostico.py (transmisión final, dirección) | Sin aviso de aceite en llanta o freno, ni de dirección trabada | «No la ruedes» | Skill mecánico |
+| fallas AKT Dynamic Pro | «El manual la cambia cada 6.000 km» | Es revisión (3.000 y luego cada 6.000) | Manual Dynamic Pro, «Correa», citado en intervalos |
+| fallas e intervalos RS 200 | «1.400 ml en reparación», sin la cantidad del cambio: riesgo de sobrellenar | 1.200 ml en el cambio (1.400 al reparar) | Manual Pulsar NS/RS 200, p. 34 del PDF |
+| fallas Gixxer 150 | Freno trasero solo de pastillas; la 2015–2019 lleva tambor | Incluye bandas en esa versión | Ficha de línea en `models.py` (comentario de versiones) |
+| fallas Hunk 150 | «Como pide el manual» sin tener manual de esa moto | Cifra de referencia (Hunk 125R) / orientativa | `intervalos/hero_hunk_150.json` |
+| fallas Eco Deluxe | El manual dice «en cada servicio», no 3.000 km | Texto fiel | `intervalos/hero_eco_deluxe_100.json` |
+| fallas Apache RTR 160 | Líquido de frenos solo «cada 30.000 km» | «o cada 2 años», cifra aproximada | Plan general e intervalos |
+| fallas Duke 200 | «Que no se apague en plena curva» (sin sentido) | Si se apaga andando, no seguir rodando | — |
+| fallas XR 190L | Revisar juego del basculante sin levantar la rueda | «Con la rueda trasera en el aire» | Práctica de taller |
+| despiece_fichas.py (malla de aceite) | Lavar con gasolina sin advertencia | Motor frío, al aire libre, sin llamas | Skill mecánico |
+| despiece_glosario.py | `DAMPER ASSY` = «Caucho amortiguador» (en NMAX y FZ 25 es el conjunto de cada barra); `ROD` = «Varilla amortiguadora» (la hay en la culata) | «Amortiguador de la barra (conjunto)» y «Varilla» | Láminas de horquilla NMAX y FZ 25; la ficha ya lo decía |
+
+## Dudas para el usuario
+1. **Nombres guardados en la base:** el glosario no cambia las piezas ya importadas. Hace falta `importar_despiece <pdf> <mapa> --reenlazar` para NMAX y FZ 25 (también en producción).
+2. **AKT Dynamic Pro:** la tarea se llama «Cambio de correa», pero el manual la revisa cada 6.000 km. ¿Nombre «Revisión y cambio de correa» (migración) o nota visible?
+3. **Cadena a 600 km:** en 12 motos el manual pide 500 km (decisión del 15-nov). Varios tips dicen «el manual pide lubricar cada 500 km» (p. ej. NKD) junto a un plan de 600.
+4. **Apache RTR 160 (2V):** casi sin plan propio (cadena, líquido y llantas, aproximados, tomados del manual de la 4V). Conviene el manual de la 2V.
+5. **Cifras aproximadas** presentadas como «pide el manual»: FZ 25 válvulas («en cada servicio», lectura visual) y GN 125 (escaneado). Confirmar con copia legible.
+6. **Intervalos genéricos en fichas** («cada 10.000 km» para inyector, cuerpo de aceleración, balineras de dirección, bujes): sin fuente; ¿se dejan como orientativos?
+7. **XTZ 150, falla nueva de esta noche** (`rueda-trasera-radios`, otra sesión, no la toqué): dice «defecto de fabricación», que la skill pide evitar, y es un llamado de Brasil para la Crosser 2014-2015; confirmar que aplica a la línea colombiana. Lo nuevo de DR 150 y Raider tampoco se revisó a fondo.
+8. **Apache RTR 160 4V** (fallas e intervalos nuevos): sin revisar.
+
+9. **Fuente motoryk.com** (aviso de la sesión «Auditoría de líneas», no verificado aquí): sus páginas parecen generadas automáticamente (p. ej. atribuyen carburador a la Raider 125, que en Colombia es de inyección). En ella se apoyan fallas «del modelo» de Discover 125, NS 200, RS 200, XR 150L, RC 200, Aerox 155 y NMAX 155. Conviene buscar otra fuente por falla o bajarlas a alcance «tipo»; no se cambió nada.
+
+## Dudas aplicadas (2026-11-29, pedido del usuario: «hagamos lo que sugiere la revisión mecánica»)
+
+| Duda | Estado | Qué se hizo |
+|---|---|---|
+| 1. Nombres en la base | **Hecha en local**; falta producción | `--reenlazar` en NMAX y FZ 25: mismas 899 partes, 22 con texto actualizado (nombres de barras, cuña, bujes y ayudas), sin cambiar tareas ni marcas. Copia previa: `db-antes-reenlazar.sqlite3` en el scratchpad de la sesión (temporal) |
+| 2. Dynamic Pro | Hecha (nota visible, sin migración) | Especificación «Revisión; se cambia si está gastada» en `correa-cvt`; la nota y el verbo «revisar» ya salían en la página pública |
+| 3. Cadena 500/600 km | Hecha | El tip de la NKD aclara que el manual (500) va antes del aviso (600); el plan no cambia |
+| 4. Apache RTR 160 2V | **Pendiente** | En el equipo solo está el catálogo 2V y el manual de la 4V; hace falta el manual 2V |
+| 5. FZ 25 y GN 125 | **A medias** | Releídas ampliadas, las tablas se leen bien y confirman las cifras: FZ 25 válvulas cada 5.000 km (p. 7-3); GN 125 p. 30 (p. 17 del PDF): aceite, válvulas y filtro de aire cada 4.000, bujía cambio a 8.000. Los textos dicen «revisar (y ajustar si hace falta)». **No se quitó `aproximado` ni se cambió la cita en `intervalos/`**: la app bloqueó el comando que lo incluía; decide el usuario |
+| 5 bis. Líquido GN 125 | Hecha en el tip | El manual dice cada **4** años, no 2; se mantiene 2 (más seguro) y el tip lo dice. La nota de `intervalos/suzuki_gn_125.json` («Solo por tiempo») sigue igual |
+| 6. Intervalos de fichas | Hecha | Seis frases marcadas «(orientativo)» en `despiece_fichas.py` |
+| 7. XTZ 150 | Hecha en parte | Sin «defecto de fabricación»; que aplique en Colombia sigue sin confirmar (el texto ya lo dice) |
+| 8. Apache RTR 160 4V | Hecha (fallas y resumen de intervalos; cifras sin cotejar con el manual) | Aviso de motor apagado en la cadena y «no la ruedes» en el freno |
+| 9. motoryk | Resuelta por otra sesión | `informes_noche/fallas-fuentes.md` |
+
+En producción, después de desplegar estos cambios:
+`venv/Scripts/python.exe manage.py importar_despiece <catálogo.pdf> garaje/despiece_mapas/yamaha_nmax_bbe4.json --reenlazar` (y lo mismo con `yamaha_fz25_b8v4.json`).
+
+Pruebas: tests_diagnostico + tests_fallas 36 OK; suite rápida 1134 OK. Sin commit.
+
+## Relevo
+Esa otra sesión modificaba DR 150, Raider y XTZ 150 mientras corría esta revisión; a las 21:39 las correcciones seguían en esos tres archivos. Antes del commit, confirmar: `grep -L "motor apagado" garaje/fallas_frecuentes/*.json`.
+
+---
+
 # Revisión mecánica: plan, fichas, guía y diagnóstico (2026-11-15)
 
 Alcance: las 33 líneas, incluidas las 8 nuevas. No toqué el 3D, `diagramas.py` ni el chat de Chispa. Nada tiene commit.

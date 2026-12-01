@@ -69,6 +69,8 @@
     </nav>
     {% endif %}
   </div>
+  {% if libre_activo %}{% include "garaje/_diag_libre.html" %}
+  <p class="diag-libre-o" id="elige-sintoma">O elige lo que notas</p>{% endif %}
   <div class="diag-sintomas">
     {% for url, nombre, icono in sintomas %}
     <a href="{{ url }}" class="diag-sintoma papel" data-icono="{{ icono }}">{{ nombre }}</a>
@@ -143,7 +145,7 @@
         <div class="dt-pie">
           <span class="dt-nota">{% if tl.n_resenas %}<b>★ {{ tl.prom|floatformat:1 }}</b> · {{ tl.n_resenas }} reseña{{ tl.n_resenas|pluralize }}{% else %}Nuevo en TallerYa{% endif %}</span>
           <a href="{% url 'talleres:ir_whatsapp' tl.slug %}" target="_blank" rel="noopener nofollow" class="dt-wa" title="Escribir por WhatsApp" aria-label="Escribir a {{ tl.nombre }} por WhatsApp"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg></a>
-          <span class="dt-ver">Ver <span aria-hidden="true">→</span></span>
+          <span class="dt-ver enlace-accion">Ver <span aria-hidden="true">→</span></span>
         </div>
       </li>
       {% endfor %}
@@ -159,7 +161,8 @@
 {% if datos_url and esquemas or datos_url and esquema_diferido %}
 {# La guía de pieza es la del despiece (despiece.js), abierta como ventana emergente sobre el diagnóstico #}
 {% include "garaje/_visor_despiece_oculto.html" %}
-<script src="{% static 'garaje/js/despiece.js' %}?v=20261118-b" defer></script>
+<script src="{% static 'garaje/js/esquema-abrir.js' %}" defer></script>
+<script src="{% static 'garaje/js/despiece.js' %}?v=20261130" defer></script>
 <script src="{% static 'metricas/metricas.js' %}" defer></script>
 <script src="{% static 'garaje/js/diagnostico.js' %}?v=20261115b" defer></script>
 {% endif %}

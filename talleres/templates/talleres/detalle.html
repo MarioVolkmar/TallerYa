@@ -57,7 +57,7 @@
           {% for fila in tabla_precios.filas %}
           <tr>
             <th scope="row"><button type="button" data-abrir="dialogo-cita" data-servicio="{{ fila.pk }}" title="Pedir cita para {{ fila.servicio|lower }}">{{ fila.servicio }}</button></th>
-            {% for celda in fila.celdas %}<td>{% if celda %}{{ celda }}{% else %}<span class="text-suave" aria-label="Sin precio">—</span>{% endif %}</td>{% endfor %}
+            {% for celda in fila.celdas %}<td>{% if celda %}{{ celda }}{% else %}<button type="button" data-abrir="dialogo-cita" data-servicio="{{ fila.pk }}" aria-label="Consultar el precio de {{ fila.servicio|lower }}">Consultar</button>{% endif %}</td>{% endfor %}
           </tr>
           {% endfor %}
         </tbody>

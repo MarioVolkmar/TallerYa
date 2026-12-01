@@ -358,7 +358,7 @@ RESULTADOS = {
         "causa": "Se recalienta: refrigerante bajo, ventilador o termostato",
         "explicacion": "Si la temperatura sube y se apaga, el líquido no está sacando el calor: falta refrigerante, el "
                        "ventilador no prende o el termostato no abre. Seguir rodando puede torcer la culata.",
-        "revisa": "El depósito de refrigerante (con el motor frío) y si el ventilador prende cuando calienta.",
+        "revisa": "El depósito de refrigerante (con el motor frío; nunca abras la tapa del radiador caliente) y si el ventilador prende cuando calienta.",
         "piezas": [r"radiador", r"termostato", r"ventilador", r"bomba de agua", r"refrigerante", r"manguera", r"tapa del radiador"],
     },
     "fuga_refrigerante": {
@@ -464,7 +464,8 @@ RESULTADOS = {
         "causa": "Cadena floja, seca o kit de arrastre gastado",
         "explicacion": "Una cadena que golpea o chasquea está floja, seca o estirada. Si los dientes de la corona (sprocket) están en "
                        "punta, se cambia el kit completo (cadena, piñón y corona). Una cadena muy floja se puede salir.",
-        "revisa": "Que la cadena tenga 2 a 3 cm de juego (cada moto trae su medida en el plan; en las doble propósito como la XTZ o la DR, más) y esté lubricada.",
+        "revisa": "Con el motor apagado, que la cadena esté lubricada y con el juego que pide tu moto (en muchas es de 2 a 3 cm, "
+                  "pero cambia según el modelo; las KTM se miden con otro método: mira el manual).",
         "piezas": [r"cadena", r"pi[nñ][oó]n", r"sprocket", r"corona", r"tensor", r"gu[ií]a", r"deslizador"],
     },
     # ---------- Transmisión CVT y final (automáticas) ----------
@@ -494,7 +495,8 @@ RESULTADOS = {
         "sistema": "Transmisión final", "urgencia": "pronto",
         "causa": "Aceite de la transmisión final bajo o vencido, o retenedor que bota",
         "explicacion": "La caja de la rueda trasera lleva su propio aceite. Si zumba o gotea, revisa el nivel y el retenedor "
-                       "del eje; sin aceite los engranajes se gastan rápido.",
+                       "del eje; sin aceite los engranajes se gastan rápido. Si el aceite llega a la llanta "
+                       "o al freno trasero, no la ruedes: patina.",
         "piezas": [r"aceite", r"retenedor", r"engranaje", r"pi[nñ][oó]n", r"eje", r"empaque", r"balinera"],
     },
     # ---------- Frenos ----------
@@ -598,14 +600,15 @@ RESULTADOS = {
         "sistema": "Suspensión", "subgrupo": "Delantera y dirección", "urgencia": "pronto",
         "causa": "Retenedores de las barras delanteras",
         "explicacion": "El aceite en la barra viene del retenedor. Si cae al disco, el freno delantero pierde agarre: "
-                       "límpialo y llévala pronto.",
+                       "si ya llegó al disco o a las pastillas, no la ruedes: "
+                       "el disco se limpia y las pastillas untadas se cambian.",
         "piezas": [r"retenedor", r"guardapolvo", r"barra", r"buje", r"aceite"],
     },
     "direccion": {
         "sistema": "Suspensión", "subgrupo": "Delantera y dirección", "urgencia": "pronto",
         "causa": "Balineras de la dirección o barras",
         "explicacion": "Si el manubrio vibra o da golpecitos al frenar, las balineras de la dirección están flojas o "
-                       "picadas. Con la rueda en el aire, el manubrio no debe quedarse 'trabado' en el centro. Si el manubrio bambolea "
+                       "picadas. Con la rueda en el aire, el manubrio no debe quedarse 'trabado' en el centro (si se traba, no la ruedes). Si el manubrio bambolea "
                        "solo a velocidad (se sacude de lado a lado), baja la velocidad sin frenar fuerte y no la ruedes hasta revisarla: "
                        "también lo causa una llanta delantera con poca presión.",
         "piezas": [r"balinera", r"cuna", r"rodamiento", r"barra", r"tuerca de (la )?direcci[oó]n", r"llanta"],
@@ -615,7 +618,8 @@ RESULTADOS = {
         "sistema": "Suspensión", "subgrupo": "Delantera y dirección", "urgencia": "pronto",
         "causa": "Llanta delantera baja o balineras de la dirección apretadas o sin grasa",
         "explicacion": "Una dirección dura o pesada suele ser la llanta delantera con poca presión, o las balineras de la dirección "
-                       "demasiado apretadas, secas o picadas. Con la rueda en el aire, el manubrio debe girar suave de lado a lado.",
+                       "demasiado apretadas, secas o picadas. Con la rueda en el aire, el manubrio debe girar suave de lado a lado. Si se traba, "
+                       "no la ruedes.",
         "revisa": "La presión de la llanta delantera.",
         "piezas": [r"llanta", r"balinera", r"cuna", r"rodamiento", r"tuerca de (la )?direcci[oó]n"],
         "otros_sistemas": ["Ruedas"],

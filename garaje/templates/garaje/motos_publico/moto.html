@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% load seo %}
+{% load seo pleg %}
 {% block title %}{{ seo_titulo }}{% endblock %}
 {% block seo %}{% seo titulo=seo_titulo descripcion=seo_desc %}{% endblock %}
 {% block content %}
@@ -7,39 +7,64 @@
 <div class="dp max-w-5xl mx-auto mt-6">
   <p class="etiqueta">{{ linea.marca }} · {{ linea.cilindraje }} cc</p>
   <h1 class="titulo text-4xl md:text-5xl mt-3">{{ moto }}: <span class="text-lava">fallas y mantenimiento</span></h1>
-  <p class="dp-texto">Lo que conviene saber de la {{ moto }}: sus fallas más reportadas y cada cuánto hacerle cada mantenimiento.</p>
-  {% if despiece %}<p class="mt-4"><a class="dp-moto" href="{{ despiece.url_publica }}">Despiece pieza por pieza</a></p>{% endif %}
 
-  {% if fallas %}
-  <section class="dp-sistema" aria-labelledby="mp-fallas">
-    <h2 class="dp-marca-titulo" id="mp-fallas">Fallas comunes de la {{ moto }}</h2>
+  {% if grupos or tips %}
+  {% pleg "moto-fallas" id="fallas" numero=num.fallas titulo="Fallas" tam="text-2xl md:text-3xl" %}
+    {% for g in grupos %}
+    <h3 class="dp-marca-titulo mp-sub-t">{{ g.titulo }}</h3>
     <ul class="dp-lista">
-      {% for f in fallas %}<li><a href="{{ f.url }}">{{ f.titulo }}<small>{{ f.gravedad_texto }}</small></a></li>{% endfor %}
+      {% for f in g.fallas %}<li><a href="{{ f.url }}" data-ventana aria-haspopup="dialog">{{ f.titulo }}<span class="fp-grav fp-grav-{{ f.gravedad }} mp-grav">{{ f.gravedad_texto }}</span></a></li>{% endfor %}
     </ul>
-  </section>
+    {% endfor %}
+    {% if tips %}
+    <details class="mp-consejos">
+      <summary>Consejos para la {{ linea.nombre }}<span class="seccion-chevron" aria-hidden="true"></span></summary>
+      {% for tip in tips %}<p class="dp-texto"><strong>{{ tip.titulo }}.</strong> {{ tip.texto }}</p>{% endfor %}
+    </details>
+    {% endif %}
+  {% endpleg %}
   {% endif %}
 
-  {% if tareas %}
-  <section class="dp-sistema" aria-labelledby="mp-plan">
-    <h2 class="dp-marca-titulo" id="mp-plan">Cada cuánto hacerle mantenimiento</h2>
-    <ul class="dp-lista">
-      {% for t in tareas %}<li><a href="{{ t.url }}">Cada cuánto {{ t.verbo }} {{ t.objeto }}<small>{{ t.texto }}{% if t.aproximado %} (aproximado){% endif %}</small></a></li>{% endfor %}
+  {% if num.mantenimiento %}
+  {% pleg "moto-mantenimiento" id="mantenimiento" numero=num.mantenimiento titulo="Mantenimiento" cerrada_movil=True %}
+    {% if tareas %}
+    <ul class="km-tabla" data-paginar="5" data-paginar-todo>
+      {% for t in tareas %}<li><a class="km-fila" href="{{ t.url }}" data-ventana aria-haspopup="dialog"><span class="km-que">{{ t.verbo|capfirst }} {{ t.objeto }}</span><span class="km-cuando">{{ t.texto }}{% if t.fila_aprox %} <span class="km-aprox" title="Plazo aproximado: confírmalo en el manual de tu moto.">≈&nbsp;aprox.</span>{% endif %}</span><span class="km-ir" aria-hidden="true">›</span></a></li>{% endfor %}
     </ul>
-  </section>
+    {% endif %}
+    {% include "garaje/motos_publico/_costos.html" %}
+  {% endpleg %}
   {% endif %}
 
-  {% if tips %}
-  <section class="dp-sistema" aria-labelledby="mp-tips">
-    <h2 class="dp-marca-titulo" id="mp-tips">Consejos para la {{ moto }}</h2>
-    {% for tip in tips %}<p class="dp-texto"><strong>{{ tip.titulo }}.</strong> {{ tip.texto }}</p>{% endfor %}
-  </section>
+    {% if url_funciona or despiece %}
+  {% pleg "moto-por-dentro" id="dentro" numero=num.dentro titulo="Cómo funciona y despiece" %}
+    {% if laminas_muestra %}
+    <ul class="dp-laminas mp-minis">
+      {% for l in laminas_muestra %}<li><a href="{% url 'garaje:despiece_sistema' despiece.slug l.slug %}" class="dp-lamina">
+        <img src="{{ l.imagen }}" alt="" loading="lazy" width="150" height="150"><span>{{ l.nombre }}</span>
+      </a></li>{% endfor %}
+    </ul>
+    {% elif esquemas_muestra %}
+    <ul class="dp-cf-lista mp-esquemas">{% for e in esquemas_muestra %}{% include "garaje/despiece_publico/_esquema_tarjeta.html" %}{% endfor %}</ul>
+    {% endif %}
+    <p class="mp-todo">{% if despiece %}<a class="dx-enlace enlace-accion" href="{{ despiece.url_publica }}">Ver todo el despiece <span aria-hidden="true">→</span></a>{% else %}<a class="dx-enlace enlace-accion" href="{{ url_funciona }}">Ver cómo funciona <span aria-hidden="true">→</span></a>{% endif %}</p>
+  {% endpleg %}
   {% endif %}
 
-  <aside class="dp-cta mb-12">
-    <p><strong>¿Tienes una {{ linea.nombre }}?</strong> Agrégala a tu garaje y te avisamos qué toca según los kilómetros.</p>
-    <a href="{% url 'garaje:agregar' %}" class="btn btn-lava text-xs px-6 py-3">Agregar mi moto</a>
-    <a class="dp-moto" href="{% url 'talleres:directorio' %}?marca={{ linea.marca_id }}">Talleres que trabajan {{ linea.marca }}</a>
-  </aside>
+  {% pleg "moto-talleres" id="talleres" numero=num.talleres titulo="Talleres" %}
+    {% if talleres.generales and talleres.lista %}<p class="km-nota">Todavía no hay talleres que trabajen {{ linea.marca }} en TallerYa. Estos son otros talleres.</p>{% endif %}
+    {% if talleres.lista %}
+    <div class="tc-rejilla mp-talleres">{% for t in talleres.lista %}{% include "talleres/_tarjeta_taller.html" %}{% endfor %}</div>
+    {% endif %}
+    {% if not tiene_moto %}
+    <div class="dp-cta mp-agrega">
+      <p><strong>¿Tienes una {{ linea.nombre }}?</strong> Agrégala y te avisamos qué toca.</p>
+      <a href="{% url 'garaje:agregar' %}" class="btn btn-lava text-xs px-6 py-3">Agregar mi moto</a>
+    </div>
+    {% endif %}
+  {% endpleg %}
+  <div class="mb-12"></div>
 </div>
 {{ ld }}
+{% load static %}<script src="{% static 'garaje/js/dx-falla.js' %}" defer></script>
 {% endblock %}

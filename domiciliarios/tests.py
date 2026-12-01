@@ -76,7 +76,7 @@ class PresentacionYActivarTests(Base):
         r = self.client.get(garaje)
         self.assertNotContains(r, "dm-aviso")  # sin aviso en el encabezado del garaje
         self.assertNotContains(r, "ficha-trabajo")
-        self.assertContains(self.client.get(self.moto.get_absolute_url()), "La uso para trabajar")  # interruptor en la moto
+        self.assertContains(self.client.get(self.moto.get_absolute_url()), 'id="uso-moto"')  # se marca en el tablero
         self.perfil()
         r = self.client.get(garaje)
         self.assertContains(r, 'class="ficha-trabajo"')

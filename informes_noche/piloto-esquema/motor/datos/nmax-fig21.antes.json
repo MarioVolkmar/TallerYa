@@ -1,0 +1,1399 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · NMAX 155 · fig. 21",
+  "titulo": "Rueda delantera · Yamaha NMAX 155",
+  "aviso": "Prototipo local. Dibujos propios de TallerYa; números de la fig. 21 del catálogo Yamaha (BBE4). El disco y el cáliper van en la fig. 22."
+ },
+ "visor": {
+  "titulo": "Rueda delantera",
+  "sub": "Fig. 21 · 12 piezas · dibujo TallerYa"
+ },
+ "textos": {
+  "pestanasAria": "Qué ver de la rueda delantera",
+  "laminaAria": "Dibujo de la rueda delantera de la NMAX 155, con el eje, los collares, los rodamientos y el rotor del sensor del ABS. Cada grupo abre sus piezas.",
+  "introFunciona": "El eje queda quieto y apretado; la rueda gira sobre dos rodamientos y el rotor le cuenta al ABS qué tan rápido gira.",
+  "introCadenas": "Un retén roto, un rotor golpeado o poca presión terminan en una rueda floja, un ABS ciego o un rin torcido.",
+  "introCuando": "Lo que pide el manual para la llanta, el rin y los rodamientos."
+ },
+ "pie": "TallerYa · piloto de esquema v2 · 29-nov-2026 · solo local",
+ "encuadreArmado": [
+  330,
+  70,
+  480,
+  373.3
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 430 880",
+  "vbEscritorio": "0 0 900 440",
+  "pasos": [
+   {
+    "t": "<b>1 · El eje no gira.</b> La [[11|tuerca]] aprieta, entre las dos barras de la horquilla, el [[10|eje]], los [[9|collares]], la pista de adentro de cada [[4|rodamiento]] y el [[2|separador]]: todo eso queda quieto.",
+    "s": {
+     "quieto": true,
+     "vel": 0
+    }
+   },
+   {
+    "t": "<b>2 · La rueda gira sobre los rodamientos.</b> El cubo del [[1|rin]] y la pista de afuera de los rodamientos giran; las bolas ruedan entre las dos pistas. Por eso la rueda gira suave aunque el eje esté apretado.",
+    "s": {
+     "gira": true,
+     "vel": 30
+    }
+   },
+   {
+    "t": "<b>3 · El separador aguanta el apriete.</b> El [[2|separador]] es el que recibe la fuerza de la tuerca. Sin él, las pistas de adentro se juntan, el rodamiento se frena, se calienta y se daña.",
+    "s": {
+     "quieto": true,
+     "sep": true,
+     "gira": true,
+     "vel": 30
+    }
+   },
+   {
+    "t": "<b>4 · El sensor del ABS.</b> El [[5|rotor]] va atornillado al cubo y gira con la rueda; el sensor, fijo, cuenta sus ventanas. Así el ABS sabe a qué velocidad gira la rueda y afloja el freno si se va a bloquear.",
+    "s": {
+     "gira": true,
+     "vel": 60
+    }
+   },
+   {
+    "t": "<b>5 · Los retenes atajan el agua.</b> El [[3|retén]] de cada lado gira con el cubo y su labio roza el [[9|collar]]: no deja entrar agua ni barro al rodamiento. El chorro a presión en el centro de la rueda le mete agua.",
+    "s": {
+     "gira": true,
+     "reten": true,
+     "vel": 40
+    }
+   }
+  ]
+ },
+ "fuentes": {
+  "seguro": [
+   "Números, nombres, cantidades y códigos: catálogo de partes Yamaha NMAX 155 2024 (BBE4, Colombia), fig. 21 «Front wheel».",
+   "Llanta 110/70-13 M/C 48P sin cámara (IRC SS-570F), 22 psi (150 kPa) en frío con una o dos personas y dibujo mínimo 1,0 mm (p. 9-20 y 9-21); ruedas y cojinetes cada 6.000 km o 6 meses (p. 9-5); rotor del sensor de la rueda (p. 6-12): manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4)."
+  ],
+  "aproximado": [
+   "Dibujo simplificado; las piezas comunes se ven de frente. El segundo collar, el retén y el rodamiento de ese lado, la arandela y la tuerca van detrás.",
+   "Orden del desarme y si el cáliper sale antes: práctica de taller (no hay manual de servicio de la NMAX en la carpeta).",
+   "Torques del eje y de los tornillos del rotor y límites del rin y del eje: sin dato (manual de servicio).",
+   "Fallas, síntomas y decisiones: práctica de taller."
+  ],
+  "lista": [
+   "Catálogo de partes Yamaha NMAX 155 2024 (BBE4, Colombia), fig. 21.",
+   "Manual del propietario Yamaha NMAX 155 (B6Y4, 2022)."
+  ]
+ },
+ "comun": {
+  "atras": [
+   0.5,
+   -0.32
+  ],
+  "sombra": "url(#ntSombra)",
+  "colores": {
+   "acero": "url(#ntAcero)",
+   "cromo": "url(#ntCromo)",
+   "rosca": "url(#ntRosca)",
+   "plast": "url(#ntPlast)",
+   "estrias": "url(#ntEstrias)"
+  }
+ },
+ "lamina": "nmax-fig21",
+ "moto": "nmax-bbe4",
+ "figura": 21,
+ "catalogo": "nmax-bbe4",
+ "intervalos": "yamaha_nmax_155",
+ "arte": "nmax-fig21",
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12"
+ ],
+ "nombres": {
+  "1": "Rin delantero",
+  "2": "Separador de los rodamientos",
+  "3": "Retenes de la rueda",
+  "4": "Rodamientos de la rueda",
+  "7": "Llanta delantera",
+  "9": "Collares del eje",
+  "10": "Eje de la rueda",
+  "11": "Tuerca del eje",
+  "12": "Arandela del eje",
+  "5": "Rotor del sensor del ABS",
+  "6": "Tornillos del rotor",
+  "8": "Válvula de la llanta"
+ },
+ "ordenChips": [
+  "10",
+  "11",
+  "12",
+  "9",
+  "5",
+  "6",
+  "1",
+  "7",
+  "8",
+  "3",
+  "4",
+  "2"
+ ],
+ "ocultas": [
+  "2",
+  "3",
+  "4",
+  "6",
+  "9",
+  "11",
+  "12"
+ ],
+ "piezas": [
+  {
+   "id": "4b",
+   "n": "4",
+   "comun": "rodamiento",
+   "p": {
+    "r": 14,
+    "ri": 7,
+    "x": 588.0,
+    "y": 232.1
+   },
+   "anc": [
+    588.0,
+    232.1
+   ],
+   "et": [
+    0,
+    -26
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "3b",
+   "n": "3",
+   "comun": "reten",
+   "p": {
+    "r": 14,
+    "ri": 8,
+    "x": 592.0,
+    "y": 229.5
+   },
+   "anc": [
+    592.0,
+    229.5
+   ],
+   "et": [
+    0,
+    -26
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "9b",
+   "n": "9",
+   "comun": "buje",
+   "p": {
+    "r": 11,
+    "ri": 7,
+    "largo": 14,
+    "x": 596.0,
+    "y": 227.0
+   },
+   "anc": [
+    596.0,
+    227.0
+   ],
+   "et": [
+    0,
+    -26
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "12",
+   "n": "12",
+   "comun": "arandela",
+   "p": {
+    "r": 12,
+    "ri": 7,
+    "x": 600.0,
+    "y": 224.4
+   },
+   "anc": [
+    600.0,
+    224.4
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "11",
+   "n": "11",
+   "comun": "tuerca",
+   "p": {
+    "r": 11,
+    "x": 603.0,
+    "y": 222.5
+   },
+   "anc": [
+    603.0,
+    222.5
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "comun": "buje",
+   "p": {
+    "r": 9,
+    "ri": 6,
+    "largo": 60,
+    "x": 560,
+    "y": 250
+   },
+   "anc": [
+    560,
+    250
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "comun": "rodamiento",
+   "p": {
+    "r": 14,
+    "ri": 7,
+    "x": 558.0,
+    "y": 251.3
+   },
+   "anc": [
+    558.0,
+    251.3
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "comun": "reten",
+   "p": {
+    "r": 14,
+    "ri": 8,
+    "x": 556.0,
+    "y": 252.6
+   },
+   "anc": [
+    556.0,
+    252.6
+   ],
+   "et": [
+    0,
+    -28
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "1",
+   "n": "1",
+   "comun": "rin",
+   "p": {
+    "x": 560,
+    "y": 250,
+    "r": 106,
+    "tipo": "aleacion",
+    "brazos": 5,
+    "radios": 0,
+    "pestana": 9
+   },
+   "anc": [
+    611,
+    161
+   ],
+   "et": [
+    30,
+    -42
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "arte": "arteRotor",
+   "args": [
+    560,
+    250
+   ],
+   "anc": [
+    527,
+    231
+   ],
+   "et": [
+    -52,
+    -40
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 6,
+    "largo": 10,
+    "d": 5,
+    "x": 560,
+    "y": 280
+   },
+   "anc": [
+    560,
+    280
+   ],
+   "et": [
+    0,
+    -22
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "6b",
+   "n": "6",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 6,
+    "largo": 10,
+    "d": 5,
+    "x": 534,
+    "y": 235
+   },
+   "anc": [
+    534,
+    235
+   ],
+   "et": [
+    0,
+    -22
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "6c",
+   "n": "6",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 6,
+    "largo": 10,
+    "d": 5,
+    "x": 586,
+    "y": 235
+   },
+   "anc": [
+    586,
+    235
+   ],
+   "et": [
+    0,
+    -22
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "arte": "arteLlanta",
+   "args": [
+    560,
+    250
+   ],
+   "anc": [
+    643,
+    333
+   ],
+   "et": [
+    42,
+    40
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "arte": "arteValvula",
+   "args": [
+    477,
+    202
+   ],
+   "anc": [
+    477,
+    202
+   ],
+   "et": [
+    -40,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "comun": "buje",
+   "p": {
+    "r": 11,
+    "ri": 7,
+    "largo": 14,
+    "x": 551.0,
+    "y": 255.8
+   },
+   "anc": [
+    551.0,
+    255.8
+   ],
+   "et": [
+    -46,
+    30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "arte": "arteEje",
+   "args": [
+    545.0,
+    259.6
+   ],
+   "anc": [
+    545.0,
+    259.6
+   ],
+   "et": [
+    -62,
+    -14
+   ],
+   "vis": "arm"
+  }
+ ],
+ "pasos": [
+  {
+   "m": {
+    "11": [
+     220,
+     -136
+    ],
+    "12": [
+     169,
+     -124
+    ]
+   },
+   "t": "<b>Rueda en el aire y tuerca.</b> Moto en el gato central y un bloque firme bajo el chasis. Suelta el sensor del ABS y el cáliper (fig. 22) sin colgarlo de la manguera. Quita la [[11|tuerca]] y la [[12|arandela]]."
+  },
+  {
+   "m": {
+    "10": [
+     -330,
+     211
+    ],
+    "9": [
+     -200,
+     128
+    ],
+    "9b": [
+     153,
+     -55
+    ]
+   },
+   "t": "<b>Eje y rueda.</b> Sostén la rueda y saca el [[10|eje]]; salen los dos [[9|collares]]. No aprietes la manigueta sin el disco. Al armar: eje con grasa, hunde la horquilla varias veces y tuerca nueva al torque del manual."
+  },
+  {
+   "m": {
+    "5": [
+     66,
+     152
+    ],
+    "6": [
+     60,
+     188
+    ],
+    "6b": [
+     50,
+     166
+    ],
+    "6c": [
+     76,
+     161
+    ]
+   },
+   "t": "<b>Rotor del sensor.</b> Solo si está torcido o lo cambias: quita los tres [[6|tornillos]] y el [[5|rotor]]. Al armar: limpio, plano y con los tornillos en cruz al torque del manual; torcido, el ABS marca falla."
+  },
+  {
+   "m": {
+    "3": [
+     -167,
+     105
+    ],
+    "4": [
+     -118,
+     77
+    ],
+    "2": [
+     -52,
+     162
+    ],
+    "4b": [
+     98,
+     -58
+    ],
+    "3b": [
+     125,
+     -104
+    ]
+   },
+   "t": "<b>Rodamientos.</b> Solo si suenan o tienen juego: saca los [[3|retenes]], bota uno de los [[4|rodamientos]] desde el otro lado, saca el [[2|separador]] y luego el otro. Al armar: nuevos, empujados por la pista de afuera."
+  },
+  {
+   "m": {
+    "7": [
+     260,
+     170
+    ],
+    "8": [
+     -40,
+     -26
+    ],
+    "1": [
+     -2,
+     -1
+    ]
+   },
+   "t": "<b>Llanta y válvula.</b> En la desmontadora, saca la [[7|llanta]] sin rayar el borde del [[1|rin]]; cambia la [[8|válvula]] si está rajada. Al armar: flecha de giro hacia adelante, balanceo y 22 psi en frío."
+  }
+ ],
+ "textoArmado": "Armado: el rin de aleación con su llanta, el rotor del sensor del ABS en el cubo, la cabeza del eje y un collar adelante y la barra de la horquilla detrás. Toca un grupo para ver sus piezas.",
+ "fichas": {
+  "1": {
+   "nombre": "Rin delantero",
+   "cat": "CAST WHEEL, FRONT · 1 pieza",
+   "codigo": "B6H-F5168-00-33",
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 21."
+    ]
+   ],
+   "que": "La rueda de aluminio fundido de 13 pulgadas, para llanta sin cámara: en el centro lleva el cubo con los [[4|rodamientos]]; a un lado va el disco del freno (fig. 22) y en el cubo, el [[5|rotor del sensor]].",
+   "sirve": "Sostiene la [[7|llanta]] y sella el aire con ella. Gira sobre los rodamientos alrededor del [[10|eje]].",
+   "sintomas": [
+    "Vibra el manubrio a cierta velocidad.",
+    "La llanta pierde aire sin hueco visible.",
+    "Con la rueda en el aire, la llanta cabecea al girarla."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "Un hueco a velocidad le tuerce o le raja el borde."
+    ],
+    [
+     "maluso",
+     "Desmontar la llanta con palancas raya el borde y deja fuga."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Se mide el descentramiento radial y de lado con un comparador; el límite está en el manual de servicio. Si pasa, o si está rajado, va nuevo: un rin de aluminio no se endereza a martillo.",
+   "dif": "taller",
+   "cuando": "Revisa que no esté torcido ni golpeado cada 6.000 km o 6 meses y después de un hueco fuerte.",
+   "arrastra": [
+    "Hueco a velocidad → rin torcido → vibra y la llanta pierde aire."
+   ],
+   "conecta": [
+    "7",
+    "4",
+    "5"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ok",
+    "que": "ok"
+   }
+  },
+  "2": {
+   "nombre": "Separador de los rodamientos",
+   "cat": "COLLAR · 1 pieza",
+   "codigo": "90387-10839",
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 21."
+    ]
+   ],
+   "que": "El tubo de acero que va por dentro del cubo, entre los [[4|rodamientos]].",
+   "sirve": "Recibe el apriete de la [[11|tuerca]] para que las pistas de adentro no se junten y los rodamientos no se frenen.",
+   "sintomas": [
+    "Rodamientos que se dañan seguido.",
+    "Rueda que gira dura con la tuerca apretada."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Si se arma corrido o se olvida, la tuerca aprieta los rodamientos de lado."
+    ],
+    [
+     "humedad",
+     "Se oxida si entra agua al cubo."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se limpia y vuelve a su sitio; va nuevo solo si está torcido o picado.",
+   "dif": "taller",
+   "cuando": "Míralo cuando cambies los rodamientos.",
+   "arrastra": [
+    "Separador olvidado → rodamientos apretados → se calientan y se dañan."
+   ],
+   "conecta": [
+    "4",
+    "11"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "3": {
+   "nombre": "Retenes de la rueda",
+   "cat": "OIL SEAL · 2 piezas",
+   "codigo": "93106-20816",
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 21."
+    ]
+   ],
+   "que": "Los dos retenes de caucho, uno a cada lado del cubo, por fuera de los [[4|rodamientos]].",
+   "sirve": "Atajan el agua y el barro; su labio roza el [[9|collar]] de su lado.",
+   "sintomas": [
+    "Óxido o grasa café saliendo por el centro de la rueda.",
+    "Rodamientos que suenan pronto."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El labio se endurece y se raja con los años."
+    ],
+    [
+     "maluso",
+     "El chorro a presión en el centro de la rueda le pasa agua."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "No se reparan: van nuevos cada vez que se sacan, porque al sacarlos se doblan.",
+   "dif": "taller",
+   "cuando": "Cámbialos junto con los rodamientos.",
+   "arrastra": [
+    "Retén rajado → entra agua → rodamiento oxidado."
+   ],
+   "conecta": [
+    "4",
+    "9"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "4": {
+   "nombre": "Rodamientos de la rueda",
+   "cat": "BEARING · 2 piezas",
+   "codigo": "93306-300YN",
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 21."
+    ]
+   ],
+   "que": "Los dos rodamientos de bolas del cubo, uno a cada lado del [[2|separador]].",
+   "sirve": "Dejan girar la rueda suave alrededor del [[10|eje]], que no gira.",
+   "sintomas": [
+    "Zumbido que sube con la velocidad.",
+    "Juego al mover la rueda de lado con la moto en el aire.",
+    "Rueda que gira dura."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Con los km se gastan las bolas y las pistas."
+    ],
+    [
+     "humedad",
+     "Agua que pasa el [[3|retén]] los oxida."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "No se reparan: van los dos nuevos y con retenes nuevos. Se instalan empujando solo por la pista de afuera, con el cubo limpio.",
+   "dif": "taller",
+   "cuando": "Revisa que giren suave cada 6.000 km o 6 meses; cámbialos si suenan o tienen juego.",
+   "arrastra": [
+    "Rodamiento gastado → juego en la rueda → la moto se siente floja al frenar."
+   ],
+   "conecta": [
+    "2",
+    "3",
+    "1"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ok",
+    "que": "ok"
+   }
+  },
+  "7": {
+   "nombre": "Llanta delantera",
+   "cat": "TIRE (110/70-13M/C 48P) · 1 pieza",
+   "codigo": "94111-13803",
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 21."
+    ]
+   ],
+   "que": "La llanta 110/70-13 M/C 48P, sin cámara (de fábrica, IRC SS-570F).",
+   "sirve": "Agarra el piso, amortigua los huecos y sella el aire contra el [[1|rin]].",
+   "sintomas": [
+    "Pierde aire de a poco.",
+    "Dibujo gastado o cuarteado.",
+    "Vibra o jala a un lado."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Con los km se gasta el dibujo; con el sol se cuartea."
+    ],
+    [
+     "maluso",
+     "Rodar con poca presión la calienta y la gasta de lado."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Un pinchazo pequeño en la banda se repara por dentro; en el costado no. Con el dibujo a 1,0 mm va nueva, y adelante y atrás deben ser de la misma marca y diseño.",
+   "dif": "taller",
+   "cuando": "Presión y dibujo antes de salir: 22 psi (150 kPa) en frío.",
+   "arrastra": [
+    "Poca presión → la llanta se calienta y se gasta de lado → agarra menos al frenar."
+   ],
+   "conecta": [
+    "1",
+    "8"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ok",
+    "que": "ok"
+   }
+  },
+  "9": {
+   "nombre": "Collares del eje",
+   "cat": "COLLAR · 2 piezas",
+   "codigo": "90387-10277",
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 21."
+    ]
+   ],
+   "que": "Los dos bujes de acero que van entre el cubo y cada barra de la horquilla, por donde pasa el [[10|eje]].",
+   "sirve": "Centran la rueda entre las barras y dan la superficie lisa donde roza el labio de cada [[3|retén]].",
+   "sintomas": [
+    "El disco roza las pastillas de un lado.",
+    "El retén se gasta rápido."
+   ],
+   "fallas": [
+    [
+     "humedad",
+     "Se oxidan y rayan el labio del retén."
+    ],
+    [
+     "maluso",
+     "Si se cambian de lado, la rueda queda corrida."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se limpian y se engrasan; si están rayados o picados, van nuevos. Cada uno va en su lado: márcalos al sacarlos.",
+   "dif": "media",
+   "cuando": "Límpialos cada vez que saques la rueda.",
+   "arrastra": [
+    "Collar oxidado → raya el retén → entra agua al rodamiento."
+   ],
+   "conecta": [
+    "10",
+    "3"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "10": {
+   "nombre": "Eje de la rueda",
+   "cat": "AXLE, WHEEL · 1 pieza",
+   "codigo": "2DP-F5181-10",
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 21."
+    ]
+   ],
+   "que": "La barra de acero que atraviesa las barras de la horquilla y la rueda.",
+   "sirve": "Sostiene la rueda y une las dos barras de la horquilla: no gira, la rueda gira a su alrededor.",
+   "sintomas": [
+    "Rueda que se mueve de lado.",
+    "La horquilla no baja pareja."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "Un golpe de frente lo tuerce."
+    ],
+    [
+     "humedad",
+     "Sin grasa se oxida y se pega."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Se mide la flexión sobre bloques en V; el límite está en el manual de servicio. Si pasa, va nuevo: no se endereza. Al armar, con grasa.",
+   "dif": "media",
+   "cuando": "Se revisa y se engrasa cada vez que sacas la rueda.",
+   "arrastra": [
+    "Eje torcido → la rueda se tuerce → la moto se va de lado."
+   ],
+   "conecta": [
+    "9",
+    "11",
+    "12"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "11": {
+   "nombre": "Tuerca del eje",
+   "cat": "NUT, SELF-LOCKING · 1 pieza",
+   "codigo": "90185-10012",
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 21."
+    ]
+   ],
+   "que": "La tuerca autoblocante (con un anillo que la frena) del extremo del [[10|eje]].",
+   "sirve": "Aprieta todo el paquete del eje entre las barras de la horquilla.",
+   "sintomas": [
+    "Rueda con juego de lado.",
+    "La tuerca gira sin esfuerzo al aflojarla."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Reusada pierde el freno y se puede aflojar."
+    ],
+    [
+     "vibracion",
+     "Sin el apriete se afloja con los huecos."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Va nueva cada vez que se quita. Se aprieta al torque del manual de servicio después de hundir la horquilla varias veces, para que el eje quede centrado.",
+   "dif": "media",
+   "cuando": "Nueva cada vez que saques la rueda.",
+   "arrastra": [
+    "Tuerca floja → el eje se mueve → la rueda baila al frenar."
+   ],
+   "conecta": [
+    "10",
+    "12"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "12": {
+   "nombre": "Arandela del eje",
+   "cat": "WASHER, PLATE · 1 pieza",
+   "codigo": "90201-10831",
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 21."
+    ]
+   ],
+   "que": "La arandela plana entre la [[11|tuerca]] y la barra de la horquilla.",
+   "sirve": "Reparte el apriete y protege la barra.",
+   "sintomas": [
+    "Marcas en la barra.",
+    "Tuerca que se afloja."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se marca y se deforma con los aprietes."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Se vuelve a usar si está plana; si está marcada o doblada, va nueva.",
+   "dif": "media",
+   "cuando": "Revísala cuando saques la rueda.",
+   "arrastra": [
+    "Arandela doblada → apriete disparejo → la tuerca se afloja."
+   ],
+   "conecta": [
+    "11"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "5": {
+   "nombre": "Rotor del sensor del ABS",
+   "cat": "ROTOR, SENSOR · 1 pieza",
+   "que": "El anillo de acero con ventanas que va atornillado al cubo de la rueda con tres [[6|tornillos]].",
+   "sirve": "El sensor del ABS, fijo junto a la rueda, cuenta sus ventanas al pasar: así la unidad del ABS sabe a qué velocidad gira la rueda delantera.",
+   "sintomas": [
+    "Se enciende la luz del ABS.",
+    "El ABS actúa sin necesidad o no actúa."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "Un golpe o una rueda mal montada lo tuerce y roza el sensor."
+    ],
+    [
+     "suciedad",
+     "Barro o limalla pegada en las ventanas falsea la lectura."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se limpia; si está torcido, rajado o le falta una ventana, va nuevo: no se endereza. La luz del ABS también puede ser el sensor o su cable (otra lámina).",
+   "dif": "media",
+   "cuando": "Míralo cada vez que laves la moto o saques la rueda; si se prende la luz del ABS, revísalo primero.",
+   "arrastra": [
+    "Rotor torcido → el sensor lee mal → luz del ABS encendida y frenada sin ABS."
+   ],
+   "conecta": [
+    "6",
+    "1"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 21."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "2DP-F517G-00"
+  },
+  "6": {
+   "nombre": "Tornillos del rotor",
+   "cat": "SCREW · 3 piezas",
+   "que": "Los tres tornillos pequeños que sujetan el [[5|rotor del sensor]] al cubo.",
+   "sirve": "Lo mantienen plano y centrado frente al sensor.",
+   "sintomas": [
+    "El rotor se mueve o suena.",
+    "Luz del ABS encendida."
+   ],
+   "fallas": [
+    [
+     "vibracion",
+     "Se aflojan si se arman sin el apriete."
+    ],
+    [
+     "maluso",
+     "Se barren con una punta que no es la del tornillo."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si la cabeza está barrida, van nuevos; se aprietan en cruz al torque del manual de servicio.",
+   "dif": "media",
+   "cuando": "Revísalos cuando saques la rueda.",
+   "arrastra": [
+    "Tornillo flojo → rotor torcido → el ABS lee mal."
+   ],
+   "conecta": [
+    "5"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 21."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "90149-05030"
+  },
+  "8": {
+   "nombre": "Válvula de la llanta",
+   "cat": "VALVE, RIM · 1 pieza",
+   "que": "La válvula de caucho que va en el [[1|rin]], por donde se infla la [[7|llanta]] sin cámara.",
+   "sirve": "Deja entrar el aire y lo retiene; la tapa la protege del polvo.",
+   "sintomas": [
+    "La llanta pierde aire sin hueco a la vista.",
+    "Burbujas en la válvula con agua y jabón."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El caucho se raja con el sol y los años."
+    ],
+    [
+     "suciedad",
+     "Sin tapa, el polvo deja el pistón abierto."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si fuga el pistón, se cambia solo el pistón; si el caucho está rajado, va nueva y hay que bajar la llanta del rin.",
+   "dif": "taller",
+   "cuando": "Cámbiala cada vez que cambies la llanta.",
+   "arrastra": [
+    "Válvula rajada → la llanta pierde aire → rueda con poca presión."
+   ],
+   "conecta": [
+    "7",
+    "1"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 21."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "93900-00824"
+  }
+ },
+ "cadenas": [
+  {
+   "t": "Rodamiento gastado",
+   "p": [
+    [
+     "3",
+     "El retén se raja y entra agua con barro."
+    ],
+    [
+     "4",
+     "El rodamiento se oxida, suena y toma juego."
+    ],
+    [
+     "1",
+     "La rueda se mueve de lado: la moto se siente floja al frenar y en las curvas."
+    ]
+   ]
+  },
+  {
+   "t": "Rotor del sensor golpeado",
+   "p": [
+    [
+     "5",
+     "Un golpe tuerce el rotor o se le pega barro."
+    ],
+    [
+     "6",
+     "Si además un tornillo se afloja, el rotor bambolea frente al sensor."
+    ],
+    [
+     "1",
+     "El ABS lee mal la velocidad de la rueda: se prende su luz y frenas sin ABS."
+    ]
+   ]
+  },
+  {
+   "t": "Llanta con poca presión",
+   "p": [
+    [
+     "8",
+     "La válvula se raja con el sol y pierde aire de a poco."
+    ],
+    [
+     "7",
+     "La llanta trabaja aplastada: se calienta, se gasta de lado y agarra menos."
+    ],
+    [
+     "1",
+     "En un hueco, el borde del rin pega contra el piso y se tuerce."
+    ]
+   ]
+  }
+ ],
+ "cuando": [
+  {
+   "que": "Llanta delantera",
+   "cuando": "Presión y dibujo <b>antes de salir</b>: 22 psi (150 kPa) en frío, con una o dos personas; nueva con el dibujo a 1,0 mm.",
+   "fuente": "manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), «Neumáticos» (p. 9-20 y 9-21) <span class=\"esq-s-ok\">Seguro</span>"
+  },
+  {
+   "que": "Rin delantero",
+   "cuando": "Que no esté descentrado ni dañado: cada 6.000 km o 6 meses.",
+   "fuente": "manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), cuadro de mantenimiento (p. 9-5, fila 9 «Ruedas») <span class=\"esq-s-ok\">Seguro</span>"
+  },
+  {
+   "que": "Rodamientos de la rueda",
+   "cuando": "Que giren suave: cada 6.000 km o 6 meses (no en el de 1.000).",
+   "fuente": "manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), cuadro de mantenimiento (p. 9-5, fila 11 «Cojinetes de rueda») <span class=\"esq-s-ok\">Seguro</span>"
+  }
+ ],
+ "sujeta": {
+  "11": [
+   "10"
+  ],
+  "12": [
+   "10"
+  ],
+  "10": [
+   "9",
+   "9b",
+   "1"
+  ],
+  "6": [
+   "5"
+  ],
+  "3": [
+   "4"
+  ],
+  "3b": [
+   "4b"
+  ],
+  "4": [
+   "2"
+  ],
+  "2": [
+   "4b"
+  ],
+  "1": [
+   "7"
+  ],
+  "7": [
+   "8"
+  ]
+ },
+ "v2": {
+  "inicio": "Piezas de la rueda delantera",
+  "con3d": [
+   "4"
+  ],
+  "toqueExtra": [],
+  "grupos": [
+   {
+    "id": "eje",
+    "nombre": "Eje y collares",
+    "corto": "Eje",
+    "piezas": [
+     "10",
+     "9",
+     "9b"
+    ],
+    "torn": [
+     {
+      "nombre": "Tuerca del eje",
+      "corto": "Tuerca",
+      "ids": [
+       "11"
+      ],
+      "cant": 1
+     },
+     {
+      "nombre": "Arandela del eje",
+      "corto": "Arandela",
+      "ids": [
+       "12"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     0,
+     1
+    ]
+   },
+   {
+    "id": "rotor",
+    "nombre": "Rotor del sensor del ABS",
+    "corto": "Rotor",
+    "piezas": [
+     "5"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillos del rotor",
+      "corto": "Tornillos",
+      "ids": [
+       "6",
+       "6b",
+       "6c"
+      ],
+      "cant": 3
+     }
+    ],
+    "pasos": [
+     2
+    ],
+    "marca": [
+     500,
+     300
+    ]
+   },
+   {
+    "id": "rodamientos",
+    "nombre": "Rodamientos y retenes",
+    "corto": "Rodamientos",
+    "piezas": [
+     "3",
+     "3b",
+     "4",
+     "4b",
+     "2"
+    ],
+    "torn": [],
+    "pasos": [
+     3
+    ],
+    "marca": [
+     606,
+     206
+    ]
+   },
+   {
+    "id": "rueda",
+    "nombre": "Rin, llanta y válvula",
+    "corto": "Rueda",
+    "piezas": [
+     "1",
+     "7",
+     "8"
+    ],
+    "torn": [],
+    "pasos": [
+     4
+    ],
+    "marca": [
+     672,
+     352
+    ]
+   }
+  ]
+ },
+ "contexto": [
+  {
+   "arte": "arteHorquilla",
+   "alPrincipio": true
+  }
+ ],
+ "pendientes": [
+  "Torques de la tuerca del eje y de los tornillos del rotor; límites de descentramiento del rin y de flexión del eje: no hay manual de servicio de la NMAX.",
+  "Confirmar en el manual de servicio si la rueda sale con el cáliper puesto (aquí se suelta por precaución) y de qué lado van el rotor y la cabeza del eje.",
+  "La llanta no tiene tarea en garaje/intervalos/yamaha_nmax_155.json (se usa el manual del propietario)."
+ ],
+ "hermana": "crypton-rueda-delantera",
+ "remapeo": {
+  "desde": "crypton-rueda-delantera",
+  "mapa": {
+   "1": "1",
+   "2": "2",
+   "3": "3",
+   "4": "4",
+   "5": "7",
+   "6": "x6",
+   "7": "9",
+   "8": "10",
+   "9": "11",
+   "10": "12",
+   "11": "x11"
+  }
+ },
+ "sistema": "rueda"
+}

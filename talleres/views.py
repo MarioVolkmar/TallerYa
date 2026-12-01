@@ -15,7 +15,7 @@ from django.utils import timezone
 from urllib.parse import quote
 
 from django.contrib.auth.decorators import login_required
-from django.db.models import Avg, Count, F, FloatField, OuterRef, Subquery
+from django.db.models import Avg, Case, Count, F, FloatField, IntegerField, OuterRef, Subquery, Value, When
 from django.db.models.functions import Coalesce, Lower
 from django.views.decorators.http import require_POST
 
@@ -38,7 +38,7 @@ def _favoritos_de(usuario, ids):
     return set(TallerFavorito.objects.filter(usuario=usuario, taller__in=ids).values_list("taller", flat=True))
 
 
-def _preparar_tarjetas(talleres, usuario=None):
+def _preparar_tarjetas(talleres, usuario=None, niveles=None):
     """Datos extra para las tarjetas: reseñas, cupón vigente, favorito, iniciales y tono del avatar (consultas fijas)."""
     ids = [t.pk for t in talleres]
     notas = {r["taller"]: r for r in Resena.objects.filter(visible=True, taller__in=ids)
@@ -47,7 +47,10 @@ def _preparar_tarjetas(talleres, usuario=None):
     favoritos = _favoritos_de(usuario, ids)
     from domicilio.models import TallerDomicilio  # «Servicio a domicilio» (una consulta para todas las tarjetas)
     a_domicilio = set(TallerDomicilio.objects.filter(activo=True, taller__in=ids).values_list("taller", flat=True))
+    if niveles is None:
+        niveles = precios_ref.niveles_precio()
     for t in talleres:
+        t.nivel_calculado = niveles.get(t.pk)  # $ a $$$ (None: no se muestra)
         t.va_domicilio = t.pk in a_domicilio
         nota = notas.get(t.pk)
         t.prom = nota["prom"] if nota else None
@@ -136,7 +139,7 @@ POR_PAGINA = 8
 ORDEN_SQL = {
     "calificacion": ["-prom_orden", "-n_orden"],
     "resenas": ["-n_orden", "-prom_orden"],
-    "precio": [F("nivel_precio").asc(nulls_last=True), "-prom_orden"],  # sin precio, al final
+    "precio": [F("nivel_orden").asc(nulls_last=True), "-prom_orden"],  # nivel calculado; sin datos, al final
     "nombre": [Lower("nombre")],
     "recomendados": ["-destacado", "-verificado", "-prom_orden"],
 }
@@ -181,12 +184,19 @@ def directorio(request, fijos=None, seo=None):
         prom_orden=Coalesce(Subquery(resenas.annotate(p=Avg("estrellas")).values("p")), 0.0, output_field=FloatField()),
         n_orden=Coalesce(Subquery(resenas.annotate(c=Count("pk")).values("c")), 0),
     )
-    orden = f.get("orden") if f.get("orden") in ORDENES else "recomendados"
+    # «Menor precio» solo se ofrece si hay niveles calculados; sin datos, la dirección vieja queda en «Recomendados»
+    niveles = precios_ref.niveles_precio()
+    ordenes = {c: n for c, n in ORDENES.items() if c != "precio" or niveles}
+    orden = f.get("orden") if f.get("orden") in ordenes else "recomendados"
+    if orden == "precio":
+        talleres = talleres.annotate(nivel_orden=Case(
+            *[When(pk__in=[pk for pk, n in niveles.items() if n == nivel], then=Value(nivel)) for nivel in (1, 2, 3)],
+            output_field=IntegerField()))
     talleres = talleres.order_by(*ORDEN_SQL[orden], "-destacado", "-verificado", "nombre", "pk")
 
     paginador = Paginator(talleres, POR_PAGINA)
     pagina = paginador.get_page(f.get("pagina"))
-    pagina.object_list = _preparar_tarjetas(list(pagina.object_list), request.user)
+    pagina.object_list = _preparar_tarjetas(list(pagina.object_list), request.user, niveles)
 
     def sin(*claves):
         resto = f.copy()
@@ -221,7 +231,7 @@ def directorio(request, fijos=None, seo=None):
         "filtros": f,
         "filtros_activos": activos,
         "orden": orden,
-        "ordenes": ORDENES,
+        "ordenes": ordenes,
         "stats": {
             **activos_todos.order_by().aggregate(total=Count("pk"), verificados=Count("pk", filter=Q(verificado=True))),
             "cupones": Cupon.objects.disponibles().filter(taller__activo=True).values("taller").distinct().count(),
@@ -324,7 +334,12 @@ def detalle(request, slug):
         inicial_cita = {"nombre": motero.nombre, "telefono": motero.celular, "moto": mis_motos[0] if mis_motos else ""}
     if request.GET.get("servicio", "").isdigit():
         inicial_cita["servicio"] = request.GET["servicio"]
+    from garaje.vista_diagnostico_libre import descripcion_guardada  # lo escrito en «Describe la falla»
+    if descripcion_guardada(request):
+        inicial_cita["detalle"] = descripcion_guardada(request, 300)
     cita_form = SolicitudCitaForm(taller=taller, initial=inicial_cita)
+    if "detalle" in inicial_cita:  # aviso de una línea: se comparte con el taller
+        cita_form.fields["detalle"].label = "Detalle (lo que escribiste en el diagnóstico; lo verá el taller)"
     resena_form = ResenaForm(initial={"nombre": request.user.first_name} if request.user.is_authenticated else None)
     # desde el aviso "califica al taller" o el recordatorio de mantenimiento del taller (?agendar=1)
     abrir = "resena" if request.GET.get("calificar") else "cita" if request.GET.get("agendar") else ""
@@ -547,7 +562,6 @@ def _completitud(taller):
         ("Horario", bool(taller.horario.strip())),
         ("Servicios", taller.servicios.exists()),
         ("Marcas que atiendes", taller.marcas.exists()),
-        ("Rango de precios", taller.nivel_precio is not None),
         ("Precios por servicio", taller.precios.exists()),
         ("Quiénes atienden", bool(perfil.equipo_limpio(taller.equipo))),
         ("Especialidades", bool(taller.especialidades)),
@@ -1053,6 +1067,11 @@ def ir(request, slug, canal):
     registrar_evento(request, "contacto", canal="whatsapp" if canal == "whatsapp" else "llamada", taller=taller.pk)
     if canal == "whatsapp":
         estadisticas.registrar(request, taller, EventoDiario.Tipo.WHATSAPP)
+        if request.GET.get("falla"):  # desde la página de una falla: el mensaje lleva la moto y la descripción
+            from garaje.motos_publico import mensaje_falla
+            texto = mensaje_falla(request.GET["falla"], taller.nombre)
+            if texto:
+                return _RedireccionContacto(f"https://wa.me/{taller.whatsapp}?text={quote(texto)}")
         return _RedireccionContacto(taller.whatsapp_con_mensaje(*_moto_y_servicio_para_wa(request, taller)))
     estadisticas.registrar(request, taller, EventoDiario.Tipo.LLAMADA)
     return _RedireccionContacto(f"tel:+{taller.whatsapp}")

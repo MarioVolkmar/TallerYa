@@ -1,0 +1,2905 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · XTZ 150 · fig. 27",
+  "titulo": "Rueda trasera y arrastre · XTZ 150",
+  "aviso": "Prototipo local. Dibujos propios de TallerYa; números de la fig. 27 del catálogo de partes XTZ150 (BBL1, 2019, Colombia): rueda de rayos, freno de tambor y corona de 45 dientes sobre el cubo."
+ },
+ "visor": {
+  "titulo": "Rueda trasera",
+  "sub": "Figura 27 · 32 números · visto desde la izquierda"
+ },
+ "textos": {
+  "pestanasAria": "Qué ver de la rueda trasera",
+  "laminaAria": "Dibujo de la rueda trasera de rayos de la XTZ 150 con su freno de tambor, la corona de 45 dientes, la cadena, el eje y los tensores. Cada número abre la ficha de su pieza.",
+  "introFunciona": "Cómo llega la fuerza del motor a la rueda, en cinco pasos. A la izquierda, piñón, cadena y corona; a la derecha, las marcas de los tensores.",
+  "introCadenas": "En la rueda trasera una pieza mala gasta a las demás: así se encadenan las fallas.",
+  "introCuando": "Manual y consejos de taller."
+ },
+ "pie": "TallerYa · piloto de esquema · 30-nov-2026 · solo local",
+ "encuadreArmado": [
+  140,
+  95,
+  567,
+  441
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 470 560",
+  "vbEscritorio": "0 0 900 320",
+  "pasos": [
+   {
+    "t": "<b>1 · Motor en neutro.</b> El piñón del motor está quieto aunque el motor esté prendido: la cadena y la rueda no se mueven. La cadena cuelga un poco por abajo: ese es su juego.",
+    "s": {
+     "gira": "quieto",
+     "juego": "ok",
+     "tiro": false,
+     "marcas": "iguales",
+     "km": "0 km/h",
+     "estado": "Moto quieta"
+    }
+   },
+   {
+    "t": "<b>2 · Arrancas en primera.</b> El piñón del motor jala la cadena por el tramo de arriba, que se tensa; la corona de 45 dientes, atornillada al cubo, gira más despacio y con más fuerza, y con ella toda la rueda.",
+    "s": {
+     "gira": "lento",
+     "juego": "ok",
+     "tiro": true,
+     "marcas": "iguales",
+     "km": "15 km/h",
+     "estado": "Tira: la corona arrastra la rueda"
+    }
+   },
+   {
+    "t": "<b>3 · Andando con buen juego.</b> Con el juego del manual y las marcas de los dos tensores iguales, la cadena entra derecha en la corona y se gasta poco.",
+    "s": {
+     "gira": null,
+     "juego": "ok",
+     "tiro": true,
+     "marcas": "iguales",
+     "km": "50 km/h",
+     "estado": "Gira parejo"
+    }
+   },
+   {
+    "t": "<b>4 · Cadena floja.</b> Al soltar y acelerar, la cadena floja da latigazos y golpea el basculante. Si sigue así, se come los dientes de la corona y puede saltar.",
+    "s": {
+     "gira": null,
+     "juego": "flojo",
+     "tiro": true,
+     "marcas": "iguales",
+     "km": "50 km/h",
+     "estado": "Latigazos: ajusta ya"
+    }
+   },
+   {
+    "t": "<b>5 · Ajustas con los tensores.</b> Moto apagada, en neutro: aflojas la tuerca del eje, corres igual los dos tensores hasta el juego del manual y marcas iguales, y aprietas el eje al torque del manual. Luego reajustas el pedal.",
+    "s": {
+     "gira": "quieto",
+     "juego": "ok",
+     "tiro": false,
+     "marcas": "distintas",
+     "km": "0 km/h",
+     "estado": "Marcas distintas: iguálalas"
+    }
+   }
+  ]
+ },
+ "fuentes": {
+  "seguro": [
+   "Catálogo de partes XTZ150 BBL1 (Colombia, 2019), fig. 27 «Rueda trasera» (pp. 32-33): números, nombres, cantidades, códigos, corona de 45 dientes, cadena 428 de 124 eslabones, rin 2.15-17.",
+   "Lubricar la cadena cada 500 km y revisar el freno trasero cada 3.000 km: manual del propietario XTZ150 (Incolmotos, rev. may-2025), cuadro general de mantenimiento pp. 6-4 a 6-6.",
+   "Llanta 110/90-17: manual del propietario XTZ150, Especificaciones p. 8-1.",
+   "Lados (cadena, tensor y corona a la izquierda; eje por el lado del freno): plano de la fig. 27 y fotos de la XTZ150."
+  ],
+  "aproximado": [
+   "Proporciones del dibujo: adaptadas de otra lámina de rueda trasera de TallerYa; no se midió una pieza real.",
+   "Torques, juego de la cadena, límites del tambor y de las bandas, presión de la llanta: sin dato (no hay manual de servicio de la XTZ150 en texto)."
+  ],
+  "lista": [
+   "Catálogo de partes XTZ150 BBL1 (Colombia, 2019), fig. 27. Copia local.",
+   "Manual del propietario y garantía XTZ150 (Incolmotos, rev. may-2025). Copia local escaneada."
+  ]
+ },
+ "comun": {
+  "atras": [
+   0.5,
+   -0.32
+  ],
+  "sombra": "url(#ntSombra)",
+  "colores": {
+   "acero": "url(#ntAcero)",
+   "cromo": "url(#ntCromo)",
+   "rosca": "url(#ntRosca)",
+   "plast": "url(#ntPlast)",
+   "estrias": "url(#ntEstrias)"
+  }
+ },
+ "lamina": "xtz150-rueda-trasera",
+ "moto": "xtz150-bbl1",
+ "figura": 27,
+ "catalogo": "xtz150-bbl1",
+ "intervalos": "yamaha_xtz_150",
+ "arte": "xtz150-rueda-trasera",
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "31",
+  "32"
+ ],
+ "nombres": {
+  "6": "Rin trasero",
+  "4": "Buje separador de la rueda",
+  "5": "Rodamiento de la rueda (lado del freno)",
+  "2": "Rodamiento de la rueda (lado de la corona)",
+  "11": "Plato del freno",
+  "12": "Bandas del freno",
+  "13": "Resorte de las bandas",
+  "14": "Resorte de las bandas (el otro)",
+  "15": "Leva del freno",
+  "22": "Indicador de desgaste",
+  "16": "Eje abrebandas",
+  "20": "Tornillo de la leva",
+  "21": "Tuerca de la leva",
+  "3": "Retén del cubo (lado de la corona)",
+  "8": "Corona",
+  "9": "Espárragos de la corona",
+  "10": "Tuercas de la corona",
+  "23": "Llanta trasera",
+  "24": "Neumático",
+  "30": "Eje de la rueda trasera",
+  "31": "Tuerca del eje",
+  "28": "Buje izquierdo",
+  "29": "Buje derecho",
+  "26": "Tensor izquierdo de la cadena",
+  "32": "Cadena",
+  "1": "Cubo trasero",
+  "7": "Rayos",
+  "17": "Retén del eje abrebandas",
+  "18": "O-ring del eje abrebandas",
+  "19": "Arandela ondulada de la leva",
+  "25": "Banda del rin",
+  "27": "Tensor derecho de la cadena"
+ },
+ "ordenChips": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "31",
+  "32"
+ ],
+ "ocultas": [
+  "17",
+  "18",
+  "25"
+ ],
+ "piezas": [
+  {
+   "id": "30",
+   "n": "30",
+   "arte": "arteEje",
+   "args": [
+    540.0,
+    262.8
+   ],
+   "anc": [
+    540.0,
+    262.8
+   ],
+   "et": [
+    -26,
+    18
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "11",
+   "n": "11",
+   "arte": "artePortaBandas",
+   "args": [
+    585.0,
+    234.0
+   ],
+   "anc": [
+    585.0,
+    234.0
+   ],
+   "et": [
+    110,
+    -40
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "17",
+   "n": "17",
+   "comun": "reten",
+   "p": {
+    "x": 585,
+    "y": 214,
+    "r": 8,
+    "ri": 4,
+    "ancho": 4
+   },
+   "anc": [
+    585,
+    214
+   ],
+   "et": [
+    -50,
+    -30
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "18",
+   "n": "18",
+   "comun": "oring",
+   "p": {
+    "x": 588,
+    "y": 210,
+    "r": 6,
+    "g": 2
+   },
+   "anc": [
+    588,
+    210
+   ],
+   "et": [
+    -50,
+    -50
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "19",
+   "n": "19",
+   "comun": "arandela",
+   "p": {
+    "x": 591,
+    "y": 206,
+    "r": 8,
+    "ri": 4,
+    "e": 1.5
+   },
+   "anc": [
+    591,
+    206
+   ],
+   "et": [
+    50,
+    -50
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "16",
+   "n": "16",
+   "comun": "pasador",
+   "p": {
+    "r": 5,
+    "largo": 18,
+    "x": 585,
+    "y": 204
+   },
+   "anc": [
+    585,
+    204
+   ],
+   "et": [
+    0,
+    -22
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "12",
+   "n": "12",
+   "arte": "arteBandas",
+   "args": [
+    580.0,
+    237.2
+   ],
+   "anc": [
+    580.0,
+    237.2
+   ],
+   "et": [
+    52,
+    0
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "13",
+   "n": "13",
+   "comun": "resorte",
+   "p": {
+    "r": 4,
+    "largo": 26,
+    "x": 580,
+    "y": 226
+   },
+   "anc": [
+    580,
+    226
+   ],
+   "et": [
+    -28,
+    10
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "14",
+   "n": "14",
+   "comun": "resorte",
+   "p": {
+    "r": 4,
+    "largo": 26,
+    "x": 580,
+    "y": 252
+   },
+   "anc": [
+    580,
+    252
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "15",
+   "n": "15",
+   "arte": "arteLeva",
+   "args": [
+    591,
+    200
+   ],
+   "anc": [
+    591,
+    200
+   ],
+   "et": [
+    -24,
+    -22
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "22",
+   "n": "22",
+   "arte": "arteIndicador",
+   "args": [
+    591,
+    200
+   ],
+   "anc": [
+    591,
+    200
+   ],
+   "et": [
+    -26,
+    0
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "20",
+   "n": "20",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 6,
+    "largo": 18,
+    "d": 7,
+    "x": 600,
+    "y": 195
+   },
+   "anc": [
+    600,
+    195
+   ],
+   "et": [
+    -26,
+    0
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "21",
+   "n": "21",
+   "comun": "tuerca",
+   "p": {
+    "r": 8,
+    "x": 600,
+    "y": 195
+   },
+   "anc": [
+    600,
+    195
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "29",
+   "n": "29",
+   "comun": "buje",
+   "p": {
+    "r": 10,
+    "ri": 6,
+    "largo": 14,
+    "x": 593.0,
+    "y": 228.9
+   },
+   "anc": [
+    593.0,
+    228.9
+   ],
+   "et": [
+    0,
+    -26
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "27",
+   "n": "27",
+   "arte": "arteTensor",
+   "args": [
+    602.0,
+    223.1
+   ],
+   "anc": [
+    602.0,
+    223.1
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "comun": "rodamiento",
+   "p": {
+    "r": 14,
+    "ri": 7,
+    "x": 558.0,
+    "y": 251.3
+   },
+   "anc": [
+    558.0,
+    251.3
+   ],
+   "et": [
+    -26,
+    14
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "comun": "rodamiento",
+   "p": {
+    "r": 14,
+    "ri": 7,
+    "x": 556,
+    "y": 252
+   },
+   "anc": [
+    556,
+    252
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "comun": "buje",
+   "p": {
+    "r": 10,
+    "ri": 6,
+    "largo": 30,
+    "x": 558,
+    "y": 251
+   },
+   "anc": [
+    562,
+    265
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "1",
+   "n": "1",
+   "comun": "buje",
+   "p": {
+    "x": 560,
+    "y": 250,
+    "r": 24,
+    "ri": 8,
+    "largo": 40
+   },
+   "anc": [
+    560,
+    250
+   ],
+   "et": [
+    -70,
+    -70
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "25",
+   "n": "25",
+   "comun": "oring",
+   "p": {
+    "x": 560,
+    "y": 250,
+    "r": 97,
+    "g": 4
+   },
+   "anc": [
+    560,
+    153
+   ],
+   "et": [
+    -40,
+    -30
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "comun": "pasador",
+   "p": {
+    "x": 640,
+    "y": 150,
+    "r": 2,
+    "largo": 60,
+    "cuerpo": "lateral",
+    "cabeza": 4,
+    "copias": [
+     [
+      8,
+      6
+     ],
+     [
+      16,
+      12
+     ]
+    ]
+   },
+   "anc": [
+    640,
+    150
+   ],
+   "et": [
+    40,
+    -40
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "comun": "rin",
+   "p": {
+    "x": 560,
+    "y": 250,
+    "r": 106,
+    "radios": 36,
+    "pestana": 9
+   },
+   "anc": [
+    611,
+    161
+   ],
+   "et": [
+    30,
+    -42
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "24",
+   "n": "24",
+   "arte": "arteNeumatico",
+   "args": [
+    560,
+    250
+   ],
+   "anc": [
+    560,
+    361
+   ],
+   "et": [
+    0,
+    0
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "23",
+   "n": "23",
+   "arte": "arteLlanta",
+   "args": [
+    560,
+    250
+   ],
+   "anc": [
+    643,
+    333
+   ],
+   "et": [
+    42,
+    40
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "comun": "reten",
+   "p": {
+    "r": 14,
+    "ri": 8,
+    "x": 556.0,
+    "y": 252.6
+   },
+   "anc": [
+    556.0,
+    252.6
+   ],
+   "et": [
+    0,
+    -28
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "arte": "arteCorona",
+   "args": [
+    550.0,
+    256.4
+   ],
+   "anc": [
+    550,
+    316
+   ],
+   "et": [
+    -24,
+    48
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 5,
+    "largo": 16,
+    "d": 7,
+    "x": 590,
+    "y": 256,
+    "copias": [
+     [
+      -20.0,
+      34.6
+     ],
+     [
+      -60.0,
+      34.6
+     ],
+     [
+      -80.0,
+      0.0
+     ],
+     [
+      -60.0,
+      -34.6
+     ],
+     [
+      -20.0,
+      -34.6
+     ]
+    ]
+   },
+   "anc": [
+    578.3,
+    228.1
+   ],
+   "et": [
+    24,
+    -50
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "comun": "tuerca",
+   "p": {
+    "r": 8,
+    "x": 590,
+    "y": 240,
+    "copias": [
+     [
+      26,
+      0
+     ],
+     [
+      52,
+      0
+     ],
+     [
+      78,
+      0
+     ],
+     [
+      104,
+      0
+     ],
+     [
+      130,
+      0
+     ]
+    ]
+   },
+   "anc": [
+    590,
+    240
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "32",
+   "n": "32",
+   "arte": "arteCadena",
+   "args": [
+    550,
+    256.4,
+    250,
+    236
+   ],
+   "anc": [
+    400,
+    203
+   ],
+   "et": [
+    0,
+    -40
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "28",
+   "n": "28",
+   "comun": "buje",
+   "p": {
+    "r": 11,
+    "ri": 7,
+    "largo": 14,
+    "x": 546.0,
+    "y": 259.0
+   },
+   "anc": [
+    546.0,
+    259.0
+   ],
+   "et": [
+    0,
+    -28
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "26",
+   "n": "26",
+   "arte": "arteTensor",
+   "args": [
+    543.0,
+    260.9
+   ],
+   "anc": [
+    491,
+    261
+   ],
+   "et": [
+    -40,
+    36
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "31",
+   "n": "31",
+   "comun": "tuerca",
+   "p": {
+    "r": 12,
+    "x": 537.0,
+    "y": 264.7
+   },
+   "anc": [
+    537.0,
+    264.7
+   ],
+   "et": [
+    -76,
+    -6
+   ],
+   "vis": "arm"
+  }
+ ],
+ "pasos": [
+  {
+   "t": "<b>Freno suelto, cadena y eje.</b> Rueda en el aire sobre un soporte firme, en neutro. Suelta la varilla de la [[15|leva]]; afloja la [[31|tuerca]] y los [[26|tensores]], adelanta la rueda, saca la [[32|cadena]] de la corona, quita la tuerca y saca el [[30|eje]] por el freno.",
+   "m": {
+    "31": [
+     -478,
+     276
+    ],
+    "32": [
+     -42,
+     -75
+    ],
+    "30": [
+     -380,
+     337
+    ],
+    "26": [
+     -405,
+     225
+    ],
+    "27": [
+     198,
+     306
+    ]
+   }
+  },
+  {
+   "t": "<b>Bujes y rueda.</b> Con la cadena ya fuera de la corona, baja la rueda. Salen los bujes [[28|izquierdo]] y [[29|derecho]]: no los cambies de lado. Al armar: ajusta la cadena y el pedal y prueba el freno antes de rodar.",
+   "m": {
+    "28": [
+     -308,
+     248
+    ],
+    "29": [
+     268,
+     213
+    ]
+   }
+  },
+  {
+   "t": "<b>Plato y bandas.</b> Saca el [[11|plato]]; limpia el polvo con trapo húmedo, sin soplarlo. Quita las [[12|bandas]] abriéndolas en V y salen sus [[13|dos]] [[14|resortes]].",
+   "m": {
+    "11": [
+     215,
+     -64
+    ],
+    "12": [
+     222,
+     53
+    ],
+    "13": [
+     206,
+     136
+    ],
+    "14": [
+     262,
+     126
+    ]
+   }
+  },
+  {
+   "t": "<b>Leva y eje abrebandas.</b> Marca [[15|leva]] y [[16|eje abrebandas]] y afloja [[21|tuerca]] y [[20|tornillo]]. Salen la leva, el [[22|indicador]] y la [[19|arandela ondulada]]; el eje sale por dentro y luego el [[18|O-ring]] y el [[17|retén]]. Al armar: marcas alineadas, retén y O-ring nuevos con grasa.",
+   "m": {
+    "21": [
+     242,
+     -133
+    ],
+    "20": [
+     192,
+     -118
+    ],
+    "15": [
+     99,
+     -130
+    ],
+    "22": [
+     27,
+     -153
+    ],
+    "19": [
+     43,
+     -35
+    ],
+    "16": [
+     277,
+     44
+    ],
+    "18": [
+     -3,
+     -80
+    ],
+    "17": [
+     -68,
+     -66
+    ]
+   }
+  },
+  {
+   "t": "<b>Corona.</b> Quita en cruz las seis [[10|tuercas]] y sale la [[8|corona]]. Los [[9|espárragos]] se quedan en el cubo: solo salen si están dañados. Al armar: tuercas en cruz con el torque del manual de servicio.",
+   "m": {
+    "10": [
+     132,
+     416
+    ],
+    "8": [
+     -190,
+     304
+    ],
+    "9": [
+     124,
+     307
+    ]
+   }
+  },
+  {
+   "t": "<b>Retén y rodamiento de la corona.</b> Saca el [[3|retén]] con una palanca, sin rayar el cubo, y bota el [[2|rodamiento]] desde el otro lado con botador o extractor. Al armar: los dos nuevos, empujados por la pista de afuera, y grasa en el labio.",
+   "m": {
+    "3": [
+     -41,
+     252
+    ],
+    "2": [
+     92,
+     156
+    ]
+   }
+  },
+  {
+   "t": "<b>Rodamiento del freno y buje.</b> Sale el [[4|buje separador]] y bota el [[5|rodamiento]] del lado del freno desde el lado de la corona. Al armar: rodamiento nuevo, empujado por la pista de afuera.",
+   "m": {
+    "5": [
+     166,
+     161
+    ],
+    "4": [
+     236,
+     192
+    ]
+   }
+  },
+  {
+   "t": "<b>Llanta, rayos y cubo.</b> [[23|Llanta]], [[24|neumático]] y [[25|banda del rin]] salen con desmontadora. Los [[7|rayos]], el [[6|rin]] y el [[1|cubo]] solo se separan en taller: la rueda hay que centrarla al armar.",
+   "m": {
+    "23": [
+     -382,
+     100
+    ],
+    "24": [
+     -241,
+     48
+    ],
+    "25": [
+     7,
+     21
+    ],
+    "7": [
+     48,
+     -87
+    ],
+    "6": [
+     -23,
+     -1
+    ],
+    "1": [
+     -100,
+     170
+    ]
+   }
+  }
+ ],
+ "textoArmado": "La rueda trasera vista desde el lado de la cadena. El freno de tambor va del otro lado, detrás de la rueda. Toca un grupo para ver sus piezas.",
+ "fichas": {
+  "6": {
+   "nombre": "Rin trasero",
+   "cat": "ARO (2.15-17) · 1 pieza",
+   "codigo": "94421-17801",
+   "que": "El aro de acero de 2.15 × 17 donde se monta la [[23|llanta]]; los [[7|rayos]] lo unen al [[1|cubo]].",
+   "corto": "Sostiene la llanta de atrás, lleva los rodamientos y hace de tambor donde frenan las bandas. Es la rueda de aluminio de la parte trasera de la moto.",
+   "sirve": "Sostiene la [[23|llanta]] y, tensado por los [[7|rayos]], la mantiene redonda y centrada alrededor del [[1|cubo]].",
+   "sintomas": [
+    "La rueda bambolea al girarla con la mano.",
+    "La llanta pierde aire por un golpe en la pestaña."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "Un hueco a velocidad tuerce o abolla la pestaña."
+    ],
+    [
+     "desgaste",
+     "Con rayos flojos se descentra y pierde su redondez."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Torcido, rajado o golpeado en la pestaña, va nuevo; un descentrado leve se corrige templando rayos en taller.",
+   "dif": "taller",
+   "cuando": "Revisa que gire derecho cada vez que cambies la llanta.",
+   "arrastra": [
+    "Rin torcido → la [[23|llanta]] se gasta dispareja y la moto vibra."
+   ],
+   "conecta": [
+    "23",
+    "7",
+    "1",
+    "25"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 27 (pp. 32-33)."
+    ],
+    [
+     "ok",
+     "Rin de acero 2.15-17 de rayos; el tambor va en el cubo: catálogo XTZ150 BBL1, fig. 27."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "4": {
+   "nombre": "Buje separador de la rueda",
+   "cat": "ESPACIADOR · 1 pieza",
+   "codigo": "90387-15827",
+   "que": "El tubo que va adentro del [[1|cubo]], entre los rodamientos [[5|del freno]] y [[2|de la corona]], por donde pasa el [[30|eje]].",
+   "corto": "Mantiene los rodamientos separados para que el apriete del eje no los dañe. Es un tubo de acero dentro del centro de la rueda, entre ambos.",
+   "sirve": "Deja la distancia justa entre los rodamientos para que el apriete del eje no los aplaste.",
+   "sintomas": [
+    "La rueda queda dura después de apretar el eje.",
+    "Rodamientos que se dañan seguido."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se olvida al cambiar rodamientos o se mete torcido."
+    ],
+    [
+     "desgaste",
+     "Las puntas se marcan si los rodamientos giraron flojos."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Es barato; marcado o doblado, va nuevo.",
+   "dif": "taller",
+   "cuando": "Revísalo cada vez que cambies los rodamientos de la rueda.",
+   "arrastra": [
+    "Sin buje → el apriete de la [[31|tuerca del eje]] carga de lado los [[5|rodamientos]]."
+   ],
+   "conecta": [
+    "5",
+    "2",
+    "30"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 27 (pp. 32-33)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "5": {
+   "nombre": "Rodamiento de la rueda (lado del freno)",
+   "cat": "COJINETE · 1 pieza",
+   "codigo": "93306-252X6",
+   "que": "El rodamiento sellado del [[1|cubo]] del lado del [[11|plato del freno]].",
+   "corto": "Deja girar la rueda sobre el eje sin juego. Es un rodamiento sellado en el centro de la rueda, del lado donde está el plato del freno.",
+   "sirve": "Deja girar la rueda sobre el [[30|eje]] sin juego.",
+   "sintomas": [
+    "Zumbido que sube con la velocidad.",
+    "La rueda tiene juego de lado con la rueda en el aire."
+   ],
+   "fallas": [
+    [
+     "humedad",
+     "El agua del lavado a presión lo oxida."
+    ],
+    [
+     "desgaste",
+     "Los kilómetros le abren juego."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Un rodamiento con juego no se repara: va nuevo, en pareja con el otro.",
+   "dif": "taller",
+   "cuando": "Mueve la rueda de lado cada vez que la desmontes.",
+   "arrastra": [
+    "Rodamiento con juego → la rueda bambolea y la [[32|cadena]] se sale."
+   ],
+   "conecta": [
+    "2",
+    "4",
+    "6",
+    "30"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 27 (pp. 32-33)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "2": {
+   "nombre": "Rodamiento de la rueda (lado de la corona)",
+   "cat": "COJINETE · 1 pieza",
+   "codigo": "93306-302YM",
+   "que": "El rodamiento sellado del [[1|cubo]] del lado de la cadena, detrás de su [[3|retén]].",
+   "corto": "Ayuda a cargar el peso y el tirón de la cadena mientras la rueda gira suave. Es un rodamiento sellado en el centro, del lado de la corona.",
+   "sirve": "Comparte con el otro [[5|rodamiento]] el peso de la moto y el tirón de la cadena.",
+   "sintomas": [
+    "Zumbido que sube con la velocidad.",
+    "Juego de lado en la rueda."
+   ],
+   "fallas": [
+    [
+     "humedad",
+     "Entra agua si el [[3|retén]] está roto."
+    ],
+    [
+     "desgaste",
+     "Una cadena muy tensa lo carga de más."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Se cambia nuevo y en pareja con el otro rodamiento.",
+   "dif": "taller",
+   "cuando": "Revísalo con el otro rodamiento cada vez que desmontes la rueda.",
+   "arrastra": [
+    "Rodamiento malo → la corona bambolea y la [[32|cadena]] se gasta torcida."
+   ],
+   "conecta": [
+    "5",
+    "4"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 27 (pp. 32-33)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "11": {
+   "nombre": "Plato del freno",
+   "cat": "PLACA DE ZAPATA DE FRENO · 1 pieza",
+   "codigo": "1SB-F5321-00",
+   "que": "El plato que tapa el tambor del lado derecho: lleva las [[12|bandas]], el [[16|eje abrebandas]] y la [[15|leva]].",
+   "corto": "Sostiene las bandas y no gira con la rueda porque queda trabado en el basculante. Es la tapa del lado derecho del tambor del freno.",
+   "sirve": "Sostiene las [[12|bandas]] y el [[16|eje abrebandas]]; su anclaje al basculante no lo deja girar con la rueda.",
+   "sintomas": [
+    "Chirrido al frenar.",
+    "El pedal baja más de lo normal."
+   ],
+   "fallas": [
+    [
+     "humedad",
+     "El agua entra y oxida el eje abrebandas."
+    ],
+    [
+     "golpe",
+     "Se raja si el anclaje queda suelto."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se limpia y se engrasa el eje; rajado, va nuevo.",
+   "dif": "media",
+   "cuando": "Límpialo cada vez que cambies las bandas.",
+   "arrastra": [
+    "Plato suelto → gira con la rueda y el freno se traba."
+   ],
+   "conecta": [
+    "12",
+    "16",
+    "15"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 27 (pp. 32-33)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "12": {
+   "nombre": "Bandas del freno",
+   "cat": "JUEGO DE ZAPATA DE FRENO · 1 pieza",
+   "codigo": "4S9-WF530-00",
+   "que": "Las dos bandas con forro que se abren adentro del tambor del [[1|cubo]].",
+   "corto": "Rozan el tambor y frenan la rueda cuando pisas el pedal. Son las piezas curvas con forro que se abren por dentro del centro de la rueda.",
+   "sirve": "Rozan el tambor y frenan la rueda cuando pisas el pedal.",
+   "sintomas": [
+    "El freno trasero no agarra.",
+    "Chirrido o rayado metálico.",
+    "El [[22|indicador]] llega al final de la escala."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El forro se gasta hasta el metal."
+    ],
+    [
+     "humedad",
+     "Mojadas o con grasa, resbalan."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Se cambian en juego cuando el forro llega al límite del manual de servicio o el indicador sale de su zona.",
+   "dif": "media",
+   "cuando": "Revisa el indicador cada 3.000 km (manual del propietario).",
+   "arrastra": [
+    "Bandas gastadas → rayan el tambor del [[1|cubo]]."
+   ],
+   "conecta": [
+    "11",
+    "13",
+    "14",
+    "16",
+    "1"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 27 (pp. 32-33)."
+    ],
+    [
+     "ok",
+     "Revisar el freno trasero cada 3.000 km: manual del propietario XTZ150 (Incolmotos, rev. may-2025), cuadro general de mantenimiento pp. 6-4 a 6-6, fila 7."
+    ],
+    [
+     "ap",
+     "Límite del forro: manual de servicio (sin dato aquí)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ok",
+    "cuando": "ok"
+   }
+  },
+  "13": {
+   "nombre": "Resorte de las bandas",
+   "cat": "RESORTE DE TENSION · 1 pieza",
+   "codigo": "90506-12801",
+   "que": "Uno de los dos resortes que unen las [[12|bandas]] por sus puntas.",
+   "corto": "Recoge las bandas cuando sueltas el pedal para que no vayan rozando. Es uno de los resortes que las unen por las puntas, dentro del tambor.",
+   "sirve": "Cierra las bandas cuando sueltas el pedal, para que no rocen.",
+   "sintomas": [
+    "El freno queda pegado o la rueda se calienta."
+   ],
+   "fallas": [
+    [
+     "calor",
+     "El calor del frenado lo debilita."
+    ],
+    [
+     "edad",
+     "Se estira y pierde fuerza."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Se cambia con las bandas: es barato.",
+   "dif": "media",
+   "cuando": "Cámbialo cada vez que cambies las bandas.",
+   "arrastra": [
+    "Resorte flojo → las [[12|bandas]] rozan y se recalientan."
+   ],
+   "conecta": [
+    "12",
+    "14"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 27 (pp. 32-33)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "14": {
+   "nombre": "Resorte de las bandas (el otro)",
+   "cat": "RESORTE DE TENSION · 1 pieza",
+   "codigo": "90506-15802",
+   "que": "El otro resorte de las [[12|bandas]], distinto del primero: uno va del lado del eje abrebandas y el otro del lado del pivote; no se intercambian.",
+   "sirve": "Junto con el [[13|otro resorte]], devuelve las bandas a su lugar.",
+   "sintomas": [
+    "El freno queda pegado."
+   ],
+   "fallas": [
+    [
+     "calor",
+     "El calor lo debilita."
+    ],
+    [
+     "maluso",
+     "Se cambia de punta con el otro al armar."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Se cambia con las bandas.",
+   "dif": "media",
+   "cuando": "Cámbialo cada vez que cambies las bandas.",
+   "arrastra": [
+    "Resortes cambiados de punta → las [[12|bandas]] no cierran parejo."
+   ],
+   "conecta": [
+    "12",
+    "13"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 27 (pp. 32-33)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "15": {
+   "nombre": "Leva del freno",
+   "cat": "PALANCA DE ARBOL DE LEVAS · 1 pieza",
+   "codigo": "B0L-F5355-00",
+   "que": "El brazo en la punta del [[16|eje abrebandas]], donde llega la varilla del pedal.",
+   "corto": "Convierte el tirón de la varilla del pedal en el giro que abre las bandas. Es el brazo que va en la punta del eje del freno trasero.",
+   "sirve": "Convierte el tirón de la varilla en giro del eje que abre las [[12|bandas]].",
+   "sintomas": [
+    "El pedal baja mucho antes de frenar.",
+    "El freno no suelta del todo."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Montada fuera de su marca, el freno pierde recorrido."
+    ],
+    [
+     "desgaste",
+     "Las estrías se comen si el tornillo queda flojo."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se monta de nuevo en su marca; con estrías comidas, va nueva.",
+   "dif": "media",
+   "cuando": "Revisa su marca cada vez que cambies las bandas.",
+   "arrastra": [
+    "Leva corrida → el pedal pierde recorrido y el freno no agarra."
+   ],
+   "conecta": [
+    "16",
+    "22",
+    "20",
+    "12"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 27 (pp. 32-33)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "22": {
+   "nombre": "Indicador de desgaste",
+   "cat": "PLACA INDICADOR · 1 pieza",
+   "codigo": "4GU-F533A-01",
+   "que": "La placa con flecha que va en el [[16|eje abrebandas]] y apunta a una escala del [[11|plato]].",
+   "corto": "Te muestra sin desarmar cuánto forro les queda a las bandas. Es una flechita en el eje del freno que apunta a una escala del plato.",
+   "sirve": "Te dice sin desarmar cuánto forro les queda a las [[12|bandas]].",
+   "sintomas": [
+    "La flecha llega al final de la escala al pisar el freno."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se monta en otro diente y marca mal."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Al armar, su saliente va en la muesca del eje abrebandas; casi nunca se daña.",
+   "dif": "facil",
+   "cuando": "Míralo con el pedal pisado en cada mantenimiento.",
+   "arrastra": [
+    "Indicador mal puesto → crees que hay forro y las [[12|bandas]] llegan al metal."
+   ],
+   "conecta": [
+    "16",
+    "12",
+    "11"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 27 (pp. 32-33)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "16": {
+   "nombre": "Eje abrebandas",
+   "cat": "ARBOL DE LEVAS · 1 pieza",
+   "codigo": "B0L-F5351-00",
+   "que": "El eje que atraviesa el [[11|plato]]: adentro tiene una leva plana que separa las [[12|bandas]].",
+   "corto": "Al girar, abre las bandas contra el tambor y frena. Es un eje que atraviesa el plato del freno, con una forma plana en la punta.",
+   "sirve": "Al girar, abre las bandas contra el tambor.",
+   "sintomas": [
+    "Pedal duro.",
+    "El freno queda pegado."
+   ],
+   "fallas": [
+    [
+     "humedad",
+     "Se oxida en el plato y se pega."
+    ],
+    [
+     "desgaste",
+     "La leva plana se gasta y pierde recorrido."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se limpia y se engrasa poco; gastado, va nuevo.",
+   "dif": "media",
+   "cuando": "Engrásalo poco cada vez que cambies las bandas.",
+   "arrastra": [
+    "Eje pegado → el freno trasero queda frenando."
+   ],
+   "conecta": [
+    "15",
+    "22",
+    "11",
+    "12"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 27 (pp. 32-33)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "20": {
+   "nombre": "Tornillo de la leva",
+   "cat": "TORNILLO · 1 pieza",
+   "codigo": "90101-06821",
+   "que": "El tornillo que aprieta la [[15|leva]] sobre el [[16|eje abrebandas]].",
+   "corto": "Aprieta la palanca del freno para que no patine sobre las estrías del eje. Es el tornillo que la cierra, junto al plato en la rueda trasera.",
+   "sirve": "Cierra la leva para que no patine sobre las estrías.",
+   "sintomas": [
+    "La leva se mueve sobre el eje."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Flojo, la leva se come las estrías."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si la rosca está pasada, va nuevo.",
+   "dif": "facil",
+   "cuando": "Apriétalo con la leva en su marca y el torque del manual de servicio, cada vez que cambies las bandas.",
+   "arrastra": [
+    "Tornillo flojo → la [[15|leva]] patina y el freno pierde recorrido."
+   ],
+   "conecta": [
+    "15",
+    "21"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 27 (pp. 32-33)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ok"
+   }
+  },
+  "21": {
+   "nombre": "Tuerca de la leva",
+   "cat": "TUERCA · 1 pieza",
+   "codigo": "95302-06600",
+   "que": "La tuerca que cierra el [[20|tornillo]] de la [[15|leva]].",
+   "corto": "Mantiene apretada la palanca del freno en su eje. Es la tuerca que cierra su tornillo, junto al plato del freno en la rueda trasera.",
+   "sirve": "Mantiene apretada la leva.",
+   "sintomas": [
+    "La leva se mueve sobre el eje."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se pierde si no se aprieta."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Es barata: va nueva si se daña.",
+   "dif": "facil",
+   "cuando": "Revísala con el tornillo.",
+   "arrastra": [
+    "Sin tuerca → el [[20|tornillo]] se sale."
+   ],
+   "conecta": [
+    "20",
+    "15"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 27 (pp. 32-33)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "3": {
+   "nombre": "Retén del cubo (lado de la corona)",
+   "cat": "SELLO ACEITE · 1 pieza",
+   "codigo": "93106-26804",
+   "que": "El retén de caucho del [[1|cubo]] del lado de la cadena, delante del [[2|rodamiento]].",
+   "corto": "Tapa el rodamiento del lado de la corona contra el agua y el polvo.",
+   "sirve": "Tapa el [[2|rodamiento]] contra el agua y el polvo.",
+   "sintomas": [
+    "Óxido o grasa sucia saliendo junto al eje."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El labio se reseca."
+    ],
+    [
+     "humedad",
+     "El lavado a presión lo atraviesa."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Un retén sacado no se vuelve a usar.",
+   "dif": "taller",
+   "cuando": "Cámbialo cada vez que cambies el rodamiento.",
+   "arrastra": [
+    "Retén roto → el agua oxida el [[2|rodamiento]]."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 27 (pp. 32-33)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "8": {
+   "nombre": "Corona",
+   "cat": "CORONA (45D) · 1 pieza",
+   "codigo": "BBL-F5445-00",
+   "que": "La corona de 45 dientes atornillada al [[1|cubo]] con seis [[9|espárragos]] y sus [[10|tuercas]].",
+   "corto": "Recibe la cadena y hace girar la rueda con más fuerza y menos vueltas que el motor. Es la estrella grande atornillada en la rueda de atrás.",
+   "sirve": "Recibe la [[32|cadena]] y mueve la rueda más despacio y con más fuerza que el piñón del motor.",
+   "sintomas": [
+    "La cadena salta al acelerar.",
+    "Dientes afilados o en gancho."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Una cadena estirada le afila los dientes."
+    ],
+    [
+     "maluso",
+     "Sin lubricar, se gasta en pocos miles de km."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Se cambia en juego con la cadena y el piñón.",
+   "dif": "media",
+   "cuando": "Revísala cada vez que ajustes la cadena.",
+   "arrastra": [
+    "Corona gastada → se come la [[32|cadena]] nueva en poco tiempo."
+   ],
+   "conecta": [
+    "32",
+    "9",
+    "10"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 27 (pp. 32-33)."
+    ],
+    [
+     "ok",
+     "41 dientes: catálogo, fig. 26."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "9": {
+   "nombre": "Espárragos de la corona",
+   "cat": "ESPARRAGO · 6 piezas",
+   "codigo": "90116-08844",
+   "que": "Los seis tornillos sin cabeza fijos en el [[1|cubo]], que pasan por la [[8|corona]].",
+   "corto": "Sujetan la corona junto con sus tuercas para que no se mueva. Son los tornillos que atraviesan la corona y su soporte, en la rueda de atrás.",
+   "sirve": "Sujetan la corona al cubo.",
+   "sintomas": [
+    "La corona se mueve sobre el cubo."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretados sin cruz, tuercen la corona."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se quedan en el cubo; solo se cambian si la rosca está dañada.",
+   "dif": "media",
+   "cuando": "Revísalos cada vez que cambies la corona.",
+   "arrastra": [
+    "Tornillos flojos → la [[8|corona]] bambolea y la [[32|cadena]] se sale."
+   ],
+   "conecta": [
+    "8",
+    "10"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 27 (pp. 32-33)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "10": {
+   "nombre": "Tuercas de la corona",
+   "cat": "TUERCA DE AUTO-CIERRE · 6 piezas",
+   "codigo": "95602-08200",
+   "que": "Las seis tuercas autoblocantes que cierran los [[9|espárragos]] de la [[8|corona]].",
+   "corto": "Aprietan la corona contra el cubo para que no se afloje. Son seis tuercas con brida.",
+   "sirve": "Aprietan la [[8|corona]] contra el [[1|cubo]].",
+   "sintomas": [
+    "La corona se mueve."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se aprietan sin cruz o sin torque."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Nuevas si la rosca se daña.",
+   "dif": "media",
+   "cuando": "Apriétalas en cruz cada vez que cambies la corona.",
+   "arrastra": [
+    "Tuercas flojas → la [[8|corona]] se tuerce."
+   ],
+   "conecta": [
+    "9",
+    "8"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 27 (pp. 32-33)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "23": {
+   "nombre": "Llanta trasera",
+   "cat": "NEUMATICO (110/90-17 C6017Y 60 · 1 pieza",
+   "codigo": "94111-17809",
+   "que": "La cubierta 110/90-17 de tacos, montada en el [[6|rin]] con el [[24|neumático]] adentro.",
+   "corto": "Agarra el piso y le entrega la fuerza del motor. Es el caucho de la rueda de atrás, con la cámara adentro.",
+   "sirve": "Agarra el piso y lleva la fuerza de la rueda al pavimento.",
+   "sintomas": [
+    "La moto se va de lado en curva.",
+    "Labrado liso en el centro."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se gasta en el centro con los kilómetros."
+    ],
+    [
+     "maluso",
+     "Con poca presión se calienta y se raja de lado."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Se cambia cuando el labrado llega al indicador.",
+   "dif": "taller",
+   "cuando": "Revisa la presión en frío antes de salir, con el dato de la etiqueta o del manual del propietario, y cámbiala cuando el labrado llegue al testigo.",
+   "arrastra": [
+    "Llanta baja → se gasta de lado y la moto pierde agarre."
+   ],
+   "conecta": [
+    "24",
+    "6"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 27 (pp. 32-33)."
+    ],
+    [
+     "ok",
+     "Medida 110/90-17: manual del propietario XTZ150, Especificaciones p. 8-1."
+    ],
+    [
+     "ap",
+     "Función y fallas: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "porque": "ap",
+    "cuando": "ok"
+   }
+  },
+  "24": {
+   "nombre": "Neumático",
+   "cat": "TUBO (3.75/4.00-17) · 1 pieza",
+   "codigo": "94211-17801",
+   "que": "La cámara 3.75/4.00-17 que va adentro de la [[23|llanta]], con su válvula.",
+   "corto": "Guarda el aire que sostiene la llanta. Es la cámara que va por dentro, con su válvula.",
+   "sirve": "Guarda el aire que sostiene la llanta.",
+   "sintomas": [
+    "La llanta se baja de un día para otro."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "Un hueco con poca presión la pellizca."
+    ],
+    [
+     "edad",
+     "Se reseca junto a la válvula."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Un pinchazo pequeño se parcha; rajada en la válvula, va nueva.",
+   "dif": "taller",
+   "cuando": "Revísala cada vez que la llanta pierda aire.",
+   "arrastra": [
+    "Neumático con fuga → rodar bajo daña la [[23|llanta]]."
+   ],
+   "conecta": [
+    "23",
+    "6"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 27 (pp. 32-33)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "30": {
+   "nombre": "Eje de la rueda trasera",
+   "cat": "EJE DE RUEDA · 1 pieza",
+   "codigo": "B0L-F5381-00",
+   "que": "La varilla de acero que atraviesa los [[26|tensores]], los bujes, la rueda y el [[11|plato del freno]]. Entra por el lado del freno.",
+   "corto": "Sostiene la rueda de atrás y, con los tensores, permite templar la cadena. Es una varilla de acero que atraviesa el basculante y el centro de la rueda.",
+   "sirve": "Sostiene la rueda en el basculante y, con los tensores, deja ajustar la cadena.",
+   "sintomas": [
+    "La rueda bambolea aunque los rodamientos estén bien."
+   ],
+   "fallas": [
+    [
+     "humedad",
+     "Sin grasa se oxida y se pega."
+    ],
+    [
+     "golpe",
+     "Se dobla en una caída."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Doblado no se endereza: va nuevo.",
+   "dif": "media",
+   "cuando": "Engrásalo cada vez que saques la rueda.",
+   "arrastra": [
+    "Eje doblado → la rueda va cruzada y gasta la [[32|cadena]]."
+   ],
+   "conecta": [
+    "31",
+    "28",
+    "29",
+    "26",
+    "4"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 27 (pp. 32-33)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "31": {
+   "nombre": "Tuerca del eje",
+   "cat": "TUERCA DE AUTO-CIERRE · 1 pieza",
+   "codigo": "95602-14200",
+   "que": "La tuerca autoblocante que cierra el [[30|eje]] trasero.",
+   "corto": "Aprieta el eje para que la rueda quede firme y sin juego. Es la tuerca que lo cierra por un extremo; no la reemplaces por una cualquiera.",
+   "sirve": "Aprieta el eje para que la rueda no se mueva.",
+   "sintomas": [
+    "La rueda se corre al frenar."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretada sin torque o reusada muchas veces."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Es autoblocante: si ya gira suelta con la mano, va nueva.",
+   "dif": "media",
+   "cuando": "Apriétala con el torque del manual de servicio cada vez que ajustes la cadena; si el nailon ya no agarra, va nueva.",
+   "arrastra": [
+    "Tuerca floja → el [[30|eje]] se corre y la cadena se suelta."
+   ],
+   "conecta": [
+    "30",
+    "26"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 27 (pp. 32-33)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ok"
+   }
+  },
+  "28": {
+   "nombre": "Buje izquierdo",
+   "cat": "COLLAR DE RUEDA · 1 pieza",
+   "codigo": "B0L-F5383-00",
+   "que": "El collar del lado de la cadena, entre el [[26|tensor]] y el [[3|retén]] del cubo.",
+   "corto": "Centra la rueda en el basculante para que quede derecha. Es un buje del lado de la cadena, entre el tensor y el soporte de la corona.",
+   "sirve": "Centra la rueda en el basculante.",
+   "sintomas": [
+    "La corona queda corrida y la cadena roza."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se cambia de lado con el otro buje."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Marcado, va nuevo.",
+   "dif": "facil",
+   "cuando": "Anota su lado cada vez que saques la rueda.",
+   "arrastra": [
+    "Bujes cambiados de lado → la [[32|cadena]] trabaja torcida."
+   ],
+   "conecta": [
+    "30",
+    "29"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 27 (pp. 32-33)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "29": {
+   "nombre": "Buje derecho",
+   "cat": "ESPACIADOR · 1 pieza",
+   "codigo": "90387-15802",
+   "que": "El collar del lado del freno, entre el [[27|tensor derecho]] y el [[11|plato]].",
+   "sirve": "Centra la rueda del lado del freno.",
+   "sintomas": [
+    "El plato roza el basculante."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se cambia de lado con el otro buje."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Marcado, va nuevo.",
+   "dif": "facil",
+   "cuando": "Anota su lado cada vez que saques la rueda.",
+   "arrastra": [
+    "Buje fuera de lugar → la rueda queda corrida."
+   ],
+   "conecta": [
+    "30",
+    "11",
+    "28"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 27 (pp. 32-33)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "26": {
+   "nombre": "Tensor izquierdo de la cadena",
+   "cat": "TIRADOR DE CADENA 1 · 1 pieza",
+   "codigo": "1SB-F5388-00",
+   "que": "La platina con marcas en la punta izquierda del basculante, del lado de la cadena; ahí va la [[31|tuerca]] del eje.",
+   "corto": "Corre el eje hacia atrás para templar la cadena. Es la platina con marcas de la punta izquierda del basculante.",
+   "sirve": "Corre el eje hacia atrás para templar la cadena; sus marcas deben quedar iguales a las del [[27|derecho]].",
+   "sintomas": [
+    "Las marcas de los dos lados no coinciden.",
+    "Ya no alcanzan a tensar la cadena."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se corre uno más que el otro."
+    ],
+    [
+     "desgaste",
+     "Con la cadena estirada llegan al tope."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se ajusta; doblado o con la rosca dañada, va nuevo.",
+   "dif": "facil",
+   "cuando": "Ajústalo cuando el juego de la cadena pase del que pide el manual de servicio.",
+   "arrastra": [
+    "Tensores desiguales → el [[30|eje]] queda cruzado y la [[32|cadena]] se sale."
+   ],
+   "conecta": [
+    "30",
+    "32"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 27 (pp. 32-33)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "32": {
+   "nombre": "Cadena",
+   "cat": "CADENA (CHOHO428HO 124L) · 1 pieza",
+   "codigo": "94568-H9124",
+   "que": "La cadena 428 con O-rings de 124 eslabones que une el piñón del motor con la [[8|corona]].",
+   "corto": "Lleva la fuerza del motor a la rueda de atrás. Es la que va entre el piñón y la corona; necesita estar lubricada y bien templada.",
+   "sirve": "Lleva la fuerza del motor a la rueda.",
+   "sintomas": [
+    "Ruido de cadena seca.",
+    "Golpea el basculante al soltar el acelerador.",
+    "Juego de más del que pide el manual."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se estira con los kilómetros."
+    ],
+    [
+     "maluso",
+     "Sin lubricar se oxida y se pega."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Estirada no se recorta: se cambia en juego con corona y piñón.",
+   "dif": "facil",
+   "cuando": "Lubrícala cada 500 km y después de lavar o rodar con lluvia (manual del propietario), con lubricante para cadenas con O-ring.",
+   "arrastra": [
+    "Cadena estirada → afila los dientes de la [[8|corona]]."
+   ],
+   "conecta": [
+    "8",
+    "26"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 27 (pp. 32-33)."
+    ],
+    [
+     "ok",
+     "Lubricar cada 500 km, con lluvia o tras lavar, con lubricante para cadenas con O-ring: manual del propietario XTZ150 (Incolmotos, rev. may-2025), cuadro general de mantenimiento pp. 6-4 a 6-6, fila 14."
+    ],
+    [
+     "ap",
+     "Función y fallas: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sintomas": "ap",
+    "porque": "ap",
+    "cuando": "ok"
+   }
+  },
+  "1": {
+   "nombre": "Cubo trasero",
+   "que": "La pieza de aluminio del centro de la rueda: lleva el tambor del freno, los rodamientos, los [[9|espárragos]] de la corona y las cabezas de los [[7|rayos]].",
+   "sirve": "Une todo: recibe la fuerza de la [[8|corona]] y la pasa a los rayos y al rin; por dentro es el tambor donde frenan las [[12|bandas]].",
+   "sintomas": [
+    "La rueda frena con pulsos aunque las bandas estén nuevas.",
+    "Los rodamientos quedan flojos en su asiento."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El tambor se gasta y se ovala con los años."
+    ],
+    [
+     "golpe",
+     "El asiento del rodamiento se agranda si se bota mal."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se cambia solo si el tambor pasó su límite (manual de servicio) o el asiento quedó flojo; cambiarlo obliga a volver a enrayar la rueda.",
+   "dif": "taller",
+   "cuando": "Mide el tambor cuando cambies las bandas.",
+   "conecta": [
+    "7",
+    "8",
+    "12",
+    "2",
+    "5"
+   ],
+   "arrastra": [
+    "Tambor ovalado → el freno pulsa → las bandas se gastan disparejo."
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 27 (pp. 32-33)."
+    ],
+    [
+     "ap",
+     "Función y fallas: práctica de taller."
+    ]
+   ],
+   "cat": "MASA TRASERA · 1 pieza",
+   "codigo": "B0L-F5311-00",
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "7": {
+   "nombre": "Rayos",
+   "que": "El juego de rayos de acero que unen el [[1|cubo]] con el [[6|rin]], cada uno con su niple.",
+   "sirve": "Sostienen el rin centrado y redondo, y llevan la fuerza del cubo al rin.",
+   "sintomas": [
+    "Un rayo suena distinto al golpearlo con una llave.",
+    "La rueda bambolea o roza el plato al girarla con la mano."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se aflojan con los huecos y la carga."
+    ],
+    [
+     "golpe",
+     "Un hueco fuerte parte un rayo en la cabeza."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Un rayo flojo se templa; uno partido se cambia y la rueda se vuelve a centrar en taller.",
+   "dif": "taller",
+   "cuando": "Golpea los rayos con una llave en cada servicio: todos deben sonar parecido.",
+   "conecta": [
+    "1",
+    "6"
+   ],
+   "arrastra": [
+    "Rayos flojos → el rin se descentra → la rueda bambolea."
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 27 (pp. 32-33)."
+    ],
+    [
+     "ap",
+     "Función y fallas: práctica de taller."
+    ]
+   ],
+   "cat": "JUEGO DE RAYOS TRASEROS · 1 pieza",
+   "codigo": "B0L-F5304-00",
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "17": {
+   "nombre": "Retén del eje abrebandas",
+   "que": "El retén pequeño del [[11|plato]] por donde sale el [[16|eje abrebandas]].",
+   "sirve": "No deja entrar agua ni polvo al tambor por el eje.",
+   "sintomas": [
+    "El eje abrebandas se pone duro u oxidado.",
+    "Entra agua al tambor y el freno chilla."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El labio se endurece con el tiempo."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "El caucho no se repara: va nuevo cada vez que sacas el eje.",
+   "dif": "media",
+   "cuando": "Cámbialo cuando saques el eje abrebandas.",
+   "conecta": [
+    "16",
+    "11"
+   ],
+   "arrastra": [
+    "Retén seco → entra agua → el eje se oxida y el freno no regresa."
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 27 (pp. 32-33)."
+    ],
+    [
+     "ap",
+     "Función y fallas: práctica de taller."
+    ]
+   ],
+   "cat": "SELLO ACEITE · 1 pieza",
+   "codigo": "93109-14801",
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "18": {
+   "nombre": "O-ring del eje abrebandas",
+   "que": "El anillo de caucho del [[16|eje abrebandas]], junto al [[17|retén]].",
+   "sirve": "Ayuda a sellar el eje contra el agua.",
+   "sintomas": [
+    "Óxido en el eje abrebandas."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se aplasta y se endurece."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Barato: va nuevo cada vez que sacas el eje.",
+   "dif": "media",
+   "cuando": "Cámbialo con el retén.",
+   "conecta": [
+    "16",
+    "17"
+   ],
+   "arrastra": [
+    "O-ring endurecido → entra agua → el eje se pega."
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 27 (pp. 32-33)."
+    ],
+    [
+     "ap",
+     "Función y fallas: práctica de taller."
+    ]
+   ],
+   "cat": "ANILLO O · 1 pieza",
+   "codigo": "93210-14813",
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "19": {
+   "nombre": "Arandela ondulada de la leva",
+   "que": "La arandela ondulada entre el [[11|plato]] y la [[15|leva]].",
+   "sirve": "Quita el juego de lado de la leva para que no traquetee.",
+   "sintomas": [
+    "La leva traquetea en el destapado."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Pierde la onda y queda plana."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si quedó plana, va nueva.",
+   "dif": "media",
+   "cuando": "Mírala cuando desarmes la leva.",
+   "conecta": [
+    "15",
+    "11"
+   ],
+   "arrastra": [
+    "Arandela plana → la leva queda con juego → traquetea."
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 27 (pp. 32-33)."
+    ],
+    [
+     "ap",
+     "Función y fallas: práctica de taller."
+    ]
+   ],
+   "cat": "ARANDELA ONDULADA · 1 pieza",
+   "codigo": "90206-14802",
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "25": {
+   "nombre": "Banda del rin",
+   "que": "La cinta de caucho que va por dentro del [[6|rin]], sobre las puntas de los [[7|rayos]].",
+   "sirve": "Protege el [[24|neumático]] de las puntas de los rayos.",
+   "sintomas": [
+    "Pinchazos repetidos por dentro de la cámara, del lado del rin."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se corre o se corta con los años."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si está corrida o cortada, va nueva con el cambio de llanta.",
+   "dif": "taller",
+   "cuando": "Mírala cada vez que desmontes la llanta.",
+   "conecta": [
+    "6",
+    "24"
+   ],
+   "arrastra": [
+    "Banda corrida → la punta de un rayo toca la cámara → pinchazo."
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 27 (pp. 32-33)."
+    ],
+    [
+     "ap",
+     "Función y fallas: práctica de taller."
+    ]
+   ],
+   "cat": "BANDA DE ARO · 1 pieza",
+   "codigo": "94311-17801",
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "27": {
+   "nombre": "Tensor derecho de la cadena",
+   "que": "La platina con marcas en la punta derecha del basculante, del lado del freno.",
+   "sirve": "Corre el eje del lado del freno al ajustar la cadena; sus marcas deben quedar iguales a las del [[26|izquierdo]].",
+   "sintomas": [
+    "La rueda no va derecha aunque la cadena tenga buen juego."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se corre distinto al izquierdo."
+    ],
+    [
+     "desgaste",
+     "Se oxida y se pega."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se cambia solo si está doblado o la rosca no sirve.",
+   "dif": "facil",
+   "cuando": "Míralo cada vez que ajustes la cadena.",
+   "conecta": [
+    "30",
+    "26"
+   ],
+   "arrastra": [
+    "Marcas distintas → la rueda va cruzada → la cadena se come la corona de lado."
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo XTZ150 BBL1 (2019, Colombia), fig. 27 (pp. 32-33)."
+    ],
+    [
+     "ap",
+     "Función y fallas: práctica de taller."
+    ]
+   ],
+   "cat": "TIRADOR DE CADENA 2 · 1 pieza",
+   "codigo": "1SB-F5389-00",
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  }
+ },
+ "cadenas": [
+  {
+   "t": "Cadena sin lubricar",
+   "p": [
+    [
+     "32",
+     "Seca, la cadena se estira y su juego pasa del límite."
+    ],
+    [
+     "26",
+     "Corres los tensores hasta que ya no alcanzan."
+    ],
+    [
+     "8",
+     "Al tope de los tensores la cadena queda floja: afila los dientes de la corona y salta."
+    ]
+   ],
+   "titulo": "Cadena sin lubricar"
+  },
+  {
+   "t": "Tensores desiguales",
+   "p": [
+    [
+     "26",
+     "Corres un tensor más que el otro."
+    ],
+    [
+     "30",
+     "El eje queda cruzado y la rueda no va en línea con el piñón."
+    ],
+    [
+     "32",
+     "La cadena se come los costados de la corona y se puede salir."
+    ],
+    [
+     "2",
+     "El rodamiento del lado de la corona recibe carga de lado y toma juego."
+    ]
+   ],
+   "titulo": "Tensores desiguales"
+  },
+  {
+   "t": "Rayos flojos",
+   "p": [
+    [
+     "7",
+     "Nunca revisas la tensión de los rayos."
+    ],
+    [
+     "6",
+     "El rin se descentra y pierde su redondez."
+    ],
+    [
+     "23",
+     "La llanta bambolea y la moto vibra atrás."
+    ]
+   ],
+   "titulo": "Rayos flojos"
+  }
+ ],
+ "cuando": [
+  {
+   "que": "Lubricar cadena",
+   "cuando": "<b>Cada 500 km</b>. Y el mismo día si llueve o la lavas.",
+   "tarea": "cadena-lubricar",
+   "plazo": "Cada 500 km",
+   "detalle": "Y el mismo día si llueve o la lavas.",
+   "fuente": "Manual del propietario XTZ150 (Incolmotos, rev. may-2025), cuadro general de mantenimiento pp. 6-4 a 6-6, fila 14. <span class=\"esq-s-ok\">Seguro</span>"
+  },
+  {
+   "que": "Revisar freno trasero",
+   "cuando": "<b>Cada 3.000 km</b>. Mira el indicador con el pedal pisado.",
+   "tarea": "bandas-tras",
+   "plazo": "Cada 3.000 km",
+   "detalle": "Mira el indicador con el pedal pisado.",
+   "fuente": "Manual del propietario XTZ150 (Incolmotos, rev. may-2025), cuadro general de mantenimiento pp. 6-4 a 6-6, fila 7. <span class=\"esq-s-ok\">Seguro</span>"
+  },
+  {
+   "que": "Revisar juego de la cadena",
+   "cuando": "<b>En cada lubricación</b>. Con el juego que pide el manual de servicio.",
+   "plazo": "En cada lubricación",
+   "detalle": "Con el juego que pide el manual de servicio.",
+   "fuente": "Frecuencia: práctica de taller; juego: manual de servicio (sin dato aquí). <span class=\"esq-s-ap\">Aprox.</span>"
+  }
+ ],
+ "sujeta": {
+  "31": [
+   "30"
+  ],
+  "30": [
+   "28",
+   "29",
+   "11",
+   "26",
+   "27",
+   "6"
+  ],
+  "21": [
+   "20"
+  ],
+  "20": [
+   "15"
+  ],
+  "15": [
+   "22",
+   "19",
+   "16"
+  ],
+  "16": [
+   "18",
+   "17"
+  ],
+  "13": [
+   "12"
+  ],
+  "14": [
+   "12"
+  ],
+  "10": [
+   "8"
+  ],
+  "3": [
+   "2"
+  ]
+ },
+ "v2": {
+  "grupos": [
+   {
+    "id": "eje",
+    "nombre": "Eje, bujes y tensores",
+    "corto": "Eje",
+    "piezas": [
+     "30",
+     "28",
+     "29",
+     "26",
+     "27"
+    ],
+    "torn": [
+     {
+      "nombre": "Tuerca del eje",
+      "corto": "Tuerca",
+      "ids": [
+       "31"
+      ],
+      "cant": 1
+     }
+    ],
+    "marca": [
+     430,
+     330
+    ],
+    "pasos": [
+     0,
+     1
+    ]
+   },
+   {
+    "id": "freno",
+    "nombre": "Freno de tambor",
+    "corto": "Freno",
+    "piezas": [
+     "11",
+     "12",
+     "13",
+     "14",
+     "15",
+     "16",
+     "22",
+     "17",
+     "18"
+    ],
+    "torn": [
+     {
+      "nombre": "Arandela, tornillo y tuerca de la leva",
+      "corto": "Leva",
+      "ids": [
+       "19",
+       "20",
+       "21"
+      ],
+      "cant": 3
+     }
+    ],
+    "marca": [
+     690,
+     150
+    ],
+    "pasos": [
+     2,
+     3
+    ]
+   },
+   {
+    "id": "arrastre",
+    "nombre": "Cadena y corona",
+    "corto": "Arrastre",
+    "piezas": [
+     "32",
+     "8"
+    ],
+    "torn": [
+     {
+      "nombre": "Espárragos y tuercas de la corona",
+      "corto": "Espárragos",
+      "ids": [
+       "9",
+       "10"
+      ],
+      "cant": 12
+     }
+    ],
+    "marca": [
+     330,
+     170
+    ],
+    "pasos": [
+     0,
+     4
+    ]
+   },
+   {
+    "id": "rueda",
+    "nombre": "Rueda, llanta y rodamientos",
+    "corto": "Rueda",
+    "piezas": [
+     "1",
+     "6",
+     "7",
+     "23",
+     "24",
+     "25",
+     "2",
+     "3",
+     "5",
+     "4"
+    ],
+    "torn": [],
+    "marca": [
+     680,
+     380
+    ],
+    "pasos": [
+     5,
+     6,
+     7
+    ]
+   }
+  ],
+  "con3d": [
+   "6"
+  ],
+  "toqueExtra": [],
+  "inicio": "Piezas de la rueda trasera"
+ },
+ "contexto": [
+  {
+   "arte": "arteTijera",
+   "alPrincipio": true
+  }
+ ],
+ "kits": {},
+ "pendientes": [
+  "Torques (eje, corona, leva), juego de la cadena, límites de tambor y bandas, presión de la llanta: manual de servicio XTZ150.",
+  "El anclaje del plato al basculante y los pernos de ajuste de los tensores van en la lámina del basculante."
+ ],
+ "hermana": "crypton-rueda-trasera",
+ "remapeo": {
+  "desde": "crypton-rueda-trasera",
+  "mapa": {
+   "1": "6",
+   "2": "4",
+   "3": "5",
+   "4": "2",
+   "7": "11",
+   "8": "12",
+   "9": "13",
+   "10": "14",
+   "11": "15",
+   "12": "22",
+   "13": "16",
+   "14": "20",
+   "15": "21",
+   "18": "3",
+   "20": "8",
+   "22": "9",
+   "23": "10",
+   "25": "23",
+   "26": "24",
+   "27": "30",
+   "28": "31",
+   "30": "28",
+   "31": "29",
+   "32": "26",
+   "35": "32",
+   "5": "x5",
+   "6": "x6",
+   "16": "x16",
+   "17": "x17",
+   "19": "x19",
+   "21": "x21",
+   "24": "x24",
+   "29": "x29",
+   "33": "x33",
+   "34": "x34",
+   "36": "x36",
+   "37": "x37",
+   "38": "x38",
+   "39": "x39",
+   "40": "x40",
+   "41": "x41"
+  }
+ }
+}

@@ -71,17 +71,20 @@ def _motos():
         revisado = parse_date(datos.get("revisado", "")) if datos else None
         salida.append((linea.url_publica, revisado))
         salida += [(f["url"], revisado) for f in mp.fallas_de(linea)]
-        salida += [(t["url"], None) for t in mp.tareas_de(linea, tareas)]
+        propias = mp.tareas_de(linea, tareas)
+        salida += [(t["url"], None) for t in propias]
     return salida
 
 
 def _despiece():
-    from garaje import despiece_publico as dp
+    from garaje import despiece_publico as dp, esquemas
     salida = [(reverse("garaje:despiece_indice"), None)]
     lista = dp.despieces()
     indices = dp.indices(lista)
     for d in lista:
         salida.append((d.url_publica, None))
+        # láminas interactivas (ninguna con el módulo apagado)
+        salida += [(reverse("garaje:despiece_esquema", args=[d.slug, e["slug"]]), None) for e in esquemas.de_linea(d.linea)]
         # Sin índice (falta correr precalentar_despiece): solo la moto; aquí nunca se arma un despiece
         indice = indices.get(d.pk, {"laminas": [], "piezas": []})
         salida += [(reverse("garaje:despiece_sistema", args=[d.slug, s]), None) for s in indice["laminas"]]

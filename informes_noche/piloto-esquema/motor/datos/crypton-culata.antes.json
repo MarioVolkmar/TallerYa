@@ -1,0 +1,1813 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · Crypton FI 115 · fig. 1",
+  "titulo": "Culata y cilindro · Yamaha Crypton FI 115",
+  "aviso": "Prototipo local. Dibujos propios de TallerYa; números de la fig. 1 del catálogo Yamaha (BF24). Válvulas (fig. 3) y levas y cadena (fig. 4) van en otras figuras."
+ },
+ "visor": {
+  "titulo": "Culata y cilindro",
+  "sub": "Fig. 1 · 17 piezas · dibujo TallerYa"
+ },
+ "textos": {
+  "pestanasAria": "Qué ver de la culata y el cilindro",
+  "laminaAria": "Dibujo simplificado, de tres cuartos, de la culata de la Crypton FI 115 con su tapa, la bujía y el cilindro debajo. Cada grupo abre sus piezas.",
+  "introFunciona": "En la culata se abren y cierran las válvulas y salta la chispa; en el cilindro baja el pistón con la fuerza de la explosión.",
+  "introCadenas": "Una bujía vieja, una culata recalentada o una holgura sin revisar se notan primero al prender y al acelerar.",
+  "introCuando": "Lo que pide el manual para la bujía y la holgura de las válvulas, y cada cuánto."
+ },
+ "pie": "TallerYa · piloto de esquema v2 · 28-nov-2026 · solo local",
+ "encuadreArmado": [
+  180,
+  165,
+  604,
+  470
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 480 870",
+  "vbEscritorio": "0 0 900 440",
+  "pasos": [
+   {
+    "t": "<b>1 · Admisión (0–180°, ideal).</b> El pistón baja. La leva empuja su balancín y este abre la válvula de admisión: entra al [[16|cilindro]] el aire con la gasolina del inyector.",
+    "s": {
+     "ang": 100
+    }
+   },
+   {
+    "t": "<b>2 · Compresión (180–360°, ideal).</b> Las dos válvulas cierran y el pistón sube apretando la mezcla contra la culata. Mientras más apretada, más fuerza dará al quemarse.",
+    "s": {
+     "ang": 300
+    }
+   },
+   {
+    "t": "<b>3 · Chispa.</b> Un poco antes de que el pistón llegue arriba, la [[12|bujía]] salta la chispa entre sus electrodos y la mezcla se enciende.",
+    "s": {
+     "ang": 350
+    }
+   },
+   {
+    "t": "<b>4 · Fuerza (360–540°, ideal).</b> Los gases calientes empujan el pistón hacia abajo y la biela hace girar el cigüeñal: esa es la fuerza que mueve la moto. Es el único tiempo que empuja.",
+    "s": {
+     "ang": 450
+    }
+   },
+   {
+    "t": "<b>5 · Escape (540–720°, ideal).</b> La leva, con su balancín, abre la válvula de escape y el pistón, al subir, saca los gases quemados. Un instante quedan las dos abiertas (el cruce). En 720° el cigüeñal da dos vueltas y la leva una.",
+    "s": {
+     "ang": 630
+    }
+   },
+   {
+    "t": "<b>6 · Enfriamiento por aire.</b> Las aletas de la [[1|culata]] y del [[16|cilindro]] pasan el calor al aire que llega al andar. Con la moto quieta y prendida mucho rato, o con las aletas tapadas de barro, se recalienta.",
+    "s": {
+     "ang": 700,
+     "agua": true
+    }
+   }
+  ]
+ },
+ "fuentes": {
+  "seguro": [
+   "Números, nombres, cantidades y códigos: catálogo de partes Yamaha Crypton FI 115 (BF24, Colombia), fig. 1 «Culata de cilindro».",
+   "Bujía NGK CR6HSA, 0,6–0,7 mm y 12,5 N·m; bujía cada 6.000 km y holgura de válvulas a los 5.000 y luego cada 4.000 km: manual del propietario Crypton FI (T115FL-5) (p. 40 y 47).",
+   "Holgura vástago-guía (admisión 0,010–0,037 mm, límite 0,080; escape 0,025–0,052 mm, límite 0,100) y culata a 100 °C para cambiar guías: manual de taller Crypton FI 115, p. 4-22. Juego pistón-cilindro 0,020–0,035 mm, límite 0,15 mm: p. 4-31."
+  ],
+  "aproximado": [
+   "Dibujo simplificado de tres cuartos, girado ~80° como va en la moto (cilindro casi acostado, culata hacia adelante); las piezas comunes se ven de frente. La tapa, las tuercas y el empaque de la tapa van encima de la culata; armadas, las tuercas no se ven.",
+   "Qué agujero cierra el tapón (4) y dónde van los tornillos allen (15): por el plano, sin confirmar en el manual.",
+   "Fallas, síntomas y decisiones: práctica de taller. Torques de la culata, los allen y la tapa: sin dato (no están en las páginas del manual de taller de la carpeta)."
+  ],
+  "lista": [
+   "Catálogo de partes Yamaha Crypton FI 115 2019 (BF24, Colombia), fig. 1.",
+   "Manual de taller Yamaha Crypton FI 115 (traducción, cap. 4).",
+   "Manual del propietario Yamaha Crypton FI (T115FL-5)."
+  ]
+ },
+ "comun": {
+  "atras": [
+   -0.2,
+   -0.5
+  ],
+  "sombra": "url(#hcSombra)",
+  "colores": {
+   "acero": "url(#hcAcero)",
+   "cromo": "url(#hcAcero)",
+   "rosca": "url(#hcAlumOsc)",
+   "plast": "url(#hcNegro)"
+  }
+ },
+ "lamina": "crypton-culata",
+ "moto": "crypton-bf24",
+ "figura": 1,
+ "catalogo": "crypton-bf24",
+ "intervalos": "yamaha_crypton_fi_115",
+ "arte": "crypton-culata",
+ "nombres": {
+  "1": "Culata",
+  "2": "Guía de válvula",
+  "3": "Seguro de la guía",
+  "4": "Tapón de la culata",
+  "5": "Junta del tapón",
+  "6": "Espárrago del escape",
+  "7": "Tapa de la culata",
+  "8": "Tornillo de la tapa",
+  "9": "Arandela sello",
+  "10": "Empaque de la tapa",
+  "11": "Tuerca de la culata",
+  "12": "Bujía",
+  "13": "Empaque de la culata",
+  "14": "Pasador guía",
+  "15": "Tornillo allen de la culata",
+  "16": "Cilindro",
+  "17": "Empaque de la base del cilindro"
+ },
+ "ordenChips": [
+  "12",
+  "7",
+  "10",
+  "8",
+  "9",
+  "1",
+  "13",
+  "14",
+  "11",
+  "15",
+  "6",
+  "2",
+  "3",
+  "4",
+  "5",
+  "16",
+  "17"
+ ],
+ "ocultas": [
+  "2",
+  "3",
+  "5",
+  "9",
+  "10",
+  "11",
+  "14"
+ ],
+ "piezas": [
+  {
+   "id": "17",
+   "n": "17",
+   "arte": "arteEmpaqueBase",
+   "anc": [
+    637.6,
+    366.2
+   ],
+   "et": [
+    27.7,
+    -76.4
+   ],
+   "vis": "arm",
+   "tr": "rotate(-80 455 400)"
+  },
+  {
+   "id": "16",
+   "n": "16",
+   "arte": "arteCilindro",
+   "anc": [
+    580.1,
+    335.7
+   ],
+   "et": [
+    14.6,
+    -82.7
+   ],
+   "vis": "arm",
+   "tr": "rotate(-80 455 400)"
+  },
+  {
+   "id": "14",
+   "n": "14",
+   "comun": "pasador",
+   "p": {
+    "x": 493.2,
+    "y": 482.9,
+    "r": 5,
+    "largo": 12,
+    "copias": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      26.0,
+      -147.7
+     ]
+    ]
+   },
+   "anc": [
+    519.2,
+    335.2
+   ],
+   "et": [
+    30.7,
+    -47.4
+   ],
+   "vis": "arm",
+   "oculto": true
+  },
+  {
+   "id": "13",
+   "n": "13",
+   "arte": "arteEmpaque",
+   "anc": [
+    527.4,
+    306.1
+   ],
+   "et": [
+    8.6,
+    -71.6
+   ],
+   "vis": "arm",
+   "tr": "rotate(-80 455 400)"
+  },
+  {
+   "id": "1",
+   "n": "1",
+   "arte": "arteCulata",
+   "anc": [
+    431.4,
+    510.6
+   ],
+   "et": [
+    -12.8,
+    72.9
+   ],
+   "vis": "arm",
+   "tr": "rotate(-80 455 400)"
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "comun": "tornillo",
+   "p": {
+    "x": 474.6,
+    "y": 502.0,
+    "cabeza": 4,
+    "brida": 0,
+    "largo": 22,
+    "d": 8,
+    "copias": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      9.4,
+      -53.2
+     ]
+    ]
+   },
+   "anc": [
+    474.6,
+    502.0
+   ],
+   "et": [
+    12.9,
+    65.2
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "arte": "arteGuias",
+   "anc": [
+    397.9,
+    435.6
+   ],
+   "et": [
+    -13.9,
+    44.3
+   ],
+   "vis": "arm",
+   "tr": "rotate(-80 455 400)"
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "comun": "seguro",
+   "p": {
+    "x": 391.1,
+    "y": 434.4,
+    "r": 7,
+    "copias": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      13.9,
+      -78.8
+     ]
+    ]
+   },
+   "anc": [
+    404.9,
+    355.6
+   ],
+   "et": [
+    12.9,
+    -38.4
+   ],
+   "vis": "arm",
+   "oculto": true
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "comun": "arandela",
+   "p": {
+    "x": 445.0,
+    "y": 295.7,
+    "r": 9,
+    "ri": 4
+   },
+   "anc": [
+    445.0,
+    295.7
+   ],
+   "et": [
+    31.3,
+    -39.2
+   ],
+   "vis": "arm",
+   "oculto": true
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "comun": "tornillo",
+   "p": {
+    "x": 445.0,
+    "y": 295.7,
+    "cabeza": 6,
+    "brida": 7,
+    "largo": 14,
+    "d": 8
+   },
+   "anc": [
+    445.0,
+    295.7
+   ],
+   "et": [
+    23.1,
+    -96.5
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "15",
+   "n": "15",
+   "comun": "tornillo",
+   "p": {
+    "x": 372.4,
+    "y": 500.2,
+    "cabeza": 7,
+    "brida": 8,
+    "largo": 105,
+    "d": 6,
+    "tipo": "allen",
+    "copias": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      41.0,
+      -232.4
+     ]
+    ]
+   },
+   "anc": [
+    372.4,
+    500.2
+   ],
+   "et": [
+    -12.7,
+    60.7
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "11",
+   "n": "11",
+   "comun": "tuerca",
+   "p": {
+    "x": 382.2,
+    "y": 432.9,
+    "r": 9,
+    "alto": 14,
+    "copias": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      19.1,
+      -108.3
+     ],
+     [
+      -7.7,
+      -25.7
+     ],
+     [
+      11.5,
+      -134.0
+     ]
+    ]
+   },
+   "anc": [
+    401.3,
+    324.5
+   ],
+   "et": [
+    -67.2,
+    -22.0
+   ],
+   "vis": "arm",
+   "oculto": true
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "arte": "arteEmpaqueTapa",
+   "anc": [
+    410.0,
+    275.3
+   ],
+   "et": [
+    -15.1,
+    -69.7
+   ],
+   "vis": "arm",
+   "tr": "rotate(-80 455 400)"
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "arte": "arteTapa",
+   "anc": [
+    371.3,
+    298.9
+   ],
+   "et": [
+    -29.7,
+    -62.1
+   ],
+   "vis": "arm",
+   "tr": "rotate(-80 455 400)"
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "comun": "arandela",
+   "p": {
+    "x": 354.6,
+    "y": 428.0,
+    "r": 8,
+    "ri": 4,
+    "copias": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      20.1,
+      -114.2
+     ]
+    ]
+   },
+   "anc": [
+    374.8,
+    313.8
+   ],
+   "et": [
+    2.3,
+    -36.1
+   ],
+   "vis": "arm",
+   "oculto": true
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "comun": "tornillo",
+   "p": {
+    "x": 354.6,
+    "y": 428.0,
+    "cabeza": 6,
+    "brida": 7,
+    "largo": 30,
+    "d": 6,
+    "copias": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      20.1,
+      -114.2
+     ]
+    ]
+   },
+   "anc": [
+    354.6,
+    428.0
+   ],
+   "et": [
+    -49.1,
+    13.7
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "12",
+   "n": "12",
+   "arte": "arteBujia",
+   "anc": [
+    301.9,
+    473.5
+   ],
+   "et": [
+    -25.4,
+    40.2
+   ],
+   "vis": "arm",
+   "tr": "rotate(-80 455 400)"
+  }
+ ],
+ "pasos": [
+  {
+   "m": {
+    "12": [
+     -65,
+     141
+    ]
+   },
+   "t": "<b>Bujía.</b> Con el motor frío, quita el capuchón y saca la [[12|bujía]] con la llave de bujías. Al armar: NGK CR6HSA · 0,6–0,7 mm · rosca a mano y 12,5 N·m."
+  },
+  {
+   "m": {
+    "8": [
+     -186,
+     -155
+    ],
+    "9": [
+     -155,
+     -140
+    ],
+    "7": [
+     -129,
+     -154
+    ],
+    "10": [
+     -78,
+     -136
+    ]
+   },
+   "t": "<b>Tapa de la culata.</b> En frío, quita los dos [[8|tornillos]] con sus [[9|arandelas sello]] y levanta la [[7|tapa]]. Al armar: [[10|empaque]] y arandelas sanos (si están duros o aplastados, nuevos) y tornillos al torque del manual de servicio."
+  },
+  {
+   "m": {
+    "11": [
+     -118,
+     -21
+    ],
+    "15": [
+     -197,
+     -35
+    ]
+   },
+   "t": "<b>Tuercas de la culata.</b> Pon el PMS de compresión (marca del volante por su mirilla y la del piñón, alineadas), saca el tensor, suelta el piñón y amarra la cadena (fig. 4). Afloja los 2 [[15|tornillos allen]] y luego las 4 [[11|tuercas]] en cruz, en 2-3 pasadas."
+  },
+  {
+   "m": {
+    "1": [
+     -69,
+     -12
+    ],
+    "6": [
+     -69,
+     -12
+    ],
+    "2": [
+     -69,
+     -12
+    ],
+    "3": [
+     -69,
+     -12
+    ],
+    "4": [
+     -69,
+     -12
+    ],
+    "5": [
+     -69,
+     -12
+    ],
+    "14": [
+     -40,
+     -4
+    ],
+    "13": [
+     -9,
+     -4
+    ]
+   },
+   "t": "<b>Culata.</b> Quita el escape (fig. 7) y la admisión; saca la [[1|culata]] derecha por los espárragos, sin palanca en las aletas, pasando la cadena por su túnel; tapa la boca del cilindro con un trapo. El [[13|empaque]] va nuevo siempre; guarda los dos [[14|pasadores]]."
+  },
+  {
+   "m": {
+    "2": [
+     36,
+     199
+    ],
+    "3": [
+     -3,
+     192
+    ],
+    "4": [
+     27,
+     -120
+    ],
+    "5": [
+     60,
+     -139
+    ]
+   },
+   "t": "<b>En el banco.</b> Solo en el taller: primero salen el árbol de levas, los balancines y las válvulas (fig. 3 y 4); las [[2|guías]] se sacan con extractor y la culata calentada a 100 °C. El [[4|tapón]] sale solo si gotea, y lleva [[5|junta]] nueva."
+  },
+  {
+   "m": {
+    "16": [
+     59,
+     10
+    ],
+    "17": [
+     98,
+     17
+    ]
+   },
+   "t": "<b>Cilindro.</b> Con el pistón al fondo, saca el [[16|cilindro]] por los espárragos sujetando el pistón; guarda los 2 pasadores de la base y tapa el cárter con un trapo. Al armar: [[17|empaque de la base]] nuevo, puntas de los aros repartidas y aceite en la pared."
+  }
+ ],
+ "textoArmado": "Armado, de tres cuartos y parado (en la moto el cilindro va casi acostado, hacia adelante): el cilindro abajo, la culata con aletas encima, la tapa arriba y la bujía a la izquierda. Toca un grupo para ver sus piezas.",
+ "fichas": {
+  "1": {
+   "nombre": "Culata",
+   "cat": "CULATA DE CILINDRO COMPLETA · 1 pieza",
+   "codigo": "1FD-E1102-10",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Yamaha Crypton FI 115 (BF24), fig. 1, ref. 1."
+    ]
+   ],
+   "que": "El bloque de aluminio con aletas que cierra el [[16|cilindro]] por la punta (en la Crypton el cilindro va casi acostado, mirando hacia adelante): abajo forma la cámara donde se quema la mezcla y adentro lleva las válvulas, el árbol de levas y los balancines.",
+   "sirve": "Deja entrar la mezcla, saca los gases, sostiene la [[12|bujía]] y pasa el calor al aire por sus aletas.",
+   "sintomas": [
+    "Pierde fuerza y le cuesta prender en caliente.",
+    "Aceite por la unión con el cilindro.",
+    "Golpeteo de válvulas o humo azul al acelerar."
+   ],
+   "fallas": [
+    [
+     "calor",
+     "Si el motor se recalienta, se tuerce y deja de sellar contra el [[13|empaque]]."
+    ],
+    [
+     "maluso",
+     "Una bujía apretada de más o torcida le daña la rosca."
+    ],
+    [
+     "desgaste",
+     "Las [[2|guías]] y los asientos de válvula se gastan con los km."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Una cara torcida se rectifica y una rosca de bujía dañada lleva inserto; si un asiento está picado o la culata rajada, va nueva (el manual de taller, p. 4-24, la pide nueva si el ancho del asiento pasa de 1,6 mm). Abrirla es trabajo de taller.",
+   "dif": "taller",
+   "cuando": "Holgura de válvulas a los 5.000 km y luego cada 4.000 km, en frío y en el taller.",
+   "arrastra": [
+    "Recalentamiento → culata torcida → el [[13|empaque]] deja de sellar → pierde compresión."
+   ],
+   "conecta": [
+    "16",
+    "13",
+    "12",
+    "7"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ok",
+    "que": "ok"
+   }
+  },
+  "2": {
+   "nombre": "Guía de válvula",
+   "cat": "GUIA DE VALVULA 1 · 2 piezas",
+   "codigo": "54P-E1133-10",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Yamaha Crypton FI 115 (BF24), fig. 1, ref. 2."
+    ]
+   ],
+   "que": "Uno de los dos tubitos metidos a presión en la [[1|culata]], uno por válvula: por dentro corre el vástago.",
+   "sirve": "Centra la válvula para que asiente derecha y, con el sello del vástago (fig. 3), no deja pasar aceite hacia la cámara.",
+   "sintomas": [
+    "Humo azul al arrancar o al soltar el acelerador.",
+    "Bujía con aceite.",
+    "Ruido de válvulas."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Con los km se agranda por dentro: la válvula baila y no asienta bien."
+    ],
+    [
+     "calor",
+     "Un recalentamiento la afloja en la culata."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Se mide la holgura con el vástago: admisión 0,010–0,037 mm (límite 0,080) y escape 0,025–0,052 mm (límite 0,100). Si pasa, guía nueva con extractor y la culata a 100 °C; después se repasa el asiento.",
+   "dif": "taller",
+   "cuando": "Se revisa cuando se abre la culata por humo o por pérdida de compresión.",
+   "arrastra": [
+    "Guía gastada → la válvula baila → no asienta → pierde compresión."
+   ],
+   "conecta": [
+    "1",
+    "3"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ok",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "forma3d": {
+    "partes": [
+     {
+      "tipo": "torno",
+      "perfil": "@guia",
+      "color": "#c9a050"
+     }
+    ]
+   }
+  },
+  "3": {
+   "nombre": "Seguro de la guía",
+   "cat": "SEGURO · 2 piezas",
+   "codigo": "93440-10153",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Yamaha Crypton FI 115 (BF24), fig. 1, ref. 3."
+    ]
+   ],
+   "que": "El anillo de presión que lleva cada [[2|guía]] por fuera.",
+   "sirve": "Hace de tope: la guía entra hasta el seguro y queda a la altura correcta en la [[1|culata]].",
+   "sintomas": [
+    "No da síntomas propios: se ve al cambiar las guías."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se deforma si se saca la guía sin el extractor."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Va nuevo con cada guía nueva; es barato y un seguro abierto deja la guía mal puesta.",
+   "dif": "taller",
+   "cuando": "Solo cuando se cambian las guías.",
+   "arrastra": [],
+   "conecta": [
+    "2",
+    "1"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "4": {
+   "nombre": "Tapón de la culata",
+   "cat": "CERROJO, REBORDE HUECO PROFUND · 1 pieza",
+   "codigo": "95E32-10014",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Yamaha Crypton FI 115 (BF24), fig. 1, ref. 4."
+    ]
+   ],
+   "que": "Un tornillo de cabeza con brida que cierra un agujero roscado de la [[1|culata]], cerca de la bujía.",
+   "sirve": "Tapa ese agujero para que no salga aceite ni entre mugre.",
+   "sintomas": [
+    "Mancha de aceite en la culata, junto al tapón."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretarlo de más daña la rosca de aluminio."
+    ],
+    [
+     "edad",
+     "La [[5|junta]] se endurece y deja sudar aceite."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "El tapón se reutiliza si la rosca está sana; lo que se cambia es la junta. Apriétalo con la mano y un toque de llave, sin pasarte.",
+   "dif": "media",
+   "cuando": "Solo si gotea o cuando se abre la culata.",
+   "arrastra": [],
+   "conecta": [
+    "1",
+    "5"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "5": {
+   "nombre": "Junta del tapón",
+   "cat": "JUNTA · 1 pieza",
+   "codigo": "90430-10807",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Yamaha Crypton FI 115 (BF24), fig. 1, ref. 5."
+    ]
+   ],
+   "que": "La junta plana que va debajo del [[4|tapón]] de la culata.",
+   "sirve": "Sella el tapón contra la [[1|culata]].",
+   "sintomas": [
+    "Aceite alrededor del tapón."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Se aplasta y se endurece con el calor."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Va nueva cada vez que se saca el tapón: una junta aplastada ya no sella.",
+   "dif": "media",
+   "cuando": "Cada vez que se saca el tapón.",
+   "arrastra": [],
+   "conecta": [
+    "4"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "6": {
+   "nombre": "Espárrago del escape",
+   "cat": "PERNO DE PUNTAL · 2 piezas",
+   "codigo": "95612-08625",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Yamaha Crypton FI 115 (BF24), fig. 1, ref. 6."
+    ]
+   ],
+   "que": "Los dos tornillos sin cabeza enroscados en la [[1|culata]], abajo, en la boca del escape.",
+   "sirve": "Sostienen el tubo de escape con sus tuercas (fig. 7).",
+   "sintomas": [
+    "Ruido de tiros por la unión del escape.",
+    "Escape flojo que vibra."
+   ],
+   "fallas": [
+    [
+     "calor",
+     "El calor del escape los oxida y se pegan."
+    ],
+    [
+     "maluso",
+     "Apretar las tuercas de más los revienta."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se dejan puestos si están sanos. Si uno se revienta, se saca con extractor y va nuevo; con penetrante y paciencia, para no dañar la rosca de la culata.",
+   "dif": "media",
+   "cuando": "Se revisan cuando se quita el escape.",
+   "arrastra": [
+    "Espárrago reventado → el escape queda flojo → tiros y ruido."
+   ],
+   "conecta": [
+    "1"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "7": {
+   "nombre": "Tapa de la culata",
+   "cat": "TAPA CULATA DE CILINDRO 1 · 1 pieza",
+   "codigo": "1FD-E1191-00",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Yamaha Crypton FI 115 (BF24), fig. 1, ref. 7."
+    ]
+   ],
+   "que": "La tapa de aluminio que cierra la [[1|culata]] por delante, encima de los balancines y de las tuercas; va con dos [[8|tornillos]].",
+   "sirve": "Guarda el aceite que lubrica las levas y los balancines y deja revisar la holgura de válvulas al quitarla.",
+   "sintomas": [
+    "Aceite por el borde de la tapa.",
+    "Aceite en los tornillos."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El [[10|empaque]] se endurece y deja salir aceite."
+    ],
+    [
+     "maluso",
+     "Tornillos apretados de más tuercen la tapa."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "La tapa dura toda la vida si no se golpea; lo que se cambia es el empaque o las arandelas sello. Al armar, superficies limpias y sin silicona de más.",
+   "dif": "media",
+   "cuando": "Se quita para revisar la holgura de válvulas: a los 5.000 km y luego cada 4.000 km.",
+   "arrastra": [
+    "Tapa mal apretada → empaque que no sella → aceite por fuera del motor."
+   ],
+   "conecta": [
+    "1",
+    "8",
+    "10"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ok",
+    "que": "ok"
+   }
+  },
+  "8": {
+   "nombre": "Tornillo de la tapa",
+   "cat": "CERROJO, REBORDE HUECO PROFUND · 2 piezas",
+   "codigo": "95D32-06030",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Yamaha Crypton FI 115 (BF24), fig. 1, ref. 8."
+    ]
+   ],
+   "que": "Los dos tornillos que sujetan la [[7|tapa]] de la culata, cada uno con su [[9|arandela sello]].",
+   "sirve": "Aprietan la tapa contra la culata.",
+   "sintomas": [
+    "Aceite en la cabeza de los tornillos."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Si se aprietan de más, barren la rosca de la culata o aplastan la arandela."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutilizan si la rosca está sana. Al armar: torque del manual de servicio, parejo en los dos.",
+   "dif": "media",
+   "cuando": "Cada vez que se quita la tapa.",
+   "arrastra": [],
+   "conecta": [
+    "7",
+    "9"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "9": {
+   "nombre": "Arandela sello",
+   "cat": "ARANDELA SELLO · 2 piezas",
+   "codigo": "54P-E1173-00",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Yamaha Crypton FI 115 (BF24), fig. 1, ref. 9."
+    ],
+    [
+     "ok",
+     "El catálogo da dos códigos para la arandela sello, los dos con marca UR: 54P-E1173-00 y 1FC-E1173-00."
+    ]
+   ],
+   "que": "La arandela con caucho que va debajo de cada [[8|tornillo]] de la tapa.",
+   "sirve": "Sella el paso del tornillo para que no salga aceite.",
+   "sintomas": [
+    "Aceite alrededor de los tornillos de la tapa."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se endurece con el calor y deja de sellar."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si está dura, rajada o aplastada, va nueva; son baratas y se cambian con el empaque.",
+   "dif": "media",
+   "cuando": "Cuando se quita la tapa, si está dura o aplastada.",
+   "arrastra": [],
+   "conecta": [
+    "8",
+    "7"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "10": {
+   "nombre": "Empaque de la tapa",
+   "cat": "WASHER, SEALING EMPAQUE · 1 pieza",
+   "codigo": "1FD-E1193-00",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Yamaha Crypton FI 115 (BF24), fig. 1, ref. 10."
+    ]
+   ],
+   "que": "El cordón de caucho con la forma del borde de la [[7|tapa]].",
+   "sirve": "Sella la tapa contra la [[1|culata]].",
+   "sintomas": [
+    "Aceite por el borde de la tapa."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Con el calor se endurece y se encoge."
+    ],
+    [
+     "maluso",
+     "Mal puesto en la ranura, queda pellizcado y gotea."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si está duro, roto o aplastado, va nuevo. Al armar, bien metido en su ranura.",
+   "dif": "media",
+   "cuando": "Cada vez que se quita la tapa, se revisa.",
+   "arrastra": [],
+   "conecta": [
+    "7",
+    "1"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "11": {
+   "nombre": "Tuerca de la culata",
+   "cat": "TUERCA · 4 piezas",
+   "codigo": "90179-08518",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Yamaha Crypton FI 115 (BF24), fig. 1, ref. 11."
+    ]
+   ],
+   "que": "Una de las cuatro tuercas que aprietan la [[1|culata]] contra el [[16|cilindro]], en los espárragos que salen del cárter; quedan debajo de la [[7|tapa]].",
+   "sirve": "Aprietan la culata, el [[13|empaque]] y el cilindro contra el cárter.",
+   "sintomas": [
+    "Aceite o compresión que se escapa por la unión de la culata."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretarlas sin orden o en caliente tuerce la culata."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutilizan si la rosca está sana. Al armar: en cruz, en dos o tres pasadas, en frío y con el torque del manual de servicio.",
+   "dif": "taller",
+   "cuando": "Se sueltan cuando se abre la culata.",
+   "arrastra": [
+    "Tuercas sin orden → culata torcida → el empaque no sella."
+   ],
+   "conecta": [
+    "1",
+    "16",
+    "15"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "12": {
+   "nombre": "Bujía",
+   "cat": "BUJIA (NGK CR6HSA) · 1 pieza",
+   "codigo": "94700-00372",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Yamaha Crypton FI 115 (BF24), fig. 1, ref. 12."
+    ]
+   ],
+   "que": "La pieza que salta la chispa dentro de la cámara de la [[1|culata]].",
+   "sirve": "Enciende la mezcla en el momento justo.",
+   "sintomas": [
+    "Prende mal en frío.",
+    "Tironea al acelerar.",
+    "Gasta más gasolina."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Los electrodos se gastan y la separación pasa de 0,7 mm."
+    ],
+    [
+     "calor",
+     "Una mezcla pobre la deja blanca; una rica, negra de hollín."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Se limpia y se calibra en cada servicio desde los 3.000 km y va nueva cada 6.000 km: NGK CR6HSA, 0,6–0,7 mm, 12,5 N·m. Ponla y sácala con el motor frío.",
+   "dif": "facil",
+   "cuando": "Limpiar y calibrar en cada servicio; cambiar cada 6.000 km.",
+   "arrastra": [
+    "Bujía gastada → chispa débil → tironea y gasta más."
+   ],
+   "conecta": [
+    "1"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ok",
+    "cuando": "ok",
+    "que": "ok"
+   },
+   "forma3d": {
+    "partes": [
+     {
+      "tipo": "torno",
+      "perfil": "@bujia",
+      "color": "acero"
+     },
+     {
+      "tipo": "prisma",
+      "contorno": {
+       "n": 6,
+       "r": 8,
+       "giro": 0
+      },
+      "z": [
+       -10,
+       -4
+      ],
+      "color": "acero"
+     }
+    ]
+   }
+  },
+  "13": {
+   "nombre": "Empaque de la culata",
+   "cat": "JUNTA, DE CULATA 1 · 1 pieza",
+   "codigo": "54P-E1181-00",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Yamaha Crypton FI 115 (BF24), fig. 1, ref. 13."
+    ]
+   ],
+   "que": "La lámina metálica que va entre la [[1|culata]] y el [[16|cilindro]].",
+   "sirve": "Sella la cámara de combustión y los pasos de aceite entre las dos piezas.",
+   "sintomas": [
+    "Pierde compresión y fuerza.",
+    "Aceite o tiros por la unión de la culata."
+   ],
+   "fallas": [
+    [
+     "calor",
+     "Un recalentamiento la quema."
+    ],
+    [
+     "maluso",
+     "Tuercas sin orden o reutilizarla la dejan sin sellar."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Va nueva cada vez que se abre la culata: una usada ya quedó aplastada y no vuelve a sellar.",
+   "dif": "taller",
+   "cuando": "Cada vez que se abre la culata.",
+   "arrastra": [
+    "Empaque quemado → pierde compresión → cuesta prender."
+   ],
+   "conecta": [
+    "1",
+    "16",
+    "14"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "14": {
+   "nombre": "Pasador guía",
+   "cat": "PASADOR DE CLAVIJA · 2 piezas",
+   "codigo": "91810-14809",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Yamaha Crypton FI 115 (BF24), fig. 1, ref. 14."
+    ]
+   ],
+   "que": "Los dos casquillos huecos que entran a la vez en el [[16|cilindro]] y en la [[1|culata]].",
+   "sirve": "Centran la culata sobre el cilindro para que el [[13|empaque]] quede parejo.",
+   "sintomas": [
+    "No da síntomas propios: si falta uno, la culata queda corrida y el empaque se sopla."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se pierden al desarmar o caen al cárter."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutilizan; no se arma sin ellos. Si uno se pega en la culata, sale con alicate y penetrante, sin rayar la cara.",
+   "dif": "taller",
+   "cuando": "Se revisan cada vez que se abre la culata.",
+   "arrastra": [],
+   "conecta": [
+    "1",
+    "16",
+    "13"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "15": {
+   "nombre": "Tornillo allen de la culata",
+   "cat": "TORNILLO ALLEN · 2 piezas",
+   "codigo": "90110-06868",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Yamaha Crypton FI 115 (BF24), fig. 1, ref. 15."
+    ]
+   ],
+   "que": "Los dos tornillos allen que unen la [[1|culata]] y el [[16|cilindro]] con el cárter, aparte de las cuatro tuercas.",
+   "sirve": "Completan el apriete del lado donde no llegan las [[11|tuercas]].",
+   "sintomas": [
+    "Aceite por la unión de la culata de ese lado."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretarlos antes que las tuercas tuerce la culata."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutilizan si la rosca y el allen están sanos. Al desarmar salen antes que las tuercas; al armar van después, con el torque del manual de servicio.",
+   "dif": "taller",
+   "cuando": "Se sueltan cuando se abre la culata.",
+   "arrastra": [],
+   "conecta": [
+    "1",
+    "16",
+    "11"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "16": {
+   "nombre": "Cilindro",
+   "cat": "CILINDRO · 1 pieza",
+   "codigo": "2SU-E1310-00",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Yamaha Crypton FI 115 (BF24), fig. 1, ref. 16."
+    ]
+   ],
+   "que": "El bloque de aluminio con aletas donde va y viene el pistón (en la Crypton va casi acostado); al lado lleva el túnel de la cadena de distribución.",
+   "sirve": "Guía al pistón y sus aros, aguanta la presión de la explosión y pasa el calor al aire por sus aletas.",
+   "sintomas": [
+    "Humo azul y gasto de aceite.",
+    "Pierde fuerza y le cuesta prender.",
+    "Golpeteo del pistón en frío."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "La pared se gasta con los km y queda ovalada."
+    ],
+    [
+     "maluso",
+     "Sin aceite o con filtro de aire roto, se raya."
+    ],
+    [
+     "calor",
+     "Un recalentamiento pega el pistón y raya la pared."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se mide con el pistón: juego de 0,020–0,035 mm y límite de 0,15 mm. Si pasa el límite, el taller cambia el pistón o rectifica con pistón de sobremedida (otra figura del catálogo).",
+   "dif": "taller",
+   "cuando": "Se abre por humo azul, gasto de aceite o pérdida de compresión.",
+   "arrastra": [
+    "Filtro de aire roto → polvo en la pared → humo azul y gasto de aceite."
+   ],
+   "conecta": [
+    "1",
+    "13",
+    "17"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ok",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  },
+  "17": {
+   "nombre": "Empaque de la base del cilindro",
+   "cat": "JUNTA, DE CILINDRO · 1 pieza",
+   "codigo": "1FC-E1351-00",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Yamaha Crypton FI 115 (BF24), fig. 1, ref. 17."
+    ]
+   ],
+   "que": "El empaque de papel que va entre el [[16|cilindro]] y el cárter.",
+   "sirve": "Sella la base del cilindro para que no salga aceite.",
+   "sintomas": [
+    "Aceite en la base del cilindro."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Se endurece y se rompe con el calor."
+    ],
+    [
+     "maluso",
+     "Reutilizarlo, o tuercas sin orden, lo dejan sin sellar."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Va nuevo cada vez que se saca el cilindro; las caras se limpian sin rayarlas.",
+   "dif": "taller",
+   "cuando": "Cada vez que se saca el cilindro.",
+   "arrastra": [],
+   "conecta": [
+    "16"
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   }
+  }
+ },
+ "cadenas": [
+  {
+   "t": "Bujía vieja",
+   "p": [
+    [
+     "12",
+     "Los electrodos se gastan y la separación pasa de 0,7 mm: la chispa sale débil."
+    ],
+    [
+     "1",
+     "La mezcla mal quemada deja hollín en la cámara; el hollín se pone al rojo y el motor cascabelea."
+    ],
+    [
+     "13",
+     "El cascabeleo sube la presión y el calor, y el empaque se puede quemar."
+    ]
+   ]
+  },
+  {
+   "t": "Recalentamiento",
+   "p": [
+    [
+     "16",
+     "Aletas tapadas de barro o aceite bajo: el motor se enfría peor."
+    ],
+    [
+     "1",
+     "La culata se recalienta y se tuerce."
+    ],
+    [
+     "13",
+     "El empaque deja de sellar: pierde compresión y sale aceite."
+    ]
+   ]
+  },
+  {
+   "t": "Holgura de válvulas sin revisar",
+   "p": [
+    [
+     "1",
+     "Si nadie revisa la holgura, la válvula de la culata se va quedando sin juego."
+    ],
+    [
+     "1",
+     "La válvula ya no cierra del todo: el asiento se quema y pierde compresión."
+    ],
+    [
+     "16",
+     "La compresión se escapa del cilindro por la válvula: cuesta prender y la moto pierde fuerza."
+    ]
+   ]
+  }
+ ],
+ "cuando": [
+  {
+   "que": "Bujía",
+   "cuando": "Limpiar y calibrar en cada servicio desde los 3.000 km; cambiar cada <b>6.000 km</b>.",
+   "fuente": "manual del propietario Crypton FI (T115FL-5), cuadro de mantenimiento (p. 40) y bujía (p. 47, impresa 7-10): NGK CR6HSA, 0,6–0,7 mm, 12,5 N·m <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "bujia"
+  },
+  {
+   "que": "Holgura de válvulas",
+   "cuando": "A los <b>5.000 km</b> y luego cada <b>4.000 km</b>, en frío y en el taller.",
+   "fuente": "manual del propietario Crypton FI (T115FL-5), cuadro de mantenimiento (p. 40), fila «Comprobar holgura de las válvulas» <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "valvulas"
+  }
+ ],
+ "sujeta": {
+  "12": [
+   "1"
+  ],
+  "8": [
+   "7"
+  ],
+  "9": [
+   "7"
+  ],
+  "7": [
+   "10",
+   "11"
+  ],
+  "10": [
+   "11"
+  ],
+  "11": [
+   "1"
+  ],
+  "15": [
+   "1"
+  ],
+  "1": [
+   "13",
+   "14",
+   "16",
+   "2",
+   "4"
+  ],
+  "13": [
+   "16"
+  ],
+  "14": [
+   "16"
+  ],
+  "16": [
+   "17"
+  ],
+  "4": [
+   "5"
+  ]
+ },
+ "v2": {
+  "inicio": "Piezas de la culata y el cilindro",
+  "con3d": [
+   "12",
+   "2"
+  ],
+  "toqueExtra": [],
+  "grupos": [
+   {
+    "id": "bujia",
+    "nombre": "Bujía",
+    "piezas": [
+     "12"
+    ],
+    "torn": [],
+    "pasos": [
+     0
+    ]
+   },
+   {
+    "id": "tapa",
+    "nombre": "Tapa de la culata",
+    "corto": "Tapa",
+    "piezas": [
+     "7",
+     "10"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillos de la tapa",
+      "corto": "Tornillos",
+      "ids": [
+       "8"
+      ],
+      "cant": 2
+     },
+     {
+      "nombre": "Arandelas sello",
+      "corto": "Arandelas",
+      "ids": [
+       "9"
+      ],
+      "cant": 2
+     }
+    ],
+    "pasos": [
+     1
+    ]
+   },
+   {
+    "id": "culata",
+    "nombre": "Culata",
+    "piezas": [
+     "1",
+     "13",
+     "14",
+     "2",
+     "3",
+     "5"
+    ],
+    "torn": [
+     {
+      "nombre": "Tuercas de la culata",
+      "corto": "Tuercas",
+      "ids": [
+       "11"
+      ],
+      "cant": 4
+     },
+     {
+      "nombre": "Tornillos allen",
+      "corto": "Allen",
+      "ids": [
+       "15"
+      ],
+      "cant": 2
+     },
+     {
+      "nombre": "Espárragos del escape",
+      "corto": "Espárragos",
+      "ids": [
+       "6"
+      ],
+      "cant": 2
+     },
+     {
+      "nombre": "Tapón de la culata",
+      "corto": "Tapón",
+      "ids": [
+       "4"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "id": "cilindro",
+    "nombre": "Cilindro",
+    "piezas": [
+     "16",
+     "17"
+    ],
+    "torn": [],
+    "pasos": [
+     5
+    ]
+   }
+  ]
+ },
+ "perfiles": {
+  "bujia": [
+   [
+    0,
+    -30
+   ],
+   [
+    2.4,
+    -30
+   ],
+   [
+    2.4,
+    -24
+   ],
+   [
+    3.6,
+    -24
+   ],
+   [
+    3.6,
+    -10
+   ],
+   [
+    5,
+    -9
+   ],
+   [
+    5,
+    0
+   ],
+   [
+    7,
+    0
+   ],
+   [
+    7,
+    6
+   ],
+   [
+    4.6,
+    7
+   ],
+   [
+    4.6,
+    18
+   ],
+   [
+    1,
+    19
+   ],
+   [
+    1,
+    22
+   ],
+   [
+    0,
+    22
+   ]
+  ],
+  "guia": [
+   [
+    3,
+    0
+   ],
+   [
+    5,
+    0
+   ],
+   [
+    5,
+    14
+   ],
+   [
+    7,
+    14
+   ],
+   [
+    7,
+    17
+   ],
+   [
+    5,
+    17
+   ],
+   [
+    5,
+    44
+   ],
+   [
+    3,
+    44
+   ]
+  ]
+ },
+ "pendientes": [
+  "Torques de las tuercas de la culata (11), los tornillos allen (15) y los de la tapa (8): el extracto del manual de taller empieza en 4-18 y no trae «Culata».",
+  "Qué agujero cierra el tapón (4) de la culata: el catálogo no lo dice.",
+  "Holgura de válvulas en mm: no está en las páginas del manual de la carpeta.",
+  "Cadenas «arrastra» de las fichas 10 y 14 (empaque duro → aceite bajo; pasador que falta → empaque soplado)."
+ ],
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17"
+ ],
+ "hermana": "cb125f-culata",
+ "remapeo": {
+  "desde": "cb125f-culata",
+  "mapa": {
+   "2": "1",
+   "3": "2",
+   "7": "3",
+   "8": "13",
+   "11": "12",
+   "13": "6",
+   "15": "11",
+   "17": "14",
+   "21": "15",
+   "1": "x1",
+   "4": "x4",
+   "5": "x5",
+   "6": "x6",
+   "9": "x9",
+   "10": "x10",
+   "12": "x12",
+   "14": "x14",
+   "16": "x16",
+   "18": "x18",
+   "19": "x19",
+   "20": "x20"
+  }
+ },
+ "contexto": [],
+ "sistema": "motor"
+}

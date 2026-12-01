@@ -1,0 +1,3492 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · fig. 12",
+  "titulo": "Embrague · Yamaha Crypton FI 115",
+  "aviso": "Prototipo local. Dibujos propios. Figura 12 del catálogo (BF24): el centrífugo del cigüeñal y el multidisco del eje de la caja; el mecanismo de desembrague y su ajuste van en otra figura."
+ },
+ "visor": {
+  "titulo": "Embrague",
+  "sub": "Fig. 12 · 27 números"
+ },
+ "textos": {
+  "pestanasAria": "Qué ver del embrague",
+  "laminaAria": "Dibujo del embrague del Crypton FI 115: abajo, el centrífugo del cigüeñal (tambor, zapatas y embrague unidireccional); arriba, el multidisco del eje de la caja (campana, cubo, discos, plato de presión, resortes y varillas). Cada número abre la ficha de su pieza.",
+  "introFunciona": "Del ralentí al cambio de marcha en seis pasos. A la izquierda, el multidisco cortado; a la derecha, el centrífugo de frente con las rpm.",
+  "introCadenas": "En el embrague una pieza mal cuidada carga a las demás. Toca un número para ver la pieza en el dibujo.",
+  "introCuando": "Plazos del manual de tu moto."
+ },
+ "pie": "Dibujo propio de TallerYa a partir del catálogo de partes Yamaha Crypton FI 115 BF24 (fig. 12) y su manual de taller. Prototipo local.",
+ "encuadreArmado": [
+  214,
+  166,
+  460,
+  357.8
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 470 580",
+  "vbEscritorio": "0 0 900 320",
+  "pasos": [
+   {
+    "t": "<b>1 · Ralentí.</b> El cigüeñal gira el soporte, pero sus resortes recogen las zapatas: no tocan el tambor. Aunque tengas un cambio metido, la moto no avanza.",
+    "s": {
+     "pedal": 0,
+     "zapatas": 0,
+     "rpm": 1500,
+     "rpmTxt": "≈ 1.500",
+     "cig": "lento",
+     "tambor": "quieto",
+     "estado": "Ralentí: el tambor no gira"
+    }
+   },
+   {
+    "t": "<b>2 · Aceleras.</b> Con más rpm, la fuerza centrífuga abre las zapatas contra el tambor: primero rozan y la moto sale suave; con más gas ya no patinan.",
+    "s": {
+     "pedal": 0,
+     "zapatas": 1,
+     "rpm": 3000,
+     "rpmTxt": "≈ 3.000",
+     "cig": "lento",
+     "tambor": "lento",
+     "estado": "Zapatas contra el tambor: sale"
+    }
+   },
+   {
+    "t": "<b>3 · La fuerza pasa al multidisco.</b> El piñón del tambor mueve la campana; los resortes aprietan los discos contra el cubo y el eje de la caja gira con ella: la moto anda.",
+    "s": {
+     "pedal": 0,
+     "zapatas": 1,
+     "rpm": 5000,
+     "rpmTxt": "≈ 5.000",
+     "cig": "",
+     "tambor": "",
+     "estado": "Todo pegado: la moto anda"
+    }
+   },
+   {
+    "t": "<b>4 · Pisas el pedal de cambio.</b> El mismo pedal mueve el mecanismo de desembrague, que empuja las varillas: el plato de presión se aleja, los discos se sueltan y el cambio entra sin golpe.",
+    "s": {
+     "pedal": 1,
+     "zapatas": 1,
+     "rpm": 3000,
+     "rpmTxt": "≈ 3.000",
+     "cig": "lento",
+     "tambor": "lento",
+     "estado": "Discos sueltos: entra el cambio"
+    }
+   },
+   {
+    "t": "<b>5 · Sueltas el pedal.</b> Los resortes vuelven a apretar los discos en la marcha nueva. Si sueltas el pedal de golpe con mucho acelerador, la moto da un tirón y los discos sufren.",
+    "s": {
+     "pedal": 0,
+     "zapatas": 1,
+     "rpm": 4000,
+     "rpmTxt": "≈ 4.000",
+     "cig": "",
+     "tambor": "",
+     "estado": "Pegado en la marcha nueva"
+    }
+   },
+   {
+    "t": "<b>6 · Cierras el acelerador en bajada.</b> Las rpm caen y las zapatas se recogen, pero el embrague unidireccional deja que la rueda mueva el motor: así tienes freno de motor (aprox.).",
+    "s": {
+     "pedal": 0,
+     "zapatas": 0,
+     "rpm": 2000,
+     "rpmTxt": "≈ 2.000",
+     "cig": "",
+     "tambor": "",
+     "estado": "Unidireccional: freno de motor"
+    }
+   }
+  ]
+ },
+ "fuentes": {
+  "seguro": [
+   "Números, nombres, códigos y cantidades: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 12 «Embrague» (p. 13).",
+   "Orden de desarme, herramientas, torque de los tornillos del plato (6 N·m), valores 50 y 70 N·m y medidas: manual de taller Crypton FI 115, «Embrague» (PDF p. 28-35, impresas 4-45 a 4-52).",
+   "Aceite SAE 10W-40, 0,80 L y cambio cada 2.000 km: manual del propietario Crypton FI (cuadro de mantenimiento)."
+  ],
+  "aproximado": [
+   "Proporciones y vista del dibujo: deducidas del plano del catálogo, en vista caballera con los ejes hacia ti; el centrífugo va abajo a la izquierda del multidisco, como en el motor.",
+   "Cómo trabajan el centrífugo y el unidireccional, y las rpm de «Cómo funciona»: práctica de taller, no del manual.",
+   "Qué tuerca lleva 70 N·m y cuál 50 N·m: por el dibujo de la página 4-51 del manual (50 junto a la tuerca del centrífugo, 70 junto a la del cubo)."
+  ],
+  "lista": [
+   "Catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 12 «Embrague» (p. 13).",
+   "Manual de taller Yamaha Crypton FI 115 (traducción), cap. 4 «Embrague».",
+   "Manual del propietario Yamaha Crypton FI (T115FL-5)."
+  ]
+ },
+ "comun": {
+  "atras": [
+   -0.5,
+   -0.32
+  ],
+  "sombra": "url(#akSombra)",
+  "colores": {
+   "acero": "url(#akAcero)",
+   "cromo": "url(#akCromo)",
+   "rosca": "url(#akRosca)",
+   "plast": "url(#akPlast)",
+   "estrias": "url(#akEstrias)",
+   "fric": "url(#akFric)"
+  }
+ },
+ "lamina": "xtz150-clutch",
+ "moto": "crypton-bf24",
+ "figura": 12,
+ "catalogo": "crypton-bf24",
+ "intervalos": "yamaha_crypton_fi_115",
+ "arte": "xtz150-clutch",
+ "carcasas": [
+  {
+   "id": "11",
+   "transparente": 0.3,
+   "rayosx": 0.22,
+   "brillo": true
+  },
+  {
+   "id": "8",
+   "transparente": 0.4,
+   "rayosx": 0.22
+  },
+  {
+   "id": "x2",
+   "transparente": 0.35,
+   "rayosx": 0.22
+  }
+ ],
+ "refsFigura": [
+  "x1",
+  "x2",
+  "x3",
+  "x4",
+  "x5",
+  "x6",
+  "x7",
+  "x8",
+  "x9",
+  "x10",
+  "x11",
+  "x12",
+  "6",
+  "8",
+  "10",
+  "x16",
+  "9",
+  "x18",
+  "11",
+  "12",
+  "13",
+  "7",
+  "18",
+  "19",
+  "23",
+  "15",
+  "24"
+ ],
+ "nombres": {
+  "x1": "Collarín del tambor",
+  "x2": "Tambor centrífugo",
+  "x3": "Soporte de zapatas",
+  "x4": "Resortes de las zapatas",
+  "x5": "Arandela del tambor",
+  "x6": "Copa del embrague unidireccional",
+  "x7": "Jaula de los rodillos",
+  "x8": "Rodillos del unidireccional",
+  "x9": "Resortes de los rodillos",
+  "x10": "Arandela de la tuerca del tambor",
+  "x11": "Tuerca del tambor",
+  "x12": "Espaciador de la campana",
+  "6": "Campana del embrague",
+  "8": "Cubo del embrague",
+  "10": "Discos de acero",
+  "x16": "Disco con resortes",
+  "9": "Discos de fricción",
+  "x18": "Resortes de cojín",
+  "11": "Plato de presión",
+  "12": "Resortes del embrague",
+  "13": "Tornillos del plato",
+  "7": "Arandela de la campana",
+  "18": "Arandela de seguridad del cubo",
+  "19": "Tuerca del cubo",
+  "23": "Varilla larga",
+  "15": "Varilla corta",
+  "24": "Esfera"
+ },
+ "ordenChips": [
+  "x2",
+  "x11",
+  "x10",
+  "x1",
+  "x5",
+  "x6",
+  "x7",
+  "x8",
+  "x9",
+  "x3",
+  "x4",
+  "11",
+  "12",
+  "13",
+  "15",
+  "24",
+  "23",
+  "9",
+  "10",
+  "x16",
+  "x18",
+  "8",
+  "18",
+  "19",
+  "7",
+  "6",
+  "x12"
+ ],
+ "ocultas": [],
+ "piezas": [
+  {
+   "id": "x3",
+   "n": "x3",
+   "arte": "arteSoporte",
+   "args": [
+    338.0,
+    441.1
+   ],
+   "anc": [
+    308.0,
+    471.1
+   ],
+   "et": [
+    -40,
+    30
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "x4",
+   "n": "x4",
+   "comun": "resorte",
+   "oculto": true,
+   "anc": [
+    364.0,
+    427.1
+   ],
+   "et": [
+    44,
+    -26
+   ],
+   "vis": "exp",
+   "p": {
+    "r": 3,
+    "largo": 14,
+    "vueltas": 4,
+    "alambre": 1.4,
+    "eje": "horizontal",
+    "x": 358.0,
+    "y": 411.1,
+    "copias": [
+     [
+      -36,
+      30
+     ],
+     [
+      8,
+      46
+     ]
+    ]
+   }
+  },
+  {
+   "id": "x6",
+   "n": "x6",
+   "arte": "arteCopa",
+   "args": [
+    347.0,
+    446.9
+   ],
+   "anc": [
+    329.0,
+    464.9
+   ],
+   "et": [
+    -40,
+    26
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "x7",
+   "n": "x7",
+   "arte": "arteJaula",
+   "args": [
+    349.0,
+    447.9
+   ],
+   "anc": [
+    365.0,
+    436.9
+   ],
+   "et": [
+    36,
+    -24
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "x8",
+   "n": "x8",
+   "comun": "pasador",
+   "oculto": true,
+   "anc": [
+    361.0,
+    458.9
+   ],
+   "et": [
+    34,
+    20
+   ],
+   "vis": "exp",
+   "p": {
+    "r": 2.6,
+    "largo": 8,
+    "x": 361.0,
+    "y": 458.9,
+    "copias": [
+     [
+      -26,
+      -2
+     ],
+     [
+      -6,
+      -26
+     ]
+    ]
+   }
+  },
+  {
+   "id": "x9",
+   "n": "x9",
+   "comun": "resorte",
+   "oculto": true,
+   "anc": [
+    341.0,
+    430.9
+   ],
+   "et": [
+    -30,
+    -30
+   ],
+   "vis": "exp",
+   "p": {
+    "r": 2,
+    "largo": 7,
+    "vueltas": 3,
+    "alambre": 1,
+    "x": 341.0,
+    "y": 430.9,
+    "copias": [
+     [
+      16,
+      30
+     ]
+    ]
+   }
+  },
+  {
+   "id": "x5",
+   "n": "x5",
+   "comun": "arandela",
+   "oculto": true,
+   "anc": [
+    370.0,
+    456.1
+   ],
+   "et": [
+    40,
+    10
+   ],
+   "vis": "exp",
+   "p": {
+    "r": 21,
+    "ri": 12,
+    "e": 1.5,
+    "x": 352.0,
+    "y": 450.1
+   }
+  },
+  {
+   "id": "x2",
+   "n": "x2",
+   "arte": "arteTambor",
+   "args": [
+    355,
+    452
+   ],
+   "anc": [
+    318,
+    488
+   ],
+   "et": [
+    -62,
+    -14
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "x1",
+   "n": "x1",
+   "comun": "buje",
+   "anc": [
+    363,
+    458
+   ],
+   "et": [
+    44,
+    34
+   ],
+   "vis": "exp",
+   "p": {
+    "r": 11,
+    "ri": 7,
+    "largo": 18,
+    "x": 355,
+    "y": 452
+   }
+  },
+  {
+   "id": "x10",
+   "n": "x10",
+   "comun": "arandela",
+   "anc": [
+    365,
+    448
+   ],
+   "et": [
+    48,
+    -6
+   ],
+   "vis": "exp",
+   "p": {
+    "r": 15,
+    "ri": 7,
+    "e": 2,
+    "x": 355,
+    "y": 452
+   }
+  },
+  {
+   "id": "x11",
+   "n": "x11",
+   "comun": "tuerca",
+   "anc": [
+    351,
+    444
+   ],
+   "et": [
+    -64,
+    -14
+   ],
+   "vis": "arm",
+   "p": {
+    "r": 11,
+    "alto": 8,
+    "x": 355,
+    "y": 452
+   }
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "arte": "arteCampana",
+   "args": [
+    440,
+    340
+   ],
+   "anc": [
+    370,
+    282
+   ],
+   "et": [
+    -40,
+    -40
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "comun": "arandela",
+   "p": {
+    "r": 18,
+    "ri": 9,
+    "e": 2,
+    "x": 424,
+    "y": 330
+   },
+   "vis": "exp",
+   "oculto": true,
+   "anc": [
+    300,
+    342
+   ],
+   "et": [
+    0,
+    -30
+   ]
+  },
+  {
+   "id": "x12",
+   "n": "x12",
+   "comun": "buje",
+   "p": {
+    "r": 17,
+    "ri": 12,
+    "largo": 22,
+    "x": 428,
+    "y": 333
+   },
+   "vis": "exp",
+   "oculto": true,
+   "anc": [
+    310,
+    292
+   ],
+   "et": [
+    0,
+    -30
+   ]
+  },
+  {
+   "id": "x16",
+   "n": "x16",
+   "comun": "placa",
+   "anc": [
+    394,
+    404
+   ],
+   "et": [
+    -34,
+    44
+   ],
+   "vis": "exp",
+   "p": {
+    "contorno": [
+     [
+      74.0,
+      0.0
+     ],
+     [
+      72.9,
+      12.8
+     ],
+     [
+      69.5,
+      25.3
+     ],
+     [
+      64.1,
+      37.0
+     ],
+     [
+      56.7,
+      47.6
+     ],
+     [
+      47.6,
+      56.7
+     ],
+     [
+      37.0,
+      64.1
+     ],
+     [
+      25.3,
+      69.5
+     ],
+     [
+      12.8,
+      72.9
+     ],
+     [
+      0.0,
+      74.0
+     ],
+     [
+      -12.8,
+      72.9
+     ],
+     [
+      -25.3,
+      69.5
+     ],
+     [
+      -37.0,
+      64.1
+     ],
+     [
+      -47.6,
+      56.7
+     ],
+     [
+      -56.7,
+      47.6
+     ],
+     [
+      -64.1,
+      37.0
+     ],
+     [
+      -69.5,
+      25.3
+     ],
+     [
+      -72.9,
+      12.8
+     ],
+     [
+      -74.0,
+      0.0
+     ],
+     [
+      -72.9,
+      -12.8
+     ],
+     [
+      -69.5,
+      -25.3
+     ],
+     [
+      -64.1,
+      -37.0
+     ],
+     [
+      -56.7,
+      -47.6
+     ],
+     [
+      -47.6,
+      -56.7
+     ],
+     [
+      -37.0,
+      -64.1
+     ],
+     [
+      -25.3,
+      -69.5
+     ],
+     [
+      -12.8,
+      -72.9
+     ],
+     [
+      -0.0,
+      -74.0
+     ],
+     [
+      12.8,
+      -72.9
+     ],
+     [
+      25.3,
+      -69.5
+     ],
+     [
+      37.0,
+      -64.1
+     ],
+     [
+      47.6,
+      -56.7
+     ],
+     [
+      56.7,
+      -47.6
+     ],
+     [
+      64.1,
+      -37.0
+     ],
+     [
+      69.5,
+      -25.3
+     ],
+     [
+      72.9,
+      -12.8
+     ]
+    ],
+    "huecos": [
+     [
+      0,
+      0,
+      50
+     ]
+    ],
+    "e": 1.5,
+    "material": "acero",
+    "x": 436,
+    "y": 337
+   }
+  },
+  {
+   "id": "x18",
+   "n": "x18",
+   "comun": "resorte",
+   "anc": [
+    470,
+    340
+   ],
+   "et": [
+    40,
+    30
+   ],
+   "vis": "exp",
+   "oculto": true,
+   "p": {
+    "r": 3.5,
+    "largo": 9,
+    "vueltas": 3,
+    "alambre": 1.3,
+    "x": 476,
+    "y": 337,
+    "copias": [
+     [
+      -60,
+      34.6
+     ],
+     [
+      -60,
+      -34.6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "comun": "placa",
+   "p": {
+    "contorno": [
+     [
+      88.0,
+      0.0
+     ],
+     [
+      87.7,
+      7.7
+     ],
+     [
+      86.7,
+      15.3
+     ],
+     [
+      75.3,
+      20.2
+     ],
+     [
+      73.3,
+      26.7
+     ],
+     [
+      70.7,
+      33.0
+     ],
+     [
+      67.5,
+      39.0
+     ],
+     [
+      63.9,
+      44.7
+     ],
+     [
+      59.8,
+      50.1
+     ],
+     [
+      62.2,
+      62.2
+     ],
+     [
+      56.6,
+      67.4
+     ],
+     [
+      50.5,
+      72.1
+     ],
+     [
+      39.0,
+      67.5
+     ],
+     [
+      33.0,
+      70.7
+     ],
+     [
+      26.7,
+      73.3
+     ],
+     [
+      20.2,
+      75.3
+     ],
+     [
+      13.5,
+      76.8
+     ],
+     [
+      6.8,
+      77.7
+     ],
+     [
+      0.0,
+      88.0
+     ],
+     [
+      -7.7,
+      87.7
+     ],
+     [
+      -15.3,
+      86.7
+     ],
+     [
+      -20.2,
+      75.3
+     ],
+     [
+      -26.7,
+      73.3
+     ],
+     [
+      -33.0,
+      70.7
+     ],
+     [
+      -39.0,
+      67.5
+     ],
+     [
+      -44.7,
+      63.9
+     ],
+     [
+      -50.1,
+      59.8
+     ],
+     [
+      -62.2,
+      62.2
+     ],
+     [
+      -67.4,
+      56.6
+     ],
+     [
+      -72.1,
+      50.5
+     ],
+     [
+      -67.5,
+      39.0
+     ],
+     [
+      -70.7,
+      33.0
+     ],
+     [
+      -73.3,
+      26.7
+     ],
+     [
+      -75.3,
+      20.2
+     ],
+     [
+      -76.8,
+      13.5
+     ],
+     [
+      -77.7,
+      6.8
+     ],
+     [
+      -88.0,
+      0.0
+     ],
+     [
+      -87.7,
+      -7.7
+     ],
+     [
+      -86.7,
+      -15.3
+     ],
+     [
+      -75.3,
+      -20.2
+     ],
+     [
+      -73.3,
+      -26.7
+     ],
+     [
+      -70.7,
+      -33.0
+     ],
+     [
+      -67.5,
+      -39.0
+     ],
+     [
+      -63.9,
+      -44.7
+     ],
+     [
+      -59.8,
+      -50.1
+     ],
+     [
+      -62.2,
+      -62.2
+     ],
+     [
+      -56.6,
+      -67.4
+     ],
+     [
+      -50.5,
+      -72.1
+     ],
+     [
+      -39.0,
+      -67.5
+     ],
+     [
+      -33.0,
+      -70.7
+     ],
+     [
+      -26.7,
+      -73.3
+     ],
+     [
+      -20.2,
+      -75.3
+     ],
+     [
+      -13.5,
+      -76.8
+     ],
+     [
+      -6.8,
+      -77.7
+     ],
+     [
+      -0.0,
+      -88.0
+     ],
+     [
+      7.7,
+      -87.7
+     ],
+     [
+      15.3,
+      -86.7
+     ],
+     [
+      20.2,
+      -75.3
+     ],
+     [
+      26.7,
+      -73.3
+     ],
+     [
+      33.0,
+      -70.7
+     ],
+     [
+      39.0,
+      -67.5
+     ],
+     [
+      44.7,
+      -63.9
+     ],
+     [
+      50.1,
+      -59.8
+     ],
+     [
+      62.2,
+      -62.2
+     ],
+     [
+      67.4,
+      -56.6
+     ],
+     [
+      72.1,
+      -50.5
+     ],
+     [
+      67.5,
+      -39.0
+     ],
+     [
+      70.7,
+      -33.0
+     ],
+     [
+      73.3,
+      -26.7
+     ],
+     [
+      75.3,
+      -20.2
+     ],
+     [
+      76.8,
+      -13.5
+     ],
+     [
+      77.7,
+      -6.8
+     ]
+    ],
+    "huecos": [
+     [
+      0,
+      0,
+      58
+     ]
+    ],
+    "e": 3,
+    "material": "fric",
+    "x": 429,
+    "y": 333
+   },
+   "anc": [
+    367,
+    383
+   ],
+   "et": [
+    -30,
+    40
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "comun": "placa",
+   "p": {
+    "contorno": [
+     [
+      74.0,
+      0.0
+     ],
+     [
+      72.9,
+      12.8
+     ],
+     [
+      69.5,
+      25.3
+     ],
+     [
+      64.1,
+      37.0
+     ],
+     [
+      56.7,
+      47.6
+     ],
+     [
+      47.6,
+      56.7
+     ],
+     [
+      37.0,
+      64.1
+     ],
+     [
+      25.3,
+      69.5
+     ],
+     [
+      12.8,
+      72.9
+     ],
+     [
+      0.0,
+      74.0
+     ],
+     [
+      -12.8,
+      72.9
+     ],
+     [
+      -25.3,
+      69.5
+     ],
+     [
+      -37.0,
+      64.1
+     ],
+     [
+      -47.6,
+      56.7
+     ],
+     [
+      -56.7,
+      47.6
+     ],
+     [
+      -64.1,
+      37.0
+     ],
+     [
+      -69.5,
+      25.3
+     ],
+     [
+      -72.9,
+      12.8
+     ],
+     [
+      -74.0,
+      0.0
+     ],
+     [
+      -72.9,
+      -12.8
+     ],
+     [
+      -69.5,
+      -25.3
+     ],
+     [
+      -64.1,
+      -37.0
+     ],
+     [
+      -56.7,
+      -47.6
+     ],
+     [
+      -47.6,
+      -56.7
+     ],
+     [
+      -37.0,
+      -64.1
+     ],
+     [
+      -25.3,
+      -69.5
+     ],
+     [
+      -12.8,
+      -72.9
+     ],
+     [
+      -0.0,
+      -74.0
+     ],
+     [
+      12.8,
+      -72.9
+     ],
+     [
+      25.3,
+      -69.5
+     ],
+     [
+      37.0,
+      -64.1
+     ],
+     [
+      47.6,
+      -56.7
+     ],
+     [
+      56.7,
+      -47.6
+     ],
+     [
+      64.1,
+      -37.0
+     ],
+     [
+      69.5,
+      -25.3
+     ],
+     [
+      72.9,
+      -12.8
+     ]
+    ],
+    "huecos": [
+     [
+      0,
+      0,
+      50
+     ]
+    ],
+    "e": 1.5,
+    "material": "acero",
+    "x": 432,
+    "y": 334.9
+   },
+   "anc": [
+    412,
+    404.9
+   ],
+   "et": [
+    -10,
+    40
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "arte": "arteManzana",
+   "args": [
+    437,
+    338.1
+   ],
+   "anc": [
+    482,
+    293.1
+   ],
+   "et": [
+    40,
+    -50
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "18",
+   "n": "18",
+   "comun": "arandela",
+   "p": {
+    "r": 14,
+    "ri": 7,
+    "e": 2,
+    "x": 447,
+    "y": 344.5
+   },
+   "anc": [
+    459,
+    350.5
+   ],
+   "et": [
+    30,
+    20
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "19",
+   "n": "19",
+   "comun": "tuerca",
+   "p": {
+    "r": 12,
+    "x": 448,
+    "y": 345.0
+   },
+   "anc": [
+    459,
+    338.5
+   ],
+   "et": [
+    30,
+    -20
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "12",
+   "n": "12",
+   "comun": "resorte",
+   "p": {
+    "r": 8,
+    "largo": 26,
+    "vueltas": 5,
+    "alambre": 2.6,
+    "copias": [
+     [
+      -32.0,
+      32.0
+     ],
+     [
+      -64.0,
+      0.0
+     ],
+     [
+      -32.0,
+      -32.0
+     ]
+    ],
+    "x": 478.0,
+    "y": 343.8
+   },
+   "anc": [
+    479,
+    344.5
+   ],
+   "et": [
+    40,
+    -26
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "11",
+   "n": "11",
+   "comun": "placa",
+   "p": {
+    "contorno": [
+     [
+      44.0,
+      0.0
+     ],
+     [
+      38.7,
+      5.1
+     ],
+     [
+      28.0,
+      7.5
+     ],
+     [
+      22.2,
+      9.2
+     ],
+     [
+      20.8,
+      12.0
+     ],
+     [
+      19.0,
+      14.6
+     ],
+     [
+      17.0,
+      17.0
+     ],
+     [
+      14.6,
+      19.0
+     ],
+     [
+      12.0,
+      20.8
+     ],
+     [
+      9.2,
+      22.2
+     ],
+     [
+      7.5,
+      28.0
+     ],
+     [
+      5.1,
+      38.7
+     ],
+     [
+      0.0,
+      44.0
+     ],
+     [
+      -5.1,
+      38.7
+     ],
+     [
+      -7.5,
+      28.0
+     ],
+     [
+      -9.2,
+      22.2
+     ],
+     [
+      -12.0,
+      20.8
+     ],
+     [
+      -14.6,
+      19.0
+     ],
+     [
+      -17.0,
+      17.0
+     ],
+     [
+      -19.0,
+      14.6
+     ],
+     [
+      -20.8,
+      12.0
+     ],
+     [
+      -22.2,
+      9.2
+     ],
+     [
+      -28.0,
+      7.5
+     ],
+     [
+      -38.7,
+      5.1
+     ],
+     [
+      -44.0,
+      0.0
+     ],
+     [
+      -38.7,
+      -5.1
+     ],
+     [
+      -28.0,
+      -7.5
+     ],
+     [
+      -22.2,
+      -9.2
+     ],
+     [
+      -20.8,
+      -12.0
+     ],
+     [
+      -19.0,
+      -14.6
+     ],
+     [
+      -17.0,
+      -17.0
+     ],
+     [
+      -14.6,
+      -19.0
+     ],
+     [
+      -12.0,
+      -20.8
+     ],
+     [
+      -9.2,
+      -22.2
+     ],
+     [
+      -7.5,
+      -28.0
+     ],
+     [
+      -5.1,
+      -38.7
+     ],
+     [
+      -0.0,
+      -44.0
+     ],
+     [
+      5.1,
+      -38.7
+     ],
+     [
+      7.5,
+      -28.0
+     ],
+     [
+      9.2,
+      -22.2
+     ],
+     [
+      12.0,
+      -20.8
+     ],
+     [
+      14.6,
+      -19.0
+     ],
+     [
+      17.0,
+      -17.0
+     ],
+     [
+      19.0,
+      -14.6
+     ],
+     [
+      20.8,
+      -12.0
+     ],
+     [
+      22.2,
+      -9.2
+     ],
+     [
+      28.0,
+      -7.5
+     ],
+     [
+      38.7,
+      -5.1
+     ]
+    ],
+    "huecos": [
+     [
+      0,
+      0,
+      16
+     ],
+     [
+      32.0,
+      0.0,
+      3.5
+     ],
+     [
+      0.0,
+      32.0,
+      3.5
+     ],
+     [
+      -32.0,
+      0.0,
+      3.5
+     ],
+     [
+      -0.0,
+      -32.0,
+      3.5
+     ]
+    ],
+    "e": 3,
+    "material": "acero",
+    "x": 447,
+    "y": 344.5
+   },
+   "anc": [
+    417,
+    372.5
+   ],
+   "et": [
+    -70,
+    30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "13",
+   "n": "13",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 6,
+    "brida": 7.5,
+    "largo": 25,
+    "d": 6,
+    "copias": [
+     [
+      -32.0,
+      32.0
+     ],
+     [
+      -64.0,
+      0.0
+     ],
+     [
+      -32.0,
+      -32.0
+     ]
+    ],
+    "x": 480,
+    "y": 345.1
+   },
+   "anc": [
+    480,
+    345.1
+   ],
+   "et": [
+    60,
+    10
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "23",
+   "n": "23",
+   "comun": "revolucion",
+   "p": {
+    "perfil": "@varilla2",
+    "x": 448,
+    "y": 345
+   },
+   "anc": [
+    448,
+    345
+   ],
+   "et": [
+    -40,
+    92
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "24",
+   "n": "24",
+   "arte": "arteEsfera",
+   "args": [
+    451,
+    347
+   ],
+   "anc": [
+    451,
+    347
+   ],
+   "et": [
+    30,
+    60
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "15",
+   "n": "15",
+   "comun": "revolucion",
+   "p": {
+    "perfil": "@varilla1",
+    "x": 455,
+    "y": 349.6
+   },
+   "anc": [
+    455,
+    349.6
+   ],
+   "et": [
+    -36,
+    70
+   ],
+   "vis": "arm"
+  }
+ ],
+ "pasos": [
+  {
+   "t": "<b>Tapa y plato de presión.</b> Motor frío: drena el aceite; saca silenciador, reposapiés, pedal de arranque y tapa derecha. Afloja en cruz los [[13|tornillos]]; saca los [[12|resortes]] y el [[11|plato de presión]]. Al armar: tornillos a 6 N·m en cruz y empaque nuevo.",
+   "m": {
+    "13": [
+     223,
+     -165
+    ],
+    "11": [
+     133,
+     -204
+    ],
+    "12": [
+     54,
+     -252
+    ]
+   }
+  },
+  {
+   "t": "<b>Varilla corta y esfera.</b> Saca la [[15|varilla corta]] y la [[24|esfera]] del centro del eje; guárdalas juntas, la esfera se pierde fácil. La [[23|varilla larga]] sale después, con la campana.",
+   "m": {
+    "15": [
+     319,
+     -71
+    ],
+    "24": [
+     271,
+     -115
+    ]
+   }
+  },
+  {
+   "t": "<b>Discos.</b> Saca los [[9|discos de fricción]], los [[10|discos de acero]] y el [[x16|disco con resortes]]. Mide: fricción de 2,30–2,50 mm (límite 2,20) y alabeo (torcedura) hasta 0,10 mm. Al armar: discos untados de aceite de motor.",
+   "m": {
+    "9": [
+     70,
+     90
+    ],
+    "10": [
+     150,
+     140
+    ],
+    "x16": [
+     -10,
+     35
+    ],
+    "x18": [
+     -10,
+     35
+    ]
+   }
+  },
+  {
+   "t": "<b>Tuerca del cubo.</b> Endereza la lengüeta de la [[18|arandela de seguridad]], traba el [[8|cubo]] con el soporte universal de embrague y afloja la [[19|tuerca]]. Al armar: arandela de seguridad nueva, tuerca a 70 N·m y dobla la lengüeta.",
+   "m": {
+    "19": [
+     302,
+     56
+    ],
+    "18": [
+     354,
+     -20
+    ]
+   }
+  },
+  {
+   "t": "<b>Cubo y campana.</b> Saca el [[8|cubo]], la [[7|arandela]], la [[6|campana]], el [[x12|espaciador]] y la [[23|varilla larga]]. Mira las garras de la campana y las estrías del cubo: con escalones, el embrague trabaja a saltos.",
+   "m": {
+    "8": [
+     265,
+     250
+    ],
+    "7": [
+     -140,
+     -101
+    ],
+    "6": [
+     -178,
+     -130
+    ],
+    "x12": [
+     -225,
+     -162
+    ],
+    "23": [
+     409,
+     -11
+    ]
+   }
+  },
+  {
+   "t": "<b>Tuerca del centrífugo.</b> Quita la tapa izquierda (otra figura), sujeta el volante con la herramienta de sujeción del rotor y afloja la [[x11|tuerca]]; saca la [[x10|arandela]] y el [[x1|collarín]]. Al armar: tuerca a 50 N·m.",
+   "m": {
+    "x11": [
+     267,
+     212
+    ],
+    "x10": [
+     227,
+     198
+    ],
+    "x1": [
+     181,
+     197
+    ]
+   }
+  },
+  {
+   "t": "<b>Tambor.</b> Saca el [[x2|tambor]] con su piñón y la [[x5|arandela]]. Mide el diámetro interior del tambor: 105 mm nuevo, límite 106 mm; rayado o pasado, va nuevo.",
+   "m": {
+    "x2": [
+     90,
+     144
+    ],
+    "x5": [
+     13,
+     125
+    ]
+   }
+  },
+  {
+   "t": "<b>Embrague unidireccional.</b> Saca los [[x8|rodillos]], la [[x7|jaula]], los [[x9|resortes]] y la [[x6|copa]]. Rodillos planos o picados y resortes vencidos se cambian. Al armar: rodillos y resortes en su ventana de la jaula, untados de aceite.",
+   "m": {
+    "x8": [
+     -64,
+     196
+    ],
+    "x7": [
+     -72,
+     150
+    ],
+    "x9": [
+     -40,
+     156
+    ],
+    "x6": [
+     -142,
+     119
+    ]
+   }
+  },
+  {
+   "t": "<b>Zapatas.</b> Saca el [[x3|soporte de zapatas]] con sus [[x4|resortes]]. Mide la ranura del forro: 1,0 mm nueva, límite 0,1 mm. Al armar: en ralentí y con cambio metido, la moto no debe avanzar; pruébalo antes de rodar.",
+   "m": {
+    "x3": [
+     -188,
+     39
+    ],
+    "x4": [
+     -188,
+     1
+    ]
+   }
+  }
+ ],
+ "textoArmado": "El embrague va detrás de la tapa derecha, bañado en aceite: el centrífugo en el cigüeñal y el multidisco en el eje de la caja. Toca un grupo para ver sus piezas.",
+ "fichas": {
+  "x1": {
+   "nombre": "Collarín del tambor",
+   "cat": "COLLAR 1 · 1 pieza",
+   "codigo": "1FD-E6116-00",
+   "que": "Un buje liso que va en el cigüeñal, por dentro del cubo del [[x2|tambor]].",
+   "corto": "Deja girar libre el tambor cuando el clutch automático aún no lo agarra, en ralentí. Es un buje liso que va montado en la punta del cigüeñal.",
+   "sirve": "El tambor gira sobre él cuando las zapatas no lo agarran.",
+   "sintomas": [
+    "Tambor con juego o que zumba en ralentí."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se gasta si el aceite está viejo o le falta."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sin rayas ni escalón se vuelve a poner.",
+   "dif": "taller",
+   "cuando": "Revísalo cada vez que saques el tambor.",
+   "arrastra": [
+    "Collarín gastado → el [[x2|tambor]] cabecea y roza las [[x3|zapatas]] en ralentí."
+   ],
+   "conecta": [
+    "x2",
+    "x11"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 12 «Embrague» (p. 13)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en embragues centrífugos y multidisco de este tipo."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "x2": {
+   "nombre": "Tambor centrífugo",
+   "cat": "CAJA DE EMBRAGUE COMPLETO · 1 pieza",
+   "codigo": "1DY-E6611-00",
+   "que": "Una olla de acero con el piñón primario atrás; adentro trabajan las [[x3|zapatas]].",
+   "corto": "Cuando las zapatas lo agarran, gira y mueve la campana del clutch. Es una olla de acero con un piñón atrás, en la punta del cigüeñal.",
+   "sirve": "Cuando las zapatas lo agarran, gira y su piñón mueve la [[6|campana]].",
+   "sintomas": [
+    "La moto patina al acelerar en subida.",
+    "Olor a quemado y vibración al arrancar."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Las zapatas lo rayan y lo agrandan por dentro."
+    ],
+    [
+     "calor",
+     "Patinar mucho lo azula y lo deforma."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si mide menos de 106 mm por dentro y no tiene rayas hondas, se vuelve a poner; pasado, va nuevo.",
+   "dif": "taller",
+   "cuando": "Mídelo cada vez que abras el centrífugo: 105 mm nuevo, límite 106 mm.",
+   "arrastra": [
+    "Tambor agrandado → las [[x3|zapatas]] llegan tarde y la moto patina."
+   ],
+   "conecta": [
+    "x1",
+    "x3",
+    "x6",
+    "6"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 12 «Embrague» (p. 13)."
+    ],
+    [
+     "ok",
+     "Diámetro interior 105 mm, límite 106 mm: manual de taller Crypton FI 115, «Embrague» (PDF p. 32, impresa 4-49)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en embragues centrífugos y multidisco de este tipo."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ok",
+    "cuando": "ok"
+   },
+   "forma3d": {
+    "partes": [
+     {
+      "tipo": "cilindro",
+      "r": 56,
+      "z": [
+       -24,
+       0
+      ],
+      "color": "campana"
+     },
+     {
+      "tipo": "prisma",
+      "color": "acero",
+      "contorno": {
+       "n": 18,
+       "r": 32
+      },
+      "z": [
+       -34,
+       -26
+      ],
+      "huecos": [
+       {
+        "r": 10
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "x3": {
+   "nombre": "Soporte de zapatas",
+   "cat": "PORTADOR DE EMBRAGUE COMPLETO · 1 pieza",
+   "codigo": "1FD-E6620-00",
+   "que": "El plato que va en el cigüeñal con tres zapatas de forro y sus [[x4|resortes]], por dentro del [[x2|tambor]].",
+   "corto": "Cuando el motor se acelera, sus zapatas se abren y arrancan la moto. Es el plato en la punta del cigüeñal, dentro del tambor del clutch.",
+   "sirve": "Con las rpm, las zapatas se abren y agarran el tambor: es lo que arranca la moto.",
+   "sintomas": [
+    "Vibra o sale a tirones al arrancar.",
+    "Patina o tarda en salir aunque aceleres."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El forro se gasta hasta borrar sus ranuras."
+    ],
+    [
+     "aceite",
+     "Con aceite equivocado el forro se vidria y resbala."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Se vende completo con las zapatas: si la ranura del forro llega al límite, va el conjunto nuevo.",
+   "dif": "taller",
+   "cuando": "Mide la ranura del forro al abrir el centrífugo: 1,0 mm nueva, límite 0,1 mm.",
+   "arrastra": [
+    "Forro vidriado → patina y calienta el [[x2|tambor]] y el aceite."
+   ],
+   "conecta": [
+    "x2",
+    "x4",
+    "x6"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 12 «Embrague» (p. 13)."
+    ],
+    [
+     "ok",
+     "Ranura del forro 1,0 mm, límite 0,1 mm: manual de taller Crypton FI 115, «Embrague» (PDF p. 33, impresa 4-50)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en embragues centrífugos y multidisco de este tipo."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ok",
+    "cuando": "ok"
+   }
+  },
+  "x4": {
+   "nombre": "Resortes de las zapatas",
+   "cat": "RESORTE CONTRAPESO EMBRAGUE 1 · 3 piezas",
+   "codigo": "1FD-E6626-00",
+   "que": "Tres resortes chicos del [[x3|soporte]] que tiran de las zapatas hacia adentro.",
+   "corto": "Mantienen recogidas las zapatas en ralentí y deciden a qué vueltas empiezan a agarrar. Son resorticos que las halan hacia adentro en el plato del clutch automático.",
+   "sirve": "Las mantienen recogidas en ralentí y deciden a qué rpm agarran.",
+   "sintomas": [
+    "La moto avanza en ralentí con cambio metido.",
+    "Arranca a tirones."
+   ],
+   "fallas": [
+    [
+     "fatiga",
+     "El calor los estira: las zapatas agarran antes de tiempo."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Vienen con el soporte; uno estirado o roto se nota en ralentí.",
+   "dif": "taller",
+   "cuando": "Revísalos con el soporte de zapatas.",
+   "arrastra": [
+    "Resorte estirado → las [[x3|zapatas]] rozan el [[x2|tambor]] en ralentí."
+   ],
+   "conecta": [
+    "x3"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 12 «Embrague» (p. 13)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en embragues centrífugos y multidisco de este tipo."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "x5": {
+   "nombre": "Arandela del tambor",
+   "cat": "ARANDELA PLANA · 1 pieza",
+   "codigo": "90201-167P7",
+   "que": "Un aro plano entre el [[x2|tambor]] y el embrague unidireccional.",
+   "corto": "Evita que el tambor del clutch roce contra el anillo de los rodillos. Es un aro plano que va entre el tambor y esa parte.",
+   "sirve": "Evita que el tambor roce contra la [[x6|copa]].",
+   "sintomas": [
+    "Ruido de roce al girar en ralentí."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se marca si falta aceite."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Plana y sin marcas se vuelve a poner.",
+   "dif": "taller",
+   "cuando": "Revísala al sacar el tambor.",
+   "arrastra": [],
+   "conecta": [
+    "x2",
+    "x6"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 12 «Embrague» (p. 13)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en embragues centrífugos y multidisco de este tipo."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "x6": {
+   "nombre": "Copa del embrague unidireccional",
+   "cat": "COPA DE CAJA DE EMBRAGUE · 1 pieza",
+   "codigo": "5LM-E6512-00",
+   "que": "Un anillo suelto, junto al cubo del [[x2|tambor]], con rampas por dentro donde corren los [[x8|rodillos]].",
+   "corto": "Junto con los rodillos, deja que la fuerza pase en un solo sentido, útil para arrancar. Es un anillo con rampas junto al tambor del clutch automático.",
+   "sirve": "Con la [[x7|jaula]] y los rodillos, deja que la rueda arrastre el motor en una sola dirección.",
+   "sintomas": [
+    "No hay freno de motor al soltar el acelerador.",
+    "Golpe al cerrar el acelerador."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Los rodillos le marcan escalones en las rampas."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sin escalones en las rampas se vuelve a poner.",
+   "dif": "taller",
+   "cuando": "Revísala cada vez que abras el centrífugo.",
+   "arrastra": [
+    "Rampas marcadas → los [[x8|rodillos]] se traban o resbalan."
+   ],
+   "conecta": [
+    "x2",
+    "x7",
+    "x8"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 12 «Embrague» (p. 13)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en embragues centrífugos y multidisco de este tipo."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "x7": {
+   "nombre": "Jaula de los rodillos",
+   "cat": "MEDITOR · 1 pieza",
+   "codigo": "5D9-E6586-00",
+   "que": "Un aro con ventanas donde van los [[x8|rodillos]] y sus [[x9|resortes]].",
+   "corto": "Mantiene cada rodillo en su puesto para que el sistema de un solo sentido funcione. Es un aro con ventanas, dentro del anillo junto al tambor.",
+   "sirve": "Mantiene los rodillos en su puesto dentro de la [[x6|copa]].",
+   "sintomas": [
+    "Freno de motor que va y viene."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "Se raja si se traba uno de los rodillos."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sin grietas se vuelve a poner.",
+   "dif": "taller",
+   "cuando": "Revísala con la copa.",
+   "arrastra": [],
+   "conecta": [
+    "x6",
+    "x8",
+    "x9"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 12 «Embrague» (p. 13)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en embragues centrífugos y multidisco de este tipo."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "x8": {
+   "nombre": "Rodillos del unidireccional",
+   "cat": "PASADOR DE CLAVIJA · 3 piezas",
+   "codigo": "93606-10800",
+   "que": "Tres rodillos de acero que van en la [[x7|jaula]], entre la [[x6|copa]] y el soporte.",
+   "corto": "Se traban en un sentido y se sueltan en el otro. Son rodillos de acero junto al tambor del clutch automático, dentro de un anillo con rampas.",
+   "sirve": "Se encajan en las rampas en un sentido y se sueltan en el otro.",
+   "sintomas": [
+    "Sin freno de motor.",
+    "Clac al cerrar el acelerador."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se aplanan o se pican."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Gastados o picados, van nuevos los tres.",
+   "dif": "taller",
+   "cuando": "Revísalos al abrir el centrífugo.",
+   "arrastra": [
+    "Rodillo plano → la [[x6|copa]] patina y no hay freno de motor."
+   ],
+   "conecta": [
+    "x6",
+    "x7",
+    "x9"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 12 «Embrague» (p. 13)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en embragues centrífugos y multidisco de este tipo."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "x9": {
+   "nombre": "Resortes de los rodillos",
+   "cat": "RESORTE DE COMPRESION · 2 piezas",
+   "codigo": "90501-04805",
+   "que": "Resortes chicos de la [[x7|jaula]], uno por rodillo (el manual trae 3; el catálogo lista 2) que empujan los [[x8|rodillos]] contra las rampas.",
+   "corto": "Empujan los rodillos para que agarren de inmediato. Son resorticos puestos en el aro que sostiene esas piezas, junto al tambor del clutch automático de la moto.",
+   "sirve": "Hacen que los rodillos agarren al instante.",
+   "sintomas": [
+    "El freno de motor tarda en entrar."
+   ],
+   "fallas": [
+    [
+     "fatiga",
+     "Se vencen con el calor."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Baratos: si están cortos o torcidos, nuevos.",
+   "dif": "taller",
+   "cuando": "Revísalos con los rodillos.",
+   "arrastra": [],
+   "conecta": [
+    "x7",
+    "x8"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 12 «Embrague» (p. 13)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en embragues centrífugos y multidisco de este tipo."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "x10": {
+   "nombre": "Arandela de la tuerca del tambor",
+   "cat": "ARANDELA PLANA · 1 pieza",
+   "codigo": "90201-12019",
+   "que": "Un aro plano bajo la [[x11|tuerca]] del centrífugo.",
+   "corto": "Reparte el apriete de la tuerca sobre el tambor del clutch centrífugo, para que no lo marque. Es un aro plano que va debajo de esa tuerca.",
+   "sirve": "Reparte el apriete de la tuerca.",
+   "sintomas": [
+    "Ruido de la tuerca del tambor."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "Se marca si la tuerca se aprieta sin sujetar el volante."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Plana se vuelve a poner.",
+   "dif": "taller",
+   "cuando": "Revísala al soltar la tuerca.",
+   "arrastra": [],
+   "conecta": [
+    "x11",
+    "x1"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 12 «Embrague» (p. 13)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en embragues centrífugos y multidisco de este tipo."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "x11": {
+   "nombre": "Tuerca del tambor",
+   "cat": "TUERCA · 1 pieza",
+   "codigo": "90179-12802",
+   "que": "La tuerca que sujeta el [[x1|collarín]] y el [[x2|tambor]] en la punta del cigüeñal.",
+   "corto": "Mantiene sujeto el tambor del clutch automático en la punta del cigüeñal. Es la tuerca que lo aprieta junto con su buje, para que no se salga.",
+   "sirve": "Mantiene todo el centrífugo en su sitio.",
+   "sintomas": [
+    "Ruido metálico a la derecha del motor."
+   ],
+   "fallas": [
+    [
+     "apriete",
+     "Floja, el tambor cabecea; pasada, daña la rosca del cigüeñal."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Con la rosca sana se vuelve a poner, a su torque.",
+   "dif": "taller",
+   "cuando": "Al armar: 50 N·m sujetando el volante.",
+   "arrastra": [
+    "Tuerca floja → el [[x2|tambor]] cabecea y se gasta el [[x1|collarín]]."
+   ],
+   "conecta": [
+    "x10",
+    "x1",
+    "x2"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 12 «Embrague» (p. 13)."
+    ],
+    [
+     "ok",
+     "Tuerca del tambor 50 N·m y herramienta de sujeción del rotor: manual de taller Crypton FI 115, «Embrague» (PDF p. 34, impresa 4-51)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en embragues centrífugos y multidisco de este tipo."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ok"
+   }
+  },
+  "x12": {
+   "nombre": "Espaciador de la campana",
+   "cat": "ESPACIADOR · 1 pieza",
+   "codigo": "90387-20810",
+   "que": "Un buje que va en el eje de la caja, por dentro de la [[6|campana]].",
+   "corto": "Deja girar libre la campana del clutch. Es un buje que va en el eje de la caja de cambios, metido por dentro de ella.",
+   "sirve": "La campana gira libre sobre él.",
+   "sintomas": [
+    "Zumbido de la campana con el embrague suelto."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se raya si el aceite está viejo."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Liso se vuelve a poner.",
+   "dif": "taller",
+   "cuando": "Revísalo al sacar la campana.",
+   "arrastra": [],
+   "conecta": [
+    "6"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 12 «Embrague» (p. 13)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en embragues centrífugos y multidisco de este tipo."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "6": {
+   "nombre": "Campana del embrague",
+   "cat": "CAMPANA DE EMBRAGUE · 1 pieza",
+   "codigo": "1FD-E6150-00",
+   "que": "La canasta con el engranaje primario atrás: la mueve el piñón del [[x2|tambor]] y en sus garras entran las orejas de los [[9|discos de fricción]].",
+   "corto": "Recibe la fuerza del clutch automático y la pasa a los discos. Es la canasta con ranuras para los discos y una rueda dentada atrás.",
+   "sirve": "Recibe la fuerza del centrífugo y se la pasa a los discos.",
+   "sintomas": [
+    "Golpeteo al soltar el pedal de cambio.",
+    "Zumbido con la moto andando."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Las orejas de los discos marcan escalones en las garras."
+    ],
+    [
+     "desgaste",
+     "Juego entre su engranaje y el piñón del tambor."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Las rebabas leves se quitan; con escalones hondos, campana nueva; con juego entre los engranajes, van nuevos la campana y el tambor, que trae el piñón.",
+   "dif": "taller",
+   "cuando": "Revísala cada vez que cambies los discos.",
+   "arrastra": [
+    "Garras con escalones → los [[9|discos]] se traban y el embrague arrastra."
+   ],
+   "conecta": [
+    "x12",
+    "9",
+    "7",
+    "x2"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 12 «Embrague» (p. 13)."
+    ],
+    [
+     "ok",
+     "Garras y juego entre engranajes primarios: manual de taller Crypton FI 115, «Embrague» (PDF p. 31, impresa 4-48) y manual de taller Crypton FI 115, «Embrague» (PDF p. 32, impresa 4-49)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en embragues centrífugos y multidisco de este tipo."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "forma3d": {
+    "partes": [
+     {
+      "tipo": "torno",
+      "color": "campana",
+      "perfil": "@corona3d"
+     },
+     {
+      "tipo": "prisma",
+      "color": "acero",
+      "contorno": {
+       "n": 60,
+       "r": 110
+      },
+      "z": [
+       -48,
+       -40
+      ],
+      "huecos": [
+       {
+        "r": 94
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "8": {
+   "nombre": "Cubo del embrague",
+   "cat": "CUBO, DE EMBRAGUE · 1 pieza",
+   "codigo": "1FD-E6371-00",
+   "que": "La pieza con estrías por fuera, en el eje de la caja: en ellas entran los [[10|discos de acero]].",
+   "corto": "Le entrega la fuerza de los discos al eje de la caja. Es la pieza central ranurada donde encajan los discos lisos del clutch, montada en ese eje.",
+   "sirve": "Le pasa la fuerza de los discos al eje de la caja.",
+   "sintomas": [
+    "El embrague agarra a saltos."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Los discos de acero marcan las estrías."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sin escalones en las estrías se vuelve a poner.",
+   "dif": "taller",
+   "cuando": "Revisa sus estrías al cambiar los discos.",
+   "arrastra": [
+    "Estrías marcadas → los [[10|discos de acero]] se pegan y el embrague arrastra."
+   ],
+   "conecta": [
+    "10",
+    "x16",
+    "19",
+    "7"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 12 «Embrague» (p. 13)."
+    ],
+    [
+     "ok",
+     "Estrías del cubo: manual de taller Crypton FI 115, «Embrague» (PDF p. 31, impresa 4-48)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en embragues centrífugos y multidisco de este tipo."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "10": {
+   "nombre": "Discos de acero",
+   "cat": "PLACA DE EMBRAGUE · 2 piezas",
+   "codigo": "1FD-E6324-00",
+   "que": "Dos discos lisos de acero que van entre los [[9|discos de fricción]], enganchados al [[8|cubo]].",
+   "corto": "Les dan a los discos que agarran una cara lisa donde apretar. Son discos de acero que van intercalados con ellos, enganchados al centro del clutch.",
+   "sirve": "Son la cara contra la que aprietan los discos de fricción.",
+   "sintomas": [
+    "Embrague que arrastra al cambiar.",
+    "Discos azulados."
+   ],
+   "fallas": [
+    [
+     "calor",
+     "Patinar los tuerce y los azula."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Planos y sin azul se vuelven a poner; torcidos, van nuevos.",
+   "dif": "taller",
+   "cuando": "Mide su alabeo al cambiar los de fricción: hasta 0,10 mm.",
+   "arrastra": [
+    "Disco torcido → el embrague arrastra y el cambio entra duro."
+   ],
+   "conecta": [
+    "9",
+    "8",
+    "x16"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 12 «Embrague» (p. 13)."
+    ],
+    [
+     "ok",
+     "Alabeo hasta 0,10 mm: manual de taller Crypton FI 115, «Embrague» (PDF p. 30, impresa 4-47)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en embragues centrífugos y multidisco de este tipo."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ok"
+   }
+  },
+  "x16": {
+   "nombre": "Disco con resortes",
+   "cat": "PLACA DE PRESION COMPLETA · 1 pieza",
+   "codigo": "1FD-E6350-00",
+   "que": "Un disco de acero como los otros, con tres [[x18|resortes]] de cojín; va después del primer disco de fricción, cerca del [[8|cubo]].",
+   "corto": "Hace que el clutch agarre suave, sin tirón. Es un disco de acero con tres resorticos, ubicado después del primer disco de fricción, cerca del centro.",
+   "sirve": "Hace que el embrague agarre suave, sin tirón.",
+   "sintomas": [
+    "Tirón al soltar el pedal de cambio."
+   ],
+   "fallas": [
+    [
+     "fatiga",
+     "Los resortes de cojín se aplastan."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Plano y con sus resortes enteros se vuelve a poner.",
+   "dif": "taller",
+   "cuando": "Revísalo con los demás discos.",
+   "arrastra": [],
+   "conecta": [
+    "x18",
+    "9",
+    "8"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 12 «Embrague» (p. 13)."
+    ],
+    [
+     "ok",
+     "Disco con resortes primero al armar: manual de taller Crypton FI 115, «Embrague» (PDF p. 35, impresa 4-52)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en embragues centrífugos y multidisco de este tipo."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "9": {
+   "nombre": "Discos de fricción",
+   "cat": "PLACA DE FRICCION · 4 piezas",
+   "codigo": "1FD-E6321-00",
+   "que": "Cuatro discos con forro y orejas por fuera que entran en las garras de la [[6|campana]].",
+   "corto": "Al apretarse contra los de acero, pasan la fuerza del motor hacia la rueda. Son discos con forro, dentro de la canasta; se gastan con el uso.",
+   "sirve": "Al apretarse contra los de acero, pasan la fuerza de la campana al cubo.",
+   "sintomas": [
+    "La moto se acelera y no avanza igual en subida.",
+    "Olor a quemado."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El forro se adelgaza con los kilómetros."
+    ],
+    [
+     "aceite",
+     "Con aceite de carro resbalan y se vidrian."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Se cambian los cuatro juntos cuando llegan a 2,20 mm o están quemados.",
+   "dif": "taller",
+   "cuando": "Mídelos al abrir el embrague: 2,30–2,50 mm, límite 2,20 mm.",
+   "arrastra": [
+    "Discos gastados → patinan y calientan los [[10|discos de acero]]."
+   ],
+   "conecta": [
+    "6",
+    "10",
+    "x16",
+    "11"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 12 «Embrague» (p. 13)."
+    ],
+    [
+     "ok",
+     "Grosor 2,30–2,50 mm, límite 2,20 mm: manual de taller Crypton FI 115, «Embrague» (PDF p. 30, impresa 4-47)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en embragues centrífugos y multidisco de este tipo."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ok",
+    "cuando": "ok"
+   }
+  },
+  "x18": {
+   "nombre": "Resortes de cojín",
+   "cat": "RESORTE.,COJIN · 3 piezas",
+   "codigo": "1FD-E6383-00",
+   "que": "Tres resortes chicos del [[x16|disco con resortes]].",
+   "corto": "Suavizan el primer contacto de los discos para que no haya tirón al arrancar. Son tres resorticos metidos en uno de los discos del clutch, cerca del centro.",
+   "sirve": "Amortiguan el primer contacto de los discos.",
+   "sintomas": [
+    "Tirón al soltar el pedal."
+   ],
+   "fallas": [
+    [
+     "fatiga",
+     "Se aplastan con el calor."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Vienen con el disco; si faltan o están planos, disco nuevo.",
+   "dif": "taller",
+   "cuando": "Revísalos con el disco.",
+   "arrastra": [],
+   "conecta": [
+    "x16"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 12 «Embrague» (p. 13)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en embragues centrífugos y multidisco de este tipo."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "11": {
+   "nombre": "Plato de presión",
+   "cat": "PLATO DE PRESION · 1 pieza",
+   "codigo": "1FD-E6351-00",
+   "que": "El plato de afuera, con cuatro huecos para los [[13|tornillos]] y los [[12|resortes]].",
+   "corto": "Aprieta todos los discos contra el centro del clutch con la ayuda de los resortes. Es el plato que queda por fuera de todo el paquete de discos.",
+   "sirve": "Los resortes lo empujan y aprieta todos los discos contra el [[8|cubo]].",
+   "sintomas": [
+    "Patina aunque los discos sean nuevos."
+   ],
+   "fallas": [
+    [
+     "calor",
+     "Se azula o se raja."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sin grietas se vuelve a poner.",
+   "dif": "taller",
+   "cuando": "Revísalo al cambiar los discos.",
+   "arrastra": [
+    "Plato rajado → aprieta disparejo y los [[9|discos]] patinan."
+   ],
+   "conecta": [
+    "12",
+    "13",
+    "9",
+    "15"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 12 «Embrague» (p. 13)."
+    ],
+    [
+     "ok",
+     "Revisión del plato: manual de taller Crypton FI 115, «Embrague» (PDF p. 32, impresa 4-49)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en embragues centrífugos y multidisco de este tipo."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "12": {
+   "nombre": "Resortes del embrague",
+   "cat": "RESORTE DE EMBRAGUE 1 · 4 piezas",
+   "codigo": "1PB-E6333-00",
+   "que": "Cuatro resortes entre los [[13|tornillos]] y el [[11|plato de presión]].",
+   "corto": "Mantienen los discos del clutch pegados para que la moto no patine al acelerar. Son resortes que van entre los tornillos y el plato de afuera.",
+   "sirve": "Su fuerza es la que mantiene los discos pegados.",
+   "sintomas": [
+    "Patina en subida o con pasajero."
+   ],
+   "fallas": [
+    [
+     "fatiga",
+     "Se acortan con el calor."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si alguno mide menos de 31,50 mm, se cambian los cuatro.",
+   "dif": "taller",
+   "cuando": "Mídelos al cambiar los discos: 33,50 mm libres, mínimo 31,50 mm.",
+   "arrastra": [
+    "Resortes cortos → los [[9|discos]] patinan."
+   ],
+   "conecta": [
+    "11",
+    "13"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 12 «Embrague» (p. 13)."
+    ],
+    [
+     "ok",
+     "Largo libre 33,50 mm, mínimo 31,50 mm: manual de taller Crypton FI 115, «Embrague» (PDF p. 31, impresa 4-48)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en embragues centrífugos y multidisco de este tipo."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ok",
+    "cuando": "ok"
+   }
+  },
+  "13": {
+   "nombre": "Tornillos del plato",
+   "cat": "TORNILLO, CABEZA HEXAGONAL · 4 piezas",
+   "codigo": "1PB-E6194-00",
+   "que": "Cuatro tornillos con arandela que roscan en el [[8|cubo]] a través de los [[12|resortes]].",
+   "corto": "Sostienen el plato del clutch y comprimen sus resortes. Son cuatro tornillos con arandela que se enroscan en el centro, pasando por dentro de ellos.",
+   "sirve": "Comprimen los resortes contra el [[11|plato]].",
+   "sintomas": [
+    "Resortes del plato flojos o sueltos en el aceite."
+   ],
+   "fallas": [
+    [
+     "apriete",
+     "Pasados de torque, rompen la rosca del cubo."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Con la rosca sana se vuelven a poner.",
+   "dif": "taller",
+   "cuando": "Al armar: 6 N·m, en cruz y parejo.",
+   "arrastra": [],
+   "conecta": [
+    "11",
+    "12",
+    "8"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 12 «Embrague» (p. 13)."
+    ],
+    [
+     "ok",
+     "Tornillos del plato 6 N·m: manual de taller Crypton FI 115, «Embrague» (PDF p. 35, impresa 4-52)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en embragues centrífugos y multidisco de este tipo."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ok"
+   }
+  },
+  "7": {
+   "nombre": "Arandela de la campana",
+   "cat": "ARANDELA · 1 pieza",
+   "codigo": "1PB-E6628-00",
+   "que": "Un aro plano entre la [[6|campana]] y el [[8|cubo]].",
+   "corto": "Evita que la campana del clutch roce contra su cubo central. Es un aro plano de metal que va justo entre las dos piezas, dentro del clutch.",
+   "sirve": "Evita que la campana roce contra el cubo.",
+   "sintomas": [
+    "Roce de la campana contra el cubo."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se marca si falta aceite."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Plana se vuelve a poner.",
+   "dif": "taller",
+   "cuando": "Revísala al sacar el cubo.",
+   "arrastra": [],
+   "conecta": [
+    "6",
+    "8"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 12 «Embrague» (p. 13)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en embragues centrífugos y multidisco de este tipo."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "18": {
+   "nombre": "Arandela de seguridad del cubo",
+   "cat": "ARANDELA DE CIERRE · 1 pieza",
+   "codigo": "1FD-E6135-00",
+   "que": "Una arandela con lengüeta que se dobla contra la [[19|tuerca]].",
+   "corto": "Impide que la tuerca del centro del clutch se afloje. Es una arandela con una lengüeta que se dobla contra la tuerca para dejarla bien trabada.",
+   "sirve": "Impide que la tuerca se afloje.",
+   "sintomas": [
+    "La tuerca del cubo se afloja."
+   ],
+   "fallas": [
+    [
+     "uso",
+     "La lengüeta se rompe al doblarla otra vez."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Va nueva cada vez que se suelta la tuerca.",
+   "dif": "taller",
+   "cuando": "Al armar: nueva, con su ranura sobre el saliente del cubo.",
+   "arrastra": [],
+   "conecta": [
+    "19",
+    "8"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 12 «Embrague» (p. 13)."
+    ],
+    [
+     "ok",
+     "Arandela de seguridad nueva y alineada: manual de taller Crypton FI 115, «Embrague» (PDF p. 34, impresa 4-51)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en embragues centrífugos y multidisco de este tipo."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ok",
+    "cuando": "ok"
+   }
+  },
+  "19": {
+   "nombre": "Tuerca del cubo",
+   "cat": "TUERCA · 1 pieza",
+   "codigo": "90179-14001",
+   "que": "La tuerca que sujeta el [[8|cubo]] en el eje de la caja.",
+   "corto": "Mantiene en su sitio el paquete de discos del clutch. Es la tuerca que sujeta la pieza central en la punta del eje de la caja de cambios.",
+   "sirve": "Mantiene el multidisco en su sitio.",
+   "sintomas": [
+    "Ruido metálico del embrague."
+   ],
+   "fallas": [
+    [
+     "apriete",
+     "Floja, el cubo golpea en el eje."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Con la rosca sana se vuelve a poner, a su torque.",
+   "dif": "taller",
+   "cuando": "Al armar: 70 N·m trabando el cubo con el soporte universal.",
+   "arrastra": [
+    "Tuerca floja → el [[8|cubo]] golpea y daña sus estrías."
+   ],
+   "conecta": [
+    "18",
+    "8"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 12 «Embrague» (p. 13)."
+    ],
+    [
+     "ok",
+     "Tuerca del cubo 70 N·m: manual de taller Crypton FI 115, «Embrague» (PDF p. 34, impresa 4-51)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en embragues centrífugos y multidisco de este tipo."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ok"
+   }
+  },
+  "23": {
+   "nombre": "Varilla larga",
+   "cat": "VARILLA DE EMPUJE 2 · 1 pieza",
+   "codigo": "5D9-E6357-00",
+   "que": "Una varilla delgada que va por dentro del eje de la caja.",
+   "corto": "Lleva el empuje del brazo del clutch hasta las piezas que sueltan los discos. Es una varilla delgada que atraviesa por dentro el eje de la caja.",
+   "sirve": "Lleva el empuje del brazo de desembrague hasta la [[24|esfera]] y la [[15|varilla corta]].",
+   "sintomas": [
+    "El embrague no suelta del todo al cambiar."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "Se dobla si se fuerza al armar."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Recta (hasta 0,30 mm de flexión) se vuelve a poner.",
+   "dif": "taller",
+   "cuando": "Mide su flexión al sacarla: límite 0,30 mm.",
+   "arrastra": [
+    "Varilla doblada → el [[11|plato]] no se aleja parejo y el embrague arrastra."
+   ],
+   "conecta": [
+    "24",
+    "15"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 12 «Embrague» (p. 13)."
+    ],
+    [
+     "ok",
+     "Flexión límite 0,30 mm: manual de taller Crypton FI 115, «Embrague» (PDF p. 32, impresa 4-49)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en embragues centrífugos y multidisco de este tipo."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ok",
+    "cuando": "ok"
+   }
+  },
+  "15": {
+   "nombre": "Varilla corta",
+   "cat": "VARILLA DE EMPUJE 1 · 1 pieza",
+   "codigo": "1FD-E6356-00",
+   "que": "Una varilla corta con cabeza: entra en el centro del eje y su cabeza empuja el [[11|plato de presión]].",
+   "corto": "Recibe el empuje de la bolita y separa el plato para soltar los discos. Es una varilla corta con cabeza, en el centro del eje.",
+   "sirve": "Recibe el empuje de la [[24|esfera]] y aleja el plato.",
+   "sintomas": [
+    "El embrague no suelta del todo."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "La cabeza se gasta con el roce."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sin desgaste en la cabeza se vuelve a poner.",
+   "dif": "taller",
+   "cuando": "Revísala al quitar el plato.",
+   "arrastra": [],
+   "conecta": [
+    "24",
+    "11",
+    "23"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 12 «Embrague» (p. 13)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en embragues centrífugos y multidisco de este tipo."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "24": {
+   "nombre": "Esfera",
+   "cat": "ESFERA · 1 pieza",
+   "codigo": "93503-16807",
+   "que": "Una bola de acero entre la [[23|varilla larga]] y la [[15|varilla corta]].",
+   "corto": "Deja que las dos varillas del clutch giren distinto sin gastarse. Es una bolita de acero que va entre la varilla larga y la corta.",
+   "sirve": "Deja que las varillas giren distinto sin gastarse.",
+   "sintomas": [
+    "El embrague no suelta al cambiar."
+   ],
+   "fallas": [
+    [
+     "perdida",
+     "Se pierde fácil al desarmar; sin ella el embrague no suelta."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Lisa se vuelve a poner.",
+   "dif": "taller",
+   "cuando": "Cuídala al sacar las varillas.",
+   "arrastra": [],
+   "conecta": [
+    "23",
+    "15"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 12 «Embrague» (p. 13)."
+    ],
+    [
+     "ap",
+     "Cómo trabaja y cómo falla: práctica de taller en embragues centrífugos y multidisco de este tipo."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  }
+ },
+ "cadenas": [
+  {
+   "t": "Aceite viejo o para carro",
+   "p": [
+    [
+     "9",
+     "Los discos de fricción resbalan y se vidrian."
+    ],
+    [
+     "x3",
+     "El calor de los discos que patinan pasa al aceite y el forro de las zapatas se vidria: la moto patina al salir."
+    ],
+    [
+     "x2",
+     "El tambor se recalienta y se azula."
+    ],
+    [
+     "12",
+     "El calor de patinar cansa los resortes."
+    ]
+   ]
+  },
+  {
+   "t": "Desembrague mal ajustado",
+   "p": [
+    [
+     "15",
+     "La varilla corta queda empujando el plato aunque sueltes el pedal."
+    ],
+    [
+     "11",
+     "El plato de presión no aprieta del todo."
+    ],
+    [
+     "9",
+     "Los discos patinan y se queman."
+    ],
+    [
+     "10",
+     "Los discos de acero se azulan y se tuercen."
+    ]
+   ]
+  },
+  {
+   "t": "Forro de las zapatas al límite",
+   "p": [
+    [
+     "x3",
+     "La ranura del forro desaparece y las zapatas patinan."
+    ],
+    [
+     "x2",
+     "Si sigue rodando, el forro se acaba y el metal raya el tambor y lo agranda."
+    ],
+    [
+     "6",
+     "Los tirones del arranque golpean el engranaje de la campana."
+    ]
+   ]
+  }
+ ],
+ "cuando": [
+  {
+   "que": "Cambiar aceite del motor",
+   "cuando": "<b>A los 1.000 km y luego cada 2.000 km</b>. Baña el embrague: SAE 10W-40 para embrague en aceite; 0,80 L.",
+   "fuente": "Manual del propietario Yamaha Crypton FI (T115FL-5, códigos BF2), copia entregada por el usuario, cuadro de mantenimiento (cap. 7; columnas 1.000 km o 1 mes, 3.000 o 4, 5.000 o 7, 7.000 o 10, 9.000 o 13; después se repite el ciclo cada 2.000 km), fila 20 'Aceite de motor: cambiar. En los primeros 1000 km y cada 2000 km'; consultado el 14-nov-2026 <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "aceite",
+   "plazo": "A los 1.000 km y luego cada 2.000 km",
+   "detalle": "Baña el embrague: SAE 10W-40 para embrague en aceite; 0,80 L."
+  },
+  {
+   "que": "Revisar discos y resortes",
+   "cuando": "<b>Si el embrague patina</b>. Disco de fricción 2,30-2,50 mm (límite 2,20); resorte 33,50 mm (mínimo 31,50).",
+   "fuente": "manual de taller Crypton FI 115, «Embrague» (PDF p. 30, impresa 4-47) y manual de taller Crypton FI 115, «Embrague» (PDF p. 31, impresa 4-48) <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "Si el embrague patina",
+   "detalle": "Disco de fricción 2,30-2,50 mm (límite 2,20); resorte 33,50 mm (mínimo 31,50)."
+  },
+  {
+   "que": "Revisar zapatas y campana",
+   "cuando": "<b>Si patina al salir o avanza en ralentí</b>. Ranura del forro: límite 0,1 mm; campana: máximo 106 mm.",
+   "fuente": "manual de taller Crypton FI 115, «Embrague» (PDF p. 32, impresa 4-49) y manual de taller Crypton FI 115, «Embrague» (PDF p. 33, impresa 4-50) <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "Si patina al salir o avanza en ralentí",
+   "detalle": "Ranura del forro: límite 0,1 mm; campana: máximo 106 mm."
+  }
+ ],
+ "sujeta": {
+  "13": [
+   "11",
+   "12"
+  ],
+  "15": [
+   "24"
+  ],
+  "19": [
+   "8"
+  ],
+  "18": [
+   "8"
+  ],
+  "8": [
+   "6"
+  ],
+  "7": [
+   "6"
+  ],
+  "x11": [
+   "x10",
+   "x1",
+   "x2"
+  ]
+ },
+ "v2": {
+  "grupos": [
+   {
+    "id": "plato",
+    "nombre": "Plato de presión, resortes y varillas",
+    "corto": "Plato",
+    "piezas": [
+     "11",
+     "12",
+     "15",
+     "24",
+     "23"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillos del plato",
+      "corto": "Tornillos",
+      "ids": [
+       "13"
+      ],
+      "cant": 4
+     }
+    ],
+    "pasos": [
+     0,
+     1,
+     4
+    ],
+    "marca": [
+     520,
+     392
+    ]
+   },
+   {
+    "id": "cubo",
+    "nombre": "Discos, cubo y su tuerca",
+    "corto": "Discos y cubo",
+    "piezas": [
+     "9",
+     "10",
+     "x16",
+     "x18",
+     "8"
+    ],
+    "torn": [
+     {
+      "nombre": "Tuerca y arandela de seguridad",
+      "corto": "Tuerca",
+      "ids": [
+       "19",
+       "18"
+      ],
+      "cant": 2
+     }
+    ],
+    "pasos": [
+     2,
+     3,
+     4
+    ],
+    "marca": [
+     470,
+     300
+    ]
+   },
+   {
+    "id": "campana",
+    "nombre": "Campana y espaciador",
+    "corto": "Campana",
+    "piezas": [
+     "6",
+     "x12",
+     "7"
+    ],
+    "torn": [],
+    "pasos": [
+     4
+    ],
+    "marca": [
+     330,
+     250
+    ]
+   },
+   {
+    "id": "tambor",
+    "nombre": "Centrífugo: tambor, unidireccional y zapatas",
+    "corto": "Centrífugo",
+    "piezas": [
+     "x2",
+     "x1",
+     "x5",
+     "x6",
+     "x7",
+     "x8",
+     "x9",
+     "x3",
+     "x4"
+    ],
+    "torn": [
+     {
+      "nombre": "Tuerca y arandela del tambor",
+      "corto": "Tuerca",
+      "ids": [
+       "x11",
+       "x10"
+      ],
+      "cant": 2
+     }
+    ],
+    "pasos": [
+     5,
+     6,
+     7,
+     8
+    ],
+    "marca": [
+     306,
+     424
+    ]
+   }
+  ],
+  "con3d": [
+   "6",
+   "x2"
+  ],
+  "inicio": "Piezas del embrague"
+ },
+ "perfiles": {
+  "varilla": [
+   [
+    0,
+    -30
+   ],
+   [
+    3.5,
+    -30
+   ],
+   [
+    3.5,
+    -4
+   ],
+   [
+    7,
+    -3
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    0,
+    3
+   ]
+  ],
+  "corona3d": [
+   [
+    16,
+    -36
+   ],
+   [
+    96,
+    -36
+   ],
+   [
+    96,
+    0
+   ],
+   [
+    86,
+    0
+   ],
+   [
+    86,
+    -30
+   ],
+   [
+    30,
+    -30
+   ],
+   [
+    30,
+    -26
+   ],
+   [
+    16,
+    -26
+   ]
+  ],
+  "varilla2": [
+   [
+    0,
+    -120
+   ],
+   [
+    2.6,
+    -120
+   ],
+   [
+    2.6,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "varilla1": [
+   [
+    0,
+    -26
+   ],
+   [
+    3,
+    -26
+   ],
+   [
+    3,
+    -5
+   ],
+   [
+    7.5,
+    -4
+   ],
+   [
+    7.5,
+    3
+   ],
+   [
+    0,
+    3
+   ]
+  ]
+ },
+ "pendientes": [
+  "El mecanismo de desembrague y su tornillo de ajuste van en otra figura (ajuste: cap. 3 del manual de taller). De qué lado empuja (la varilla larga cruza el eje y lleva retén) queda por confirmar: los textos no lo nombran.",
+  "Torques según el dibujo de la p. 4-51 (revisora del 28-nov): tuerca del centrífugo 50 N·m y del cubo 70 N·m; la 3.ª sesión los tenía al revés.",
+  "El manual lista 3 resortes de los rodillos y el catálogo 2 (ref. 9): se dibujan 2, como el catálogo."
+ ],
+ "remapeo": {
+  "desde": "crypton-embrague",
+  "mapa": {
+   "13": "6",
+   "14": "8",
+   "15": "10",
+   "17": "9",
+   "19": "11",
+   "20": "12",
+   "21": "13",
+   "22": "7",
+   "23": "18",
+   "24": "19",
+   "25": "23",
+   "26": "15",
+   "27": "24",
+   "1": "x1",
+   "2": "x2",
+   "3": "x3",
+   "4": "x4",
+   "5": "x5",
+   "6": "x6",
+   "7": "x7",
+   "8": "x8",
+   "9": "x9",
+   "10": "x10",
+   "11": "x11",
+   "12": "x12",
+   "16": "x16",
+   "18": "x18"
+  }
+ },
+ "hermana": "crypton-embrague"
+}

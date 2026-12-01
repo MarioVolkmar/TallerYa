@@ -1,11 +1,12 @@
 from django.urls import path
 
-from . import despiece_publico as dp, motos_publico as mp, views
+from . import despiece_publico as dp, guias_publico as guias, motos_publico as mp, views
 from .vista_diagnostico import despiece_publico, diagnostico
 from .vista_bienvenida import bienvenida, bienvenida_listo, bienvenida_plan, bienvenida_saltar
 from .vista_gastos import gastos_moto
 from . import vista_etiquetar_3d as et3d
 from .vista_ficha_diagnostico import enviar as diagnostico_enviar, ficha as ficha_diagnostico
+from .vista_diagnostico_libre import explicar as diagnostico_explicar
 from .vista_tareas import tarea
 from .vista_servicio_taller import servicio_taller
 from .vista_servicio_mecanico import servicio_mecanico, servicio_visita
@@ -27,6 +28,7 @@ urlpatterns = [
     path("bienvenida/<int:pk>/listo/", bienvenida_listo, name="bienvenida_listo"),
     path("diagnostico/", diagnostico, name="diagnostico"),
     path("diagnostico/enviar/", diagnostico_enviar, name="diagnostico_enviar"),
+    path("diagnostico/explicar/", diagnostico_explicar, name="diagnostico_explicar"),
     path("diagnostico/ficha/<str:token>/", ficha_diagnostico, name="ficha_diagnostico"),
     path("diagnostico/despiece/<int:pk>.json", despiece_publico, name="diagnostico_despiece"),
     path("garaje/<int:pk>/", views.detalle, name="moto"),
@@ -59,9 +61,11 @@ urlpatterns = [
     path("despiece/", dp.indice, name="despiece_indice"),  # públicas, para Google (despiece_publico.py)
     path("despiece/<slug:moto>/", dp.moto, name="despiece_moto"),
     path("despiece/<slug:moto>/pieza/<slug:pieza>/", dp.pieza, name="despiece_pieza"),
+    path("despiece/<slug:moto>/esquema/<slug:lamina>/", dp.esquema, name="despiece_esquema"),
     path("despiece/<slug:moto>/<slug:sistema>/", dp.sistema, name="despiece_sistema"),
     path("motos/", mp.indice, name="motos_publicas"),  # públicas, para Google (motos_publico.py)
     path("motos/<slug:moto>/", mp.moto, name="moto_publica"),
+    path("motos/<slug:moto>/kilometraje/", guias.redirigir, name="moto_kilometraje"),
     path("motos/<slug:moto>/fallas/<slug:clave>/", mp.falla, name="moto_falla"),
     path("motos/<slug:moto>/mantenimiento/<slug:clave>/", mp.mantenimiento, name="moto_mantenimiento"),
     path("garaje/diagrama/<slug:clave>.svg", views.diagrama_svg, name="diagrama"),

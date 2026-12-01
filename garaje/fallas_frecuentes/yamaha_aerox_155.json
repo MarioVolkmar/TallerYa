@@ -1,7 +1,7 @@
 {
   "linea": "Yamaha Aerox 155",
   "tipo": "scooter",
-  "revisado": "2026-11-18",
+  "revisado": "2026-11-28",
   "nota": "Fallas propias del modelo según las fuentes listadas; el resto es del tipo de moto con los datos del manual.",
   "fuentes": {
     "manual": {
@@ -12,9 +12,21 @@
       "nombre": "Diagnóstico guiado de TallerYa (garaje/diagnostico.py): causas usuales por síntoma",
       "url": ""
     },
-    "motoryk": {
-      "nombre": "Motoryk: problemas reportados del modelo (guía de compra de usadas)",
-      "url": "https://motoryk.com/bikes/yamaha/aerox-155/problems"
+    "suara": {
+      "nombre": "Suara.com (Indonesia): batería descargada en NMAX Connected y Aerox 155 por el módulo Y-Connect",
+      "url": "https://www.suara.com/otomotif/2026/10/22/171538/fitur-canggih-ini-bikin-aki-yamaha-nmax-rajin-tekor-mending-dicabut-saja"
+    },
+    "gridoto_aki": {
+      "nombre": "GridOto (Indonesia): caso y diagnóstico de taller Yamaha, batería de la Aerox 155 Connected",
+      "url": "https://www.gridoto.com/read/224171342/terungkap-penyakit-aki-yamaha-aerox-155-connected-soak-ada-di-otaknya"
+    },
+    "gridoto_sello": {
+      "nombre": "Otomotifnet/GridOto (Indonesia): mecánico Yamaha sobre el sello del cigüeñal de la Aerox 155",
+      "url": "https://otomotifnet.gridoto.com/read/232949393/murah-kok-sil-kruk-as-yamaha-aerox-155-disarankan-rutin-ganti-biar-enggak-rembes?page=all"
+    },
+    "gridoto_sello2": {
+      "nombre": "GridOto (Indonesia): otro taller, aceite en la CVT de la Aerox 155",
+      "url": "https://www.gridoto.com/read/223392816/tarikan-yamaha-aerox-155-terasa-slip-bisa-jadi-komponen-ini-sudah-minta-diganti"
     }
   },
   "fallas": [
@@ -22,12 +34,13 @@
       "clave": "bateria-quieta",
       "titulo": "Después de unos días quieta, no prende",
       "sintoma": "La dejas parqueada varios días y al volver el arranque gira lento o no hace nada.",
-      "causa": "Los dueños reportan que la batería se descarga rápido; en las versiones con llave inteligente el sistema consume algo aunque esté apagada.",
+      "causa": "Reportado en las versiones Connected (con Y-Connect): el módulo de conexión puede fallar y gastar batería con la moto apagada. Una batería cansada produce lo mismo.",
       "gravedad": "molestia",
-      "que_hacer": "Si la vas a dejar quieta más de una semana, préndela y ruédala o usa un cargador de mantenimiento. Pide medir la batería.",
+      "que_hacer": "Pide medir la batería y el consumo con la moto apagada; si es el módulo Y-Connect, llévala al concesionario (pregunta por la garantía). No desconectes módulos por tu cuenta.",
       "alcance": "modelo",
       "fuentes": [
-        "motoryk"
+        "suara",
+        "gridoto_aki"
       ],
       "tareas": [
         "bateria"
@@ -41,26 +54,28 @@
       "domicilio": "Batería y arranque"
     },
     {
-      "clave": "barras-fuga",
-      "titulo": "Aceite en las barras de la suspensión delantera",
-      "sintoma": "Ves una película de aceite en las barras de adelante y la moto rebota más en los huecos.",
-      "causa": "Retenedores de la horquilla gastados.",
+      "clave": "sello-ciguenal",
+      "titulo": "Aceite en la CVT: patina o tiembla al salir",
+      "sintoma": "La moto patina o tiembla al arrancar y puede aparecer aceite cerca de la tapa de la transmisión; baja el nivel de aceite del motor.",
+      "causa": "Talleres Yamaha lo reportan en este modelo: el sello (retén) del cigüeñal se endurece y deja pasar aceite del motor a la CVT. Lavar esa zona con gasolina lo daña más rápido.",
       "gravedad": "cuidado",
-      "que_hacer": "Cambia retenedores y aceite de la horquilla. Si el aceite llega al disco, no ruedes hasta limpiarlo.",
-      "alcance": "modelo",
-      "fuentes": [
-        "motoryk"
-      ],
+      "que_hacer": "Revisa el nivel de aceite. Pide destapar la CVT, cambiar el retén y limpiar o cambiar la correa y las zapatas si se untaron. Con fuga fuerte o nivel bajo, no la ruedes.",
       "tareas": [
-        "suspension-del"
+        "correa-cvt",
+        "aceite"
       ],
-      "pieza": "suspension_del",
+      "pieza": "correa",
       "diagnostico": {
         "s": "fuga",
-        "que": "barras"
+        "que": "aceite"
       },
-      "taller": "Suspensión",
-      "domicilio": "Suspensión"
+      "taller": "Mantenimiento general",
+      "domicilio": "Diagnóstico",
+      "alcance": "modelo",
+      "fuentes": [
+        "gridoto_sello",
+        "gridoto_sello2"
+      ]
     },
     {
       "clave": "cvt-tiembla",
@@ -101,11 +116,10 @@
       },
       "taller": "Mantenimiento general",
       "domicilio": "Diagnóstico",
-      "alcance": "modelo",
+      "alcance": "tipo",
       "fuentes": [
-        "diagnostico",
         "manual",
-        "motoryk"
+        "diagnostico"
       ]
     },
     {
@@ -114,7 +128,7 @@
       "sintoma": "Tienes que pisar o apretar más para que frene, o chilla al frenar.",
       "causa": "Bandas gastadas o freno desajustado. En las bajadas de Medellín se gastan rápido.",
       "gravedad": "peligro",
-      "que_hacer": "Ajusta el freno y revisa el indicador de desgaste; si las bandas llegaron al límite, cámbialas ya.",
+      "que_hacer": "Ajusta el freno y revisa el indicador de desgaste; si las bandas llegaron al límite, cámbialas ya. Si sigue frenando poco o el pedal o la manigueta llegan al fondo, no la ruedes: llévala al taller.",
       "tareas": [
         "bandas-tras"
       ],
@@ -137,7 +151,7 @@
       "sintoma": "El ventilador no para, la temperatura sube en el tablero o el depósito del refrigerante baja.",
       "causa": "Poco refrigerante, una fuga en mangueras o radiador, o el ventilador que no prende. Que el ventilador prenda en el trancón es normal.",
       "gravedad": "peligro",
-      "que_hacer": "Si la temperatura sigue subiendo, para y apaga. Revisa el nivel en frío y pide revisar ventilador, mangueras y radiador.",
+      "que_hacer": "Si la temperatura sigue subiendo, para y apaga. Con el motor frío (nunca abras la tapa del radiador caliente), revisa el nivel y pide revisar ventilador, mangueras y radiador.",
       "tareas": [
         "refrigerante"
       ],

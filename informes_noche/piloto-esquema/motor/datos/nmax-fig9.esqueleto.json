@@ -1,0 +1,604 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · lámina 9",
+  "titulo": "Exhaust · nmax-bbe4",
+  "aviso": "Prototipo local. Dibujos propios."
+ },
+ "visor": {
+  "titulo": "Exhaust",
+  "sub": "Lámina 9 · 7 piezas"
+ },
+ "textos": {
+  "pestanasAria": "Vistas de la lámina",
+  "laminaAria": "Dibujo de la lámina 9",
+  "introFunciona": "",
+  "introCadenas": "",
+  "introCuando": ""
+ },
+ "pie": "",
+ "encuadreArmado": [
+  0,
+  0,
+  900,
+  700
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 470 560",
+  "vbEscritorio": "0 0 900 320",
+  "pasos": []
+ },
+ "fuentes": {
+  "seguro": [],
+  "aproximado": [],
+  "lista": []
+ },
+ "comun": {
+  "atras": [
+   0.5,
+   -0.32
+  ],
+  "colores": {}
+ },
+ "lamina": "nmax-fig9",
+ "moto": "nmax-bbe4",
+ "figura": 9,
+ "catalogo": "nmax-bbe4",
+ "intervalos": "yamaha_nmax_155",
+ "arte": "nmax-fig9",
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7"
+ ],
+ "nombres": {
+  "1": "Muffler",
+  "2": "Protector, Muffler",
+  "3": "Tornillo (muffler)",
+  "4": "Empaque",
+  "5": "Tuerca",
+  "6": "Tornillo (muffler, otro)",
+  "7": "Tornillo (muffler, otro)"
+ },
+ "ordenChips": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7"
+ ],
+ "ocultas": [],
+ "piezas": [
+  {
+   "id": "1",
+   "n": "1",
+   "anc": [
+    70,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "anc": [
+    130,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "anc": [
+    130,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 10,
+    "largo": 40,
+    "d": 10,
+    "x": 130,
+    "y": 145
+   }
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "anc": [
+    70,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm",
+   "comun": "manguera",
+   "p": {
+    "g": 9,
+    "puntos": [
+     [
+      0,
+      0
+     ],
+     [
+      40,
+      20
+     ],
+     [
+      80,
+      20
+     ]
+    ],
+    "x": 70,
+    "y": 145
+   }
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "anc": [
+    70,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tuerca",
+   "p": {
+    "r": 12,
+    "x": 70,
+    "y": 200
+   }
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "anc": [
+    130,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 10,
+    "largo": 40,
+    "d": 10,
+    "x": 130,
+    "y": 200
+   }
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "anc": [
+    70,
+    255
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 10,
+    "largo": 40,
+    "d": 10,
+    "x": 70,
+    "y": 255
+   }
+  }
+ ],
+ "pasos": [
+  {
+   "t": "<b>Muffler.</b> (texto del paso)",
+   "m": {
+    "1": [
+     0,
+     0
+    ],
+    "2": [
+     0,
+     0
+    ],
+    "4": [
+     0,
+     0
+    ],
+    "3": [
+     0,
+     0
+    ],
+    "5": [
+     0,
+     0
+    ],
+    "6": [
+     0,
+     0
+    ],
+    "7": [
+     0,
+     0
+    ]
+   }
+  }
+ ],
+ "textoArmado": "",
+ "fichas": {
+  "1": {
+   "nombre": "Muffler",
+   "cat": "MUFFLER 1 · 1 pieza",
+   "que": "El conjunto del muffler.",
+   "sirve": "(Escribe para qué sirve este conjunto en una o dos frases.)",
+   "sintomas": [
+    "(Señales propias de este conjunto.)"
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "(Por qué se daña.)"
+    ]
+   ],
+   "decision": "repara",
+   "porque": "(Qué se cambia por separado y cuándo va el conjunto completo.)",
+   "dif": "taller",
+   "cuando": "(Cuándo revisarlo.)",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 9."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "BBE-E4711-20"
+  },
+  "2": {
+   "nombre": "Protector, Muffler",
+   "cat": "PROTECTOR, MUFFLER 1 · 1 pieza",
+   "que": "El conjunto del muffler.",
+   "sirve": "(Escribe para qué sirve este conjunto en una o dos frases.)",
+   "sintomas": [
+    "(Señales propias de este conjunto.)"
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "(Por qué se daña.)"
+    ]
+   ],
+   "decision": "repara",
+   "porque": "(Qué se cambia por separado y cuándo va el conjunto completo.)",
+   "dif": "taller",
+   "cuando": "(Cuándo revisarlo.)",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 9."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "BBE-E4718-00"
+  },
+  "3": {
+   "nombre": "Tornillo (muffler)",
+   "cat": "BOLT, HEXAGON SOCKET BUTTON · 2 piezas",
+   "que": "Los tornillos que sujetan el muffler.",
+   "sirve": "Mantienen la pieza firme y en su sitio, con la presión justa.",
+   "sintomas": [
+    "Ves la pieza floja o con juego.",
+    "Un tornillo tiene la cabeza redondeada o le falta."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Si se aprietan de más, la rosca se estira o se barre; si quedan flojos, la pieza vibra y se suelta."
+    ],
+    [
+     "humedad",
+     "El óxido los pega y la cabeza se daña al soltarlos."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si la rosca y la cabeza están sanas, se vuelven a poner. Si están barridos u oxidados, van nuevos. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
+   "dif": "facil",
+   "cuando": "Revísalos cuando desarmes el muffler. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
+   "arrastra": [
+    "Tornillo flojo → la pieza vibra y se daña la rosca de su base."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 9."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "90111-06860"
+  },
+  "4": {
+   "nombre": "Empaque",
+   "cat": "GASKET, EXHAUST PIPE · 1 pieza",
+   "que": "El empaque que sella el muffler.",
+   "sirve": "Llena la unión entre dos piezas para que no se escape nada ni entre aire.",
+   "sintomas": [
+    "Hay fuga o mugre húmeda en la unión.",
+    "Ralentí inestable o silbido (aire falso), si es de admisión."
+   ],
+   "fallas": [
+    [
+     "calor",
+     "Con el calor se aplasta y pierde elasticidad."
+    ],
+    [
+     "edad",
+     "Se reseca y se parte."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Un empaque aplastado ya no sella. Cada vez que lo sueltes, va uno nuevo.",
+   "dif": "taller",
+   "cuando": "Cámbialo cada vez que separes esas dos piezas.",
+   "arrastra": [
+    "Empaque roto → entra aire o sale líquido por la unión."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 9."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "2DP-E4613-00"
+  },
+  "5": {
+   "nombre": "Tuerca",
+   "cat": "NUT, FLANGE · 2 piezas",
+   "que": "La tuerca que sujeta el muffler.",
+   "sirve": "Aprieta y deja fija la pieza sobre su eje o tornillo.",
+   "sintomas": [
+    "La pieza tiene juego.",
+    "La tuerca está redondeada o golpeada."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretada de más se estira la rosca; floja, se suelta con la vibración."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutiliza si la rosca está sana; si es autoblocante o está golpeada, va nueva. Al armar, va con el torque del manual de servicio.",
+   "dif": "taller",
+   "cuando": "Revísala cuando desarmes el muffler. Al armar, va con el torque del manual de servicio.",
+   "arrastra": [
+    "Tuerca floja → la pieza se suelta y golpea a las vecinas."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 9."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "95702-08500"
+  },
+  "6": {
+   "nombre": "Tornillo (muffler, otro)",
+   "cat": "BOLT, FLANGE DEEP RECESS · 2 piezas",
+   "que": "Los tornillos que sujetan el muffler.",
+   "sirve": "Mantienen la pieza firme y en su sitio, con la presión justa.",
+   "sintomas": [
+    "Ves la pieza floja o con juego.",
+    "Un tornillo tiene la cabeza redondeada o le falta."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Si se aprietan de más, la rosca se estira o se barre; si quedan flojos, la pieza vibra y se suelta."
+    ],
+    [
+     "humedad",
+     "El óxido los pega y la cabeza se daña al soltarlos."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si la rosca y la cabeza están sanas, se vuelven a poner. Si están barridos u oxidados, van nuevos. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
+   "dif": "facil",
+   "cuando": "Revísalos cuando desarmes el muffler. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
+   "arrastra": [
+    "Tornillo flojo → la pieza vibra y se daña la rosca de su base."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 9."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "95D32-10045"
+  },
+  "7": {
+   "nombre": "Tornillo (muffler, otro)",
+   "cat": "BOLT, FLANGE DEEP RECESS · 1 pieza",
+   "que": "Los tornillos que sujetan el muffler.",
+   "sirve": "Mantienen la pieza firme y en su sitio, con la presión justa.",
+   "sintomas": [
+    "Ves la pieza floja o con juego.",
+    "Un tornillo tiene la cabeza redondeada o le falta."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Si se aprietan de más, la rosca se estira o se barre; si quedan flojos, la pieza vibra y se suelta."
+    ],
+    [
+     "humedad",
+     "El óxido los pega y la cabeza se daña al soltarlos."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si la rosca y la cabeza están sanas, se vuelven a poner. Si están barridos u oxidados, van nuevos. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
+   "dif": "facil",
+   "cuando": "Revísalos cuando desarmes el muffler. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
+   "arrastra": [
+    "Tornillo flojo → la pieza vibra y se daña la rosca de su base."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 9."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "95D32-10060"
+  }
+ },
+ "cadenas": [],
+ "cuando": [
+  {
+   "que": "Aceite",
+   "cuando": "Cada <b>6.000 km</b>.",
+   "fuente": "Manual del propietario Yamaha NM-X 2022 B6Y4 (B6Y-F8199-S0), Yamaha Motor Argentina, secciones 'Aceite del motor' y 'Especificaciones'; consultado el 14-nov-2026 <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "aceite"
+  }
+ ],
+ "sujeta": {},
+ "v2": {
+  "grupos": [
+   {
+    "id": "muffler",
+    "nombre": "Muffler",
+    "piezas": [
+     "1",
+     "2",
+     "4"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillos",
+      "corto": "Tornillos",
+      "ids": [
+       "3"
+      ],
+      "cant": 2
+     },
+     {
+      "nombre": "Tuercas",
+      "corto": "Tuercas",
+      "ids": [
+       "5"
+      ],
+      "cant": 2
+     },
+     {
+      "nombre": "Tornillos",
+      "corto": "Tornillos",
+      "ids": [
+       "6"
+      ],
+      "cant": 2
+     },
+     {
+      "nombre": "Tornillo",
+      "corto": "Tornillo",
+      "ids": [
+       "7"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     0
+    ]
+   }
+  ],
+  "con3d": [],
+  "toqueExtra": [],
+  "inicio": "Piezas: exhaust"
+ }
+}

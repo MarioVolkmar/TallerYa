@@ -164,6 +164,11 @@ def enviar(request):
            "volver": res["enlace"] if not moto else f"{reverse('garaje:diagnostico')}?{consulta}", "max_fotos": MAX_FOTOS, "max_nota": MAX_NOTA}
 
     if request.method != "POST":
+        # Lo que escribió en «Describe la falla» llega ya escrito en la nota (puede corregirlo o borrarlo)
+        from .vista_diagnostico_libre import descripcion_guardada, registrar_clic
+        registrar_clic(request, "taller")
+        ctx["nota"] = _nota(descripcion_guardada(request, MAX_NOTA))
+        ctx["nota_de_descripcion"] = bool(ctx["nota"])
         return render(request, "garaje/diagnostico_enviar.html", ctx)
 
     destino = request.POST.get("destino", "")

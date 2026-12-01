@@ -1,0 +1,566 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · lámina 33",
+  "titulo": "Caliper delantero · ns200",
+  "aviso": "Prototipo local. Dibujos propios."
+ },
+ "visor": {
+  "titulo": "Caliper delantero",
+  "sub": "Lámina 33 · 8 piezas"
+ },
+ "textos": {
+  "pestanasAria": "Vistas de la lámina",
+  "laminaAria": "Dibujo de la lámina 33",
+  "introFunciona": "",
+  "introCadenas": "",
+  "introCuando": ""
+ },
+ "pie": "",
+ "encuadreArmado": [
+  0,
+  0,
+  900,
+  700
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 470 560",
+  "vbEscritorio": "0 0 900 320",
+  "pasos": []
+ },
+ "fuentes": {
+  "seguro": [],
+  "aproximado": [],
+  "lista": []
+ },
+ "comun": {
+  "atras": [
+   0.5,
+   -0.32
+  ],
+  "colores": {}
+ },
+ "lamina": "ns200-freno",
+ "moto": "ns200",
+ "figura": 33,
+ "catalogo": "ns200",
+ "intervalos": "auteco_bajaj_pulsar_ns_200",
+ "arte": "ns200-freno",
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8"
+ ],
+ "nombres": {
+  "1": "Caliper delantero",
+  "2": "Tornillo de sangrado",
+  "3": "Capuchón tornillo de sangrado",
+  "4": "Guardapolvo",
+  "5": "Pastas freno delantero",
+  "6": "Kit retenes caliper",
+  "7": "Kit empaquetadura caliper",
+  "8": "Resorte pasta freno"
+ },
+ "ordenChips": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8"
+ ],
+ "ocultas": [],
+ "piezas": [
+  {
+   "id": "1",
+   "n": "1",
+   "anc": [
+    70,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "anc": [
+    70,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 10,
+    "largo": 40,
+    "d": 10,
+    "x": 70,
+    "y": 200
+   }
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "anc": [
+    130,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "anc": [
+    70,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "anc": [
+    130,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "anc": [
+    210,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "reten",
+   "p": {
+    "r": 18,
+    "ri": 10,
+    "x": 210,
+    "y": 90
+   }
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "anc": [
+    350,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "placa",
+   "p": {
+    "contorno": [
+     [
+      -24,
+      -16
+     ],
+     [
+      24,
+      -16
+     ],
+     [
+      24,
+      16
+     ],
+     [
+      -24,
+      16
+     ]
+    ],
+    "huecos": [
+     [
+      0,
+      0,
+      9
+     ]
+    ],
+    "x": 350,
+    "y": 90
+   }
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "anc": [
+    490,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "resorte",
+   "p": {
+    "r": 9,
+    "largo": 36,
+    "x": 490,
+    "y": 90
+   }
+  }
+ ],
+ "pasos": [
+  {
+   "t": "<b>Caliper delantero.</b> (texto del paso)",
+   "m": {
+    "1": [
+     0,
+     0
+    ],
+    "3": [
+     0,
+     0
+    ],
+    "4": [
+     0,
+     0
+    ],
+    "5": [
+     0,
+     0
+    ],
+    "2": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Kit retenes caliper.</b> (texto del paso)",
+   "m": {
+    "6": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Kit empaquetadura caliper.</b> (texto del paso)",
+   "m": {
+    "7": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Resorte pasta freno.</b> (texto del paso)",
+   "m": {
+    "8": [
+     0,
+     0
+    ]
+   }
+  }
+ ],
+ "textoArmado": "",
+ "fichas": {
+  "1": {
+   "nombre": "Caliper delantero",
+   "cat": "Caliper Delantero · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo ns200, fig. 33."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "DT131853"
+  },
+  "2": {
+   "nombre": "Tornillo de sangrado",
+   "cat": "Tornillo de Sangrado · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo ns200, fig. 33."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "JL131806"
+  },
+  "3": {
+   "nombre": "Capuchón tornillo de sangrado",
+   "cat": "Capuchón Tornillo de Sangrado · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo ns200, fig. 33."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "DE151047"
+  },
+  "4": {
+   "nombre": "Guardapolvo",
+   "cat": "Guardapolvo · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo ns200, fig. 33."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "JL131807"
+  },
+  "5": {
+   "nombre": "Pastas freno delantero",
+   "cat": "Pastas Freno Delantero · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo ns200, fig. 33."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "JL131832"
+  },
+  "6": {
+   "nombre": "Kit retenes caliper",
+   "cat": "Kit Retenes Caliper · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo ns200, fig. 33."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "JL131831"
+  },
+  "7": {
+   "nombre": "Kit empaquetadura caliper",
+   "cat": "Kit Empaquetadura Caliper · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo ns200, fig. 33."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "JL131830"
+  },
+  "8": {
+   "nombre": "Resorte pasta freno",
+   "cat": "Resorte Pasta Freno · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo ns200, fig. 33."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "JL131825"
+  }
+ },
+ "cadenas": [],
+ "cuando": [
+  {
+   "que": "Pastillas del",
+   "cuando": "Cada <b>15.000 km</b>.",
+   "fuente": "Owner's Manual Bajaj Pulsar NS200 BS VI (Doc. 71120193), Bajaj Auto India, cuadro de mantenimiento pp. 42-45 del PDF, fila 33 'Brake pads for wear limit' (reemplazar cada 15.000 km); consultado el 29-nov-2026 <span class=\"esq-s-ap\">Aproximado</span>",
+   "tarea": "pastillas-del"
+  },
+  {
+   "que": "Liquido frenos",
+   "cuando": "Cada <b>30.000 km</b>.",
+   "fuente": "Owner's Manual Bajaj Pulsar NS200 BS VI (Doc. 71120193), cuadro de mantenimiento; consultado el 14-nov-2026 <span class=\"esq-s-ap\">Aproximado</span>",
+   "tarea": "liquido-frenos"
+  }
+ ],
+ "sujeta": {},
+ "v2": {
+  "grupos": [
+   {
+    "id": "caliper-delant",
+    "nombre": "Caliper delantero",
+    "piezas": [
+     "1",
+     "3",
+     "4",
+     "5"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillo de sangrado",
+      "corto": "Tornillo",
+      "ids": [
+       "2"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     0
+    ]
+   },
+   {
+    "id": "kit-retenes-ca",
+    "nombre": "Kit retenes caliper",
+    "piezas": [
+     "6"
+    ],
+    "torn": [],
+    "pasos": [
+     1
+    ]
+   },
+   {
+    "id": "kit-empaquetad",
+    "nombre": "Kit empaquetadura caliper",
+    "piezas": [
+     "7"
+    ],
+    "torn": [],
+    "pasos": [
+     2
+    ]
+   },
+   {
+    "id": "resorte-pasta",
+    "nombre": "Resorte pasta freno",
+    "piezas": [
+     "8"
+    ],
+    "torn": [],
+    "pasos": [
+     3
+    ]
+   }
+  ],
+  "con3d": [],
+  "toqueExtra": [],
+  "inicio": "Piezas: caliper delantero"
+ }
+}

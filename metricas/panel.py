@@ -87,6 +87,43 @@ def embudos(desde, visitantes):
     ]
 
 
+def describe_falla(desde):
+    """Diagnóstico por camino (árbol guiado, buscador de «Describe la falla», IA local o IA en la nube): consultas,
+    sin resultado y clics a la ficha o al taller. Las filas de la IA son búsquedas que además llevaron explicación:
+    sus clics también cuentan en la fila de su buscador."""
+    nombres = {"navegador": "Buscador en el navegador", "servidor_semantico": "Buscador en el servidor (semántico)",
+               "servidor_lexico": "Buscador en el servidor (jerga)", "local": "IA local", "nube": "IA en la nube",
+               "arbol": "Árbol guiado"}
+    filas = {k: {"camino": v, "busquedas": 0, "vacias": 0, "ficha": 0, "taller": 0} for k, v in nombres.items()}
+    eventos = ["diag_libre_busqueda", "diag_libre_clic", "diag_libre_ia", "diag_arbol"]
+    for nombre, datos in Evento.objects.filter(dia__gte=desde, nombre__in=eventos).values_list("nombre", "datos"):
+        d = datos or {}
+        destino = d.get("destino") if d.get("destino") in ("ficha", "taller") else None
+        if nombre == "diag_arbol":
+            if destino:
+                filas["arbol"][destino] += 1
+                filas["arbol"]["busquedas"] += destino == "ficha"  # cada resultado visto es una consulta
+        elif nombre == "diag_libre_ia":
+            f = filas.get(d.get("motor", "local"))
+            if f:
+                f["busquedas"] += 1
+                f["vacias"] += d.get("resultado") != "ok"
+        elif nombre == "diag_libre_busqueda":
+            f = filas.get(d.get("camino"))
+            if f:
+                f["busquedas"] += 1
+                f["vacias"] += not d.get("resultados")
+        elif destino:
+            for f in (filas.get(d.get("camino")), filas.get(d.get("ia"))):
+                if f:
+                    f[destino] += 1
+    for clave, f in filas.items():
+        # En el árbol la consulta ya es la ficha: «siguieron» son los que pasaron al taller
+        siguieron = f["taller"] if clave == "arbol" else f["ficha"] + f["taller"]
+        f["tasa"] = round(100 * siguieron / f["busquedas"]) if f["busquedas"] else 0
+    return {"filas": [f for f in filas.values() if f["busquedas"] or f["ficha"] or f["taller"]]}
+
+
 def retencion(hoy, semanas=8):
     """Por cohorte de registro (semana): % de esas cuentas activas en la semana 0, 1, 2... después."""
     inicio = lunes(hoy) - timedelta(weeks=semanas - 1)
@@ -198,5 +235,6 @@ def seccion(request):
         "referentes": _barras(_suma(filas, "referente", "unicos"), REFERENTES),
         "busquedas": _barras(_suma(filas, "busqueda"), limite=10),
         "embudos": embudos(desde, visitantes_dia),
+        "describe_falla": describe_falla(desde),
         "retencion": retencion(hoy),
     }

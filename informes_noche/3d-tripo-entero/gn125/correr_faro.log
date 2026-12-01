@@ -1,0 +1,26 @@
+rueda tras: eje [-0.6531, 0.2815] R 0.280  restos fuera del nodo que gira: 208 tri (fijo)
+rueda del: disco de revolución 0.00 -> FIJO (incompleto)
+rueda del: eje [0.6481, 0.2785] R 0.289  restos fuera del nodo que gira: 436 tri (fijo)
+  recorte mica: y = 0.064·z + 0.951 (43/47 columnas); contorno no; huecos a mica 0 tri
+C:\dev\TallerYa\garaje/static/garaje/modelos/gn125_tripo1.glb: 1.136 MB, 83288 tri, 36 nodos
+C:\dev\TallerYa\garaje/static/garaje/modelos/gn125_tripo1.glb: 1.001 MB, 72044 tri, 36 nodos
+escala 1.0106 ejes {'tras': [-0.6531, 0.2815], 'del': [0.6481, 0.2785]} nodos 36
+rueda del: talón llanta r=0.221  pestaña rin r=0.278  hueco -57 mm  rin descentrado 25.5 mm
+rueda del: borde de la llanta 0.267-0.293 (redondez 25.8 mm)  vértices fuera del radio 17
+rueda del: eje real inclinado 3.61° respecto a z
+rueda del: caucho.llanta_del de revolución 0.08
+rueda del: rin.rin_del de revolución 0.59
+rueda tras: talón llanta r=0.244  pestaña rin r=0.251  hueco -8 mm  rin descentrado 3.1 mm
+rueda tras: borde de la llanta 0.278-0.284 (redondez 6.0 mm)  vértices fuera del radio 0
+rueda tras: eje real inclinado 0.45° respecto a z
+rueda tras: caucho.llanta_tras de revolución 0.89
+rueda tras: rin.rin_tras de revolución 0.89
+gltf-transform validate: sin errores
+gn125_tripo1.glb: 1.00 MB, 72044 triángulos, 36 nodos, luces {'faro': 2, 'stop': 1, 'direccional': 4}
+FALLA: rueda del: el rin no está centrado en el eje (25.5 mm)
+FALLA: rueda del: la llanta no es redonda alrededor del pivote (26 mm): pivote descentrado o restos pegados
+FALLA: rueda del: 17 vértices del nodo que gira por fuera de la llanta (restos de otra pieza)
+FALLA: rueda del: el eje real de la llanta está inclinado 3.6° (el visor gira sobre z: cabecea)
+FALLA: rueda del: caucho.llanta_del gira pero no es de revolución (0.08): hueco o bulto que da vueltas; dejarlo fijo
+REVISIÓN CON 5 FALLAS
+resumen: C:\dev\TallerYa\informes_noche/3d-tripo-entero/gn125\resumen.png | revisión: CON FALLAS

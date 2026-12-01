@@ -54,6 +54,15 @@ body {
   border-radius: 18px;
   box-shadow: var(--sombra-papel);
 }
+/* Enlace de acción suelto («Fallas y mantenimiento por moto →»): misma letra y tamaño en todo el sitio. La flecha va
+   en <span aria-hidden="true">. No es para términos dentro del texto, «Fuente ›» ni botones. */
+.enlace-accion { display: inline-flex; align-items: center; gap: .35rem; font-family: "Oswald", sans-serif; font-size: .78rem; font-weight: 500; line-height: 1.5; letter-spacing: .14em; text-transform: uppercase; color: var(--lava); transition: color .2s; }
+.em-ayuda > .enlace-accion { width: fit-content; }
+.enlace-accion > span[aria-hidden] { display: inline-block; transition: transform .2s ease; }
+a.enlace-accion:hover, a.enlace-accion:focus-visible, a:hover .enlace-accion { color: var(--lava-2); }
+a.enlace-accion:hover > span[aria-hidden], a:hover .enlace-accion > span[aria-hidden] { transform: translateX(4px); }
+@media (max-width: 767px) { a.enlace-accion { min-height: 44px; } }
+@media (prefers-reduced-motion: reduce) { .enlace-accion, .enlace-accion > span[aria-hidden] { transition: none; } }
 .tarjeta { transition: transform .2s ease, box-shadow .2s ease; overflow: hidden; }
 .tarjeta:hover { transform: translate(-2px, -3px); box-shadow: 0 1px 0 rgba(255,255,255,.05) inset, 0 16px 30px -10px rgba(0,0,0,.8), 8px 8px 0 #0b0e0f; }
 .tarjeta.destacado { box-shadow: var(--sombra-papel), 0 0 0 2px var(--lava); }
@@ -119,8 +128,8 @@ body {
   box-shadow: 0 6px 18px -6px rgba(242, 97, 29, .65), 3px 3px 0 #0b0e0f;
 }
 .btn-lava:hover { box-shadow: 0 8px 24px -6px rgba(242, 97, 29, .85), 3px 3px 0 #0b0e0f; }
-.btn-borde { border: 1.5px solid var(--crema); color: var(--crema); }
-.btn-borde:hover { background: var(--crema); color: var(--carbon); }
+.btn-borde { border: 1px solid rgba(239, 230, 210, .28); color: var(--crema); }
+.btn-borde:hover { border-color: var(--crema); background: rgba(255, 255, 255, .06); }
 .btn-whatsapp { background: #1fae5b; color: #04140a; box-shadow: 3px 3px 0 #0b0e0f; }
 .btn-whatsapp:hover { background: #26c568; }
 /* Campos de formulario (clase aplicada desde forms.py) */
@@ -384,11 +393,19 @@ input[type="checkbox"] { accent-color: var(--lava); width: 1rem; height: 1rem; }
 .miga { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; font-family: "Oswald", sans-serif; text-transform: uppercase;
   letter-spacing: .2em; font-size: .84rem; }
 /* Botón de volver, igual en todo el sitio (templates/parciales/volver.html) */
-.volver { display: inline-flex; justify-self: start; align-self: flex-start; width: fit-content; font-family: "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .2em; font-size: .84rem; line-height: 1.2; align-items: center; gap: .35rem; padding: .3rem .75rem .3rem .55rem; border-radius: 999px; color: var(--crema);
-  background: rgba(255, 255, 255, .05); border: 1px solid rgba(255, 255, 255, .08); transition: background .15s ease, color .15s ease; }
+.volver { display: inline-flex; justify-self: start; align-self: flex-start; width: fit-content; font-family: "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .2em; font-size: .84rem; line-height: 1.2; align-items: center; gap: .35rem; min-height: 44px; padding: .3rem .2rem .3rem 0; border-radius: 6px; color: var(--crema-2);
+  background: none; border: 0; cursor: pointer; transition: color .15s ease; }
+.volver svg { transition: transform .15s ease; }
+.volver:hover svg, .volver:focus-visible svg { transform: translateX(-3px); }
 [data-marcas] input:disabled + span { opacity: .4; }
 .perfil-check-multi span { font-weight: 800; }
-.volver:hover { background: var(--crema); color: var(--carbon); }
+.volver:hover { color: var(--crema); }
+/* Si la página va en una columna centrada más angosta que <main>, el volver arranca en el mismo margen que ella */
+main > .volver:has(+ .mx-auto.max-w-5xl) { margin-left: max(0px, calc(50% - 32rem)); }
+main > .volver:has(+ .mx-auto.max-w-3xl) { margin-left: max(0px, calc(50% - 24rem)); }
+main > .volver:has(+ .articulo) { margin-left: max(0px, calc(50% - 23rem)); }
+main > .volver:has(+ .mx-auto.max-w-2xl) { margin-left: max(0px, calc(50% - 21rem)); }
+main > .volver:has(+ .mx-auto.max-w-md) { margin-left: max(0px, calc(50% - 14rem)); }
 /* Mismo botón del sitio (.btn), en papel oscuro con la sombra desplazada */
 .barra-datos { gap: .5rem; font-size: .8rem; padding: .7rem 1.25rem; color: var(--crema);
   background: linear-gradient(180deg, var(--pizarra-2), var(--pizarra)); border: 1px solid rgba(255, 255, 255, .06);
@@ -1139,7 +1156,7 @@ a.ticket-taller:hover { color: var(--lava-2); }
 /* Contacto bajo la marca */
 .pie-marca .pie-contacto { margin-top: 1.1rem; }
 /* Insignias de pendientes en el menú (citas, solicitudes, aprobaciones) */
-.nav-contador { display: inline-grid; place-items: center; min-width: 1.15rem; height: 1.15rem; margin-left: .35rem; padding: 0 .3rem; border-radius: 999px; background: #c2410c; color: #fff; font: 700 .68rem/1 system-ui, sans-serif; letter-spacing: 0; vertical-align: .15em; }
+.nav-contador { display: inline-grid; place-items: center; min-width: 1.15rem; height: 1.15rem; margin-left: .35rem; padding: 0 .3rem; border-radius: 999px; background: #c2410c; color: #fff; font: 700 .68rem/1 "Archivo", sans-serif; letter-spacing: 0; vertical-align: .15em; }
 .pie-pronto { font-style: normal; font-size: .72rem; padding: .05rem .45rem; border-radius: 999px; background: rgba(255, 255, 255, .06); color: #8d958f; white-space: nowrap; }
 /* Poner al día el plan (paso 2 al agregar moto) */
 .pasos-alta { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; font-family: "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .1em; font-size: .78rem; color: #8d958f; }
@@ -1576,6 +1593,7 @@ summary.agenda-titulo { list-style: none; cursor: pointer; margin-bottom: 0; wid
 /* Ficha de la pieza: dos acciones iguales en una fila */
 .ficha-pieza-acciones { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; margin-top: 1rem; }
 .ficha-pieza-acciones .btn { justify-content: center; text-align: center; padding-left: .5rem; padding-right: .5rem; }
+.ficha-pieza-acciones .btn:only-child { grid-column: 1 / -1; }
 /* Portada con moto: "garaje" (visitantes) y "vitrina" (moteros conectados) */
 .portada-garaje { background: #101416 repeating-linear-gradient(180deg, #1a2123 0 12px, #141a1c 12px 16px); }
 .portada-garaje::after { background: linear-gradient(100deg, rgba(10, 14, 15, .92) 0%, rgba(10, 14, 15, .55) 40%, rgba(10, 14, 15, .1) 70%); }
@@ -2027,7 +2045,7 @@ a, button, summary, label { -webkit-tap-highlight-color: rgba(242, 97, 29, .18);
 .tc-wa:hover { background: #25d366; color: #06210f; transform: translateY(-1px); }
 .tc .taller-rotulo { margin-top: 0; }
 .tc .taller-cupon { margin-top: 0; position: relative; z-index: 2; }
-.tc-ver { flex-shrink: 0; font-family: "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .14em; font-size: .74rem; color: var(--lava); }
+.tc-ver { flex-shrink: 0; }
 .tc-ver span { display: inline-block; transition: transform .2s; }
 .tc:hover .tc-ver span { transform: translateX(4px); }
 /* Corazón de favoritos */
@@ -2580,7 +2598,7 @@ a.fo-mencion:hover { color: var(--lava); }
 .fo-grupo-nombre { font-weight: 700; font-size: 1rem; }
 .fo-grupo-datos { font-size: .76rem; color: #8d9496; }
 .fo-grupo-flecha { margin-left: auto; color: #8d9496; transition: transform .2s; }
-.fo-grupo-vacio a, .fo-ver-todos { color: var(--mostaza); font-weight: 700; }
+.fo-grupo-vacio a { color: var(--mostaza); font-weight: 700; }
 .fo-accion, .fo-accion.fo-votar { display: inline-flex; align-items: center; gap: .4rem; height: 2rem; margin: 0; padding: 0 .6rem; border: 0; border-radius: 8px;
   background: transparent; color: #a9b0b2; font-size: 13px; font-weight: 600; line-height: 1; white-space: nowrap; cursor: pointer; list-style: none; text-decoration: none;
   transition: background .15s, color .15s; flex-shrink: 0; }
@@ -2739,7 +2757,7 @@ a.fo-mencion:hover { color: var(--lava); }
 .hv-borrar { display: inline-flex; align-items: center; gap: .35rem; padding: .3rem .7rem; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .12); font-size: .74rem; font-weight: 600; color: #9ba2a4; transition: color .15s, border-color .15s, background .15s; }
 .hv-acciones .btn { min-height: 44px; }
 .moto-acceso { display: inline-flex; align-items: center; gap: .4rem; padding: .45rem .9rem; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .15); font-size: .82rem; color: var(--crema); }
-.historial-ver { align-self: flex-start; font-family: "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .14em; font-size: .74rem; color: var(--lava); }
+.historial-ver { align-self: flex-start; }
 .hv-mini li > .min-w-0 { flex: 1 1 auto; min-width: 0; }
 .ib-emergencia { display: inline-flex; align-items: center; gap: .45rem; padding: .45rem .85rem; border-radius: 999px; background: rgba(239, 68, 68, .14);
   border: 1px solid rgba(239, 68, 68, .45); color: #ffb4a8; font-size: .8rem; font-weight: 700; white-space: nowrap; transition: background .2s; }
@@ -2776,7 +2794,7 @@ a.fo-mencion:hover { color: var(--lava); }
   background: rgba(242, 97, 29, .06); color: var(--crema); text-decoration: none; transition: background .15s; }
 .tr-siguiente:hover { background: rgba(242, 97, 29, .12); }
 .tr-siguiente-texto { display: grid; gap: .15rem; min-width: 0; flex: 1; }
-.tr-siguiente-ir { flex-shrink: 0; white-space: nowrap; font-size: .85rem; font-weight: 700; color: var(--lava-2); }
+.tr-siguiente-ir { flex-shrink: 0; white-space: nowrap; }
 .tr-siguiente-ir span { display: inline-block; transition: transform .15s; }
 .tr-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; margin-top: 1rem; align-items: end; }
 .tr-en-curso { margin-top: .9rem; padding: .8rem 1rem; border-radius: 12px; background: rgba(134, 219, 166, .1); color: #a8e6bf; font-size: .88rem; }
@@ -2801,13 +2819,13 @@ a.fo-mencion:hover { color: var(--lava); }
   .tr-cda-botones { justify-content: flex-start; }
 }
 /* ---- Avisos urgentes en la campana ---- */
-.campana-contador.campana-urgente { background: var(--doc-urgente); color: #fff; animation: campana-latido 1.6s ease-in-out 2; }
+.campana-contador.campana-urgente { background: var(--doc-urgente); color: #1a0d05; animation: campana-latido 1.6s ease-in-out 2; }
 @keyframes campana-latido { 50% { transform: scale(1.18); } }
 @media (prefers-reduced-motion: reduce) {
   .campana-contador.campana-urgente { animation: none; }
 }
 .notif-fila.notif-urgente { box-shadow: inset 3px 0 0 var(--vencido); }
-.notif-accion { display: inline-block; margin-top: .3rem; font-size: .75rem; font-weight: 700; color: var(--lava-2); }
+.notif-accion { display: inline-block; margin-top: .3rem; }
 .notif-urgente .notif-accion { color: #ff8a70; }
 /* Pedido de SOAT: formulario, estado y pago de prueba */
 .tr-sub { margin-top: .4rem; font-size: .68rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--mostaza); }
@@ -3081,9 +3099,7 @@ button.diag-pieza:hover .diag-pieza-ver svg { transform: translateX(4px); }
 /* Enlaces de la cabecera de las cajas del taller ("Ir al foro", "Historial (4)"): píldora con flecha */
 .pt-enlace { display: inline-flex; align-items: center; gap: .35rem; flex-shrink: 0; padding: .38rem .8rem; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .14); background: rgba(255, 255, 255, .03);
   font-family: "Oswald", sans-serif; font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; text-decoration: none; color: #c9c2b2; transition: border-color .2s, color .2s, background .2s; }
-header .pt-enlace::after { content: "→"; font-family: "Archivo", sans-serif; letter-spacing: 0; transition: transform .2s; }
 .pt-enlace:hover { border-color: var(--lava); background: rgba(242, 97, 29, .12); color: var(--crema); }
-header .pt-enlace:hover::after { transform: translateX(2px); }
 .diag-combo-op.activa, .diag-combo-op:hover { background: rgba(242, 97, 29, .16); color: var(--crema); }
 /* Menú de escritorio: acceso a emergencias */
 .nav-emergencia { display: inline-flex; align-items: center; gap: .4rem; padding: .32rem .75rem; border-radius: 999px; border: 1px solid rgba(239, 68, 68, .45); background: rgba(239, 68, 68, .12); color: #ffb4a8; font-size: .78rem; font-weight: 700; white-space: nowrap; transition: background .2s, color .2s; }
@@ -3122,7 +3138,7 @@ header .pt-enlace:hover::after { transform: translateX(2px); }
 .tp-cabeza strong { font-family: "Oswald", sans-serif; font-size: 1.25rem; letter-spacing: .03em; text-transform: uppercase; color: var(--crema); }
 .tp-icono { display: grid; place-items: center; width: 2.2rem; height: 2.2rem; border-radius: 11px; background: rgba(242, 97, 29, .12); color: var(--lava-2); }
 .tp-texto { font-size: .86rem; line-height: 1.5; color: #b9b2a2; }
-.tp-ir { margin-top: auto; padding-top: .3rem; font-family: "Oswald", sans-serif; font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: var(--lava); }
+.tp-ir { margin-top: auto; padding-top: .3rem; }
 .tp-emergencia .tp-icono { background: rgba(239, 68, 68, .14); color: #ff8a7a; }
 .tp-emergencia:hover { border-color: rgba(239, 68, 68, .5); }
 /* SOAT para visitantes: elegir el cilindraje */
@@ -3523,6 +3539,8 @@ header .pt-enlace:hover::after { transform: translateX(2px); }
 /* ===== fin de escenas de Chispa ===== */
 /* Accesibilidad (revisión de textos y accesibilidad, nov. 2026) */
 :where(a, button, summary, select, [tabindex]):focus-visible { outline: 2px solid var(--mostaza); outline-offset: 2px; }
+/* Un solo aro en los botones con borde: el borde propio se apaga mientras tienen el foco (nada de doble borde) */
+.btn-borde:focus-visible, .dp-moto:focus-visible { border-color: transparent; }
 main:focus { outline: none; }
 .saltar-contenido { position: absolute; left: .75rem; top: -4rem; z-index: 100; padding: .65rem 1rem; border-radius: 10px; background: var(--crema); color: #111517; font-weight: 700; transition: top .15s ease; }
 .saltar-contenido:focus { top: .75rem; }
@@ -3657,7 +3675,7 @@ button.perfil-franja-foto:hover img, button.perfil-franja-foto:hover video { tra
 .bi-item:hover, .bi-item:focus-visible { color: var(--crema); }
 .bi-item[aria-current="page"] { color: var(--lava-2); }
 .bi-item[aria-current="page"]::before { content: ""; position: absolute; top: 0; left: 25%; right: 25%; height: 3px; border-radius: 0 0 3px 3px; background: var(--lava); }
-.bi-contador { position: absolute; top: .35rem; left: calc(50% + .45rem); min-width: 1.1rem; height: 1.1rem; padding: 0 .28rem; display: grid; place-items: center; border-radius: 999px; background: #c2410c; color: #fff; font: 700 .64rem/1 system-ui, sans-serif; box-shadow: 0 0 0 2px #111517; }
+.bi-contador { position: absolute; top: .35rem; left: calc(50% + .45rem); min-width: 1.1rem; height: 1.1rem; padding: 0 .28rem; display: grid; place-items: center; border-radius: 999px; background: #c2410c; color: #fff; font: 700 .64rem/1 "Archivo", sans-serif; box-shadow: 0 0 0 2px #111517; }
 /* Acción principal del taller (Registrar servicio): icono lleno en lava */
 .bi-item.bi-accion { color: var(--crema); }
 .bi-item.bi-accion svg { padding: 5px; border-radius: 999px; background: var(--lava); color: #fff; box-sizing: content-box; margin-top: -4px; box-shadow: 0 4px 12px rgba(242, 97, 29, .4); }
@@ -3744,7 +3762,11 @@ a.pt-cifra:hover { border-color: color-mix(in srgb, var(--c) 50%, transparent); 
 .pt-switch::after { content: ""; position: absolute; top: .15rem; left: .15rem; width: .8rem; height: .8rem; border-radius: 50%; background: var(--crema); transition: transform .2s; }
 .pt-interruptor-btn[aria-checked="true"] .pt-switch { background: #3fbf6b; }
 .pt-interruptor-btn[aria-checked="true"] .pt-switch::after { transform: translateX(.9rem); }
-.pt-domicilio-zonas { font-size: .78rem; color: var(--lava-2); text-decoration: underline; text-underline-offset: 3px; }
+.pt-domicilio-zonas, .dom-cta-mecanico.dom-cta-mecanico { display: inline-flex; align-items: center; gap: .3rem; min-height: 2rem; padding: .25rem .8rem; border: 1px solid rgba(242, 97, 29, .5); border-radius: 999px; font-size: .8rem; font-weight: 600; color: var(--lava-2); text-decoration: none; }
+.pt-domicilio-zonas:hover, .dom-cta-mecanico.dom-cta-mecanico:hover { background: var(--lava); border-color: var(--lava); color: #1a0d05; }
+@media (max-width: 767px) { .pt-domicilio-zonas, .dom-cta-mecanico.dom-cta-mecanico { min-height: 44px; } }
+.perfil-precios-tabla td button { color: var(--crema-2); font-weight: 600; font-size: .82rem; min-height: 1.5rem; }
+.perfil-precios-tabla td button:hover { color: var(--lava-2); }
 /* Panel del taller: acción principal, accesos en fila, «Por hacer» y precios */
 .pt-principal { display: grid; gap: .5rem; justify-items: stretch; align-content: center; min-width: 0; }
 .pt-registrar { width: 100%; justify-content: center; min-height: 48px; gap: .5rem; font-size: .95rem; padding: .6rem 1.4rem; }
@@ -3862,11 +3884,11 @@ a.pt-cifra:hover { border-color: color-mix(in srgb, var(--c) 50%, transparent); 
   .instalar-cerrar { min-width: 44px; min-height: 44px; }
   .lr-reparto a { min-height: 44px; }
   header.sticky > div > a:first-child { min-height: 44px; }
-  .pt-enlace, .pt-domicilio-zonas, .perfil-nota, .boton-texto, .insignia-dom, .dm-link, .dom-cta-mecanico { position: relative; }
-  .pt-enlace::after, .pt-domicilio-zonas::after, .perfil-nota::after, .boton-texto::after, .insignia-dom::after,
-  .dm-link::after, .dom-cta-mecanico::after { content: ""; position: absolute; inset: -.6rem -.3rem; }
-  header .pt-enlace { min-height: 44px; }
-  header .pt-enlace::after { content: "→"; position: static; inset: auto; }
+  .pt-enlace, .perfil-nota, .boton-texto, .insignia-dom, .dm-link, .ticket-enlace { position: relative; }
+  .perfil-precios-tabla tbody th button, .perfil-precios-tabla td button { min-height: 44px; }
+  .perfil-precios-tabla tbody th, .perfil-precios-tabla tbody td { padding-block: .2rem; }
+  .pt-enlace::after, .perfil-nota::after, .boton-texto::after, .insignia-dom::after,
+  .dm-link::after, .ticket-enlace::after { content: ""; position: absolute; inset: -.6rem -.3rem; }
 }
 @media (max-width: 640px) {
   .btn, .visor-modo button, .visor-boton, .ib-rapidos a, .paginar-boton, .rc-tipo a, button.perfil-chip, .tr-cc input { min-height: 44px; }

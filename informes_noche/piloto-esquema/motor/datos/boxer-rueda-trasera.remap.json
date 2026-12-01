@@ -1,0 +1,3846 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · fig. 26",
+  "titulo": "Rueda trasera · Yamaha Crypton FI 115",
+  "aviso": "Prototipo local. Dibujos propios de TallerYa; números de la fig. 26 del catálogo de partes (BF24): rin de aleación y freno de tambor."
+ },
+ "visor": {
+  "titulo": "Rueda trasera",
+  "sub": "Fig. 26 · 41 números"
+ },
+ "textos": {
+  "pestanasAria": "Qué ver de la rueda trasera",
+  "laminaAria": "Dibujo de la rueda trasera de la Yamaha Crypton FI 115 desde el lado de la cadena: corona, cadena, porta sprocket, tensores, eje y, detrás, el freno de tambor con su barra de torsión. Cada número abre la ficha de su pieza.",
+  "introFunciona": "Cómo llega la fuerza del motor a la rueda, en cinco pasos. A la izquierda, piñón, cadena y corona; a la derecha, los cauchos del cubo y las marcas de los tensores.",
+  "introCadenas": "En la rueda trasera una pieza mala gasta a las demás: así se encadenan las fallas.",
+  "introCuando": "Lo que pide el manual y lo que conviene revisar en la rueda trasera."
+ },
+ "pie": "TallerYa · piloto del esquema · rueda trasera Crypton FI 115 · 28-nov-2026 · solo local",
+ "encuadreArmado": [
+  140,
+  95,
+  567,
+  441
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 470 560",
+  "vbEscritorio": "0 0 900 320",
+  "pasos": [
+   {
+    "t": "<b>1 · Motor en neutro.</b> El piñón del motor está quieto aunque el motor esté prendido: la cadena y la rueda no se mueven. La cadena cuelga un poco por abajo: ese es su juego.",
+    "s": {
+     "gira": "quieto",
+     "juego": "ok",
+     "tiro": false,
+     "cauchos": "ok",
+     "marcas": "iguales",
+     "km": "0 km/h",
+     "estado": "Moto quieta"
+    }
+   },
+   {
+    "t": "<b>2 · Arrancas en primera.</b> El piñón del motor jala la cadena por el tramo de arriba, que se tensa; la corona de 41 dientes gira más despacio y con más fuerza. Los cauchos se aprietan y suavizan el tirón.",
+    "s": {
+     "gira": "lento",
+     "juego": "ok",
+     "tiro": true,
+     "cauchos": "ok",
+     "marcas": "iguales",
+     "km": "15 km/h",
+     "estado": "Tira: los cauchos amortiguan"
+    }
+   },
+   {
+    "t": "<b>3 · Andando con buen juego.</b> Con 30–40 mm de juego y las marcas de los dos tensores iguales, la cadena entra derecha en la corona y se gasta poco.",
+    "s": {
+     "gira": null,
+     "juego": "ok",
+     "tiro": true,
+     "cauchos": "ok",
+     "marcas": "iguales",
+     "km": "50 km/h",
+     "estado": "Gira parejo"
+    }
+   },
+   {
+    "t": "<b>4 · Cadena floja y cauchos gastados.</b> Al soltar y acelerar, la cadena da latigazos y golpea la caja de la cadena; con los cauchos gastados se siente un «tac». Si sigue así, la cadena salta de la corona.",
+    "s": {
+     "gira": null,
+     "juego": "flojo",
+     "tiro": true,
+     "cauchos": "gastados",
+     "marcas": "iguales",
+     "km": "50 km/h",
+     "estado": "Latigazos: ajusta ya"
+    }
+   },
+   {
+    "t": "<b>5 · Ajustas con los tensores.</b> Moto apagada, en neutro: aflojas la tuerca del eje y las contratuercas, giras igual las tuercas de ajuste hasta 30–40 mm de juego y marcas iguales. Aprietas el eje a 60 N·m, luego las contratuercas, y reajustas el pedal.",
+    "s": {
+     "gira": "quieto",
+     "juego": "ok",
+     "tiro": false,
+     "cauchos": "ok",
+     "marcas": "distintas",
+     "km": "0 km/h",
+     "estado": "Marcas distintas: iguálalas"
+    }
+   }
+  ]
+ },
+ "fuentes": {
+  "seguro": [
+   "Números, nombres, cantidades y códigos de las 41 referencias: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26; corona de 41 dientes, cadena RK 420SBZ1 de 106 eslabones, llanta 80/90-17 y neumático 2.75-17.",
+   "Tuerca del eje 60 N·m, barra de torsión al plato 19 N·m y al basculante 16 N·m, tuercas de la corona 30 N·m (dibujo de la p. 6-15), forro mínimo de las bandas 2,0 mm, marcas de la leva y grasa de litio al armar: manual de taller Crypton FI 115, cap. 6 «Rueda trasera y freno» (págs. 6-15 a 6-23).",
+   "Holgura de la cadena 30–40 mm: manual de taller, p. 6-70, y manual del propietario Crypton FI; presión de la llanta: manual del propietario."
+  ],
+  "aproximado": [
+   "Vista desde el lado izquierdo, en caballera: el freno queda detrás de la rueda; el arte parte de otra rueda trasera del piloto, adaptada a esta figura.",
+   "Orden del desarme, fallas y síntomas: práctica de taller; el manual da el orden del desmontaje (págs. 6-15 a 6-18).",
+   "Contratuercas y tuercas de ajuste de los tensores: manual de taller p. 6-17; qué número es cada una sale del orden del plano (fig. 26)."
+  ],
+  "lista": [
+   "Catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26.",
+   "Manual de taller Yamaha Crypton FI 115 (traducción), cap. 6.",
+   "Manual del propietario Yamaha Crypton FI (BF2)."
+  ]
+ },
+ "comun": {
+  "atras": [
+   0.5,
+   -0.32
+  ],
+  "sombra": "url(#ntSombra)",
+  "colores": {
+   "acero": "url(#ntAcero)",
+   "cromo": "url(#ntCromo)",
+   "rosca": "url(#ntRosca)",
+   "plast": "url(#ntPlast)",
+   "estrias": "url(#ntEstrias)"
+  }
+ },
+ "lamina": "boxer-rueda-trasera",
+ "moto": "crypton-bf24",
+ "figura": 26,
+ "catalogo": "crypton-bf24",
+ "intervalos": "yamaha_crypton_fi_115",
+ "arte": "boxer-rueda-trasera",
+ "refsFigura": [
+  "11",
+  "9",
+  "30",
+  "31",
+  "x5",
+  "10",
+  "16",
+  "14",
+  "13",
+  "x10",
+  "18",
+  "24",
+  "15",
+  "19",
+  "6",
+  "26",
+  "25",
+  "29",
+  "5",
+  "32",
+  "3",
+  "2",
+  "4",
+  "x24",
+  "x25",
+  "x26",
+  "20",
+  "22",
+  "21",
+  "12",
+  "27",
+  "x32",
+  "x33",
+  "x34",
+  "28",
+  "x36",
+  "x37",
+  "x38",
+  "x39",
+  "23",
+  "x41"
+ ],
+ "nombres": {
+  "11": "Rin trasero",
+  "9": "Buje separador de la rueda",
+  "30": "Rodamiento de la rueda (lado del freno)",
+  "31": "Rodamiento de la rueda (lado de la corona)",
+  "x5": "O-ring del porta sprocket",
+  "10": "Cauchos del cubo",
+  "16": "Plato del freno",
+  "14": "Bandas del freno",
+  "13": "Resorte de las bandas",
+  "x10": "Resorte de las bandas (el otro)",
+  "18": "Leva del freno",
+  "24": "Indicador de desgaste",
+  "15": "Eje abrebandas",
+  "19": "Tornillo de la leva",
+  "6": "Tuerca de la leva",
+  "26": "Porta sprocket",
+  "25": "Buje del porta sprocket",
+  "29": "Retén del porta sprocket",
+  "5": "Rodamiento del porta sprocket",
+  "32": "Corona",
+  "3": "Arandelas de la corona",
+  "2": "Tornillos de la corona",
+  "4": "Tuercas de la corona",
+  "x24": "Espaciador de la corona",
+  "x25": "Llanta trasera",
+  "x26": "Neumático",
+  "20": "Eje de la rueda trasera",
+  "22": "Tuerca del eje",
+  "21": "Arandela del eje",
+  "12": "Buje izquierdo",
+  "27": "Buje derecho",
+  "x32": "Tensores de la cadena",
+  "x33": "Contratuercas de los tensores",
+  "x34": "Tuercas de ajuste de los tensores",
+  "28": "Cadena",
+  "x36": "Barra de torsión del freno",
+  "x37": "Perno de la barra (lado del plato)",
+  "x38": "Arandelas de la barra",
+  "x39": "Tuercas de la barra",
+  "23": "Chavetas de la barra",
+  "x41": "Perno de la barra (lado del basculante)"
+ },
+ "ordenChips": [
+  "20",
+  "12",
+  "27",
+  "x32",
+  "22",
+  "21",
+  "x33",
+  "x34",
+  "x36",
+  "x37",
+  "x41",
+  "x38",
+  "x39",
+  "23",
+  "28",
+  "32",
+  "26",
+  "x5",
+  "10",
+  "x24",
+  "25",
+  "5",
+  "29",
+  "2",
+  "4",
+  "3",
+  "16",
+  "14",
+  "13",
+  "x10",
+  "18",
+  "24",
+  "15",
+  "19",
+  "6",
+  "11",
+  "x25",
+  "x26",
+  "30",
+  "31",
+  "9"
+ ],
+ "ocultas": [],
+ "piezas": [
+  {
+   "id": "20",
+   "n": "20",
+   "arte": "arteEje",
+   "args": [
+    540.0,
+    262.8
+   ],
+   "anc": [
+    540.0,
+    262.8
+   ],
+   "et": [
+    -26,
+    18
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "16",
+   "n": "16",
+   "arte": "artePortaBandas",
+   "args": [
+    585.0,
+    234.0
+   ],
+   "anc": [
+    585.0,
+    234.0
+   ],
+   "et": [
+    110,
+    -40
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "15",
+   "n": "15",
+   "comun": "pasador",
+   "p": {
+    "r": 5,
+    "largo": 18,
+    "x": 585,
+    "y": 204
+   },
+   "anc": [
+    585,
+    204
+   ],
+   "et": [
+    0,
+    -22
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "14",
+   "n": "14",
+   "arte": "arteBandas",
+   "args": [
+    580.0,
+    237.2
+   ],
+   "anc": [
+    580.0,
+    237.2
+   ],
+   "et": [
+    52,
+    0
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "13",
+   "n": "13",
+   "comun": "resorte",
+   "p": {
+    "r": 4,
+    "largo": 26,
+    "x": 580,
+    "y": 226
+   },
+   "anc": [
+    580,
+    226
+   ],
+   "et": [
+    -28,
+    10
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "x10",
+   "n": "x10",
+   "comun": "resorte",
+   "p": {
+    "r": 4,
+    "largo": 26,
+    "x": 580,
+    "y": 252
+   },
+   "anc": [
+    580,
+    252
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "18",
+   "n": "18",
+   "arte": "arteLeva",
+   "args": [
+    591,
+    200
+   ],
+   "anc": [
+    591,
+    200
+   ],
+   "et": [
+    -24,
+    -22
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "24",
+   "n": "24",
+   "arte": "arteIndicador",
+   "args": [
+    591,
+    200
+   ],
+   "anc": [
+    591,
+    200
+   ],
+   "et": [
+    -26,
+    0
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "19",
+   "n": "19",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 6,
+    "largo": 18,
+    "d": 7,
+    "x": 600,
+    "y": 195
+   },
+   "anc": [
+    600,
+    195
+   ],
+   "et": [
+    -26,
+    0
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "comun": "tuerca",
+   "p": {
+    "r": 8,
+    "x": 600,
+    "y": 195
+   },
+   "anc": [
+    600,
+    195
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "27",
+   "n": "27",
+   "comun": "buje",
+   "p": {
+    "r": 10,
+    "ri": 6,
+    "largo": 14,
+    "x": 593.0,
+    "y": 228.9
+   },
+   "anc": [
+    593.0,
+    228.9
+   ],
+   "et": [
+    0,
+    -26
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "x32b",
+   "n": "x32",
+   "arte": "arteTensor",
+   "args": [
+    602.0,
+    223.1
+   ],
+   "anc": [
+    602.0,
+    223.1
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "30",
+   "n": "30",
+   "comun": "rodamiento",
+   "p": {
+    "r": 14,
+    "ri": 7,
+    "x": 558.0,
+    "y": 251.3
+   },
+   "anc": [
+    558.0,
+    251.3
+   ],
+   "et": [
+    -26,
+    14
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "31",
+   "n": "31",
+   "comun": "rodamiento",
+   "p": {
+    "r": 14,
+    "ri": 7,
+    "x": 556,
+    "y": 252
+   },
+   "anc": [
+    556,
+    252
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "comun": "buje",
+   "p": {
+    "r": 10,
+    "ri": 6,
+    "largo": 30,
+    "x": 558,
+    "y": 251
+   },
+   "anc": [
+    558,
+    251
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "11",
+   "n": "11",
+   "comun": "rin",
+   "p": {
+    "x": 560,
+    "y": 250,
+    "r": 106,
+    "tipo": "aleacion",
+    "brazos": 5,
+    "radios": 0,
+    "pestana": 9
+   },
+   "anc": [
+    611,
+    161
+   ],
+   "et": [
+    30,
+    -42
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "x26",
+   "n": "x26",
+   "arte": "arteNeumatico",
+   "args": [
+    560,
+    250
+   ],
+   "anc": [
+    560,
+    361
+   ],
+   "et": [
+    0,
+    0
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "x25",
+   "n": "x25",
+   "arte": "arteLlanta",
+   "args": [
+    560,
+    250
+   ],
+   "anc": [
+    643,
+    333
+   ],
+   "et": [
+    42,
+    40
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "arte": "arteCauchos",
+   "args": [
+    560,
+    250
+   ],
+   "anc": [
+    560,
+    250
+   ],
+   "et": [
+    0,
+    -46
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "x5",
+   "n": "x5",
+   "comun": "oring",
+   "p": {
+    "r": 15,
+    "g": 3,
+    "x": 553,
+    "y": 254
+   },
+   "anc": [
+    553,
+    254
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "x24",
+   "n": "x24",
+   "comun": "arandela",
+   "p": {
+    "r": 26,
+    "ri": 17,
+    "e": 2,
+    "x": 550,
+    "y": 256
+   },
+   "anc": [
+    550,
+    256
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "29",
+   "n": "29",
+   "comun": "reten",
+   "p": {
+    "r": 14,
+    "ri": 8,
+    "x": 556.0,
+    "y": 252.6
+   },
+   "anc": [
+    556.0,
+    252.6
+   ],
+   "et": [
+    0,
+    -28
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "comun": "rodamiento",
+   "p": {
+    "r": 14,
+    "ri": 8,
+    "x": 555.0,
+    "y": 253.2
+   },
+   "anc": [
+    555.0,
+    253.2
+   ],
+   "et": [
+    0,
+    -28
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "25",
+   "n": "25",
+   "comun": "buje",
+   "p": {
+    "r": 9,
+    "ri": 5,
+    "largo": 16,
+    "x": 553.0,
+    "y": 254.5
+   },
+   "anc": [
+    553.0,
+    254.5
+   ],
+   "et": [
+    0,
+    -26
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "26",
+   "n": "26",
+   "arte": "artePortaSprocket",
+   "args": [
+    553.0,
+    254.5
+   ],
+   "anc": [
+    553.0,
+    254.5
+   ],
+   "et": [
+    54,
+    10
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "32",
+   "n": "32",
+   "arte": "arteCorona",
+   "args": [
+    550.0,
+    256.4
+   ],
+   "anc": [
+    550,
+    316
+   ],
+   "et": [
+    -24,
+    48
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "comun": "arandela",
+   "p": {
+    "r": 10,
+    "ri": 5,
+    "copias": [
+     [
+      -28,
+      0
+     ]
+    ],
+    "x": 578,
+    "y": 228
+   },
+   "anc": [
+    578,
+    228
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 6,
+    "largo": 16,
+    "d": 7,
+    "copias": [
+     [
+      -56.6,
+      0
+     ],
+     [
+      -56.6,
+      56.6
+     ],
+     [
+      0,
+      56.6
+     ]
+    ],
+    "x": 578.3,
+    "y": 228.1
+   },
+   "anc": [
+    578.3,
+    228.1
+   ],
+   "et": [
+    24,
+    -50
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "comun": "tuerca",
+   "p": {
+    "r": 8,
+    "copias": [
+     [
+      26,
+      0
+     ],
+     [
+      52,
+      0
+     ],
+     [
+      78,
+      0
+     ]
+    ],
+    "x": 590,
+    "y": 240
+   },
+   "anc": [
+    590,
+    240
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "28",
+   "n": "28",
+   "arte": "arteCadena",
+   "args": [
+    550,
+    256.4,
+    250,
+    236
+   ],
+   "anc": [
+    400,
+    203
+   ],
+   "et": [
+    0,
+    -40
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "12",
+   "n": "12",
+   "comun": "buje",
+   "p": {
+    "r": 11,
+    "ri": 7,
+    "largo": 14,
+    "x": 546.0,
+    "y": 259.0
+   },
+   "anc": [
+    546.0,
+    259.0
+   ],
+   "et": [
+    0,
+    -28
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "x32a",
+   "n": "x32",
+   "arte": "arteTensor",
+   "args": [
+    543.0,
+    260.9
+   ],
+   "anc": [
+    491,
+    261
+   ],
+   "et": [
+    -40,
+    36
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "x33",
+   "n": "x33",
+   "comun": "tuerca",
+   "p": {
+    "r": 8,
+    "x": 491,
+    "y": 261
+   },
+   "anc": [
+    491,
+    261
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "x34",
+   "n": "x34",
+   "comun": "tuerca",
+   "p": {
+    "r": 8,
+    "alto": 5,
+    "x": 497,
+    "y": 266
+   },
+   "anc": [
+    497,
+    266
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "21",
+   "n": "21",
+   "comun": "arandela",
+   "p": {
+    "r": 12,
+    "ri": 7,
+    "x": 537,
+    "y": 265
+   },
+   "anc": [
+    537,
+    265
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "22",
+   "n": "22",
+   "comun": "tuerca",
+   "p": {
+    "r": 12,
+    "x": 537.0,
+    "y": 264.7
+   },
+   "anc": [
+    537.0,
+    264.7
+   ],
+   "et": [
+    -76,
+    -6
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "x36",
+   "n": "x36",
+   "arte": "arteBarra",
+   "args": [
+    330,
+    300
+   ],
+   "anc": [
+    460,
+    296
+   ],
+   "et": [
+    10,
+    60
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "x37",
+   "n": "x37",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 7,
+    "largo": 22,
+    "d": 8,
+    "x": 585,
+    "y": 234
+   },
+   "anc": [
+    585,
+    234
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "x38a",
+   "n": "x38",
+   "comun": "arandela",
+   "p": {
+    "r": 8,
+    "ri": 4,
+    "x": 585,
+    "y": 234
+   },
+   "anc": [
+    585,
+    234
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "x39a",
+   "n": "x39",
+   "comun": "tuerca",
+   "p": {
+    "r": 8,
+    "x": 585,
+    "y": 234
+   },
+   "anc": [
+    585,
+    234
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "23a",
+   "n": "23",
+   "comun": "pasador",
+   "p": {
+    "r": 2.5,
+    "largo": 16,
+    "cuerpo": "lateral",
+    "cabeza": 5,
+    "x": 585,
+    "y": 234
+   },
+   "anc": [
+    585,
+    234
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "x41",
+   "n": "x41",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 7,
+    "largo": 22,
+    "d": 8,
+    "x": 585,
+    "y": 234
+   },
+   "anc": [
+    585,
+    234
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "x38b",
+   "n": "x38",
+   "comun": "arandela",
+   "p": {
+    "r": 8,
+    "ri": 4,
+    "x": 585,
+    "y": 234
+   },
+   "anc": [
+    585,
+    234
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "x39b",
+   "n": "x39",
+   "comun": "tuerca",
+   "p": {
+    "r": 8,
+    "x": 585,
+    "y": 234
+   },
+   "anc": [
+    585,
+    234
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "23b",
+   "n": "23",
+   "comun": "pasador",
+   "p": {
+    "r": 2.5,
+    "largo": 16,
+    "cuerpo": "lateral",
+    "cabeza": 5,
+    "x": 585,
+    "y": 234
+   },
+   "anc": [
+    585,
+    234
+   ],
+   "et": [
+    0,
+    -24
+   ],
+   "vis": "exp"
+  }
+ ],
+ "pasos": [
+  {
+   "t": "<b>Moto firme y barra suelta.</b> Motor apagado, en neutro y en el gato central. Quita la tuerca de ajuste de la varilla y pisa el pedal para sacarla. En el plato, saca la [[23|chaveta]], la [[x39|tuerca]], la [[x38|arandela]] y el [[x37|perno]] de la barra.",
+   "m": {
+    "x37": [
+     -277,
+     -188
+    ],
+    "x38a": [
+     -215,
+     -210
+    ],
+    "x39a": [
+     -174,
+     -159
+    ],
+    "23a": [
+     -121,
+     -196
+    ]
+   }
+  },
+  {
+   "t": "<b>Eje y cadena.</b> Quita la caja de la cadena (abajo). Afloja las [[x33|contratuercas]] y las [[x34|tuercas de ajuste]] de los [[x32|tensores]]. Quita [[22|tuerca]] y [[21|arandela]], saca el [[20|eje]] y los [[12|bujes]], empuja la rueda adelante, saca la [[28|cadena]] de la corona y baja la rueda.",
+   "m": {
+    "21": [
+     -427,
+     291
+    ],
+    "x33": [
+     -465,
+     164
+    ],
+    "x34": [
+     -483,
+     223
+    ],
+    "22": [
+     -478,
+     276
+    ],
+    "20": [
+     -380,
+     337
+    ],
+    "12": [
+     -308,
+     248
+    ],
+    "27": [
+     268,
+     213
+    ],
+    "x32a": [
+     -405,
+     225
+    ],
+    "x32b": [
+     198,
+     298
+    ],
+    "28": [
+     -42,
+     -75
+    ]
+   }
+  },
+  {
+   "t": "<b>Barra de torsión.</b> Solo si la cambias: del lado del basculante saca la [[23|chaveta]], la [[x39|tuerca]], la [[x38|arandela]] y el [[x41|perno]]. Al armar: grasa en los pernos, chavetas nuevas, 19 N·m del lado del plato y 16 N·m del lado del basculante.",
+   "m": {
+    "x36": [
+     -285,
+     -255
+    ],
+    "x41": [
+     -584,
+     -147
+    ],
+    "x38b": [
+     -519,
+     -158
+    ],
+    "x39b": [
+     -466,
+     -122
+    ],
+    "23b": [
+     -424,
+     -171
+    ]
+   }
+  },
+  {
+   "t": "<b>Freno de tambor.</b> Saca el [[16|plato]]; limpia el polvo con trapo húmedo, sin soplarlo. Quita las [[14|bandas]] y sus resortes. Marca [[18|leva]] y [[15|eje abrebandas]] antes de aflojar [[6|tuerca]] y [[19|tornillo]]. Al armar: marcas alineadas.",
+   "m": {
+    "x10": [
+     262,
+     126
+    ],
+    "6": [
+     242,
+     -133
+    ],
+    "16": [
+     215,
+     -64
+    ],
+    "14": [
+     222,
+     53
+    ],
+    "13": [
+     206,
+     136
+    ],
+    "18": [
+     99,
+     -130
+    ],
+    "24": [
+     19,
+     -148
+    ],
+    "15": [
+     277,
+     44
+    ],
+    "19": [
+     180,
+     -135
+    ]
+   }
+  },
+  {
+   "t": "<b>Porta sprocket y corona.</b> El [[26|porta sprocket]] sale con la corona; revisa el [[x5|O-ring]] y los [[10|cauchos]]. Para cambiar la [[32|corona]], endereza las [[3|arandelas]] y quita en cruz [[4|tuercas]] y [[2|tornillos]]: sale el [[x24|espaciador]]. Al armar: arandelas nuevas, 30 N·m en cruz.",
+   "m": {
+    "x5": [
+     -101,
+     286
+    ],
+    "x24": [
+     28,
+     316
+    ],
+    "3": [
+     37,
+     429
+    ],
+    "4": [
+     132,
+     416
+    ],
+    "26": [
+     -56,
+     357
+    ],
+    "10": [
+     -110,
+     202
+    ],
+    "32": [
+     -190,
+     304
+    ],
+    "2": [
+     124,
+     307
+    ]
+   }
+  },
+  {
+   "t": "<b>Rodamiento del porta sprocket.</b> Saca el [[25|buje]] y el [[29|retén]]; bota el [[5|rodamiento]] desde el otro lado con botador o extractor. Al armar: rodamiento y retén nuevos, el rodamiento empujado por la pista de afuera y grasa en el labio.",
+   "m": {
+    "29": [
+     -41,
+     252
+    ],
+    "25": [
+     27,
+     251
+    ],
+    "5": [
+     82,
+     222
+    ]
+   }
+  },
+  {
+   "t": "<b>Rueda.</b> Cambiar la [[x25|llanta]] o el [[x26|neumático]] es trabajo de desmontadora. Saca un [[30|rodamiento]], el [[9|buje separador]] y el [[31|otro]] con extractor. Al armar: rodamientos nuevos, empujados por la pista de afuera.",
+   "m": {
+    "31": [
+     92,
+     156
+    ],
+    "9": [
+     236,
+     200
+    ],
+    "30": [
+     166,
+     161
+    ],
+    "x25": [
+     -382,
+     99
+    ],
+    "x26": [
+     -241,
+     49
+    ],
+    "11": [
+     0,
+     0
+    ]
+   }
+  }
+ ],
+ "textoArmado": "La rueda trasera vista desde el lado de la cadena. El freno de tambor y la barra de torsión van del otro lado, detrás de la rueda. Toca un grupo para ver sus piezas.",
+ "fichas": {
+  "11": {
+   "nombre": "Rin trasero",
+   "cat": "RUEDA FUNDIDA TRASERA · 1 pieza",
+   "codigo": "BF2-F5338-00-33",
+   "que": "La rueda de aleación de cinco brazos: el cubo con el tambor del freno viene fundido en la misma pieza.",
+   "sirve": "Sostiene la [[x25|llanta]], lleva los [[30|rodamientos]] y es el tambor donde frenan las [[14|bandas]].",
+   "sintomas": [
+    "La rueda vibra a cierta velocidad.",
+    "La llanta pierde aire por el borde del rin."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "Un hueco a velocidad tuerce la pestaña o raja un brazo."
+    ],
+    [
+     "desgaste",
+     "El tambor se ovala o se raya con bandas gastadas hasta el metal."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Torcido, rajado o con el tambor de más de 131 mm por dentro, va nuevo.",
+   "dif": "taller",
+   "cuando": "Revisa que gire derecho cada vez que cambies la llanta.",
+   "arrastra": [
+    "Rin torcido → la [[x25|llanta]] se gasta dispareja y la moto vibra."
+   ],
+   "conecta": [
+    "x25",
+    "30",
+    "31",
+    "14",
+    "10"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ok",
+     "Rin de aleación con tambor: catálogo, fig. 26 (rueda fundida)."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "9": {
+   "nombre": "Buje separador de la rueda",
+   "cat": "ESPACIADOR · 1 pieza",
+   "codigo": "90387-12860",
+   "que": "El tubo que va adentro del cubo, entre los rodamientos [[30|del freno]] y [[31|de la corona]], por donde pasa el [[20|eje]].",
+   "sirve": "Deja la distancia justa entre los rodamientos para que el apriete del eje no los aplaste.",
+   "sintomas": [
+    "La rueda queda dura después de apretar el eje.",
+    "Rodamientos que se dañan seguido."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se olvida al cambiar rodamientos o se mete torcido."
+    ],
+    [
+     "desgaste",
+     "Las puntas se marcan si los rodamientos giraron flojos."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Es barato; marcado o doblado, va nuevo.",
+   "dif": "taller",
+   "cuando": "Revísalo cada vez que cambies los rodamientos de la rueda.",
+   "arrastra": [
+    "Sin buje → el apriete de la [[22|tuerca del eje]] carga de lado los [[30|rodamientos]]."
+   ],
+   "conecta": [
+    "30",
+    "31",
+    "20"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "30": {
+   "nombre": "Rodamiento de la rueda (lado del freno)",
+   "cat": "COJINETE · 1 pieza",
+   "codigo": "93306-351Y3",
+   "que": "El rodamiento sellado del cubo del lado del [[16|plato del freno]].",
+   "sirve": "Deja girar la rueda sobre el [[20|eje]] sin juego.",
+   "sintomas": [
+    "Zumbido que sube con la velocidad.",
+    "La rueda tiene juego de lado con la moto en el gato."
+   ],
+   "fallas": [
+    [
+     "humedad",
+     "El agua del lavado a presión lo oxida."
+    ],
+    [
+     "desgaste",
+     "Los kilómetros le abren juego."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Un rodamiento con juego no se repara: va nuevo, en pareja con el otro.",
+   "dif": "taller",
+   "cuando": "Mueve la rueda de lado cada vez que la desmontes.",
+   "arrastra": [
+    "Rodamiento con juego → la rueda bambolea y la [[28|cadena]] se sale."
+   ],
+   "conecta": [
+    "31",
+    "9",
+    "11",
+    "20"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "31": {
+   "nombre": "Rodamiento de la rueda (lado de la corona)",
+   "cat": "COJINETE · 1 pieza",
+   "codigo": "93306-351Y2",
+   "que": "El rodamiento sellado del cubo del lado de la cadena, debajo del [[26|porta sprocket]].",
+   "sirve": "Comparte con el otro [[30|rodamiento]] el peso de la moto y el tirón de la cadena.",
+   "sintomas": [
+    "Zumbido que sube con la velocidad.",
+    "Juego de lado en la rueda."
+   ],
+   "fallas": [
+    [
+     "humedad",
+     "Entra agua si el [[x5|O-ring]] está roto."
+    ],
+    [
+     "desgaste",
+     "Una cadena muy tensa lo carga de más."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Se cambia nuevo y en pareja con el otro rodamiento.",
+   "dif": "taller",
+   "cuando": "Revísalo con el otro rodamiento cada vez que desmontes la rueda.",
+   "arrastra": [
+    "Rodamiento malo → la corona bambolea y la [[28|cadena]] se gasta torcida."
+   ],
+   "conecta": [
+    "30",
+    "9",
+    "26",
+    "x5"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "x5": {
+   "nombre": "O-ring del porta sprocket",
+   "cat": "ANILLO O · 1 pieza",
+   "codigo": "93210-418G7",
+   "que": "El anillo de caucho entre el cubo de la rueda y el [[26|porta sprocket]].",
+   "sirve": "Sella la unión para que no entre agua ni polvo a los [[10|cauchos]] ni al [[31|rodamiento]].",
+   "sintomas": [
+    "Óxido o barro adentro del cubo al desarmar."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Se reseca y se parte."
+    ],
+    [
+     "maluso",
+     "Se pellizca al meter el porta sprocket torcido."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Es barato: cámbialo cada vez que lo saques.",
+   "dif": "media",
+   "cuando": "Cámbialo cada vez que desarmes el porta sprocket.",
+   "arrastra": [
+    "O-ring roto → entra agua y se oxida el [[31|rodamiento]]."
+   ],
+   "conecta": [
+    "26",
+    "10",
+    "31"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "10": {
+   "nombre": "Cauchos del cubo",
+   "cat": "AMORTIGUADOR · 4 piezas",
+   "codigo": "1DY-F5364-00",
+   "que": "Los cuatro tacos de caucho que van entre el cubo de la rueda y el [[26|porta sprocket]].",
+   "sirve": "Amortiguan el tirón de la [[28|cadena]] al acelerar y al soltar.",
+   "sintomas": [
+    "Golpe o «tac» al acelerar y al soltar.",
+    "La corona se mueve hacia adelante y atrás con la rueda quieta."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se aplastan con los kilómetros."
+    ],
+    [
+     "edad",
+     "Se resecan y se rajan."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Gastados no se reparan: los cuatro van nuevos.",
+   "dif": "media",
+   "cuando": "Revísalos cada vez que cambies el kit de arrastre.",
+   "arrastra": [
+    "Cauchos gastados → el [[26|porta sprocket]] golpea el cubo y la [[28|cadena]] da tirones."
+   ],
+   "conecta": [
+    "26",
+    "11",
+    "28"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "16": {
+   "nombre": "Plato del freno",
+   "cat": "PLACA DE ZAPATA DE FRENO · 1 pieza",
+   "codigo": "1S7-F5321-00-33",
+   "que": "El plato que tapa el tambor del lado derecho: lleva las [[14|bandas]], el [[15|eje abrebandas]] y la [[18|leva]].",
+   "sirve": "Sostiene las bandas; la [[x36|barra de torsión]] no lo deja girar con la rueda.",
+   "sintomas": [
+    "Chirrido al frenar.",
+    "El pedal baja más de lo normal."
+   ],
+   "fallas": [
+    [
+     "humedad",
+     "El agua entra y oxida el eje abrebandas."
+    ],
+    [
+     "golpe",
+     "Se raja si la barra queda suelta."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se limpia y se engrasa el eje; rajado, va nuevo.",
+   "dif": "media",
+   "cuando": "Límpialo cada vez que cambies las bandas.",
+   "arrastra": [
+    "Plato suelto → gira con la rueda y el freno se traba."
+   ],
+   "conecta": [
+    "14",
+    "15",
+    "18",
+    "x36"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "14": {
+   "nombre": "Bandas del freno",
+   "cat": "JUEGO DE ZAPATA DE FRENO · 1 pieza",
+   "codigo": "1LB-F530K-00",
+   "que": "Las dos bandas con forro que se abren adentro del tambor del [[11|rin]].",
+   "sirve": "Rozan el tambor y frenan la rueda cuando pisas el pedal.",
+   "sintomas": [
+    "El freno trasero no agarra.",
+    "Chirrido o rayado metálico.",
+    "El [[24|indicador]] llega al final de la escala."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El forro se gasta hasta el metal."
+    ],
+    [
+     "humedad",
+     "Mojadas o con grasa, resbalan."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Se cambian en juego cuando el forro llega a 2,0 mm.",
+   "dif": "media",
+   "cuando": "Mira el indicador en cada mantenimiento; forro mínimo 2,0 mm.",
+   "arrastra": [
+    "Bandas gastadas → rayan el tambor del [[11|rin]]."
+   ],
+   "conecta": [
+    "16",
+    "13",
+    "x10",
+    "15",
+    "11"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ok",
+     "Forro mínimo 2,0 mm y cambio en juego: manual de taller Crypton FI 115, cap. 6 «Rueda trasera y freno», p. 6-20."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ok",
+    "cuando": "ok"
+   }
+  },
+  "13": {
+   "nombre": "Resorte de las bandas",
+   "cat": "RESORTE DE TENSION · 1 pieza",
+   "codigo": "90506-12001",
+   "que": "Uno de los dos resortes que unen las [[14|bandas]] por sus puntas.",
+   "sirve": "Cierra las bandas cuando sueltas el pedal, para que no rocen.",
+   "sintomas": [
+    "El freno queda pegado o la rueda se calienta."
+   ],
+   "fallas": [
+    [
+     "calor",
+     "El calor del frenado lo debilita."
+    ],
+    [
+     "edad",
+     "Se estira y pierde fuerza."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Se cambia con las bandas: es barato.",
+   "dif": "media",
+   "cuando": "Cámbialo cada vez que cambies las bandas.",
+   "arrastra": [
+    "Resorte flojo → las [[14|bandas]] rozan y se recalientan."
+   ],
+   "conecta": [
+    "14",
+    "x10"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "x10": {
+   "nombre": "Resorte de las bandas (el otro)",
+   "cat": "RESORTE DE TENSION · 1 pieza",
+   "codigo": "90506-15001",
+   "que": "El otro resorte de las [[14|bandas]], distinto del primero: uno va del lado del eje abrebandas y el otro del lado del pivote; no se intercambian.",
+   "sirve": "Junto con el [[13|otro resorte]], devuelve las bandas a su lugar.",
+   "sintomas": [
+    "El freno queda pegado."
+   ],
+   "fallas": [
+    [
+     "calor",
+     "El calor lo debilita."
+    ],
+    [
+     "maluso",
+     "Se cambia de punta con el otro al armar."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Se cambia con las bandas.",
+   "dif": "media",
+   "cuando": "Cámbialo cada vez que cambies las bandas.",
+   "arrastra": [
+    "Resortes cambiados de punta → las [[14|bandas]] no cierran parejo."
+   ],
+   "conecta": [
+    "14",
+    "13"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "18": {
+   "nombre": "Leva del freno",
+   "cat": "PALANCA DE ARBOL DE LEVAS · 1 pieza",
+   "codigo": "2P2-F5355-00",
+   "que": "El brazo en la punta del [[15|eje abrebandas]], donde llega la varilla del pedal.",
+   "sirve": "Convierte el tirón de la varilla en giro del eje que abre las [[14|bandas]].",
+   "sintomas": [
+    "Pedal largo o esponjoso.",
+    "El freno no suelta del todo."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Montada fuera de su marca, el freno pierde recorrido."
+    ],
+    [
+     "desgaste",
+     "Las estrías se comen si el tornillo queda flojo."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se monta de nuevo en su marca; con estrías comidas, va nueva.",
+   "dif": "media",
+   "cuando": "Revisa su marca cada vez que cambies las bandas.",
+   "arrastra": [
+    "Leva corrida → el pedal pierde recorrido y el freno no agarra."
+   ],
+   "conecta": [
+    "15",
+    "24",
+    "19",
+    "14"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ok",
+     "Marca del eje alineada con la de la leva al armar: manual de taller Crypton FI 115, cap. 6 «Rueda trasera y freno», p. 6-21."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "24": {
+   "nombre": "Indicador de desgaste",
+   "cat": "PLACA INDICADOR · 1 pieza",
+   "codigo": "5D9-F533A-00",
+   "que": "La placa con flecha que va en el [[15|eje abrebandas]] y apunta a una escala del [[16|plato]].",
+   "sirve": "Te dice sin desarmar cuánto forro les queda a las [[14|bandas]].",
+   "sintomas": [
+    "La flecha llega al final de la escala al pisar el freno."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se monta en otro diente y marca mal."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Al armar, su saliente va en la muesca del eje abrebandas; casi nunca se daña.",
+   "dif": "facil",
+   "cuando": "Míralo con el pedal pisado en cada mantenimiento.",
+   "arrastra": [
+    "Indicador mal puesto → crees que hay forro y las [[14|bandas]] llegan al metal."
+   ],
+   "conecta": [
+    "15",
+    "14",
+    "16"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "15": {
+   "nombre": "Eje abrebandas",
+   "cat": "ARBOL DE LEVAS · 1 pieza",
+   "codigo": "3Y6-F5351-00",
+   "que": "El eje que atraviesa el [[16|plato]]: adentro tiene una leva plana que separa las [[14|bandas]].",
+   "sirve": "Al girar, abre las bandas contra el tambor.",
+   "sintomas": [
+    "Pedal duro.",
+    "El freno queda pegado."
+   ],
+   "fallas": [
+    [
+     "humedad",
+     "Se oxida en el plato y se pega."
+    ],
+    [
+     "desgaste",
+     "La leva plana se gasta y pierde recorrido."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se limpia y se engrasa poco; gastado, va nuevo.",
+   "dif": "media",
+   "cuando": "Engrásalo poco cada vez que cambies las bandas.",
+   "arrastra": [
+    "Eje pegado → el freno trasero queda frenando."
+   ],
+   "conecta": [
+    "18",
+    "24",
+    "16",
+    "14"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ok",
+     "Grasa de litio en el eje abrebandas al armar: manual de taller Crypton FI 115, cap. 6 «Rueda trasera y freno», p. 6-22."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "19": {
+   "nombre": "Tornillo de la leva",
+   "cat": "TORNILLO · 1 pieza",
+   "codigo": "90101-06046",
+   "que": "El tornillo que aprieta la [[18|leva]] sobre el [[15|eje abrebandas]].",
+   "sirve": "Cierra la leva para que no patine sobre las estrías.",
+   "sintomas": [
+    "La leva se mueve sobre el eje."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Flojo, la leva se come las estrías."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si la rosca está pasada, va nuevo.",
+   "dif": "facil",
+   "cuando": "Apriétalo a 7 N·m, con la leva en su marca, cada vez que cambies las bandas.",
+   "arrastra": [
+    "Tornillo flojo → la [[18|leva]] patina y el freno pierde recorrido."
+   ],
+   "conecta": [
+    "18",
+    "6"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ok",
+     "Tornillo de la leva 7 N·m: manual de taller Crypton FI 115, cap. 6 «Rueda trasera y freno», p. 6-21."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ok"
+   }
+  },
+  "6": {
+   "nombre": "Tuerca de la leva",
+   "cat": "TUERCA · 1 pieza",
+   "codigo": "95302-06600",
+   "que": "La tuerca que cierra el [[19|tornillo]] de la [[18|leva]].",
+   "sirve": "Mantiene apretada la leva.",
+   "sintomas": [
+    "La leva se mueve sobre el eje."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se pierde si no se aprieta."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Es barata: va nueva si se daña.",
+   "dif": "facil",
+   "cuando": "Revísala con el tornillo.",
+   "arrastra": [
+    "Sin tuerca → el [[19|tornillo]] se sale."
+   ],
+   "conecta": [
+    "19",
+    "18"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "26": {
+   "nombre": "Porta sprocket",
+   "cat": "EMBRAGUE DE MASA · 1 pieza",
+   "codigo": "5D9-F5366-00",
+   "que": "La pieza que lleva la [[32|corona]] atornillada y entra en el cubo del [[11|rin]] sobre los [[10|cauchos]].",
+   "sirve": "Pasa el giro de la [[28|cadena]] a la rueda.",
+   "sintomas": [
+    "La corona bambolea.",
+    "Golpe al acelerar."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se comen los asientos de los cauchos."
+    ],
+    [
+     "golpe",
+     "Se raja si los tornillos de la corona se aprietan chuecos."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se le cambian rodamiento y retén; rajado, va nuevo.",
+   "dif": "taller",
+   "cuando": "Revisa su juego cada vez que cambies el kit de arrastre.",
+   "arrastra": [
+    "Porta sprocket con juego → la corona se tuerce y la [[28|cadena]] se sale."
+   ],
+   "conecta": [
+    "32",
+    "10",
+    "5",
+    "2",
+    "x5"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "25": {
+   "nombre": "Buje del porta sprocket",
+   "cat": "ESPACIADOR · 1 pieza",
+   "codigo": "90387-127Y0",
+   "que": "El tubo que va adentro del [[5|rodamiento]] del porta sprocket, por donde pasa el [[20|eje]].",
+   "sirve": "Aguanta el apriete del eje sin aplastar el rodamiento.",
+   "sintomas": [
+    "Rodamiento que se daña seguido."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se marca si el rodamiento giró flojo."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Marcado, va nuevo.",
+   "dif": "taller",
+   "cuando": "Revísalo cada vez que cambies el rodamiento.",
+   "arrastra": [
+    "Buje gastado → el [[5|rodamiento]] gira flojo sobre el eje."
+   ],
+   "conecta": [
+    "5",
+    "26",
+    "20"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "29": {
+   "nombre": "Retén del porta sprocket",
+   "cat": "SELLO ACEITE · 1 pieza",
+   "codigo": "93106-26815",
+   "que": "El retén del lado de afuera del [[26|porta sprocket]].",
+   "sirve": "Tapa el [[5|rodamiento]] contra el agua y el polvo.",
+   "sintomas": [
+    "Óxido o grasa sucia saliendo junto al eje."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El labio se reseca."
+    ],
+    [
+     "humedad",
+     "El lavado a presión lo atraviesa."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Un retén sacado no se vuelve a usar.",
+   "dif": "taller",
+   "cuando": "Cámbialo cada vez que cambies el rodamiento.",
+   "arrastra": [
+    "Retén roto → el agua oxida el [[5|rodamiento]]."
+   ],
+   "conecta": [
+    "5",
+    "26"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ok",
+     "Grasa en los labios del retén al armar: manual de taller Crypton FI 115, cap. 6 «Rueda trasera y freno», p. 6-22."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "5": {
+   "nombre": "Rodamiento del porta sprocket",
+   "cat": "COJINETE · 1 pieza",
+   "codigo": "93306-054YK",
+   "que": "El rodamiento sellado que va adentro del [[26|porta sprocket]].",
+   "sirve": "Deja girar el porta sprocket sobre el [[20|eje]] con la rueda.",
+   "sintomas": [
+    "La corona tiene juego de lado.",
+    "Zumbido del lado de la cadena."
+   ],
+   "fallas": [
+    [
+     "humedad",
+     "Entra agua si el retén está roto."
+    ],
+    [
+     "desgaste",
+     "Una cadena muy tensa lo carga de más."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Con juego no se repara: va nuevo.",
+   "dif": "taller",
+   "cuando": "Revisa el juego de la corona cada vez que ajustes la cadena.",
+   "arrastra": [
+    "Rodamiento con juego → la [[32|corona]] bambolea y la [[28|cadena]] se sale."
+   ],
+   "conecta": [
+    "26",
+    "29",
+    "25"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "32": {
+   "nombre": "Corona",
+   "cat": "CORONA (41T) · 1 pieza",
+   "codigo": "5D9-F5441-00",
+   "que": "El sprocket de 41 dientes atornillado al [[26|porta sprocket]].",
+   "sirve": "Recibe la [[28|cadena]] y mueve la rueda más despacio y con más fuerza que el piñón del motor.",
+   "sintomas": [
+    "La cadena salta al acelerar.",
+    "Dientes afilados o en gancho."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Una cadena estirada le afila los dientes."
+    ],
+    [
+     "maluso",
+     "Sin lubricar, se gasta en pocos miles de km."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Se cambia en juego con la cadena y el piñón.",
+   "dif": "media",
+   "cuando": "Revísala cada vez que ajustes la cadena.",
+   "arrastra": [
+    "Corona gastada → se come la [[28|cadena]] nueva en poco tiempo."
+   ],
+   "conecta": [
+    "28",
+    "26",
+    "2",
+    "4"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ok",
+     "41 dientes: catálogo, fig. 26."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "3": {
+   "nombre": "Arandelas de la corona",
+   "cat": "ARANDELA · 2 piezas",
+   "codigo": "1FD-F5412-00",
+   "que": "Las dos arandelas de seguro que van bajo las cabezas de los [[2|tornillos]], sobre el [[x24|espaciador]], una por cada par.",
+   "sirve": "Reparten el apriete de los [[2|tornillos]] sobre el [[x24|espaciador]] y no los dejan aflojar.",
+   "sintomas": [
+    "Tornillos flojos en la corona."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se dejan por fuera al cambiar la corona."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Son de seguro: el manual las pide nuevas cada vez que se sueltan.",
+   "dif": "media",
+   "cuando": "Ponlas nuevas cada vez que cambies la corona.",
+   "arrastra": [
+    "Arandela reusada → los [[2|tornillos]] se aflojan y la corona bambolea."
+   ],
+   "conecta": [
+    "32",
+    "2",
+    "x24"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "2": {
+   "nombre": "Tornillos de la corona",
+   "cat": "TORNILLO · 4 piezas",
+   "codigo": "90101-08847",
+   "que": "Los cuatro tornillos que pasan por el [[x24|espaciador]], la [[32|corona]] y el [[26|porta sprocket]].",
+   "sirve": "Sujetan la corona junto con sus [[4|tuercas]].",
+   "sintomas": [
+    "La corona se mueve sobre el porta sprocket."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretados sin cruz, tuercen la corona."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Con la rosca dañada, van nuevos.",
+   "dif": "media",
+   "cuando": "Revísalos cada vez que cambies la corona.",
+   "arrastra": [
+    "Tornillos flojos → la [[32|corona]] bambolea y la [[28|cadena]] se sale."
+   ],
+   "conecta": [
+    "32",
+    "4",
+    "26"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "4": {
+   "nombre": "Tuercas de la corona",
+   "cat": "TUERCA · 4 piezas",
+   "codigo": "90179-08826",
+   "que": "Las cuatro tuercas que cierran los [[2|tornillos]] de la [[32|corona]].",
+   "sirve": "Aprietan la corona contra el [[26|porta sprocket]].",
+   "sintomas": [
+    "La corona se mueve."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se aprietan sin cruz o sin torque."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Nuevas si la rosca se daña.",
+   "dif": "media",
+   "cuando": "Apriétalas en cruz cada vez que cambies la corona.",
+   "arrastra": [
+    "Tuercas flojas → la [[32|corona]] se tuerce."
+   ],
+   "conecta": [
+    "2",
+    "3",
+    "32"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "x24": {
+   "nombre": "Espaciador de la corona",
+   "cat": "ESPACIADOR · 1 pieza",
+   "codigo": "1FD-F5414-00",
+   "que": "La platina redonda que va por fuera de la [[32|corona]], debajo de las [[3|arandelas]] y las cabezas de los [[2|tornillos]]; sale al soltar la corona.",
+   "sirve": "Hace de asiento a las [[3|arandelas]] y reparte el apriete de los tornillos sobre la corona.",
+   "sintomas": [
+    "Los tornillos de la corona se aflojan."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se pierde al cambiar la corona."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Doblado o perdido, va nuevo: sin él los tornillos aprietan desparejo la corona.",
+   "dif": "media",
+   "cuando": "Revisa que esté cada vez que cambies la corona.",
+   "arrastra": [
+    "Sin espaciador → los [[2|tornillos]] aprietan directo sobre la corona y se aflojan."
+   ],
+   "conecta": [
+    "32",
+    "26"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ap",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "x25": {
+   "nombre": "Llanta trasera",
+   "cat": "NEUMATICO (80/90-17 M/C 44L) · 1 pieza",
+   "codigo": "94108-17864",
+   "que": "La cubierta 80/90-17 con labrado, montada en el [[11|rin]] con el [[x26|neumático]] adentro.",
+   "sirve": "Agarra el piso y lleva la fuerza de la rueda al pavimento.",
+   "sintomas": [
+    "La moto se va de lado en curva.",
+    "Labrado liso en el centro."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se gasta en el centro con los kilómetros."
+    ],
+    [
+     "maluso",
+     "Con poca presión se calienta y se raja de lado."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Se cambia cuando el labrado llega al indicador.",
+   "dif": "taller",
+   "cuando": "Revisa la presión en frío cada semana: 33 psi hasta 90 kg y 41 psi con más carga.",
+   "arrastra": [
+    "Llanta baja → se gasta de lado y la moto pierde agarre."
+   ],
+   "conecta": [
+    "x26",
+    "11"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ok",
+     "Medida 80/90-17: catálogo; presión 33 y 41 psi: manual del propietario Crypton FI."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ok"
+   }
+  },
+  "x26": {
+   "nombre": "Neumático",
+   "cat": "TUBO (2.75-17 TR4) · 1 pieza",
+   "codigo": "94227-17805",
+   "que": "La cámara 2.75-17 que va adentro de la [[x25|llanta]], con su válvula.",
+   "sirve": "Guarda el aire que sostiene la llanta.",
+   "sintomas": [
+    "La llanta se baja de un día para otro."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "Un hueco con poca presión la pellizca."
+    ],
+    [
+     "edad",
+     "Se reseca junto a la válvula."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Un pinchazo pequeño se parcha; rajada en la válvula, va nueva.",
+   "dif": "taller",
+   "cuando": "Revísala cada vez que la llanta pierda aire.",
+   "arrastra": [
+    "Neumático con fuga → rodar bajo daña la [[x25|llanta]]."
+   ],
+   "conecta": [
+    "x25",
+    "11"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "20": {
+   "nombre": "Eje de la rueda trasera",
+   "cat": "EJE DE RUEDA · 1 pieza",
+   "codigo": "1FD-F5381-10",
+   "que": "La varilla de acero que atraviesa los [[x32|tensores]], los bujes, la rueda y el [[16|plato del freno]].",
+   "sirve": "Sostiene la rueda en el basculante y, con los tensores, deja ajustar la cadena.",
+   "sintomas": [
+    "La rueda tiene juego aunque los rodamientos estén bien."
+   ],
+   "fallas": [
+    [
+     "humedad",
+     "Sin grasa se oxida y se pega."
+    ],
+    [
+     "golpe",
+     "Se dobla en una caída."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Doblado no se endereza: va nuevo.",
+   "dif": "media",
+   "cuando": "Engrásalo cada vez que saques la rueda.",
+   "arrastra": [
+    "Eje doblado → la rueda va cruzada y gasta la [[28|cadena]]."
+   ],
+   "conecta": [
+    "22",
+    "12",
+    "27",
+    "x32",
+    "9"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ok",
+     "Grasa de litio en el eje: manual de taller Crypton FI 115, cap. 6 «Rueda trasera y freno», p. 6-22."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "22": {
+   "nombre": "Tuerca del eje",
+   "cat": "TUERCA AUTOBLOCANTE · 1 pieza",
+   "codigo": "90185-12804",
+   "que": "La tuerca autoblocante que cierra el [[20|eje]] trasero.",
+   "sirve": "Aprieta el eje para que la rueda no se mueva.",
+   "sintomas": [
+    "La rueda se corre al frenar."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretada sin torque o reusada muchas veces."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Es autoblocante: si ya gira suelta con la mano, va nueva.",
+   "dif": "media",
+   "cuando": "Apriétala a 60 N·m cada vez que ajustes la cadena.",
+   "arrastra": [
+    "Tuerca floja → el [[20|eje]] se corre y la cadena se suelta."
+   ],
+   "conecta": [
+    "20",
+    "21",
+    "x32"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ok",
+     "Torque 60 N·m: manual de taller Crypton FI 115, cap. 6 «Rueda trasera y freno», p. 6-23."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ok"
+   }
+  },
+  "21": {
+   "nombre": "Arandela del eje",
+   "cat": "ARANDELA PLANA · 1 pieza",
+   "codigo": "90201-12823",
+   "que": "La arandela plana bajo la [[22|tuerca del eje]].",
+   "sirve": "Reparte el apriete sobre el [[x32|tensor]].",
+   "sintomas": [
+    "El tensor se marca con la tuerca."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se pierde al sacar la rueda."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Es barata: nueva si se dobla.",
+   "dif": "facil",
+   "cuando": "Revisa que esté cada vez que saques la rueda.",
+   "arrastra": [
+    "Sin arandela → la [[22|tuerca]] se come el tensor."
+   ],
+   "conecta": [
+    "22",
+    "x32"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "12": {
+   "nombre": "Buje izquierdo",
+   "cat": "COLLAR DE RUEDA · 1 pieza",
+   "codigo": "5D9-F5383-00",
+   "que": "El collar del lado de la cadena, entre el [[x32|tensor]] y el [[26|porta sprocket]].",
+   "sirve": "Centra la rueda en el basculante.",
+   "sintomas": [
+    "La corona queda corrida y la cadena roza."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se cambia de lado con el otro buje."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Marcado, va nuevo.",
+   "dif": "facil",
+   "cuando": "Anota su lado cada vez que saques la rueda.",
+   "arrastra": [
+    "Bujes cambiados de lado → la [[28|cadena]] trabaja torcida."
+   ],
+   "conecta": [
+    "20",
+    "26",
+    "27"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "27": {
+   "nombre": "Buje derecho",
+   "cat": "COLLAR DE RUEDA · 1 pieza",
+   "codigo": "1FD-F5377-00",
+   "que": "El collar del lado del freno, entre el basculante y el [[16|plato]].",
+   "sirve": "Centra la rueda del lado del freno.",
+   "sintomas": [
+    "El plato roza el basculante."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se cambia de lado con el otro buje."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Marcado, va nuevo.",
+   "dif": "facil",
+   "cuando": "Anota su lado cada vez que saques la rueda.",
+   "arrastra": [
+    "Buje fuera de lugar → la rueda queda corrida."
+   ],
+   "conecta": [
+    "20",
+    "16",
+    "12"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "x32": {
+   "nombre": "Tensores de la cadena",
+   "cat": "TIRADOR DE CADENA 2 · 2 piezas",
+   "codigo": "5LM-F5389-00",
+   "que": "Las dos platinas en las puntas del basculante, con su perno de ajuste y la escala de marcas.",
+   "sirve": "Corren el [[20|eje]] hacia atrás para dar el juego de la [[28|cadena]] y dejan la rueda en línea.",
+   "sintomas": [
+    "Las marcas de los dos lados no coinciden.",
+    "Ya no alcanzan a tensar la cadena."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se corre uno más que el otro."
+    ],
+    [
+     "desgaste",
+     "Con la cadena estirada llegan al tope."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se ajustan; con la rosca dañada, van nuevos.",
+   "dif": "facil",
+   "cuando": "Ajústalos cada vez que la holgura pase de 40 mm.",
+   "arrastra": [
+    "Tensores desiguales → el [[20|eje]] queda cruzado y la [[28|cadena]] se sale."
+   ],
+   "conecta": [
+    "20",
+    "x33",
+    "x34",
+    "28"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ok",
+     "Holgura de la cadena 30–40 mm: manual de taller, p. 6-70."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "x33": {
+   "nombre": "Contratuercas de los tensores",
+   "cat": "TUERCA · 2 piezas",
+   "codigo": "95302-06600",
+   "que": "Las tuercas hexagonales de afuera, en el perno de cada [[x32|tensor]]: frenan a las [[x34|tuercas de ajuste]].",
+   "sirve": "Impiden que el tensor se afloje con la vibración.",
+   "sintomas": [
+    "El juego de la cadena cambia solo."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se olvida apretarlas después de ajustar."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Nuevas si la rosca se daña. Apriétalas a 7 N·m (manual de taller, p. 6-15).",
+   "dif": "facil",
+   "cuando": "Apriétalas a 7 N·m cada vez que tenses la cadena.",
+   "arrastra": [
+    "Contratuerca floja → el [[x32|tensor]] se mueve con la vibración."
+   ],
+   "conecta": [
+    "x34",
+    "x32"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ap",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "x34": {
+   "nombre": "Tuercas de ajuste de los tensores",
+   "cat": "TUERCA · 2 piezas",
+   "codigo": "90170-06809",
+   "que": "Las tuercas especiales de adentro, contra el basculante, en el perno de cada [[x32|tensor]]: con ellas corres el eje.",
+   "sirve": "Fijan la posición del tensor y con ella el juego de la cadena.",
+   "sintomas": [
+    "El juego de la cadena cambia solo."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se pasa la rosca por girar con la tuerca del eje apretada."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Con la rosca pasada, van nuevas.",
+   "dif": "facil",
+   "cuando": "Ajústalas cada vez que tenses la cadena.",
+   "arrastra": [
+    "Tuerca pasada → el [[x32|tensor]] se corre y la cadena se afloja."
+   ],
+   "conecta": [
+    "x32",
+    "x33"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ap",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "28": {
+   "nombre": "Cadena",
+   "cat": "CADENA (RK 420SBZ1 - 106L) · 1 pieza",
+   "codigo": "9X568-C4105",
+   "que": "La cadena RK 420SBZ1 de 106 eslabones que une el piñón del motor con la [[32|corona]].",
+   "sirve": "Lleva la fuerza del motor a la rueda.",
+   "sintomas": [
+    "Ruido de cadena seca.",
+    "Golpea la caja de la cadena al soltar el acelerador.",
+    "Juego de más de 40 mm."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se estira con los kilómetros."
+    ],
+    [
+     "maluso",
+     "Sin lubricar se oxida y se pega."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Estirada no se recorta: se cambia en juego con corona y piñón.",
+   "dif": "facil",
+   "cuando": "Lubrícala cada 600 km y revisa que tenga 30–40 mm de juego.",
+   "arrastra": [
+    "Cadena estirada → afila los dientes de la [[32|corona]]."
+   ],
+   "conecta": [
+    "32",
+    "x32",
+    "26"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ok",
+     "Holgura 30–40 mm: manual de taller, p. 6-70, y manual del propietario."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ok"
+   }
+  },
+  "x36": {
+   "nombre": "Barra de torsión del freno",
+   "cat": "BARRA TENSORA · 1 pieza",
+   "codigo": "BF2-F5371-00",
+   "que": "La platina que une el [[16|plato del freno]] con el basculante.",
+   "sirve": "No deja que el plato gire con la rueda cuando las [[14|bandas]] frenan.",
+   "sintomas": [
+    "Golpe seco en la rueda trasera al frenar.",
+    "La rueda trasera se traba de golpe al frenar."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se monta sin chaveta y la tuerca se cae."
+    ],
+    [
+     "golpe",
+     "Se dobla con una piedra."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Doblada o con los huecos ovalados, va nueva.",
+   "dif": "media",
+   "cuando": "Revisa pernos y chavetas cada vez que saques la rueda.",
+   "arrastra": [
+    "Barra suelta → el [[16|plato]] gira con la rueda y la frena de golpe."
+   ],
+   "conecta": [
+    "16",
+    "x37",
+    "x41"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ok",
+     "Perno del lado del plato: 19 N·m: manual de taller Crypton FI 115, cap. 6 «Rueda trasera y freno», p. 6-22."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "x37": {
+   "nombre": "Perno de la barra (lado del plato)",
+   "cat": "PERNO · 1 pieza",
+   "codigo": "90109-08816",
+   "que": "El perno que une la [[x36|barra]] con el [[16|plato del freno]].",
+   "sirve": "Sujeta la barra al plato.",
+   "sintomas": [
+    "Golpe al frenar."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Sin chaveta, su tuerca se afloja."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Gastado o doblado, va nuevo.",
+   "dif": "facil",
+   "cuando": "Apriétalo a 19 N·m y con chaveta nueva cada vez que lo saques.",
+   "arrastra": [
+    "Perno suelto → la [[x36|barra]] se suelta."
+   ],
+   "conecta": [
+    "x36",
+    "x39",
+    "23"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ok",
+     "19 N·m: manual de taller Crypton FI 115, cap. 6 «Rueda trasera y freno», p. 6-22."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ok"
+   }
+  },
+  "x38": {
+   "nombre": "Arandelas de la barra",
+   "cat": "ARANDELA · 2 piezas",
+   "codigo": "92902-08200",
+   "que": "Las dos arandelas bajo las [[x39|tuercas]] de la barra, una en cada punta.",
+   "sirve": "Reparten el apriete sobre la [[x36|barra]].",
+   "sintomas": [
+    "La barra se marca con la tuerca."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se pierden al desarmar."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Son baratas: nuevas si se doblan.",
+   "dif": "facil",
+   "cuando": "Revisa que estén cada vez que saques la barra.",
+   "arrastra": [
+    "Sin arandela → la [[x39|tuerca]] se afloja."
+   ],
+   "conecta": [
+    "x39",
+    "x36"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "x39": {
+   "nombre": "Tuercas de la barra",
+   "cat": "TUERCA · 2 piezas",
+   "codigo": "95302-08600",
+   "que": "Las dos tuercas de los pernos de la [[x36|barra]], frenadas con [[23|chaveta]].",
+   "sirve": "Cierran los pernos de la barra.",
+   "sintomas": [
+    "Golpe al frenar."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Sin chaveta se aflojan."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Nuevas si la rosca se daña.",
+   "dif": "facil",
+   "cuando": "Revísalas cada vez que saques la rueda.",
+   "arrastra": [
+    "Tuerca perdida → la [[x36|barra]] se suelta."
+   ],
+   "conecta": [
+    "x37",
+    "x41",
+    "23"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "23": {
+   "nombre": "Chavetas de la barra",
+   "cat": "CHAVETA · 2 piezas",
+   "codigo": "91402-20012",
+   "que": "Los pasadores partidos que atraviesan los pernos de la [[x36|barra]] por encima de la [[x39|tuerca]].",
+   "sirve": "Impiden que la tuerca se salga aunque se afloje.",
+   "sintomas": [
+    "Chaveta ausente al revisar."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se reusan y se parten."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Siempre nuevas: las chavetas dobladas ya no se reusan.",
+   "dif": "facil",
+   "cuando": "Ponlas nuevas cada vez que saques la barra.",
+   "arrastra": [
+    "Sin chaveta → la [[x39|tuerca]] se cae y la barra se suelta."
+   ],
+   "conecta": [
+    "x39",
+    "x37",
+    "x41"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "x41": {
+   "nombre": "Perno de la barra (lado del basculante)",
+   "cat": "PERNO · 1 pieza",
+   "codigo": "90109-08849",
+   "que": "El perno que une la [[x36|barra]] con el basculante.",
+   "sirve": "Sujeta la barra al basculante.",
+   "sintomas": [
+    "Golpe al frenar."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Sin chaveta, su tuerca se afloja."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Gastado o doblado, va nuevo.",
+   "dif": "facil",
+   "cuando": "Revísalo con chaveta nueva cada vez que saques la barra.",
+   "arrastra": [
+    "Perno suelto → la [[x36|barra]] se suelta."
+   ],
+   "conecta": [
+    "x36",
+    "x39",
+    "23"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  }
+ },
+ "cadenas": [
+  {
+   "t": "Cadena sin lubricar",
+   "p": [
+    [
+     "28",
+     "Seca, la cadena se estira y su juego pasa de 40 mm."
+    ],
+    [
+     "x32",
+     "Corres los tensores hasta que ya no alcanzan."
+    ],
+    [
+     "32",
+     "Con la cadena estirada, los dientes de la corona se afilan y la cadena salta."
+    ],
+    [
+     "10",
+     "Los tirones de la cadena floja rompen los cauchos."
+    ]
+   ]
+  },
+  {
+   "t": "Tensores desiguales",
+   "p": [
+    [
+     "x32",
+     "Corres uno de los tensores más que el otro."
+    ],
+    [
+     "20",
+     "El eje queda cruzado y la rueda no va en línea con el piñón."
+    ],
+    [
+     "28",
+     "La cadena se come los costados de la corona y se puede salir."
+    ],
+    [
+     "5",
+     "El rodamiento del porta sprocket recibe carga de lado y toma juego."
+    ]
+   ]
+  },
+  {
+   "t": "Barra de torsión sin chaveta",
+   "p": [
+    [
+     "23",
+     "Montas la tuerca sin chaveta o reusas una partida."
+    ],
+    [
+     "x39",
+     "La vibración afloja la tuerca hasta que se cae."
+    ],
+    [
+     "x36",
+     "La barra queda suelta del plato."
+    ],
+    [
+     "16",
+     "Al frenar, el plato gira con la rueda y el freno se traba de golpe."
+    ]
+   ]
+  }
+ ],
+ "cuando": [
+  {
+   "que": "Cadena lubricar",
+   "cuando": "Cada <b>600 km</b>.",
+   "fuente": "Manual del propietario Yamaha Crypton FI (T115FL-5, códigos BF2), copia entregada por el usuario, cuadro de mantenimiento, fila 12 'Cadena de transmisión'; consultado el 14-nov-2026; TallerYa unifica la lubricación de la cadena a 600 km para todas las líneas (decisión del 15-nov-2026) <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "cadena-lubricar"
+  },
+  {
+   "que": "Revisar el juego de la cadena",
+   "cuando": "Cada vez que la lubricas: <b>30–40 mm</b> en el centro del tramo de abajo, con la moto en el gato.",
+   "fuente": "Holgura: manual de taller, p. 6-70; frecuencia: práctica de taller. <span class=\"esq-s-ap\">Aprox.</span>"
+  },
+  {
+   "que": "Presión de la llanta trasera",
+   "cuando": "Cada semana, en frío: <b>33 psi</b> hasta 90 kg y <b>41 psi</b> con más carga.",
+   "fuente": "Manual del propietario Crypton FI, sección «Neumáticos». <span class=\"esq-s-ok\">Seguro</span>"
+  },
+  {
+   "que": "Revisar las bandas del freno",
+   "cuando": "Mira el <b>indicador de desgaste</b> con el pedal pisado en cada mantenimiento; forro mínimo <b>2,0 mm</b>.",
+   "fuente": "Límite: manual de taller, p. 6-20; frecuencia: práctica de taller. <span class=\"esq-s-ap\">Aprox.</span>"
+  }
+ ],
+ "sujeta": {
+  "23a": [
+   "x39a"
+  ],
+  "x39a": [
+   "x37"
+  ],
+  "x37": [
+   "x36"
+  ],
+  "x33": [
+   "x34"
+  ],
+  "22": [
+   "21",
+   "20"
+  ],
+  "20": [
+   "12",
+   "27",
+   "26",
+   "16",
+   "x32a",
+   "x32b"
+  ],
+  "23b": [
+   "x39b"
+  ],
+  "x39b": [
+   "x41"
+  ],
+  "x41": [
+   "x36"
+  ],
+  "6": [
+   "19"
+  ],
+  "19": [
+   "18"
+  ],
+  "18": [
+   "24",
+   "15"
+  ],
+  "13": [
+   "14"
+  ],
+  "x10": [
+   "14"
+  ],
+  "4": [
+   "3",
+   "2",
+   "32"
+  ],
+  "26": [
+   "25",
+   "5",
+   "29"
+  ],
+  "29": [
+   "5"
+  ]
+ },
+ "v2": {
+  "grupos": [
+   {
+    "id": "eje",
+    "nombre": "Eje y tensores",
+    "corto": "Eje",
+    "piezas": [
+     "20",
+     "12",
+     "27",
+     "x32a",
+     "x32b"
+    ],
+    "torn": [
+     {
+      "nombre": "Tuerca y arandela del eje",
+      "corto": "Tuerca",
+      "ids": [
+       "22",
+       "21"
+      ],
+      "cant": 2
+     },
+     {
+      "nombre": "Tuercas de los tensores",
+      "corto": "Tuercas",
+      "ids": [
+       "x33",
+       "x34"
+      ],
+      "cant": 4
+     }
+    ],
+    "pasos": [
+     1
+    ],
+    "marca": [
+     430,
+     330
+    ]
+   },
+   {
+    "id": "barra",
+    "nombre": "Barra de torsión del freno",
+    "corto": "Barra",
+    "piezas": [
+     "x36"
+    ],
+    "torn": [
+     {
+      "nombre": "Pernos de la barra",
+      "corto": "Pernos",
+      "ids": [
+       "x37",
+       "x41"
+      ],
+      "cant": 2
+     },
+     {
+      "nombre": "Arandelas, tuercas y chavetas de la barra",
+      "corto": "Tuercas",
+      "ids": [
+       "x38a",
+       "x39a",
+       "23a",
+       "x38b",
+       "x39b",
+       "23b"
+      ],
+      "cant": 6
+     }
+    ],
+    "pasos": [
+     0,
+     2
+    ],
+    "marca": [
+     560,
+     440
+    ]
+   },
+   {
+    "id": "arrastre",
+    "nombre": "Cadena, corona y porta sprocket",
+    "corto": "Arrastre",
+    "piezas": [
+     "28",
+     "32",
+     "26",
+     "x5",
+     "10",
+     "x24",
+     "25",
+     "5",
+     "29"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillos, tuercas y arandelas de la corona",
+      "corto": "Tornillería",
+      "ids": [
+       "2",
+       "4",
+       "3"
+      ],
+      "cant": 10
+     }
+    ],
+    "pasos": [
+     1,
+     4,
+     5
+    ],
+    "marca": [
+     330,
+     170
+    ]
+   },
+   {
+    "id": "freno",
+    "nombre": "Freno de tambor",
+    "corto": "Freno",
+    "piezas": [
+     "16",
+     "14",
+     "13",
+     "x10",
+     "18",
+     "24",
+     "15"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillo y tuerca de la leva",
+      "corto": "Tornillo",
+      "ids": [
+       "19",
+       "6"
+      ],
+      "cant": 2
+     }
+    ],
+    "pasos": [
+     3
+    ],
+    "marca": [
+     690,
+     150
+    ]
+   },
+   {
+    "id": "rueda",
+    "nombre": "Rueda, llanta y rodamientos",
+    "corto": "Rueda",
+    "piezas": [
+     "11",
+     "x25",
+     "x26",
+     "30",
+     "31",
+     "9"
+    ],
+    "torn": [],
+    "pasos": [
+     6
+    ],
+    "marca": [
+     680,
+     380
+    ]
+   }
+  ],
+  "con3d": [
+   "26",
+   "11"
+  ],
+  "toqueExtra": [],
+  "inicio": "Piezas de la rueda trasera"
+ },
+ "contexto": [
+  {
+   "arte": "arteTijera",
+   "alPrincipio": true
+  }
+ ],
+ "kits": {},
+ "pendientes": [
+  "Paso 2: el manual (p. 6-17) saca con la varilla un resorte de compresión y un pasador de la leva; no caben en el paso (250 caracteres): llevarlos a la ficha que corresponda."
+ ],
+ "hermana": "crypton-rueda-trasera",
+ "remapeo": {
+  "desde": "crypton-rueda-trasera",
+  "mapa": {
+   "22": "2",
+   "21": "3",
+   "23": "4",
+   "19": "5",
+   "15": "6",
+   "2": "9",
+   "6": "10",
+   "1": "11",
+   "30": "12",
+   "9": "13",
+   "8": "14",
+   "13": "15",
+   "7": "16",
+   "11": "18",
+   "14": "19",
+   "27": "20",
+   "29": "21",
+   "28": "22",
+   "40": "23",
+   "12": "24",
+   "17": "25",
+   "16": "26",
+   "31": "27",
+   "35": "28",
+   "18": "29",
+   "3": "30",
+   "4": "31",
+   "20": "32",
+   "5": "x5",
+   "10": "x10",
+   "24": "x24",
+   "25": "x25",
+   "26": "x26",
+   "32": "x32",
+   "33": "x33",
+   "34": "x34",
+   "36": "x36",
+   "37": "x37",
+   "38": "x38",
+   "39": "x39",
+   "41": "x41"
+  }
+ }
+}

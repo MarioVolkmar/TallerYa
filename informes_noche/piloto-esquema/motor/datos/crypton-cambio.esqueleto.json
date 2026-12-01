@@ -1,0 +1,896 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · lámina 14",
+  "titulo": "Leva de cambio & horquilla · crypton-bf24",
+  "aviso": "Prototipo local. Dibujos propios."
+ },
+ "visor": {
+  "titulo": "Leva de cambio & horquilla",
+  "sub": "Lámina 14 · 12 piezas"
+ },
+ "textos": {
+  "pestanasAria": "Vistas de la lámina",
+  "laminaAria": "Dibujo de la lámina 14",
+  "introFunciona": "",
+  "introCadenas": "",
+  "introCuando": ""
+ },
+ "pie": "",
+ "encuadreArmado": [
+  0,
+  0,
+  900,
+  700
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 470 560",
+  "vbEscritorio": "0 0 900 320",
+  "pasos": []
+ },
+ "fuentes": {
+  "seguro": [],
+  "aproximado": [],
+  "lista": []
+ },
+ "comun": {
+  "atras": [
+   0.5,
+   -0.32
+  ],
+  "colores": {}
+ },
+ "lamina": "crypton-cambio",
+ "moto": "crypton-bf24",
+ "figura": 14,
+ "catalogo": "crypton-bf24",
+ "intervalos": "yamaha_crypton_fi_115",
+ "arte": "crypton-cambio",
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12"
+ ],
+ "nombres": {
+  "1": "Shift Cam Assy",
+  "2": "Segment",
+  "3": "Tornillo de reglaje",
+  "4": "Pasador guía",
+  "5": "Point, Neutral",
+  "6": "Resorte de compresion (segment)",
+  "7": "Shift Lever Assy",
+  "8": "Resorte de torsion",
+  "9": "Bar, Shift Fork Guide",
+  "10": "Resorte de compresion (bar, shift fork guide)",
+  "11": "Fork, Shift (bar, shift fork guide)",
+  "12": "Fork, Shift (bar, shift fork guide, otro)"
+ },
+ "ordenChips": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12"
+ ],
+ "ocultas": [],
+ "piezas": [
+  {
+   "id": "1",
+   "n": "1",
+   "anc": [
+    70,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "anc": [
+    210,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "anc": [
+    270,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 10,
+    "largo": 40,
+    "d": 10,
+    "x": 270,
+    "y": 145
+   }
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "anc": [
+    210,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "pasador",
+   "p": {
+    "r": 4,
+    "largo": 28,
+    "x": 210,
+    "y": 200
+   }
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "anc": [
+    270,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "anc": [
+    210,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "resorte",
+   "p": {
+    "r": 9,
+    "largo": 36,
+    "x": 210,
+    "y": 145
+   }
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "anc": [
+    350,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "anc": [
+    410,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "resorte",
+   "p": {
+    "r": 9,
+    "largo": 36,
+    "x": 410,
+    "y": 90
+   }
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "anc": [
+    490,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "anc": [
+    550,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "resorte",
+   "p": {
+    "r": 9,
+    "largo": 36,
+    "x": 550,
+    "y": 90
+   }
+  },
+  {
+   "id": "11",
+   "n": "11",
+   "anc": [
+    490,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "12",
+   "n": "12",
+   "anc": [
+    550,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  }
+ ],
+ "pasos": [
+  {
+   "t": "<b>Shift Cam Assy.</b> (texto del paso)",
+   "m": {
+    "1": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Segment.</b> (texto del paso)",
+   "m": {
+    "2": [
+     0,
+     0
+    ],
+    "5": [
+     0,
+     0
+    ],
+    "6": [
+     0,
+     0
+    ],
+    "3": [
+     0,
+     0
+    ],
+    "4": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Shift Lever Assy.</b> (texto del paso)",
+   "m": {
+    "7": [
+     0,
+     0
+    ],
+    "8": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Bar, Shift Fork Guide.</b> (texto del paso)",
+   "m": {
+    "9": [
+     0,
+     0
+    ],
+    "10": [
+     0,
+     0
+    ],
+    "11": [
+     0,
+     0
+    ],
+    "12": [
+     0,
+     0
+    ]
+   }
+  }
+ ],
+ "textoArmado": "",
+ "fichas": {
+  "1": {
+   "nombre": "Shift Cam Assy",
+   "cat": "LEVA DEL CAMBIO COMPLETA · 1 pieza",
+   "que": "El conjunto del shift Cam Assy.",
+   "sirve": "(Escribe para qué sirve este conjunto en una o dos frases.)",
+   "sintomas": [
+    "(Señales propias de este conjunto.)"
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "(Por qué se daña.)"
+    ]
+   ],
+   "decision": "repara",
+   "porque": "(Qué se cambia por separado y cuándo va el conjunto completo.)",
+   "dif": "taller",
+   "cuando": "(Cuándo revisarlo.)",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 14."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "1FD-E8540-00"
+  },
+  "2": {
+   "nombre": "Segment",
+   "cat": "SEGMENTO DE RETENCION · 1 pieza",
+   "que": "El conjunto del segment.",
+   "sirve": "(Escribe para qué sirve este conjunto en una o dos frases.)",
+   "sintomas": [
+    "(Señales propias de este conjunto.)"
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "(Por qué se daña.)"
+    ]
+   ],
+   "decision": "repara",
+   "porque": "(Qué se cambia por separado y cuándo va el conjunto completo.)",
+   "dif": "taller",
+   "cuando": "(Cuándo revisarlo.)",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 14."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "2SU-E8185-00"
+  },
+  "3": {
+   "nombre": "Tornillo de reglaje",
+   "cat": "TORNILLO DE REGLAJE · 1 pieza",
+   "que": "Los tornillos que sujetan el segment.",
+   "sirve": "Mantienen la pieza firme y en su sitio, con la presión justa.",
+   "sintomas": [
+    "Ves la pieza floja o con juego.",
+    "Un tornillo tiene la cabeza redondeada o le falta."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Si se aprietan de más, la rosca se estira o se barre; si quedan flojos, la pieza vibra y se suelta."
+    ],
+    [
+     "humedad",
+     "El óxido los pega y la cabeza se daña al soltarlos."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Si la rosca y la cabeza están sanas, se vuelven a poner. Si están barridos u oxidados, van nuevos. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
+   "dif": "facil",
+   "cuando": "Revísalos cuando desarmes el segment. Al armar, apriétalos en cruz y con el torque del manual de servicio: no a ojo.",
+   "arrastra": [
+    "Tornillo flojo → la pieza vibra y se daña la rosca de su base."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 14."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "90149-06159"
+  },
+  "4": {
+   "nombre": "Pasador guía",
+   "cat": "PASADOR DE CLAVIJA · 2 piezas",
+   "que": "El conjunto del segment.",
+   "sirve": "(Escribe para qué sirve este conjunto en una o dos frases.)",
+   "sintomas": [
+    "(Señales propias de este conjunto.)"
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "(Por qué se daña.)"
+    ]
+   ],
+   "decision": "repara",
+   "porque": "(Qué se cambia por separado y cuándo va el conjunto completo.)",
+   "dif": "taller",
+   "cuando": "(Cuándo revisarlo.)",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 14."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "93604-12831"
+  },
+  "5": {
+   "nombre": "Point, Neutral",
+   "cat": "PUNTO MUERTO · 1 pieza",
+   "que": "El conjunto del segment.",
+   "sirve": "(Escribe para qué sirve este conjunto en una o dos frases.)",
+   "sintomas": [
+    "(Señales propias de este conjunto.)"
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "(Por qué se daña.)"
+    ]
+   ],
+   "decision": "repara",
+   "porque": "(Qué se cambia por separado y cuándo va el conjunto completo.)",
+   "dif": "taller",
+   "cuando": "(Cuándo revisarlo.)",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 14."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "5TP-E8542-00"
+  },
+  "6": {
+   "nombre": "Resorte de compresion (segment)",
+   "cat": "RESORTE DE COMPRESION · 1 pieza",
+   "que": "El resorte que va en el segment.",
+   "sirve": "Empuja la pieza a su posición y la regresa cuando sueltas.",
+   "sintomas": [
+    "La pieza no vuelve sola o vuelve despacio.",
+    "El resorte está más corto, oxidado o roto."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Con los años pierde fuerza (se vence)."
+    ],
+    [
+     "humedad",
+     "El óxido lo debilita y lo puede partir."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Un resorte vencido no recupera su fuerza: va nuevo.",
+   "dif": "taller",
+   "cuando": "Revísalo cada vez que desarmes el segment.",
+   "arrastra": [
+    "Resorte vencido → la pieza no regresa a su sitio."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 14."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "90501-06022"
+  },
+  "7": {
+   "nombre": "Shift Lever Assy",
+   "cat": "PALANCA DE SELECTOR COMPLETO · 1 pieza",
+   "que": "El conjunto del shift Lever Assy.",
+   "sirve": "(Escribe para qué sirve este conjunto en una o dos frases.)",
+   "sintomas": [
+    "(Señales propias de este conjunto.)"
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "(Por qué se daña.)"
+    ]
+   ],
+   "decision": "repara",
+   "porque": "(Qué se cambia por separado y cuándo va el conjunto completo.)",
+   "dif": "taller",
+   "cuando": "(Cuándo revisarlo.)",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 14."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "1JD-E8120-11"
+  },
+  "8": {
+   "nombre": "Resorte de torsion",
+   "cat": "RESORTE DE TORSION · 1 pieza",
+   "que": "El resorte que va en el shift Lever Assy.",
+   "sirve": "Empuja la pieza a su posición y la regresa cuando sueltas.",
+   "sintomas": [
+    "La pieza no vuelve sola o vuelve despacio.",
+    "El resorte está más corto, oxidado o roto."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Con los años pierde fuerza (se vence)."
+    ],
+    [
+     "humedad",
+     "El óxido lo debilita y lo puede partir."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Un resorte vencido no recupera su fuerza: va nuevo.",
+   "dif": "taller",
+   "cuando": "Revísalo cada vez que desarmes el shift Lever Assy.",
+   "arrastra": [
+    "Resorte vencido → la pieza no regresa a su sitio."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 14."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "90508-26815"
+  },
+  "9": {
+   "nombre": "Bar, Shift Fork Guide",
+   "cat": "BARRA GUIA HORQ. CAMBIO 1 · 1 pieza",
+   "que": "El conjunto del bar, Shift Fork Guide.",
+   "sirve": "(Escribe para qué sirve este conjunto en una o dos frases.)",
+   "sintomas": [
+    "(Señales propias de este conjunto.)"
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "(Por qué se daña.)"
+    ]
+   ],
+   "decision": "repara",
+   "porque": "(Qué se cambia por separado y cuándo va el conjunto completo.)",
+   "dif": "taller",
+   "cuando": "(Cuándo revisarlo.)",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 14."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "5D9-E8531-00"
+  },
+  "10": {
+   "nombre": "Resorte de compresion (bar, shift fork guide)",
+   "cat": "RESORTE DE COMPRESION · 2 piezas",
+   "que": "El resorte que va en el bar, Shift Fork Guide.",
+   "sirve": "Empuja la pieza a su posición y la regresa cuando sueltas.",
+   "sintomas": [
+    "La pieza no vuelve sola o vuelve despacio.",
+    "El resorte está más corto, oxidado o roto."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Con los años pierde fuerza (se vence)."
+    ],
+    [
+     "humedad",
+     "El óxido lo debilita y lo puede partir."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Un resorte vencido no recupera su fuerza: va nuevo.",
+   "dif": "taller",
+   "cuando": "Revísalo cada vez que desarmes el bar, Shift Fork Guide.",
+   "arrastra": [
+    "Resorte vencido → la pieza no regresa a su sitio."
+   ],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 14."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "90501-06800"
+  },
+  "11": {
+   "nombre": "Fork, Shift (bar, shift fork guide)",
+   "cat": "HORQUILLA DEL CAMBIO 1 · 1 pieza",
+   "que": "El conjunto del bar, Shift Fork Guide.",
+   "sirve": "(Escribe para qué sirve este conjunto en una o dos frases.)",
+   "sintomas": [
+    "(Señales propias de este conjunto.)"
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "(Por qué se daña.)"
+    ]
+   ],
+   "decision": "repara",
+   "porque": "(Qué se cambia por separado y cuándo va el conjunto completo.)",
+   "dif": "taller",
+   "cuando": "(Cuándo revisarlo.)",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 14."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "5D9-E8511-00"
+  },
+  "12": {
+   "nombre": "Fork, Shift (bar, shift fork guide, otro)",
+   "cat": "HORQUILLA DEL CAMBIO 2 · 1 pieza",
+   "que": "El conjunto del bar, Shift Fork Guide.",
+   "sirve": "(Escribe para qué sirve este conjunto en una o dos frases.)",
+   "sintomas": [
+    "(Señales propias de este conjunto.)"
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "(Por qué se daña.)"
+    ]
+   ],
+   "decision": "repara",
+   "porque": "(Qué se cambia por separado y cuándo va el conjunto completo.)",
+   "dif": "taller",
+   "cuando": "(Cuándo revisarlo.)",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo crypton-bf24, fig. 14."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "5D9-E8512-00"
+  }
+ },
+ "cadenas": [],
+ "cuando": [],
+ "sujeta": {},
+ "v2": {
+  "grupos": [
+   {
+    "id": "shift-cam-assy",
+    "nombre": "Shift Cam Assy",
+    "piezas": [
+     "1"
+    ],
+    "torn": [],
+    "pasos": [
+     0
+    ]
+   },
+   {
+    "id": "segment",
+    "nombre": "Segment",
+    "piezas": [
+     "2",
+     "5",
+     "6"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillo de reglaje",
+      "corto": "Tornillo",
+      "ids": [
+       "3"
+      ],
+      "cant": 1
+     },
+     {
+      "nombre": "Pasador guías",
+      "corto": "Pasador",
+      "ids": [
+       "4"
+      ],
+      "cant": 2
+     }
+    ],
+    "pasos": [
+     1
+    ]
+   },
+   {
+    "id": "shift-lever-as",
+    "nombre": "Shift Lever Assy",
+    "piezas": [
+     "7",
+     "8"
+    ],
+    "torn": [],
+    "pasos": [
+     2
+    ]
+   },
+   {
+    "id": "bar-shift-fork",
+    "nombre": "Bar, Shift Fork Guide",
+    "piezas": [
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    "torn": [],
+    "pasos": [
+     3
+    ]
+   }
+  ],
+  "con3d": [],
+  "toqueExtra": [],
+  "inicio": "Piezas: leva de cambio & horquilla"
+ }
+}

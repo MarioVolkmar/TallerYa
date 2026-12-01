@@ -13,7 +13,7 @@
   "laminaAria": "Dibujo simplificado, visto desde arriba, de la tapa de la culata, la culata con la bujía y el cilindro de la NMAX 155. Cada grupo abre sus piezas.",
   "introFunciona": "Aquí se quema la mezcla: el pistón sube y baja en el cilindro, la culata abre y cierra las válvulas y la bujía da la chispa.",
   "introCadenas": "Una bujía vieja o un empaque cansado se notan primero al prender y al acelerar.",
-  "introCuando": "Lo que pide el manual para la bujía, las válvulas y el refrigerante, y cada cuánto."
+  "introCuando": "Plazos del manual de tu moto."
  },
  "pie": "TallerYa · piloto de esquema v2 · 16-nov-2026 · solo local",
  "encuadreArmado": [
@@ -1397,6 +1397,7 @@
    "nombre": "Culata",
    "cat": "CYLINDER HEAD ASSY · 1 pieza",
    "que": "La tapa de aluminio del cilindro: arriba guarda las válvulas y el árbol de levas, abajo forma la cámara donde se quema la mezcla, y por dentro pasa el refrigerante.",
+   "corto": "Cierra el cilindro, deja entrar la mezcla y salir los gases, y sostiene la bujía. Es la parte alta del motor, donde van las válvulas.",
    "sirve": "Cierra el cilindro, deja entrar la mezcla y salir los gases, y sostiene la [[20|bujía]].",
    "sintomas": [
     "Humo blanco y baja el refrigerante sin fugas por fuera.",
@@ -1446,10 +1447,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ok"
    },
@@ -1460,6 +1457,7 @@
    "nombre": "Guía de válvula",
    "cat": "GUIDE, VALVE 1 · 4 piezas",
    "que": "El tubito metálico metido a presión en la culata por donde corre el vástago de cada válvula; hay cuatro.",
+   "corto": "Mantiene la válvula derecha para que cierre bien sobre su asiento. Es un tubito metido a presión en la culata; si se gasta, el motor empieza a botar humo.",
    "sirve": "Mantiene la válvula centrada sobre su asiento para que cierre bien.",
    "sintomas": [
     "Humo azul al acelerar después de un rato en mínimo.",
@@ -1488,10 +1486,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1529,10 +1523,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1543,6 +1533,7 @@
    "nombre": "Tornillo de la culata",
    "cat": "BOLT, FLANGE DEEP RECESS · 1 pieza",
    "que": "Un tornillo con brida que va en la [[1|culata]] con su [[5|arandela de sello]].",
+   "corto": "Tapa un conducto que quedó de fábrica en la culata para que no se salga nada. Es un tornillo con arandela de sello puesto ahí mismo.",
    "sirve": "Tapa un conducto de fábrica de la culata; usa el mismo tornillo y la misma arandela que el drenaje del cilindro.",
    "sintomas": [
     "Humedad alrededor de la cabeza."
@@ -1571,10 +1562,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1585,6 +1572,7 @@
    "nombre": "Arandela de sello del tornillo",
    "cat": "GASKET · 1 pieza",
    "que": "La arandela que sella bajo el [[4|tornillo]] de la culata.",
+   "corto": "Se aplasta al apretar y sella para que no salga líquido. Es la arandela que va debajo de ese tornillo, en la culata o el cilindro.",
    "sirve": "Se aplasta al apretar y no deja salir líquido.",
    "sintomas": [
     "Humedad bajo la cabeza del tornillo."
@@ -1612,10 +1600,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1654,10 +1638,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1668,6 +1648,7 @@
    "nombre": "Tapa de la culata",
    "cat": "COVER, CYLINDER HEAD 1 · 1 pieza",
    "que": "La tapa de arriba de la [[1|culata]]: cubre el árbol de levas y los balancines y guarda el aceite que los lubrica.",
+   "corto": "Cierra la parte de arriba del motor y guarda el aceite que lubrica las levas y los balancines. Es la tapa superior de la culata.",
    "sirve": "Encierra el aceite de la parte alta del motor y lleva el respiradero.",
    "sintomas": [
     "Aceite por la orilla de la tapa.",
@@ -1704,10 +1685,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ok"
    },
@@ -1718,6 +1695,7 @@
    "nombre": "Placa del respiradero",
    "cat": "PLATE, BREATHER · 1 pieza",
    "que": "Una placa metálica atornillada por dentro de la [[7|tapa]].",
+   "corto": "Separa el aceite de los gases antes de que salgan por el respiradero. Es una plaquita metálica atornillada por dentro de la tapa de la culata.",
    "sirve": "Hace de laberinto: separa el aceite de los gases antes de que salgan por el respiradero.",
    "sintomas": [
     "Aceite en la manguera del respiradero o en la caja del filtro."
@@ -1747,10 +1725,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1761,6 +1735,7 @@
    "nombre": "Empaque de la placa del respiradero",
    "cat": "GASKET, BREATHER COVER · 1 pieza",
    "que": "El empaque fino entre la [[8|placa del respiradero]] y la [[7|tapa]].",
+   "corto": "Sella la plaquita del respiradero para que el aceite no se vaya con los gases. Es un empaque fino entre esa placa y la tapa de la culata.",
    "sirve": "Sella la placa para que el aceite no se salte el laberinto.",
    "sintomas": [
     "Aceite en la manguera del respiradero."
@@ -1788,10 +1763,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1830,10 +1801,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1873,10 +1840,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1914,10 +1877,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1928,6 +1887,7 @@
    "nombre": "Varilla de la tapa",
    "cat": "ROD 1 · 1 pieza",
    "que": "Una varilla corta que atraviesa la [[7|tapa de la culata]], sellada por su [[14|retén]]. El catálogo no dice para qué sirve: confírmalo en el manual de servicio.",
+   "corto": "Atraviesa la tapa de la culata sin dejar salir aceite, con ayuda de su sello. Es una varilla corta; el catálogo no dice su función, confírmala en el manual.",
    "sirve": "Pasa a través de la tapa sin dejar salir el aceite.",
    "sintomas": [
     "Aceite alrededor de la varilla."
@@ -1956,10 +1916,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1970,6 +1926,7 @@
    "nombre": "Retén de la varilla",
    "cat": "OIL SEAL · 1 pieza",
    "que": "El retén de caucho alojado en la [[7|tapa]] alrededor de la [[13|varilla]].",
+   "corto": "Evita que se escape aceite por donde pasa la varilla de la tapa. Es un sello de caucho metido en la tapa de la culata, alrededor de ella.",
    "sirve": "Sella la varilla para que no salga aceite.",
    "sintomas": [
     "Aceite alrededor de la varilla."
@@ -1998,10 +1955,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2012,6 +1965,7 @@
    "nombre": "Empaque de la tapa de la culata",
    "cat": "GASKET, HEAD COVER 1 · 1 pieza",
    "que": "El empaque de caucho que va en el canal de la [[7|tapa]], entre ella y la [[1|culata]].",
+   "corto": "Evita que el aceite de la parte alta del motor se salga. Es un caucho metido en un canal, entre la tapa de la culata y la culata.",
    "sirve": "Sella la tapa para que el aceite de arriba no salga.",
    "sintomas": [
     "Aceite por la orilla de la tapa.",
@@ -2046,10 +2000,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2060,6 +2010,7 @@
    "nombre": "Tuerca de la culata",
    "cat": "NUT · 4 piezas",
    "que": "Las cuatro tuercas que aprietan la [[1|culata]] y el [[25|cilindro]] contra el cárter por los espárragos.",
+   "corto": "Aprietan parejo la culata y el cilindro contra el motor para que el empaque selle. Son cuatro tuercas en la punta de las varillas roscadas.",
    "sirve": "Aprietan parejo la culata sobre su [[21|empaque]].",
    "sintomas": [
     "Humo blanco o refrigerante que baja si quedaron flojas.",
@@ -2090,10 +2041,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2132,10 +2079,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2146,6 +2089,7 @@
    "nombre": "Espárrago largo del cilindro",
    "cat": "BOLT, STUD 1 · 2 piezas",
    "que": "Dos varillas roscadas largas fijas en el cárter que pasan por el [[25|cilindro]] y la [[1|culata]].",
+   "corto": "Mantienen apretado el cilindro y la culata cuando se ponen sus tuercas. Son dos varillas largas con rosca, fijas en el cárter, que los atraviesan.",
    "sirve": "Sostienen todo el conjunto apretado por las [[16|tuercas]].",
    "sintomas": [
     "Una tuerca que no aprieta o da vueltas sin parar."
@@ -2174,10 +2118,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2216,10 +2156,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2230,6 +2166,7 @@
    "nombre": "Bujía",
    "cat": "PLUG, SPARK (NGK CPR8EA) · 1 pieza",
    "que": "La pieza que hace la chispa dentro de la [[1|culata]]: un electrodo central aislado en cerámica y otro de masa, separados por una ranura. En esta moto es la NGK CPR8EA-9.",
+   "corto": "Hace la chispa que prende la mezcla y pone a trabajar el motor. Va enroscada en la culata; si falla, la moto cuesta prender o corre a tirones.",
    "sirve": "Enciende la mezcla en cada vuelta de trabajo del motor.",
    "sintomas": [
     "Le cuesta prender, sobre todo en frío.",
@@ -2276,9 +2213,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
     "fallas": "ap",
     "porque": "ok",
     "cuando": "ok"
@@ -2325,6 +2259,7 @@
    "nombre": "Empaque de culata",
    "cat": "GASKET, CYLINDER HEAD 1 · 1 pieza",
    "que": "El empaque metálico delgado entre la [[1|culata]] y el [[25|cilindro]], con el hueco del pistón y los pasos de agua y aceite.",
+   "corto": "Guarda la compresión y evita que se mezclen o se salgan refrigerante y aceite. Es una lámina metálica delgada entre la culata y el cilindro.",
    "sirve": "Sella la compresión, el refrigerante y el aceite entre las dos piezas.",
    "sintomas": [
     "Humo blanco con olor dulce por el escape.",
@@ -2365,10 +2300,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2407,10 +2338,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2450,10 +2377,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2492,10 +2415,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2506,6 +2425,7 @@
    "nombre": "Cilindro",
    "cat": "CYLINDER 1 · 1 pieza",
    "que": "El bloque de aluminio por donde sube y baja el pistón: no lleva camisa postiza, la pared del cilindro viene tratada de fábrica. Alrededor tiene la chaqueta por donde corre el refrigerante.",
+   "corto": "Guía el pistón y le pasa el calor al refrigerante para que no se recaliente. Es el bloque de aluminio del motor por donde el pistón sube y baja.",
    "sirve": "Guía el pistón y saca el calor de la combustión hacia el refrigerante.",
    "sintomas": [
     "Humo azul y gasta aceite.",
@@ -2558,10 +2478,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2680,6 +2596,7 @@
    "nombre": "Empaque de la base del cilindro",
    "cat": "GASKET, CYLINDER · 1 pieza",
    "que": "El empaque entre el [[25|cilindro]] y el cárter.",
+   "corto": "Evita que se salga aceite por la base del cilindro. Es un empaque delgado que va entre el cilindro y la parte baja del motor.",
    "sirve": "Sella el aceite de la base del cilindro.",
    "sintomas": [
     "Aceite en la unión del cilindro con el cárter."
@@ -2712,10 +2629,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2726,6 +2639,7 @@
    "nombre": "Tornillo de drenaje del refrigerante",
    "cat": "BOLT, FLANGE DEEP RECESS · 1 pieza",
    "que": "Un tornillo con brida abajo, en el costado del [[25|cilindro]], con su [[28|arandela de sello]]. Por su lugar en la lámina, es el drenaje de la chaqueta de agua.",
+   "corto": "Sirve para vaciar el refrigerante antes de abrir el motor o al cambiarlo. Es un tornillo con arandela que va abajo, en un costado del cilindro.",
    "sirve": "Por ahí se vacía el refrigerante del cilindro antes de abrir el motor o al cambiarlo.",
    "sintomas": [
     "Humedad alrededor del tornillo."
@@ -2758,10 +2672,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2772,6 +2682,7 @@
    "nombre": "Arandela del drenaje del refrigerante",
    "cat": "GASKET · 1 pieza",
    "que": "La arandela que sella bajo el [[27|tornillo de drenaje]] del cilindro.",
+   "corto": "Sella el tornillo con el que se vacía el refrigerante para que no gotee. Es la arandela que va debajo de él, en el cilindro.",
    "sirve": "Se aplasta al apretar y no deja salir líquido.",
    "sintomas": [
     "Humedad bajo la cabeza del tornillo."
@@ -2799,10 +2710,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2865,27 +2772,35 @@
  ],
  "cuando": [
   {
-   "que": "Bujía: cambiar",
-   "cuando": "Cada <b>10.000 km</b> o <b>12 meses</b>.",
+   "que": "Cambiar bujía",
+   "cuando": "<b>Cada 10.000 km o 12 meses</b>.",
    "fuente": "Plan de la NMAX en TallerYa = manual del propietario Yamaha NM-X 2022 (B6Y-F8199-S0), cuadro de mantenimiento (págs. 9-2 a 9-6) y págs. 9-10 y 9-11. <span class=\"esq-s-ok\">Seguro</span>",
-   "tarea": "bujia"
+   "tarea": "bujia",
+   "plazo": "Cada 10.000 km o 12 meses",
+   "detalle": ""
   },
   {
-   "que": "Bujía: revisar color y separación",
-   "cuando": "En cada servicio de <b>6.000 km</b>: separación de 0,8–0,9 mm.",
-   "fuente": "Plan de la NMAX en TallerYa y manual del propietario Yamaha NM-X 2022 (B6Y-F8199-S0), págs. 9-10 y 9-11. <span class=\"esq-s-ok\">Seguro</span>"
+   "que": "Revisar bujía",
+   "cuando": "<b>Cada 6.000 km</b>. Color y separación: 0,8-0,9 mm.",
+   "fuente": "Plan de la NMAX en TallerYa y manual del propietario Yamaha NM-X 2022 (B6Y-F8199-S0), págs. 9-10 y 9-11. <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "Cada 6.000 km",
+   "detalle": "Color y separación: 0,8-0,9 mm."
   },
   {
-   "que": "Holgura de válvulas",
-   "cuando": "A los <b>1.000 km</b> y después cada <b>6.000 km</b> o <b>6 meses</b>, con el motor frío, en el taller.",
+   "que": "Revisar holgura de válvulas",
+   "cuando": "<b>A los 1.000 km y luego cada 6.000 km o 6 meses</b>. Motor frío, en el taller.",
    "fuente": "Plan de la NMAX en TallerYa = manual del propietario Yamaha NM-X 2022 (B6Y-F8199-S0), cuadro de mantenimiento (págs. 9-2 a 9-6). <span class=\"esq-s-ok\">Seguro</span>",
-   "tarea": "valvulas"
+   "tarea": "valvulas",
+   "plazo": "A los 1.000 km y luego cada 6.000 km o 6 meses",
+   "detalle": "Motor frío, en el taller."
   },
   {
-   "que": "Refrigerante: cambiar",
-   "cuando": "Cada <b>24.000 km</b> o <b>2 años</b>. Nunca abras el radiador con el motor caliente.",
+   "que": "Cambiar refrigerante",
+   "cuando": "<b>Cada 24.000 km o 2 años</b>. Nunca abras el radiador caliente.",
    "fuente": "Plan de la NMAX en TallerYa = manual del propietario Yamaha NM-X 2022 (B6Y-F8199-S0), cuadro de mantenimiento (págs. 9-2 a 9-6) y págs. 9-16 y 9-37. <span class=\"esq-s-ok\">Seguro</span>",
-   "tarea": "refrigerante"
+   "tarea": "refrigerante",
+   "plazo": "Cada 24.000 km o 2 años",
+   "detalle": "Nunca abras el radiador caliente."
   }
  ],
  "sujeta": {

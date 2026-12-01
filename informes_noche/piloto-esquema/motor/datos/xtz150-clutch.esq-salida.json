@@ -1,0 +1,1682 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · lámina 12",
+  "titulo": "Embrague · xtz150-bbl1",
+  "aviso": "Prototipo local. Dibujos propios."
+ },
+ "visor": {
+  "titulo": "Embrague",
+  "sub": "Lámina 12 · 27 piezas"
+ },
+ "textos": {
+  "pestanasAria": "Vistas de la lámina",
+  "laminaAria": "Dibujo de la lámina 12",
+  "introFunciona": "",
+  "introCadenas": "",
+  "introCuando": ""
+ },
+ "pie": "",
+ "encuadreArmado": [
+  0,
+  0,
+  900,
+  700
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 470 560",
+  "vbEscritorio": "0 0 900 320",
+  "pasos": []
+ },
+ "fuentes": {
+  "seguro": [],
+  "aproximado": [],
+  "lista": []
+ },
+ "comun": {
+  "atras": [
+   0.5,
+   -0.32
+  ],
+  "colores": {}
+ },
+ "lamina": "xtz150-clutch",
+ "moto": "xtz150-bbl1",
+ "figura": 12,
+ "catalogo": "xtz150-bbl1",
+ "intervalos": "yamaha_xtz_150",
+ "arte": "xtz150-clutch",
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27"
+ ],
+ "nombres": {
+  "1": "Gear, Primary Drive",
+  "2": "Key, Straight",
+  "3": "Arandela plana",
+  "4": "Tuerca (gear, primary drive)",
+  "5": "Clutch",
+  "6": "Primary Driven Gear Comp.",
+  "7": "Placa (clutch)",
+  "8": "Boss, Clutch",
+  "9": "Placa de friccion",
+  "10": "Placa de embrague",
+  "11": "Placa (clutch, otro)",
+  "12": "Resorte de embrague 1",
+  "13": "Tornillo de resorte",
+  "14": "Placa de empuje",
+  "15": "Varilla (placa de empuje)",
+  "16": "Arandela",
+  "17": "Tuerca (placa de empuje)",
+  "18": "Arandela de cierre",
+  "19": "Tuerca (placa de empuje, otro)",
+  "20": "Arandela de resorte conico",
+  "21": "Push Lever Assy",
+  "22": "Resorte de retorno",
+  "23": "Varilla (resorte de retorno)",
+  "24": "Ball",
+  "25": "Cojinete",
+  "26": "Sello aceite",
+  "27": "Seguro"
+ },
+ "ordenChips": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27"
+ ],
+ "ocultas": [],
+ "piezas": [
+  {
+   "id": "1",
+   "n": "1",
+   "anc": [
+    70,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "anc": [
+    130,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "anc": [
+    70,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "arandela",
+   "p": {
+    "r": 12,
+    "ri": 6,
+    "x": 70,
+    "y": 145
+   }
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "anc": [
+    130,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tuerca",
+   "p": {
+    "r": 12,
+    "x": 130,
+    "y": 145
+   }
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "anc": [
+    210,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "anc": [
+    270,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "anc": [
+    210,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "placa",
+   "p": {
+    "contorno": [
+     [
+      -24,
+      -16
+     ],
+     [
+      24,
+      -16
+     ],
+     [
+      24,
+      16
+     ],
+     [
+      -24,
+      16
+     ]
+    ],
+    "huecos": [
+     [
+      0,
+      0,
+      9
+     ]
+    ],
+    "x": 210,
+    "y": 145
+   }
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "anc": [
+    270,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "anc": [
+    210,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "placa",
+   "p": {
+    "contorno": [
+     [
+      -24,
+      -16
+     ],
+     [
+      24,
+      -16
+     ],
+     [
+      24,
+      16
+     ],
+     [
+      -24,
+      16
+     ]
+    ],
+    "huecos": [
+     [
+      0,
+      0,
+      9
+     ]
+    ],
+    "x": 210,
+    "y": 200
+   }
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "anc": [
+    270,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "placa",
+   "p": {
+    "contorno": [
+     [
+      -24,
+      -16
+     ],
+     [
+      24,
+      -16
+     ],
+     [
+      24,
+      16
+     ],
+     [
+      -24,
+      16
+     ]
+    ],
+    "huecos": [
+     [
+      0,
+      0,
+      9
+     ]
+    ],
+    "x": 270,
+    "y": 200
+   }
+  },
+  {
+   "id": "11",
+   "n": "11",
+   "anc": [
+    210,
+    255
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "placa",
+   "p": {
+    "contorno": [
+     [
+      -24,
+      -16
+     ],
+     [
+      24,
+      -16
+     ],
+     [
+      24,
+      16
+     ],
+     [
+      -24,
+      16
+     ]
+    ],
+    "huecos": [
+     [
+      0,
+      0,
+      9
+     ]
+    ],
+    "x": 210,
+    "y": 255
+   }
+  },
+  {
+   "id": "12",
+   "n": "12",
+   "anc": [
+    270,
+    255
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "resorte",
+   "p": {
+    "r": 9,
+    "largo": 36,
+    "x": 270,
+    "y": 255
+   }
+  },
+  {
+   "id": "13",
+   "n": "13",
+   "anc": [
+    210,
+    310
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 10,
+    "largo": 40,
+    "d": 10,
+    "x": 210,
+    "y": 310
+   }
+  },
+  {
+   "id": "14",
+   "n": "14",
+   "anc": [
+    350,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "placa",
+   "p": {
+    "contorno": [
+     [
+      -24,
+      -16
+     ],
+     [
+      24,
+      -16
+     ],
+     [
+      24,
+      16
+     ],
+     [
+      -24,
+      16
+     ]
+    ],
+    "huecos": [
+     [
+      0,
+      0,
+      9
+     ]
+    ],
+    "x": 350,
+    "y": 90
+   }
+  },
+  {
+   "id": "15",
+   "n": "15",
+   "anc": [
+    410,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "16",
+   "n": "16",
+   "anc": [
+    350,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "arandela",
+   "p": {
+    "r": 12,
+    "ri": 6,
+    "x": 350,
+    "y": 145
+   }
+  },
+  {
+   "id": "17",
+   "n": "17",
+   "anc": [
+    410,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tuerca",
+   "p": {
+    "r": 12,
+    "x": 410,
+    "y": 145
+   }
+  },
+  {
+   "id": "18",
+   "n": "18",
+   "anc": [
+    350,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "arandela",
+   "p": {
+    "r": 12,
+    "ri": 6,
+    "x": 350,
+    "y": 200
+   }
+  },
+  {
+   "id": "19",
+   "n": "19",
+   "anc": [
+    410,
+    200
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "tuerca",
+   "p": {
+    "r": 12,
+    "x": 410,
+    "y": 200
+   }
+  },
+  {
+   "id": "20",
+   "n": "20",
+   "anc": [
+    350,
+    255
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "arandela",
+   "p": {
+    "r": 12,
+    "ri": 6,
+    "x": 350,
+    "y": 255
+   }
+  },
+  {
+   "id": "21",
+   "n": "21",
+   "anc": [
+    490,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "22",
+   "n": "22",
+   "anc": [
+    630,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "resorte",
+   "p": {
+    "r": 9,
+    "largo": 36,
+    "x": 630,
+    "y": 90
+   }
+  },
+  {
+   "id": "23",
+   "n": "23",
+   "anc": [
+    690,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "24",
+   "n": "24",
+   "anc": [
+    630,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "25",
+   "n": "25",
+   "anc": [
+    690,
+    145
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "rodamiento",
+   "p": {
+    "r": 18,
+    "ri": 9,
+    "x": 690,
+    "y": 145
+   }
+  },
+  {
+   "id": "26",
+   "n": "26",
+   "anc": [
+    770,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "reten",
+   "p": {
+    "r": 18,
+    "ri": 10,
+    "x": 770,
+    "y": 90
+   }
+  },
+  {
+   "id": "27",
+   "n": "27",
+   "anc": [
+    830,
+    90
+   ],
+   "et": [
+    0,
+    -30
+   ],
+   "vis": "exp",
+   "comun": "seguro",
+   "p": {
+    "r": 12,
+    "x": 830,
+    "y": 90
+   }
+  }
+ ],
+ "pasos": [
+  {
+   "t": "<b>Gear, Primary Drive.</b> (texto del paso)",
+   "m": {
+    "1": [
+     0,
+     0
+    ],
+    "2": [
+     0,
+     0
+    ],
+    "3": [
+     0,
+     0
+    ],
+    "4": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Clutch.</b> (texto del paso)",
+   "m": {
+    "5": [
+     0,
+     0
+    ],
+    "6": [
+     0,
+     0
+    ],
+    "7": [
+     0,
+     0
+    ],
+    "8": [
+     0,
+     0
+    ],
+    "9": [
+     0,
+     0
+    ],
+    "10": [
+     0,
+     0
+    ],
+    "11": [
+     0,
+     0
+    ],
+    "12": [
+     0,
+     0
+    ],
+    "13": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Placa de empuje.</b> (texto del paso)",
+   "m": {
+    "14": [
+     0,
+     0
+    ],
+    "15": [
+     0,
+     0
+    ],
+    "16": [
+     0,
+     0
+    ],
+    "17": [
+     0,
+     0
+    ],
+    "18": [
+     0,
+     0
+    ],
+    "19": [
+     0,
+     0
+    ],
+    "20": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Push Lever Assy.</b> (texto del paso)",
+   "m": {
+    "21": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Resorte de retorno.</b> (texto del paso)",
+   "m": {
+    "22": [
+     0,
+     0
+    ],
+    "23": [
+     0,
+     0
+    ],
+    "24": [
+     0,
+     0
+    ],
+    "25": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Sello aceite.</b> (texto del paso)",
+   "m": {
+    "26": [
+     0,
+     0
+    ],
+    "27": [
+     0,
+     0
+    ]
+   }
+  }
+ ],
+ "textoArmado": "",
+ "fichas": {
+  "1": {
+   "nombre": "Gear, Primary Drive",
+   "cat": "ENGRANAJE TRACC.PRIMARIA · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo xtz150-bbl1, fig. 12."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "2SB-E6111-00"
+  },
+  "2": {
+   "nombre": "Key, Straight",
+   "cat": "CHAVETA, RECTA · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo xtz150-bbl1, fig. 12."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "90282-05805"
+  },
+  "3": {
+   "nombre": "Arandela plana",
+   "cat": "ARANDELA PLANA · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo xtz150-bbl1, fig. 12."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "90201-12820"
+  },
+  "4": {
+   "nombre": "Tuerca (gear, primary drive)",
+   "cat": "TUERCA · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo xtz150-bbl1, fig. 12."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "90179-12803"
+  },
+  "5": {
+   "nombre": "Clutch",
+   "cat": "EMBRAGUE COMPLETO · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo xtz150-bbl1, fig. 12."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "2SB-E6300-10"
+  },
+  "6": {
+   "nombre": "Primary Driven Gear Comp.",
+   "cat": "CAMPANA DE EMBRAGUE · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo xtz150-bbl1, fig. 12."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "2SB-E6150-10"
+  },
+  "7": {
+   "nombre": "Placa (clutch)",
+   "cat": "ARANDELA, DE EMPUJE 1 · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo xtz150-bbl1, fig. 12."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "2SB-E6154-00"
+  },
+  "8": {
+   "nombre": "Boss, Clutch",
+   "cat": "CUBO, DE EMBRAGUE · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo xtz150-bbl1, fig. 12."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "2SB-E6371-00"
+  },
+  "9": {
+   "nombre": "Placa de friccion",
+   "cat": "PLACA DE FRICCION · 5 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo xtz150-bbl1, fig. 12."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "2SB-E6321-00"
+  },
+  "10": {
+   "nombre": "Placa de embrague",
+   "cat": "PLACA DE EMBRAGUE · 4 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo xtz150-bbl1, fig. 12."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "2SB-E6324-00"
+  },
+  "11": {
+   "nombre": "Placa (clutch, otro)",
+   "cat": "PLATO DE PRESION · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo xtz150-bbl1, fig. 12."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "2SB-E6351-00"
+  },
+  "12": {
+   "nombre": "Resorte de embrague 1",
+   "cat": "RESORTE DE EMBRAGUE 1 · 4 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo xtz150-bbl1, fig. 12."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "2SB-E6333-00"
+  },
+  "13": {
+   "nombre": "Tornillo de resorte",
+   "cat": "TORNILLO DE RESORTE · 4 piezas",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo xtz150-bbl1, fig. 12."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "2SB-E6337-00"
+  },
+  "14": {
+   "nombre": "Placa de empuje",
+   "cat": "PLACA DE EMPUJE · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo xtz150-bbl1, fig. 12."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "4FP-E6358-00"
+  },
+  "15": {
+   "nombre": "Varilla (placa de empuje)",
+   "cat": "VARILLA DE EMPUJE 1 · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo xtz150-bbl1, fig. 12."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "2SB-E6356-00"
+  },
+  "16": {
+   "nombre": "Arandela",
+   "cat": "ARANDELA · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo xtz150-bbl1, fig. 12."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "92902-06200"
+  },
+  "17": {
+   "nombre": "Tuerca (placa de empuje)",
+   "cat": "TUERCA · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo xtz150-bbl1, fig. 12."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "95302-06600"
+  },
+  "18": {
+   "nombre": "Arandela de cierre",
+   "cat": "ARANDELA DE CIERRE · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo xtz150-bbl1, fig. 12."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "2SB-E6135-00"
+  },
+  "19": {
+   "nombre": "Tuerca (placa de empuje, otro)",
+   "cat": "TUERCA · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo xtz150-bbl1, fig. 12."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "90179-14001"
+  },
+  "20": {
+   "nombre": "Arandela de resorte conico",
+   "cat": "ARANDELA DE RESORTE CONICO · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo xtz150-bbl1, fig. 12."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "90208-20003"
+  },
+  "21": {
+   "nombre": "Push Lever Assy",
+   "cat": "LEVA DE EMPUJE COMPLETA · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo xtz150-bbl1, fig. 12."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "2SB-E6380-00"
+  },
+  "22": {
+   "nombre": "Resorte de retorno",
+   "cat": "RESORTE DE RETORNO · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo xtz150-bbl1, fig. 12."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "2SB-E6345-00"
+  },
+  "23": {
+   "nombre": "Varilla (resorte de retorno)",
+   "cat": "VARILLA DE EMPUJE 2 · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo xtz150-bbl1, fig. 12."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "2SB-E6357-00"
+  },
+  "24": {
+   "nombre": "Ball",
+   "cat": "BOLA · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo xtz150-bbl1, fig. 12."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "93505-16814"
+  },
+  "25": {
+   "nombre": "Cojinete",
+   "cat": "COJINETE · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo xtz150-bbl1, fig. 12."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "93317-112X0"
+  },
+  "26": {
+   "nombre": "Sello aceite",
+   "cat": "SELLO ACEITE · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo xtz150-bbl1, fig. 12."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "93102-12802"
+  },
+  "27": {
+   "nombre": "Seguro",
+   "cat": "PRESILLA REDONDA · 1 pieza",
+   "que": "",
+   "sirve": "",
+   "sintomas": [],
+   "fallas": [],
+   "decision": "",
+   "porque": "",
+   "dif": "",
+   "cuando": "",
+   "arrastra": [],
+   "conecta": [],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo xtz150-bbl1, fig. 12."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok"
+   },
+   "codigo": "99009-20500"
+  }
+ },
+ "cadenas": [],
+ "cuando": [
+  {
+   "que": "Aceite",
+   "cuando": "Cada <b>3.000 km</b>.",
+   "fuente": "Manual del propietario y garantía Yamaha XTZ150 (español, Incolmotos Yamaha Colombia, rev. may-2025), copia entregada por el usuario, 'Cuadro general de mantenimiento y engrase' pp. 6-4 a 6-6 (columnas 1.000 / 3.000 / 6.000 / 9.000 / 12.000 / 15.000 km; desde los 18.000 km se repite desde la de 3.000), fila 24 'Aceite de motor' (cambiar a los 1.000 km y luego cada 3.000 km); consultado el 15-nov-2026 <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "aceite"
+  }
+ ],
+ "sujeta": {},
+ "v2": {
+  "grupos": [
+   {
+    "id": "gear-primary-d",
+    "nombre": "Gear, Primary Drive",
+    "piezas": [
+     "1",
+     "2"
+    ],
+    "torn": [
+     {
+      "nombre": "Arandela plana",
+      "corto": "Arandela",
+      "ids": [
+       "3"
+      ],
+      "cant": 1
+     },
+     {
+      "nombre": "Tuerca",
+      "corto": "Tuerca",
+      "ids": [
+       "4"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     0
+    ]
+   },
+   {
+    "id": "clutch",
+    "nombre": "Clutch",
+    "piezas": [
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13"
+    ],
+    "torn": [],
+    "pasos": [
+     1
+    ]
+   },
+   {
+    "id": "placa-de-empuj",
+    "nombre": "Placa de empuje",
+    "piezas": [
+     "14",
+     "15"
+    ],
+    "torn": [
+     {
+      "nombre": "Arandela",
+      "corto": "Arandela",
+      "ids": [
+       "16"
+      ],
+      "cant": 1
+     },
+     {
+      "nombre": "Tuerca",
+      "corto": "Tuerca",
+      "ids": [
+       "17"
+      ],
+      "cant": 1
+     },
+     {
+      "nombre": "Arandela de cierre",
+      "corto": "Arandela",
+      "ids": [
+       "18"
+      ],
+      "cant": 1
+     },
+     {
+      "nombre": "Tuerca",
+      "corto": "Tuerca",
+      "ids": [
+       "19"
+      ],
+      "cant": 1
+     },
+     {
+      "nombre": "Arandela de resorte conico",
+      "corto": "Arandela",
+      "ids": [
+       "20"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     2
+    ]
+   },
+   {
+    "id": "push-lever-ass",
+    "nombre": "Push Lever Assy",
+    "piezas": [
+     "21"
+    ],
+    "torn": [],
+    "pasos": [
+     3
+    ]
+   },
+   {
+    "id": "resorte-de-ret",
+    "nombre": "Resorte de retorno",
+    "piezas": [
+     "22",
+     "23",
+     "24",
+     "25"
+    ],
+    "torn": [],
+    "pasos": [
+     4
+    ]
+   },
+   {
+    "id": "sello-aceite",
+    "nombre": "Sello aceite",
+    "piezas": [
+     "26"
+    ],
+    "torn": [
+     {
+      "nombre": "Seguro",
+      "corto": "Seguro",
+      "ids": [
+       "27"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     5
+    ]
+   }
+  ],
+  "con3d": [],
+  "toqueExtra": [],
+  "inicio": "Piezas: embrague"
+ }
+}

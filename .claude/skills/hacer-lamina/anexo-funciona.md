@@ -110,3 +110,5 @@ Corte: tanque con llave o bomba, filtro y manguera. Indicadores: nivel y presió
 2. **Inyección:** la bomba dentro del tanque da presión por el filtro. `bomba:1, presion:sube`
 3. **Respiradero:** deja entrar aire al tanque a medida que baja el nivel. `nivel:baja`
 4. **Filtro tapado o respiradero tapado:** la moto se apaga en subida o a fondo (la falla de «Si falla»).
+
+**Regla (auditoría 29-nov):** en «Cómo funciona», lo que se afloja se vuelve a apretar en el mismo paso o en el siguiente (contratuercas de los tensores, tuerca del eje), con su torque si lo hay.

@@ -1,0 +1,1251 @@
+{
+ "lamina": "ns200-freno",
+ "moto": "ns200",
+ "figura": 33,
+ "sistema": "Freno delantero",
+ "mapa": "garaje/despiece_mapas/yamaha_crypton_fi_115_bf24.json",
+ "arte": "ns200-freno",
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · fig. 33",
+  "titulo": "Freno delantero · Pulsar NS 200",
+  "aviso": "Prototipo local. Dibujos propios de TallerYa; números de la fig. 33 del catálogo de partes de la Pulsar NS 200 FI (2020, Colombia): cáliper flotante, dibujado con un pistón como en el plano. El disco va en otra figura y la bomba con la manguera en la fig. 32."
+ },
+ "visor": {
+  "titulo": "Cáliper de freno delantero y pastillas",
+  "sub": "Lámina 33 · 8 números"
+ },
+ "textos": {
+  "pestanasAria": "Qué ver del freno",
+  "laminaAria": "Dibujo del freno delantero de la Pulsar NS 200: cáliper con su soporte, pastillas, resorte, purgador, guardapolvo y sellos del pistón. Cada número abre la ficha de su pieza.",
+  "introFunciona": "De la mano al disco en siete pasos. El cáliper aparece cortado por la mitad, como si lo miraras desde arriba.",
+  "introCadenas": "En un freno nada falla solo. Toca un número para ver la pieza en el dibujo.",
+  "introCuando": "Lo que pide el plan de mantenimiento de TallerYa para la Pulsar NS 200, tomado del manual del propietario."
+ },
+ "pie": "Dibujo propio de TallerYa a partir del catálogo de partes de la Pulsar NS 200 FI de Auteco (fig. 33). Prototipo local.",
+ "refsFigura": [
+  "1",
+  "6",
+  "5",
+  "2",
+  "8",
+  "4",
+  "3"
+ ],
+ "encuadreArmado": [
+  223,
+  140,
+  613,
+  477
+ ],
+ "radioToqueMin": 9,
+ "carcasas": [
+  {
+   "id": "1",
+   "transparente": 0.26,
+   "rayosx": 0.22,
+   "brillo": true
+  },
+  {
+   "id": "1s",
+   "transparente": 0.45,
+   "rayosx": 0.22
+  },
+  {
+   "id": "4",
+   "transparente": 0.45,
+   "rayosx": 0.22
+  }
+ ],
+ "piezas": [
+  {
+   "id": "5a",
+   "n": "5",
+   "arte": "artePastilla",
+   "args": [
+    -8,
+    0,
+    0
+   ],
+   "anc": [
+    392.59,
+    382.197
+   ],
+   "et": [
+    -52,
+    34
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "5b",
+   "n": "5",
+   "arte": "artePastilla",
+   "args": [
+    -1,
+    3,
+    0
+   ],
+   "anc": [
+    398.405,
+    383.755
+   ],
+   "et": [
+    36,
+    50
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "arte": "arteResorte",
+   "anc": [
+    412.645,
+    267.479
+   ],
+   "et": [
+    -40,
+    -20
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "6a",
+   "n": "6",
+   "arte": "arteSello",
+   "args": [
+    4,
+    26,
+    6,
+    false
+   ],
+   "anc": [
+    417.052,
+    330.776
+   ],
+   "et": [
+    36,
+    86
+   ],
+   "vis": "exp",
+   "chica": 1
+  },
+  {
+   "id": "6b",
+   "n": "6",
+   "arte": "arteSello",
+   "args": [
+    4,
+    25,
+    4,
+    true
+   ],
+   "anc": [
+    416.793,
+    331.742
+   ],
+   "et": [
+    29,
+    -20
+   ],
+   "vis": "exp",
+   "chica": 1
+  },
+  {
+   "id": "1p",
+   "n": "1",
+   "arte": "artePiston",
+   "anc": [
+    415.5,
+    336.6
+   ],
+   "et": [
+    -22,
+    76
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "1s",
+   "n": "1",
+   "arte": "arteSoporte",
+   "anc": [
+    490.07,
+    377.258
+   ],
+   "et": [
+    44,
+    10
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "arte": "arteBota6",
+   "anc": [
+    398.033,
+    441.631
+   ],
+   "et": [
+    20,
+    34
+   ],
+   "vis": "exp",
+   "chica": 1
+  },
+  {
+   "id": "1",
+   "n": "1",
+   "arte": "arteCaliper",
+   "anc": [
+    361.023,
+    373.739
+   ],
+   "et": [
+    -62,
+    22
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "arte": "artePurgador",
+   "anc": [
+    458.404,
+    236.258
+   ],
+   "et": [
+    42,
+    -8
+   ],
+   "vis": "arm",
+   "chica": 1
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "comun": "buje",
+   "p": {
+    "x": 470,
+    "y": 228,
+    "r": 5,
+    "ri": 1.5,
+    "largo": 6,
+    "material": "plast"
+   },
+   "anc": [
+    488,
+    212
+   ],
+   "et": [
+    34,
+    -20
+   ],
+   "vis": "arm"
+  }
+ ],
+ "contexto": [
+  {
+   "arte": "arteDisco",
+   "alPrincipio": true
+  },
+  {
+   "arte": "arteManguera",
+   "alFinal": true
+  },
+  {
+   "arte": "arteBarra",
+   "despuesDe": "1s",
+   "alFrente": true,
+   "clase": "esq-ctx-barra"
+  }
+ ],
+ "nombres": {
+  "1": "Cáliper (cuerpo y soporte)",
+  "6": "Sellos del pistón (kit de retenes)",
+  "4": "Guardapolvo del pasador",
+  "2": "Purgador",
+  "5": "Pastillas de freno (juego)",
+  "8": "Resorte de las pastillas",
+  "3": "Capuchón del purgador",
+  "liquido": "Líquido de frenos DOT 4"
+ },
+ "ocultas": [
+  "6",
+  "5",
+  "8"
+ ],
+ "ordenChips": [
+  "1",
+  "6",
+  "4",
+  "2",
+  "3",
+  "5",
+  "8",
+  "barra",
+  "manguera",
+  "liquido"
+ ],
+ "textoArmado": "<b>Armado.</b> El [[1|cáliper]] abraza el borde del disco y su soporte se atornilla a la barra. Lo de adentro (pistón, pastillas, resorte) no se ve: elige «Transparente» bajo el dibujo o tócalo en la lista. Toca una pieza para abrir su ficha.",
+ "pasos": [
+  {
+   "t": "<b>Sacar el cáliper.</b> Con la moto firme en su soporte, saca los dos tornillos del soporte a la barra (no salen en esta figura) y desliza el cáliper fuera del disco. Para pastillas no sueltes la manguera: déjala colgando sin estirarla.",
+   "m": {
+    "1": [
+     -30,
+     -40
+    ],
+    "4": [
+     -30,
+     -40
+    ],
+    "2": [
+     -30,
+     -40
+    ],
+    "8": [
+     -30,
+     -40
+    ],
+    "6a": [
+     -30,
+     -40
+    ],
+    "6b": [
+     -30,
+     -40
+    ],
+    "5a": [
+     -30,
+     -40
+    ],
+    "5b": [
+     -30,
+     -40
+    ],
+    "1p": [
+     -30,
+     -40
+    ],
+    "1s": [
+     -30,
+     -40
+    ]
+   },
+   "manguera": false
+  },
+  {
+   "t": "<b>Pastillas.</b> Saca los pasadores que las cruzan (vienen con el cáliper completo ref. 1) y saca las pastillas. Si la ranura casi desapareció, cambia el juego. Al armar: limpia el pistón, mételo y bombea hasta que la manigueta quede firme.",
+   "m": {
+    "5a": [
+     -183,
+     88
+    ],
+    "5b": [
+     -93,
+     108
+    ]
+   }
+  },
+  {
+   "t": "<b>Resorte.</b> Saca el [[8|resorte]] de las pastillas; las mantiene firmes para que no traqueteen. Hasta aquí llega un cambio de pastillas normal. Al armar: tornillos del soporte al torque del manual de servicio.",
+   "m": {
+    "8": [
+     -275,
+     60
+    ]
+   }
+  },
+  {
+   "t": "<b>Separar el cuerpo del soporte.</b> El cuerpo del cáliper se desliza fuera de los pasadores del soporte. Así flota el cáliper: por eso esos pasadores deben quedar limpios y engrasados.",
+   "m": {
+    "1": [
+     -83,
+     -122
+    ],
+    "4": [
+     187,
+     -138
+    ],
+    "2": [
+     -83,
+     -122
+    ],
+    "6a": [
+     -83,
+     -122
+    ],
+    "6b": [
+     -83,
+     -122
+    ],
+    "1p": [
+     -83,
+     -122
+    ],
+    "1s": [
+     187,
+     -138
+    ]
+   }
+  },
+  {
+   "t": "<b>Fuelle del pasador.</b> Es el [[4|caucho]] que protege el pasador del agua y del polvo. Si está roto, el pasador se oxida y el cáliper deja de flotar.",
+   "m": {
+    "4": [
+     -89,
+     114
+    ]
+   }
+  },
+  {
+   "t": "<b>Pistón y sellos.</b> Drena y suelta la manguera; con el purgador cerrado, saca el pistón con aire a poca presión por la entrada de la manguera, con un trapo delante y sin los dedos enfrente. Saca los [[6|sellos]] con un palillo de plástico: van nuevos.",
+   "m": {
+    "6a": [
+     160,
+     22
+    ],
+    "6b": [
+     215,
+     44
+    ],
+    "1p": [
+     113,
+     -2
+    ]
+   }
+  },
+  {
+   "t": "<b>Purgador.</b> Quita el [[3|capuchón]] y desenrosca el [[2|purgador]] con cuidado: es de acero y el cáliper es de aluminio, así que la rosca se daña fácil si aprietas de más. Al armar: DOT 4 de envase sellado, purga y <b>prueba el freno quieto</b>.",
+   "m": {
+    "2": [
+     54,
+     -35
+    ],
+    "3": [
+     75,
+     -25
+    ]
+   }
+  }
+ ],
+ "fichas": {
+  "1": {
+   "nombre": "Cáliper (cuerpo y soporte)",
+   "cat": "Caliper Delantero · 1 pieza",
+   "que": "La «pinza» del freno: un cuerpo de aluminio con el cilindro del pistón, que flota sobre su soporte. El catálogo lo vende completo (ref. 1, con soporte y pasadores); el pistón, que en el despiece sale aparte con este número, viene en el kit ref. 7.",
+   "sirve": "Convierte la presión del [[liquido|líquido]] en fuerza sobre las [[5|pastillas]]. El pistón empuja una pastilla y el cuerpo se corre en sus pasadores para jalar la otra.",
+   "fallas": [
+    [
+     "humedad",
+     "El líquido viejo trae agua: oxida el cilindro y el pistón por dentro y el pistón se pega."
+    ],
+    [
+     "edad",
+     "Los empaques se endurecen con los años y el calor: aparecen fugas o el pistón no regresa."
+    ],
+    [
+     "humedad",
+     "Si los pasadores se oxidan, el cuerpo deja de flotar y solo trabaja una pastilla."
+    ],
+    [
+     "maluso",
+     "La rosca del purgador se daña si lo aprietas de más. La hidrolavadora a presión directa también lo daña."
+    ]
+   ],
+   "sintomas": [
+    "La rueda queda frenada o caliente después de rodar.",
+    "Olor a quemado después de frenar.",
+    "Una pastilla se gasta mucho más que la otra.",
+    "Manchas de líquido alrededor, o el nivel del depósito baja sin que las pastillas estén gastadas."
+   ],
+   "cuando": "Límpialo y revísalo en cada cambio de pastillas. Los sellos se cambian siempre que lo abras y con el líquido (30.000 km).",
+   "decision": "repara",
+   "dif": "taller",
+   "conecta": [
+    "6",
+    "2",
+    "5",
+    "8",
+    "4",
+    "manguera"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Pulsar NS 200 FI (Auteco, 2020), fig. 33 «Caliper delantero» (p. 37)."
+    ]
+   ],
+   "porque": "El cuerpo se limpia y se le cambian los [[6|empaques]] y el líquido. Solo se cambia entero si el cilindro está picado.",
+   "arrastra": [
+    "Cáliper que no flota → una sola pastilla se gasta y el disco se recalienta de un lado.",
+    "Cilindro oxidado → el pistón se pega y el freno queda arrastrando."
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ok"
+   },
+   "codigo": "DT131853",
+   "rodar": "no"
+  },
+  "6": {
+   "nombre": "Sellos del pistón (kit de retenes)",
+   "cat": "Kit Retenes Caliper · 1 pieza · también en el kit ref. 7 (Kit empaquetadura caliper, JL131830)",
+   "que": "El kit trae el sello del pistón (adentro, el que lo regresa), el guardapolvo del pistón (afuera), el capuchón del purgador, el guardapolvo del pasador y su aislante, según el recuadro del plano. El kit ref. 7 trae lo mismo más el pistón.",
+   "sirve": "El sello no deja salir el líquido y, al soltar el freno, jala el pistón de vuelta: se tuerce un poquito al frenar y regresa. El guardapolvo no deja entrar agua ni mugre.",
+   "fallas": [
+    [
+     "edad",
+     "Se endurecen con los años y el calor: pierden elasticidad y ya no regresan el pistón."
+    ],
+    [
+     "maluso",
+     "Se hinchan y se dañan con un líquido equivocado (DOT 5, aceite, gasolina usada para «lavar»)."
+    ],
+    [
+     "humedad",
+     "Si el guardapolvo se rompe, entra agua y el pistón se oxida."
+    ]
+   ],
+   "sintomas": [
+    "El freno queda pegado o la rueda se calienta.",
+    "Fuga de líquido en el cáliper.",
+    "La manigueta se va al fondo (entró aire)."
+   ],
+   "cuando": "Cámbialos siempre que abras el cáliper y con el líquido: el manual los cambia a los 30.000 km.",
+   "decision": "cambia",
+   "dif": "taller",
+   "conecta": [
+    "1"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Pulsar NS 200 FI (Auteco, 2020), fig. 33 «Caliper delantero» (p. 37)."
+    ]
+   ],
+   "porque": "El caucho no se repara. Se cambian siempre los dos, nunca se reutilizan.",
+   "arrastra": [
+    "Sello endurecido → el pistón no regresa y las pastillas rozan el disco."
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ok"
+   },
+   "codigo": "JL131831",
+   "rodar": "no"
+  },
+  "4": {
+   "nombre": "Guardapolvo del pasador",
+   "cat": "Guardapolvo · 1 pieza · también en el kit ref. 7 (Kit empaquetadura caliper, JL131830) · también en el kit ref. 6 (Kit retenes caliper, JL131831)",
+   "que": "Un fuelle de caucho que protege el pasador deslizante del soporte, sobre el que flota el cuerpo del [[1|cáliper]]. También viene en los kits ref. 6 y 7.",
+   "sirve": "Protege el pasador para que el cáliper siga deslizándose (flotando) sin oxidarse.",
+   "fallas": [
+    [
+     "edad",
+     "El caucho se reseca y se raja."
+    ],
+    [
+     "calor",
+     "El calor del freno lo endurece."
+    ],
+    [
+     "maluso",
+     "Se hincha con grasa común (no de frenos) o se sale de su sitio si lo montas mal."
+    ]
+   ],
+   "sintomas": [
+    "El caucho está rajado o fuera de su sitio.",
+    "Con el cáliper desmontado, no se deja mover con la mano.",
+    "Las pastillas se gastan disparejo."
+   ],
+   "cuando": "Míralo en cada cambio de pastillas.",
+   "decision": "cambia",
+   "dif": "taller",
+   "conecta": [
+    "1"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Pulsar NS 200 FI (Auteco, 2020), fig. 33 «Caliper delantero» (p. 37)."
+    ]
+   ],
+   "porque": "Si está rajado o suelto, cámbialo; con el caucho roto el pasador se oxida.",
+   "arrastra": [
+    "Roto, entra agua: el pasador se oxida, el cáliper deja de flotar y la pastilla del pistón se gasta sola."
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "JL131807",
+   "rodar": "pronto"
+  },
+  "2": {
+   "nombre": "Purgador",
+   "cat": "Tornillo de Sangrado · 1 pieza",
+   "que": "Un tornillo hueco en la parte alta del [[1|cáliper]], tapado con el [[3|capuchón]].",
+   "sirve": "Por ahí sale el aire y el líquido viejo cuando cambias el [[liquido|líquido]] o purgas.",
+   "fallas": [
+    [
+     "maluso",
+     "Se parte o barre la rosca del cáliper si lo aprietas de más."
+    ],
+    [
+     "humedad",
+     "Sin tapita entran agua y mugre, el agujero se tapa y el purgador se pega por óxido."
+    ]
+   ],
+   "sintomas": [
+    "Gotas de líquido en el purgador.",
+    "No deja purgar (está tapado).",
+    "La manigueta sigue esponjosa después de purgar."
+   ],
+   "cuando": "Se usa en cada cambio de líquido (30.000 km) y en cada purga. Al cerrarlo, no lo aprietes de más.",
+   "decision": "cambia",
+   "dif": "taller",
+   "conecta": [
+    "1",
+    "manguera"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Pulsar NS 200 FI (Auteco, 2020), fig. 33 «Caliper delantero» (p. 37)."
+    ]
+   ],
+   "porque": "Si está pegado, barrido o tapado, va uno nuevo.",
+   "arrastra": [
+    "Purgador tapado → no sale el aire y la manigueta queda esponjosa."
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ok"
+   },
+   "codigo": "JL131806",
+   "rodar": "no"
+  },
+  "5": {
+   "nombre": "Pastillas de freno (juego)",
+   "cat": "Pastas Freno Delantero · 1 pieza",
+   "que": "El juego (una sola referencia) trae la pastilla de adentro y la de afuera: placas de acero con el material de fricción y una ranura que avisa el desgaste.",
+   "sirve": "Son las que rozan el disco. Se gastan a propósito para que el disco dure.",
+   "fallas": [
+    [
+     "desgaste",
+     "Cada frenada las gasta. En Medellín se gastan más rápido por las lomas, el trancón y frenar solo con el delantero."
+    ],
+    [
+     "calor",
+     "Con calor sostenido se cristalizan: la cara queda brillante, chillan y frenan menos."
+    ],
+    [
+     "maluso",
+     "Aceite, grasa o líquido de frenos las contaminan. Una pastilla untada no se recupera."
+    ],
+    [
+     "desgaste",
+     "Si llegan al metal, el acero raya el disco."
+    ]
+   ],
+   "sintomas": [
+    "La ranura del centro ya casi no se ve.",
+    "Chillido metálico o raspado al frenar.",
+    "Frena menos y tienes que apretar más.",
+    "El nivel del depósito baja poco a poco."
+   ],
+   "cuando": "Míralas en cada servicio; el manual las cambia a los 15.000 km, o antes si la ranura casi desapareció.",
+   "decision": "cambia",
+   "dif": "taller",
+   "conecta": [
+    "8"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Pulsar NS 200 FI (Auteco, 2020), fig. 33 «Caliper delantero» (p. 37)."
+    ]
+   ],
+   "porque": "Se cambia el juego completo, las dos pastillas a la vez. Si el [[8|soporte de las pastillas]] o la guía están oxidados o flojos, van nuevos también.",
+   "arrastra": [
+    "Pastillas al metal → rayan el disco.",
+    "Pastillas untadas → frenas menos y toca cambiarlas."
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ok",
+    "fallas": "ap",
+    "porque": "ok",
+    "cuando": "ok"
+   },
+   "codigo": "JL131832",
+   "rodar": "no"
+  },
+  "8": {
+   "nombre": "Resorte de las pastillas",
+   "cat": "Resorte Pasta Freno · 1 pieza",
+   "que": "Una lámina de acero doblada que hace de resorte sobre las [[5|pastillas]]. No viene en los kits: se pide aparte (ref. 8).",
+   "sirve": "Las mantiene firmes contra los pasadores para que no traqueteen ni vibren.",
+   "fallas": [
+    [
+     "edad",
+     "Pierde tensión."
+    ],
+    [
+     "humedad",
+     "Se oxida."
+    ],
+    [
+     "maluso",
+     "Se monta al revés al cambiar pastillas."
+    ]
+   ],
+   "sintomas": [
+    "Traqueteo en los huecos o en el empedrado.",
+    "Chillido.",
+    "Pastillas gastadas en cuña."
+   ],
+   "cuando": "En cada cambio de pastillas.",
+   "decision": "cambia",
+   "dif": "taller",
+   "conecta": [
+    "5",
+    "1"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Pulsar NS 200 FI (Auteco, 2020), fig. 33 «Caliper delantero» (p. 37)."
+    ]
+   ],
+   "porque": "Va nuevo con cada juego de pastillas. Fíjate que quede puesto como estaba.",
+   "arrastra": [
+    "Resorte flojo → las [[5|pastillas]] traquetean y se gastan en cuña."
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ok",
+    "cuando": "ap"
+   },
+   "codigo": "JL131825",
+   "rodar": "pronto"
+  },
+  "barra": {
+   "ctx": true,
+   "nombre": "Barra izquierda de la suspensión",
+   "cat": "Fig. 39 (suspensión delantera)",
+   "que": "La barra donde va atornillado el soporte del [[1|cáliper]] (fig. 39).",
+   "sirve": "Sostiene la rueda y el freno.",
+   "fallas": [
+    [
+     "edad",
+     "Si su retenedor bota aceite, el aceite baja por la barra y puede caer en el disco y las [[5|pastillas]]."
+    ]
+   ],
+   "sintomas": [
+    "Aceite en la barra o en el disco.",
+    "El freno pierde agarre de repente."
+   ],
+   "cuando": "Mira si hay aceite en la barra en cada lavada.",
+   "decision": "repara",
+   "dif": "taller",
+   "conecta": [],
+   "certeza": [],
+   "porque": "Si hay aceite, se arregla el retenedor y se limpia el disco; si el aceite tocó las pastillas, van pastillas nuevas.",
+   "arrastra": [
+    "Retenedor que bota aceite → disco y pastillas untados."
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "manguera": {
+   "ctx": true,
+   "nombre": "Manguera del freno",
+   "cat": "Fig. 32 · manguera de la bomba al cáliper, con pernos de unión y arandelas",
+   "que": "La manguera que llega al [[1|cáliper]] con un perno hueco (de unión) y dos arandelas.",
+   "sirve": "Pasa la presión de tu mano al cáliper sin inflarse.",
+   "fallas": [
+    [
+     "edad",
+     "El caucho se agrieta y se infla con los años."
+    ],
+    [
+     "golpe",
+     "Se pellizca si queda mal guiada al girar el manubrio."
+    ]
+   ],
+   "sintomas": [
+    "La manigueta se siente esponjosa.",
+    "Ves grietas o humedad en la manguera."
+   ],
+   "cuando": "Revísala en cada servicio (fig. 32): sin grietas, sin bombas y sin fugas en el perno de unión.",
+   "decision": "cambia",
+   "dif": "taller",
+   "conecta": [
+    "1",
+    "2"
+   ],
+   "certeza": [],
+   "porque": "El caucho no se repara: si está agrietada o inflada, se cambia, con arandelas nuevas en los pernos de unión (torque del manual de servicio). Después hay que purgar.",
+   "arrastra": [
+    "Manguera inflada → la manigueta se siente esponjosa y el [[1|cáliper]] recibe menos presión."
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ok",
+    "cuando": "ok"
+   }
+  },
+  "rueda": {
+   "ctx": true,
+   "nombre": "Rueda delantera",
+   "cat": "Fig. 31",
+   "que": "El rin donde va atornillado el disco (fig. 31).",
+   "sirve": "",
+   "fallas": [],
+   "sintomas": [],
+   "cuando": "",
+   "decision": "",
+   "dif": "",
+   "conecta": [],
+   "certeza": [],
+   "certezaDe": {
+    "que": "ok"
+   }
+  },
+  "liquido": {
+   "ctx": true,
+   "nombre": "Líquido de frenos DOT 4",
+   "cat": "Fig. 32 · plan de TallerYa",
+   "que": "El líquido que llena la bomba, la manguera y el [[1|cáliper]].",
+   "sirve": "No se deja comprimir: por eso pasa la fuerza de tu mano al cáliper al instante.",
+   "fallas": [
+    [
+     "humedad",
+     "Absorbe la humedad del aire con los años. Con agua hierve antes: nuevo hierve sobre 230 °C y con humedad puede bajar a unos 155 °C (mínimos de la norma)."
+    ],
+    [
+     "calor",
+     "Si hierve en una bajada larga se forman burbujas, y las burbujas sí se comprimen."
+    ]
+   ],
+   "sintomas": [
+    "La manigueta se siente esponjosa o se va al fondo después de frenar mucho.",
+    "El líquido se ve oscuro en el visor."
+   ],
+   "cuando": "Revisa el nivel en cada servicio: siempre sobre la marca mínima. Cámbialo a los 30.000 km junto con los sellos de la bomba y del cáliper. No mezcles tipos y rellena solo de envase sellado.",
+   "decision": "cambia",
+   "dif": "taller",
+   "conecta": [
+    "1",
+    "2",
+    "manguera"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "230 °C / 155 °C: mínimos de la norma FMVSS 116."
+    ]
+   ],
+   "porque": "Es DOT 4 (lo que diga la tapa del depósito) y absorbe agua aunque la moto no ruede: si lleva años sin cambio, cámbialo antes de los 30.000 km (aprox.).",
+   "arrastra": [
+    "Líquido con agua → hierve antes y el pistón se oxida por dentro."
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ok",
+    "porque": "ap",
+    "cuando": "ok"
+   }
+  },
+  "3": {
+   "nombre": "Capuchón del purgador",
+   "que": "La tapita de caucho que cubre la punta del [[2|purgador]].",
+   "sirve": "Que no entren agua ni mugre al purgador.",
+   "sintomas": [
+    "Falta y la punta del purgador está oxidada.",
+    "El purgador no abre."
+   ],
+   "fallas": [
+    [
+     "perdida",
+     "Se cae al purgar y nadie la vuelve a poner."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Es barata; sin ella el purgador se tapa y se oxida.",
+   "dif": "facil",
+   "cuando": "Mírala en cada cambio de pastillas.",
+   "certezaDe": {
+    "que": "ok",
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "cat": "Capuchón Tornillo de Sangrado · 1 pieza · también en el kit ref. 7 (Kit empaquetadura caliper, JL131830) · también en el kit ref. 6 (Kit retenes caliper, JL131831)",
+   "codigo": "DE151047",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Pulsar NS 200 FI (Auteco, 2020), fig. 33 «Caliper delantero» (p. 37)."
+    ],
+    [
+     "ap",
+     "Función y fallas: práctica de taller."
+    ]
+   ]
+  }
+ },
+ "cadenas": [
+  {
+   "t": "Pastillas que llegan al metal",
+   "p": [
+    [
+     "5",
+     "Se gastan y nadie revisa la ranura."
+    ],
+    [
+     "rueda",
+     "La placa de acero raya el disco (otra figura): ahora toca cambiar disco y pastillas."
+    ],
+    [
+     "1",
+     "Dentro del cáliper, el pistón sale de más y se le pega mugre."
+    ],
+    [
+     "6",
+     "Al meter el pistón para poner pastillas nuevas, la parte sucia raya el sello y aparece una fuga. Por eso se limpia antes de empujarlo."
+    ]
+   ]
+  },
+  {
+   "t": "Líquido y empaques viejos (más de 30.000 km)",
+   "p": [
+    [
+     "liquido",
+     "Absorbió agua y hierve antes."
+    ],
+    [
+     "1",
+     "El agua oxida por dentro el pistón del cáliper."
+    ],
+    [
+     "6",
+     "Los sellos, que conviene cambiar junto con el líquido, se endurecen y ya no regresan el pistón."
+    ],
+    [
+     "5",
+     "La pastilla queda rozando, se calienta y se cristaliza."
+    ]
+   ]
+  },
+  {
+   "t": "Guardapolvo roto",
+   "p": [
+    [
+     "4",
+     "El caucho se raja y entra agua."
+    ],
+    [
+     "1",
+     "Se oxida y se traba."
+    ],
+    [
+     "1",
+     "El cáliper deja de flotar."
+    ],
+    [
+     "5",
+     "Solo trabaja la pastilla del pistón y se gasta sola."
+    ],
+    [
+     "rueda",
+     "El disco se recalienta de un lado y se puede torcer."
+    ]
+   ]
+  },
+  {
+   "t": "Retenedor de la barra que bota aceite",
+   "p": [
+    [
+     "barra",
+     "El aceite baja por la barra."
+    ],
+    [
+     "rueda",
+     "Cae al disco: el freno pierde agarre de golpe."
+    ],
+    [
+     "5",
+     "Las pastillas se untan y no se recuperan: se cambian."
+    ]
+   ]
+  },
+  {
+   "t": "Tornillos sin apretar después de montar la rueda",
+   "p": [
+    [
+     "1",
+     "Los tornillos del soporte quedan flojos."
+    ],
+    [
+     "1",
+     "El cáliper entero se mueve y golpea al frenar."
+    ],
+    [
+     "rueda",
+     "El cáliper muerde el disco: es lo más peligroso de la lámina."
+    ]
+   ]
+  }
+ ],
+ "cuando": [
+  {
+   "que": "Pastillas del freno delantero",
+   "cuando": "Míralas en cada servicio; cámbialas a los <b>15.000 km</b> o antes si la ranura casi desaparece.",
+   "fuente": "Manual del propietario Pulsar NS 200 BS VI (Doc. 71120193) (versión india), cuadro de mantenimiento pp. 42-45 del PDF, fila 33 'Brake pads for wear limit' (reemplazar cada 15.000 km); consultado el 29-nov-2026 <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "pastillas-del"
+  },
+  {
+   "que": "Líquido de frenos",
+   "cuando": "Nivel sobre la marca mínima en cada servicio; cámbialo a los <b>30.000 km</b> con los sellos de la bomba y del cáliper (DOT 4).",
+   "fuente": "Manual del propietario Pulsar NS 200 BS VI (Doc. 71120193), cuadro de mantenimiento; consultado el 29-nov-2026 <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "liquido-frenos"
+  }
+ ],
+ "funciona": {
+  "vbCelular": "-6 14 512 700",
+  "vbEscritorio": "0 0 900 440",
+  "pasos": [
+   {
+    "t": "<b>1 · En reposo.</b> La rueda gira y el disco gira con ella. Las pastillas quedan casi tocando el disco, a una fracción de milímetro (aquí el espacio está exagerado para que se vea).",
+    "s": {
+     "lever": 0,
+     "mp": 0,
+     "pulso": false,
+     "piston": 0,
+     "cuerpo": 0,
+     "calor": 0,
+     "rueda": ""
+    }
+   },
+   {
+    "t": "<b>2 · Aprietas la manigueta derecha.</b> La manigueta es una palanca: con poco esfuerzo empuja un pistón pequeño dentro de la bomba, en el manubrio.",
+    "s": {
+     "lever": -4,
+     "mp": 22,
+     "pulso": false,
+     "piston": 0,
+     "cuerpo": 0,
+     "calor": 0,
+     "rueda": ""
+    }
+   },
+   {
+    "t": "<b>3 · La presión viaja por el líquido.</b> El líquido no se comprime: la presión llega al cáliper al instante y su pistón, más grande que el de la bomba, multiplica tu fuerza (aprox.).",
+    "s": {
+     "lever": -4,
+     "mp": 22,
+     "pulso": true,
+     "piston": 0,
+     "cuerpo": 0,
+     "calor": 0,
+     "rueda": ""
+    }
+   },
+   {
+    "t": "<b>4 · El pistón empuja una pastilla.</b> La presión saca el pistón del cáliper y este pega la pastilla de su lado contra el disco. El sello del pistón se tuerce un poquito: eso servirá al soltar.",
+    "s": {
+     "lever": -4,
+     "mp": 22,
+     "pulso": true,
+     "piston": 7,
+     "cuerpo": 0,
+     "calor": 0,
+     "rueda": ""
+    }
+   },
+   {
+    "t": "<b>5 · El cáliper flota y jala la otra.</b> El cuerpo del cáliper se desliza sobre pasadores: al empujar, se corre al otro lado y trae la otra pastilla, y el disco queda prensado por los dos lados. Si los pasadores están oxidados, frena una sola pastilla.",
+    "s": {
+     "lever": -4,
+     "mp": 22,
+     "pulso": true,
+     "piston": 7,
+     "cuerpo": -7,
+     "calor": 0,
+     "rueda": "lento"
+    }
+   },
+   {
+    "t": "<b>6 · Fricción: el movimiento se vuelve calor.</b> Las pastillas frenan el disco y la rueda, y el movimiento se vuelve calor: en una bajada larga el disco pasa de 200 °C (aprox.). El líquido viejo, con agua, hierve antes y la manigueta se vuelve esponjosa.",
+    "s": {
+     "lever": -4,
+     "mp": 22,
+     "pulso": true,
+     "piston": 7,
+     "cuerpo": -7,
+     "calor": 1,
+     "rueda": "quieto"
+    }
+   },
+   {
+    "t": "<b>7 · Sueltas.</b> La presión cae. El sello, que estaba torcido, regresa el pistón y las pastillas se despegan apenas del disco. Si el sello está viejo o el pistón sucio, el pistón no regresa: el freno queda pegado y se calienta solo.",
+    "s": {
+     "lever": 0,
+     "mp": 0,
+     "pulso": false,
+     "piston": 0,
+     "cuerpo": 0,
+     "calor": 0.35,
+     "rueda": ""
+    }
+   }
+  ]
+ },
+ "fuentes": {
+  "seguro": [
+   "Números, nombres, códigos y cantidades: catálogo de partes Pulsar NS 200 FI (Auteco, 2020), fig. 33 «Caliper delantero» (p. 37). Contenido de los kits 6 (retenedor, sello del pistón, capuchón, guardapolvo y aislante) y 7 (lo del kit 6 más el pistón): recuadros del plano.",
+   "Líquido DOT 4, nivel siempre sobre la marca mínima (pp. 29 y 38 del PDF); pastillas: cambiar a los 15.000 km; líquido y sellos de la bomba y del cáliper: cambiar a los 30.000 km (cuadro de mantenimiento, pp. 42-45 del PDF): Owner's Manual Pulsar NS 200 BS VI (versión india, no la colombiana)."
+  ],
+  "aproximado": [
+   "Dibujo propio de TallerYa, adaptado de otro cáliper flotante del piloto: proporciones aproximadas; el disco de la moto es ondulado y aquí va redondo.",
+   "El soporte y los pasadores de las pastillas no tienen número propio: vienen con el cáliper completo (ref. 1). En el dibujo llevan el número 1.",
+   "Torques, espesor mínimo del disco y límite de las pastillas: no están en el manual del propietario («manual de servicio»).",
+   "El cáliper va en la barra izquierda (foto de la moto); el dibujo es el mismo de la otra lámina, sin espejar: la vista es esquemática."
+  ],
+  "lista": [
+   "Catálogo de partes Pulsar NS 200 FI, Auteco, 2020 (manual_despiece/auteco-bajaj-pulsar-ns-200, solo local).",
+   "Owner's Manual Pulsar NS 200 BS VI (versión india, no la colombiana) (manual_despiece/auteco-bajaj-pulsar-ns-200, solo local)."
+  ]
+ },
+ "comun": {
+  "atras": [
+   -1,
+   0
+  ],
+  "sombra": "url(#fSombra)",
+  "colores": {
+   "acero": "url(#gAcero)",
+   "cromo": "url(#gCromoV)",
+   "rosca": "url(#pRosca)"
+  }
+ },
+ "catalogo": "ns200",
+ "intervalos": "auteco_bajaj_pulsar_ns_200",
+ "sujeta": {
+  "1": [
+   "5a",
+   "5b"
+  ]
+ },
+ "v2": {
+  "grupos": [
+   {
+    "id": "cáliper",
+    "nombre": "Cáliper y pastillas",
+    "piezas": [
+     "1",
+     "6a",
+     "6b",
+     "1p",
+     "4",
+     "2",
+     "3",
+     "1s",
+     "5a",
+     "5b",
+     "8"
+    ],
+    "torn": [],
+    "pasos": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "marca": [
+     450,
+     290
+    ],
+    "corto": "Cáliper"
+   }
+  ],
+  "con3d": [
+   "1"
+  ],
+  "inicio": "Piezas del freno delantero",
+  "toqueExtra": []
+ },
+ "pendientes": [
+  "Torques del soporte y del purgador; espesor mínimo de pastillas y disco: manual de servicio (no está en la carpeta).",
+  "Número de pistones del cáliper: el plano dibuja uno (kit 7: un pistón); confirmar con una foto de la moto.",
+  "El plano pone un segundo «2» abajo, junto a las pastillas; la tabla trae un solo purgador: se tomó como el pasador de las pastillas, sin número propio."
+ ],
+ "hermana": "discover-freno",
+ "remapeo": {
+  "desde": "discover-freno",
+  "mapa": {
+   "12": "1",
+   "4": "2",
+   "5": "3",
+   "7": "4",
+   "6": "5",
+   "9": "6",
+   "10": "7",
+   "3": "8",
+   "11": "x11",
+   "8": "x8",
+   "2": "x2",
+   "1": "x1"
+  }
+ },
+ "kits": {
+  "7": [
+   "6",
+   "3",
+   "4"
+  ]
+ }
+}

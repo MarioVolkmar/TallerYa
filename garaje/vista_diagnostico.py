@@ -121,6 +121,12 @@ def diagnostico(request):
         if fijos["t"]:
             ctx["tipo_toggle"] = [(_url(base, **{**fijos, "t": v}), nombre, v == t)
                                   for v, nombre in (("cadena", "De cambios"), ("cvt", "Automática"))]
+        # «Describe la falla»: texto libre → causas del árbol (vista_diagnostico_libre.py)
+        from .vista_diagnostico_libre import contexto_libre
+        ctx.update(contexto_libre(request, base, fijos, t, r))
+        ctx["compacto"] = request.GET.get("compacto") == "1"  # la ventana de la página de una falla
+        if request.GET.get("parte") == "libre":  # el cuadro busca por fetch sin recargar (diag_libre.js)
+            return render(request, "garaje/_diag_libre_res.html", ctx) if ctx.get("libre_activo") else HttpResponse("")
         return render(request, "garaje/diagnostico.html", ctx)
 
     preguntas_todas = {p["clave"] for p in dx.SINTOMAS[s]["preguntas"]}
@@ -185,6 +191,8 @@ def diagnostico(request):
             esquema_diferido = esquema_url
     elif moto:
         sin_despiece = True
+    from .vista_diagnostico_libre import registrar_clic
+    registrar_clic(request, "ficha")  # vino de una tarjeta de «Describe la falla» (?via=)
     # Se anota en la sesión para poder citarlo en el foro (solo lo de esta persona)
     recordar_diagnostico(request, sintomas[s]["nombre"], res["causa"],
                          moto.nombre_completo if moto else getattr(del_catalogo, "etiqueta", ""))
@@ -219,6 +227,7 @@ def recordar_diagnostico(request, sintoma, causa, moto_nombre):
     consulta = request.GET.copy()
     consulta.pop("parte", None)
     consulta.pop("lamina", None)
+    consulta.pop("via", None)
     consulta = consulta.urlencode()
     recientes = [d for d in request.session.get("diagnosticos", []) if d.get("consulta") != consulta]
     recientes.insert(0, {"consulta": consulta, "sintoma": sintoma, "causa": causa, "moto": moto_nombre})

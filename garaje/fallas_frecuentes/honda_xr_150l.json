@@ -1,7 +1,7 @@
 {
   "linea": "Honda XR 150L",
   "tipo": "enduro",
-  "revisado": "2026-11-18",
+  "revisado": "2026-11-28",
   "nota": "Fallas propias del modelo según las fuentes listadas; el resto es del tipo de moto con los datos del manual.",
   "fuentes": {
     "manual": {
@@ -12,45 +12,27 @@
       "nombre": "Diagnóstico guiado de TallerYa (garaje/diagnostico.py): causas usuales por síntoma",
       "url": ""
     },
-    "motoryk": {
-      "nombre": "Motoryk: problemas reportados del modelo (guía de compra de usadas)",
-      "url": "https://motoryk.com/bikes/honda/xr-150l/problems"
+    "bikerguides": {
+      "nombre": "BikerGuides: problemas comunes de la Honda XR 150L (guía de un motero, EE. UU.)",
+      "url": "https://bikerguides.com/honda-xr-150-common-problems/"
+    },
+    "foro_xr": {
+      "nombre": "Foro XR150L: hilo de dueños sobre arranque en frío (visto en extracto del buscador)",
+      "url": "https://www.xr150lforum.com/threads/cold-start-issue-looking-for-suggestions.89/"
     }
   },
   "fallas": [
     {
-      "clave": "tensor-distribucion",
-      "titulo": "Traqueteo metálico al prender en frío",
-      "sintoma": "Los primeros segundos después de prenderla suena un cascabeleo metálico arriba del motor que se calma al calentar.",
-      "causa": "Tensor de la cadenilla de distribución gastado, reportado en este modelo.",
-      "gravedad": "cuidado",
-      "que_hacer": "Pide revisar el tensor y la cadenilla. Si se deja, la cadenilla puede saltar y dañar el motor.",
-      "alcance": "modelo",
-      "fuentes": [
-        "motoryk"
-      ],
-      "tareas": [
-        "valvulas"
-      ],
-      "pieza": "motor",
-      "diagnostico": {
-        "s": "ruido",
-        "donde": "motor",
-        "tipo": "traqueteo"
-      },
-      "taller": "Mantenimiento general",
-      "domicilio": "Diagnóstico"
-    },
-    {
       "clave": "carburador",
-      "titulo": "Prende mal y se ahoga al acelerar",
-      "sintoma": "Le cuesta prender, el mínimo es irregular o vacila cuando abres el acelerador.",
-      "causa": "Carburador sucio por depósitos de la gasolina, reportado en este modelo.",
+      "titulo": "Cuesta prenderla en frío",
+      "sintoma": "En la mañana toca insistir con el arranque, usar el ahogador (choke) o sostener el acelerador para que no se apague.",
+      "causa": "Reportes frecuentes de dueños en las versiones de carburador: la mezcla viene pobre de fábrica y en frío pide ahogador. También influyen carburador sucio, bujía y batería.",
       "gravedad": "molestia",
-      "que_hacer": "Pide limpieza y graduación del carburador; revisa también filtro de aire y bujía.",
+      "que_hacer": "Prende con el ahogador y quítalo a medida que calienta, sin insistir con el arranque más de unos segundos. Si sigue igual, pide limpieza y graduación del carburador, y revisar bujía y batería.",
       "alcance": "modelo",
       "fuentes": [
-        "motoryk"
+        "bikerguides",
+        "foro_xr"
       ],
       "tareas": [
         "bujia",
@@ -70,7 +52,7 @@
       "sintoma": "La cadena se afloja seguido, suena o la corona tiene los dientes en punta.",
       "causa": "Barro y polvo pegados al lubricante forman una pasta que lija cadena, piñón y corona.",
       "gravedad": "cuidado",
-      "que_hacer": "Después de trocha, lava, seca y lubrica la cadena. Deja el juego de la cadena en 20–30 mm, como pide el manual. Si el kit está gastado, cámbialo completo.",
+      "que_hacer": "Después de trocha, con el motor apagado, lava, seca y lubrica la cadena. Deja el juego de la cadena en 20–30 mm, como pide el manual. Si el kit está gastado, cámbialo completo.",
       "tareas": [
         "cadena-lubricar",
         "kit-arrastre"
@@ -94,7 +76,7 @@
       "sintoma": "Tienes que pisar o apretar más para que frene, o chilla al frenar.",
       "causa": "Bandas gastadas o freno desajustado. En las bajadas de Medellín se gastan rápido.",
       "gravedad": "peligro",
-      "que_hacer": "Ajusta el freno y revisa el indicador de desgaste; si las bandas llegaron al límite, cámbialas ya.",
+      "que_hacer": "Ajusta el freno y revisa el indicador de desgaste; si las bandas llegaron al límite, cámbialas ya. Si sigue frenando poco o el pedal o la manigueta llegan al fondo, no la ruedes: llévala al taller.",
       "tareas": [
         "bandas-tras"
       ],
@@ -129,11 +111,10 @@
       },
       "taller": "Mantenimiento general",
       "domicilio": "Mantenimiento general",
-      "alcance": "modelo",
+      "alcance": "tipo",
       "fuentes": [
-        "diagnostico",
         "manual",
-        "motoryk"
+        "diagnostico"
       ]
     },
     {

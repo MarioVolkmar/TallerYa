@@ -19,6 +19,7 @@ TAREAS = {
     "citas": "recordar_citas",        # 6:00 p. m.: citas de mañana (app talleres)
     "logros": "evaluar_logros",       # insignias de rodadas pasadas y "Moto al día" (app logros)
     "despiece": "precalentar_despiece",  # tras cada despliegue: arma la caché del despiece (por tandas de 15 s)
+    "intervalos": "calcular_intervalos_reales",  # a diario: plan que aprende (solo con su interruptor prendido)
 }
 
 

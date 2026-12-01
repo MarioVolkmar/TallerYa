@@ -11,6 +11,8 @@
     seccion.classList.remove("despiece-fallo");
     cargar();
   });
+  // «Pedir repuesto» (consola › pedir_repuestos_activo): sin la marca en la página, apagado
+  const pedirRepuestos = seccion.dataset.pedir === "1";
   const piezas = new Set((seccion.dataset.piezas || "").split(",").filter(Boolean));
   let pedido = null;
   let red = null; // la descarga de los datos, que puede ir adelantada (ver abajo)
@@ -50,20 +52,24 @@
   // competiría con el esquema, que es lo que la persona está esperando.
   if (seccion.dataset.bajoDemanda) return;
   // Los datos se piden de una vez (≈27 KB comprimidos; el servidor los calcula mientras baja el 3D) y el esquema se
-  // arma con lo primero que pase: que se acerque a la pantalla, que la página quede libre o que el 3D esté listo.
-  // (Antes se esperaba a requestIdleCallback, que con el 3D armándose no llegaba: en celular el esquema salía a los
-  // 15–23 s en la primera visita.)
+  // arma con lo primero que pase: que se acerque a la pantalla o que el 3D esté listo. Sin 3D, cuando la página quede
+  // libre. (Armarlo a la vez que el 3D, que está arriba y es lo que se mira, atrasaba el 3D varios segundos en celular.)
   descargar().catch(() => {});
+  const hay3D = !!document.getElementById("visor");
   if ("IntersectionObserver" in window) {
     const vigia = new IntersectionObserver((entradas) => {
       if (entradas.some((e) => e.isIntersecting)) { vigia.disconnect(); cargar(); }
     }, { rootMargin: "800px 0px" });
     vigia.observe(seccion);
   }
-  (window.requestIdleCallback || ((f) => setTimeout(f, 1000)))(cargar, { timeout: 1500 });
-  setTimeout(cargar, 1500); // (el plazo de requestIdleCallback también puede quedar en cola detrás del 3D)
-  if (window.TallerYa3DInicial) cargar();
-  else document.addEventListener("moto3d-listo", cargar, { once: true });
+  if (hay3D) setTimeout(cargar, 25000); // respaldo si el 3D no llega (sin WebGL, red caída)
+  else {
+    (window.requestIdleCallback || ((f) => setTimeout(f, 1000)))(cargar, { timeout: 1500 });
+    setTimeout(cargar, 1500); // (el plazo de requestIdleCallback también puede quedar en cola detrás del 3D)
+  }
+  // («moto3d-listo» llega antes de compilar y pintar: armar el esquema ahí atrasaba el primer cuadro del 3D)
+  if (window.__moto3dListo) cargar();
+  else document.addEventListener("moto3d-pintado", () => setTimeout(cargar, 100), { once: true });
   // Pieza pedida desde el diagnóstico guiado: se cargan los datos ya, sin esperar.
   const pedida = Number(new URLSearchParams(location.search).get("pieza")) || 0;
   if (pedida) cargar();
@@ -176,6 +182,13 @@
       const meta = l.estado && l.estado !== "ok" ? ETIQUETA[l.estado] : (mant.length ? `${mant.length} de mantenimiento` : "Sin mantenimiento");
       textos.appendChild(el("span", "sistema-meta", meta));
       b.appendChild(textos);
+      if (l.esquema) {
+        // Marca ▶: este sistema tiene «Cómo funciona» (el botón está en la esquina del dibujo)
+        const marca = el("span", "sistema-guia");
+        marca.title = "Tiene «Cómo funciona»";
+        marca.innerHTML = '<span aria-hidden="true">▶</span><span class="sr-only">Tiene «Cómo funciona»</span>';
+        b.appendChild(marca);
+      }
       const flecha = el("span", "sistema-flecha");
       flecha.setAttribute("aria-hidden", "true");
       b.appendChild(flecha);
@@ -335,7 +348,7 @@
     let arrastre = null;
     let movido = false;
     plano.addEventListener("pointerdown", (e) => {
-      if (e.target.closest(".plano-zoom")) return;
+      if (e.target.closest(".plano-zoom, .boton-funciona")) return;
       punteros.set(e.pointerId, { x: e.clientX, y: e.clientY });
       movido = false;
       arrastre = { x: e.clientX, y: e.clientY, vx: vista.x, vy: vista.y, dist: null, s: vista.s };
@@ -374,6 +387,25 @@
     plano.addEventListener("pointercancel", soltar);
     new ResizeObserver(() => { medir(); aplicar(false); }).observe(plano);
 
+    // ---------------- «Cómo funciona»: la lámina interactiva del conjunto, en una ventana ----------------
+    // El botón va en una esquina del dibujo y solo sale si el conjunto tiene lámina publicada. La ventana la abre
+    // esquema-abrir.js.
+    let enlaceEsq = null;
+    function botonFunciona(lamina) {
+      if (!enlaceEsq) {
+        if (!lamina.esquema) return;
+        enlaceEsq = el("a", "boton-funciona");
+        enlaceEsq.id = "lamina-esquema";
+        enlaceEsq.setAttribute("aria-haspopup", "dialog");
+        enlaceEsq.innerHTML = '<span aria-hidden="true">▶</span> Cómo funciona';
+        // En la esquina del dibujo, frente al zoom: las barras de la cabecera quedan como estaban
+        enlaceEsq.addEventListener("dblclick", (e) => e.stopPropagation());
+        plano.appendChild(enlaceEsq);
+      }
+      enlaceEsq.hidden = !lamina.esquema;
+      if (lamina.esquema) { enlaceEsq.href = lamina.esquema; enlaceEsq.dataset.nombre = lamina.nombre; }
+    }
+
     // ---------------- Lámina ----------------
     function mostrar(lamina, parteId) {
       if (actual) cerrarGuia();
@@ -402,6 +434,7 @@
       selector.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.fuente === (usaOriginal() ? "original" : "dibujo"))));
       $("lamina-resumen").textContent = `${origen} · ${lamina.partes.length} piezas · ${mant.length} de mantenimiento` +
         (pendientes ? ` · ${pendientes} por atender` : "");
+      botonFunciona(lamina);
 
       dibujarPlano();
       aplicarFiltro();
@@ -793,18 +826,23 @@
       }
 
 
-      // Dos acciones del mismo tamaño, una al lado de la otra: ver la guía y pedir el repuesto.
+      // Ver la guía y, si está prendido, pedir el repuesto: del mismo tamaño; la guía sola ocupa todo el ancho.
       const acciones = el("div", "ficha-pieza-acciones");
       const guiaBtn = el("button", "btn btn-lava text-xs py-3", "Ver guía");
       guiaBtn.type = "button";
       guiaBtn.addEventListener("click", () => abrirGuia(parte));
+      acciones.append(guiaBtn);
+      if (pedirRepuestos) acciones.append(botonPedir(parte, "Pedir repuesto", "py-3"));
+      ficha.appendChild(acciones);
+    }
+
+    function botonPedir(parte, texto, relleno) {
       const mensaje = `Hola, necesito el repuesto: ${parte.nombre} para mi ${datos.moto}. ¿Lo tienen?`;
-      const wa = el("a", "btn btn-whatsapp text-xs py-3", "Pedir repuesto");
+      const wa = el("a", `btn btn-whatsapp text-xs ${relleno}`, texto);
       wa.href = `https://wa.me/?text=${encodeURIComponent(mensaje)}`;
       wa.target = "_blank";
       wa.rel = "noopener";
-      acciones.append(guiaBtn, wa);
-      ficha.appendChild(acciones);
+      return wa;
     }
 
     // ---------------- Guía de la pieza (ventana centrada en la pantalla) ----------------
@@ -1008,12 +1046,7 @@
 
       // Acciones
       const acciones = el("div", "guia-acciones");
-      const mensaje = `Hola, necesito el repuesto: ${parte.nombre} para mi ${datos.moto}. ¿Lo tienen?`;
-      const wa = el("a", "btn btn-whatsapp text-xs px-5 py-3", "Pedir este repuesto");
-      wa.href = `https://wa.me/?text=${encodeURIComponent(mensaje)}`;
-      wa.target = "_blank";
-      wa.rel = "noopener";
-      acciones.appendChild(wa);
+      if (pedirRepuestos) acciones.appendChild(botonPedir(parte, "Pedir este repuesto", "px-5 py-3"));
       if (parte.tarea && parte.tarea.servicio) {
         const talleres = el("a", "btn btn-borde text-xs px-5 py-3", "Talleres que lo hacen");
         talleres.href = `/?servicio=${parte.tarea.servicio}`;
@@ -1034,7 +1067,7 @@
         });
         acciones.appendChild(hecho);
       }
-      guia.appendChild(acciones);
+      if (acciones.childElementCount) guia.appendChild(acciones);
       const nota = el("p", "guia-nota");
       nota.innerHTML = '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" ' +
         'stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>';
@@ -1083,8 +1116,13 @@
     };
 
     if (laminas.length) mostrar(laminas[0]);
-    // Las guías se precargan cuando la página queda libre, para que «Ver guía» abra sin espera
-    (window.requestIdleCallback || ((f) => setTimeout(f, 1500)))(() => cargarGuias().catch(() => {}), { timeout: 4000 });
+    // Las guías (≈30 KB comprimidos, 300 KB que el celular procesa) se precargan cuando la persona llega al despiece,
+    // para que «Ver guía» abra sin espera y quien no baja hasta aquí no las pague
+    const precargarGuias = () => (window.requestIdleCallback || ((f) => setTimeout(f, 300)))(() => cargarGuias().catch(() => {}), { timeout: 2000 });
+    if ("IntersectionObserver" in window) {
+      const alVer = new IntersectionObserver((e) => { if (e.some((x) => x.isIntersecting)) { alVer.disconnect(); precargarGuias(); } }, { rootMargin: "200px 0px" });
+      alVer.observe($("despiece"));
+    } else precargarGuias();
     // Al entrar a la moto, las familias de sistemas empiezan cerradas (se abren al tocarlas o al elegir un sistema).
     sistemas.querySelectorAll(".sistemas-familia").forEach((f) => {
       f.classList.add("plegada");

@@ -13,7 +13,7 @@
   "laminaAria": "Dibujo de la rueda trasera de la AKT NKD 125 desde el lado de la cadena: corona, cadena, porta sprocket, tensores, eje y, detrás, el freno de tambor. Cada número abre la ficha de su pieza.",
   "introFunciona": "Cómo llega la fuerza del motor a la rueda, en cinco pasos. A la izquierda, piñón, cadena y corona; a la derecha, los cauchos de la campana y las marcas de los tensores.",
   "introCadenas": "En la transmisión final una pieza mala gasta a las demás: así se encadenan las fallas.",
-  "introCuando": "Lo que pide el manual y lo que conviene mirar en cada revisión."
+  "introCuando": "Manual y consejos de taller."
  },
  "pie": "Dibujos propios de TallerYa a partir del catálogo de partes AKT NKD 125 2025 (fig. F-8). Datos sin fuente marcados como aproximados.",
  "encuadreArmado": [
@@ -52,7 +52,7 @@
     }
    },
    {
-    "t": "<b>3 · Andando con buen juego.</b> Con el juego que pide el manual y las marcas de los dos tensores iguales, la cadena entra derecha en la corona y se gasta poco.",
+    "t": "<b>3 · Andando con buen juego.</b> Con el juego que pide el manual de servicio y las marcas de los dos tensores iguales, la cadena entra derecha en la corona y se gasta poco.",
     "s": {
      "gira": null,
      "juego": "ok",
@@ -76,7 +76,7 @@
     }
    },
    {
-    "t": "<b>5 · Ajustas con los tensores.</b> Moto apagada, en neutro: aflojas la tuerca del eje y giras los dos tensores igual, hasta el juego del manual y marcas iguales. Aprietas la tuerca con su torque y reajustas el pedal del freno.",
+    "t": "<b>5 · Ajustas con los tensores.</b> Moto apagada, en neutro: aflojas la tuerca del eje y giras los dos tensores igual, hasta el juego del manual de servicio y marcas iguales. Aprietas la tuerca con su torque y reajustas el pedal del freno.",
     "s": {
      "gira": "quieto",
      "juego": "ok",
@@ -98,7 +98,7 @@
   "aproximado": [
    "Vista desde el lado izquierdo, en caballera: el freno queda detrás de la rueda; proporciones dibujadas a ojo.",
    "Orden del desarme, fallas y síntomas: práctica de taller.",
-   "Lubricación cada 600 km: decisión de TallerYa (el manual dice 500 km, según la lectura del auditor del manual escaneado)."
+   "Lubricación cada 500 km: lectura del auditor del manual del propietario escaneado; el plan general de TallerYa usa 600 km, pero aquí manda el manual."
   ],
   "lista": [
    "Catálogo de partes AKT NKD 125 2025",
@@ -161,7 +161,7 @@
   "4": "Leva del freno",
   "5": "Eje abrebandas",
   "6": "Indicador de desgaste",
-  "7": "Tornillo de la leva",
+  "7": "Tornillo del brazo de torque",
   "8": "Bandas del freno",
   "9": "Resortes de las bandas",
   "10": "Rodamientos de la rueda",
@@ -358,16 +358,16 @@
     "cabeza": 6,
     "largo": 18,
     "d": 7,
-    "x": 600,
-    "y": 195
+    "x": 646,
+    "y": 256
    },
    "anc": [
-    600,
-    195
+    646,
+    256
    ],
    "et": [
-    -26,
-    0
+    26,
+    8
    ],
    "vis": "exp"
   },
@@ -797,7 +797,7 @@
    }
   },
   {
-   "t": "<b>Eje, tensores y bujes.</b> Suelta la varilla del freno y el brazo de torque. Quita la tuerca y saca el [[1|eje]] sosteniendo la rueda; anota de qué lado va cada buje: el [[22|izquierdo]] y el [[2|del portabandas]] no son iguales. Al armar: eje con grasa y tuerca con torque del manual.",
+   "t": "<b>Eje, tensores y bujes.</b> Quita el [[7|tornillo]] del brazo de torque y la varilla del freno. Saca la tuerca y el [[1|eje]] sosteniendo la rueda; no cambies de lado el buje [[22|izquierdo]] y el [[2|del portabandas]]. Al armar: eje con grasa y torque del manual de servicio.",
    "m": {
     "1": [
      -380,
@@ -818,11 +818,15 @@
     "2": [
      267,
      211
+    ],
+    "7": [
+     60,
+     70
     ]
    }
   },
   {
-   "t": "<b>Porta sprocket y cauchos.</b> Con la rueda afuera, el [[17|porta sprocket]] sale con la corona jalándolo hacia ti. Saca los [[15|cauchos]]. Para cambiar la corona, quita los [[21|tornillos]] en cruz. Al armar: tornillos con fijador y torque en cruz.",
+   "t": "<b>Porta sprocket y cauchos.</b> Con la rueda afuera, el [[17|porta sprocket]] sale con la corona jalándolo hacia ti. Saca los [[15|cauchos]]. Para cambiar la corona, quita los [[21|tornillos]] en cruz. Al armar: tornillos con fijador y torque del manual de servicio, en cruz.",
    "m": {
     "17": [
      -53,
@@ -850,7 +854,7 @@
      252
     ],
     "18": [
-     80,
+     79,
      221
     ],
     "16": [
@@ -860,7 +864,7 @@
    }
   },
   {
-   "t": "<b>Freno de tambor.</b> Saca el [[3|portabandas]]; limpia el polvo con trapo húmedo, sin soplarlo. Quita las [[8|bandas]] con sus [[9|resortes]]. Marca la [[4|leva]], afloja el [[7|tornillo]] y saca leva, [[6|indicador]] y [[5|eje abrebandas]]. Al armar: poca grasa y prueba el freno.",
+   "t": "<b>Freno de tambor.</b> Saca el [[3|portabandas]]; limpia el polvo con trapo húmedo, sin soplarlo. Quita las [[8|bandas]] con sus [[9|resortes]]. Marca la [[4|leva]], afloja su tornillo y saca leva, [[6|indicador]] y [[5|eje abrebandas]]. Al armar: poca grasa y prueba el freno.",
    "m": {
     "3": [
      215,
@@ -871,12 +875,8 @@
      63
     ],
     "9": [
-     210,
-     142
-    ],
-    "7": [
-     180,
-     -135
+     213,
+     146
     ],
     "4": [
      99,
@@ -896,7 +896,7 @@
    "t": "<b>Rueda.</b> Cambiar la [[26|llanta]] o el [[25|neumático]] es trabajo de desmontadora. Los [[10|rodamientos]] y el [[11|retén]] salen de la [[12|campana]] con extractor. [[13|Radios]] y [[14|rin]]: ajuste y centrado en taller.",
    "m": {
     "10": [
-     161,
+     162,
      162
     ],
     "11": [
@@ -932,10 +932,11 @@
    "nombre": "Eje de la rueda trasera",
    "cat": "Eje Rueda Trasera 125Sl/NKD · 1 pieza",
    "codigo": "380870020-0002",
-   "que": "La varilla de acero que atraviesa los [[23|tensores]], los bujes, el [[17|porta sprocket]] y la [[12|campana]], y se cierra con la [[24|tuerca]].",
+   "que": "La varilla de acero que atraviesa los [[23|tensores]], los bujes, el [[17|porta sprocket]], la [[12|campana]] y el [[3|portabandas]], y se cierra con la [[24|tuerca]].",
+   "corto": "Sostiene la rueda de atrás y, con los tensores, permite templar la cadena. Es una varilla de acero que atraviesa la tijera y el centro de la rueda.",
    "sirve": "Sostiene la rueda en la tijera y la deja girar sobre los rodamientos.",
    "sintomas": [
-    "La rueda se mueve de lado.",
+    "La rueda bambolea al girar.",
     "Cuesta sacarlo o meterlo."
    ],
    "fallas": [
@@ -972,10 +973,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -984,7 +981,8 @@
    "nombre": "Buje del portabandas",
    "cat": "Buje Porta Bandas 26x15x34 125SL/NKD · 1 pieza",
    "codigo": "380820297-0002",
-   "que": "El separador corto del lado derecho, entre la tijera y el [[3|portabandas]].",
+   "que": "El separador del lado derecho (el del freno), entre la tijera y el [[3|portabandas]].",
+   "corto": "Mantiene el freno de atrás a la distancia justa y apretado contra la rueda. Es un separador corto del lado derecho, junto al plato del freno.",
    "sirve": "Deja el freno a la distancia justa y apretado contra la rueda.",
    "sintomas": [
     "Tambor que roza.",
@@ -1023,10 +1021,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1036,7 +1030,8 @@
    "cat": "Portabandas Trasero Negro SL/NKD · 1 pieza",
    "codigo": "290920003-0001",
    "que": "El plato del freno de tambor: lleva las [[8|bandas]], el [[5|eje abrebandas]] y la [[4|leva]].",
-   "sirve": "Sostiene las bandas adentro del tambor de la [[12|campana]] y se ancla con el brazo de torque.",
+   "corto": "Sostiene las bandas dentro del tambor y queda anclado al brazo para no girar. Es el plato del freno de atrás, con su eje y su palanca.",
+   "sirve": "Sostiene las bandas adentro del tambor de la [[12|campana]] y se ancla con su [[7|tornillo]] al brazo de torque (la barra que lo une a la tijera).",
    "sintomas": [
     "Ruido de roce al rodar.",
     "Freno trasero desigual."
@@ -1052,7 +1047,7 @@
     ]
    ],
    "decision": "repara",
-   "porque": "Se limpia y se engrasa; solo se cambia si está rajado.",
+   "porque": "Se limpia y se engrasa poco el eje abrebandas; solo se cambia si está rajado.",
    "dif": "media",
    "cuando": "Límpialo cada vez que cambies las bandas.",
    "arrastra": [
@@ -1062,7 +1057,8 @@
     "8",
     "5",
     "4",
-    "2"
+    "2",
+    "7"
    ],
    "certeza": [
     [
@@ -1075,10 +1071,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1088,6 +1080,7 @@
    "cat": "Leva Portabandas 08 125 · 1 pieza",
    "codigo": "290870012-0001",
    "que": "El brazo que va en la punta del [[5|eje abrebandas]], donde llega la varilla del pedal.",
+   "corto": "Convierte el tirón de la varilla del pedal en el giro que abre las bandas. Es el brazo que va en la punta del eje del freno trasero.",
    "sirve": "Convierte el tirón de la varilla en el giro que abre las bandas.",
    "sintomas": [
     "Pedal muy largo.",
@@ -1096,7 +1089,7 @@
    "fallas": [
     [
      "desgaste",
-     "Las estrías se comen si el [[7|tornillo]] queda flojo."
+     "Las estrías se comen si su tornillo queda flojo."
     ],
     [
      "maluso",
@@ -1113,7 +1106,7 @@
    "conecta": [
     "5",
     "6",
-    "7"
+    "3"
    ],
    "certeza": [
     [
@@ -1126,10 +1119,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1139,6 +1128,7 @@
    "cat": "Eje Abrebandas 08 125 · 1 pieza",
    "codigo": "290860012-0001",
    "que": "El eje que atraviesa el [[3|portabandas]], con una punta plana adentro del tambor que separa las [[8|bandas]] al girar.",
+   "corto": "Al girar, abre las bandas contra el tambor y frena. Es un eje que atraviesa el plato del freno, con una forma plana en la punta.",
    "sirve": "Abre las bandas contra el tambor cuando pisas el freno.",
    "sintomas": [
     "Pedal duro.",
@@ -1177,10 +1167,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1190,6 +1176,7 @@
    "cat": "Indicador Desgaste Bandas SL/NKD/110S · 1 pieza",
    "codigo": "290550021-0001",
    "que": "La flechita sobre el [[5|eje abrebandas]] que apunta a una escala del [[3|portabandas]].",
+   "corto": "Te muestra sin desarmar cuánto forro les queda a las bandas. Es una flechita en el eje del freno que apunta a una escala del plato.",
    "sirve": "Te dice cuándo las [[8|bandas]] llegaron al límite sin desarmar.",
    "sintomas": [
     "La flecha sale de la escala."
@@ -1223,22 +1210,19 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
   },
   "7": {
-   "nombre": "Tornillo de la leva",
+   "nombre": "Tornillo del brazo de torque",
    "cat": "Tornillo Bujado M8×30 Zinc · 1 pieza",
    "codigo": "380020056-0002",
-   "que": "El tornillo con buje que aprieta la [[4|leva]] sobre el [[5|eje abrebandas]].",
-   "sirve": "Mantiene la leva fija en su diente.",
+   "que": "El tornillo con buje que ancla el [[3|portabandas]] al brazo de torque (la barra que lo une a la tijera), con sus arandelas y su tuerca.",
+   "corto": "Ancla el plato del freno al brazo de torque para que no gire con la rueda al frenar. Es el tornillo con buje en la oreja del portabandas.",
+   "sirve": "Mantiene quieto el portabandas para que no gire con la rueda al frenar.",
    "sintomas": [
-    "La leva tiene juego.",
+    "Golpe o clac atrás al frenar.",
     "Pedal que cambia de altura."
    ],
    "fallas": [
@@ -1256,11 +1240,10 @@
    "dif": "facil",
    "cuando": "Revisa que esté firme cada vez que ajustes el freno.",
    "arrastra": [
-    "Tornillo flojo → la [[4|leva]] se come las estrías."
+    "Tornillo flojo → el [[3|portabandas]] gira y el freno se traba de golpe."
    ],
    "conecta": [
-    "4",
-    "5"
+    "3"
    ],
    "certeza": [
     [
@@ -1273,10 +1256,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1286,6 +1265,7 @@
    "cat": "Jgo Bandas 08 125 · 1 pieza",
    "codigo": "290940011-0001",
    "que": "Las dos bandas con forro que van adentro del tambor de la [[12|campana]].",
+   "corto": "Rozan el tambor y frenan la rueda cuando pisas el pedal. Son las piezas curvas con forro que se abren por dentro del centro de la rueda.",
    "sirve": "Frenan la rueda trasera al rozar contra el tambor.",
    "sintomas": [
     "Freno trasero débil.",
@@ -1330,10 +1310,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1343,6 +1319,7 @@
    "cat": "Resorte Bandas Trasero 125S · 2 piezas",
    "codigo": "381140258-0001",
    "que": "Los dos resortes que unen las [[8|bandas]] por sus puntas.",
+   "corto": "Cierran las bandas cuando sueltas el pedal, para que no rocen ni calienten. Son dos resortes que las unen por las puntas, dentro del tambor.",
    "sirve": "Las recogen cuando sueltas el pedal para que no rocen.",
    "sintomas": [
     "El freno no suelta.",
@@ -1375,10 +1352,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1388,6 +1361,7 @@
    "cat": "Balinera 6202-2RS Rueda AKT · 2 piezas",
    "codigo": "380630030-0001",
    "que": "Los dos rodamientos sellados que van adentro de la [[12|campana]].",
+   "corto": "Dejan girar la rueda sin juego ni roce. Son dos rodamientos de bolas sellados, metidos en su centro, uno a cada lado del tubo separador.",
    "sirve": "Dejan girar la rueda suave sobre el [[1|eje]].",
    "sintomas": [
     "Juego de la rueda de lado.",
@@ -1431,10 +1405,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1444,6 +1414,7 @@
    "cat": "Retenedor 22x35x5 · 1 pieza",
    "codigo": "",
    "que": "El retén de caucho que tapa un rodamiento de la [[12|campana]].",
+   "corto": "No deja entrar agua ni polvo al rodamiento de la rueda de atrás. Es un sello de caucho puesto en su centro, que lo tapa por fuera.",
    "sirve": "No deja entrar agua ni polvo al [[10|rodamiento]].",
    "sintomas": [
     "Óxido junto al rodamiento."
@@ -1484,10 +1455,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1497,6 +1464,7 @@
    "cat": "Campana Trasera Negra 125SL/NKD · 1 pieza",
    "codigo": "290280040-0001",
    "que": "La manzana de la rueda: el cubo con los radios y el tambor del freno del lado derecho.",
+   "corto": "Es el centro de la rueda de atrás: por dentro frena contra las bandas y por un lado recibe la corona a través de unos cauchos.",
    "sirve": "Une la rueda con el freno y recibe el giro del [[17|porta sprocket]] por los [[15|cauchos]].",
    "sintomas": [
     "Freno que vibra.",
@@ -1536,10 +1504,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1549,6 +1513,7 @@
    "cat": "Jgo Radios Traseros 125 08 · 1 pieza",
    "codigo": "29024A0SL-0001",
    "que": "Los rayos que unen la [[12|campana]] con el [[14|rin]].",
+   "corto": "Aguantan tu peso y mantienen la rueda redonda. Son los rayos de metal que unen el centro de la rueda con el aro donde va la llanta.",
    "sirve": "Sostienen el peso y mantienen la rueda redonda.",
    "sintomas": [
     "Sonido de lata al rodar.",
@@ -1586,10 +1551,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1599,6 +1560,7 @@
    "cat": "Rin Negro Trasero 100S/SL/NKD · 1 pieza",
    "codigo": "290230043-0001",
    "que": "El aro de acero negro donde va montada la [[26|llanta]].",
+   "corto": "Le da a la rueda su forma redonda y sostiene la llanta. Es el aro de acero donde va montado el caucho que toca el piso.",
    "sirve": "Le da la forma redonda a la rueda.",
    "sintomas": [
     "Vibración a cierta velocidad.",
@@ -1632,10 +1594,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1645,6 +1603,7 @@
    "cat": "Jgo Caucho Campana 125/SL/NKD · 1 pieza",
    "codigo": "290380159-0001",
    "que": "Los tacos de caucho que van entre la [[12|campana]] y el [[17|porta sprocket]].",
+   "corto": "Amortiguan los tirones de la cadena cuando aceleras o cambias. Son tacos de caucho entre el centro de la rueda y el soporte de la corona.",
    "sirve": "Amortiguan los tirones de la cadena al acelerar y al cambiar.",
    "sintomas": [
     "Golpe «tac» al soltar el clutch.",
@@ -1682,10 +1641,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1695,7 +1650,8 @@
    "cat": "Buje Portasprocket 125SL/NKD · 1 pieza",
    "codigo": "380821551-0001",
    "que": "El tubo que va adentro del [[18|rodamiento]] del porta sprocket, donde pasa el [[1|eje]].",
-   "sirve": "Deja el rodamiento apretado y a la medida.",
+   "corto": "Hace que el apriete de la tuerca no aplaste el rodamiento. Es un buje de acero dentro de él, en el soporte de la corona.",
+   "sirve": "Hace de separador: al apretar la tuerca del eje, la fuerza pasa por él y no aplasta el rodamiento.",
    "sintomas": [
     "Porta sprocket con juego."
    ],
@@ -1728,10 +1684,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1741,6 +1693,7 @@
    "cat": "Porta Sprocket Negro 125SL/NKD · 1 pieza",
    "codigo": "290390048-0001",
    "que": "La pieza que lleva la corona atornillada y entra en la [[12|campana]] sobre los [[15|cauchos]].",
+   "corto": "Pasa el giro de la cadena a la rueda. Es la pieza que lleva la corona atornillada y encaja en el centro de la rueda sobre unos cauchos.",
    "sirve": "Pasa el giro de la [[20|cadena]] a la rueda.",
    "sintomas": [
     "La corona bambolea.",
@@ -1780,10 +1733,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1793,6 +1742,7 @@
    "cat": "Balinera 6004-2RS 125SL/NKD · 1 pieza",
    "codigo": "380630290-0001",
    "que": "El rodamiento sellado que va adentro del [[17|porta sprocket]].",
+   "corto": "Deja que el soporte de la corona gire suave sobre su eje junto con la rueda. Es un rodamiento sellado que va por dentro de ese soporte.",
    "sirve": "Lo deja girar centrado sobre el [[1|eje]].",
    "sintomas": [
     "Corona que bambolea.",
@@ -1835,10 +1785,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1848,6 +1794,7 @@
    "cat": "Reten 26x42x6.5 125SL/NKD · 1 pieza",
    "codigo": "380650424-0001",
    "que": "El retén del lado de afuera del [[17|porta sprocket]].",
+   "corto": "Tapa el rodamiento del soporte de la corona contra el agua y el polvo. Es un sello de caucho en la cara de afuera, en la rueda trasera.",
    "sirve": "Tapa el [[18|rodamiento]] del agua y del lubricante de la cadena.",
    "sintomas": [
     "Óxido o grasa sucia junto al rodamiento."
@@ -1888,10 +1835,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1901,6 +1844,7 @@
    "cat": "Kit Arrast 15/38x104H SL-NKD· 1 pieza · el kit KONTROL ref. 20A (4811128 X DUO) trae el mismo juego con cadena de 108 eslabones",
    "codigo": "2600100SL-A999",
    "que": "La cadena 428 de 104 eslabones, el piñón de 15 dientes del motor y la corona de 38 dientes de la rueda.",
+   "corto": "Lleva la fuerza del motor a la rueda trasera. Son la cadena, el piñón del motor y la corona de la rueda; se cambian juntos.",
    "sirve": "Lleva la fuerza del motor a la rueda trasera.",
    "sintomas": [
     "Cadena que suena o salta.",
@@ -1924,7 +1868,7 @@
    "decision": "cambia",
    "porque": "Cadena, piñón y corona se cambian juntos: una cadena nueva en dientes gastados dura poco.",
    "dif": "media",
-   "cuando": "Lubrícala cada 600 km; revisa el juego cada vez que la lubricas.",
+   "cuando": "Lubrícala cada 500 km y el día que llueva o la laves; revisa el juego cada vez que la lubricas.",
    "arrastra": [
     "Cadena estirada → los [[23|tensores]] llegan al tope.",
     "Cadena floja → golpea el deslizador de la tijera y se puede salir."
@@ -1951,9 +1895,6 @@
    ],
    "certezaDe": {
     "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ok"
    }
@@ -1963,6 +1904,7 @@
    "cat": "Kit Tornillos Sprocket 125NKD/SL · 1 pieza",
    "codigo": "380140JGO-0006",
    "que": "Los tornillos y tuercas que sujetan la corona al [[17|porta sprocket]].",
+   "corto": "Sujetan la corona junto con sus tuercas para que no se mueva. Son los tornillos que atraviesan la corona y su soporte, en la rueda de atrás.",
    "sirve": "Mantienen la corona firme y centrada.",
    "sintomas": [
     "Clic al arrancar.",
@@ -2000,10 +1942,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -2012,7 +1950,8 @@
    "nombre": "Buje izquierdo",
    "cat": "Buje Trasero Izquierdo 26x20x25 NKD · 1 pieza",
    "codigo": "380821785-0001",
-   "que": "El separador largo del lado de la cadena, entre el [[23|tensor]] y el [[17|porta sprocket]].",
+   "que": "El separador del lado de la cadena, entre el [[23|tensor]] y el [[17|porta sprocket]].",
+   "corto": "Centra la rueda en la tijera para que quede derecha. Es un buje del lado de la cadena, entre el tensor y el soporte de la corona.",
    "sirve": "Deja la corona en línea con el piñón.",
    "sintomas": [
     "Cadena que roza un lado."
@@ -2050,10 +1989,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -2063,6 +1998,7 @@
    "cat": "Tensor Cadena 125NKD Euro 3 (Cuadrado) · 2 piezas",
    "codigo": "311430150-0001",
    "que": "Los dos bloques cuadrados en las puntas de la tijera, con su tornillo de ajuste y la escala.",
+   "corto": "Corren el eje hacia atrás para templar la cadena y dejan la rueda derecha. Son dos bloques cuadrados con marcas, uno en cada punta de la tijera.",
    "sirve": "Corren el [[1|eje]] hacia atrás para dar el juego de la cadena y dejar la rueda derecha.",
    "sintomas": [
     "Cadena que no se deja ajustar.",
@@ -2081,7 +2017,7 @@
    "decision": "repara",
    "porque": "Se limpian y se engrasan; con la rosca dañada, van nuevos.",
    "dif": "facil",
-   "cuando": "Úsalos cada vez que la cadena tenga más juego del que pide el manual.",
+   "cuando": "Úsalos cada vez que la cadena tenga más juego del que pide el manual de servicio.",
    "arrastra": [
     "Marcas distintas → la [[20|cadena]] se come los costados de los dientes."
    ],
@@ -2101,10 +2037,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -2114,6 +2046,7 @@
    "cat": "Tuerca Rueda Trasera M14 · 1 pieza",
    "codigo": "380400011-0002",
    "que": "La tuerca grande M14 que cierra el [[1|eje]] trasero.",
+   "corto": "Aprieta el eje para que la rueda quede firme y sin juego. Es la tuerca que lo cierra por un extremo; no la reemplaces por una cualquiera.",
    "sirve": "Aprieta todo el conjunto de la rueda contra los [[23|tensores]].",
    "sintomas": [
     "La rueda se corre al frenar."
@@ -2127,7 +2060,7 @@
    "decision": "cambia",
    "porque": "Si la rosca está dañada, va nueva.",
    "dif": "facil",
-   "cuando": "Apriétala con el torque del manual cada vez que ajustes la cadena.",
+   "cuando": "Apriétala con el torque del manual de servicio cada vez que ajustes la cadena.",
    "arrastra": [
     "Tuerca floja → el eje se corre y la [[20|cadena]] se suelta."
    ],
@@ -2146,10 +2079,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -2159,6 +2088,7 @@
    "cat": "Neumatico 275/300-18· 1 pieza",
    "codigo": "",
    "que": "La cámara de caucho que va adentro de la [[26|llanta]], con su válvula.",
+   "corto": "Guarda el aire que sostiene la llanta. Es la cámara de caucho que va por dentro de ella, con su válvula asomando por el rin.",
    "sirve": "Guarda el aire que sostiene la moto.",
    "sintomas": [
     "Llanta que se baja.",
@@ -2196,10 +2126,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -2209,6 +2135,7 @@
    "cat": "Llanta 3.00-18 · 1 pieza",
    "codigo": "",
    "que": "La cubierta de caucho con labrado, medida 3.00-18, montada en el [[14|rin]] y con el [[25|neumático]] adentro.",
+   "corto": "Da el agarre al piso y amortigua los golpes del camino. Es el caucho con labrado que va montado en el rin de la rueda de la moto.",
    "sirve": "Da el agarre al piso y amortigua.",
    "sintomas": [
     "Labrado liso.",
@@ -2248,9 +2175,6 @@
    ],
    "certezaDe": {
     "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -2323,20 +2247,26 @@
  ],
  "cuando": [
   {
-   "que": "Cadena lubricar",
-   "cuando": "Cada <b>600 km</b>.",
-   "fuente": "Manual del propietario AKT NKD 125 (escaneado, sin cuadro de intervalos por km), copia entregada por el usuario; lectura del Auditor mecánico; consultado el 14-nov-2026; TallerYa unifica la lubricación de la cadena a 600 km para todas las líneas (decisión del 15-nov-2026) <span class=\"esq-s-ap\">Aproximado</span>",
-   "tarea": "cadena-lubricar"
+   "que": "Lubricar cadena",
+   "cuando": "<b>Cada 500 km</b>. Si llueve o la lavas, ese mismo día.",
+   "fuente": "Manual del propietario AKT NKD 125 (escaneado), leído en el manual: 500 km <span class=\"esq-s-ap\">Aproximado</span>",
+   "tarea": "cadena-lubricar",
+   "plazo": "Cada 500 km",
+   "detalle": "Si llueve o la lavas, ese mismo día."
   },
   {
    "que": "Revisar juego y desgaste de la cadena",
-   "cuando": "Cada vez que la lubricas (cada <b>600 km</b>).",
-   "fuente": "Práctica de taller: el juego exacto está en el manual del propietario de la NKD 125 (escaneado; cifra por confirmar) <span class=\"esq-s-ap\">Aproximado</span>"
+   "cuando": "<b>En cada lubricación</b>.",
+   "fuente": "Práctica de taller: el juego exacto está en el manual de servicio AKT (el del propietario está escaneado; cifra por confirmar) <span class=\"esq-s-ap\">Aproximado</span>",
+   "plazo": "En cada lubricación",
+   "detalle": ""
   },
   {
-   "que": "Revisar las bandas del freno",
-   "cuando": "Mira el <b>indicador de desgaste</b> cada vez que lubriques la cadena.",
-   "fuente": "Práctica de taller; el indicador viene en el catálogo, fig. F-8, ref. 6 <span class=\"esq-s-ap\">Aproximado</span>"
+   "que": "Revisar bandas del freno",
+   "cuando": "<b>En cada lubricación de la cadena</b>. Mira el indicador de desgaste.",
+   "fuente": "Práctica de taller; el indicador viene en el catálogo, fig. F-8, ref. 6 <span class=\"esq-s-ap\">Aproximado</span>",
+   "plazo": "En cada lubricación de la cadena",
+   "detalle": "Mira el indicador de desgaste."
   }
  ],
  "sujeta": {
@@ -2361,7 +2291,7 @@
    "8"
   ],
   "7": [
-   "4"
+   "3"
   ],
   "4": [
    "6",
@@ -2382,6 +2312,14 @@
      "23b"
     ],
     "torn": [
+     {
+      "nombre": "Tornillo del brazo de torque",
+      "corto": "Tornillo",
+      "ids": [
+       "7"
+      ],
+      "cant": 1
+     },
      {
       "nombre": "Tuerca del eje",
       "corto": "Tuerca",
@@ -2434,40 +2372,16 @@
     ]
    },
    {
-    "id": "freno",
-    "nombre": "Freno de tambor",
-    "corto": "Freno",
+    "id": "rueda",
+    "nombre": "Rueda y freno de tambor",
+    "corto": "Rueda y freno",
     "piezas": [
      "3",
      "8",
      "9",
      "4",
      "6",
-     "5"
-    ],
-    "torn": [
-     {
-      "nombre": "Tornillo de la leva",
-      "corto": "Tornillo",
-      "ids": [
-       "7"
-      ],
-      "cant": 1
-     }
-    ],
-    "pasos": [
-     4
-    ],
-    "marca": [
-     690,
-     150
-    ]
-   },
-   {
-    "id": "rueda",
-    "nombre": "Rueda",
-    "corto": "Rueda",
-    "piezas": [
+     "5",
      "12",
      "10",
      "11",
@@ -2478,6 +2392,7 @@
     ],
     "torn": [],
     "pasos": [
+     4,
      5
     ],
     "marca": [
@@ -2506,7 +2421,7 @@
  },
  "pendientes": [
   "Juego de la cadena y torque de la tuerca del eje y de los tornillos de la corona: el manual del propietario está escaneado; confirmar con el manual de servicio AKT.",
-  "Lado de la tuerca del eje y orden exacto de los bujes: confirmar con la moto o el manual de servicio.",
+  "Resuelto con el plano F-8: la cabeza del eje y el buje del portabandas (2) van del lado del freno; la tuerca (24), el buje izquierdo (22) y un tensor (23), del lado de la cadena.",
   "El piñón de salida va en el kit, pero se monta en el motor (tapa del piñón, fig. E-6): aquí se dibuja solo como parte de la cadena."
  ]
 }

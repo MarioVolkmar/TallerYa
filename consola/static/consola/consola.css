@@ -132,6 +132,7 @@ html[data-consola-tema="claro"] .cs-tema-oscuro { display: none !important; }
 .cs-sub { color: var(--cs-suave); margin-top: .25rem; }
 .cs-peq { font-size: .85rem; color: var(--cs-suave); }
 .cs-id { color: var(--cs-suave); font-weight: 500; font-size: .8em; }
+.cs-pestana[aria-current] .cs-id { color: inherit; }
 .cs-volver { display: inline-flex; align-items: center; gap: .3rem; font-size: .9rem; margin-bottom: .75rem; text-decoration: none; }
 .cs-vacio { color: var(--cs-suave); font-style: italic; }
 .cs-linea { padding: .3rem 0; border-bottom: 1px dashed var(--cs-borde); font-size: .92rem; }

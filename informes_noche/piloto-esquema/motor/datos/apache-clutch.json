@@ -13,7 +13,7 @@
   "laminaAria": "Dibujo del clutch con slipper de la TVS Apache RTR 160 4V en el eje de la caja: campana, manzana, discos, placa de presión con rampas, resortes, placa de los resortes y los pines que los separan. Cada número abre la ficha de su pieza.",
   "introFunciona": "Del ralentí a una reducción brusca en seis pasos. A la izquierda, el clutch cortado; a la derecha, el cigüeñal moviendo la campana, el eje de la caja adentro y cuánto aprietas la palanca.",
   "introCadenas": "En el clutch una pieza mal cuidada carga a las demás. Toca un número para ver la pieza en el dibujo.",
-  "introCuando": "Lo que pide el manual del propietario de la Apache RTR 160 4V y lo que conviene revisar en el taller."
+  "introCuando": "Plazos del manual de tu moto."
  },
  "pie": "Dibujo propio de TallerYa a partir del catálogo de partes TVS Apache RTR 160 4V 2026 (fig. 8). Prototipo local.",
  "encuadreArmado": [
@@ -136,7 +136,7 @@
  "moto": "tvs-apache160-4v",
  "figura": 8,
  "catalogo": "tvs-apache160-4v",
- "intervalos": "tvs_apache_rtr_160",
+ "intervalos": "tvs_apache_rtr_160_4v",
  "arte": "apache-clutch",
  "carcasas": [
   {
@@ -1763,6 +1763,7 @@
   "21": {
    "nombre": "Arandela de atrás de la campana",
    "que": "La arandela que va en el eje de la caja, detrás de la [[2|campana]] (posición aprox.).",
+   "corto": "Hace de tope para que la campana del clutch no roce contra la carcasa. Es una arandela en el eje de la caja, detrás de ella (posición aproximada).",
    "sirve": "Hace de tope para que la campana no roce contra la carcasa.",
    "sintomas": [
     "Ruido de roce con la palanca apretada."
@@ -1793,10 +1794,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ap",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1806,6 +1803,7 @@
   "1": {
    "nombre": "Retén de la campana",
    "que": "El aro que va junto al cubo de la [[2|campana]] (posición aprox.).",
+   "corto": "Mantiene la campana del clutch y su buje en su sitio sobre el eje (posición aproximada). Es un aro que va junto al centro de la campana.",
    "sirve": "Mantiene la campana y su [[3|buje]] en su sitio sobre el eje (posición aprox.).",
    "sintomas": [
     "Campana con juego o que suena al soltar la palanca."
@@ -1836,10 +1834,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ap",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1851,6 +1845,7 @@
    "cat": "CORONA CLUTCH · 1 pieza",
    "codigo": "NF070110",
    "que": "La canasta con la corona dentada atrás: la mueve el piñón del cigüeñal y en sus ventanas entran las orejas de los [[5|discos de fricción]].",
+   "corto": "Recibe la fuerza del motor y la reparte a los discos que agarran. Es la canasta del clutch, movida por el cigüeñal, donde encajan las orejas de esos discos.",
    "sirve": "Recibe la fuerza del motor y se la pasa a los discos de fricción.",
    "sintomas": [
     "Golpeteo o «clac» al soltar la palanca.",
@@ -1890,10 +1885,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1929,6 +1920,7 @@
    "cat": "ARANDELA ESPACIADORA CLUTCH · 1 pieza",
    "codigo": "M7070240",
    "que": "La arandela que va en el eje de la caja, entre la [[2|campana]] y la [[12|manzana]] (posición aprox.).",
+   "corto": "Sirve de separador para que el centro del clutch no roce contra la campana. Es una arandela en el eje de la caja, entre ambos (posición aproximada).",
    "sirve": "Hace de apoyo para que la manzana no roce contra la campana.",
    "sintomas": [
     "Campana con juego hacia adentro y hacia afuera."
@@ -1961,10 +1953,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -1974,6 +1962,7 @@
    "cat": "BUJE · 1 pieza",
    "codigo": "NF080040",
    "que": "El buje de acero que va en el eje de la caja, dentro de la [[2|campana]].",
+   "corto": "Deja girar libre la campana sobre el eje cuando aprietas la palanca del clutch. Es un buje de acero en el eje de la caja, dentro de ella.",
    "sirve": "Deja que la campana gire suelta sobre el eje cuando aprietas la palanca.",
    "sintomas": [
     "Campana con juego o que cabecea.",
@@ -2007,10 +1996,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -2020,6 +2005,7 @@
    "cat": "PORTA RESORTES · 1 pieza · también en el kit ref. 22 (kit clutch completo, NF070010)",
    "codigo": "NF070060",
    "que": "La placa de adentro, con tres torres que pasan por la [[12|manzana]] y por dentro de los [[10|resortes]]; en ellas enroscan los [[14|tornillos]]. Entre ella y la manzana van las rampas del slipper.",
+   "corto": "Aprieta los discos del clutch para que el motor mueva la moto; en algunas ayuda a soltarlos al reducir. Es la placa del paquete que empujan los resortes.",
    "sirve": "Aprieta los discos con la fuerza de los resortes; sus rampas ayudan a apretar al acelerar y la sueltan un poco cuando reduces de golpe.",
    "sintomas": [
     "Patina aunque los discos sean nuevos.",
@@ -2060,10 +2046,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2105,7 +2087,8 @@
   },
   "8": {
    "nombre": "Asiento del resorte antibrinco",
-   "que": "El aro plano que va en la [[12|manzana]], debajo del [[9|resorte antibrinco]].",
+   "que": "El aro plano que va en la [[12|manzana]], debajo del [[9|resorte antibrinco]]. No es el slipper: el antirrebote lo hacen las rampas entre la [[12|manzana]] y la [[4|placa de presión]].",
+   "corto": "Le da al resorte antibrinco un apoyo parejo para que no marque el centro del clutch. Es un aro plano que va justo debajo de ese resorte.",
    "sirve": "Le da un apoyo parejo al resorte para que no marque la manzana.",
    "sintomas": [
     "Tirones al soltar la palanca."
@@ -2136,10 +2119,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2148,7 +2127,8 @@
   },
   "9": {
    "nombre": "Resorte antibrinco",
-   "que": "Un aro de acero curvo (como un platillo) que va con su [[8|asiento]] en la [[12|manzana]], antes del primer disco.",
+   "que": "Un aro de acero curvo (como un platillo) que va con su [[8|asiento]] en la [[12|manzana]], antes del primer disco. No es el slipper: el antirrebote lo hacen las rampas entre la [[12|manzana]] y la [[4|placa de presión]].",
+   "corto": "Ayuda a que el clutch agarre suave, sin tirones ni temblor, al soltar la palanca. Es un aro de acero curvo que va antes del primer disco.",
    "sirve": "Hace que el clutch agarre suave, sin tirones ni temblor, cuando sueltas la palanca.",
    "sintomas": [
     "La moto sale a brincos aunque sueltes despacio."
@@ -2186,10 +2166,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2201,6 +2177,7 @@
    "cat": "DISCOS CLUTCH (LLEGA 2 UNDS X EMPAQUE) · 2 piezas · también en el kit ref. 22 (kit clutch completo, NF070010)",
    "codigo": "N9070310",
    "que": "Los discos con forro y orejas por fuera. El catálogo trae dos tipos con código distinto: dos de este y tres del [[6|otro tipo]].",
+   "corto": "Se aprietan contra los discos lisos y así pasan la fuerza del motor hacia la rueda. Van dentro del clutch, con orejas que encajan en la canasta; se gastan con el uso.",
    "sirve": "Al apretarse contra los [[7|separadores]] pasan la fuerza de la [[2|campana]] a la [[12|manzana]].",
    "sintomas": [
     "El motor sube de vueltas y la moto no avanza igual (patina), sobre todo en subida.",
@@ -2239,10 +2216,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -2252,6 +2225,7 @@
    "cat": "DISCOS CLUTCH (LLEGA 3 UNDS X EMPAQUE) · 3 piezas · también en el kit ref. 22 (kit clutch completo, NF070010)",
    "codigo": "N9070190",
    "que": "El otro tipo de disco de fricción; van tres, en los puestos que indica el manual de servicio.",
+   "corto": "Hacen lo mismo que los otros discos que agarran en el clutch, pero van en puestos específicos. El manual de servicio indica en qué orden se arman dentro del paquete.",
    "sirve": "Trabaja igual que los [[5|discos de fricción]] del otro tipo; va en el lugar que indica el manual de servicio.",
    "sintomas": [
     "Puede agarrar a saltos si quedó en el puesto equivocado."
@@ -2284,10 +2258,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -2297,6 +2267,7 @@
    "cat": "DISCO SEPARADOR CLUTCH · 5 piezas · también en el kit ref. 22 (kit clutch completo, NF070010)",
    "codigo": "NF070050",
    "que": "Los discos lisos de acero con estrías por dentro; van cinco, entre los de fricción.",
+   "corto": "Van intercalados entre los discos que agarran y mueven el eje de la caja. Son discos de acero lisos, con dientes por dentro, dentro del clutch.",
    "sirve": "Hacen de cara de apoyo para los discos de fricción y giran con la [[12|manzana]].",
    "sintomas": [
     "Clutch que arrastra: la moto se mueve con la palanca apretada."
@@ -2330,10 +2301,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -2343,6 +2310,7 @@
    "cat": "CORONA INTERNA CLUTCH · 1 pieza · también en el kit ref. 22 (kit clutch completo, NF070010)",
    "codigo": "NF070040",
    "que": "El cubo con estrías por fuera y por dentro: por fuera engranan los [[7|separadores]] y por dentro el eje de la caja; hacia la [[4|placa de presión]] tiene las rampas del slipper.",
+   "corto": "Pasa la fuerza de los discos del clutch al eje de la caja, para mover la moto. Es el cubo del centro, con ranuras por dentro y por fuera.",
    "sirve": "Pasa la fuerza de los discos al eje de la caja.",
    "sintomas": [
     "Clutch que arrastra aunque los discos estén buenos."
@@ -2377,10 +2345,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -2390,6 +2354,7 @@
    "cat": "ARANDELA · 1 pieza",
    "codigo": "M7070110",
    "que": "La arandela que va debajo de la [[16|tuerca]].",
+   "corto": "Reparte el apriete de la tuerca para que el centro del clutch quede firme sin marcarse. Es la arandela que va justo debajo de esa tuerca.",
    "sirve": "Reparte el apriete de la tuerca sobre la [[12|manzana]].",
    "sintomas": [
     "Tuerca que se afloja."
@@ -2422,10 +2387,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -2435,6 +2396,7 @@
    "cat": "TUERCA · 1 pieza",
    "codigo": "M7070100",
    "que": "La tuerca con brida que sujeta la [[12|manzana]] en el eje de la caja.",
+   "corto": "Impide que el centro del clutch se salga del eje de la caja. Es la tuerca grande que lo asegura ahí; se aprieta con su torque indicado.",
    "sirve": "Impide que la manzana se salga del eje.",
    "sintomas": [
     "Ruido metálico en el clutch si quedó floja."
@@ -2467,10 +2429,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -2480,6 +2438,7 @@
    "cat": "RESORTE PRESION CLUTCH · 3 piezas · también en el kit ref. 22 (kit clutch completo, NF070010)",
    "codigo": "NF070070",
    "que": "Los tres resortes que van entre la [[13|placa de los resortes]] y la [[12|manzana]]; por dentro de cada uno pasa una torre de la [[4|placa de presión]].",
+   "corto": "Mantienen apretados los discos para que la moto no patine al acelerar. Son resortes en espiral del clutch, que tú comprimes un poco más cuando aprietas la palanca.",
    "sirve": "Aprietan los discos para que el clutch no patine.",
    "sintomas": [
     "Patina con discos buenos.",
@@ -2514,10 +2473,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -2527,6 +2482,7 @@
    "cat": "PORTA DISCOS CLUTCH · 1 pieza · también en el kit ref. 22 (kit clutch completo, NF070010)",
    "codigo": "NF070080",
    "que": "La placa de afuera con tres orejas: lleva la [[17|balinera]] en el centro y los tres [[14|tornillos]].",
+   "corto": "Recibe el empuje de la palanca y suelta los discos para que puedas meter el cambio. Es la placa de afuera del clutch, con la balinera en el centro.",
    "sirve": "Recibe el empuje del [[18|pin adaptador]] y aleja la [[4|placa de presión]] para soltar los discos.",
    "sintomas": [
     "Clutch que no suelta parejo."
@@ -2561,10 +2517,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -2574,6 +2526,7 @@
    "cat": "TORNILLO M6X25 · 3 piezas · también en el kit ref. 22 (kit clutch completo, NF070010)",
    "codigo": "N2200500",
    "que": "Los tres tornillos con brida que sujetan la [[13|placa de los resortes]] y comprimen los [[10|resortes]].",
+   "corto": "Aprietan la placa de afuera del clutch y comprimen sus resortes para que los discos agarren. Son tornillos que van a las torres de la placa de presión.",
    "sirve": "Aprietan la placa de los resortes contra las torres de la [[4|placa de presión]].",
    "sintomas": [
     "Clutch que agarra disparejo si uno quedó flojo."
@@ -2607,10 +2560,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -2620,6 +2569,7 @@
    "cat": "RODAMIENTO BOLAS 15X32X9 · 1 pieza",
    "codigo": "M1200380",
    "que": "La balinera de 15 × 32 × 9 mm que va en el centro de la [[13|placa de los resortes]].",
+   "corto": "Deja girar la placa de los resortes con el clutch mientras el empuje le llega sin girar. Es una balinera en el centro de esa placa.",
    "sirve": "Deja que la placa gire con el clutch mientras el [[18|pin adaptador]] la empuja sin girar.",
    "sintomas": [
     "Chillido al apretar la palanca.",
@@ -2654,9 +2604,6 @@
    ],
    "certezaDe": {
     "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -2664,6 +2611,7 @@
   "18": {
    "nombre": "Pin adaptador",
    "que": "El pin corto que va entre el [[19|balín]] y la [[17|balinera]] de la [[13|placa de los resortes]] (posición aprox.).",
+   "corto": "Pasa el empuje del brazo del clutch a la placa de los resortes. Es un pin corto entre la bolita y la balinera (posición aproximada).",
    "sirve": "Pasa el empuje del brazo del clutch a la placa de los resortes.",
    "sintomas": [
     "Palanca dura o que no suelta del todo."
@@ -2695,10 +2643,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ap",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2708,6 +2652,7 @@
   "19": {
    "nombre": "Balín",
    "que": "Una bola de acero de 3/16 de pulgada entre el [[20|pin empujador]] y el [[18|pin adaptador]].",
+   "corto": "Hace que el empuje de la palanca llegue derecho, sin que las dos varillas rocen de lado. Es una bolita de acero entre el pin que empuja y su adaptador.",
    "sirve": "Deja que los pines se empujen sin rozar de lado: el empuje pasa por un punto.",
    "sintomas": [
     "Palanca áspera o con saltos."
@@ -2738,10 +2683,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2753,6 +2694,7 @@
    "cat": "PIN EMPUJADOR CLUTCH · 1 pieza",
    "codigo": "M7070150",
    "que": "El pin largo que recibe el empuje del brazo del clutch en la tapa y lo pasa al [[19|balín]].",
+   "corto": "Lleva el movimiento de la palanca hasta las piezas de adentro del clutch. Es el pin largo que recibe el empuje del brazo en la tapa.",
    "sirve": "Lleva el movimiento de la palanca hasta los pines de adentro.",
    "sintomas": [
     "Palanca dura o que no suelta del todo."
@@ -2785,10 +2727,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    }
@@ -2857,19 +2795,25 @@
  ],
  "cuando": [
   {
-   "que": "Cambiar el aceite del motor (baña el clutch)",
-   "cuando": "A los <b>500-750 km</b>, a los <b>5.000-6.000 km</b>, a los <b>11.500-12.000 km</b> y después cada <b>6.000 km</b> o <b>6 meses</b>. <b>10W-30</b> sintético API SL, JASO MA2: <b>1,2 L</b> (1,4 L si se desarma el motor).",
-   "fuente": "manual del propietario TVS Apache RTR 160 4V (inglés), cuadro de mantenimiento (p. 84 impresa, 91 del PDF) y lubricantes (p. 88 impresa, 95 del PDF). <span class=\"esq-s-ok\">Seguro</span>"
+   "que": "Cambiar aceite del motor",
+   "cuando": "<b>Primero a los 500-750 km</b>. Luego a los 5.000-6.000 y 11.500-12.000 km, y después cada 6.000 km o 6 meses. Baña el clutch: 10W-30 sintético API SL, JASO MA2; 1,2 L (1,4 L si se desarma el motor).",
+   "fuente": "manual del propietario TVS Apache RTR 160 4V (inglés), cuadro de mantenimiento (p. 84 impresa, 91 del PDF) y lubricantes (p. 88 impresa, 95 del PDF). <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "Primero a los 500-750 km",
+   "detalle": "Luego a los 5.000-6.000 y 11.500-12.000 km, y después cada 6.000 km o 6 meses. Baña el clutch: 10W-30 sintético API SL, JASO MA2; 1,2 L (1,4 L si se desarma el motor)."
   },
   {
-   "que": "Revisar el juego libre de la palanca",
-   "cuando": "<b>8 - 13 mm</b> en la punta de la palanca, con el motor frío; ajústalo con el ajustador del cable en el brazo del clutch y aprieta la contratuerca.",
-   "fuente": "manual del propietario TVS Apache RTR 160 4V (inglés), «Clutch adjustment» (pp. 95-96 impresas, 102-103 del PDF). <span class=\"esq-s-ok\">Seguro</span>"
+   "que": "Revisar juego de la palanca del clutch",
+   "cuando": "<b>Juego: 8-13 mm</b>. En la punta, con motor frío. Ajusta en el brazo del clutch y aprieta la contratuerca.",
+   "fuente": "manual del propietario TVS Apache RTR 160 4V (inglés), «Clutch adjustment» (pp. 95-96 impresas, 102-103 del PDF). <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "Juego: 8-13 mm",
+   "detalle": "En la punta, con motor frío. Ajusta en el brazo del clutch y aprieta la contratuerca."
   },
   {
-   "que": "Revisar los discos del clutch",
-   "cuando": "Revisarlos y cambiarlos si hace falta cada <b>24.000 km</b>, o antes si patina con el juego libre bien ajustado.",
-   "fuente": "manual del propietario TVS Apache RTR 160 4V (inglés), cuadro de mantenimiento (p. 84 impresa), fila «Clutch plates». <span class=\"esq-s-ok\">Seguro</span>"
+   "que": "Revisar discos del clutch",
+   "cuando": "<b>Cada 24.000 km</b>. Antes si patina con el juego bien ajustado. Cámbialos si hace falta.",
+   "fuente": "manual del propietario TVS Apache RTR 160 4V (inglés), cuadro de mantenimiento (p. 84 impresa), fila «Clutch plates». <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "Cada 24.000 km",
+   "detalle": "Antes si patina con el juego bien ajustado. Cámbialos si hace falta."
   }
  ],
  "sujeta": {

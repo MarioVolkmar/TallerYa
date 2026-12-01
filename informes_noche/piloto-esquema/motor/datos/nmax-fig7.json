@@ -13,7 +13,7 @@
   "laminaAria": "Dibujo de la bomba de aceite y del tapón de drenaje con su tamiz, en el cárter de la NMAX 155. Cada grupo abre sus piezas.",
   "introFunciona": "Cómo llega el aceite del fondo del cárter a todo el motor.",
   "introCadenas": "El aceite viejo no falla solo: se lleva la bomba y el motor.",
-  "introCuando": "Lo que pide el manual para el aceite y el tamiz, y cada cuánto."
+  "introCuando": "Manual y consejos de taller."
  },
  "pie": "TallerYa · piloto de esquema v2 · 16-nov-2026 · solo local",
  "encuadreArmado": [
@@ -312,6 +312,7 @@
    "nombre": "Bomba de aceite",
    "cat": "OIL PUMP ASSY · 1 pieza",
    "que": "La bomba que va por dentro del cárter, con un piñón que la mueve desde el cigüeñal.",
+   "corto": "Manda el aceite a presión por el filtro hacia el cigüeñal y la culata, para que nada se dañe. Va atornillada al motor, detrás del clutch.",
    "sirve": "Aspira el aceite del fondo del cárter por el [[4|tamiz]] y lo manda a presión al cigüeñal, a la biela y a la culata.",
    "sintomas": [
     "Suena un golpeteo metálico en la culata, sobre todo al arrancar en frío.",
@@ -351,10 +352,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -401,12 +398,8 @@
     ]
    ],
    "certezaDe": {
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
-    "cuando": "ap",
-    "que": "ok"
+    "cuando": "ap"
    },
    "codigo": "98502-05020",
    "rodar": "no",
@@ -419,6 +412,7 @@
    "nombre": "Tapón de drenaje B",
    "cat": "PLUG,DRAIN 1 · 1 pieza",
    "que": "El tapón grande del fondo del cárter. El manual lo llama perno de drenaje del aceite del motor B.",
+   "corto": "Cierra la salida del aceite viejo y sostiene la malla en su puesto; al quitarlo sale el aceite. Es el tapón grande del fondo del motor.",
    "sirve": "Cierra el orificio de drenaje y, con el [[5|resorte]], sostiene el [[4|tamiz]] en su sitio. Al quitarlo sale el aceite viejo.",
    "sintomas": [
     "Gotea aceite por el tapón.",
@@ -458,10 +452,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ok",
     "cuando": "ok"
    },
@@ -476,6 +466,7 @@
    "nombre": "Tamiz de aceite",
    "cat": "STRAINER, OIL · 1 pieza",
    "que": "Una malla en forma de vaso con su ceja de plástico, dentro del orificio del [[3|tapón B]].",
+   "corto": "Atrapa los pedazos grandes de mugre y metal antes de que la bomba los chupe. Es una malla en forma de vaso, en el hueco del tapón de drenaje.",
    "sirve": "Atrapa los pedazos grandes de mugre y de metal antes de que la [[1|bomba]] aspire el aceite.",
    "sintomas": [
     "La malla sale tapada con lodo negro o con limallas.",
@@ -514,10 +505,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ok",
     "cuando": "ok"
    },
@@ -588,6 +575,7 @@
    "nombre": "Resorte del tamiz",
    "cat": "SPRING, COMPRESSION · 1 pieza",
    "que": "Un resorte corto entre el [[3|tapón B]] y el [[4|tamiz]].",
+   "corto": "Aprieta la mallita del aceite en su asiento para que todo pase por ella. Es un resorte corto entre el tapón de drenaje y esa malla.",
    "sirve": "Aprieta el tamiz contra su asiento para que todo el aceite pase por la malla.",
    "sintomas": [
     "Falta al armar: el tamiz queda suelto."
@@ -620,10 +608,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -638,6 +622,7 @@
    "nombre": "Junta tórica del tapón",
    "cat": "O-RING · 1 pieza",
    "que": "El anillo de caucho que sella el [[3|tapón B]] contra el cárter.",
+   "corto": "No deja salir aceite por la rosca del tapón de drenaje. Es un anillo de caucho que sella ese tapón contra el motor, por la parte de abajo.",
    "sirve": "No deja salir el aceite por la rosca del tapón.",
    "sintomas": [
     "Gotea aceite por el tapón aunque esté bien apretado."
@@ -669,10 +654,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ok",
     "cuando": "ok"
    },
@@ -727,9 +708,6 @@
    ],
    "certezaDe": {
     "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ok",
     "cuando": "ok"
    }
@@ -790,30 +768,40 @@
  ],
  "cuando": [
   {
-   "que": "Aceite de motor: cambiar",
-   "cuando": "A los <b>1.000 km</b> y después cada <b>6.000 km</b> (lo avisa el indicador de cambio de aceite).",
+   "que": "Cambiar aceite del motor",
+   "cuando": "<b>A los 1.000 km y luego cada 6.000 km</b>. Lo avisa el indicador del tablero.",
    "fuente": "Plan de la NMAX en TallerYa = manual del propietario Yamaha NM-X 2022 (B6Y-F8199-S0), cuadro de mantenimiento y «Aceite del motor y tamiz de aceite» (pág. 9-12). <span class=\"esq-s-ok\">Seguro</span>",
-   "tarea": "aceite"
+   "tarea": "aceite",
+   "plazo": "A los 1.000 km y luego cada 6.000 km",
+   "detalle": "Lo avisa el indicador del tablero."
   },
   {
-   "que": "Nivel de aceite: revisar",
-   "cuando": "Antes de cada salida, con la moto en el gato central.",
-   "fuente": "manual del propietario Yamaha NM-X 2022 (B6Y-F8199-S0), pág. 9-12. <span class=\"esq-s-ok\">Seguro</span>"
+   "que": "Revisar nivel de aceite",
+   "cuando": "<b>Antes de cada salida</b>. En el gato central.",
+   "fuente": "manual del propietario Yamaha NM-X 2022 (B6Y-F8199-S0), pág. 9-12. <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "Antes de cada salida",
+   "detalle": "En el gato central."
   },
   {
-   "que": "Tamiz de aceite: limpiar",
-   "cuando": "Cada <b>12.000 km</b>.",
-   "fuente": "Plan de la NMAX en TallerYa (notas de la tarea de aceite), según el cuadro del manual (pág. 9-6). <span class=\"esq-s-ok\">Seguro</span>"
+   "que": "Limpiar tamiz de aceite",
+   "cuando": "<b>Cada 12.000 km</b>.",
+   "fuente": "Plan de la NMAX en TallerYa (notas de la tarea de aceite), según el cuadro del manual (pág. 9-6). <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "Cada 12.000 km",
+   "detalle": ""
   },
   {
-   "que": "Tamiz: mirarlo de paso",
-   "cuando": "Siempre que saques el tapón B, aunque no toque limpiarlo.",
-   "fuente": "Práctica de taller. <span class=\"esq-s-ap\">Aproximado</span>"
+   "que": "Mirar el tamiz",
+   "cuando": "<b>Siempre que saques el tapón B</b>. Aunque no toque limpiarlo.",
+   "fuente": "Práctica de taller. <span class=\"esq-s-ap\">Aproximado</span>",
+   "plazo": "Siempre que saques el tapón B",
+   "detalle": "Aunque no toque limpiarlo."
   },
   {
-   "que": "Junta tórica del tapón B y junta del perno A",
-   "cuando": "Nuevas en cada cambio de aceite.",
-   "fuente": "manual del propietario Yamaha NM-X 2022 (B6Y-F8199-S0), pág. 9-13. <span class=\"esq-s-ok\">Seguro</span>"
+   "que": "Cambiar juntas del tapón B y del perno A",
+   "cuando": "<b>En cada cambio de aceite</b>. Van nuevas.",
+   "fuente": "manual del propietario Yamaha NM-X 2022 (B6Y-F8199-S0), pág. 9-13. <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "En cada cambio de aceite",
+   "detalle": "Van nuevas."
   }
  ],
  "sujeta": {

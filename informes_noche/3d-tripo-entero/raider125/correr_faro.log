@@ -1,0 +1,25 @@
+rueda tras: eje [-0.6678, 0.3159] R 0.312  restos fuera del nodo que gira: 99 tri (fijo)
+rueda del: enderezada 1.58° (giro rígido sobre [0.663 0.296 0.011])
+rueda del: disco de revolución 0.66 -> gira
+rueda del: eje [0.6626, 0.2971] R 0.296  restos fuera del nodo que gira: 29 tri (fijo)
+  recorte mica: y = 0.003·z + 0.944 (46/56 columnas); contorno no; huecos a mica 0 tri
+C:\dev\TallerYa\garaje/static/garaje/modelos/raider125_tripo1.glb: 1.115 MB, 82012 tri, 37 nodos
+C:\dev\TallerYa\garaje/static/garaje/modelos/raider125_tripo1.glb: 0.979 MB, 70832 tri, 37 nodos
+escala 1.0150 ejes {'tras': [-0.6678, 0.3159], 'del': [0.6626, 0.2971]} nodos 37
+rueda del: talón llanta r=0.207  pestaña rin r=0.211  hueco -4 mm  rin descentrado 2.8 mm
+rueda del: borde de la llanta 0.284-0.300 (redondez 15.3 mm)  vértices fuera del radio 0
+rueda del: eje real inclinado 0.07° respecto a z
+rueda del: caucho.llanta_del de revolución 0.85
+rueda del: rin.rin_del de revolución 0.45
+rueda del: metal.disco_del de revolución 0.65
+rueda tras: talón llanta r=0.213  pestaña rin r=0.215  hueco -2 mm  rin descentrado 0.6 mm
+rueda tras: borde de la llanta 0.309-0.315 (redondez 6.4 mm)  vértices fuera del radio 0
+rueda tras: eje real inclinado 0.12° respecto a z
+rueda tras: caucho.llanta_tras de revolución 0.93
+rueda tras: rin.rin_tras de revolución 0.66
+gltf-transform validate: sin errores
+raider125_tripo1.glb: 0.98 MB, 70832 triángulos, 37 nodos, luces {'faro': 2, 'stop': 1, 'direccional': 4}
+FALLA: rueda del: la llanta no es redonda alrededor del pivote (15 mm): pivote descentrado o restos pegados
+FALLA: rueda del: rin.rin_del gira pero no es de revolución (0.45): hueco o bulto que da vueltas; dejarlo fijo
+REVISIÓN CON 2 FALLAS
+resumen: C:\dev\TallerYa\informes_noche/3d-tripo-entero/raider125\resumen.png | revisión: CON FALLAS

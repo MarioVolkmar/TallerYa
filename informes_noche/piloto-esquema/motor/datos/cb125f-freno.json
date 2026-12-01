@@ -13,7 +13,7 @@
   "laminaAria": "Dibujo del freno delantero de la CB 125F. Cada número abre la ficha de su pieza.",
   "introFunciona": "De la mano al disco en siete pasos. El cáliper aparece cortado por la mitad, como si lo miraras desde arriba: de sus dos pistones ves uno.",
   "introCadenas": "En un freno nada falla solo. Toca un número para ver la pieza en el dibujo.",
-  "introCuando": "Lo mismo que pide el plan de mantenimiento de TallerYa para esta moto."
+  "introCuando": "Plazos del manual de tu moto."
  },
  "pie": "TallerYa · piloto de esquema v8 · 16-nov-2026 · solo local",
  "encuadreArmado": [
@@ -408,6 +408,30 @@
    }
   },
   {
+   "id": "10b",
+   "n": "10",
+   "anc": [
+    411.628,
+    313.839
+   ],
+   "et": [
+    30,
+    34
+   ],
+   "vis": "arm",
+   "chica": 1,
+   "comun": "pasador",
+   "marco": "LOC",
+   "p": {
+    "x": -12,
+    "y": -38,
+    "cuerpo": "lateral",
+    "r": 3.5,
+    "largo": 96,
+    "cabeza": 7
+   }
+  },
+  {
    "id": "11",
    "n": "11",
    "arte": "arteCaliper",
@@ -460,6 +484,21 @@
    ],
    "et": [
     -30,
+    -40
+   ],
+   "vis": "exp",
+   "chica": 1
+  },
+  {
+   "id": "9b",
+   "n": "9",
+   "arte": "arteTapon",
+   "anc": [
+    395.1,
+    309.4
+   ],
+   "et": [
+    30,
     -40
    ],
    "vis": "exp",
@@ -577,20 +616,28 @@
    }
   },
   {
-   "t": "<b>Tapón del pasador.</b> Desenróscalo con la herramienta que calce en su cabeza. Guárdalo donde no se pierda.",
+   "t": "<b>Tapones de los pasadores.</b> Desenrosca los dos con la herramienta que calce en su cabeza. Guárdalos donde no se pierdan.",
    "m": {
     "9": [
      -300,
      -185
+    ],
+    "9b": [
+     -300,
+     -159
     ]
    }
   },
   {
-   "t": "<b>Pasador de las pastillas.</b> Sácalo. Es lo que sostiene las pastillas: al salir, caen. Si está oxidado o doblado, va uno nuevo.",
+   "t": "<b>Pasadores de las pastillas.</b> Saca los dos: sostienen las pastillas y, al salir el segundo, caen. Si alguno está oxidado o doblado, va nuevo.",
    "m": {
     "10": [
      -222,
      -112
+    ],
+    "10b": [
+     -217,
+     -82
     ]
    }
   },
@@ -621,8 +668,8 @@
    "dif": "taller",
    "m": {
     "11": [
-     -83,
-     -122
+     -88,
+     -126
     ],
     "3": [
      -83,
@@ -723,6 +770,7 @@
    "nombre": "Sellos del pistón (juego)",
    "cat": "SEAL SET, PISTON · 2 piezas",
    "que": "Dos juegos de cauchos, uno por [[5|pistón]]: el sello va en la ranura del cáliper y el guardapolvo afuera.",
+   "corto": "No dejan salir líquido, protegen del mugre y ayudan a que los pistones regresen al soltar el freno. Son dos cauchos por pistón, dentro del cáliper.",
    "sirve": "El sello no deja salir el líquido y, al soltar el freno, jala el [[5|pistón]] de vuelta: se tuerce un poquito al frenar y regresa. El guardapolvo no deja entrar agua ni mugre.",
    "fallas": [
     [
@@ -761,10 +809,6 @@
     "Sello endurecido → el [[5|pistón]] no regresa y las pastillas rozan el disco."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -775,6 +819,7 @@
    "nombre": "Pastillas de freno (juego)",
    "cat": "PAD SET, FR. · 1 pieza",
    "que": "Dos placas de acero con un bloque de material de fricción pegado. Tienen una ranura en el centro que avisa el desgaste.",
+   "corto": "Rozan el disco para frenar la moto y se gastan para que él dure más. Son dos placas dentro del cáliper, con una ranura que avisa el desgaste.",
    "sirve": "Son las que rozan el disco. Se gastan a propósito para que el disco dure.",
    "fallas": [
     [
@@ -820,10 +865,6 @@
     "Pastillas untadas → frenas menos y toca cambiarlas."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ok",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ok"
    },
@@ -834,6 +875,7 @@
    "nombre": "Purgador",
    "cat": "SCREW, BLEEDER · 1 pieza",
    "que": "Un tornillo hueco en la parte alta del [[11|cáliper]], con una tapita de caucho.",
+   "corto": "Por ahí sacas el aire y el líquido viejo cuando cambias o purgas los frenos. Es un tornillo hueco en la parte alta del cáliper.",
    "sirve": "Por ahí sale el aire y el líquido viejo cuando cambias el líquido o purgas.",
    "fallas": [
     [
@@ -867,10 +909,6 @@
     "Purgador tapado → no sale el aire y la manigueta queda esponjosa."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ok"
    },
@@ -913,10 +951,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -926,6 +960,7 @@
    "nombre": "Pistón del cáliper",
    "cat": "PISTON · 2 piezas",
    "que": "Un cilindro metálico, hueco por delante, que vive dentro del [[11|cáliper]]. Este cáliper lleva dos, uno al lado del otro.",
+   "corto": "El líquido lo empuja por detrás y él aprieta la pastilla contra el disco. Es un cilindro metálico hueco que vive dentro del cáliper del freno.",
    "sirve": "El líquido los empuja por detrás y ellos empujan la [[2|pastilla]]. Juntos tienen mucha más área que el pistón de la bomba: así multiplican la fuerza de tu mano.",
    "fallas": [
     [
@@ -969,10 +1004,6 @@
     "Pistón sucio o picado → rompe el [[1|sello]] y el cáliper bota líquido."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1021,10 +1052,6 @@
     "Resorte flojo → las [[2|pastillas]] traquetean y se gastan en cuña."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1065,10 +1092,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1078,6 +1101,7 @@
    "nombre": "Guardapolvo del pasador",
    "cat": "BOOT B, BUSH · 1 pieza",
    "que": "Un fuelle de caucho entre el cuerpo del [[11|cáliper]] y uno de los pasadores del [[12|soporte]].",
+   "corto": "Cuida el pasador del agua y la mugre para que el cáliper deslice libre y frene parejo. Es un fuelle de caucho entre el cuerpo y el soporte.",
    "sirve": "Protege el pasador para que el cáliper siga deslizándose (flotando) sin oxidarse.",
    "fallas": [
     [
@@ -1116,10 +1140,6 @@
     "Guardapolvo roto → entra agua, el pasador del [[12|soporte]] se oxida y el cáliper deja de flotar."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1162,10 +1182,6 @@
     "Sin tapón → el [[10|pasador]] se oxida y las [[2|pastillas]] no se deslizan."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1180,6 +1196,7 @@
    "nombre": "Pasador de las pastillas",
    "cat": "PIN, HANGER · 2 piezas",
    "que": "Una varilla de acero que atraviesa el [[11|cáliper]] y las orejas de las [[2|pastillas]].",
+   "corto": "Sostiene las pastillas y las deja moverse hacia el disco y de regreso. Es una varillita de acero que atraviesa el cáliper y sus orejas.",
    "sirve": "Sostiene las pastillas y las deja deslizarse hacia el disco y de regreso.",
    "fallas": [
     [
@@ -1219,10 +1236,6 @@
     "Pasador oxidado → una pastilla queda pegada al disco y se calienta."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1233,6 +1246,7 @@
    "nombre": "Cáliper (cuerpo)",
    "cat": "CALIPER SUB ASSY., R. FR. · 1 pieza",
    "que": "La «pinza» del freno: un cuerpo de aluminio con dos cilindros adentro. En la CB 125F es flotante y de dos pistones, uno al lado del otro.",
+   "corto": "Aprieta las pastillas contra el disco usando la presión del líquido. Es la «pinza» del freno que abraza el disco, con sus pistones por dentro.",
    "sirve": "Convierte la presión del líquido en fuerza sobre las [[2|pastillas]]. Los [[5|pistones]] empujan una pastilla y el cuerpo se corre en sus pasadores para jalar la otra.",
    "fallas": [
     [
@@ -1282,10 +1296,6 @@
     "Cilindro oxidado → el [[5|pistón]] se pega y el freno queda arrastrando."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ok"
    },
@@ -1296,6 +1306,7 @@
    "nombre": "Soporte del cáliper",
    "cat": "BRACKET SUB ASSY., R. FR. · 1 pieza",
    "que": "Una pieza fundida que se atornilla a la barra. En sus dos pasadores se desliza el cuerpo del [[11|cáliper]].",
+   "corto": "Aguanta la fuerza de la frenada y deja que el cáliper se mueva para apretar parejo. Es la pieza fundida atornillada a una barra, donde él desliza.",
    "sirve": "Aguanta la fuerza del frenado y deja flotar el cáliper para que las dos pastillas aprieten parejo.",
    "fallas": [
     [
@@ -1335,10 +1346,6 @@
     "Pasadores oxidados → el [[11|cáliper]] deja de flotar y una sola pastilla trabaja."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1349,6 +1356,7 @@
    "nombre": "Tornillos del soporte",
    "cat": "BOLT, FLANGE, 8X25 · 2 piezas",
    "que": "Los dos tornillos que fijan el [[12|soporte]] a las orejas de la barra.",
+   "corto": "Aguantan toda la fuerza de la frenada de adelante, así que son de seguridad. Son los tornillos que fijan el soporte del cáliper a la barra.",
    "sirve": "Aguantan toda la fuerza del frenado de la rueda delantera. Son de seguridad.",
    "fallas": [
     [
@@ -1382,10 +1390,6 @@
     "Tornillo flojo → el [[12|soporte]] golpea al frenar y el cáliper puede morder el disco."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1452,15 +1456,19 @@
  ],
  "cuando": [
   {
-   "que": "Líquido de frenos: cambiar",
-   "cuando": "Cada <b>2 años</b>, aunque la moto ruede poco: el líquido absorbe agua. Usa DOT3 o DOT4 de envase sellado. Si no tienes experiencia purgando, hazlo en el taller (el manual lo pide así).",
+   "que": "Cambiar líquido de frenos",
+   "cuando": "<b>Cada 2 años</b>. Aunque ruedes poco. DOT3 o DOT4 sellado; si no sabes purgar, en el taller.",
    "fuente": "Manual del propietario Honda CB125F (español), cuadro de mantenimiento (págs. impresas 35-36), fila «Líquido de frenos»: 2 años; pág. 55: DOT3 o DOT4. <span class=\"esq-s-ok\">Seguro</span>",
-   "tarea": "liquido-frenos"
+   "tarea": "liquido-frenos",
+   "plazo": "Cada 2 años",
+   "detalle": "Aunque ruedes poco. DOT3 o DOT4 sellado; si no sabes purgar, en el taller."
   },
   {
-   "que": "Pastillas y nivel del líquido: revisar",
-   "cuando": "Antes de rodar y en cada servicio. Cambia las dos pastillas del cáliper cuando una llegue al indicador de desgaste; si el nivel baja de la marca LOWER, revísalas.",
-   "fuente": "Manual del propietario Honda CB125F (español), págs. impresas 40, 64 y 65: inspección previa, nivel del líquido y pastillas delanteras. <span class=\"esq-s-ok\">Seguro</span>"
+   "que": "Revisar pastillas y nivel de líquido",
+   "cuando": "<b>Antes de rodar y en cada servicio</b>. Cambia las dos pastillas cuando una llegue al indicador. Nivel bajo la marca LOWER: revísalas.",
+   "fuente": "Manual del propietario Honda CB125F (español), págs. impresas 40, 64 y 65: inspección previa, nivel del líquido y pastillas delanteras. <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "Antes de rodar y en cada servicio",
+   "detalle": "Cambia las dos pastillas cuando una llegue al indicador. Nivel bajo la marca LOWER: revísalas."
   }
  ],
  "sujeta": {
@@ -1525,7 +1533,9 @@
      "2b",
      "6",
      "10",
-     "9"
+     "9",
+     "10b",
+     "9b"
     ],
     "torn": [],
     "pasos": [

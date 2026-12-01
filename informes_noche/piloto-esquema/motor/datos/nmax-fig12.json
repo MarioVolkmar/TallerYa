@@ -19,7 +19,7 @@
   "laminaAria": "Dibujo de la transmisión CVT de la NMAX 155 sin su tapa: variador adelante, correa y polea trasera con el clutch. Cada número abre la ficha de su pieza.",
   "introFunciona": "Del ralentí a la velocidad de crucero en siete pasos. A la izquierda, la correa vista de lado; a la derecha, el variador cortado y el clutch de frente.",
   "introCadenas": "En la CVT todo trabaja en cadena: una pieza gastada carga a las demás. Toca un número para ver la pieza en el dibujo.",
-  "introCuando": "Lo que pide el manual de Yamaha y el plan de mantenimiento de TallerYa para esta moto."
+  "introCuando": "Manual y consejos de taller."
  },
  "pie": "TallerYa · piloto de esquema CVT · 16-nov-2026 · solo local",
  "refsFigura": [
@@ -1227,6 +1227,7 @@
    "nombre": "Polea móvil del variador",
    "cat": "PRIMARY SLIDING SHEAVE COMP. · 1 pieza",
    "que": "La mitad de adentro del variador, en la punta del cigüeñal: un cono de aluminio que se corre sobre el [[5|buje]]. Por detrás tiene seis canales inclinados (aprox.) por donde suben los rodillos.",
+   "corto": "Cambia sola la relación: abierta te da fuerza para arrancar y al cerrarse más velocidad. Es la mitad de adentro del variador, en el cigüeñal.",
    "sirve": "Cambia la relación sola. Con pocas revoluciones queda abierta y la correa baja al centro (fuerza para arrancar); con más revoluciones los [[2|rodillos]] la empujan, se cierra y la correa sube (velocidad).",
    "fallas": [
     [
@@ -1285,10 +1286,6 @@
     "Cara quemada → la correa patina más."
    ],
    "certezaDe": {
-    "que": "ap",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1299,6 +1296,7 @@
    "nombre": "Rodillos del variador (juego)",
    "cat": "WEIGHT SET · 1 juego",
    "que": "Seis cilindros pesados con funda de plástico duro. Van en los canales inclinados de la [[1|polea móvil]], apoyados por detrás en la rampa.",
+   "corto": "Hacen el cambio solos: con las revoluciones se abren hacia afuera y mueven la polea para subir la relación. Son seis pesas cilíndricas dentro del variador.",
    "sirve": "Son el «cerebro» del cambio: con las revoluciones salen por fuerza centrífuga, suben por los canales y, como la rampa no se mueve, empujan la polea móvil hacia la fija. Su peso decide a cuántas vueltas sube la correa.",
    "fallas": [
     [
@@ -1407,10 +1405,6 @@
     "Rodillos de otro peso → la moto se queda sin vueltas en las lomas."
    ],
    "certezaDe": {
-    "que": "ap",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1421,6 +1415,7 @@
    "nombre": "Rampa del variador",
    "cat": "CAM · 1 pieza",
    "que": "Una placa de tres brazos, fija al cigüeñal detrás de los rodillos. Es la pared de atrás del variador, casi plana; las rampas están en los canales de la polea móvil.",
+   "corto": "Hace que los rodillos empujen la polea móvil cuando subes de vueltas. Es una placa de tres brazos fija al cigüeñal, detrás de ellos, en el variador.",
    "sirve": "Los [[2|rodillos]] quedan atrapados entre ella y los canales de la polea móvil. Como la placa no se mueve, cuando los rodillos salen la que se corre es la polea móvil, hacia la fija.",
    "fallas": [
     [
@@ -1459,10 +1454,6 @@
     "Rampa marcada → los [[2|rodillos]] nuevos se gastan rápido."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1473,6 +1464,7 @@
    "nombre": "Deslizadores de la rampa",
    "cat": "SLIDER · 3 piezas",
    "que": "Tres guías de plástico en las puntas de los brazos de la rampa.",
+   "corto": "Centran la placa dentro de la polea móvil para que corra suave, sin metal contra metal. Son tres guías plásticas en las puntas de sus brazos.",
    "sirve": "Centran la rampa dentro de la polea móvil y dejan que la polea se corra suave, sin metal contra metal.",
    "fallas": [
     [
@@ -1510,10 +1502,6 @@
     "Guías gastadas → la [[3|rampa]] golpetea dentro de la polea."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1524,6 +1512,7 @@
    "nombre": "Buje del variador",
    "cat": "COLLAR, GUIDE · 1 pieza",
    "que": "Un tubo de acero liso que entra en el centro de la [[1|polea móvil]] y se monta en el cigüeñal.",
+   "corto": "Es el riel por donde corre la polea móvil al abrirse y cerrarse. Es un tubo liso de acero en el centro de ella, en el cigüeñal.",
    "sirve": "Es el riel por donde se corre la polea móvil al abrir y cerrar.",
    "fallas": [
     [
@@ -1562,10 +1551,6 @@
     "Buje con escalón → la [[1|polea móvil]] se traba y el cambio va a saltos."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1576,6 +1561,7 @@
    "nombre": "Polea fija del variador (con aletas)",
    "cat": "SHEAVE, PRIMARY FIXED · 1 pieza",
    "que": "La mitad de afuera del variador. Por delante tiene aletas que soplan aire a la caja; por detrás, el cono donde corre la correa.",
+   "corto": "Es la pared fija donde trabaja la correa adelante, y con sus aletas la enfría. Es la mitad de afuera del variador, en la punta del cigüeñal.",
    "sirve": "Es la pared fija del variador: la [[1|polea móvil]] se acerca o se aleja de ella. Las aletas enfrían la correa.",
    "fallas": [
     [
@@ -1626,10 +1612,6 @@
     "Surcos en el cono → la correa se desgasta más rápido."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1640,6 +1622,7 @@
    "nombre": "Portazapatas del clutch",
    "cat": "CLUTCH CARRIER ASSY · 1 conjunto (trae 8 a 11)",
    "que": "Una placa de aluminio que se monta en la polea trasera. Lleva tres pasadores donde pivotan las [[8|zapatas]].",
+   "corto": "Sostiene las zapatas que, al acelerar, se abren y agarran la campana para arrancar. Es una placa de aluminio montada en la polea trasera de la scooter.",
    "sirve": "Gira con la polea trasera y lleva las zapatas. Con las revoluciones las zapatas se abren y agarran la [[24|campana]]: así el motor mueve la rueda.",
    "fallas": [
     [
@@ -1681,10 +1664,6 @@
     "Huecos gastados → las [[8|zapatas]] quedan flojas y el clutch vibra."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1695,6 +1674,7 @@
    "nombre": "Zapatas del clutch",
    "cat": "CLUTCH WEIGHT SHOE SET · 1 juego",
    "que": "Tres medias lunas pesadas con un forro de fricción por fuera, montadas en el portazapatas.",
+   "corto": "Al acelerar se abren, agarran la campana y la moto arranca; en ralentí se recogen. Son tres piezas curvas con forro, montadas en la polea trasera.",
    "sirve": "Con pocas revoluciones los [[10|resortes]] las tienen recogidas y la rueda no se mueve. Al acelerar, la fuerza centrífuga las abre, el forro toca la [[24|campana]] y la moto arranca.",
    "fallas": [
     [
@@ -1748,10 +1728,6 @@
     "Zapatas gastadas → marcan la [[24|campana]]."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1790,10 +1766,6 @@
     "Caucho duro → golpeteo del clutch al arrancar."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1804,6 +1776,7 @@
    "nombre": "Resortes de las zapatas",
    "cat": "SPRING, CLUTCH WEIGHT · 3 piezas",
    "que": "Tres resortes cortos que unen las [[8|zapatas]].",
+   "corto": "Mantienen las zapatas recogidas en ralentí y deciden a qué vueltas empiezan a agarrar. Son tres resortes cortos que las unen, atrás en la transmisión.",
    "sirve": "Las mantienen recogidas en ralentí: deciden a cuántas revoluciones engancha el clutch.",
    "fallas": [
     [
@@ -1833,10 +1806,6 @@
     "Resortes estirados → las [[8|zapatas]] se abren antes y rozan en ralentí."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1875,10 +1844,6 @@
     "Seguro flojo → la [[8|zapata]] se sale del pasador."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1889,6 +1854,7 @@
    "nombre": "Polea fija trasera",
    "cat": "SECONDARY FIXED SHEAVE COMP. · 1 pieza",
    "que": "La mitad de adentro de la polea trasera, con un eje hueco largo que va al eje de la transmisión.",
+   "corto": "Es la pared fija de la polea de atrás; sobre su eje van el resorte y las zapatas. Es la mitad de adentro de esa polea.",
    "sirve": "Es la pared fija de la polea trasera. Por su eje pasan el [[18|resorte]], el [[7|portazapatas]] y la campana. En ese eje van fijos los tres [[16|pasadores guía]] con sus bujes: son la mitad fija de la leva de torque.",
    "fallas": [
     [
@@ -1931,10 +1897,6 @@
     "Rodamiento seco → zumbido atrás."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1945,6 +1907,7 @@
    "nombre": "Polea móvil trasera",
    "cat": "SECONDARY SLIDING SHEAVE · 1 pieza",
    "que": "La mitad de afuera de la polea trasera. Su cuello (el tubo del centro) tiene tres ranuras inclinadas; por ellas asoman los [[16|pasadores guía]], fijos en el eje de la [[12|polea fija]].",
+   "corto": "Aprieta la correa con ayuda del resorte y se abre cuando adelante la correa sube. Es la mitad de afuera de la polea trasera de la scooter.",
    "sirve": "El [[18|resorte]] la empuja contra la fija y aprieta la correa. Cuando adelante la correa sube, aquí baja y abre esta polea. Si haces fuerza (subida, acelerón), sus ranuras se deslizan sobre los pasadores y la cierran más: la moto «baja un cambio» sola.",
    "fallas": [
     [
@@ -2028,10 +1991,6 @@
     "Ranuras gastadas → el cambio hacia abajo se traba."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2042,6 +2001,7 @@
    "nombre": "Sellos de la polea móvil trasera (primer par)",
    "cat": "SEAL · 2 piezas",
    "que": "Dos sellos de caucho en el centro de la polea móvil trasera.",
+   "corto": "Junto con el otro par, guardan la grasa adentro y la alejan de la correa. Son dos sellos de caucho en el centro de la polea móvil trasera.",
    "sirve": "Junto con el [[15|segundo par]], guardan la grasa adentro y la mantienen lejos de la correa.",
    "fallas": [
     [
@@ -2070,10 +2030,6 @@
     "Sello seco → la grasa unta la [[25|correa]]."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2084,6 +2040,7 @@
    "nombre": "Sellos de la polea móvil trasera (segundo par)",
    "cat": "SEAL (otra medida) · 2 piezas",
    "que": "Dos sellos de caucho de otra medida, también en el cuello de la polea móvil trasera.",
+   "corto": "Junto con el otro par, impiden que la grasa de las guías llegue a la correa. Son dos sellos de caucho en el cuello de la polea móvil trasera.",
    "sirve": "Junto con el [[14|primer par]], guardan la grasa de la leva de torque lejos de la correa.",
    "fallas": [
     [
@@ -2112,10 +2069,6 @@
     "Sello seco → la grasa unta la [[25|correa]]."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2126,6 +2079,7 @@
    "nombre": "Pasadores guía",
    "cat": "PIN, GUIDE · 3 piezas",
    "que": "Tres pasadores cortos fijos en el eje de la [[12|polea fija trasera]], cada uno con su [[17|buje]]. Asoman por las ranuras inclinadas del cuello de la [[13|polea móvil]].",
+   "corto": "Hacen que la polea trasera se abra o se cierre según la fuerza que pida la rueda. Son tres pasadores en su cuello, que asoman por unas ranuras.",
    "sirve": "Son la parte fija de la leva de torque: con fuerza en la rueda, las ranuras de la polea móvil se deslizan sobre ellos y la polea se cierra.",
    "fallas": [
     [
@@ -2155,10 +2109,6 @@
     "Pasadores planos → la [[13|polea móvil]] no cierra bien y pierdes fuerza en subida."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2169,6 +2119,7 @@
    "nombre": "Bujes de los pasadores guía",
    "cat": "COLLAR, GUIDE · 3 piezas",
    "que": "Tres bujes cortos que van sobre los [[16|pasadores guía]], en el eje de la polea fija.",
+   "corto": "Dejan que la polea móvil trasera se deslice suave sobre sus guías. Son tres bujes cortos puestos sobre esos pasadores, en la transmisión de la scooter.",
    "sirve": "Son lo que de verdad toca la ranura de la polea móvil: dejan que se deslice suave sobre el pasador.",
    "fallas": [
     [
@@ -2199,10 +2150,6 @@
     "Bujes gastados → la [[13|polea móvil]] se traba."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2213,6 +2160,7 @@
    "nombre": "Resorte de torque",
    "cat": "SPRING, SECONDARY · 1 pieza",
    "que": "Un resorte grueso entre la polea móvil trasera y el portazapatas.",
+   "corto": "Aprieta la correa en la polea trasera para que no patine. Es un resorte grueso que va entre la polea móvil y la placa de las zapatas.",
    "sirve": "Empuja la [[13|polea móvil trasera]] para que la correa quede apretada. Decide qué tanta fuerza hace falta para que la correa suba adelante (y cuándo la moto «baja el cambio» sola).",
    "fallas": [
     [
@@ -2251,10 +2199,6 @@
     "Resorte distinto → hay que ajustar los [[2|rodillos]]."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2293,10 +2237,6 @@
     "Asiento marcado → ruido atrás al soltar el acelerador."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2337,10 +2277,6 @@
     "Tuerca floja → el clutch queda con juego y golpetea."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2351,6 +2287,7 @@
    "nombre": "Rodamiento del eje de la polea fija",
    "cat": "BEARING · 1 pieza",
    "que": "Un rodamiento de bolas en la punta del eje de la [[12|polea fija trasera]].",
+   "corto": "Junto con otro rodamiento, deja que la polea trasera gire sobre su eje. Es un rodamiento de bolas en la punta, en la polea fija.",
    "sirve": "Junto con el [[23|rodamiento de agujas]], deja que la polea trasera gire sobre el eje de la transmisión.",
    "fallas": [
     [
@@ -2380,10 +2317,6 @@
     "Rodamiento seco → zumbido atrás."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2422,10 +2355,6 @@
     "Anillo flojo → el [[21|rodamiento]] se sale de su sitio."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2436,6 +2365,7 @@
    "nombre": "Rodamiento de agujas de la polea fija",
    "cat": "BEARING · 1 pieza",
    "que": "El otro rodamiento del eje de la polea fija trasera; por la forma del plano es de agujas.",
+   "corto": "Deja que la polea gire sobre el eje cuando la rueda está suelta. Es un rodamiento de agujas en el eje de la polea fija trasera.",
    "sirve": "Deja que la polea gire respecto al eje cuando el clutch está suelto.",
    "fallas": [
     [
@@ -2468,10 +2398,6 @@
     "Rodamiento picado → zumbido atrás."
    ],
    "certezaDe": {
-    "que": "ap",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2482,6 +2408,7 @@
    "nombre": "Campana del clutch",
    "cat": "CLUTCH HOUSING COMP. · 1 pieza",
    "que": "Un tambor de acero que tapa el clutch. Está unido al eje que va a la rueda trasera.",
+   "corto": "Recibe el agarre de las zapatas y así empieza a girar la rueda. Es un tambor de acero que cubre el clutch de la scooter.",
    "sirve": "Es lo que agarran las [[8|zapatas]]. Cuando se abren y la tocan, la campana gira y con ella la rueda.",
    "fallas": [
     [
@@ -2723,10 +2650,6 @@
     "Campana con escalón → las [[8|zapatas]] nuevas no asientan."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2737,6 +2660,7 @@
    "nombre": "Correa de transmisión",
    "cat": "V-BELT · 1 pieza",
    "que": "Una correa de caucho con fibras por dentro y dientes por debajo. Corre entre el variador (adelante) y la polea trasera.",
+   "corto": "Lleva la fuerza del motor a la rueda y, al subir y bajar en las poleas, cambia sola la relación. Es la banda de caucho del lado izquierdo.",
    "sirve": "Lleva la fuerza del motor a la rueda. Como trabaja en conos, sube y baja en cada polea: eso es lo que cambia la relación sin cambios.",
    "fallas": [
     [
@@ -2826,10 +2750,6 @@
     "Correa patinando → recalienta la [[1|polea móvil]] y vidria las [[8|zapatas]]."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ok"
    },
@@ -2867,10 +2787,6 @@
     "Arandela torcida → la rampa no asienta plana."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2909,10 +2825,6 @@
     "Arandela torcida → la tuerca no aprieta parejo."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2923,6 +2835,7 @@
    "nombre": "Tuerca del variador",
    "cat": "NUT · 1 pieza",
    "que": "La tuerca que cierra todo el variador en la punta del cigüeñal.",
+   "corto": "Mantiene armado y apretado todo el variador para que no se salga nada. Es la tuerca de la punta del cigüeñal, que sujeta la polea de aletas.",
    "sirve": "Sujeta la [[6|polea de aletas]] y aprieta el variador.",
    "fallas": [
     [
@@ -2951,10 +2864,6 @@
     "Tuerca floja → golpe en la tapa al acelerar."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -2992,10 +2901,6 @@
     "Tuerca floja → golpeteo atrás."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -3006,6 +2911,7 @@
    "nombre": "Rodamiento de la tapa",
    "cat": "BEARING · 1 pieza",
    "que": "Un rodamiento en la tapa de la CVT, frente al eje trasero.",
+   "corto": "Sostiene la punta del eje para que no se doble. Es un rodamiento en la tapa de la transmisión automática, frente al eje de atrás.",
    "sirve": "Sostiene la punta del eje para que no flecte.",
    "fallas": [
     [
@@ -3034,10 +2940,6 @@
     "Rodamiento seco → zumbido en la tapa."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -3075,10 +2977,6 @@
     "Buje marcado → el eje baila en el rodamiento."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -3116,10 +3014,6 @@
     "Anillo flojo → el rodamiento se sale de la tapa."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -3158,10 +3052,6 @@
     "Arandela gastada → cambia la separación de las poleas."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -3202,10 +3092,6 @@
     "Filtro tapado → la caja se calienta y la [[25|correa]] se agrieta antes de tiempo."
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ok",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ok"
    }
@@ -3312,30 +3198,40 @@
  ],
  "cuando": [
   {
-   "que": "Cambiar la correa",
-   "cuando": "Cada <b>18.000 km</b>, cuando parpadea el indicador V-BELT del tablero.",
+   "que": "Cambiar correa",
+   "cuando": "<b>Cada 18.000 km</b>. Antes si parpadea V-BELT en el tablero.",
    "fuente": "Manual del propietario Yamaha NMAX 2022 (B6Y4) y plan de TallerYa (tarea «Correa CVT»). Es el manual de la versión 2022: la BBE4 usa el mismo indicador. <span class=\"esq-s-ok\">Seguro</span>",
-   "tarea": "correa-cvt"
+   "tarea": "correa-cvt",
+   "plazo": "Cada 18.000 km",
+   "detalle": "Antes si parpadea V-BELT en el tablero."
   },
   {
-   "que": "Revisar el filtro de la caja de la correa",
-   "cuando": "Cada <b>6.000 km</b>; cámbialo si hace falta.",
-   "fuente": "Manual del propietario Yamaha NMAX 2022. <span class=\"esq-s-ok\">Seguro</span>"
+   "que": "Revisar filtro de la caja de la correa",
+   "cuando": "<b>Cada 6.000 km</b>. Cámbialo si hace falta.",
+   "fuente": "Manual del propietario Yamaha NMAX 2022. <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "Cada 6.000 km",
+   "detalle": "Cámbialo si hace falta."
   },
   {
    "que": "Revisar rodillos, deslizadores y rampa",
-   "cuando": "Con cada cambio de correa. Cámbialos si hay rodillos planos u ovalados.",
-   "fuente": "Guía de TallerYa; Yamaha no da un intervalo propio en el manual del propietario. <span class=\"esq-s-ap\">Aproximado</span>"
+   "cuando": "<b>Con cada cambio de correa</b>. Cámbialos si hay rodillos planos u ovalados.",
+   "fuente": "Guía de TallerYa; Yamaha no da un intervalo propio en el manual del propietario. <span class=\"esq-s-ap\">Aproximado</span>",
+   "plazo": "Con cada cambio de correa",
+   "detalle": "Cámbialos si hay rodillos planos u ovalados."
   },
   {
    "que": "Revisar zapatas, resortes y campana",
-   "cuando": "Con cada cambio de correa, o antes si vibra o patina al arrancar.",
-   "fuente": "Guía de TallerYa. <span class=\"esq-s-ap\">Aproximado</span>"
+   "cuando": "<b>Con cada cambio de correa</b>. Antes si vibra o patina al arrancar.",
+   "fuente": "Guía de TallerYa. <span class=\"esq-s-ap\">Aproximado</span>",
+   "plazo": "Con cada cambio de correa",
+   "detalle": "Antes si vibra o patina al arrancar."
   },
   {
-   "que": "Limpiar y engrasar la polea trasera; sellos nuevos",
-   "cuando": "Cada vez que desarmes la polea trasera.",
-   "fuente": "Práctica general de taller para CVT de scooter. <span class=\"esq-s-ap\">Aproximado</span>"
+   "que": "Engrasar polea trasera y cambiar sellos",
+   "cuando": "<b>Cada vez que la desarmes</b>.",
+   "fuente": "Práctica general de taller para CVT de scooter. <span class=\"esq-s-ap\">Aproximado</span>",
+   "plazo": "Cada vez que la desarmes",
+   "detalle": ""
   }
  ],
  "funciona": {

@@ -1,0 +1,1108 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · Crypton FI 115 · fig. 8",
+  "titulo": "Cárter",
+  "aviso": "La figura trae el cárter completo (las dos mitades van juntas), sus pernos y pasadores, los espárragos del cilindro y el respiradero con su tubo. Lo de adentro (cigüeñal, caja) va en otras figuras."
+ },
+ "visor": {
+  "titulo": "Cárter",
+  "sub": "Fig. 8 · 10 piezas · dibujo TallerYa"
+ },
+ "textos": {
+  "pestanasAria": "Qué ver del cárter",
+  "laminaAria": "Dibujo del cárter de la Crypton FI 115 desde el lado derecho: las dos mitades con sus pernos, la boca del cilindro con los espárragos y el respiradero con su tubo. Cada grupo abre sus piezas.",
+  "introFunciona": "Por qué el cárter tiene que respirar y qué pasa cuando no puede.",
+  "introCadenas": "Un tubo tapado o unos pernos mal apretados no fallan solos: terminan en goteras de aceite.",
+  "introCuando": "Manual y consejos de taller."
+ },
+ "pie": "TallerYa · piloto de esquema v2 · 29-nov-2026 · solo local",
+ "encuadreArmado": [
+  130,
+  120,
+  720,
+  560
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 480 870",
+  "vbEscritorio": "0 0 900 440",
+  "pasos": [
+   {
+    "t": "<b>1 · Motor apagado.</b> El aire del [[1|cárter]] está a la misma presión que afuera. El aceite reposa abajo y por el [[2|respiradero]] no pasa nada.",
+    "s": {
+     "pist": 0,
+     "gas": 0,
+     "pres": 0,
+     "lect": "Igual a afuera"
+    }
+   },
+   {
+    "t": "<b>2 · El pistón baja.</b> Al bajar, achica el espacio bajo el pistón y empuja el aire y los vapores del cárter: salen por el [[2|respiradero]] y el [[3|tubo]] a la caja del filtro.",
+    "s": {
+     "pist": 1,
+     "gas": 1,
+     "pres": 0.3,
+     "lect": "Sube un poco"
+    }
+   },
+   {
+    "t": "<b>3 · El pistón sube.</b> Ahora el espacio bajo el pistón crece y el cárter respira hacia adentro por el mismo tubo, con aire ya filtrado. Así la presión se queda cerca de la de afuera.",
+    "s": {
+     "pist": 0,
+     "gas": -1,
+     "pres": -0.2,
+     "lect": "Baja un poco"
+    }
+   },
+   {
+    "t": "<b>4 · Anillos gastados.</b> Pasan gases de la combustión al cárter (soplado). Sale más vapor por el respiradero y deja aceite en la caja del filtro: señal de que el motor pide revisión.",
+    "s": {
+     "pist": 1,
+     "gas": 1,
+     "sopla": 1,
+     "charco": 1,
+     "pres": 0.5,
+     "lect": "Alta"
+    }
+   },
+   {
+    "t": "<b>5 · Tubo tapado o doblado.</b> Los vapores no tienen salida: la presión sube y empuja el aceite por los retenes y los empaques. Aparecen goteras.",
+    "s": {
+     "pist": 1,
+     "gas": 1,
+     "tapado": 1,
+     "pres": 1,
+     "fuga": 1,
+     "lect": "Muy alta"
+    }
+   },
+   {
+    "t": "<b>6 · Unión mal sellada.</b> Si las mitades se armaron sin sellador o con los pernos sin orden, el aceite sale por la unión aunque el respiradero esté bien. Va con sellador y pernos a 10 N·m en cruz.",
+    "s": {
+     "pist": 0,
+     "gas": -1,
+     "pres": 0,
+     "fugaU": 1,
+     "lect": "Normal"
+    }
+   }
+  ]
+ },
+ "fuentes": {
+  "seguro": [
+   "Números, nombres, cantidades y códigos: catálogo de partes Yamaha Crypton FI 115 (BF24, Colombia), fig. 8 «Cárter».",
+   "Separar el cárter (herramienta 90890-01135, ¼ de vuelta en cruz y en orden decreciente, mazo de cara blanda en partes reforzadas) y armarlo (caras limpias, Yamaha Bond n.º 1215 fuera de la galería de aceite, pasadores, pernos a 10 N·m por etapas y en cruz, cigüeñal y caja que giren suave): manual de taller Crypton FI 115, «Separando el cárter» y «Montaje del cárter» (p. 4-61, 4-62 y 4-66; orden numerado de los pernos en la ilustración de la p. 4-66).",
+   "Aceite SAE 10W-40, 0,80 L, a los 1.000 km y cada 2.000 km: manual del propietario Crypton FI (T115FL-5)."
+  ],
+  "aproximado": [
+   "Dibujo: vista desde el lado derecho, simplificada; la posición de cada perno es aproximada. Según el plano, dos de los pernos largos entran por el lado izquierdo (el del respiradero) y no se ven en esta vista.",
+   "Pasadores 9 en la boca del cilindro: ubicados por el plano.",
+   "Función de la boquilla 5: aproximada; el manual no la explica.",
+   "Presiones del «Cómo funciona»: cualitativas, para mostrar la idea.",
+   "Fallas, síntomas y «¿se repara o se cambia?»: práctica de taller."
+  ],
+  "lista": [
+   "Catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 8.",
+   "manual de taller Crypton FI 115, «Separando el cárter» y «Montaje del cárter» (p. 4-61, 4-62 y 4-66; orden numerado de los pernos en la ilustración de la p. 4-66).",
+   "manual del propietario Crypton FI (T115FL-5)."
+  ]
+ },
+ "comun": {
+  "atras": [
+   0.8,
+   -0.6
+  ],
+  "colores": {}
+ },
+ "lamina": "crypton-carter",
+ "moto": "crypton-bf24",
+ "figura": 8,
+ "catalogo": "crypton-bf24",
+ "intervalos": "yamaha_crypton_fi_115",
+ "arte": "crypton-carter",
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10"
+ ],
+ "nombres": {
+  "1": "Cárter",
+  "2": "Respiradero del cárter",
+  "3": "Tubo del respiradero",
+  "4": "Presilla del tubo",
+  "5": "Boquilla del cárter",
+  "6": "Pasadores de las mitades",
+  "7": "Pernos largos del cárter",
+  "8": "Pernos del cárter",
+  "9": "Pasadores guía del cilindro",
+  "10": "Espárragos del cilindro"
+ },
+ "ordenChips": [
+  "4",
+  "3",
+  "2",
+  "9",
+  "10",
+  "8",
+  "7",
+  "6",
+  "1",
+  "5"
+ ],
+ "ocultas": [
+  "6"
+ ],
+ "piezas": [
+  {
+   "id": "1",
+   "n": "1",
+   "arte": "arteCarter",
+   "anc": [
+    330,
+    420
+   ],
+   "et": [
+    -150,
+    40
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "comun": "pasador",
+   "p": {
+    "r": 6,
+    "largo": 14,
+    "x": 400,
+    "y": 300,
+    "copias": [
+     [
+      60,
+      150
+     ]
+    ]
+   },
+   "anc": [
+    400,
+    300
+   ],
+   "et": [
+    -40,
+    30
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "arte": "arteBoquilla",
+   "anc": [
+    425,
+    552
+   ],
+   "et": [
+    -46,
+    20
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 9,
+    "brida": 12,
+    "largo": 40,
+    "d": 6,
+    "x": 206,
+    "y": 304,
+    "copias": [
+     [
+      56,
+      -40
+     ],
+     [
+      160,
+      -50
+     ],
+     [
+      266,
+      -46
+     ],
+     [
+      384,
+      -10
+     ],
+     [
+      394,
+      150
+     ],
+     [
+      244,
+      210
+     ],
+     [
+      56,
+      196
+     ]
+    ]
+   },
+   "anc": [
+    206,
+    304
+   ],
+   "et": [
+    -40,
+    -26
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 9,
+    "brida": 12,
+    "largo": 55,
+    "d": 6,
+    "x": 420,
+    "y": 320,
+    "copias": [
+     [
+      176,
+      110
+     ]
+    ]
+   },
+   "anc": [
+    420,
+    320
+   ],
+   "et": [
+    0,
+    -40
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "arte": "arteGuiasCil",
+   "anc": [
+    667,
+    432
+   ],
+   "et": [
+    10,
+    44
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "arte": "arteEsparragos",
+   "anc": [
+    740,
+    376
+   ],
+   "et": [
+    70,
+    0
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "arte": "arteRespiradero",
+   "anc": [
+    505,
+    220
+   ],
+   "et": [
+    52,
+    -10
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "comun": "manguera",
+   "p": {
+    "g": 10,
+    "puntos": [
+     [
+      0,
+      0
+     ],
+     [
+      -30,
+      -30
+     ],
+     [
+      -120,
+      -44
+     ],
+     [
+      -220,
+      -36
+     ]
+    ],
+    "x": 528,
+    "y": 202
+   },
+   "anc": [
+    420,
+    162
+   ],
+   "et": [
+    -10,
+    30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "comun": "abrazadera",
+   "p": {
+    "r": 8,
+    "giro": -90,
+    "x": 516,
+    "y": 202
+   },
+   "anc": [
+    516,
+    202
+   ],
+   "et": [
+    24,
+    -38
+   ],
+   "vis": "arm"
+  }
+ ],
+ "pasos": [
+  {
+   "m": {
+    "4": [
+     30,
+     -50
+    ],
+    "3": [
+     -10,
+     -90
+    ],
+    "2": [
+     70,
+     -70
+    ]
+   },
+   "t": "<b>Respiradero.</b> Abre la [[4|presilla]] y saca el [[3|tubo]] del [[2|respiradero]]. Mira que el tubo no esté tapado, doblado ni rajado. Al armar: tubo bien metido y presilla firme."
+  },
+  {
+   "m": {
+    "9": [
+     110,
+     30
+    ],
+    "10": [
+     150,
+     0
+    ]
+   },
+   "t": "<b>Boca del cilindro (taller).</b> Con el motor fuera y la culata y el cilindro quitados (fig. 1), saca los [[9|pasadores guía]]. Los [[10|espárragos]] solo salen si la rosca está dañada: con dos tuercas trabadas."
+  },
+  {
+   "m": {
+    "8": [
+     -40,
+     60
+    ],
+    "7": [
+     -40,
+     60
+    ]
+   },
+   "t": "<b>Pernos (taller).</b> Antes: embrague (fig. 12), bomba (fig. 5), generador, cambios, sensor de marcha, guía y cadena de distribución (fig. 4). Afloja [[8|pernos]] y [[7|largos]] ¼ de vuelta a la vez, en cruz, del número grabado más alto al 1, y sácalos."
+  },
+  {
+   "m": {
+    "6": [
+     -120,
+     180
+    ],
+    "1": [
+     -20,
+     10
+    ]
+   },
+   "t": "<b>Separar las mitades (taller).</b> Con la herramienta 90890-01135 centrada, separa el cárter derecho parejo. Golpea solo en las partes reforzadas, con mazo de cara blanda. Saca los [[6|pasadores]]."
+  },
+  {
+   "m": {
+    "5": [
+     0,
+     70
+    ]
+   },
+   "t": "<b>Cárter.</b> Revisa grietas y roscas y limpia la [[5|boquilla]]. Al armar: caras limpias, sellador Yamaha Bond 1215 sin tocar la galería de aceite, pasadores, pernos a 10 N·m por etapas en cruz; que cigüeñal y caja giren suave."
+  }
+ ],
+ "textoArmado": "Armado, desde el lado derecho del motor: el cárter derecho al frente con sus pernos, la boca del cilindro adelante con los cuatro espárragos y, arriba, el respiradero con su tubo hacia la caja del filtro.",
+ "fichas": {
+  "1": {
+   "nombre": "Cárter",
+   "cat": "CARTER COMPLETO · 1 pieza",
+   "codigo": "1DY-E5150-00",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Yamaha Crypton FI 115 (BF24), fig. 8, ref. 1."
+    ],
+    [
+     "ok",
+     "Orden de aflojado, herramienta, sellador, pasadores y 10 N·m: manual de taller Crypton FI 115, «Separando el cárter» y «Montaje del cárter» (p. 4-61, 4-62 y 4-66; orden numerado de los pernos en la ilustración de la p. 4-66)."
+    ]
+   ],
+   "que": "La caja de aluminio del motor, partida en dos mitades (izquierda y derecha) que se unen con pernos y sellador.",
+   "corto": "Sostiene el cigüeñal, la caja de cambios y la bomba, y guarda el aceite del motor. Es la caja de aluminio del motor, partida en dos mitades.",
+   "sirve": "Sostiene el cigüeñal, la caja de cambios y la bomba de aceite, guarda el aceite del motor y recibe el cilindro en su boca de adelante.",
+   "sintomas": [
+    "Aceite en la unión de las dos mitades.",
+    "Una rosca que no aprieta.",
+    "Un rodamiento que gira flojo en su alojamiento del cárter."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "Se raja en una caída o al pegar el fondo contra un andén."
+    ],
+    [
+     "maluso",
+     "Un perno apretado de más le barre la rosca."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Una rosca barrida se repara con un inserto; un cárter rajado casi siempre va nuevo. Las mitades se piden juntas: vienen pareadas.",
+   "dif": "taller",
+   "cuando": "No tiene mantenimiento propio: mira si hay aceite en la unión en cada cambio de aceite.",
+   "arrastra": [
+    "Unión mal sellada → gotea aceite → baja el nivel → el motor se lubrica mal."
+   ],
+   "conecta": [
+    "8",
+    "7",
+    "6",
+    "10",
+    "2"
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "rodar": "no"
+  },
+  "2": {
+   "nombre": "Respiradero del cárter",
+   "cat": "RESPIRADERO · 1 pieza",
+   "codigo": "4ST-E5371-00",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Yamaha Crypton FI 115 (BF24), fig. 8, ref. 2."
+    ]
+   ],
+   "que": "El codo de metal que sale por arriba del cárter izquierdo; de ahí parte el [[3|tubo]].",
+   "corto": "Deja salir los vapores y la presión del motor para que no boten aceite los empaques. Es un codo metálico arriba del cárter izquierdo, de donde sale una manguera.",
+   "sirve": "Deja salir los vapores y la presión del cárter hacia la caja del filtro, para que el aceite no se salga por retenes y empaques.",
+   "sintomas": [
+    "Aceite en la caja del filtro de aire.",
+    "Goteras en retenes y empaques sin causa a la vista."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Se tapa con barro de aceite."
+    ],
+    [
+     "golpe",
+     "Se dobla o se parte al mover el motor."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Si está tapado se limpia; si está partido o flojo en el cárter, que lo cambie el taller.",
+   "dif": "media",
+   "cuando": "Míralo junto con el [[3|tubo]] cuando cambies el aceite (aprox.).",
+   "arrastra": [
+    "Respiradero tapado → sube la presión del cárter → gotea aceite por retenes."
+   ],
+   "conecta": [
+    "3",
+    "4",
+    "1"
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "3": {
+   "nombre": "Tubo del respiradero",
+   "cat": "TUBO RESPIRADERO 1 · 1 pieza",
+   "codigo": "1FD-E1166-10",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Yamaha Crypton FI 115 (BF24), fig. 8, ref. 3."
+    ]
+   ],
+   "que": "La manguera de caucho que va del [[2|respiradero]] a la caja del filtro de aire.",
+   "corto": "Lleva los vapores del motor a la caja del filtro para que se quemen en vez de salir al aire. Es la manguera de caucho entre ambos.",
+   "sirve": "Lleva los vapores del cárter a la caja del filtro, donde el motor los vuelve a quemar en vez de soltarlos al aire.",
+   "sintomas": [
+    "Tubo rajado, aplastado o suelto.",
+    "Aceite en la caja del filtro."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se endurece y se raja con el calor."
+    ],
+    [
+     "maluso",
+     "Mal pasado queda doblado y se tapa."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Rajado o duro va nuevo; no lo selles con cinta.",
+   "dif": "facil",
+   "cuando": "Míralo cuando cambies el aceite o limpies el filtro de aire (aprox.).",
+   "arrastra": [
+    "Tubo doblado → el cárter no respira → el aceite busca salida por los retenes."
+   ],
+   "conecta": [
+    "2",
+    "4"
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "hazlo": {
+    "herr": "Alicate y trapo",
+    "min": 10
+   }
+  },
+  "4": {
+   "nombre": "Presilla del tubo",
+   "cat": "PRESILLA · 1 pieza",
+   "codigo": "90467-13808",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Yamaha Crypton FI 115 (BF24), fig. 8, ref. 4."
+    ]
+   ],
+   "que": "La presilla de resorte que aprieta el [[3|tubo]] sobre el [[2|respiradero]].",
+   "corto": "Aprieta el tubo del respiradero para que la vibración no lo suelte. Es una presilla de resorte que va donde el tubo entra al respiradero del motor.",
+   "sirve": "Sujeta el tubo para que no se suelte con la vibración.",
+   "sintomas": [
+    "El tubo se zafa del respiradero."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Pierde fuerza con el calor y los años."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si ya no aprieta, va nueva: es barata.",
+   "dif": "facil",
+   "cuando": "Revísala cuando muevas el tubo.",
+   "arrastra": [
+    "Presilla floja → el tubo se suelta → los vapores salen al aire."
+   ],
+   "conecta": [
+    "3",
+    "2"
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "hazlo": {
+    "herr": "Alicate y trapo",
+    "min": 10
+   }
+  },
+  "5": {
+   "nombre": "Boquilla del cárter",
+   "cat": "BOQUILLA 3 · 1 pieza",
+   "codigo": "5D9-E5155-00",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Yamaha Crypton FI 115 (BF24), fig. 8, ref. 5."
+    ]
+   ],
+   "que": "Una boquilla pequeña metida en el cárter izquierdo; va abajo, junto a la cara de unión.",
+   "corto": "Regula el paso de aceite por un conducto del motor (aproximado: el manual no lo explica). Es una pieza pequeñita metida en la parte baja del cárter izquierdo.",
+   "sirve": "Calibra el paso del aceite en un ducto del cárter (aprox.: el manual no explica su función).",
+   "sintomas": [
+    "Al desarmar, sale tapada con mugre."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Con aceite viejo se tapa su orificio."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se limpia con disolvente y aire, sin agrandar el orificio; dañada, va nueva.",
+   "dif": "taller",
+   "cuando": "Revísala cuando se abra el cárter.",
+   "arrastra": [
+    "Boquilla tapada → no pasa aceite por ese ducto → la pieza que lubrica se gasta."
+   ],
+   "conecta": [
+    "1"
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "6": {
+   "nombre": "Pasadores de las mitades",
+   "cat": "PASADOR DE CLAVIJA · 2 piezas",
+   "codigo": "91810-14809",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Yamaha Crypton FI 115 (BF24), fig. 8, ref. 6."
+    ],
+    [
+     "ok",
+     "Orden de aflojado, herramienta, sellador, pasadores y 10 N·m: manual de taller Crypton FI 115, «Separando el cárter» y «Montaje del cárter» (p. 4-61, 4-62 y 4-66; orden numerado de los pernos en la ilustración de la p. 4-66)."
+    ]
+   ],
+   "que": "Los dos pasadores huecos que quedan entre las dos mitades del [[1|cárter]].",
+   "corto": "Centran una mitad del motor sobre la otra para que los ejes queden derechos. Son dos pasadores huecos escondidos entre las dos mitades del cárter.",
+   "sirve": "Centran una mitad sobre la otra para que los ejes queden alineados.",
+   "sintomas": [
+    "Las mitades no cierran parejo al armar."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se pierden o se aplastan al separar el cárter."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se vuelven a poner si no están aplastados; van siempre al armar (manual, p. 4-66).",
+   "dif": "taller",
+   "cuando": "Solo cuando se separa el cárter.",
+   "arrastra": [
+    "Pasador perdido → las mitades quedan corridas → los ejes se frenan."
+   ],
+   "conecta": [
+    "1",
+    "8"
+   ],
+   "certezaDe": {
+    "porque": "ok",
+    "cuando": "ap"
+   }
+  },
+  "7": {
+   "nombre": "Pernos largos del cárter",
+   "cat": "CERROJO, REBORDE HUECO PROFUND · 4 piezas",
+   "codigo": "95E32-06055",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Yamaha Crypton FI 115 (BF24), fig. 8, ref. 7."
+    ],
+    [
+     "ok",
+     "Orden de aflojado, herramienta, sellador, pasadores y 10 N·m: manual de taller Crypton FI 115, «Separando el cárter» y «Montaje del cárter» (p. 4-61, 4-62 y 4-66; orden numerado de los pernos en la ilustración de la p. 4-66)."
+    ]
+   ],
+   "que": "Los cuatro pernos largos con brida que unen las dos mitades del [[1|cárter]]; dos entran por cada lado.",
+   "corto": "Ayudan a mantener unidas y apretadas las dos mitades del motor. Son cuatro pernos largos que entran por ambos lados del cárter, junto con los cortos.",
+   "sirve": "Aprietan las mitades junto con los [[8|pernos cortos]].",
+   "sintomas": [
+    "Aceite en la unión cerca del perno."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Puestos en el hueco de uno corto no aprietan o rompen la rosca."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se vuelven a poner en su mismo hueco (también lleva número grabado), a 10 N·m, por etapas y en cruz (manual, p. 4-66).",
+   "dif": "taller",
+   "cuando": "Solo cuando se separa el cárter.",
+   "arrastra": [
+    "Perno en el hueco equivocado → la unión queda floja → gotea aceite."
+   ],
+   "conecta": [
+    "1",
+    "8"
+   ],
+   "certezaDe": {
+    "porque": "ok",
+    "cuando": "ap"
+   }
+  },
+  "8": {
+   "nombre": "Pernos del cárter",
+   "cat": "CERROJO, REBORDE HUECO PROFUND · 8 piezas",
+   "codigo": "95E32-06040",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Yamaha Crypton FI 115 (BF24), fig. 8, ref. 8."
+    ],
+    [
+     "ok",
+     "Orden de aflojado, herramienta, sellador, pasadores y 10 N·m: manual de taller Crypton FI 115, «Separando el cárter» y «Montaje del cárter» (p. 4-61, 4-62 y 4-66; orden numerado de los pernos en la ilustración de la p. 4-66)."
+    ]
+   ],
+   "que": "Los ocho pernos con brida que unen las dos mitades del [[1|cárter]]; cada hueco lleva un número grabado. Al sacarlos sale también el soporte del cable del sensor de marcha.",
+   "corto": "Aprietan parejo las dos mitades del motor para que no se salga aceite. Son los pernos que rodean el cárter y las mantienen unidas, una contra otra.",
+   "sirve": "Aprietan parejo las mitades sobre el sellador.",
+   "sintomas": [
+    "Aceite en la unión de las mitades."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretados de golpe o sin orden, tuercen la unión."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se vuelven a poner a 10 N·m, por etapas y en cruz. Se aflojan ¼ de vuelta cada uno, del número más alto al 1 (manual, p. 4-62 y 4-66).",
+   "dif": "taller",
+   "cuando": "Solo cuando se separa el cárter.",
+   "arrastra": [
+    "Pernos sin orden → la unión se tuerce → gotea aceite."
+   ],
+   "conecta": [
+    "1",
+    "7"
+   ],
+   "certezaDe": {
+    "porque": "ok",
+    "cuando": "ap"
+   }
+  },
+  "9": {
+   "nombre": "Pasadores guía del cilindro",
+   "cat": "PASADOR DE CLAVIJA · 2 piezas",
+   "codigo": "91810-14809",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Yamaha Crypton FI 115 (BF24), fig. 8, ref. 9."
+    ]
+   ],
+   "que": "Los dos pasadores huecos que van en la boca del cilindro, en la base de dos [[10|espárragos]].",
+   "corto": "Centran el cilindro sobre la parte baja del motor para que asiente derecho. Son dos pasadores huecos en su base, alrededor de dos de las varillas roscadas.",
+   "sirve": "Centran el cilindro sobre el cárter.",
+   "sintomas": [
+    "El cilindro no asienta parejo."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se quedan pegados al cilindro y se pierden al desarmar."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se vuelven a poner si no están aplastados; son iguales a los [[6|pasadores de las mitades]] (mismo código).",
+   "dif": "taller",
+   "cuando": "Cuando se quita el cilindro.",
+   "arrastra": [
+    "Pasador perdido → el cilindro asienta corrido → fuga por el empaque."
+   ],
+   "conecta": [
+    "10",
+    "1"
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "10": {
+   "nombre": "Espárragos del cilindro",
+   "cat": "ESPARRAGO · 4 piezas",
+   "codigo": "90116-08843",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo Yamaha Crypton FI 115 (BF24), fig. 8, ref. 10."
+    ]
+   ],
+   "que": "Las cuatro varillas roscadas que salen de la boca del [[1|cárter]], adelante.",
+   "corto": "Sujetan el cilindro y la culata contra la parte baja del motor con sus tuercas. Son cuatro varillas con rosca que salen de la boca del cárter, adelante.",
+   "sirve": "Sujetan el cilindro y la culata contra el cárter con sus tuercas.",
+   "sintomas": [
+    "Una tuerca de la culata no aprieta.",
+    "Fuga de compresión por el empaque."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretados de más se estiran o barren la rosca del cárter."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "No se sacan si están sanos. Estirados o con la rosca dañada, van nuevos, con dos tuercas trabadas para sacarlos.",
+   "dif": "taller",
+   "cuando": "Revísalos cuando se quite la culata.",
+   "arrastra": [
+    "Espárrago estirado → la culata queda floja → se sopla el empaque."
+   ],
+   "conecta": [
+    "9",
+    "1"
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  }
+ },
+ "cadenas": [
+  {
+   "t": "Tubo del respiradero tapado",
+   "p": [
+    [
+     "3",
+     "Doblado o lleno de barro de aceite, ya no deja pasar los vapores."
+    ],
+    [
+     "2",
+     "El respiradero ya no deja salir la presión."
+    ],
+    [
+     "1",
+     "La presión sube con cada bajada del pistón y empuja el aceite por retenes y empaques: el nivel baja."
+    ]
+   ]
+  },
+  {
+   "t": "Pernos apretados sin orden",
+   "p": [
+    [
+     "8",
+     "Apretados de golpe y sin cruz."
+    ],
+    [
+     "7",
+     "Apretados al final, ya no enderezan la unión: queda firme de un lado y floja del otro."
+    ],
+    [
+     "1",
+     "La unión se tuerce y gotea aceite aunque tenga sellador."
+    ]
+   ]
+  },
+  {
+   "t": "Presilla floja",
+   "p": [
+    [
+     "4",
+     "Ya no aprieta el tubo."
+    ],
+    [
+     "3",
+     "El tubo se zafa del respiradero."
+    ],
+    [
+     "2",
+     "Los vapores salen al aire y entra polvo al cárter."
+    ]
+   ]
+  }
+ ],
+ "cuando": [
+  {
+   "que": "Cambiar aceite del motor",
+   "cuando": "<b>A los 1.000 km y luego cada 2.000 km</b>. SAE 10W-40: 0,80 L.",
+   "fuente": "Manual del propietario Yamaha Crypton FI (T115FL-5, códigos BF2), copia entregada por el usuario, cuadro de mantenimiento (cap. 7; columnas 1.000 km o 1 mes, 3.000 o 4, 5.000 o 7, 7.000 o 10, 9.000 o 13; después se repite el ciclo cada 2.000 km), fila 20 'Aceite de motor: cambiar. En los primeros 1000 km y cada 2000 km'; consultado el 14-nov-2026 <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "aceite",
+   "plazo": "A los 1.000 km y luego cada 2.000 km",
+   "detalle": "SAE 10W-40: 0,80 L."
+  },
+  {
+   "que": "Revisar tubo del respiradero",
+   "cuando": "<b>En cada cambio de aceite</b>. Que no esté rajado, doblado ni suelto.",
+   "fuente": "Práctica de taller; el cuadro del manual no lo trae <span class=\"esq-s-ap\">Práctica de taller</span>",
+   "plazo": "En cada cambio de aceite",
+   "detalle": "Que no esté rajado, doblado ni suelto."
+  }
+ ],
+ "sujeta": {
+  "4": [
+   "3"
+  ],
+  "3": [
+   "2"
+  ],
+  "8": [
+   "1"
+  ],
+  "7": [
+   "1"
+  ],
+  "9": [
+   "1"
+  ]
+ },
+ "v2": {
+  "inicio": "Piezas del cárter",
+  "con3d": [],
+  "toqueExtra": [],
+  "grupos": [
+   {
+    "id": "respiradero",
+    "nombre": "Respiradero y su tubo",
+    "corto": "Respiradero",
+    "piezas": [
+     "2",
+     "3"
+    ],
+    "torn": [
+     {
+      "nombre": "Presilla del tubo",
+      "corto": "Presilla",
+      "ids": [
+       "4"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     0
+    ],
+    "marca": [
+     470,
+     150
+    ]
+   },
+   {
+    "id": "boca",
+    "nombre": "Boca del cilindro",
+    "corto": "Boca",
+    "piezas": [
+     "10"
+    ],
+    "torn": [
+     {
+      "nombre": "Pasadores guía",
+      "corto": "Pasadores",
+      "ids": [
+       "9"
+      ],
+      "cant": 2
+     }
+    ],
+    "pasos": [
+     1
+    ],
+    "marca": [
+     800,
+     330
+    ]
+   },
+   {
+    "id": "carter",
+    "nombre": "Cárter y sus pernos",
+    "corto": "Cárter",
+    "piezas": [
+     "1",
+     "5"
+    ],
+    "torn": [
+     {
+      "nombre": "Pernos del cárter",
+      "corto": "Pernos",
+      "ids": [
+       "8",
+       "7"
+      ],
+      "cant": 12
+     },
+     {
+      "nombre": "Pasadores de las mitades",
+      "corto": "Pasadores",
+      "ids": [
+       "6"
+      ],
+      "cant": 2
+     }
+    ],
+    "pasos": [
+     2,
+     3,
+     4
+    ],
+    "marca": [
+     400,
+     470
+    ]
+   }
+  ]
+ },
+ "sistema": "Cárter",
+ "contexto": [],
+ "carcasas": [
+  {
+   "id": "1",
+   "transparente": 0.4,
+   "rayosx": 0.2
+  }
+ ],
+ "hermana": "nmax-fig10",
+ "remapeo": {
+  "desde": "nmax-fig10",
+  "mapa": {
+   "1": "1",
+   "29": "2",
+   "30": "3",
+   "31": "4",
+   "6": "6",
+   "8": "7",
+   "7": "8",
+   "26": "9",
+   "2": "x2",
+   "3": "x3",
+   "4": "x4",
+   "9": "x9",
+   "10": "x10"
+  }
+ },
+ "pendientes": [
+  "Función exacta de la boquilla 5 (el manual no la nombra).",
+  "Las píldoras de «Cómo funciona» miden 25 px de alto (< 44): es del motor del esquema, no de la lámina.",
+  "El tubo del respiradero no tiene tarea en garaje/intervalos (va solo en «Cuándo», como práctica de taller)."
+ ]
+}

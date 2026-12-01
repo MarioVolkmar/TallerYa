@@ -40,8 +40,8 @@ function artePortalevas(){
   const [x,y]=PL,P=`M${x-70} ${y-14} L${x+70} ${y-14} L${x+70} ${y+16} L${x-70} ${y+16} Z`;
   return `<g filter="url(#hcSombra)">
     ${extruir(P,36,5,"#6b747a")}
-    <path d="${P}" fill="url(#hcAlum)" stroke="#23282b" stroke-width="1.5"/>
-    ${[-58,58].map(d=>`<rect x="${x+d-12}" y="${y-24}" width="24" height="40" rx="5" fill="url(#hcAlum)" stroke="#23282b"/>`).join("")}
+    <path d="${P}" fill="url(#hcAcero)" stroke="#23282b" stroke-width="1.5"/>
+    ${[-58,58].map(d=>`<rect x="${x+d-12}" y="${y-24}" width="24" height="40" rx="5" fill="url(#hcAcero)" stroke="#23282b"/>`).join("")}
     <circle cx="${x-24}" cy="${y+1}" r="12" fill="#2b3034" stroke="#8b949a" stroke-width="2"/>
     <circle cx="${x+24}" cy="${y+1}" r="12" fill="#2b3034" stroke="#8b949a" stroke-width="2"/>
     <path d="M${x-62} ${y-13} L${x+62} ${y-13}" stroke="#fff" stroke-opacity=".6" stroke-width="2"/>

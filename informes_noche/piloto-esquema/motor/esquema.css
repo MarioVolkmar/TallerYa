@@ -85,6 +85,16 @@ button[disabled]{opacity:.45;cursor:default}
 #lamina.esq-sinmanguera .esq-ctx-manguera{opacity:0;pointer-events:none}
 #lamina.esq-explotado .esq-ctx-txt{opacity:0}
 .esq-ctx-txt{font:600 14px "Archivo";fill:var(--crema-2);letter-spacing:.02em}
+/* rótulos de contexto: gris tenue; los que llevan a otra lámina, subrayados y con área de toque ampliada */
+#lamina .esq-ctx-nota{fill:var(--crema-2);opacity:.8;font-weight:500;paint-order:stroke;stroke:#14191b;stroke-width:.25em;stroke-linejoin:round}
+#lamina .esq-ctx-link{pointer-events:auto;cursor:pointer}
+#lamina .esq-ctx-link text{opacity:1;fill:#aeb6bb;font-weight:600;text-decoration:underline;text-underline-offset:4px;}
+#lamina .esq-ctx-link:hover text,#lamina .esq-ctx-link:focus-visible text{fill:var(--crema)}
+#lamina .esq-ctx-link:focus{outline:0}
+#lamina.esq-engrupo .esq-ctx-link *,#lamina.esq-sinmanguera .esq-ctx-manguera .esq-ctx-link *{pointer-events:none}
+#lamina.esq-engrupo .esq-ctx-capa{opacity:.14}
+#lamina.esq-explotado .esq-ctx-nota,#lamina.esq-explotado .esq-ctx-link text{opacity:0}
+#lamina.esq-explotado .esq-ctx-link *{pointer-events:none}
 
 /* ficha */
 .esq-fpieza{padding:16px 18px}
@@ -264,7 +274,9 @@ footer{color:var(--crema-2);font-size:.85rem;padding:20px 0 40px}
 .esq-v2-barra{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:10px}
 .esq-v2-tit{margin:0;font:600 .95rem "Oswald",sans-serif;letter-spacing:.04em;color:var(--crema);flex:1 1 auto;min-width:0}
 .esq-v2-lado{margin-left:auto}
-.esq-v2-volver{background:transparent;color:var(--crema);border:1px solid rgba(237,227,204,.35)}
+.esq-seg{display:flex;gap:2px}
+.esq-seg[hidden]{display:none}
+.esq-seg button{min-height:44px}
 .esq-v2-pason{display:inline-block;font:600 .72rem "Oswald",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mostaza);margin-right:.4em}
 
 /* ---------- dibujo: números solo en «Números», lado y grupo activos ---------- */
@@ -365,7 +377,6 @@ footer{color:var(--crema-2);font-size:.85rem;padding:20px 0 40px}
 .esq-v2-tit{display:none}
 @media(min-width:960px){
   #p-piezas .esq-v2-barra{display:contents}
-  #p-piezas .esq-v2-volver{order:0;flex:none}
   #p-piezas .esq-v2-lado{order:1;flex:none;margin-left:0}
 }
 /* correcciones UX: toque de piezas chicas; en el celular, decisión y «Pedir» suben en la ficha */
@@ -467,11 +478,11 @@ html.esq-con-hoja body{padding-bottom:96px}
 .esq-filtro .esq-filtro-ver{border-color:var(--lava);color:var(--lava-2)}
 .esq-filtro button:hover,.esq-filtro button:focus-visible{border-color:var(--lava-2)}
 .esq-filtro-nada{margin:4px 0 10px;font-size:.9rem;color:var(--crema-2)}
-.esq-filtro[hidden],.esq-filtro-nada[hidden],#p-plan tr[hidden],.esq-cadena[hidden]{display:none}
+.esq-filtro[hidden],.esq-filtro-nada[hidden],.esq-plan-item[hidden],.esq-cadena[hidden]{display:none}
 @media(max-width:700px){.esq-filtro button{min-height:44px}}
 @media(max-width:959px){.esq-envoltura[data-tab="cadenas"] .esq-ficha-lista,.esq-envoltura[data-tab="plan"] .esq-ficha-lista,.esq-envoltura[data-tab="funciona"] .esq-ficha-lista{display:block}}
 
-/* v3: semáforo «¿puedes seguir rodando?» (una línea chica bajo el nombre), herramientas, glosario al tocar y «Seguir con» */
+/* v3: semáforo «¿puedes seguir rodando?» (una línea chica bajo el nombre), herramientas, glosario al tocar */
 .esq-v2-rodar{display:flex;align-items:center;gap:7px;margin:2px 0 8px;font-size:.86rem;color:var(--crema-2)}
 .esq-r-punto{flex:none;width:9px;height:9px;border-radius:50%;background:var(--ok)}
 .esq-r-pronto .esq-r-punto{background:var(--mostaza)}
@@ -483,7 +494,6 @@ html.esq-con-hoja body{padding-bottom:96px}
 .esq-glos[aria-expanded="true"]{border-bottom-style:solid}
 .esq-glos-def{display:block;margin:3px 0 4px;padding:4px 8px;border-left:2px solid var(--borde);font-size:.84rem;color:var(--crema-2)}
 .esq-glos-def[hidden]{display:none}
-.esq-v2-seguir{margin:6px 0 8px;font-size:.88rem;color:var(--crema-2)}
 
 /* zoom en la fila de controles (v2): + − ⤢ de 44 px, visibles en computador y celular, debajo del dibujo (no lo tapan) */
 .esq-herr .esq-zoom{display:flex;gap:4px;margin-left:0}
@@ -492,9 +502,50 @@ html.esq-con-hoja body{padding-bottom:96px}
 
 /* kits de venta: una línea chica, sin caja */
 .esq-v2-kit{margin:4px 0 8px;font-size:.84rem;color:var(--crema-2)}
-.esq-v2-seguir .esq-enl{display:inline-flex;align-items:center;min-height:44px;padding:0 4px}   /* ronda 4: a todo ancho (a 1024 y 1280 medía 22 px: criterio 6) */
 /* v12: con zoom, el dibujo se arrastra (mouse o un dedo): mano abierta y, al arrastrar, cerrada; las piezas siguen con su cursor de clic */
 .esq-lienzo #lamina.esq-ampliado{cursor:grab;touch-action:none;-webkit-user-select:none;user-select:none}
 .esq-lienzo #lamina.esq-arrastrando,.esq-lienzo #lamina.esq-arrastrando *{cursor:grabbing!important}
 /* ronda 3: 44 px de toque en los botones de enlace y efecto a todo ancho (a 1024 medían 22 px y el criterio 6 no aprobaba) */
 .esq-cadena button,.esq-enlaces button,.esq-efecto button{min-height:44px}
+/* Celular: el dibujo queda fijo arriba (más alto) y la barra de pasos debajo; la lista corre por detrás. --esq-tope = alto de la cabecera fija de la página */
+@media(max-width:700px){#p-piezas>.esq-lienzo{position:sticky;top:var(--esq-tope,0px);z-index:6;background:var(--pizarra-2)}
+#p-piezas>.esq-lienzo svg{height:clamp(240px,42vh,420px)}
+.esq-pasobar{position:sticky;top:calc(var(--esq-tope,0px) + clamp(240px,42vh,420px) + 2px);z-index:6;display:grid;grid-template-columns:1fr auto auto auto;align-items:center;gap:6px;padding:6px 0;background:var(--pizarra-2);border-bottom:1px solid var(--borde)}
+.esq-pasobar .esq-paso{grid-column:1/-1;min-width:0;margin:0;min-height:0;font-size:.86rem;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}
+.esq-pasobar.esq-pasobar-abierta .esq-paso{display:block;max-height:30vh;overflow:auto}
+.esq-pasobar #bTodo{justify-self:start}
+.esq-pasobar-verb{padding:0 .8rem;font:500 .78rem "Oswald",sans-serif;text-transform:uppercase;letter-spacing:.08em}
+.esq-pasobar-verb[aria-expanded="true"]{border-color:var(--lava);color:var(--crema)}
+.esq-pasobar-ver{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.esq-pasobar-ver[hidden]{display:none}
+.esq-pasobar-ver .esq-interruptor{margin-left:0}}
+
+/* barra de controles: armar o desarmar, ◀ paso ▶ y zoom */
+.esq-envoltura .esq-vista{position:relative;flex:none}
+.esq-envoltura .esq-vista-b,.esq-envoltura .esq-zoom-todo{min-height:44px;padding:0 1rem;border-radius:999px;border:1px solid var(--borde);background:rgba(17,21,23,.8);color:var(--crema);font:500 .78rem "Oswald",sans-serif;text-transform:uppercase;letter-spacing:.1em;white-space:nowrap;cursor:pointer}
+.esq-envoltura .esq-zoom-todo{width:auto;height:44px;border-radius:999px;font:500 .78rem "Oswald",sans-serif}
+.esq-envoltura .esq-vista-b:hover,.esq-envoltura .esq-vista-b[aria-expanded="true"]{border-color:var(--lava)}
+.esq-envoltura .esq-vista-b:focus-visible{outline:2px solid var(--mostaza);outline-offset:2px}
+.esq-envoltura .esq-vista-menu{position:absolute;right:0;bottom:calc(100% + 6px);z-index:20;display:grid;min-width:13rem;padding:6px;border:1px solid var(--borde);border-radius:14px;background:#1b2124;box-shadow:0 10px 28px rgba(0,0,0,.5)}
+.esq-envoltura #p-piezas .esq-vista-menu .esq-interruptor{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;min-height:44px;margin:0;padding:0 .6rem;border:0;border-radius:8px;background:none;color:var(--crema);font:600 .9rem "Archivo",sans-serif;text-transform:none;letter-spacing:0;cursor:pointer}
+.esq-envoltura #p-piezas .esq-vista-menu .esq-interruptor:hover{background:rgba(237,227,204,.08)}
+.esq-envoltura #p-piezas .esq-vista-menu .esq-interruptor::before{display:none}
+.esq-envoltura #p-piezas .esq-vista-menu .esq-interruptor::after{content:"";flex:none;width:36px;height:20px;border-radius:999px;background:radial-gradient(circle at 10px 10px,#fff 7px,transparent 8px) #4a555a}
+.esq-envoltura #p-piezas .esq-vista-menu .esq-interruptor[aria-pressed="true"]::after{background:radial-gradient(circle at 26px 10px,#fff 7px,transparent 8px) var(--lava)}
+.esq-envoltura .esq-zoom-b{display:grid;place-items:center;padding:0}
+.esq-envoltura .esq-zoom-todo{padding:0 1rem}
+@media(min-width:701px){.esq-envoltura #p-piezas .esq-herr{display:flex;flex:1 0 100%;flex-wrap:nowrap;align-items:center;gap:8px;order:2;margin:0}
+.esq-envoltura #p-piezas .esq-herr .esq-vista{margin-left:auto}
+.esq-envoltura #p-piezas>.esq-paso{flex:1 0 100%}}
+@media(max-width:700px){.esq-envoltura .esq-pasobar .esq-zoom{grid-column:1/-1;margin:0}}
+@media(min-width:960px){.esq-envoltura #p-piezas{position:relative}
+}
+/* términos que se tocan en la ficha (glosario y piezas): seminegrita con punteado grueso naranja; el enlace normal va en línea continua */
+.esq-envoltura .esq-fpieza .esq-glos,.esq-envoltura .esq-fpieza .esq-enl{font-weight:600;color:var(--crema);border:0;text-decoration:underline dotted var(--lava);text-decoration-thickness:2.5px;text-underline-offset:4px;cursor:pointer}
+.esq-envoltura .esq-fpieza .esq-glos:hover,.esq-envoltura .esq-fpieza .esq-glos:focus-visible,.esq-envoltura .esq-fpieza .esq-glos[aria-expanded="true"],.esq-envoltura .esq-fpieza .esq-enl:hover,.esq-envoltura .esq-fpieza .esq-enl:focus-visible{color:#fff;background:rgba(242,97,29,.22);text-decoration-style:solid;border-radius:3px}
+.esq-envoltura .esq-fpieza .esq-glos:focus-visible,.esq-envoltura .esq-fpieza .esq-enl:focus-visible{outline:2px solid var(--mostaza);outline-offset:2px}
+/* «Si falla, qué arrastra»: la causa como mini encabezado y cada par separado */
+.esq-envoltura .esq-v2-arrastra li{margin:0;padding:8px 0}
+.esq-envoltura .esq-v2-arrastra li+li{border-top:1px solid rgba(237,227,204,.12)}
+.esq-envoltura .esq-v2-arrastra .esq-v2-causa{display:block;margin-bottom:2px;font-weight:700;color:var(--crema)}
+.esq-envoltura .esq-v2-arrastra li>span{display:block;color:var(--crema-2)}

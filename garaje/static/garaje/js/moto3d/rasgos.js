@@ -85,7 +85,8 @@ const LINEAS = [
   [/pulsar\s*rs/i, { carenado: { cupula: 0.24, cubre: 0.78, dobleFaro: true, quilla: true }, manubrio: "sobreTija",
     colin: { alto: 0.13, largo: 0.22 }, escape: { forma: "corto", sube: 22 } }],
   [/\brc\s*200/i, { carenado: { cupula: 0.12, cubre: 0.82, quilla: true }, manubrio: "clipon", estriberasAtras: true,
-    colin: { alto: 0.19, largo: 0.24 }, escalon: 0.08, asientoPartido: true, escape: { forma: "bajo" } }],
+    colin: { alto: 0.19, largo: 0.24 }, escalon: 0.08, asientoPartido: true, escape: { forma: "bajo" },
+    rinColor: 0xf06a12 }], // (fotos RC 200 2022+: rines naranja, como la Duke)
   // ----- Scooters -----
   [/dio/i, { scooter: { estilo: "redonda", faroManubrio: true, faroEscudo: true } }],
   [/dynamic/i, { scooter: { estilo: "angulosa", faroManubrio: false } }],

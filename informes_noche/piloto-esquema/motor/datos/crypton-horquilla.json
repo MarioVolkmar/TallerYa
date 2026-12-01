@@ -1,0 +1,2030 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · fig. 21",
+  "titulo": "Horquilla delantera · Yamaha Crypton FI 115",
+  "aviso": "Prototipo local. Dibujos propios de TallerYa; números de la fig. 21 del catálogo de partes (BF24, 2019)."
+ },
+ "visor": {
+  "titulo": "Horquilla delantera: barras, resortes, retenes y tija",
+  "sub": "Fig. 21 · 21 números · dibujo TallerYa"
+ },
+ "textos": {
+  "pestanasAria": "Qué ver de la horquilla",
+  "laminaAria": "Dibujo de las dos barras de la horquilla delantera del Crypton FI 115, vistas de frente, con la tija inferior que las sujeta: barra cromada, botella, tapón y retenes. Cada número abre la ficha de su pieza.",
+  "introFunciona": "Cómo trabaja una barra en cinco pasos: el resorte sostiene la moto y el aceite frena el movimiento.",
+  "introCadenas": "Tres fallas que empiezan chiquitas y terminan en una horquilla que rebota o bota aceite.",
+  "introCuando": "Manual y consejos de taller."
+ },
+ "pie": "TallerYa · piloto del esquema · horquilla Crypton FI 115 · 28-nov-2026 · solo local",
+ "encuadreArmado": [
+  0,
+  25,
+  780,
+  607
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "-6 0 482 760",
+  "vbEscritorio": "0 0 900 440",
+  "pasos": [
+   {
+    "t": "<b>1 · Quieta, contigo encima.</b> Tu peso ya comprime un poco el resorte: la barra baja un par de centímetros dentro de la botella. Es el punto de partida.",
+    "s": {
+     "comp": 0.25,
+     "flujo": "",
+     "estado": "Con tu peso"
+    }
+   },
+   {
+    "t": "<b>2 · Frenas o pasas un bache.</b> La barra baja, el resorte se comprime y el aceite pasa por los orificios del amortiguador. Ese paso estrecho frena el golpe.",
+    "s": {
+     "comp": 0.7,
+     "flujo": "baja",
+     "estado": "Comprime"
+    }
+   },
+   {
+    "t": "<b>3 · Golpe fuerte.</b> Al final del recorrido, el aceite que no alcanza a pasar por los orificios frena la barra: no golpea metal con metal.",
+    "s": {
+     "comp": 1,
+     "flujo": "baja",
+     "tope": true,
+     "estado": "Tope de aceite"
+    }
+   },
+   {
+    "t": "<b>4 · La rueda vuelve.</b> El resorte empuja la barra arriba y el aceite regresa por los orificios: frena el rebote. Al final, el resorte de rebote suaviza la llegada.",
+    "s": {
+     "comp": 0.3,
+     "flujo": "sube",
+     "estado": "Se extiende"
+    }
+   },
+   {
+    "t": "<b>5 · Retén gastado.</b> Cada bajada saca una película de aceite que queda en la barra. Con menos aceite la horquilla rebota y golpea, y se hunde más al frenar.",
+    "s": {
+     "comp": 0.6,
+     "flujo": "baja",
+     "fuga": true,
+     "estado": "Fuga de aceite"
+    }
+   }
+  ]
+ },
+ "fuentes": {
+  "seguro": [
+   "Números, nombres, cantidades y códigos de las 21 referencias: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 21.",
+   "Aceite 10W, 65,0 cm³ por barra y nivel 99 mm; tornillo del amortiguador 23 N·m con traba roscas; resorte libre 312,3 mm (límite 306,0); pernos de la tija 7 N·m (arriba) y 53 N·m (abajo): manual de taller Crypton FI 115, cap. 6 «Horquilla delantera» (págs. 6-41 a 6-49).",
+   "Cambio del aceite de la horquilla cada 20.000 km: manual del propietario Crypton FI (cuadro de mantenimiento)."
+  ],
+  "aproximado": [
+   "Vista de frente, con las barras verticales: proporciones a ojo; el arte parte de otra lámina de horquilla del piloto, adaptada a esta figura.",
+   "Recorrido en mm de «Cómo funciona» y fallas: práctica de taller."
+  ],
+  "lista": [
+   "Catálogo de partes yamaha crypton fi 115 (bf24), fig. 21.",
+   "Manual de taller Yamaha Crypton FI 115 (traducción), cap. 6.",
+   "Manual del propietario Yamaha Crypton FI (BF2)."
+  ]
+ },
+ "comun": {
+  "atras": [
+   0.5,
+   -0.32
+  ],
+  "sombra": "url(#hqSombra)",
+  "colores": {
+   "acero": "url(#hqAcero)",
+   "cromo": "url(#hqCromo)"
+  }
+ },
+ "lamina": "crypton-horquilla",
+ "moto": "Yamaha Crypton FI 115 (BF24)",
+ "figura": 21,
+ "catalogo": "crypton-bf24",
+ "intervalos": "yamaha_crypton_fi_115",
+ "arte": "crypton-horquilla",
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21"
+ ],
+ "nombres": {
+  "15": "resorte de la horquilla",
+  "8": "barra cromada",
+  "11": "resorte de rebote",
+  "2": "botella derecha",
+  "10": "aro del pistón",
+  "9": "amortiguador (varilla)",
+  "6": "retén de la horquilla",
+  "5": "botella izquierda",
+  "13": "tornillo allen del fondo",
+  "19": "tapón de la barra",
+  "12": "empaque del allen",
+  "7": "seguro del retén",
+  "14": "guardapolvo",
+  "20": "o-ring del tapón",
+  "3": "retén (barra derecha)",
+  "4": "seguro del retén (barra derecha)",
+  "16": "tija inferior",
+  "17": "pista de bolas de la tija",
+  "18": "pernos de la tija",
+  "21": "seguro del tapón"
+ },
+ "ordenChips": [
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21"
+ ],
+ "ocultas": [
+  "15",
+  "11",
+  "10",
+  "9",
+  "6",
+  "7",
+  "12",
+  "20",
+  "21",
+  "3",
+  "4"
+ ],
+ "piezas": [
+  {
+   "id": "8a",
+   "n": "8",
+   "arte": "arteBarra",
+   "args": [
+    220,
+    291
+   ],
+   "anc": [
+    220,
+    160
+   ],
+   "et": [
+    -50,
+    0
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "arte": "arteBotella",
+   "args": [
+    220,
+    465,
+    "izq"
+   ],
+   "anc": [
+    240,
+    450
+   ],
+   "et": [
+    44,
+    0
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "arte": "arteBotella",
+   "args": [
+    560,
+    465,
+    "der"
+   ],
+   "anc": [
+    592,
+    520
+   ],
+   "et": [
+    44,
+    0
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "14",
+   "n": "14",
+   "arte": "arteGuardapolvo",
+   "args": [
+    220,
+    322
+   ],
+   "anc": [
+    220,
+    322
+   ],
+   "et": [
+    -54,
+    0
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "15",
+   "n": "15",
+   "arte": "arteResorte",
+   "args": [
+    220,
+    230
+   ],
+   "anc": [
+    232,
+    230
+   ],
+   "et": [
+    28,
+    0
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "arte": "arteAsiento",
+   "args": [
+    220,
+    440
+   ],
+   "anc": [
+    227,
+    440
+   ],
+   "et": [
+    26,
+    0
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "arte": "arteAro",
+   "args": [
+    220,
+    346
+   ],
+   "anc": [
+    208,
+    346
+   ],
+   "et": [
+    -38,
+    4
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "11",
+   "n": "11",
+   "anc": [
+    209,
+    372
+   ],
+   "et": [
+    -40,
+    22
+   ],
+   "vis": "exp",
+   "comun": "resorte",
+   "p": {
+    "x": 220,
+    "y": 372,
+    "r": 11,
+    "largo": 40,
+    "vueltas": 6,
+    "alambre": 2.4,
+    "color": "#c9a23a",
+    "eje": "vertical"
+   },
+   "oculto": true
+  },
+  {
+   "id": "19",
+   "n": "19",
+   "arte": "arteTapon",
+   "args": [
+    220,
+    100
+   ],
+   "anc": [
+    220,
+    100
+   ],
+   "et": [
+    -50,
+    0
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "20",
+   "n": "20",
+   "anc": [
+    233,
+    112
+   ],
+   "et": [
+    28,
+    0
+   ],
+   "vis": "exp",
+   "comun": "oring",
+   "p": {
+    "x": 220,
+    "y": 112,
+    "r": 13,
+    "g": 3,
+    "eje": "vertical"
+   }
+  },
+  {
+   "id": "21",
+   "n": "21",
+   "comun": "seguro",
+   "p": {
+    "x": 220,
+    "y": 88,
+    "r": 15,
+    "eje": "vertical"
+   },
+   "anc": [
+    236,
+    86
+   ],
+   "et": [
+    34,
+    -14
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "arte": "arteSeguro",
+   "args": [
+    220,
+    340
+   ],
+   "anc": [
+    240,
+    340
+   ],
+   "et": [
+    30,
+    -10
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "arte": "arteReten",
+   "args": [
+    220,
+    350
+   ],
+   "anc": [
+    242,
+    352
+   ],
+   "et": [
+    30,
+    10
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "arte": "arteSeguro",
+   "args": [
+    560,
+    340
+   ],
+   "anc": [
+    580,
+    340
+   ],
+   "et": [
+    30,
+    -10
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "arte": "arteReten",
+   "args": [
+    560,
+    350
+   ],
+   "anc": [
+    582,
+    352
+   ],
+   "et": [
+    30,
+    10
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "8b",
+   "n": "8",
+   "arte": "arteBarra",
+   "args": [
+    560,
+    291
+   ],
+   "anc": [
+    560,
+    160
+   ],
+   "et": [
+    50,
+    0
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "16",
+   "n": "16",
+   "arte": "arteTija",
+   "args": [
+    390,
+    215
+   ],
+   "anc": [
+    390,
+    238
+   ],
+   "et": [
+    0,
+    34
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "17",
+   "n": "17",
+   "comun": "rodamiento",
+   "p": {
+    "x": 390,
+    "y": 196,
+    "r": 17,
+    "ri": 9,
+    "ancho": 6,
+    "eje": "vertical"
+   },
+   "anc": [
+    407,
+    194
+   ],
+   "et": [
+    36,
+    -16
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "12",
+   "n": "12",
+   "anc": [
+    230,
+    601
+   ],
+   "et": [
+    30,
+    0
+   ],
+   "vis": "exp",
+   "comun": "arandela",
+   "p": {
+    "x": 220,
+    "y": 600,
+    "r": 10,
+    "ri": 6,
+    "e": 2,
+    "cara": "#b9a05a",
+    "lado": "#4a3d1c",
+    "eje": "vertical"
+   },
+   "oculto": true
+  },
+  {
+   "id": "13",
+   "n": "13",
+   "arte": "arteAllen",
+   "args": [
+    220,
+    612
+   ],
+   "anc": [
+    220,
+    619
+   ],
+   "et": [
+    -38,
+    0
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "18",
+   "n": "18",
+   "comun": "tornillo",
+   "p": {
+    "x": 186,
+    "y": 215,
+    "cabeza": 7,
+    "brida": 0,
+    "largo": 30,
+    "d": 8,
+    "eje": "horizontal",
+    "copias": [
+     [
+      408,
+      0
+     ]
+    ]
+   },
+   "anc": [
+    182,
+    215
+   ],
+   "et": [
+    -36,
+    0
+   ],
+   "vis": "arm"
+  }
+ ],
+ "pasos": [
+  {
+   "t": "<b>Barra fuera de la moto.</b> Gato central y soporte bajo el motor. Quita carenado, guardabarros, rueda, pinza y soporte de la manguera (otras figuras). Sujeta la barra y afloja los [[18|pernos]] de la [[16|tija]]: sale hacia abajo.",
+   "m": {
+    "18": [
+     -40,
+     0
+    ]
+   }
+  },
+  {
+   "t": "<b>Seguro y tapón.</b> Barra en prensa con mordazas blandas. Empuja el [[19|tapón]] hacia abajo con una varilla y saca el [[21|seguro]] con un destornillador: el resorte empuja, usa gafas. Al armar: [[20|o-ring]] nuevo con grasa y seguro nuevo bien asentado.",
+   "m": {
+    "21": [
+     170,
+     -40
+    ],
+    "19": [
+     170,
+     -5
+    ],
+    "20": [
+     150,
+     35
+    ]
+   }
+  },
+  {
+   "t": "<b>Resorte y aceite.</b> Saca el [[15|resorte]], vacía el aceite boca abajo y bombea la barra hasta que no salga. Al armar: 65 cm³ de aceite 10W por barra, nivel 99 mm desde arriba (barra abajo, sin resorte); espiras juntas arriba.",
+   "m": {
+    "15": [
+     175,
+     53
+    ]
+   }
+  },
+  {
+   "t": "<b>Tornillo allen del fondo.</b> Sujeta el [[9|amortiguador]] desde arriba con un dado hexagonal de 10 mm en un mango en T y afloja el allen. Al armar: [[12|empaque]] nuevo, traba roscas y 23 N·m.",
+   "m": {
+    "13": [
+     0,
+     66
+    ],
+    "12": [
+     0,
+     28
+    ]
+   }
+  },
+  {
+   "t": "<b>Barra y retén.</b> Quita el [[14|guardapolvo]] y el [[7|seguro]] con un destornillador pequeño, saca la barra y después el [[6|retén]] sin rayar la botella. Al armar: retén nuevo con el número hacia arriba, metido parejo con instalador.",
+   "m": {
+    "8a": [
+     -120,
+     -31
+    ],
+    "14": [
+     -120,
+     140
+    ],
+    "7": [
+     -120,
+     160
+    ],
+    "6": [
+     -120,
+     197
+    ]
+   }
+  },
+  {
+   "t": "<b>Amortiguador interno.</b> Saca de la barra el [[9|amortiguador]] con el [[11|resorte de rebote]]. Lávalo y sopla sus orificios con aire. Revisa el [[10|aro]]: si está gastado o roto, cámbialo.",
+   "m": {
+    "9": [
+     250,
+     -110
+    ],
+    "10": [
+     255,
+     -138
+    ],
+    "11": [
+     250,
+     93
+    ]
+   }
+  },
+  {
+   "t": "<b>La otra barra.</b> Repite en la derecha tapón, resorte, aceite y allen, y saca la [[8|barra]]: por dentro es igual. Al armar: mismo aceite y nivel en las dos.",
+   "m": {
+    "8b": [
+     0,
+     -100
+    ]
+   }
+  },
+  {
+   "t": "<b>Retén derecho.</b> Saca el [[4|seguro]] y el [[3|retén]] de la [[2|botella derecha]] como en la izquierda. Al armar: retén nuevo y la ranura de cada barra frente al perno de arriba de la tija.",
+   "m": {
+    "2": [
+     14,
+     13
+    ],
+    "4": [
+     -1,
+     158
+    ],
+    "3": [
+     -13,
+     206
+    ]
+   }
+  },
+  {
+   "t": "<b>Tija inferior.</b> La [[16|tija]] y su [[17|pista]] salen con la dirección (otra figura). Al armar las barras: [[18|pernos]] de arriba a 7 N·m y de abajo a 53 N·m. Prueba el freno quieto antes de rodar.",
+   "m": {
+    "17": [
+     20,
+     -62
+    ],
+    "16": [
+     -10,
+     -19
+    ],
+    "18": [
+     -40,
+     0
+    ]
+   }
+  }
+ ],
+ "textoArmado": "<b>Armado, fuera de la moto.</b> Las dos barras con la tija inferior que las sujeta: la cromada entra en la botella de aluminio. Lo de adentro (resorte, amortiguador, retén) no se ve: elige «Transparente» o tócalo en la lista.",
+ "fichas": {
+  "15": {
+   "nombre": "Resorte de la horquilla",
+   "cat": "RESORTE HORQUILLA DELANT. · 2 piezas · también en el kit ref. 1 (horquilla delantera completa, 1FD-F3100-10)",
+   "que": "Los resortes largos de acero, uno dentro de cada barra, entre el tapón y el amortiguador.",
+   "corto": "Aguanta el peso de la moto y el tuyo, y la sube de nuevo tras cada hueco. Es un resorte largo dentro de cada barra delantera.",
+   "sirve": "Sostiene el peso de la moto y el tuyo, y la devuelve arriba después de cada bache.",
+   "sintomas": [
+    "La moto se hunde mucho al frenar.",
+    "Toca fondo en los huecos.",
+    "Un lado queda más bajo que el otro."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Con los años se cansa y queda más corto."
+    ],
+    [
+     "maluso",
+     "Andar siempre con mucho peso lo vence antes."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Mide su largo libre: nuevo 312,3 mm; si está por debajo de 306,0 mm se cambia, y mejor en las dos barras.",
+   "dif": "taller",
+   "cuando": "Revísalo al cambiar el aceite o los retenes.",
+   "arrastra": [
+    "resorte cansado → la [[8|barra]] toca fondo y golpea"
+   ],
+   "conecta": [
+    "19",
+    "9",
+    "8"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 21."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ok",
+    "cuando": "ap"
+   },
+   "codigo": "1FC-F3141-10"
+  },
+  "8": {
+   "nombre": "Barra cromada",
+   "cat": "TUBO INTERIOR COMPLETO 1 · 2 piezas · también en el kit ref. 1 (horquilla delantera completa, 1FD-F3100-10)",
+   "que": "El tubo cromado que sube y baja dentro de la botella. Es la parte que ves brillante arriba de la rueda.",
+   "corto": "Sube y baja para suavizar los huecos; debe estar lisa y recta para que no gotee. Es el tubo brillante de la suspensión delantera, encima de la rueda.",
+   "sirve": "Guía el recorrido y sella contra el retén: por eso tiene que estar liso y recto.",
+   "sintomas": [
+    "Ves puntos de óxido o rayas en el cromo.",
+    "Aceite en la barra después de rodar.",
+    "La dirección se siente torcida tras una caída."
+   ],
+   "fallas": [
+    [
+     "humedad",
+     "El cromo se pica con el óxido si la moto duerme a la intemperie."
+    ],
+    [
+     "golpe",
+     "Una caída la tuerce."
+    ],
+    [
+     "desgaste",
+     "La mugre raya el cromo."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si está picada o torcida, rompe cada retén nuevo; enderezarla no es seguro.",
+   "dif": "taller",
+   "cuando": "Revísala en cada lavada y al cambiar retenes.",
+   "arrastra": [
+    "picaduras → cortan el [[6|retén]] y sale el aceite"
+   ],
+   "conecta": [
+    "6",
+    "14",
+    "5"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 21."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "1FD-F3110-10"
+  },
+  "11": {
+   "nombre": "Resorte de rebote",
+   "cat": "RESORTE DE SUBENSAMBLE · 2 piezas · también en el kit ref. 1 (horquilla delantera completa, 1FD-F3100-10)",
+   "que": "Los resortes cortos, uno en cada amortiguador, debajo de su cabeza.",
+   "corto": "Suaviza el final del recorrido hacia arriba para que la barra no golpee al estirarse. Es un resorte corto que va por dentro de cada barra delantera.",
+   "sirve": "Frena el final del recorrido hacia arriba, para que la barra no golpee al extenderse de una.",
+   "sintomas": [
+    "Golpe seco al levantar la rueda o al salir de un hueco."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Se cansa con los años."
+    ],
+    [
+     "desgaste",
+     "Roza con el aceite sucio."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Es barato y se cambia si está corto o roto, ya con la barra abierta.",
+   "dif": "taller",
+   "cuando": "Revísalo cuando abras la barra.",
+   "arrastra": [
+    "roto → golpe al extenderse en el [[9|amortiguador]]"
+   ],
+   "conecta": [
+    "9",
+    "10"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 21."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "5D9-F3152-00"
+  },
+  "2": {
+   "nombre": "Botella derecha",
+   "cat": "TUBO EXTERIOR 2 · 1 pieza · también en el kit ref. 1 (horquilla delantera completa, 1FD-F3100-10)",
+   "que": "La botella de aluminio de la barra derecha: la parte de abajo, que se une al eje.",
+   "corto": "Guarda el aceite, recibe el tubo cromado y sostiene el eje de la rueda. Es la parte baja de aluminio de la barra derecha de adelante.",
+   "sirve": "Guarda el aceite, recibe la barra y sostiene el eje de la rueda.",
+   "sintomas": [
+    "Aceite por la boca de la botella.",
+    "Rayas o golpes donde va el retén."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "Una caída la raja o la tuerce."
+    ],
+    [
+     "humedad",
+     "El aluminio se corroe en la boca del retén."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Una botella rajada o torcida no se suelda: se cambia.",
+   "dif": "taller",
+   "cuando": "Revísala al cambiar retenes.",
+   "arrastra": [
+    "boca rayada → el [[6|retén]] nuevo no sella"
+   ],
+   "conecta": [
+    "8",
+    "6",
+    "13"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 21."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "1FD-F3136-10"
+  },
+  "10": {
+   "nombre": "Aro del pistón",
+   "cat": "ANILLO DEL PISTON · 2 piezas · también en el kit ref. 1 (horquilla delantera completa, 1FD-F3100-10)",
+   "que": "Un anillo que rodea la cabeza del amortiguador y roza por dentro de la barra.",
+   "corto": "Obliga al aceite a pasar por los huecos, y así la suspensión frena los golpes. Es un anillo que rodea la cabeza de la pieza interna de la barra.",
+   "sirve": "Obliga al aceite a pasar por los orificios del asiento: de ahí sale el frenado.",
+   "sintomas": [
+    "La horquilla rebota como si no tuviera aceite, aunque lo tenga."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se gasta con el aceite sucio."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Gastado deja pasar el aceite por el lado y la barra queda sin frenado.",
+   "dif": "taller",
+   "cuando": "Revísalo al cambiar el aceite.",
+   "arrastra": [
+    "gastado → el [[9|amortiguador]] deja de frenar el rebote"
+   ],
+   "conecta": [
+    "9",
+    "8"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 21."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "2JG-F3157-00"
+  },
+  "9": {
+   "nombre": "Amortiguador (varilla)",
+   "cat": "CILINDRO COMPL DE HORQ DELANT · 2 piezas · también en el kit ref. 1 (horquilla delantera completa, 1FD-F3100-10)",
+   "que": "Un tubo de acero con orificios que va fijo al fondo de la botella con el allen; la barra se desliza alrededor.",
+   "corto": "Frena los golpes y el rebote de la suspensión haciendo pasar el aceite por huecos estrechos. Es un tubo de acero fijo en el fondo de la barra delantera.",
+   "sirve": "El aceite pasa por sus orificios al subir y bajar la barra: ese paso estrecho frena el golpe y el rebote.",
+   "sintomas": [
+    "La moto rebota varias veces tras un bache.",
+    "Se hunde de golpe al frenar."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Los orificios se tapan con el aceite sucio."
+    ],
+    [
+     "golpe",
+     "Un golpe fuerte lo dobla."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sano se lava y se vuelve a poner; doblado se cambia.",
+   "dif": "taller",
+   "cuando": "Revísalo al cambiar el aceite.",
+   "arrastra": [
+    "orificios tapados → la horquilla queda dura y golpea en cada hueco"
+   ],
+   "conecta": [
+    "10",
+    "11",
+    "13",
+    "8"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 21."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "5D9-F3170-00",
+   "forma3d": {
+    "partes": [
+     {
+      "tipo": "torno",
+      "perfil": "@asiento8",
+      "color": "acero"
+     }
+    ]
+   }
+  },
+  "6": {
+   "nombre": "Retén de la horquilla",
+   "cat": "RETEN DE ACEITE · 1 pieza · también en el kit ref. 1 (horquilla delantera completa, 1FD-F3100-10)",
+   "que": "El anillo de caucho con resorte que sella la barra en la boca de la botella.",
+   "corto": "No deja salir el aceite ni entrar mugre mientras la suspensión sube y baja. Es un sello de caucho con resorte en la boca de cada barra.",
+   "sirve": "No deja salir el aceite ni entrar la mugre mientras la barra sube y baja.",
+   "sintomas": [
+    "Aceite en la barra o en el guardapolvo.",
+    "Anillo de mugre húmeda en la barra.",
+    "La horquilla rebota más que antes."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El labio se gasta con los kilómetros."
+    ],
+    [
+     "edad",
+     "El caucho se endurece."
+    ],
+    [
+     "maluso",
+     "Lavar con hidrolavadora de cerca lo daña."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Sale dañado al sacarlo: va siempre nuevo, con el número hacia arriba, y en las dos barras.",
+   "dif": "taller",
+   "cuando": "Cámbialo cuando veas aceite en la barra.",
+   "arrastra": [
+    "fuga → poco aceite y el [[9|amortiguador]] no frena",
+    "aceite en la rueda → frena mal"
+   ],
+   "conecta": [
+    "8",
+    "7",
+    "14",
+    "2"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 21."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "3AY-F3145-00",
+   "forma3d": {
+    "partes": [
+     {
+      "tipo": "torno",
+      "perfil": "@reten9",
+      "color": "caucho"
+     }
+    ]
+   }
+  },
+  "5": {
+   "nombre": "Botella izquierda",
+   "cat": "TUBO EXTERIOR (IZQUIERDO) · 1 pieza · también en el kit ref. 1 (horquilla delantera completa, 1FD-F3100-10)",
+   "que": "La botella de aluminio de la barra izquierda. Lleva la oreja de la pinza de la manguera.",
+   "sirve": "Guarda el aceite, recibe la barra y sostiene el eje de la rueda.",
+   "sintomas": [
+    "Aceite por la boca de la botella.",
+    "Rayas o golpes donde va el retén."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "Una caída la raja o la tuerce."
+    ],
+    [
+     "humedad",
+     "El aluminio se corroe en la boca del retén."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Una botella rajada o torcida no se suelda: se cambia.",
+   "dif": "taller",
+   "cuando": "Revísala al cambiar retenes.",
+   "arrastra": [
+    "boca rayada → el [[6|retén]] nuevo no sella"
+   ],
+   "conecta": [
+    "8",
+    "6",
+    "13"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 21."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "1FD-F3126-10"
+  },
+  "13": {
+   "nombre": "Tornillo allen del fondo",
+   "cat": "TORNILLO CABEZAHEXAGONAL · 2 piezas · también en el kit ref. 1 (horquilla delantera completa, 1FD-F3100-10)",
+   "que": "El tornillo allen que entra por debajo de la botella y sujeta el amortiguador.",
+   "corto": "Mantiene la pieza interna de la suspensión unida a la parte baja de la barra. Es un tornillo allen que entra por debajo y la sujeta.",
+   "sirve": "Une el amortiguador a la botella.",
+   "sintomas": [
+    "Gotea aceite por debajo de la botella."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretado sin empaque nuevo gotea."
+    ],
+    [
+     "desgaste",
+     "Una cabeza redondeada no deja soltarlo."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutiliza si la cabeza y la rosca están sanas. Al armar: empaque nuevo, traba roscas y 23 N·m, con el amortiguador sujeto desde arriba.",
+   "dif": "taller",
+   "cuando": "Revísalo cuando abras la barra.",
+   "arrastra": [
+    "flojo → el [[9|amortiguador]] gira y la barra gotea"
+   ],
+   "conecta": [
+    "9",
+    "12",
+    "5"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 21."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ok",
+    "cuando": "ap"
+   },
+   "codigo": "278-F3181-50"
+  },
+  "19": {
+   "nombre": "Tapón de la barra",
+   "cat": "PERNO DE TAPA · 2 piezas · también en el kit ref. 1 (horquilla delantera completa, 1FD-F3100-10)",
+   "que": "El tapón que cierra la barra por arriba. No va roscado: lo sostiene un seguro.",
+   "corto": "Cierra la barra para guardar el aceite y sostiene el resorte por arriba. Es un tapón con rosca en la punta de cada barra delantera.",
+   "sirve": "Cierra el aceite y sostiene el resorte por arriba.",
+   "sintomas": [
+    "Aceite en la parte de arriba de la barra."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Sin o-ring nuevo, suda aceite."
+    ],
+    [
+     "desgaste",
+     "Hexágono redondeado por herramienta mala."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se vuelve a usar con [[20|o-ring]] nuevo y engrasado, y el [[21|seguro]] nuevo bien metido en su ranura.",
+   "dif": "facil",
+   "cuando": "Ábrelo al cambiar el aceite.",
+   "arrastra": [
+    "o-ring viejo → suda aceite por la [[8|barra]]"
+   ],
+   "conecta": [
+    "20",
+    "21",
+    "15",
+    "8"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 21."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "1FC-F3111-10"
+  },
+  "12": {
+   "nombre": "Empaque del allen",
+   "cat": "EMPAQUE · 2 piezas · también en el kit ref. 1 (horquilla delantera completa, 1FD-F3100-10)",
+   "que": "El empaque que va bajo la cabeza del tornillo allen del fondo.",
+   "corto": "Sella el tornillo del fondo de la barra para que no se escape aceite. Es el empaque que va debajo de su cabeza, en la parte baja de la suspensión.",
+   "sirve": "Sella el tornillo para que no gotee el aceite.",
+   "sintomas": [
+    "Gota por debajo de la botella."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Se aplasta al apretar y ya no sella."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Se aplasta al apretar: va nueva cada vez.",
+   "dif": "taller",
+   "cuando": "Cámbiala cada vez que sueltes el allen.",
+   "arrastra": [
+    "viejo → gotea el [[13|allen]]"
+   ],
+   "conecta": [
+    "13"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 21."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "2BU-F3158-00"
+  },
+  "7": {
+   "nombre": "Seguro del retén",
+   "cat": "ANILLO DE ENGANCHE · 1 pieza · también en el kit ref. 1 (horquilla delantera completa, 1FD-F3100-10)",
+   "que": "Un seguro de acero en la boca de la botella, encima del retén.",
+   "corto": "Mantiene el sello de la barra en su puesto para que no se salga. Es un seguro de acero puesto encima de él, en la boca de la parte baja.",
+   "sirve": "Mantiene el retén en su lugar.",
+   "sintomas": [
+    "El retén se sale de su sitio."
+   ],
+   "fallas": [
+    [
+     "humedad",
+     "Se oxida."
+    ],
+    [
+     "maluso",
+     "Se deforma al sacarlo."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sano y sin óxido se vuelve a poner; deformado se cambia.",
+   "dif": "taller",
+   "cuando": "Revísalo al cambiar retenes.",
+   "arrastra": [
+    "mal puesto → se sale el [[6|retén]]"
+   ],
+   "conecta": [
+    "6",
+    "14"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 21."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "5P0-F3156-00"
+  },
+  "14": {
+   "nombre": "Guardapolvo",
+   "cat": "GUARDAPOLVO · 2 piezas · también en el kit ref. 1 (horquilla delantera completa, 1FD-F3100-10)",
+   "que": "Un capuchón de caucho que cubre la boca de la botella.",
+   "corto": "Limpia el tubo cromado y frena la mugre antes de que dañe el sello. Es un capuchón de caucho en la boca de la parte baja de la barra.",
+   "sirve": "Limpia la barra y frena la mugre antes de que llegue al retén.",
+   "sintomas": [
+    "Está rajado o suelto.",
+    "Mugre pegada a la barra."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El sol lo reseca y lo raja."
+    ],
+    [
+     "humedad",
+     "El barro lo desgasta."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Barato: va nuevo con el retén.",
+   "dif": "taller",
+   "cuando": "Míralo en cada lavada.",
+   "arrastra": [
+    "rajado → la mugre corta el [[6|retén]]"
+   ],
+   "conecta": [
+    "6",
+    "8"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 21."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "5LM-F3144-00"
+  },
+  "20": {
+   "nombre": "O-ring del tapón",
+   "cat": "ARO · 2 piezas · también en el kit ref. 1 (horquilla delantera completa, 1FD-F3100-10)",
+   "que": "El anillo de caucho delgado que sella el tapón de la barra.",
+   "corto": "Evita que salga aceite por la parte de arriba de la barra de la suspensión delantera. Es un anillo delgado de caucho puesto en su tapón.",
+   "sirve": "Sella el tapón para que no salga aceite por arriba.",
+   "sintomas": [
+    "Aceite alrededor del tapón."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Se aplasta y se endurece."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Cuesta poco: va nuevo cada vez que abras el tapón.",
+   "dif": "facil",
+   "cuando": "Cámbialo al abrir el tapón.",
+   "arrastra": [
+    "viejo → suda aceite el [[19|tapón]]"
+   ],
+   "conecta": [
+    "19"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 21."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "2JG-F3147-00"
+  },
+  "3": {
+   "nombre": "Retén (barra derecha)",
+   "cat": "RETEN DE ACEITE · 1 pieza · también en el kit ref. 1 (horquilla delantera completa, 1FD-F3100-10)",
+   "que": "El retén de la barra derecha, igual al de la izquierda.",
+   "corto": "Evita que salga aceite y entre mugre mientras la barra derecha sube y baja. Es un sello en la boca de su parte baja, como el del otro lado.",
+   "sirve": "No deja salir el aceite ni entrar la mugre mientras la barra sube y baja.",
+   "sintomas": [
+    "Aceite en la barra o en el guardapolvo.",
+    "Anillo de mugre húmeda en la barra.",
+    "La horquilla rebota más que antes."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El labio se gasta con los kilómetros."
+    ],
+    [
+     "edad",
+     "El caucho se endurece."
+    ],
+    [
+     "maluso",
+     "Lavar con hidrolavadora de cerca lo daña."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Sale dañado al sacarlo: va siempre nuevo, con el número hacia arriba, y en las dos barras.",
+   "dif": "taller",
+   "cuando": "Cámbialo cuando veas aceite en la barra.",
+   "arrastra": [
+    "fuga → poco aceite y el [[9|amortiguador]] no frena",
+    "aceite en la rueda → frena mal"
+   ],
+   "conecta": [
+    "8",
+    "4",
+    "2"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 21."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "3AY-F3145-00",
+   "forma3d": {
+    "partes": [
+     {
+      "tipo": "torno",
+      "perfil": "@reten9",
+      "color": "caucho"
+     }
+    ]
+   }
+  },
+  "4": {
+   "nombre": "Seguro del retén (barra derecha)",
+   "cat": "ANILLO DE ENGANCHE · 1 pieza · también en el kit ref. 1 (horquilla delantera completa, 1FD-F3100-10)",
+   "que": "El seguro del retén de la barra derecha, igual al de la izquierda.",
+   "corto": "Mantiene en su sitio el sello de aceite de la barra derecha. Es un seguro de acero encima de él, igual al del otro lado.",
+   "sirve": "Mantiene el retén en su lugar.",
+   "sintomas": [
+    "El retén se sale de su sitio."
+   ],
+   "fallas": [
+    [
+     "humedad",
+     "Se oxida."
+    ],
+    [
+     "maluso",
+     "Se deforma al sacarlo."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sano y sin óxido se vuelve a poner; deformado se cambia.",
+   "dif": "taller",
+   "cuando": "Revísalo al cambiar retenes.",
+   "arrastra": [
+    "mal puesto → se sale el [[6|retén]]"
+   ],
+   "conecta": [
+    "3",
+    "2"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 21."
+    ],
+    [
+     "ap",
+     "Función, fallas y decisión: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "5P0-F3156-00"
+  },
+  "16": {
+   "sintomas": [
+    "El manubrio queda torcido con la rueda derecha.",
+    "Golpeteo en la dirección al frenar."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "Una caída la tuerce y las barras quedan desalineadas."
+    ],
+    [
+     "desgaste",
+     "La pista de abajo se marca y la dirección se siente a saltos."
+    ]
+   ],
+   "arrastra": [
+    "tija torcida → barras desalineadas, la [[8|barra]] roza y rompe el [[6|retén]]"
+   ],
+   "conecta": [
+    "17",
+    "18",
+    "8"
+   ],
+   "nombre": "Tija inferior",
+   "cat": "PLATINA INFERIOR COMPLETA · 1 pieza",
+   "codigo": "1FD-F3340-10",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 21."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap"
+   },
+   "que": "La pieza de abajo de la dirección: un puente que abraza las dos barras con un eje que sube por la columna del chasis.",
+   "corto": "Une las dos barras delanteras para que giren juntas con el manubrio y queden paralelas. Es la pieza de abajo de la dirección, con un eje hacia el chasis.",
+   "sirve": "Une las dos barras para que giren juntas con el manubrio y las mantiene paralelas.",
+   "decision": "cambia",
+   "porque": "Torcida no se endereza: va nueva. Su pista y las bolas se revisan con la dirección.",
+   "dif": "taller",
+   "cuando": "Revísala después de una caída o si la dirección golpea."
+  },
+  "17": {
+   "sintomas": [
+    "La dirección se queda en el centro o se siente a saltos.",
+    "Golpeteo al frenar."
+   ],
+   "fallas": [
+    [
+     "picado",
+     "Con agua y sin grasa se marca y la bola cae en los huecos."
+    ]
+   ],
+   "arrastra": [
+    "pista marcada → dirección a saltos y juego que golpea la [[16|tija]]"
+   ],
+   "conecta": [
+    "16"
+   ],
+   "nombre": "Pista de bolas de la tija",
+   "cat": "PISTA DE BOLAS 1 · 1 pieza",
+   "codigo": "4FP-F3411-10",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 21."
+    ]
+   ],
+   "certezaDe": {},
+   "que": "El anillo de acero sobre el que ruedan las bolas de abajo de la dirección, encajado en el eje de la tija.",
+   "corto": "Deja girar la dirección suave y sin juego. Es el anillo de acero sobre el que ruedan las bolas de abajo, encajado en el eje.",
+   "sirve": "Deja girar la dirección suave, sin juego.",
+   "decision": "cambia",
+   "porque": "Marcada se cambia junto con las bolas y la pista del chasis (otra figura).",
+   "dif": "taller",
+   "cuando": "Revísala al engrasar la dirección o si se siente a saltos."
+  },
+  "18": {
+   "sintomas": [
+    "Una barra se corre hacia arriba o abajo.",
+    "Ruido en la tija al frenar."
+   ],
+   "fallas": [
+    [
+     "flojo",
+     "Sin el apriete correcto la barra se corre al frenar."
+    ]
+   ],
+   "arrastra": [
+    "perno flojo → la [[8|barra]] se corre y la moto frena torcida"
+   ],
+   "conecta": [
+    "16",
+    "8"
+   ],
+   "nombre": "Pernos de la tija",
+   "cat": "PERNO 1 · 4 piezas",
+   "codigo": "31B-F3346-00",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 21."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ok"
+   },
+   "que": "Los cuatro pernos que aprietan las barras dentro de la tija, dos por barra.",
+   "corto": "Mantienen cada barra delantera a la altura correcta, bien apretada. Son los pernos de la tija; uno de ellos pasa por una ranura de la barra.",
+   "sirve": "Sujetan cada barra a la altura correcta. El de arriba pasa por una ranura de la barra.",
+   "decision": "reutiliza",
+   "porque": "Se reutilizan con la rosca sana. Al armar: ranura de la barra frente al perno de arriba (7 N·m); el de abajo, 53 N·m.",
+   "dif": "taller",
+   "cuando": "Se aflojan cada vez que sacas las barras."
+  },
+  "21": {
+   "sintomas": [
+    "El tapón sube o se ve torcido arriba de la barra."
+   ],
+   "fallas": [
+    [
+     "mal asentado",
+     "Si no entra entero en la ranura, el resorte lo puede botar."
+    ],
+    [
+     "deformado",
+     "Se abre de más al sacarlo con fuerza."
+    ]
+   ],
+   "arrastra": [
+    "mal puesto → el [[15|resorte]] bota el [[19|tapón]]"
+   ],
+   "conecta": [
+    "19",
+    "15",
+    "8"
+   ],
+   "nombre": "Seguro del tapón",
+   "cat": "ANILLO DE ENGANCHE · 2 piezas · también en el kit ref. 1 (horquilla delantera completa, 1FD-F3100-10)",
+   "codigo": "5P0-F3153-00",
+   "certeza": [
+    [
+     "ok",
+     "Nombre, cantidad y código: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 21."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ok"
+   },
+   "que": "El anillo de acero que se mete en una ranura por dentro de la barra, encima del tapón.",
+   "corto": "Sostiene el tapón de la barra contra la fuerza del resorte. Es un anillo de acero encajado en una ranura por dentro, justo encima de ese tapón.",
+   "sirve": "Sostiene el tapón contra la fuerza del resorte.",
+   "decision": "cambia",
+   "porque": "Va nuevo cada vez que lo sacas (manual de taller). Comprueba que quede entero en la ranura, sin abrirlo de más.",
+   "dif": "taller",
+   "cuando": "Se saca cada vez que cambias el aceite."
+  }
+ },
+ "cadenas": [
+  {
+   "t": "Barra picada que rompe el retén",
+   "p": [
+    [
+     "8",
+     "La barra tiene puntos de óxido o un golpe en el cromo."
+    ],
+    [
+     "6",
+     "Cada recorrido raya el labio del retén y empieza la fuga."
+    ],
+    [
+     "9",
+     "Con poco aceite el amortiguador no frena: la moto rebota y se hunde al frenar."
+    ]
+   ]
+  },
+  {
+   "t": "Guardapolvo rajado",
+   "p": [
+    [
+     "14",
+     "El sol lo raja y deja entrar barro."
+    ],
+    [
+     "6",
+     "La mugre llega al retén y le corta el labio."
+    ],
+    [
+     "8",
+     "El barro raya la barra: el retén nuevo se vuelve a dañar si no la cambias."
+    ]
+   ]
+  },
+  {
+   "t": "Aceite viejo",
+   "p": [
+    [
+     "9",
+     "El aceite viejo se adelgaza y pasa muy rápido por los orificios del amortiguador."
+    ],
+    [
+     "10",
+     "El aro roza con aceite sucio y se gasta: deja pasar más aceite."
+    ],
+    [
+     "15",
+     "Todo el trabajo queda en el resorte: la moto rebota como si no tuviera aceite."
+    ]
+   ]
+  }
+ ],
+ "cuando": [
+  {
+   "que": "Cambiar aceite de la horquilla",
+   "cuando": "<b>Cada 20.000 km</b>. 65 cm³ de aceite 10W por barra.",
+   "fuente": "Manual del propietario Crypton FI (cuadro de mantenimiento, fila «Horquilla delantera»); cantidad y tipo: manual de taller, p. 6-48. <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "suspension-del",
+   "plazo": "Cada 20.000 km",
+   "detalle": "65 cm³ de aceite 10W por barra."
+  },
+  {
+   "que": "Revisar horquilla",
+   "cuando": "<b>En cada servicio</b>. Sin aceite en las barras; al empujar el manubrio sube y baja suave.",
+   "fuente": "Manual de taller, p. 6-8 (comprobación de la horquilla); frecuencia: práctica de taller. <span class=\"esq-s-ap\">Aprox.</span>",
+   "plazo": "En cada servicio",
+   "detalle": "Sin aceite en las barras; al empujar el manubrio sube y baja suave."
+  },
+  {
+   "que": "Cambiar retenes y guardapolvos",
+   "cuando": "<b>Si ves aceite en la barra o el guardapolvo</b>. Siempre en las dos barras.",
+   "fuente": "Práctica de taller. <span class=\"esq-s-ap\">Aprox.</span>",
+   "plazo": "Si ves aceite en la barra o el guardapolvo",
+   "detalle": "Siempre en las dos barras."
+  }
+ ],
+ "sujeta": {
+  "21": [
+   "19"
+  ],
+  "19": [
+   "15"
+  ],
+  "13": [
+   "9"
+  ],
+  "7": [
+   "6"
+  ],
+  "4": [
+   "3"
+  ],
+  "18": [
+   "8a",
+   "8b"
+  ]
+ },
+ "v2": {
+  "grupos": [
+   {
+    "id": "tapon",
+    "nombre": "Tapón, seguro y resorte",
+    "corto": "Tapón",
+    "piezas": [
+     "21",
+     "19",
+     "20",
+     "15"
+    ],
+    "torn": [],
+    "pasos": [
+     1,
+     2
+    ],
+    "marca": [
+     300,
+     112
+    ]
+   },
+   {
+    "id": "barra",
+    "nombre": "Barra, botella y retén",
+    "corto": "Barra",
+    "piezas": [
+     "8a",
+     "8b",
+     "5",
+     "14",
+     "7",
+     "6"
+    ],
+    "torn": [],
+    "pasos": [
+     4,
+     6
+    ],
+    "marca": [
+     220,
+     262
+    ]
+   },
+   {
+    "id": "amort",
+    "nombre": "Amortiguador interno",
+    "corto": "Amortiguador",
+    "pasos": [
+     3,
+     5
+    ],
+    "piezas": [
+     "9",
+     "10",
+     "11"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillo allen y empaque del fondo",
+      "corto": "Allen",
+      "ids": [
+       "13",
+       "12"
+      ],
+      "cant": 2
+     }
+    ]
+   },
+   {
+    "id": "derecha",
+    "nombre": "Botella y retén derechos",
+    "corto": "Derecha",
+    "piezas": [
+     "2",
+     "4",
+     "3"
+    ],
+    "torn": [],
+    "pasos": [
+     7
+    ]
+   },
+   {
+    "id": "tija",
+    "nombre": "Tija inferior",
+    "corto": "Tija",
+    "pasos": [
+     0,
+     8
+    ],
+    "piezas": [
+     "16",
+     "17"
+    ],
+    "torn": [
+     {
+      "nombre": "Pernos de la tija",
+      "corto": "Pernos",
+      "ids": [
+       "18"
+      ],
+      "cant": 4
+     }
+    ]
+   }
+  ],
+  "con3d": [
+   "9",
+   "6",
+   "16"
+  ],
+  "toqueExtra": [
+   "6",
+   "7",
+   "14",
+   "21",
+   "3",
+   "4"
+  ],
+  "inicio": "Piezas de la horquilla"
+ },
+ "kits": {
+  "1": [
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "15",
+   "19",
+   "20",
+   "21"
+  ]
+ },
+ "perfiles": {
+  "asiento8": [
+   [
+    0,
+    0
+   ],
+   [
+    7,
+    0
+   ],
+   [
+    7,
+    186
+   ],
+   [
+    11,
+    186
+   ],
+   [
+    11,
+    200
+   ],
+   [
+    0,
+    200
+   ]
+  ],
+  "reten9": [
+   [
+    11,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    17,
+    9
+   ],
+   [
+    15,
+    11
+   ],
+   [
+    11,
+    9
+   ]
+  ],
+  "tope6": [
+   [
+    4,
+    0
+   ],
+   [
+    14,
+    0
+   ],
+   [
+    9,
+    20
+   ],
+   [
+    4,
+    20
+   ]
+  ]
+ },
+ "pendientes": [
+  "Medición: en el grupo «Barra derecha» (1024 y 1280) el retén 3 y su seguro 4 no se seleccionan al tocarlos (criterio 6 en 3,5); a mano sí abren al tocarlos desarmados. Causa probable: el número 8 en dos grupos (8a/8b) o el motor con piezas internas de la barra repetida. Ya se arregló la 2 (8b al final del orden de dibujo).",
+  "La tija inferior (16) y su pista (17) se desarman con la dirección (fig. 20): lámina aparte."
+ ],
+ "hermana": "cb125f-horquilla",
+ "remapeo": {
+  "desde": "cb125f-horquilla",
+  "mapa": {
+   "2": "15",
+   "3": "8",
+   "4": "11",
+   "5": "2",
+   "6": "x6",
+   "7": "10",
+   "8": "9",
+   "9": "6",
+   "11": "5",
+   "12": "13",
+   "13": "19",
+   "14": "12",
+   "15": "7",
+   "16": "14",
+   "17": "20",
+   "18": "x18",
+   "19": "x19"
+  }
+ },
+ "carcasas": [
+  {
+   "id": "8a",
+   "transparente": 0.3,
+   "rayosx": 0.2
+  },
+  {
+   "id": "5",
+   "transparente": 0.3,
+   "rayosx": 0.2
+  }
+ ]
+}

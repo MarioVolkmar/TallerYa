@@ -1,7 +1,7 @@
 {
   "linea": "KTM RC 200",
   "tipo": "sport",
-  "revisado": "2026-11-18",
+  "revisado": "2026-11-28",
   "nota": "Fallas propias del modelo según las fuentes listadas; el resto es del tipo de moto con los datos del manual.",
   "fuentes": {
     "manual": {
@@ -12,55 +12,38 @@
       "nombre": "Diagnóstico guiado de TallerYa (garaje/diagnostico.py): causas usuales por síntoma",
       "url": ""
     },
-    "motoryk": {
-      "nombre": "Motoryk: problemas reportados del modelo (guía de compra de usadas)",
-      "url": "https://motoryk.com/bikes/ktm/rc-200/problems"
+    "bw1": {
+      "nombre": "BikeWale: reseña de dueño de la KTM RC 200 (calor del motor)",
+      "url": "https://www.bikewale.com/ktm-bikes/rc-200/reviews/208393/"
+    },
+    "bw2": {
+      "nombre": "BikeWale: reseña de otro dueño de la KTM RC 200 (calentamiento)",
+      "url": "https://www.bikewale.com/ktm-bikes/rc-200-2020/reviews/156172/"
     }
   },
   "fallas": [
     {
-      "clave": "carga-debil",
-      "titulo": "Luces débiles y batería que no carga",
-      "sintoma": "En mínimo las luces bajan de intensidad y la batería se descarga aunque andes.",
-      "causa": "Fallas del estator o del sistema de carga reportadas en este modelo.",
-      "gravedad": "cuidado",
-      "que_hacer": "Pide medir el voltaje de carga con el motor prendido. Si el estator no carga, cambiar solo la batería no sirve.",
-      "alcance": "modelo",
-      "fuentes": [
-        "motoryk"
-      ],
-      "tareas": [
-        "bateria"
-      ],
-      "pieza": "bateria",
-      "diagnostico": {
-        "s": "electrico",
-        "que": "descarga"
-      },
-      "taller": "Sistema eléctrico",
-      "domicilio": "Sistema eléctrico"
-    },
-    {
-      "clave": "bomba-agua",
-      "titulo": "Gotea refrigerante por un lado del motor",
-      "sintoma": "Ves gotas o manchas de refrigerante debajo del motor y el depósito baja.",
-      "causa": "Sello de la bomba de agua gastado, reportado en este modelo.",
-      "gravedad": "cuidado",
-      "que_hacer": "Revisa el nivel en frío y pide cambiar el sello de la bomba. Sin refrigerante el motor se recalienta.",
-      "alcance": "modelo",
-      "fuentes": [
-        "motoryk"
-      ],
+      "clave": "recalienta",
+      "titulo": "Calor fuerte y calentamiento en el trancón",
+      "sintoma": "Sientes mucho calor en las piernas, el ventilador no para o la temperatura sube en el tablero.",
+      "causa": "Reportes de dueños sobre calor del motor. Sentir calor y que prenda el ventilador es normal; que la temperatura siga subiendo puede ser poco refrigerante, una fuga, el radiador tapado o el ventilador.",
+      "gravedad": "peligro",
+      "que_hacer": "Si se enciende la alerta de temperatura, para y apaga. Con el motor frío (nunca abras la tapa del radiador caliente), revisa el nivel y pide revisar ventilador, mangueras y radiador.",
       "tareas": [
         "refrigerante"
       ],
       "pieza": "refrigeracion",
       "diagnostico": {
-        "s": "fuga",
-        "que": "refrigerante"
+        "s": "se_apaga",
+        "cuando": "caliente"
       },
       "taller": "Mantenimiento general",
-      "domicilio": "Diagnóstico"
+      "domicilio": "Mantenimiento general",
+      "alcance": "modelo",
+      "fuentes": [
+        "bw1",
+        "bw2"
+      ]
     },
     {
       "clave": "arrastre-gastado",
@@ -68,7 +51,7 @@
       "sintoma": "La cadena suena, cuelga o da golpecitos al soltar y dar acelerador.",
       "causa": "Kit de arrastre gastado por falta de lubricar y tensar; con lluvia, parrillero y lomas se gasta más rápido.",
       "gravedad": "cuidado",
-      "que_hacer": "Lubrica y tensa ya. Deja el juego de la cadena en 5–7 mm, como pide el manual. Si la corona tiene los dientes en punta, cambia el kit completo.",
+      "que_hacer": "Con el motor apagado, lubrícala. En esta KTM la tensión no es el juego normal de arriba abajo: se mide con la rueda trasera en el aire y en neutro, empujando la cadena hacia el basculante detrás del deslizador (5–7 mm, manual KTM). Si no conoces el método, que la tensen en el taller: muy tensa daña rodamientos y piñones. Si la corona tiene los dientes en punta, cambia el kit completo.",
       "tareas": [
         "cadena-lubricar",
         "kit-arrastre"
@@ -92,7 +75,7 @@
       "sintoma": "Tienes que pisar o apretar más para que frene, o chilla al frenar.",
       "causa": "Pastillas gastadas o líquido de frenos viejo. En las bajadas de Medellín se gastan rápido.",
       "gravedad": "peligro",
-      "que_hacer": "Revisa el grosor de las pastillas y el nivel del líquido; si están al límite, cámbialas ya.",
+      "que_hacer": "Revisa el grosor de las pastillas y el nivel del líquido; si están al límite, cámbialas ya. Si sigue frenando poco o el pedal o la manigueta llegan al fondo, no la ruedes: llévala al taller.",
       "tareas": [
         "pastillas-tras",
         "liquido-frenos"
@@ -131,29 +114,6 @@
       "alcance": "tipo",
       "fuentes": [
         "manual",
-        "diagnostico"
-      ]
-    },
-    {
-      "clave": "recalienta",
-      "titulo": "Se calienta en el trancón",
-      "sintoma": "El ventilador no para, la temperatura sube en el tablero o el depósito del refrigerante baja.",
-      "causa": "Poco refrigerante, una fuga en mangueras o radiador, o el ventilador que no prende. Que el ventilador prenda en el trancón es normal.",
-      "gravedad": "peligro",
-      "que_hacer": "Si la temperatura sigue subiendo, para y apaga. Revisa el nivel en frío y pide revisar ventilador, mangueras y radiador.",
-      "tareas": [
-        "refrigerante"
-      ],
-      "pieza": "refrigeracion",
-      "diagnostico": {
-        "s": "se_apaga",
-        "cuando": "caliente",
-        "radiador": "si"
-      },
-      "taller": "Mantenimiento general",
-      "domicilio": "Diagnóstico",
-      "alcance": "tipo",
-      "fuentes": [
         "diagnostico"
       ]
     }

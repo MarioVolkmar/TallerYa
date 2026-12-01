@@ -75,3 +75,12 @@ Reglas cortas para escribir los pasos sin hermana (paso 3, «Pasos del desarme»
 2. Se tira del conector, nunca del cable; marca los conectores parecidos.
 3. Fusible del mismo amperaje.
 4. Batería: ácido y gases, sin chispas cerca.
+
+## Errores de orden que se colaron (auditoría del 28-nov): simúlalo antes de la revisora
+Lee tus pasos llevando la lista de lo que sigue puesto. Casos reales:
+- **Rueda trasera con tambor:** primero la varilla y el brazo (torque link) del freno; después sale la rueda; después la cadena.
+- **Freno de disco:** cáliper → pastillas → (solo si cambias manguera o cáliper) unión y manguera. Cambiar pastillas nunca obliga a purgar.
+- **Horquilla:** el tapón se afloja con la barra frenada en la tijera **de abajo** (la de arriba floja); el allen del fondo se afloja frenando el amortiguador (herramienta o resorte y tapón puestos un momento), no «con la barra cerrada» si ya salieron.
+- **Culata:** tapa de la culata fuera y PMS antes de pedir ver marcas; el piñón de levas se suelta antes de sacar el portalevas.
+- **Cantidades del plano:** si el plano dibuja 2 pasadores, el dibujo lleva 2 piezas y el paso dice «los dos».
+- Lo heredado de la hermana (`remapear_hermana.py`) se relee completo en los pasos: ahí se propagan estos errores.

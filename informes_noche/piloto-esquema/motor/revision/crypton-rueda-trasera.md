@@ -1,0 +1,436 @@
+<!-- json eef5f4007e1a -->
+# Revisión rápida · crypton-rueda-trasera
+
+Rueda trasera · Yamaha Crypton FI 115 · catálogo crypton-bf24 fig. 26 · página `motor/crypton-rueda-trasera.html` · hermana `nkd-transmision` (lo heredado sin cambio ya se revisó allá y va resumido)
+
+Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máximo 12, graves primero, en el formato de `aplicar_hallazgos.py`.
+
+## Lo que ya midió la máquina (no lo repitas)
+- Validador: 0 errores, 1 avisos.
+  - aviso: armado transparente: 37·37 y 38·38a muy juntos (0.0 px de radio); solo se ven al tocar la pieza
+- Medición: Bloqueantes: ninguno · Medible APRUEBA · Notas estimadas (criterios medibles): 6: 5 · 8: 4.7 · 9: 5.0 · 10: 5.0 · 11: 4.8 · 12: 4.8  → promedio 4.88
+
+## Catálogo (ref · nombre en la lámina · cantidad · código)
+- 1 Rin trasero ×1 · 2 Buje separador de la rueda ×1 · 3 Rodamiento de la rueda (lado del freno) ×1 · 4 Rodamiento de la rueda (lado de la corona) ×1 · 5 O-ring del porta sprocket ×1 · 6 Cauchos del cubo ×4 · 7 Plato del freno ×1 · 8 Bandas del freno ×1 · 9 Resorte de las bandas ×1 · 10 Resorte de las bandas (el otro) ×1 · 11 Leva del freno ×1 · 12 Indicador de desgaste ×1 · 13 Eje abrebandas ×1 · 14 Tornillo de la leva ×1 · 15 Tuerca de la leva ×1 · 16 Porta sprocket ×1 · 17 Buje del porta sprocket ×1 · 18 Retén del porta sprocket ×1 · 19 Rodamiento del porta sprocket ×1 · 20 Corona ×1 · 21 Arandelas de la corona ×2 · 22 Tornillos de la corona ×4 · 23 Tuercas de la corona ×4 · 24 Espaciador de la corona ×1 · 25 Llanta trasera ×1 · 26 Neumático ×1 · 27 Eje de la rueda trasera ×1 · 28 Tuerca del eje ×1 · 29 Arandela del eje ×1 · 30 Buje izquierdo ×1 · 31 Buje derecho ×1 · 32 Tensores de la cadena ×2 · 33 Contratuercas de los tensores ×2 · 34 Tuercas de ajuste de los tensores ×2 · 35 Cadena ×1 · 36 Barra de torsión del freno ×1 · 37 Perno de la barra (lado del plato) ×1 · 38 Arandelas de la barra ×2 · 39 Tuercas de la barra ×2 · 40 Chavetas de la barra ×2 · 41 Perno de la barra (lado del basculante) ×1
+
+## Grupos (nombre (id); tornillería aparte)
+- **Eje y tensores** [eje]: Eje de la rueda trasera (27), Buje izquierdo (30), Buje derecho (31), Tensores de la cadena (32a), Tensores de la cadena (32b) · Tuerca y arandela del eje (28, 29) · Tuercas de los tensores (33, 34)
+- **Barra de torsión del freno** [barra]: Barra de torsión del freno (36) · Pernos de la barra (37, 41) · Arandelas, tuercas y chavetas de la barra (38a, 39a, 40a, 38b, 39b, 40b)
+- **Cadena, corona y porta sprocket** [arrastre]: Cadena (35), Corona (20), Porta sprocket (16), O-ring del porta sprocket (5), Cauchos del cubo (6), Espaciador de la corona (24), Buje del porta sprocket (17), Rodamiento del porta sprocket (19), Retén del porta sprocket (18) · Tornillos, tuercas y arandelas de la corona (22, 23, 21)
+- **Freno de tambor** [freno]: Plato del freno (7), Bandas del freno (8), Resorte de las bandas (9), Resorte de las bandas (el otro) (10), Leva del freno (11), Indicador de desgaste (12), Eje abrebandas (13) · Tornillo y tuerca de la leva (14, 15)
+- **Rueda, llanta y rodamientos** [rueda]: Rin trasero (1), Llanta trasera (25), Neumático (26), Rodamiento de la rueda (lado del freno) (3), Rodamiento de la rueda (lado de la corona) (4), Buje separador de la rueda (2)
+
+## Desarme
+1. Moto firme y barra suelta. Motor apagado, en neutro y en el gato central. Quita la tuerca de ajuste de la varilla y pisa el pedal para sacarla. En el plato, saca la chaveta (40), la tuerca (39), la arandela (38) y el perno (37) de la barra.
+2. Eje y cadena. Quita la caja de la cadena (abajo). Afloja las contratuercas (33) y las tuercas de ajuste (34) de los tensores (32). Quita tuerca (28) y arandela (29), saca el eje (27) y los bujes (30), empuja la rueda adelante, saca la cadena (35) de la corona y baja la rueda.
+3. Barra de torsión. Solo si la cambias: del lado del basculante saca la chaveta (40), la tuerca (39), la arandela (38) y el perno (41). Al armar: grasa en los pernos, chavetas nuevas, 19 N·m del lado del plato y 16 N·m del lado del basculante.
+4. Freno de tambor. Saca el plato (7); limpia el polvo con trapo húmedo, sin soplarlo. Quita las bandas (8) y sus resortes. Marca leva (11) y eje abrebandas (13) antes de aflojar tuerca (15) y tornillo (14). Al armar: marcas alineadas.
+5. Porta sprocket y corona. El porta sprocket (16) sale con la corona; revisa el O-ring (5) y los cauchos (6). Para cambiar la corona (20), endereza las arandelas (21) y quita en cruz tuercas (23) y tornillos (22): sale el espaciador (24). Al armar: arandelas nuevas, 30 N·m en cruz.
+6. Rodamiento del porta sprocket. Saca el buje (17) y el retén (18); bota el rodamiento (19) desde el otro lado con botador o extractor. Al armar: rodamiento y retén nuevos, el rodamiento empujado por la pista de afuera y grasa en el labio.
+7. Rueda. Cambiar la llanta (25) o el neumático (26) es trabajo de desmontadora. Saca un rodamiento (3), el buje separador (2) y el otro (4) con extractor. Al armar: rodamientos nuevos, empujados por la pista de afuera.
+
+## Fichas (todos los campos; «(heredado)» = igual que en la hermana, ya revisado; «— falta» = vacío; aprox. = sin fuente)
+- **1 · Rin trasero** · cambia · taller · RUEDA FUNDIDA TRASERA · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: La rueda de aleación de cinco brazos: el cubo con el tambor del freno viene fundido en la misma pieza.
+  - sirve: Sostiene la llanta (25), lleva los rodamientos (3) y es el tambor donde frenan las bandas (8).
+  - porque: Torcido, rajado o con el tambor de más de 131 mm por dentro, va nuevo.
+  - cuando: Revisa que gire derecho cada vez que cambies la llanta.
+  - fallas: golpe: Un hueco a velocidad tuerce la pestaña o raja un brazo.; desgaste: El tambor se ovala o se raya con bandas gastadas hasta el metal.
+  - sintomas: La rueda vibra a cierta velocidad.; La llanta pierde aire por el borde del rin.
+  - arrastra: Rin torcido → la llanta (25) se gasta dispareja y la moto vibra.
+  - conecta: 25, 3, 4, 8, 6 · efectos: 0
+- **2 · Buje separador de la rueda** · cambia · taller · ESPACIADOR · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: El tubo que va adentro del cubo, entre los rodamientos del freno (3) y de la corona (4), por donde pasa el eje (27).
+  - sirve: Deja la distancia justa entre los rodamientos para que el apriete del eje no los aplaste.
+  - porque: Es barato; marcado o doblado, va nuevo.
+  - cuando: Revísalo cada vez que cambies los rodamientos de la rueda.
+  - fallas: maluso: Se olvida al cambiar rodamientos o se mete torcido.; desgaste: Las puntas se marcan si los rodamientos giraron flojos.
+  - sintomas: La rueda queda dura después de apretar el eje.; Rodamientos que se dañan seguido.
+  - arrastra: Sin buje → el apriete de la tuerca del eje (28) carga de lado los rodamientos (3).
+  - conecta: 3, 4, 27 · efectos: 0
+- **3 · Rodamiento de la rueda (lado del freno)** · cambia · taller · COJINETE · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: El rodamiento sellado del cubo del lado del plato del freno (7).
+  - sirve: Deja girar la rueda sobre el eje (27) sin juego.
+  - porque: Un rodamiento con juego no se repara: va nuevo, en pareja con el otro.
+  - cuando: Mueve la rueda de lado cada vez que la desmontes.
+  - fallas: humedad: El agua del lavado a presión lo oxida.; desgaste: Los kilómetros le abren juego.
+  - sintomas: Zumbido que sube con la velocidad.; La rueda tiene juego de lado con la moto en el gato.
+  - arrastra: Rodamiento con juego → la rueda bambolea y la cadena (35) se sale.
+  - conecta: 4, 2, 1, 27 · efectos: 0
+- **4 · Rodamiento de la rueda (lado de la corona)** · cambia · taller · COJINETE · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: El rodamiento sellado del cubo del lado de la cadena, debajo del porta sprocket (16).
+  - sirve: Comparte con el otro rodamiento (3) el peso de la moto y el tirón de la cadena.
+  - porque: Se cambia nuevo y en pareja con el otro rodamiento.
+  - cuando: Revísalo con el otro rodamiento cada vez que desmontes la rueda.
+  - fallas: humedad: Entra agua si el O-ring (5) está roto.; desgaste: Una cadena muy tensa lo carga de más.
+  - sintomas: Zumbido que sube con la velocidad.; Juego de lado en la rueda.
+  - arrastra: Rodamiento malo → la corona bambolea y la cadena (35) se gasta torcida.
+  - conecta: 3, 2, 16, 5 · efectos: 0
+- **5 · O-ring del porta sprocket** · cambia · media · ANILLO O · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: El anillo de caucho entre el cubo de la rueda y el porta sprocket (16).
+  - sirve: Sella la unión para que no entre agua ni polvo a los cauchos (6) ni al rodamiento (4).
+  - porque: Es barato: cámbialo cada vez que lo saques.
+  - cuando: Cámbialo cada vez que desarmes el porta sprocket.
+  - fallas: edad: Se reseca y se parte.; maluso: Se pellizca al meter el porta sprocket torcido.
+  - sintomas: Óxido o barro adentro del cubo al desarmar.
+  - arrastra: O-ring roto → entra agua y se oxida el rodamiento (4).
+  - conecta: 16, 6, 4 · efectos: 0
+- **6 · Cauchos del cubo** · cambia · media · AMORTIGUADOR · 4 piezas · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: Los cuatro tacos de caucho que van entre el cubo de la rueda y el porta sprocket (16).
+  - sirve: Amortiguan el tirón de la cadena (35) al acelerar y al soltar.
+  - porque: Gastados no se reparan: los cuatro van nuevos.
+  - cuando: Revísalos cada vez que cambies el kit de arrastre.
+  - fallas: desgaste: Se aplastan con los kilómetros.; edad: Se resecan y se rajan.
+  - sintomas: Golpe o «tac» al acelerar y al soltar.; La corona se mueve hacia adelante y atrás con la rueda quieta.
+  - arrastra: Cauchos gastados → el porta sprocket (16) golpea el cubo y la cadena (35) da tirones.
+  - conecta: 16, 1, 35 · efectos: 0
+- **7 · Plato del freno** · repara · media · PLACA DE ZAPATA DE FRENO · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: El plato que tapa el tambor del lado derecho: lleva las bandas (8), el eje abrebandas (13) y la leva (11).
+  - sirve: Sostiene las bandas; la barra de torsión (36) no lo deja girar con la rueda.
+  - porque: Se limpia y se engrasa el eje; rajado, va nuevo.
+  - cuando: (heredado)
+  - fallas: humedad: El agua entra y oxida el eje abrebandas.; golpe: Se raja si la barra queda suelta.
+  - sintomas: Chirrido al frenar.; El pedal baja más de lo normal.
+  - arrastra: Plato suelto → gira con la rueda y el freno se traba.
+  - conecta: 8, 13, 11, 36 · efectos: 0
+- **8 · Bandas del freno** · cambia · media · JUEGO DE ZAPATA DE FRENO · 1 pieza · aprox.: sirve, sintomas, fallas
+  - que: Las dos bandas con forro que se abren adentro del tambor del rin (1).
+  - sirve: Rozan el tambor y frenan la rueda cuando pisas el pedal.
+  - porque: Se cambian en juego cuando el forro llega a 2,0 mm.
+  - cuando: Mira el indicador en cada mantenimiento; forro mínimo 2,0 mm.
+  - fallas: desgaste: El forro se gasta hasta el metal.; humedad: Mojadas o con grasa, resbalan.
+  - sintomas: El freno trasero no agarra.; Chirrido o rayado metálico.; El indicador (12) llega al final de la escala.
+  - arrastra: Bandas gastadas → rayan el tambor del rin (1).
+  - conecta: 7, 9, 10, 13, 1 · efectos: 0
+- **9 · Resorte de las bandas** · cambia · media · RESORTE DE TENSION · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: Uno de los dos resortes que unen las bandas (8) por sus puntas.
+  - sirve: Cierra las bandas cuando sueltas el pedal, para que no rocen.
+  - porque: Se cambia con las bandas: es barato.
+  - cuando: Cámbialo cada vez que cambies las bandas.
+  - fallas: calor: El calor del frenado lo debilita.; edad: Se estira y pierde fuerza.
+  - sintomas: El freno queda pegado o la rueda se calienta.
+  - arrastra: Resorte flojo → las bandas (8) rozan y se recalientan.
+  - conecta: 8, 10 · efectos: 0
+- **10 · Resorte de las bandas (el otro)** · cambia · media · RESORTE DE TENSION · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: El otro resorte de las bandas (8), distinto del primero: uno va del lado del eje abrebandas y el otro del lado del pivote; no se intercambian.
+  - sirve: Junto con el otro resorte (9), devuelve las bandas a su lugar.
+  - porque: Se cambia con las bandas.
+  - cuando: Cámbialo cada vez que cambies las bandas.
+  - fallas: calor: El calor lo debilita.; maluso: Se cambia de punta con el otro al armar.
+  - sintomas: El freno queda pegado.
+  - arrastra: Resortes cambiados de punta → las bandas (8) no cierran parejo.
+  - conecta: 8, 9 · efectos: 0
+- **11 · Leva del freno** · repara · media · PALANCA DE ARBOL DE LEVAS · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: El brazo en la punta del eje abrebandas (13), donde llega la varilla del pedal.
+  - sirve: Convierte el tirón de la varilla en giro del eje que abre las bandas (8).
+  - porque: Se monta de nuevo en su marca; con estrías comidas, va nueva.
+  - cuando: Revisa su marca cada vez que cambies las bandas.
+  - fallas: maluso: Montada fuera de su marca, el freno pierde recorrido.; (heredado)
+  - sintomas: Pedal largo o esponjoso.; (heredado)
+  - arrastra: Leva corrida → el pedal pierde recorrido y el freno no agarra.
+  - conecta: 13, 12, 14, 8 · efectos: 0
+- **12 · Indicador de desgaste** · repara · facil · PLACA INDICADOR · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: La placa con flecha que va en el eje abrebandas (13) y apunta a una escala del plato (7).
+  - sirve: Te dice sin desarmar cuánto forro les queda a las bandas (8).
+  - porque: Al armar, su saliente va en la muesca del eje abrebandas; casi nunca se daña.
+  - cuando: Míralo con el pedal pisado en cada mantenimiento.
+  - fallas: maluso: Se monta en otro diente y marca mal.
+  - sintomas: La flecha llega al final de la escala al pisar el freno.
+  - arrastra: Indicador mal puesto → crees que hay forro y las bandas (8) llegan al metal.
+  - conecta: 13, 8, 7 · efectos: 0
+- **13 · Eje abrebandas** · repara · media · ARBOL DE LEVAS · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: El eje que atraviesa el plato (7): adentro tiene una leva plana que separa las bandas (8).
+  - sirve: Al girar, abre las bandas contra el tambor.
+  - porque: Se limpia y se engrasa poco; gastado, va nuevo.
+  - cuando: Engrásalo poco cada vez que cambies las bandas.
+  - fallas: humedad: Se oxida en el plato y se pega.; desgaste: La leva plana se gasta y pierde recorrido.
+  - sintomas: Pedal duro.; El freno queda pegado.
+  - arrastra: Eje pegado → el freno trasero queda frenando.
+  - conecta: 11, 12, 7, 8 · efectos: 0
+- **14 · Tornillo de la leva** · cambia · facil · TORNILLO · 1 pieza · aprox.: sirve, sintomas, fallas, porque
+  - que: El tornillo que aprieta la leva (11) sobre el eje abrebandas (13).
+  - sirve: Cierra la leva para que no patine sobre las estrías.
+  - porque: Si la rosca está pasada, va nuevo.
+  - cuando: Apriétalo a 7 N·m, con la leva en su marca, cada vez que cambies las bandas.
+  - fallas: maluso: Flojo, la leva se come las estrías.
+  - sintomas: La leva se mueve sobre el eje.
+  - arrastra: Tornillo flojo → la leva (11) patina y el freno pierde recorrido.
+  - conecta: 11, 15 · efectos: 0
+- **15 · Tuerca de la leva** · cambia · facil · TUERCA · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: La tuerca que cierra el tornillo (14) de la leva (11).
+  - sirve: Mantiene apretada la leva.
+  - porque: Es barata: va nueva si se daña.
+  - cuando: Revísala con el tornillo.
+  - fallas: maluso: Se pierde si no se aprieta.
+  - sintomas: La leva se mueve sobre el eje.
+  - arrastra: Sin tuerca → el tornillo (14) se sale.
+  - conecta: 14, 11 · efectos: 0
+- **16 · Porta sprocket** · repara · taller · EMBRAGUE DE MASA · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: La pieza que lleva la corona (20) atornillada y entra en el cubo del rin (1) sobre los cauchos (6).
+  - sirve: (heredado)
+  - porque: (heredado)
+  - cuando: (heredado)
+  - fallas: (heredado); golpe: Se raja si los tornillos de la corona se aprietan chuecos.
+  - sintomas: La corona bambolea.; Golpe al acelerar.
+  - arrastra: (heredado)
+  - conecta: 20, 6, 19, 22, 5 · efectos: 0
+- **17 · Buje del porta sprocket** · cambia · taller · ESPACIADOR · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: El tubo que va adentro del rodamiento (19) del porta sprocket, por donde pasa el eje (27).
+  - sirve: Aguanta el apriete del eje sin aplastar el rodamiento.
+  - porque: Marcado, va nuevo.
+  - cuando: Revísalo cada vez que cambies el rodamiento.
+  - fallas: desgaste: Se marca si el rodamiento giró flojo.
+  - sintomas: Rodamiento que se daña seguido.
+  - arrastra: Buje gastado → el rodamiento (19) gira flojo sobre el eje.
+  - conecta: 19, 16, 27 · efectos: 0
+- **18 · Retén del porta sprocket** · cambia · taller · SELLO ACEITE · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: (heredado)
+  - sirve: Tapa el rodamiento (19) contra el agua y el polvo.
+  - porque: Un retén sacado no se vuelve a usar.
+  - cuando: Cámbialo cada vez que cambies el rodamiento.
+  - fallas: edad: El labio se reseca.; humedad: El lavado a presión lo atraviesa.
+  - sintomas: Óxido o grasa sucia saliendo junto al eje.
+  - arrastra: Retén roto → el agua oxida el rodamiento (19).
+  - conecta: 19, 16 · efectos: 0
+- **19 · Rodamiento del porta sprocket** · cambia · taller · COJINETE · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: (heredado)
+  - sirve: Deja girar el porta sprocket sobre el eje (27) con la rueda.
+  - porque: Con juego no se repara: va nuevo.
+  - cuando: Revisa el juego de la corona cada vez que ajustes la cadena.
+  - fallas: (heredado); desgaste: Una cadena muy tensa lo carga de más.
+  - sintomas: La corona tiene juego de lado.; (heredado)
+  - arrastra: Rodamiento con juego → la corona (20) bambolea y la cadena (35) se sale.
+  - conecta: 16, 18, 17 · efectos: 0
+- **20 · Corona** · cambia · media · CORONA (41T) · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: El sprocket de 41 dientes atornillado al porta sprocket (16).
+  - sirve: Recibe la cadena (35) y mueve la rueda más despacio y con más fuerza que el piñón del motor.
+  - porque: Se cambia en juego con la cadena y el piñón.
+  - cuando: Revísala cada vez que ajustes la cadena.
+  - fallas: desgaste: Una cadena estirada le afila los dientes.; maluso: Sin lubricar, se gasta en pocos miles de km.
+  - sintomas: La cadena salta al acelerar.; Dientes afilados o en gancho.
+  - arrastra: Corona gastada → se come la cadena (35) nueva en poco tiempo.
+  - conecta: 35, 16, 22, 23 · efectos: 0
+- **21 · Arandelas de la corona** · cambia · media · ARANDELA · 2 piezas · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: Las dos arandelas de seguro que van bajo las cabezas de los tornillos (22), sobre el espaciador (24), una por cada par.
+  - sirve: Reparten el apriete de los tornillos (22) sobre el espaciador (24) y no los dejan aflojar.
+  - porque: Son de seguro: el manual las pide nuevas cada vez que se sueltan.
+  - cuando: Ponlas nuevas cada vez que cambies la corona.
+  - fallas: maluso: Se dejan por fuera al cambiar la corona.
+  - sintomas: Tornillos flojos en la corona.
+  - arrastra: Arandela reusada → los tornillos (22) se aflojan y la corona bambolea.
+  - conecta: 20, 22, 24 · efectos: 0
+- **22 · Tornillos de la corona** · cambia · media · TORNILLO · 4 piezas · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: Los cuatro tornillos que pasan por el espaciador (24), la corona (20) y el porta sprocket (16).
+  - sirve: Sujetan la corona junto con sus tuercas (23).
+  - porque: Con la rosca dañada, van nuevos.
+  - cuando: Revísalos cada vez que cambies la corona.
+  - fallas: maluso: Apretados sin cruz, tuercen la corona.
+  - sintomas: La corona se mueve sobre el porta sprocket.
+  - arrastra: Tornillos flojos → la corona (20) bambolea y la cadena (35) se sale.
+  - conecta: 20, 23, 16 · efectos: 0
+- **23 · Tuercas de la corona** · cambia · media · TUERCA · 4 piezas · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: Las cuatro tuercas que cierran los tornillos (22) de la corona (20).
+  - sirve: Aprietan la corona contra el porta sprocket (16).
+  - porque: Nuevas si la rosca se daña.
+  - cuando: Apriétalas en cruz cada vez que cambies la corona.
+  - fallas: maluso: Se aprietan sin cruz o sin torque.
+  - sintomas: La corona se mueve.
+  - arrastra: Tuercas flojas → la corona (20) se tuerce.
+  - conecta: 22, 21, 20 · efectos: 0
+- **24 · Espaciador de la corona** · cambia · media · ESPACIADOR · 1 pieza · aprox.: que, sirve, sintomas, fallas, porque, cuando
+  - que: La platina redonda que va por fuera de la corona (20), debajo de las arandelas (21) y las cabezas de los tornillos (22); sale al soltar la corona.
+  - sirve: Hace de asiento a las arandelas (21) y reparte el apriete de los tornillos sobre la corona.
+  - porque: Doblado o perdido, va nuevo: sin él los tornillos aprietan desparejo la corona.
+  - cuando: Revisa que esté cada vez que cambies la corona.
+  - fallas: maluso: Se pierde al cambiar la corona.
+  - sintomas: Los tornillos de la corona se aflojan.
+  - arrastra: Sin espaciador → los tornillos (22) aprietan directo sobre la corona y se aflojan.
+  - conecta: 20, 16 · efectos: 0
+- **25 · Llanta trasera** · cambia · taller · NEUMATICO (80/90-17 M/C 44L) · 1 pieza · aprox.: sirve, sintomas, fallas, porque
+  - que: La cubierta 80/90-17 con labrado, montada en el rin (1) con el neumático (26) adentro.
+  - sirve: Agarra el piso y lleva la fuerza de la rueda al pavimento.
+  - porque: Se cambia cuando el labrado llega al indicador.
+  - cuando: Revisa la presión en frío cada semana: 33 psi hasta 90 kg y 41 psi con más carga.
+  - fallas: desgaste: Se gasta en el centro con los kilómetros.; maluso: Con poca presión se calienta y se raja de lado.
+  - sintomas: La moto se va de lado en curva.; Labrado liso en el centro.
+  - arrastra: Llanta baja → se gasta de lado y la moto pierde agarre.
+  - conecta: 26, 1 · efectos: 0
+- **26 · Neumático** · repara · taller · TUBO (2.75-17 TR4) · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: La cámara 2.75-17 que va adentro de la llanta (25), con su válvula.
+  - sirve: Guarda el aire que sostiene la llanta.
+  - porque: Un pinchazo pequeño se parcha; rajada en la válvula, va nueva.
+  - cuando: Revísala cada vez que la llanta pierda aire.
+  - fallas: golpe: Un hueco con poca presión la pellizca.; edad: Se reseca junto a la válvula.
+  - sintomas: La llanta se baja de un día para otro.
+  - arrastra: Neumático con fuga → rodar bajo daña la llanta (25).
+  - conecta: 25, 1 · efectos: 0
+- **27 · Eje de la rueda trasera** · cambia · media · EJE DE RUEDA · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: La varilla de acero que atraviesa los tensores (32), los bujes, la rueda y el plato del freno (7).
+  - sirve: Sostiene la rueda en el basculante y, con los tensores, deja ajustar la cadena.
+  - porque: Doblado no se endereza: va nuevo.
+  - cuando: (heredado)
+  - fallas: humedad: Sin grasa se oxida y se pega.; golpe: Se dobla en una caída.
+  - sintomas: La rueda tiene juego aunque los rodamientos estén bien.
+  - arrastra: Eje doblado → la rueda va cruzada y gasta la cadena (35).
+  - conecta: 28, 30, 31, 32, 2 · efectos: 0
+- **28 · Tuerca del eje** · cambia · media · TUERCA AUTOBLOCANTE · 1 pieza · aprox.: sirve, sintomas, fallas, porque
+  - que: La tuerca autoblocante que cierra el eje (27) trasero.
+  - sirve: Aprieta el eje para que la rueda no se mueva.
+  - porque: Es autoblocante: si ya gira suelta con la mano, va nueva.
+  - cuando: Apriétala a 60 N·m cada vez que ajustes la cadena.
+  - fallas: maluso: Apretada sin torque o reusada muchas veces.
+  - sintomas: (heredado)
+  - arrastra: (heredado)
+  - conecta: 27, 29, 32 · efectos: 0
+- **29 · Arandela del eje** · cambia · facil · ARANDELA PLANA · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: La arandela plana bajo la tuerca del eje (28).
+  - sirve: Reparte el apriete sobre el tensor (32).
+  - porque: Es barata: nueva si se dobla.
+  - cuando: Revisa que esté cada vez que saques la rueda.
+  - fallas: maluso: Se pierde al sacar la rueda.
+  - sintomas: El tensor se marca con la tuerca.
+  - arrastra: Sin arandela → la tuerca (28) se come el tensor.
+  - conecta: 28, 32 · efectos: 0
+- **30 · Buje izquierdo** · cambia · facil · COLLAR DE RUEDA · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: El collar del lado de la cadena, entre el tensor (32) y el porta sprocket (16).
+  - sirve: Centra la rueda en el basculante.
+  - porque: Marcado, va nuevo.
+  - cuando: Anota su lado cada vez que saques la rueda.
+  - fallas: maluso: Se cambia de lado con el otro buje.
+  - sintomas: La corona queda corrida y la cadena roza.
+  - arrastra: Bujes cambiados de lado → la cadena (35) trabaja torcida.
+  - conecta: 27, 16, 31 · efectos: 0
+- **31 · Buje derecho** · cambia · facil · COLLAR DE RUEDA · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: El collar del lado del freno, entre el basculante y el plato (7).
+  - sirve: Centra la rueda del lado del freno.
+  - porque: Marcado, va nuevo.
+  - cuando: Anota su lado cada vez que saques la rueda.
+  - fallas: maluso: Se cambia de lado con el otro buje.
+  - sintomas: El plato roza el basculante.
+  - arrastra: Buje fuera de lugar → la rueda queda corrida.
+  - conecta: 27, 7, 30 · efectos: 0
+- **32 · Tensores de la cadena** · repara · facil · TIRADOR DE CADENA 2 · 2 piezas · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: Las dos platinas en las puntas del basculante, con su perno de ajuste y la escala de marcas.
+  - sirve: Corren el eje (27) hacia atrás para dar el juego de la cadena (35) y dejan la rueda en línea.
+  - porque: Se ajustan; con la rosca dañada, van nuevos.
+  - cuando: Ajústalos cada vez que la holgura pase de 40 mm.
+  - fallas: maluso: Se corre uno más que el otro.; desgaste: Con la cadena estirada llegan al tope.
+  - sintomas: Las marcas de los dos lados no coinciden.; Ya no alcanzan a tensar la cadena.
+  - arrastra: Tensores desiguales → el eje (27) queda cruzado y la cadena (35) se sale.
+  - conecta: 27, 33, 34, 35 · efectos: 0
+- **33 · Contratuercas de los tensores** · cambia · facil · TUERCA · 2 piezas · aprox.: que, sirve, sintomas, fallas, porque, cuando
+  - que: Las tuercas hexagonales de afuera, en el perno de cada tensor (32): frenan a las tuercas de ajuste (34).
+  - sirve: Impiden que el tensor se afloje con la vibración.
+  - porque: Nuevas si la rosca se daña. Apriétalas a 7 N·m (manual de taller, p. 6-15).
+  - cuando: Apriétalas a 7 N·m cada vez que tenses la cadena.
+  - fallas: maluso: Se olvida apretarlas después de ajustar.
+  - sintomas: El juego de la cadena cambia solo.
+  - arrastra: Contratuerca floja → el tensor (32) se mueve con la vibración.
+  - conecta: 34, 32 · efectos: 0
+- **34 · Tuercas de ajuste de los tensores** · cambia · facil · TUERCA · 2 piezas · aprox.: que, sirve, sintomas, fallas, porque, cuando
+  - que: Las tuercas especiales de adentro, contra el basculante, en el perno de cada tensor (32): con ellas corres el eje.
+  - sirve: Fijan la posición del tensor y con ella el juego de la cadena.
+  - porque: Con la rosca pasada, van nuevas.
+  - cuando: Ajústalas cada vez que tenses la cadena.
+  - fallas: maluso: Se pasa la rosca por girar con la tuerca del eje apretada.
+  - sintomas: El juego de la cadena cambia solo.
+  - arrastra: Tuerca pasada → el tensor (32) se corre y la cadena se afloja.
+  - conecta: 32, 33 · efectos: 0
+- **35 · Cadena** · cambia · facil · CADENA (RK 420SBZ1 - 106L) · 1 pieza · aprox.: sirve, sintomas, fallas, porque
+  - que: La cadena RK 420SBZ1 de 106 eslabones que une el piñón del motor con la corona (20).
+  - sirve: Lleva la fuerza del motor a la rueda.
+  - porque: Estirada no se recorta: se cambia en juego con corona y piñón.
+  - cuando: Lubrícala cada 600 km y revisa que tenga 30–40 mm de juego.
+  - fallas: desgaste: Se estira con los kilómetros.; maluso: Sin lubricar se oxida y se pega.
+  - sintomas: Ruido de cadena seca.; Golpea la caja de la cadena al soltar el acelerador.; Juego de más de 40 mm.
+  - arrastra: Cadena estirada → afila los dientes de la corona (20).
+  - conecta: 20, 32, 16 · efectos: 0
+- **36 · Barra de torsión del freno** · cambia · media · BARRA TENSORA · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: La platina que une el plato del freno (7) con el basculante.
+  - sirve: No deja que el plato gire con la rueda cuando las bandas (8) frenan.
+  - porque: Doblada o con los huecos ovalados, va nueva.
+  - cuando: Revisa pernos y chavetas cada vez que saques la rueda.
+  - fallas: maluso: Se monta sin chaveta y la tuerca se cae.; golpe: Se dobla con una piedra.
+  - sintomas: Golpe seco en la rueda trasera al frenar.; La rueda trasera se traba de golpe al frenar.
+  - arrastra: Barra suelta → el plato (7) gira con la rueda y la frena de golpe.
+  - conecta: 7, 37, 41 · efectos: 0
+- **37 · Perno de la barra (lado del plato)** · cambia · facil · PERNO · 1 pieza · aprox.: sirve, sintomas, fallas, porque
+  - que: El perno que une la barra (36) con el plato del freno (7).
+  - sirve: Sujeta la barra al plato.
+  - porque: Gastado o doblado, va nuevo.
+  - cuando: Apriétalo a 19 N·m y con chaveta nueva cada vez que lo saques.
+  - fallas: maluso: Sin chaveta, su tuerca se afloja.
+  - sintomas: Golpe al frenar.
+  - arrastra: Perno suelto → la barra (36) se suelta.
+  - conecta: 36, 39, 40 · efectos: 0
+- **38 · Arandelas de la barra** · cambia · facil · ARANDELA · 2 piezas · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: Las dos arandelas bajo las tuercas (39) de la barra, una en cada punta.
+  - sirve: Reparten el apriete sobre la barra (36).
+  - porque: Son baratas: nuevas si se doblan.
+  - cuando: Revisa que estén cada vez que saques la barra.
+  - fallas: maluso: Se pierden al desarmar.
+  - sintomas: La barra se marca con la tuerca.
+  - arrastra: Sin arandela → la tuerca (39) se afloja.
+  - conecta: 39, 36 · efectos: 0
+- **39 · Tuercas de la barra** · cambia · facil · TUERCA · 2 piezas · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: Las dos tuercas de los pernos de la barra (36), frenadas con chaveta (40).
+  - sirve: Cierran los pernos de la barra.
+  - porque: Nuevas si la rosca se daña.
+  - cuando: Revísalas cada vez que saques la rueda.
+  - fallas: maluso: Sin chaveta se aflojan.
+  - sintomas: Golpe al frenar.
+  - arrastra: Tuerca perdida → la barra (36) se suelta.
+  - conecta: 37, 41, 40 · efectos: 0
+- **40 · Chavetas de la barra** · cambia · facil · CHAVETA · 2 piezas · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: Los pasadores partidos que atraviesan los pernos de la barra (36) por encima de la tuerca (39).
+  - sirve: Impiden que la tuerca se salga aunque se afloje.
+  - porque: Siempre nuevas: las chavetas dobladas ya no se reusan.
+  - cuando: Ponlas nuevas cada vez que saques la barra.
+  - fallas: maluso: Se reusan y se parten.
+  - sintomas: Chaveta ausente al revisar.
+  - arrastra: Sin chaveta → la tuerca (39) se cae y la barra se suelta.
+  - conecta: 39, 37, 41 · efectos: 0
+- **41 · Perno de la barra (lado del basculante)** · cambia · facil · PERNO · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
+  - que: El perno que une la barra (36) con el basculante.
+  - sirve: Sujeta la barra al basculante.
+  - porque: Gastado o doblado, va nuevo.
+  - cuando: Revísalo con chaveta nueva cada vez que saques la barra.
+  - fallas: maluso: Sin chaveta, su tuerca se afloja.
+  - sintomas: Golpe al frenar.
+  - arrastra: Perno suelto → la barra (36) se suelta.
+  - conecta: 36, 39, 40 · efectos: 0
+
+## Cómo funciona
+1. (heredado)
+2. 2 · Arrancas en primera. El piñón del motor jala la cadena por el tramo de arriba, que se tensa; la corona de 41 dientes gira más despacio y con más fuerza. Los cauchos se aprietan y suavizan el tirón.
+3. 3 · Andando con buen juego. Con 30–40 mm de juego y las marcas de los dos tensores iguales, la cadena entra derecha en la corona y se gasta poco.
+4. 4 · Cadena floja y cauchos gastados. Al soltar y acelerar, la cadena da latigazos y golpea la caja de la cadena; con los cauchos gastados se siente un «tac». Si sigue así, la cadena salta de la corona.
+5. 5 · Ajustas con los tensores. Moto apagada, en neutro: aflojas la tuerca del eje y las contratuercas, giras igual las tuercas de ajuste hasta 30–40 mm de juego y marcas iguales. Aprietas el eje a 60 N·m, luego las contratuercas, y reajustas el pedal.
+
+## Si falla
+- **Cadena sin lubricar**: Cadena: Seca, la cadena se estira y su juego pasa de 40 mm. → Tensores de la cadena: Corres los tensores hasta que ya no alcanzan. → Corona: Con la cadena estirada, los dientes de la corona se afilan y la cadena salta. → Cauchos del cubo: Los tirones de la cadena floja rompen los cauchos.
+- **Tensores desiguales**: Tensores de la cadena: Corres uno de los tensores más que el otro. → Eje de la rueda trasera: El eje queda cruzado y la rueda no va en línea con el piñón. → Cadena: La cadena se come los costados de la corona y se puede salir. → Rodamiento del porta sprocket: El rodamiento del porta sprocket recibe carga de lado y toma juego.
+- **Barra de torsión sin chaveta**: Chavetas de la barra: Montas la tuerca sin chaveta o reusas una partida. → Tuercas de la barra: La vibración afloja la tuerca hasta que se cae. → Barra de torsión del freno: La barra queda suelta del plato. → Plato del freno: Al frenar, el plato gira con la rueda y el freno se traba de golpe.
+
+## Cuándo
+- Cadena lubricar: Cada 600 km. · Manual del propietario Yamaha Crypton FI (T115FL-5, códigos BF2), copia entregada por el usuario, cuadro de mantenimiento, fila 12 'Cadena de transmisión'; consultado el 14-nov-2026; TallerYa unifica la lubricación de la cadena a 600 km para todas las líneas (decisión del 15-nov-2026) Seguro
+- Revisar el juego de la cadena: Cada vez que la lubricas: 30–40 mm en el centro del tramo de abajo, con la moto en el gato. · Holgura: manual de taller, p. 6-70; frecuencia: práctica de taller. Aprox.
+- Presión de la llanta trasera: Cada semana, en frío: 33 psi hasta 90 kg y 41 psi con más carga. · Manual del propietario Crypton FI, sección «Neumáticos». Seguro
+- Revisar las bandas del freno: Mira el indicador de desgaste con el pedal pisado en cada mantenimiento; forro mínimo 2,0 mm. · Límite: manual de taller, p. 6-20; frecuencia: práctica de taller. Aprox.
+
+## Fuentes y certezas
+- Seguro: Números, nombres, cantidades y códigos de las 41 referencias: catálogo de partes Yamaha Crypton FI 115 (BF24), fig. 26; corona de 41 dientes, cadena RK 420SBZ1 de 106 eslabones, llanta 80/90-17 y neumático 2.75-17.
+- Seguro: Tuerca del eje 60 N·m, barra de torsión al plato 19 N·m y al basculante 16 N·m, tuercas de la corona 30 N·m (dibujo de la p. 6-15), forro mínimo de las bandas 2,0 mm, marcas de la leva y grasa de litio al armar: manual de taller Crypton FI 115, cap. 6 «Rueda trasera y freno» (págs. 6-15 a 6-23).
+- Seguro: Holgura de la cadena 30–40 mm: manual de taller, p. 6-70, y manual del propietario Crypton FI; presión de la llanta: manual del propietario.
+- Aprox.: Vista desde el lado izquierdo, en caballera: el freno queda detrás de la rueda; el arte parte de otra rueda trasera del piloto, adaptada a esta figura.
+- Aprox.: Orden del desarme, fallas y síntomas: práctica de taller; el manual da el orden del desmontaje (págs. 6-15 a 6-18).
+- Aprox.: Contratuercas y tuercas de ajuste de los tensores: manual de taller p. 6-17; qué número es cada una sale del orden del plano (fig. 26).
+
+## Páginas del manual que aplican (para la mecánica: lee solo estas)
+- `manual-propietario-crypton-fi.pdf` (manual de propietario, sin torques de chasis ni motor; 97 págs.): págs. del PDF contando desde 1 (Read pages=N; en pymupdf, d[N-1]) 33 (impresa 5-2, 8 piezas), 42 (impresa 7-5, 7 piezas), 56 (impresa 7-19, 6 piezas), 60 (impresa 7-23, 7 piezas), 70 (impresa 7-33, 8 piezas), 71 (impresa 7-34, 10 piezas)
+- `manual-taller-crypton-fi-115.pdf` (manual de servicio; 199 págs.): págs. del PDF contando desde 1 (Read pages=N; en pymupdf, d[N-1]) 96 (impresa 6-17, 12 piezas), 98 (impresa 6-19, 8 piezas), 101 (impresa 6-22, 10 piezas), 140 (impresa 6-61, 10 piezas), 143 (impresa 6-64, 8 piezas), 195 (impresa 8-5, 7 piezas)
+- `manual-usuario-crypton-fi.pdf` (manual de propietario, sin torques de chasis ni motor; 101 págs.): págs. del PDF contando desde 1 (Read pages=N; en pymupdf, d[N-1]) 11 (impresa 3-6, 6 piezas), 31 (impresa 4-3, 9 piezas), 41 (impresa 6-3, 9 piezas), 59 (impresa 6-21, 8 piezas), 69 (impresa 6-31, 7 piezas), 70 (impresa 6-32, 11 piezas)
+  claves buscadas: abrebandas, arandela, arandelas, bandas, barra, cadena, cauchos, chavetas, contratuercas, corona, crypton, derecho, espaciador, freno, indicador, izquierdo, llanta, neumático, perno, plato, porta, resorte, retén, rodamiento, rueda, separador, tensores, tornillo, tornillos, trasera, tuerca, tuercas · para más: `buscar_manual.py crypton-bf24 "palabra,otra" --paginas N-M`
+
+## Pendientes de la creadora
+- Paso 2: el manual (p. 6-17) saca con la varilla un resorte de compresión y un pasador de la leva; no caben en el paso (250 caracteres): llevarlos a la ficha que corresponda.

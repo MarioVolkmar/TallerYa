@@ -1,0 +1,32 @@
+{# Ficha de un mantenimiento: la usan su página y su ventana en la página de la moto. Textos: garaje/guia_mantenimiento.py #}
+  <div class="dp-respuesta">
+    <strong>{{ t.texto }}{% if t.fila_aprox %} <span class="km-aprox" title="Plazo aproximado: confírmalo en el manual de tu moto.">≈&nbsp;aprox.</span>{% endif %}</strong>
+    {% if t.plazo|length > 1 %}<p>Lo que se cumpla primero.</p>{% endif %}
+  </div>
+
+  {% if t.versiones %}
+  <section class="dp-sistema"><h2 class="dp-marca-titulo">Según el año del modelo</h2>
+    {% for v in t.versiones %}<p class="dp-texto"><strong>{{ v.nombre }} ({{ v.desde }}{% if v.hasta %} a {{ v.hasta }}{% else %} en adelante{% endif %}):</strong> {{ v.texto }}</p>{% endfor %}
+  </section>
+  {% endif %}
+
+  {% with g=t.guia %}
+  {% if g %}
+  <section class="dp-sistema"><h2 class="dp-marca-titulo">Por qué importa</h2><p class="dp-texto">{{ g.por_que }}</p></section>
+  <section class="dp-sistema"><h2 class="dp-marca-titulo">Cómo saber si ya toca</h2>
+    <ul class="dp-pasos-lista dp-senales">{% for s in g.senales %}<li>{{ s }}</li>{% endfor %}</ul>
+  </section>
+  {% endif %}
+  <section class="dp-sistema"><h2 class="dp-marca-titulo">{% if g.quien == "taller" %}Qué pedir en el taller{% else %}Cómo se hace{% endif %}</h2>
+    {% if g %}<p class="dp-texto"><strong>{{ g.quien_texto }}.</strong> {{ g.tiempo }}</p>
+    <ol class="dp-pasos-lista">{% for p in g.pasos %}<li>{{ p }}</li>{% endfor %}</ol>
+    <p class="dp-texto"><strong>Necesitas:</strong> {{ g.insumos }}</p>{% endif %}
+    {% if t.especificacion %}<p class="dp-texto"><strong>Para tu moto:</strong> {{ t.especificacion }}</p>{% endif %}
+    {% if t.notas %}<p class="dp-texto">{{ t.notas }}</p>{% endif %}
+  </section>
+  {% if g.adelantar %}<section class="dp-sistema"><h2 class="dp-marca-titulo">Cuándo hacerlo antes</h2><p class="dp-texto">{{ g.adelantar }}</p></section>{% endif %}
+  {% endwith %}
+
+  {% include "garaje/motos_publico/_costos.html" %}
+
+  {% if t.fuente or t.notas_fuente %}<details class="dp-fuente"><summary><span>Fuente</span></summary>{% if t.fuente %}<p>{{ t.fuente }}.</p>{% endif %}{% if t.notas_fuente %}<p>{{ t.notas_fuente }}</p>{% endif %}</details>{% endif %}

@@ -1,0 +1,1134 @@
+{
+ "lamina": "cr4-freno",
+ "moto": "akt-cr4",
+ "figura": "F6",
+ "catalogo": "akt-cr4",
+ "intervalos": "akt_cr4_125",
+ "sistema": "Freno delantero",
+ "arte": "cr4-freno",
+ "hermana": "nkd-freno",
+ "remapeo": {
+  "desde": "nkd-freno",
+  "mapa": {
+   "1": "1",
+   "2": "2",
+   "3": "3",
+   "4": "4",
+   "5": "5",
+   "6": "7",
+   "7": "6",
+   "8": "x",
+   "9": "8"
+  }
+ },
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8"
+ ],
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · lámina F-6",
+  "titulo": "Freno delantero · AKT CR4 125",
+  "aviso": "Prototipo local. Dibujos propios. Figura F-6 del catálogo (125 CR4 CBS): bomba, manguera, cáliper y el cable que llega del pedal; el disco va en la lámina de la rueda delantera."
+ },
+ "visor": {
+  "titulo": "Sistema del freno delantero",
+  "sub": "Lámina F-6 · 8 números"
+ },
+ "textos": {
+  "pestanasAria": "Qué ver del freno",
+  "laminaAria": "Dibujo del freno delantero de la AKT CR4 125. Cada número abre la ficha de su pieza.",
+  "introFunciona": "De la mano al disco en siete pasos. El cáliper aparece cortado por la mitad, como si lo miraras desde arriba.",
+  "introCadenas": "En un freno nada falla solo. Toca un número para ver la pieza en el dibujo.",
+  "introCuando": "Plazos aproximados: manual por confirmar."
+ },
+ "pie": "Dibujos propios de TallerYa a partir del catálogo de partes AKT 125 CR4 CBS (fig. F-6). Datos sin fuente marcados como aproximados.",
+ "encuadreArmado": [
+  100,
+  -75,
+  820,
+  637.78
+ ],
+ "radioToqueMin": 9,
+ "comun": {
+  "atras": [
+   -1,
+   0
+  ],
+  "sombra": "url(#fSombra)",
+  "colores": {
+   "acero": "url(#gAcero)",
+   "cromo": "url(#gCromoV)",
+   "rosca": "url(#pRosca)"
+  }
+ },
+ "contexto": [
+  {
+   "arte": "arteDiscoCtx",
+   "alPrincipio": true
+  },
+  {
+   "arte": "arteBarra",
+   "alPrincipio": true,
+   "clase": "esq-ctx-barra"
+  },
+  {
+   "arte": "arteManubrio",
+   "alPrincipio": true
+  }
+ ],
+ "piezas": [
+  {
+   "id": "8",
+   "n": "8",
+   "arte": "arteCable",
+   "anc": [
+    205,
+    320
+   ],
+   "et": [
+    -46,
+    6
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "comun": "manguera",
+   "p": {
+    "x": 250,
+    "y": 40,
+    "g": 9,
+    "puntos": [
+     [
+      0,
+      0
+     ],
+     [
+      -10,
+      60
+     ],
+     [
+      20,
+      130
+     ],
+     [
+      100,
+      170
+     ],
+     [
+      182,
+      188
+     ]
+    ]
+   },
+   "anc": [
+    330,
+    200
+   ],
+   "et": [
+    -10,
+    40
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "7a",
+   "n": "7",
+   "arte": "artePastilla",
+   "args": [
+    -8,
+    0,
+    0
+   ],
+   "anc": [
+    392.59,
+    382.197
+   ],
+   "et": [
+    -52,
+    34
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "7b",
+   "n": "7",
+   "arte": "artePastilla",
+   "args": [
+    -1,
+    3,
+    0
+   ],
+   "anc": [
+    398.405,
+    383.755
+   ],
+   "et": [
+    36,
+    50
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "arte": "arteCaliperNKD",
+   "anc": [
+    361.023,
+    373.739
+   ],
+   "et": [
+    -90,
+    -14
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "arte": "arteBombaNKD",
+   "anc": [
+    300,
+    10
+   ],
+   "et": [
+    -100,
+    -30
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "arte": "arteInterruptor",
+   "args": [
+    1
+   ],
+   "anc": [
+    377,
+    67
+   ],
+   "et": [
+    20,
+    60
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "arte": "arteManigueta",
+   "args": [
+    1
+   ],
+   "anc": [
+    480,
+    30
+   ],
+   "et": [
+    40,
+    -60
+   ],
+   "vis": "arm"
+  }
+ ],
+ "carcasas": [
+  {
+   "id": "6",
+   "transparente": 0.26,
+   "rayosx": 0.22,
+   "brillo": true
+  }
+ ],
+ "ocultas": [
+  "7"
+ ],
+ "kits": {
+  "1": [
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7"
+  ]
+ },
+ "sujeta": {
+  "8": [
+   "2"
+  ],
+  "6": [
+   "7a",
+   "7b"
+  ]
+ },
+ "nombres": {
+  "2": "Bomba del freno",
+  "3": "Manigueta",
+  "4": "Interruptor del freno",
+  "5": "Manguera",
+  "7": "Pastillas",
+  "6": "Cáliper",
+  "8": "Cable del freno combinado"
+ },
+ "ordenChips": [
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8"
+ ],
+ "textoArmado": "El freno delantero armado: la bomba y la manigueta en el manubrio, la manguera hasta el cáliper y el cable que llega del pedal.",
+ "pasos": [
+  {
+   "m": {
+    "8": [
+     -70,
+     40
+    ]
+   },
+   "t": "<b>Cable del pedal.</b> Solo si cambias el cable o la bomba. Afloja la tuerca del pedal y suelta el cable de la palanca de abajo de la [[2|bomba]]; anota por dónde pasa. Al armar, déjalo con holgura: la rueda de adelante debe girar libre."
+  },
+  {
+   "m": {
+    "6": [
+     180,
+     40
+    ],
+    "7a": [
+     180,
+     40
+    ],
+    "7b": [
+     180,
+     40
+    ]
+   },
+   "t": "<b>Cáliper.</b> Saca los dos tornillos que lo sujetan a la barra y sácalo del disco con la manguera puesta: déjalo colgando sin estirarla. No aprietes la manigueta ni pises el pedal del freno trasero con el cáliper fuera: sacarías el pistón."
+  },
+  {
+   "m": {
+    "7a": [
+     -70,
+     150
+    ],
+    "7b": [
+     60,
+     165
+    ]
+   },
+   "t": "<b>Pastillas.</b> Saca el pasador y las dos pastillas. Se cambian siempre por pares; limpia el pistón antes de empujarlo para que entren las nuevas, y vigila que el depósito no rebose sobre la pintura."
+  },
+  {
+   "m": {
+    "5": [
+     -40,
+     60
+    ]
+   },
+   "t": "<b>Manguera.</b> Solo si cambias la manguera, la bomba o el cáliper. Trapo sobre la pintura y saca el líquido del depósito con una jeringa. Afloja sus dos uniones (bomba y cáliper): las arandelas de cobre van nuevas. Al armar, purga el freno."
+  },
+  {
+   "m": {
+    "4": [
+     20,
+     80
+    ]
+   },
+   "t": "<b>Interruptor del freno.</b> Solo si cambias el interruptor o la bomba. Desconecta sus cables y saca el tornillo que lo sujeta a la bomba, debajo de la manigueta."
+  },
+  {
+   "m": {
+    "3": [
+     70,
+     -60
+    ]
+   },
+   "t": "<b>Manigueta.</b> Saca el perno del pivote y la manigueta. Al armar: grasa en el pivote y que regrese sola."
+  },
+  {
+   "m": {
+    "2": [
+     -20,
+     -70
+    ]
+   },
+   "t": "<b>Bomba.</b> Afloja la abrazadera y saca la bomba. Al armar: depósito nivelado, líquido nuevo, purgar y probar los frenos con la moto quieta antes de rodar."
+  }
+ ],
+ "v2": {
+  "grupos": [
+   {
+    "id": "mando",
+    "nombre": "Bomba y manigueta",
+    "piezas": [
+     "2",
+     "3",
+     "4"
+    ],
+    "torn": [],
+    "pasos": [
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "id": "cable",
+    "nombre": "Cable del pedal (CBS)",
+    "corto": "Cable CBS",
+    "piezas": [
+     "8"
+    ],
+    "torn": [],
+    "pasos": [
+     0
+    ]
+   },
+   {
+    "id": "manguera",
+    "nombre": "Manguera",
+    "piezas": [
+     "5"
+    ],
+    "torn": [],
+    "pasos": [
+     3
+    ]
+   },
+   {
+    "id": "caliper",
+    "nombre": "Cáliper y pastillas",
+    "corto": "Cáliper",
+    "piezas": [
+     "6",
+     "7a",
+     "7b"
+    ],
+    "torn": [],
+    "pasos": [
+     1,
+     2
+    ]
+   }
+  ],
+  "con3d": [],
+  "inicio": "Piezas del freno delantero",
+  "toqueExtra": []
+ },
+ "fichas": {
+  "2": {
+   "nombre": "Bomba del freno",
+   "cat": "Bomba Freno Delantero 125CR4/125TTR CBS · 1 pieza · también en el kit ref. 1 (Freno Delantero Cto 125CR4 CBS, 291410290-0001)",
+   "que": "El cilindro del freno en el manubrio: un cuerpo de aluminio con su depósito de líquido arriba y un pistón pequeño adentro. Esta trae abajo una palanca para el [[8|cable]] del pedal.",
+   "corto": "Convierte la fuerza de tu mano en presión que empuja el líquido hasta el cáliper. Va en el manubrio, junto a la manigueta, con su depósito encima.",
+   "sirve": "Cuando aprietas la [[3|manigueta]] (o el [[8|cable]] del pedal jala su palanca), su pistón empuja el [[liquido|líquido]] por la [[5|manguera]] hasta el [[6|cáliper]].",
+   "sintomas": [
+    "La manigueta se siente esponjosa o llega hasta el puño.",
+    "Hay líquido en el manubrio o debajo de la tapa.",
+    "El nivel del depósito baja sin que las pastillas estén gastadas."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Las copas del pistón se endurecen y dejan pasar líquido: la manigueta se va al fondo."
+    ],
+    [
+     "humedad",
+     "El líquido viejo trae agua: oxida el cilindro por dentro y daña las copas."
+    ],
+    [
+     "golpe",
+     "En una caída la bomba se raja o se dobla la abrazadera."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "El catálogo la vende entera, sin juego de reparación aparte. Si pierde líquido o la manigueta se va al fondo, va completa y después se purga. Pide la de freno combinado: la normal no trae la palanca del cable.",
+   "dif": "taller",
+   "cuando": "Mira el nivel del depósito en cada servicio. Revisa sus copas cada 2 años, con el cambio del líquido (aprox.), o antes si hay fuga.",
+   "arrastra": [
+    "Copas gastadas → la manigueta se va al fondo y el [[6|cáliper]] no recibe presión.",
+    "Fuga en la tapa → el [[liquido|líquido]] daña la pintura del tanque o el tablero."
+   ],
+   "conecta": [
+    "3",
+    "4",
+    "5",
+    "8",
+    "liquido"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo AKT 125 CR4 CBS, fig. F-6 (p. 19 del PDF)."
+    ],
+    [
+     "ap",
+     "Palanca para el cable del pedal: por el nombre del catálogo (freno combinado) y el plano; confirmar en la moto."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ok",
+    "cuando": "ap"
+   },
+   "codigo": "Bomba_Freno_Del_1"
+  },
+  "3": {
+   "nombre": "Manigueta del freno",
+   "cat": "Manigueta Freno 125CR4/125TTR CBS · 1 pieza · también en el kit ref. 1 (Freno Delantero Cto 125CR4 CBS, 291410290-0001)",
+   "que": "La palanca de aluminio delante del puño derecho. Gira en un perno y su nariz empuja el pistón de la [[2|bomba]].",
+   "corto": "Es la palanca que aprietas para frenar; multiplica la fuerza de tus dedos y la lleva a la bomba. Va en el manubrio, delante del puño derecho.",
+   "sirve": "Multiplica la fuerza de tus dedos y la lleva a la bomba. Al soltarla, un resorte de la bomba la regresa.",
+   "sintomas": [
+    "Queda dura o no regresa sola.",
+    "Tiene juego de lado a lado en el pivote.",
+    "Está doblada o le falta la punta después de una caída."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "En las caídas se dobla o se parte la punta."
+    ],
+    [
+     "desgaste",
+     "El pivote sin grasa se gasta y la manigueta baila."
+    ],
+    [
+     "humedad",
+     "El pivote se oxida y la manigueta se pega."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Una manigueta doblada o rajada no se endereza: puede partirse frenando. Si solo está dura, se limpia y se engrasa el pivote.",
+   "dif": "facil",
+   "cuando": "Mírala después de cualquier caída y engrasa el pivote cada 2 años, con el cambio del líquido (aprox.), o antes si la sientes dura.",
+   "arrastra": [
+    "Manigueta doblada → no llega bien al pistón de la [[2|bomba]] y frenas menos.",
+    "Manigueta que no regresa → el freno queda rozando y calienta las [[7|pastillas]]."
+   ],
+   "conecta": [
+    "2",
+    "4"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo AKT 125 CR4 CBS, fig. F-6 (p. 19 del PDF)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "Manig_Fren_125TTR"
+  },
+  "4": {
+   "nombre": "Interruptor del freno",
+   "cat": "Switch Freno Delantero 125CR4 · 1 pieza · también en el kit ref. 1 (Freno Delantero Cto 125CR4 CBS, 291410290-0001)",
+   "que": "Un pulsador pequeño debajo de la [[3|manigueta]], con sus cables eléctricos.",
+   "sirve": "Prende la luz de freno de atrás cuando aprietas la manigueta.",
+   "sintomas": [
+    "La luz de freno no prende con la manigueta (con el pedal sí).",
+    "La luz de freno se queda prendida."
+   ],
+   "fallas": [
+    [
+     "humedad",
+     "El agua de la lavada le sulfata los contactos."
+    ],
+    [
+     "golpe",
+     "Se parte el émbolo o se suelta un cable."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Es una pieza sellada y barata: si falla, se cambia. Antes revisa el fusible, el bombillo y el cableado.",
+   "dif": "facil",
+   "cuando": "Pruébalo en cada servicio: aprieta la manigueta y mira que prenda la luz de atrás.",
+   "arrastra": [
+    "Interruptor dañado → no se ve que frenas y te pueden chocar por detrás."
+   ],
+   "conecta": [
+    "3",
+    "2"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo AKT 125 CR4 CBS, fig. F-6 (p. 19 del PDF)."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "291500064-0001"
+  },
+  "5": {
+   "nombre": "Manguera del freno",
+   "cat": "Manguera freno delantero 125CR4 · 1 pieza · también en el kit ref. 1 (Freno Delantero Cto 125CR4 CBS, 291410290-0001)",
+   "que": "El tubo de caucho reforzado que va de la [[2|bomba]] al [[6|cáliper]]. Cada punta lleva un ojo con su tornillo de unión hueco (no sale numerado en esta figura).",
+   "corto": "Lleva la presión del líquido desde la bomba hasta el cáliper sin inflarse. Es el tubo de caucho reforzado que recorre la moto hasta la rueda.",
+   "sirve": "Lleva la presión del [[liquido|líquido]] hasta el cáliper sin inflarse.",
+   "sintomas": [
+    "La manigueta se siente esponjosa.",
+    "Grietas, humedad o una parte inflada.",
+    "Se pellizca o roza al girar el manubrio."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se agrieta y se infla con los años y el sol."
+    ],
+    [
+     "golpe",
+     "Se pellizca si queda mal guiada al girar el manubrio."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "El caucho no se repara: si está agrietada o inflada, va nueva, con arandelas nuevas en las dos uniones, y después se purga.",
+   "dif": "taller",
+   "cuando": "Revísala en cada servicio y cada 2 años, con el cambio del líquido; cámbiala cada 4 años (aprox.: práctica de taller).",
+   "arrastra": [
+    "Manguera inflada → la manigueta se siente esponjosa y el [[6|cáliper]] recibe menos presión."
+   ],
+   "conecta": [
+    "2",
+    "6"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo AKT 125 CR4 CBS, fig. F-6 (p. 19 del PDF)."
+    ],
+    [
+     "ap",
+     "Cambio cada 4 años: práctica de taller; el manual del propietario está escaneado."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "292230130-0001"
+  },
+  "7": {
+   "nombre": "Pastillas de freno (juego)",
+   "cat": "Jgo Pastillas Freno 125R/125CR4 · 1 pieza · también en el kit ref. 1 (Freno Delantero Cto 125CR4 CBS, 291410290-0001)",
+   "que": "Dos placas de acero con un bloque de material de fricción pegado. Van dentro del [[6|cáliper]], una a cada lado del [[disco|disco]].",
+   "corto": "Rozan el disco para frenar la moto y se gastan para que él dure más. Son dos placas dentro del cáliper, con una ranura que avisa el desgaste.",
+   "sirve": "Son las que rozan el disco. Se gastan a propósito para que el disco dure.",
+   "sintomas": [
+    "Les queda poco material o la ranura casi no se ve.",
+    "Chillido metálico o raspado al frenar.",
+    "Frena menos y tienes que apretar más.",
+    "El nivel del depósito baja poco a poco."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Cada frenada las gasta. En Medellín se gastan más rápido por las lomas y el trancón."
+    ],
+    [
+     "calor",
+     "Con calor sostenido se cristalizan: chillan y frenan menos."
+    ],
+    [
+     "maluso",
+     "Aceite, grasa o líquido de frenos las contaminan; una pastilla untada no se recupera."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Se cambia el juego completo, nunca una sola. Antes de meterlas, limpia el pistón y empújalo despacio. Después bombea la manigueta hasta que quede firme antes de rodar: el primer apretón no frena.",
+   "dif": "taller",
+   "cuando": "Míralas en cada servicio. Cámbialas cuando les quede cerca de 1 mm de material (aprox.: confirma el límite en el manual de servicio AKT).",
+   "arrastra": [
+    "Pastillas al metal → rayan el [[disco|disco]].",
+    "Pastillas untadas → frenas menos y toca cambiarlas."
+   ],
+   "conecta": [
+    "6",
+    "disco"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo AKT 125 CR4 CBS, fig. F-6 (p. 19 del PDF)."
+    ],
+    [
+     "ap",
+     "Límite de cerca de 1 mm: práctica de taller."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "2917300TX-0001"
+  },
+  "6": {
+   "nombre": "Cáliper (completo)",
+   "cat": "Caliper Delantero Cto 125CR4/R3 · 1 pieza · también en el kit ref. 1 (Freno Delantero Cto 125CR4 CBS, 291410290-0001)",
+   "que": "La «pinza» del freno: un cuerpo de aluminio con un pistón adentro, su soporte y el purgador. El catálogo lo vende completo.",
+   "corto": "Aprieta las pastillas contra el disco cuando frenas. Es la «pinza» que abraza el disco de la rueda delantera, atornillada a una barra de la suspensión.",
+   "sirve": "Convierte la presión del [[liquido|líquido]] en fuerza sobre las [[7|pastillas]], que aprietan el [[disco|disco]].",
+   "sintomas": [
+    "La rueda queda frenada o caliente después de rodar.",
+    "Olor a quemado después de frenar.",
+    "Una pastilla se gasta mucho más que la otra.",
+    "Manchas de líquido alrededor."
+   ],
+   "fallas": [
+    [
+     "humedad",
+     "El líquido viejo trae agua: oxida el pistón por dentro y se pega."
+    ],
+    [
+     "edad",
+     "Los sellos se endurecen con los años y el calor: fugas o pistón que no regresa."
+    ],
+    [
+     "humedad",
+     "Si los pasadores se oxidan, el cuerpo deja de deslizarse y trabaja una sola pastilla."
+    ]
+   ],
+   "decision": "repara",
+   "porque": "Se limpia, se engrasan los pasadores y se le cambia el líquido. Si el pistón está picado o hay fuga, el catálogo solo trae el cáliper completo.",
+   "dif": "taller",
+   "cuando": "Límpialo en cada cambio de pastillas. Al cambiar el líquido, mira si fuga o si el pistón no regresa: los sellos no se venden aparte.",
+   "arrastra": [
+    "Pistón pegado → una pastilla roza siempre y el [[disco|disco]] se recalienta.",
+    "Fuga en el cáliper → líquido en las [[7|pastillas]]: toca cambiarlas."
+   ],
+   "conecta": [
+    "7",
+    "5",
+    "disco",
+    "barra"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo AKT 125 CR4 CBS, fig. F-6 (p. 19 del PDF)."
+    ],
+    [
+     "ap",
+     "Forma del cuerpo y del soporte: tomada de otra lámina de freno de TallerYa y del plano, no medida."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ok",
+    "cuando": "ap"
+   },
+   "codigo": "291640140-0001"
+  },
+  "8": {
+   "nombre": "Cable del freno combinado (CBS)",
+   "cat": "Cable Freno Delantero 125CR4 CBS · 1 pieza",
+   "que": "Un cable de acero con funda, de 125 cm, que va del pedal del freno trasero a la palanca de abajo de la [[2|bomba]].",
+   "corto": "Reparte parte del frenado a la rueda delantera cuando pisas el pedal de atrás. Es un cable que va del pedal hasta la bomba, en el manubrio.",
+   "sirve": "Cuando pisas el pedal, jala la palanca de abajo de la bomba y frena también un poco adelante: así la moto frena con las dos ruedas.",
+   "sintomas": [
+    "Al pisar el pedal, la rueda de adelante no frena nada.",
+    "La rueda de adelante queda rozando después de ajustar el freno de atrás.",
+    "El pedal se siente duro o no regresa."
+   ],
+   "fallas": [
+    [
+     "humedad",
+     "Entra agua en la funda, el cable se oxida y se pone duro."
+    ],
+    [
+     "desgaste",
+     "Se estira y pierde el ajuste."
+    ],
+    [
+     "maluso",
+     "Ajustarlo muy tenso deja el freno de adelante rozando."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Un cable deshilachado u oxidado no se arregla: va nuevo. Si solo está flojo, se ajusta como dice el manual de servicio.",
+   "dif": "taller",
+   "cuando": "Revisa su ajuste cada vez que ajustes el freno de atrás (aprox.).",
+   "arrastra": [
+    "Cable muy tenso → las [[7|pastillas]] rozan el [[disco|disco]] sin que frenes.",
+    "Cable roto → el pedal frena solo atrás y la moto tarda más en parar."
+   ],
+   "conecta": [
+    "2"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo AKT 125 CR4 CBS, fig. F-6 (p. 19 del PDF)."
+    ],
+    [
+     "ok",
+     "Largo de 125 cm: nota del catálogo, fig. F-6 (p. 19 del PDF)."
+    ],
+    [
+     "ap",
+     "Cómo reparte la frenada el freno combinado: práctica de taller; confirmar el ajuste en el manual de servicio AKT."
+    ]
+   ],
+   "certezaDe": {
+    "que": "ok",
+    "porque": "ap",
+    "cuando": "ap"
+   },
+   "codigo": "290730326-0001"
+  },
+  "liquido": {
+   "ctx": true,
+   "nombre": "Líquido de frenos DOT 3 o DOT 4",
+   "cat": "Otra lámina · líquido del sistema",
+   "que": "El líquido que llena la bomba, la manguera y el [[6|cáliper]].",
+   "corto": "Pasa la fuerza de tu mano hasta las pastillas al instante, porque no se comprime. Llena la bomba, la manguera y el cáliper, y se cambia periódicamente.",
+   "sirve": "No se deja comprimir: por eso pasa la fuerza de tu mano al cáliper al instante.",
+   "fallas": [
+    [
+     "humedad",
+     "Absorbe la humedad del aire con los años. Con agua hierve antes: nuevo hierve sobre 230 °C y con humedad puede bajar a unos 155 °C (mínimos de la norma)."
+    ],
+    [
+     "calor",
+     "Si hierve en una bajada larga se forman burbujas, y las burbujas sí se comprimen."
+    ]
+   ],
+   "sintomas": [
+    "La manigueta se siente esponjosa o se va al fondo después de frenar mucho.",
+    "El líquido se ve oscuro en el visor."
+   ],
+   "cuando": "Cámbialo cada 2 años (aprox.: práctica de taller; confírmalo en el manual del propietario). No mezcles tipos: rellena con el que dice la tapa.",
+   "decision": "cambia",
+   "dif": "taller",
+   "conecta": [
+    "2",
+    "5",
+    "6"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "230 °C / 155 °C: mínimos de la norma FMVSS 116."
+    ]
+   ],
+   "porque": "Es DOT 3 o DOT 4 y se cambia por tiempo, no por kilómetros.",
+   "arrastra": [
+    "Líquido con agua → hierve antes y el pistón del [[6|cáliper]] se oxida por dentro."
+   ],
+   "certezaDe": {
+    "fallas": "ok",
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "disco": {
+   "ctx": true,
+   "nombre": "Disco de freno",
+   "cat": "Lámina de la rueda delantera",
+   "codigo": "",
+   "que": "El plato de acero atornillado a la rueda delantera. Las [[7|pastillas]] lo aprietan por los dos lados.",
+   "corto": "Gira con la rueda y las pastillas lo aprietan para frenar, soltando calor. Es el disco de acero atornillado al centro de la rueda delantera.",
+   "sirve": "Gira con la rueda; al apretarlo, el movimiento se vuelve calor y la moto frena.",
+   "sintomas": [
+    "Rayas profundas en la cara.",
+    "La manigueta vibra al frenar (disco torcido)."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se adelgaza con los años de frenadas."
+    ],
+    [
+     "calor",
+     "Se tuerce si se recalienta con una pastilla pegada."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si está por debajo del grosor mínimo marcado en el disco o torcido, va nuevo, con pastillas nuevas.",
+   "dif": "taller",
+   "cuando": "Mídelo en cada cambio de pastillas.",
+   "arrastra": [
+    "Disco torcido → la manigueta vibra y las [[7|pastillas]] se gastan disparejas."
+   ],
+   "conecta": [
+    "7",
+    "6"
+   ],
+   "certeza": [
+    [
+     "ap",
+     "Disco en la lámina de la rueda delantera del catálogo; dibujo de contexto."
+    ]
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  },
+  "barra": {
+   "ctx": true,
+   "nombre": "Barra derecha de la suspensión",
+   "cat": "Otra lámina (suspensión delantera)",
+   "que": "La barra donde va atornillado el [[6|cáliper]].",
+   "sirve": "Sostiene la rueda y el freno.",
+   "fallas": [
+    [
+     "edad",
+     "Si su retenedor bota aceite, el aceite baja por la barra y puede caer en el [[disco|disco]] y las [[7|pastillas]]."
+    ]
+   ],
+   "sintomas": [
+    "Aceite en la barra o en el disco.",
+    "El freno pierde agarre de repente."
+   ],
+   "cuando": "Mira si hay aceite en la barra en cada lavada.",
+   "decision": "repara",
+   "dif": "taller",
+   "conecta": [
+    "6"
+   ],
+   "certeza": [],
+   "porque": "Si hay aceite, se arregla el retenedor y se limpia el disco; si el aceite tocó las pastillas, van pastillas nuevas.",
+   "arrastra": [
+    "Retenedor que bota aceite → [[disco|disco]] y [[7|pastillas]] untados."
+   ],
+   "certezaDe": {
+    "porque": "ap",
+    "cuando": "ap"
+   }
+  }
+ },
+ "funciona": {
+  "vbCelular": "-6 14 512 700",
+  "vbEscritorio": "0 0 900 440",
+  "pasos": [
+   {
+    "t": "<b>1 · En reposo.</b> La rueda gira y el disco gira con ella. Las pastillas quedan casi tocando el disco, a una fracción de milímetro (aquí el espacio está exagerado para que se vea).",
+    "s": {
+     "lever": 0,
+     "mp": 0,
+     "pulso": false,
+     "piston": 0,
+     "cuerpo": 0,
+     "calor": 0,
+     "rueda": ""
+    }
+   },
+   {
+    "t": "<b>2 · Aprietas la manigueta derecha.</b> Es una palanca: con poco esfuerzo empuja un pistón pequeño dentro de la bomba. Si pisas el pedal, el [[8|cable]] del freno combinado jala la palanca de abajo de la bomba y también frena un poco adelante.",
+    "s": {
+     "lever": -4,
+     "mp": 22,
+     "pulso": false,
+     "piston": 0,
+     "cuerpo": 0,
+     "calor": 0,
+     "rueda": ""
+    }
+   },
+   {
+    "t": "<b>3 · La presión viaja por el líquido.</b> El líquido no se comprime: la presión llega al cáliper al instante y su pistón, más grande que el de la bomba, multiplica tu fuerza.",
+    "s": {
+     "lever": -4,
+     "mp": 22,
+     "pulso": true,
+     "piston": 0,
+     "cuerpo": 0,
+     "calor": 0,
+     "rueda": ""
+    }
+   },
+   {
+    "t": "<b>4 · El pistón empuja una pastilla.</b> La presión saca el pistón del cáliper y este pega la pastilla de su lado contra el disco. El sello del pistón se tuerce un poquito: eso servirá al soltar.",
+    "s": {
+     "lever": -4,
+     "mp": 22,
+     "pulso": true,
+     "piston": 7,
+     "cuerpo": 0,
+     "calor": 0,
+     "rueda": ""
+    }
+   },
+   {
+    "t": "<b>5 · El cáliper flota y jala la otra.</b> El cuerpo del cáliper se desliza sobre pasadores: al empujar, se corre al otro lado y trae la otra pastilla, y el disco queda prensado por los dos lados. Si los pasadores están oxidados, frena una sola pastilla.",
+    "s": {
+     "lever": -4,
+     "mp": 22,
+     "pulso": true,
+     "piston": 7,
+     "cuerpo": -7,
+     "calor": 0,
+     "rueda": "lento"
+    }
+   },
+   {
+    "t": "<b>6 · Fricción: el movimiento se vuelve calor.</b> Las pastillas frenan el disco y la rueda, y el movimiento se vuelve calor: en una bajada larga el disco pasa de 200 °C (aprox.). El líquido viejo, con agua, hierve antes y la manigueta se vuelve esponjosa.",
+    "s": {
+     "lever": -4,
+     "mp": 22,
+     "pulso": true,
+     "piston": 7,
+     "cuerpo": -7,
+     "calor": 1,
+     "rueda": "quieto"
+    }
+   },
+   {
+    "t": "<b>7 · Sueltas.</b> La presión cae. El sello, que estaba torcido, regresa el pistón y las pastillas se despegan apenas del disco. Si el sello está viejo o el pistón sucio, el pistón no regresa: el freno queda pegado y se calienta solo.",
+    "s": {
+     "lever": 0,
+     "mp": 0,
+     "pulso": false,
+     "piston": 0,
+     "cuerpo": 0,
+     "calor": 0.35,
+     "rueda": ""
+    }
+   }
+  ]
+ },
+ "cadenas": [
+  {
+   "t": "Pastillas que llegan al metal",
+   "p": [
+    [
+     "7",
+     "Se gastan y nadie mira cuánto material les queda."
+    ],
+    [
+     "disco",
+     "La placa de acero raya el disco: toca cambiar disco y pastillas."
+    ],
+    [
+     "6",
+     "El pistón sale de más, se ensucia y se puede pegar."
+    ]
+   ]
+  },
+  {
+   "t": "Líquido de más de 2 años",
+   "p": [
+    [
+     "liquido",
+     "Absorbió agua y hierve antes."
+    ],
+    [
+     "6",
+     "El agua oxida el pistón y los sellos se endurecen: el freno queda pegado."
+    ],
+    [
+     "7",
+     "Una pastilla queda rozando y se gasta sola."
+    ],
+    [
+     "disco",
+     "El disco se recalienta y se puede torcer."
+    ]
+   ]
+  },
+  {
+   "t": "Cable del freno combinado muy tenso",
+   "p": [
+    [
+     "8",
+     "Queda tenso después de ajustar el freno de atrás."
+    ],
+    [
+     "2",
+     "Jala un poco la bomba todo el tiempo."
+    ],
+    [
+     "7",
+     "Las pastillas de adelante rozan sin que frenes."
+    ],
+    [
+     "disco",
+     "El disco se calienta y la moto se siente pesada."
+    ]
+   ]
+  },
+  {
+   "t": "Arandelas de cobre reutilizadas",
+   "p": [
+    [
+     "5",
+     "La unión de la manguera (tornillo hueco) queda sin sellar: sale líquido por la punta."
+    ],
+    [
+     "2",
+     "Entra aire al sistema y la bomba empuja burbujas."
+    ],
+    [
+     "3",
+     "La manigueta se va al fondo y casi no frena."
+    ]
+   ]
+  }
+ ],
+ "cuando": [
+  {
+   "que": "Revisar pastillas",
+   "cuando": "<b>En cada servicio</b>. Cámbialas cuando la ranura casi no se vea.",
+   "fuente": "Práctica de taller; confirmar en el manual del propietario CR4. <span class=\"esq-s-ap\">Práctica de taller</span>",
+   "plazo": "En cada servicio",
+   "detalle": "Cámbialas cuando la ranura casi no se vea."
+  },
+  {
+   "que": "Cambiar líquido de frenos",
+   "cuando": "<b>Cada 2 años</b>. Aunque ruedes poco.",
+   "fuente": "Práctica de taller (plazo usual de las marcas); confirmar en el manual del propietario CR4. <span class=\"esq-s-ap\">Práctica de taller</span>",
+   "plazo": "Cada 2 años",
+   "detalle": "Aunque ruedes poco."
+  },
+  {
+   "que": "Revisar y cambiar manguera del freno",
+   "cuando": "<b>En cada servicio</b>. Cámbiala cada 4 años.",
+   "fuente": "Práctica de taller. <span class=\"esq-s-ap\">Práctica de taller</span>",
+   "plazo": "En cada servicio",
+   "detalle": "Cámbiala cada 4 años."
+  },
+  {
+   "que": "Revisar cable del freno combinado",
+   "cuando": "<b>Al ajustar el freno trasero</b>. El ajuste exacto está en el manual de servicio.",
+   "fuente": "Práctica de taller; ajuste exacto en el manual de servicio AKT. <span class=\"esq-s-ap\">Práctica de taller</span>",
+   "plazo": "Al ajustar el freno trasero",
+   "detalle": "El ajuste exacto está en el manual de servicio."
+  }
+ ],
+ "fuentes": {
+  "seguro": [
+   "Números, nombres, códigos y cantidades: catálogo de partes AKT 125 CR4 CBS, fig. F-6 «Sistema freno CBS» (p. 19 del PDF).",
+   "Cable del CBS de 125 cm: nota del mismo catálogo."
+  ],
+  "aproximado": [
+   "Vista desde el lado derecho: bomba arriba en el manubrio y cáliper abajo en la barra; proporciones a ojo.",
+   "Cáliper, pastillas y disco adaptados de otras láminas de freno de TallerYa (cáliper flotante y bomba de manubrio).",
+   "Contenido del kit ref. 1: por el plano (la llave abarca bomba, manigueta, interruptor, manguera, cáliper y pastillas; el cable va aparte).",
+   "Orden del desarme, fallas, síntomas y plazos: práctica de taller."
+  ],
+  "lista": [
+   "Catálogo de partes AKT 125 CR4 CBS (local).",
+   "Manual del propietario AKT CR4 125 (escaneado, sin texto)."
+  ]
+ },
+ "pendientes": [
+  "Torques de los tornillos de unión y del cáliper: sin dato; confirmar con el manual de servicio AKT.",
+  "Tipo de líquido (DOT 3 o DOT 4) y plazos de cambio: el manual del propietario está escaneado; no hay tareas de freno en garaje/intervalos/akt_cr4_125.json.",
+  "Kit ref. 1: según el plano trae bomba, manigueta, interruptor, manguera, cáliper y pastillas, no el cable; confirmar existencias con AKT.",
+  "Ajuste del cable del CBS: confirmar en el manual de servicio.",
+  "Sin 3D propio para bomba y cáliper."
+ ]
+}

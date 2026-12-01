@@ -1,0 +1,149 @@
+{
+  "linea": "Hero Hunk 160R 4V",
+  "tipo": "calle",
+  "revisado": "2026-11-29",
+  "nota": "Las fallas marcadas como del modelo son reportes de dueños (muchos fuera de Colombia, de la misma moto vendida con otro nombre o en otro mercado); las demás son las usuales del tipo de moto.",
+  "fuentes": {
+    "manual": {
+      "nombre": "Manual del usuario Hero Hunk 160R 4V (datos en garaje/intervalos/hero_hunk_160r_4v.json)",
+      "url": ""
+    },
+    "diagnostico": {
+      "nombre": "Diagnóstico guiado de TallerYa (garaje/diagnostico.py): causas usuales por síntoma",
+      "url": ""
+    },
+    "wion": {
+      "nombre": "Wion Drive (India): primer mes de prueba larga de la Xtreme 160R 4V, la misma moto",
+      "url": "https://www.wiondrive.com/reviews/hero-xtreme-160r-4v-first-month-long-term-report-21257/"
+    },
+    "bw-resenas": {
+      "nombre": "BikeWale (India): opinión de un dueño de la Xtreme 160R 4V",
+      "url": "https://www.bikewale.com/hero-bikes/xtreme-160r-4v/reviews/780019/"
+    }
+  },
+  "fallas": [
+    {
+      "clave": "vibracion-alta",
+      "titulo": "Vibración a velocidad alta",
+      "sintoma": "Hormigueo en el manubrio y los posapiés, sobre todo por encima de 90 km/h.",
+      "causa": "Una prueba larga y reportes de dueños la mencionan en esta moto; si aparece de repente, puede ser un soporte flojo, la cadena o una llanta.",
+      "gravedad": "molestia",
+      "que_hacer": "Revisa presión de llantas, tensión de cadena y apriete de soportes. Si cambió de un día para otro, llévala a revisión.",
+      "tareas": [
+        "cadena-lubricar"
+      ],
+      "pieza": "motor",
+      "diagnostico": {
+        "s": "vibracion"
+      },
+      "taller": "Mantenimiento general",
+      "domicilio": "Mantenimiento general",
+      "alcance": "modelo",
+      "fuentes": [
+        "wion",
+        "bw-resenas"
+      ]
+    },
+    {
+      "clave": "arrastre-gastado",
+      "titulo": "Traqueteo de la cadena o tirones al acelerar",
+      "sintoma": "La cadena suena, cuelga o da golpecitos al soltar y dar acelerador.",
+      "causa": "Kit de arrastre gastado por falta de lubricar y tensar; con lluvia, parrillero y lomas se gasta más rápido.",
+      "gravedad": "cuidado",
+      "que_hacer": "Lubrica y tensa ya. Si la corona tiene los dientes en punta, cambia el kit completo.",
+      "tareas": [
+        "cadena-lubricar",
+        "kit-arrastre"
+      ],
+      "pieza": "cadena",
+      "diagnostico": {
+        "s": "ruido",
+        "donde": "arrastre"
+      },
+      "taller": "Kit de arrastre",
+      "domicilio": "Kit de arrastre",
+      "alcance": "tipo",
+      "fuentes": [
+        "diagnostico"
+      ]
+    },
+    {
+      "clave": "freno-tras",
+      "titulo": "El freno de atrás cada vez frena menos",
+      "sintoma": "Tienes que pisar o apretar más para que frene, o chilla al frenar.",
+      "causa": "Pastillas gastadas o líquido de frenos viejo. En las bajadas de Medellín se gastan rápido.",
+      "gravedad": "peligro",
+      "que_hacer": "Revisa el grosor de las pastillas y el nivel del líquido; si están al límite, cámbialas ya.",
+      "tareas": [
+        "pastillas-tras",
+        "liquido-frenos"
+      ],
+      "pieza": "freno_tras",
+      "diagnostico": {
+        "s": "frena_mal",
+        "cual": "tras",
+        "como": "poco"
+      },
+      "taller": "Frenos",
+      "domicilio": "Frenos",
+      "alcance": "tipo",
+      "fuentes": [
+        "diagnostico"
+      ]
+    },
+    {
+      "clave": "valvulas-tic",
+      "titulo": "Un «tic tic» metálico arriba del motor",
+      "sintoma": "Con el motor caliente oyes un golpeteo rápido y parejo que sube con las revoluciones.",
+      "causa": "Válvulas descalibradas: se abren con el uso normal y hay que ajustarlas.",
+      "gravedad": "molestia",
+      "que_hacer": "Pide calibración de válvulas en frío cada 3.000 km, como pide el manual.",
+      "tareas": [
+        "valvulas"
+      ],
+      "pieza": "motor",
+      "diagnostico": {
+        "s": "ruido",
+        "donde": "motor",
+        "tipo": "tic"
+      },
+      "taller": "Mantenimiento general",
+      "domicilio": "Mantenimiento general",
+      "alcance": "tipo",
+      "fuentes": [
+        "manual",
+        "diagnostico"
+      ]
+    }
+  ],
+  "tips": [
+    {
+      "titulo": "El aceite que pide",
+      "texto": "Hero 4T Plus SAE 10W-30, API SL, JASO MA2; 1.150 ml al drenar. Cada 6.000 km. Con el Hero 4T Plus se cambia cada 6.000 km y se completa nivel cada 3.000. El manual permite hasta 12.000 km solo con el aceite sintético Hero Xotic+. El primer cambio es el de la revisión de los 500–750 km.",
+      "fuentes": [
+        "manual"
+      ]
+    },
+    {
+      "titulo": "Válvulas",
+      "texto": "En frío: admisión 0,10 mm, escape 0,12 mm. Cada 3.000 km.",
+      "fuentes": [
+        "manual"
+      ]
+    },
+    {
+      "titulo": "Filtro de aire",
+      "texto": "Cada 24.000 km. No se abre entre cambios salvo que falle; antes si andas en polvo o humedad.",
+      "fuentes": [
+        "manual"
+      ]
+    },
+    {
+      "titulo": "Bujía",
+      "texto": "Champion REK6YC; separación 0,8–0,9 mm. Cada 12.000 km. Se limpia y calibra cada 3.000 km.",
+      "fuentes": [
+        "manual"
+      ]
+    }
+  ]
+}

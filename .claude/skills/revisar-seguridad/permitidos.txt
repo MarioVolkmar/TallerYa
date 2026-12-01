@@ -36,3 +36,21 @@ garaje/despiece_guia_mecanica.py|Clave:|texto de la guía ("Clave: ...")
 talleres/management/commands/cargar_demo.py|DEMO_CLAVE|clave de la cuenta demo; solo se crea con DEBUG (local)
 domiciliarios/models.py|captura = models.FileField|verificación Ruta: forms.py valida firma+Pillow y <5 MB, nombre aleatorio, PRIVADO_ROOT (no /media/); IDOR en domiciliarios/tests_ruta.py (18-nov-2026)
 domiciliarios/models.py|foto_moto = models.FileField|igual que captura; se recodifica a JPEG sin EXIF (19-nov-2026)
+# Revisados el 28-nov-2026 (auditoría del sitio)
+garaje/fallas_frecuentes/|"clave": "[a-z0-9-]+"|identificador (slug) de la falla, no un secreto
+garaje/management/commands/esqueleto_fallas.py|clave|identificadores (slugs) del esqueleto de fallas
+.claude/skills/fallas-modelo/SKILL.md|clave|identificadores (slugs) de fallas en la guía
+consola/ajustes.py|CACHE_CLAVE = |nombre de la entrada en caché
+consola/vistas/alta_taller.py|clave="[a-z_]+\.[a-z_]+"|nombre de la acción en la auditoría
+proveedores/vistas_consola.py|clave="[a-z_]+\.[a-z_]+"|nombre de la acción en la auditoría
+talleres/static/talleres/js/secciones-pleg.js|var CLAVE = "tallerya\.|nombre de la entrada en localStorage
+domiciliarios/management/commands/demo_domiciliarios.py|CLAVE = "demo-|clave demo; el comando exige DEBUG
+proveedores/views.py|csrf_exempt|contador agregado de clics, solo POST, freno por IP (28-nov-2026)
+proveedores/vistas_consola.py|get_object_or_404\([A-Za-z]+, pk=pk\)|pagina_de_consola = solo administradores (28-nov-2026)
+garaje/motos_publico.py|mark_safe|json.dumps con < escapado
+metricas/panel.py|mark_safe|SVG con números y escape() (28-nov-2026)
+talleres/templatetags/pleg.py|mark_safe|HTML de plantillas con autoescape y format_html (28-nov-2026)
+talleres/templates/talleres/_mis_precios_editor.html|\|safe|json.dumps de ids y precios enteros, sin texto de usuarios (28-nov-2026)
+herramientas_3d/|fetch|herramienta local de revisión 3D, no se sirve en el sitio
+consola/static/consola/consola.js|innerHTML|restaura el botón y copia HTML que arma nuestro servidor (28-nov-2026)
+cotizador/static/cotizador/js/cotizar.js|innerHTML|HTML de nuestro servidor, ya escapado (28-nov-2026)

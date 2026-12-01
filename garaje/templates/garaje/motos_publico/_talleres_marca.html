@@ -1,0 +1,21 @@
+{# Talleres de la marca (motos_publico._talleres_falla): ventana de diagnóstico y «Talleres» de la lámina #}
+    <section class="dx-bloque">
+      {% if not sin_titulo %}<h3 class="dp-marca-titulo">Talleres que trabajan {{ linea.marca }}</h3>{% endif %}
+      {% if talleres_marca.lista %}
+      <ul class="dx-talleres">
+        {% for t in talleres_marca.lista %}
+        <li class="dx-taller">
+          <p class="dx-taller-nombre">{{ t.nombre }}{% if t.verificado %}<span class="dx-sello">✓ Verificado</span>{% endif %}{% if t.es_destacado %}<span class="dx-sello dx-sello-lava">Destacado</span>{% endif %}</p>
+          <p class="dx-taller-datos">{% if t.n_resenas %}<strong>★ {{ t.prom|floatformat:1 }}</strong> · {{ t.n_resenas }} reseña{{ t.n_resenas|pluralize }} · {% endif %}{{ t.barrio.nombre }}{% if t.horario %} · {{ t.horario }}{% endif %}</p>
+          <ul class="dx-rasgos">{% for r in t.rasgos %}<li>{{ r }}</li>{% endfor %}</ul>
+          <div class="dx-taller-acciones">
+            {% if t.whatsapp %}<a class="btn btn-whatsapp dx-wa" href="{% url 'talleres:ir_whatsapp' t.slug %}{% if ref_falla %}?falla={{ ref_falla|urlencode }}{% endif %}" target="_blank" rel="noopener nofollow" aria-label="WhatsApp: escribir a {{ t.nombre }}">WhatsApp</a>
+            <a class="dx-llamar" href="{% url 'talleres:ir_llamar' t.slug %}" rel="nofollow" aria-label="Llamar a {{ t.nombre }}" title="Llamar"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></a>{% endif %}
+            <a class="dx-enlace enlace-accion" href="{{ t.get_absolute_url }}" aria-label="Ver perfil de {{ t.nombre }}">Ver perfil <span aria-hidden="true">→</span></a>
+          </div>
+        </li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+      <a class="dx-enlace enlace-accion" href="{% url 'talleres:directorio' %}?marca={{ linea.marca_id }}">{% if talleres_marca.total > talleres_marca.lista|length %}Ver los {{ talleres_marca.total }} talleres{% else %}Buscar talleres {{ linea.marca }}{% endif %} <span aria-hidden="true">→</span></a>
+    </section>

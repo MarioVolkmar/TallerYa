@@ -108,7 +108,7 @@ class CambiarUsoTests(TestCase):
         self.assertContains(r, 'action="%s"' % self.url)
         self.assertFalse(getattr(calcular_plan(self.moto), "por_uso_trabajo", False))
         r = self.client.post(self.url, {"perfil_uso": "trabajo"})
-        self.assertRedirects(r, f"{self.moto.get_absolute_url()}#plan", fetch_redirect_response=False)
+        self.assertRedirects(r, f"{self.moto.get_absolute_url()}#uso-moto", fetch_redirect_response=False)
         self.moto.refresh_from_db()
         self.assertEqual(self.moto.perfil_uso, "trabajo")
         self.assertTrue(calcular_plan(self.moto).por_uso_trabajo)  # plan intensivo

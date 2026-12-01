@@ -13,7 +13,7 @@
   "laminaAria": "Dibujo de la tijera, la cadena y el guardacadena de la CB 125F",
   "introFunciona": "La tijera gira en su eje y el amortiguador frena el movimiento de la rueda.",
   "introCadenas": "Si una pieza falla, arrastra a las demás.",
-  "introCuando": "Cuándo revisar la cadena y la suspensión trasera."
+  "introCuando": "Plazos del manual de tu moto."
  },
  "pie": "Dibujo propio de TallerYa sobre el catálogo de partes Honda CB 125F GLH125SH, fig. F-22-1. Proporciones aproximadas.",
  "encuadreArmado": [
@@ -639,20 +639,7 @@
    }
   },
   {
-   "t": "<b>Cadena.</b> Saca antes la rueda (fig. F-13-1). Abre el [[3|eslabón de unión]] con pinza y saca la [[2|cadena]]. Al armar: grapa con la punta cerrada hacia donde gira la cadena y holgura de 25-35 mm.",
-   "m": {
-    "3": [
-     -4,
-     248
-    ],
-    "2": [
-     4,
-     202
-    ]
-   }
-  },
-  {
-   "t": "<b>Brazo del freno.</b> En la tijera, quita el [[14|pasador]], la [[11|tuerca]] y las arandelas, y saca el [[10|tornillo]] y el [[4|brazo]]. Al armar: pasador nuevo, con las puntas dobladas. Sin él, el brazo se suelta y el freno se traba.",
+   "t": "<b>Brazo del freno.</b> Suelta la varilla del freno. En la tijera quita el [[14|pasador]], la [[11|tuerca]] y las arandelas, y saca el [[10|tornillo]] y el [[4|brazo]]: ya sale la rueda (fig. F-13-1). Al armar: pasador nuevo con las puntas dobladas; sin él, el freno se traba.",
    "m": {
     "14": [
      -181,
@@ -677,6 +664,19 @@
     "4": [
      0,
      40
+    ]
+   }
+  },
+  {
+   "t": "<b>Cadena.</b> Con la rueda afuera, abre el [[3|eslabón de unión]] con pinza y saca la [[2|cadena]]. Al armar: grapa con la punta cerrada hacia donde gira la cadena y holgura de 25-35 mm.",
+   "m": {
+    "3": [
+     -4,
+     248
+    ],
+    "2": [
+     4,
+     202
     ]
    }
   },
@@ -717,6 +717,7 @@
    "nombre": "Guardacadena",
    "cat": "CASE, DRIVE CHAIN · 1 pieza",
    "que": "La tapa de plástico que cubre el tramo de arriba de la [[2|cadena]], atornillada a la [[7|tijera]].",
+   "corto": "Evita que la cadena te agarre la ropa o el pie y que salpique grasa. Es una tapa de plástico que cubre su parte de arriba.",
    "sirve": "Evita que la cadena te agarre la ropa o el pie y que tire grasa a la moto.",
    "sintomas": [
     "Ruido de plástico que vibra o golpea al acelerar.",
@@ -751,10 +752,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -764,6 +761,7 @@
    "nombre": "Cadena",
    "cat": "CHAIN, DRIVE(428H-120L) · 1 pieza",
    "que": "La cadena 428H de 120 eslabones que lleva la fuerza del piñón del motor a la corona de la rueda.",
+   "corto": "Mueve la rueda de atrás con la fuerza del motor. Corre del piñón a la corona, por encima de la guía de plástico del brazo trasero.",
    "sirve": "Mueve la rueda trasera. Corre por encima del [[6|deslizador]] de la tijera.",
    "sintomas": [
     "Tirones o golpes al acelerar y soltar.",
@@ -804,9 +802,7 @@
    ],
    "certezaDe": {
     "que": "ok",
-    "sirve": "ap",
     "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ok"
    },
@@ -816,6 +812,7 @@
    "nombre": "Eslabón de unión",
    "cat": "JOINT, DRIVE CHAIN · 1 pieza",
    "que": "El eslabón que cierra la [[2|cadena]]: dos pasadores, una placa y una grapa.",
+   "corto": "Permite abrir la cadena para sacarla sin cortar eslabones. Es el eslabón que la cierra, hecho de dos pasadores, una placa y una grapa de seguridad.",
    "sirve": "Te deja abrir la cadena para sacarla sin cortar ningún eslabón.",
    "sintomas": [
     "Grapa torcida, suelta o que falta.",
@@ -848,10 +845,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -861,6 +854,7 @@
    "nombre": "Brazo del freno",
    "cat": "ARM, RR. BRAKE STOPPER · 1 pieza",
    "que": "La barra de acero que une el plato del freno trasero con la [[7|tijera]].",
+   "corto": "Impide que el plato del freno trasero gire con la rueda cuando frenas. Es una barra de acero que lo une al brazo de atrás.",
    "sirve": "Sujeta el plato del freno para que no gire con la rueda cuando frenas.",
    "sintomas": [
     "Golpe atrás al frenar o al soltar el freno.",
@@ -896,10 +890,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -909,6 +899,7 @@
    "nombre": "Eje de la tijera",
    "cat": "BOLT, SWINGARM PIVOT · 1 pieza",
    "que": "El perno largo que atraviesa la tijera y el chasis: la tijera gira sobre él, en unos bujes (casquillos) metidos en ella.",
+   "corto": "Une el brazo trasero con el chasis y es el centro donde gira. Es un perno largo que atraviesa ambos y trabaja sobre unos bujes.",
    "sirve": "Une la [[7|tijera]] al chasis y es el centro donde gira cuando la rueda sube y baja.",
    "sintomas": [
     "La rueda se mueve de lado a lado con la moto en el gato.",
@@ -942,10 +933,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -955,6 +942,7 @@
    "nombre": "Deslizador de la cadena",
    "cat": "SLIDER, CHAIN · 1 pieza",
    "que": "La pieza de plástico duro sobre la parte de adelante de la [[7|tijera]], donde roza la [[2|cadena]].",
+   "corto": "Protege el brazo trasero del roce de la cadena y la guía cuando sube. Es una pieza de plástico duro en su parte de adelante.",
    "sirve": "Protege la tijera del roce de la cadena y la guía cuando la tijera sube.",
    "sintomas": [
     "Canal profundo o roto donde pasa la cadena.",
@@ -988,10 +976,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1001,6 +985,7 @@
    "nombre": "Tijera",
    "cat": "SWINGARM SUB ASSY., RR. · 1 pieza",
    "que": "El brazo de acero que va del chasis a la rueda trasera; en la punta lleva la ranura del eje y la oreja del amortiguador.",
+   "corto": "Sostiene la rueda de atrás y la deja subir y bajar. Es el brazo de acero que va del chasis hasta la rueda, apoyado en los amortiguadores.",
    "sirve": "Sostiene la rueda trasera y la deja subir y bajar. Los amortiguadores (fig. F-23) frenan ese movimiento.",
    "sintomas": [
     "La moto se va de lado en las curvas.",
@@ -1037,10 +1022,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1133,6 +1114,7 @@
    "nombre": "Tornillos del guardacadena",
    "cat": "BOLT, FLANGE, 6MM · 2 piezas",
    "que": "Los dos tornillos de 6 mm con arandela pegada que sujetan el [[1|guardacadena]] a la [[7|tijera]].",
+   "corto": "Mantienen firme la tapa de la cadena para que no vibre ni la roce. Son dos tornillos con arandela pegada que la sujetan al brazo trasero.",
    "sirve": "Mantienen el guardacadena firme para que no vibre ni toque la [[2|cadena]].",
    "sintomas": [
     "Guardacadena que suena o se mueve."
@@ -1159,9 +1141,6 @@
    ],
    "certezaDe": {
     "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1171,6 +1150,7 @@
    "nombre": "Tuerca del eje de la tijera",
    "cat": "NUT, FLANGE, 12MM(PT) · 1 pieza",
    "que": "La tuerca de 12 mm con brida que cierra el [[5|eje de la tijera]].",
+   "corto": "Aprieta el eje para que el brazo trasero quede firme en el chasis. Es la tuerca que cierra por un lado el perno donde ese brazo gira.",
    "sirve": "Aprieta el eje para que la tijera quede firme al chasis.",
    "sintomas": [
     "Tuerca floja o con la rosca barrida."
@@ -1197,9 +1177,6 @@
    ],
    "certezaDe": {
     "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1209,6 +1186,7 @@
    "nombre": "Tornillo del brazo del freno",
    "cat": "BOLT A, BRAKE STOPPER ARM · 1 pieza",
    "que": "El tornillo especial que une el [[4|brazo del freno]] a la [[7|tijera]].",
+   "corto": "Es el punto donde gira la barra que sostiene el freno trasero. Es un tornillo especial con hueco para el pasador, en el brazo de atrás.",
    "sirve": "Es el punto de giro del brazo; tiene un hueco para el [[14|pasador]].",
    "sintomas": [
     "Brazo con juego en su unión."
@@ -1236,10 +1214,6 @@
     ]
    ],
    "certezaDe": {
-    "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1249,6 +1223,7 @@
    "nombre": "Tuerca del brazo del freno",
    "cat": "NUT, HEX., 8MM · 1 pieza",
    "que": "La tuerca de 8 mm que cierra el [[10|tornillo]] del brazo, trabada con el [[14|pasador]].",
+   "corto": "Aprieta la unión de la barra que sostiene el freno trasero. Es una tuerca que cierra su tornillo y queda trabada con un pasador partido.",
    "sirve": "Aprieta la unión del [[4|brazo del freno]].",
    "sintomas": [
     "Tuerca floja o sin pasador."
@@ -1276,9 +1251,6 @@
    ],
    "certezaDe": {
     "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1314,9 +1286,6 @@
    ],
    "certezaDe": {
     "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1352,9 +1321,6 @@
    ],
    "certezaDe": {
     "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1364,6 +1330,7 @@
    "nombre": "Pasador del brazo del freno",
    "cat": "PIN, SPLIT, 2.0X15 · 1 pieza",
    "que": "El pasador partido de 2 × 15 mm que atraviesa el [[10|tornillo]] y traba la [[11|tuerca]].",
+   "corto": "Es el seguro final: aunque la tuerca se afloje, la pieza no se sale. Es un pasador partido atravesado en el tornillo del brazo del freno.",
    "sirve": "Es el seguro final: aunque la tuerca se afloje, no se sale.",
    "sintomas": [
     "Falta, o tiene las puntas sin doblar."
@@ -1394,9 +1361,6 @@
    ],
    "certezaDe": {
     "que": "ok",
-    "sirve": "ap",
-    "sintomas": "ap",
-    "fallas": "ap",
     "porque": "ap",
     "cuando": "ap"
    },
@@ -1466,20 +1430,26 @@
  ],
  "cuando": [
   {
-   "que": "Lubricar la cadena",
-   "cuando": "Cada <b>600 km</b>.",
-   "fuente": "Manual del propietario Honda CB125F Twister (español), copia entregada por el usuario, cuadro de mantenimiento (pág. 35-36 del manual; columnas 1.000 / 4.000 … 24.000 km, anual y sustitución normal; círculo gris = revisar, figura oscura = cambiar), fila 'Cadena de transmisión: cada 500 km'; consultado el 14-nov-2026; TallerYa unifica la lubricación de la cadena a 600 km para todas las líneas (decisión del 15-nov-2026) <span class=\"esq-s-ok\">Seguro</span>",
-   "tarea": "cadena-lubricar"
+   "que": "Lubricar cadena",
+   "cuando": "<b>Cada 500 km</b>. Si llueve o la lavas, ese mismo día. El plan dice 600 km: manda el manual (500).",
+   "fuente": "Manual del propietario Honda CB125F Twister (español), cuadro de mantenimiento, p. 35-36, fila «Cadena de transmisión: cada 500 km»; consultado el 14-nov-2026 <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "cadena-lubricar",
+   "plazo": "Cada 500 km",
+   "detalle": "Si llueve o la lavas, ese mismo día. El plan dice 600 km: manda el manual (500)."
   },
   {
-   "que": "Holgura de la cadena",
-   "cuando": "En cada lubricación: <b>25-35 mm</b> a mitad de camino; no ruedes si pasa de 50 mm.",
-   "fuente": "Manual del propietario CB 125F (español), p. 72 (inspección de la cadena) <span class=\"esq-s-ok\">Seguro</span>"
+   "que": "Revisar juego de la cadena",
+   "cuando": "<b>En cada lubricación</b>. Juego: 25-35 mm a mitad de camino; no ruedes si pasa de 50 mm.",
+   "fuente": "Manual del propietario CB 125F (español), p. 72 (inspección de la cadena) <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "En cada lubricación",
+   "detalle": "Juego: 25-35 mm a mitad de camino; no ruedes si pasa de 50 mm."
   },
   {
-   "que": "Tijera, bujes y amortiguadores",
-   "cuando": "En cada servicio: mueve la rueda de lado a lado y busca juego o fugas.",
-   "fuente": "Manual del propietario CB 125F (español), cuadro de mantenimiento (fila «Suspensión», p. 81); el intervalo exacto no se leyó <span class=\"esq-s-ap\">Aprox.</span>"
+   "que": "Revisar tijera, bujes y amortiguadores",
+   "cuando": "<b>En cada servicio</b>. Mueve la rueda de lado a lado: busca juego o fugas.",
+   "fuente": "Manual del propietario CB 125F (español), cuadro de mantenimiento (fila «Suspensión», p. 81); el intervalo exacto no se leyó <span class=\"esq-s-ap\">Aprox.</span>",
+   "plazo": "En cada servicio",
+   "detalle": "Mueve la rueda de lado a lado: busca juego o fugas."
   }
  ],
  "sujeta": {
@@ -1536,23 +1506,6 @@
     ]
    },
    {
-    "id": "cadena",
-    "nombre": "Cadena y eslabón de unión",
-    "corto": "Cadena",
-    "piezas": [
-     "2",
-     "3"
-    ],
-    "torn": [],
-    "pasos": [
-     1
-    ],
-    "marca": [
-     470,
-     480
-    ]
-   },
-   {
     "id": "freno",
     "nombre": "Brazo del freno",
     "corto": "Brazo",
@@ -1581,11 +1534,28 @@
      }
     ],
     "pasos": [
-     2
+     1
     ],
     "marca": [
      600,
      490
+    ]
+   },
+   {
+    "id": "cadena",
+    "nombre": "Cadena y eslabón de unión",
+    "corto": "Cadena",
+    "piezas": [
+     "2",
+     "3"
+    ],
+    "torn": [],
+    "pasos": [
+     2
+    ],
+    "marca": [
+     470,
+     480
     ]
    },
    {

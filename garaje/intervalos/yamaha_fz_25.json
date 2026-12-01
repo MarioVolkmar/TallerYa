@@ -10,12 +10,12 @@
       "notas": "El primero a los 1.000 km y luego cada 5.000. El filtro de aceite (cartucho) se cambia a los 1.000 km y después cada 10.000; el tamiz se limpia a los 1.000 km y luego cada 15.000."
     },
     "cadena-lubricar": {
-      "km": 600,
+      "km": 500,
       "dias": null,
-      "fuente": "Manual del propietario Yamaha FZ25 2018, sección 'Cadena de transmisión'; consultado el 14-nov-2026; TallerYa unifica la lubricación de la cadena a 600 km para todas las líneas (decisión del 15-nov-2026)",
+      "fuente": "Manual del propietario Yamaha FZ25 2018, sección 'Cadena de transmisión'; consultado el 14-nov-2026",
       "aproximado": false,
       "especificacion": "Juego de la cadena 40–45 mm",
-      "notas": "Manual: cada 500 km. Usamos 600 km para todas las motos; si llueve o la lavas, lubrícala ese mismo día."
+      "notas": ""
     },
     "filtro-aire": {
       "km": 15000,
@@ -34,16 +34,49 @@
     "valvulas": {
       "km": 5000,
       "dias": null,
-      "fuente": "Manual del propietario Yamaha FZ25 2018, cuadro de mantenimiento, fila 4 'Válvulas: comprobar y ajustar' (marca en cada columna; lectura visual del Auditor mecánico); consultado el 14-nov-2026",
-      "aproximado": true,
+      "fuente": "Manual del propietario Yamaha FZ25 2018, 'Cuadro de mantenimiento periódico del sistema de control de emisiones' p. 7-3, fila 'Válvulas' (comprobar y ajustar cada 5.000 km), tabla releída ampliada; consultado el 29-nov-2026",
+      "aproximado": false,
       "especificacion": "Revisar y ajustar en frío, en taller",
-      "notas": "La resolución del cuadro no es perfecta: se lee 'en cada servicio', igual que en la NMAX y la XTZ."
+      "notas": "Confirmado en la tabla releída ampliada: se comprueban en cada servicio."
     },
     "suspension-del": {
       "km": 10000,
       "dias": null,
       "fuente": "Manual del propietario Yamaha FZ25 2018, sección 'Horquilla delantera' (aceite de la horquilla); consultado el 14-nov-2026",
       "aproximado": false
+    },
+    "pastillas-del": {
+      "km": 5000,
+      "dias": null,
+      "fuente": "Manual del propietario Yamaha FZ25 2018, 'Cuadro general de mantenimiento y engrase' pp. 7-5 y 7-7, filas 'Freno delantero' y 'Freno trasero' (comprobar cada 5.000 km); consultado el 29-nov-2026",
+      "aproximado": false,
+      "notas": "Es revisión: las pastillas o zapatas se cambian al llegar al límite de desgaste."
+    },
+    "pastillas-tras": {
+      "km": 5000,
+      "dias": null,
+      "fuente": "Manual del propietario Yamaha FZ25 2018, 'Cuadro general de mantenimiento y engrase' pp. 7-5 y 7-7, filas 'Freno delantero' y 'Freno trasero' (comprobar cada 5.000 km); consultado el 29-nov-2026",
+      "aproximado": false,
+      "notas": "Es revisión: las pastillas o zapatas se cambian al llegar al límite de desgaste."
+    },
+    "bateria": {
+      "km": 5000,
+      "dias": null,
+      "fuente": "Manual del propietario Yamaha FZ25 2018, 'Cuadro general de mantenimiento y engrase' pp. 7-5 y 7-7, fila 'Batería' (comprobar el voltaje cada 5.000 km); consultado el 29-nov-2026",
+      "aproximado": false
+    },
+    "suspension-tras": {
+      "km": 5000,
+      "dias": null,
+      "fuente": "Manual del propietario Yamaha FZ25 2018, 'Cuadro general de mantenimiento y engrase' pp. 7-5 y 7-7, fila 'Conjunto amortiguador' (comprobar cada 5.000 km); consultado el 29-nov-2026",
+      "aproximado": false
+    },
+    "liquido-frenos": {
+      "km": 0,
+      "dias": 730,
+      "fuente": "Manual del propietario Yamaha FZ25 2018, 'Cuadro general de mantenimiento y engrase' pp. 7-5 y 7-7, fila 'Líquido de freno' (cambiar cada 2 años); consultado el 29-nov-2026",
+      "aproximado": false,
+      "notas": "Solo por tiempo. El tubo del freno se cambia cada 4 años."
     }
   }
 }

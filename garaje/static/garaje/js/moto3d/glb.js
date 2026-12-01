@@ -8,15 +8,23 @@ import * as THREE from "three";
 const MODELOS = { nmax: "../../modelos/nmax155.glb?v=19" };
 // Modelo realista por defecto de cada línea: malla base generada con IA, aligerada y partida en piezas con nombre
 // (skill moto-3d-tripo; mismo formato que el piloto)
-const MODELOS_TRIPO = { nmax: "../../modelos/nmax155_tripo.glb?v=24", nkd: "../../modelos/nkd125_tripo.glb?v=11", "boxer[ _-]*ct[ _-]*100": "../../modelos/boxer100_tripo.glb?v=4", "xtz[ _-]*150": "../../modelos/xtz150_tripo.glb?v=8", "xtz[ _-]*125": "../../modelos/xtz125_tripo.glb?v=5", "mt[ _-]*0?3(?!\d)": "../../modelos/mt03_tripo.glb?v=16", aerox: "../../modelos/aerox155_tripo5.glb?v=10", "xr[ _-]*190": "../../modelos/xr190l_tripo4.glb?v=8", "eco[ _-]*deluxe": "../../modelos/ecodeluxe100_tripo.glb?v=6", "fz[ _-]*25": "../../modelos/fz25_tripo.glb?v=1", "cb[ _-]*125": "../../modelos/cb125f_tripo1.glb?v=2", "best[ _-]*125": "../../modelos/best125_tripo1.glb?v=1", crypton: "../../modelos/crypton115_tripo1.glb?v=1", "dio[ _-]*110": "../../modelos/dio110_tripo1.glb?v=1", "dr[ _-]*150": "../../modelos/dr150_tripo1.glb?v=1", "duke[ _-]*200": "../../modelos/duke200_tripo1.glb?v=1", "fz[ _-]*2[.]?0": "../../modelos/fz20_tripo1.glb?v=1", "rc[ _-]*200": "../../modelos/ktmrc200_tripo1.glb?v=1", "gixxer[ _-]*150": "../../modelos/gixxer150_tripo1.glb?v=1", "raider[ _-]*125": "../../modelos/raider125_tripo1.glb?v=1", "gn[ _-]*125": "../../modelos/gn125_tripo1.glb?v=1", "hunk[ _-]*125": "../../modelos/hunk125r_tripo1.glb?v=1", "wave[ _-]*110": "../../modelos/wave110s_tripo1.glb?v=1", "hunk[ _-]*150": "../../modelos/hunk150_tripo1.glb?v=1", "xr[ _-]*150": "../../modelos/xr150l_tripo1.glb?v=1", "apache[ _-]*(rtr[ _-]*)?160": "../../modelos/apache160_tripo1.glb?v=1" };
+const MODELOS_TRIPO = { nmax: "../../modelos/nmax155_tripo.glb?v=24", nkd: "../../modelos/nkd125_tripo.glb?v=11", "boxer[ _-]*ct[ _-]*100": "../../modelos/boxer100_tripo.glb?v=4", "xtz[ _-]*150": "../../modelos/xtz150_tripo.glb?v=8", "xtz[ _-]*125": "../../modelos/xtz125_tripo.glb?v=5", "mt[ _-]*0?3(?!\d)": "../../modelos/mt03_tripo.glb?v=16", aerox: "../../modelos/aerox155_tripo5.glb?v=14", "xr[ _-]*190": "../../modelos/xr190l_tripo4.glb?v=12", "eco[ _-]*deluxe": "../../modelos/ecodeluxe100_tripo.glb?v=10", "fz[ _-]*25": "../../modelos/fz25_tripo.glb?v=1", "cb[ _-]*125": "../../modelos/cb125f_tripo1.glb?v=7", "best[ _-]*125": "../../modelos/best125_tripo1.glb?v=6", crypton: "../../modelos/crypton115_tripo1.glb?v=6", "dio[ _-]*110": "../../modelos/dio110_tripo1.glb?v=6", "dr[ _-]*150": "../../modelos/dr150_tripo1.glb?v=6", "duke[ _-]*200": "../../modelos/duke200_tripo1.glb?v=6", "fz[ _-]*2[.]?0": "../../modelos/fz20_tripo1.glb?v=6", "rc[ _-]*200": "../../modelos/ktmrc200_tripo1.glb?v=6", "gixxer[ _-]*150": "../../modelos/gixxer150_tripo1.glb?v=6", "raider[ _-]*125": "../../modelos/raider125_tripo1.glb?v=8", "gn[ _-]*125": "../../modelos/gn125_tripo1.glb?v=7", "hunk[ _-]*125": "../../modelos/hunk125r_tripo1.glb?v=6", "wave[ _-]*110": "../../modelos/wave110s_tripo1.glb?v=6", "hunk[ _-]*150": "../../modelos/hunk150_tripo1.glb?v=6", "xr[ _-]*150": "../../modelos/xr150l_tripo1.glb?v=6", "apache[ _-]*(rtr[ _-]*)?160": "../../modelos/apache160_tripo1.glb?v=7" };
 
 const ACCESORIOS_GLB = ["baul", "led"];
+// «Textura pintable» (30-nov-2026; por defecto en las líneas que lo tienen, ?modelo3d=tripo vuelve al anterior): el Tripo CON su textura horneada (calcas, faros,
+// dos tonos) en un atlas, más una máscara que dice dónde va la pintura de Personalizar. Lo arma
+// .claude/herramientas/textura3d/armar_textura.py. Las líneas sin modelo de estos siguen con el de siempre.
+const MODELOS_TEXTURA = { aerox: "../../modelos/aerox155_textura1.glb?v=3" };
 
 export function glbDeLinea(linea) {
   // Por defecto, el modelo realista de la línea (si lo tiene). ?modelo3d=procedural deja la moto genérica y
   // ?modelo3d=glb (o localStorage "moto3d_glb" = "1") carga el piloto anterior.
   const pedido = new URLSearchParams(location.search).get("modelo3d");
   if (pedido === "procedural") return null;
+  if (!pedido || pedido === "textura") {
+    const k = Object.keys(MODELOS_TEXTURA).find((k) => new RegExp(k, "i").test(linea || ""));
+    if (k) return new URL(MODELOS_TEXTURA[k], import.meta.url).href;
+  }
   let piloto = pedido === "glb";
   try { piloto ||= !pedido && localStorage.getItem("moto3d_glb") === "1"; } catch { /* sin almacenamiento */ }
   const modelos = piloto ? MODELOS : MODELOS_TRIPO;
@@ -24,17 +32,28 @@ export function glbDeLinea(linea) {
   return clave ? new URL(modelos[clave], import.meta.url).href : null;
 }
 
+// Descarga adelantada (moto3d-carga.js): el GLB baja a la par de los módulos y no cuando la escena ya está armada.
+// Prioridad baja para no quitarle red al primer pintado de la ficha.
+const adelantados = new Map();
+export function adelantarGlb(linea) {
+  const url = glbDeLinea(linea);
+  if (url && !adelantados.has(url)) adelantados.set(url, fetch(url, { priority: "low" }).catch(() => null));
+}
+
 async function leerGlb(url) {
-  const r = await fetch(url);
+  const previa = adelantados.get(url);
+  adelantados.delete(url);
+  const r = (await previa) || (await fetch(url));
   if (!r.ok) throw new Error(`GLB ${r.status}`);
   const buf = await r.arrayBuffer();
+  await new Promise((s) => setTimeout(s)); // (adelantado ya está en memoria: se cede el turno para no encadenar tareas largas)
   const dv = new DataView(buf);
   if (dv.getUint32(0, true) !== 0x46546c67) throw new Error("no es GLB");
   const largoJson = dv.getUint32(12, true);
   const g = JSON.parse(new TextDecoder().decode(new Uint8Array(buf, 20, largoJson)));
   const base = 20 + largoJson + 8;
   const TIPOS = { 5120: Int8Array, 5121: Uint8Array, 5122: Int16Array, 5123: Uint16Array, 5125: Uint32Array, 5126: Float32Array };
-  const COMP = { SCALAR: 1, VEC3: 3 };
+  const COMP = { SCALAR: 1, VEC2: 2, VEC3: 3 };
   const atributo = (i) => {
     const a = g.accessors[i], bv = g.bufferViews[a.bufferView], T = TIPOS[a.componentType];
     const stride = (bv.byteStride || T.BYTES_PER_ELEMENT * COMP[a.type]) / T.BYTES_PER_ELEMENT;
@@ -42,7 +61,7 @@ async function leerGlb(url) {
     if (a.type === "SCALAR") return new THREE.BufferAttribute(arr, 1);
     // Se descuantiza a Float32 sin entrelazar: el visor une mallas y proyecta calcas leyendo .array directamente
     // (con int16 entrelazado salía geometría basura). El archivo sigue cuantizado: solo pesa más en memoria.
-    const c = COMP[a.type], escala = a.normalized ? (T === Int16Array ? 32767 : T === Int8Array ? 127 : 1) : 1;
+    const c = COMP[a.type], escala = a.normalized ? (T === Int16Array ? 32767 : T === Int8Array ? 127 : T === Uint16Array ? 65535 : T === Uint8Array ? 255 : 1) : 1;
     const out = new Float32Array(a.count * c);
     for (let i = 0; i < a.count; i++) for (let j = 0; j < c; j++) out[i * c + j] = Math.max(arr[i * stride + j] / escala, -1);
     return new THREE.BufferAttribute(out, c);
@@ -52,13 +71,129 @@ async function leerGlb(url) {
     const geo = new THREE.BufferGeometry();
     geo.setAttribute("position", atributo(pr.attributes.POSITION));
     geo.setAttribute("normal", atributo(pr.attributes.NORMAL));
+    if (pr.attributes.TEXCOORD_0 !== undefined) geo.setAttribute("uv", atributo(pr.attributes.TEXCOORD_0));
     geo.setIndex(atributo(pr.indices));
     geo.computeBoundingSphere();
     return { nombre: n.name, material: n.name.split(".")[0], geo, t: n.translation || [0, 0, 0], s: n.scale || [1, 1, 1], extras: n.extras || {} };
   });
   // (extras de la escena, p. ej. {modelo_completo: true})
   nodos.escena = g.scenes?.[g.scene || 0]?.extras || {};
+  // (extras.textura {color, mascara}: índices de las imágenes WebP que van dentro del GLB; se decodifican sin pasar por
+  // <img>, así la CSP no las frena. Como en glTF, el origen de las UV es la esquina de arriba: sin voltear)
+  const tx = nodos.escena.textura;
+  if (tx && g.images) {
+    const imagen = async (i, color) => {
+      const im = g.images[i], bv = g.bufferViews[im.bufferView];
+      const mapa = await createImageBitmap(new Blob([new Uint8Array(buf, base + (bv.byteOffset || 0), bv.byteLength)], { type: im.mimeType }),
+        { colorSpaceConversion: "none", premultiplyAlpha: "none" });
+      const t = new THREE.Texture(mapa);
+      t.flipY = false; t.anisotropy = 4;
+      t.colorSpace = color ? THREE.SRGBColorSpace : THREE.NoColorSpace;
+      t.needsUpdate = true;
+      return t;
+    };
+    const [color, mascara] = await Promise.all([imagen(tx.color, true), imagen(tx.mascara, false)]); // (las dos a la vez)
+    nodos.textura = { color, mascara };
+  }
   return nodos;
+}
+
+// Material de un nodo del modelo con textura (piloto «textura pintable»). El color sale de la textura horneada de Tripo;
+// el acabado (rugosidad, metal, barniz), del material del visor que dice el nombre del nodo. Tres casos:
+// - «pintura»: donde la máscara marca pintura (canal R), el color de Personalizar reemplaza al de la textura y conserva
+//   su claroscuro (canal G = claroscuro / 2); calcas, logos y lo que no es pintura quedan con la textura.
+// - luces (luz, stop, ámbar, reflector): la textura también va en la luz que emiten y siguen el encendido del material común.
+// - sillín y rines: textura tal cual de fábrica; con un color elegido, ese color con el claroscuro de la textura (tinteTextura).
+// - lo demás: textura tal cual.
+const LUCES_TEXTURA = ["luz", "luz_reflector", "stop", "ambar", "mica_dir"];
+// Luminancia media (lineal) de la textura en una pieza: la referencia de su claroscuro.
+function luminanciaMedia(tex, n) {
+  const L = 256;
+  if (!tex.pixeles) {
+    const c = document.createElement("canvas"); c.width = c.height = L;
+    const x = c.getContext("2d", { willReadFrequently: true });
+    x.drawImage(tex.color.image, 0, 0, L, L);
+    tex.pixeles = x.getImageData(0, 0, L, L).data;
+  }
+  const uv = n.geo.attributes.uv, d = tex.pixeles, lin = (v) => Math.pow(v / 255, 2.2), en = (v) => Math.min(L - 1, Math.max(0, Math.floor(v * L)));
+  let s = 0;
+  for (let i = 0; i < uv.count; i++) {
+    const k = (en(uv.getY(i)) * L + en(uv.getX(i))) * 4;
+    s += 0.2126 * lin(d[k]) + 0.7152 * lin(d[k + 1]) + 0.0722 * lin(d[k + 2]);
+  }
+  return Math.max(s / Math.max(uv.count, 1), 0.02);
+}
+// Tinte de una pieza con textura (sillín, rines): con un color elegido en Personalizar (fuente.userData.elegido, lo
+// marca moto3d.js), ese color reemplaza al de la textura y conserva su claroscuro (luminancia del texel entre la media
+// de la pieza); de fábrica, la textura tal cual. Devuelve la función que lo pone al día en cada cuadro.
+function tinteTextura(mat, tex, n, fuente, alElegir) {
+  const u = { mezcla: { value: 0 }, ref: { value: luminanciaMedia(tex, n) } };
+  mat.onBeforeCompile = (sh) => {
+    sh.uniforms.tinteMezcla = u.mezcla; sh.uniforms.tinteRef = u.ref;
+    sh.fragmentShader = sh.fragmentShader.replace("#include <map_pars_fragment>", "#include <map_pars_fragment>\nuniform float tinteMezcla;\nuniform float tinteRef;")
+      .replace("#include <map_fragment>", `#ifdef USE_MAP
+          vec4 texelTripo = texture2D( map, vMapUv );
+          float claroTripo = min( dot( texelTripo.rgb, vec3( 0.2126, 0.7152, 0.0722 ) ) / tinteRef, 2.0 );
+          diffuseColor.rgb = mix( texelTripo.rgb, diffuseColor.rgb * claroTripo, tinteMezcla );
+        #endif`);
+  };
+  mat.customProgramCacheKey = () => "textura-tinte";
+  return () => {
+    const elegido = !!fuente.userData.elegido;
+    u.mezcla.value = elegido ? 1 : 0;
+    if (elegido) mat.color.copy(fuente.color);
+    alElegir?.(elegido);
+  };
+}
+// Acabado de Personalizar sobre la pintura con textura: «brillante» (el de serie) es el acabado suave del GLB y los
+// demás se mueven desde ahí lo mismo que se alejan del brillante del visor, sin llegar al espejo que marca cada arruga.
+function acabadoTextura(mat, base, a) {
+  mat.roughness = Math.min(1, Math.max(0.2, (a.roughness ?? 0.45) + base.roughness - 0.32));
+  mat.metalness = Math.min(1, Math.max(0, (a.metalness ?? 0.3) + (base.metalness - 0.45) * 0.7));
+  mat.clearcoat = (a.clearcoat ?? 0.6) * base.clearcoat;
+  mat.clearcoatRoughness = Math.max(a.clearcoatRoughness ?? 0.3, base.clearcoatRoughness);
+  for (const k of ["iridescence", "iridescenceIOR", "sheen", "sheenRoughness"]) if (k in base) mat[k] = base[k];
+  if (base.sheenColor) mat.sheenColor.copy(base.sheenColor);
+  if (base.iridescenceThicknessRange) mat.iridescenceThicknessRange = base.iridescenceThicknessRange;
+}
+function materialTextura(M, n, tex) {
+  const base = M[n.material] || M.oscuro, ex = n.extras;
+  // (ruedas: llanta y rin son la textura de Tripo tal cual, con un solo acabado liso; ya no giran ni las cambia
+  // Personalizar, así que no llevan el acabado de rin o caucho encima: decisión del usuario, 30-nov-2026)
+  // (30-nov noche: el rin sí toma el color de «Rines» de Personalizar, conservando el claroscuro de la textura)
+  if (ex.rueda && ex.rin) {
+    const mr = new THREE.MeshStandardMaterial({ map: tex.color, roughness: 0.6, metalness: 0 });
+    return { mat: mr, antes: tinteTextura(mr, tex, n, M.rin, (e) => { mr.roughness = e ? 0.45 : 0.6; mr.metalness = e ? 0.3 : 0; }) };
+  }
+  if (ex.rueda) return { mat: tex.rueda ??= new THREE.MeshStandardMaterial({ map: tex.color, roughness: 0.6, metalness: 0 }) };
+  const mat = Object.assign(base.clone(), ex.acabado || {});
+  mat.map = tex.color;
+  if (mat.transparent) Object.assign(mat, { transparent: false, opacity: 1, depthWrite: true }); // (micas y visor: Tripo los trae pintados)
+  if ("metalness" in mat) mat.metalness *= 0.6; // (el brillo del metal ya viene horneado: con metal pleno la textura se apaga)
+  if (n.material === "pintura") {
+    mat.onBeforeCompile = (sh) => {
+      sh.uniforms.mascaraPintura = { value: tex.mascara };
+      sh.fragmentShader = sh.fragmentShader.replace("#include <map_pars_fragment>", "#include <map_pars_fragment>\nuniform sampler2D mascaraPintura;")
+        .replace("#include <map_fragment>", `#ifdef USE_MAP
+          vec4 texelTripo = texture2D( map, vMapUv );
+          vec4 mascaraTripo = texture2D( mascaraPintura, vMapUv );
+          diffuseColor.rgb = mix( texelTripo.rgb, diffuseColor.rgb * ( mascaraTripo.g * 2.0 ), mascaraTripo.r );
+        #endif`);
+    };
+    mat.customProgramCacheKey = () => "textura-pintable";
+    const suave = ex.acabado || {};
+    return { mat, antes: () => { mat.color.copy(M.pintura.color); acabadoTextura(mat, base, suave); } };
+  }
+  mat.color.set(0xffffff);
+  if (n.material === "asiento") return { mat, antes: tinteTextura(mat, tex, n, M.asiento) };
+  if (LUCES_TEXTURA.includes(n.material) && mat.emissive) {
+    const direccional = base.color?.getHex() === 0xffb347 || base.userData.direccional;
+    mat.emissiveMap = tex.color;
+    if (ex.emisivo) mat.emissive.set(ex.emisivo);
+    if (direccional) { mat.userData.direccional = true; return { mat }; }
+    return { mat, antes: () => { mat.emissiveIntensity = base.emissiveIntensity * (ex.brillo || 1); } };
+  }
+  return { mat };
 }
 
 // Lleva la placa procedural (con su lámina del número) al portaplaca del GLB: centro c en coordenadas de la moto,
@@ -382,17 +517,25 @@ export async function montarGlb(moto, url) {
   let visorFijo = false;
   const lamparas = [];
   for (const n of nodos) {
-    let mat = M[n.material] || M.oscuro;
+    let mat = M[n.material] || M.oscuro, seguir = null;
+    // (piloto «textura pintable»: el nodo trae UV y el GLB su atlas; el color sale de la textura, no de tono/acabado)
+    const mt = nodos.textura && n.geo.attributes.uv ? materialTextura(M, n, nodos.textura) : null;
     // (extras.tono / acabado / emisivo: color base propio de una pieza sin tocar el material que comparten las otras
     // motos; solo en piezas que Personalizar no recolorea)
-    if (n.material === "chasis" && n.extras.tono) {
+    if (mt) mat = mt.mat;
+    else if (n.material === "chasis" && n.extras.tono) {
       // (chasis con tono de fábrica: pasa a ser el «chasis a la vista», que Personalizar deja de serie o cambia al color elegido)
       M.chasisVisto ??= M.chasis.clone();
       M.chasisVisto.color.set(n.extras.tono); M.chasisVisto.userData.fabrica = M.chasisVisto.color.getHex();
       if (n.extras.acabado) Object.assign(M.chasisVisto, n.extras.acabado);
       mat = M.chasisVisto;
-    } else if (n.extras.tono || n.extras.emisivo) {
+    } else if (n.extras.tono || n.extras.emisivo || n.extras.brillo) {
+      const comun = mat;
       mat = mat.clone();
+      // (direccional con tono propio: moto3d.js la reconoce por el color ámbar o por esta marca para el parpadeo)
+      if (comun.color?.getHex() === 0xffb347) mat.userData.direccional = true;
+      // (extras.brillo, 30-nov-2026: luz de Tripo que sigue el encendido del material común por ese factor; sin él se quemaba)
+      if (n.extras.brillo && !mat.userData.direccional) seguir = [mat, comun, n.extras.brillo];
       if (n.extras.tono) mat.color.set(n.extras.tono);
       if (n.extras.emisivo && mat.emissive) mat.emissive.set(n.extras.emisivo);
       if (n.extras.acabado) Object.assign(mat, n.extras.acabado);
@@ -411,13 +554,15 @@ export async function montarGlb(moto, url) {
     // copia en cada cuadro el color y el acabado del material compartido, así Personalizar la sigue pintando)
     // (extras.acabado sin tono: el material propio de la pieza, p. ej. plástico inyectado en vez de pintura metalizada,
     // con el color que Personalizar le dé al material compartido)
-    const base = mat, acab = !n.extras.tono && !n.extras.emisivo && n.extras.acabado, luz = n.extras.luz || (acab ? 1 : 0);
+    const base = mat, acab = !mt && !n.extras.tono && !n.extras.emisivo && !n.extras.brillo && n.extras.acabado, luz = n.extras.luz || (acab ? 1 : 0);
     if (luz) mat = Object.assign(base.clone(), acab || {});
     const malla = new THREE.Mesh(n.geo, mat);
     if (luz) malla.onBeforeRender = () => {
       mat.color.copy(base.color).multiplyScalar(luz);
       for (const k of ["roughness", "metalness", "clearcoat", "clearcoatRoughness", "side"]) if (k in base && !(acab && k in acab)) mat[k] = base[k];
     };
+    if (seguir) malla.onBeforeRender = () => { seguir[0].emissiveIntensity = seguir[1].emissiveIntensity * seguir[2]; };
+    if (mt?.antes) malla.onBeforeRender = mt.antes;
     malla.name = n.nombre;
     malla.position.fromArray(n.t);
     malla.scale.fromArray(n.s);
@@ -436,9 +581,9 @@ export async function montarGlb(moto, url) {
       const eje = ex.rueda ? n.t : ex.eje;
       if (eje && destino !== g && !vaciados.has(destino)) { destino.position.x = eje[0]; destino.position.y = eje[1]; }
       vaciar(destino, true);
-      if (ex.rin) malla.userData.rin = moto.rinFabrica;
+      if (ex.rin && !mt) malla.userData.rin = moto.rinFabrica;
       if (ex.aro) malla.userData.aro = true;
-      if (completo && (ex.rin || ex.aro)) malla.userData.glbMat = malla.material; // (para volver al rin de fábrica) // (aro aparte: queda con cualquier estilo de rin y Personalizar le cambia el color)
+      if (completo && !mt && (ex.rin || ex.aro)) malla.userData.glbMat = malla.material; // (para volver al rin de fábrica) // (aro aparte: queda con cualquier estilo de rin y Personalizar le cambia el color)
       // (las ruedas giran sobre un pivote en su centro: la malla del GLB está en coordenadas de la moto)
       if (destino !== g) { destino.updateMatrixWorld(true); moto.raiz.updateMatrixWorld(true); }
     } else if (ex.padre) {
@@ -519,6 +664,7 @@ export async function montarGlb(moto, url) {
   }
   moto.raiz.userData.glb = url;
   moto.raiz.userData.modeloCompleto = completo;
+  moto.raiz.userData.conTextura = !!nodos.textura;
   // (modelo completo: Personalizar ofrece calcas solo si el GLB trae las suyas, extras.calcas de la escena; ver la skill)
   moto.raiz.userData.calcasModelo = completo && !!nodos.escena.calcas;
   return true;

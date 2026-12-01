@@ -1,0 +1,26 @@
+rueda tras: disco de revolución 0.56 -> gira
+rueda tras: eje [-0.6888, 0.2985] R 0.300  restos fuera del nodo que gira: 200 tri (fijo)
+rueda del: disco de revolución 0.70 -> gira
+rueda del: eje [0.6838, 0.287] R 0.287  restos fuera del nodo que gira: 13 tri (fijo)
+  recorte mica: y = 0.008·z + 0.917 (45/50 columnas); contorno no; huecos a mica 0 tri
+C:\dev\TallerYa\garaje/static/garaje/modelos/duke200_tripo1.glb: 1.077 MB, 79309 tri, 32 nodos
+C:\dev\TallerYa\garaje/static/garaje/modelos/duke200_tripo1.glb: 0.933 MB, 67460 tri, 32 nodos
+escala 1.0059 ejes {'tras': [-0.6888, 0.2985], 'del': [0.6838, 0.287]} nodos 32
+rueda del: talón llanta r=0.175  pestaña rin r=0.184  hueco -8 mm  rin descentrado 4.5 mm
+rueda del: borde de la llanta 0.284-0.291 (redondez 6.4 mm)  vértices fuera del radio 0
+rueda del: eje real inclinado 0.03° respecto a z
+rueda del: caucho.llanta_del de revolución 0.92
+rueda del: rin.rin_del de revolución 0.00
+rueda del: metal.disco_del de revolución 0.63
+rueda tras: talón llanta r=0.189  pestaña rin r=0.191  hueco -2 mm  rin descentrado 1.5 mm
+rueda tras: borde de la llanta 0.299-0.304 (redondez 5.7 mm)  vértices fuera del radio 0
+rueda tras: eje real inclinado 0.38° respecto a z
+rueda tras: caucho.llanta_tras de revolución 0.86
+rueda tras: rin.rin_tras de revolución 0.00
+rueda tras: metal.disco_tras de revolución 0.57
+gltf-transform validate: sin errores
+duke200_tripo1.glb: 0.93 MB, 67460 triángulos, 32 nodos, luces {'faro': 2, 'stop': 1, 'direccional': 4}
+FALLA: rueda del: rin.rin_del gira pero no es de revolución (0.00): hueco o bulto que da vueltas; dejarlo fijo
+FALLA: rueda tras: rin.rin_tras gira pero no es de revolución (0.00): hueco o bulto que da vueltas; dejarlo fijo
+REVISIÓN CON 2 FALLAS
+resumen: C:\dev\TallerYa\informes_noche/3d-tripo-entero/duke200\resumen.png | revisión: CON FALLAS

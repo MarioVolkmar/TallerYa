@@ -1,0 +1,25 @@
+rueda tras: disco de revolución 0.33 -> FIJO (incompleto)
+rueda tras: eje [-0.6698, 0.2961] R 0.299  restos fuera del nodo que gira: 131 tri (fijo)
+rueda del: disco de revolución 0.54 -> gira
+rueda del: eje [0.6703, 0.2959] R 0.291  restos fuera del nodo que gira: 8 tri (fijo)
+  recorte mica: y = -0.063·z + 0.866 (39/53 columnas); contorno no; huecos a mica 0 tri
+C:\dev\TallerYa\garaje/static/garaje/modelos/ktmrc200_tripo1.glb: 1.087 MB, 80052 tri, 38 nodos
+C:\dev\TallerYa\garaje/static/garaje/modelos/ktmrc200_tripo1.glb: 0.931 MB, 67031 tri, 38 nodos
+escala 0.9987 ejes {'tras': [-0.6698, 0.2961], 'del': [0.6703, 0.2959]} nodos 38
+rueda del: talón llanta r=0.203  pestaña rin r=0.207  hueco -4 mm  rin descentrado 1.7 mm
+rueda del: borde de la llanta 0.278-0.295 (redondez 16.1 mm)  vértices fuera del radio 0
+rueda del: eje real inclinado 0.06° respecto a z
+rueda del: caucho.llanta_del de revolución 0.84
+rueda del: rin.rin_del de revolución 0.67
+rueda del: metal.disco_del de revolución 0.53
+rueda tras: talón llanta r=0.211  pestaña rin r=0.210  hueco +1 mm  rin descentrado 2.1 mm
+rueda tras: borde de la llanta 0.292-0.303 (redondez 11.4 mm)  vértices fuera del radio 0
+rueda tras: eje real inclinado 0.17° respecto a z
+rueda tras: caucho.llanta_tras de revolución 0.88
+rueda tras: rin.rin_tras de revolución 0.83
+gltf-transform validate: sin errores
+ktmrc200_tripo1.glb: 0.93 MB, 67031 triángulos, 38 nodos, luces {'faro': 2, 'stop': 1, 'direccional': 4}
+FALLA: rueda del: la llanta no es redonda alrededor del pivote (16 mm): pivote descentrado o restos pegados
+FALLA: rueda tras: la llanta no es redonda alrededor del pivote (11 mm): pivote descentrado o restos pegados
+REVISIÓN CON 2 FALLAS
+resumen: C:\dev\TallerYa\informes_noche/3d-tripo-entero/ktmrc200\resumen.png | revisión: CON FALLAS

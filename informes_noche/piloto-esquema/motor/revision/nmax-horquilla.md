@@ -1,4 +1,4 @@
-<!-- json 5ab5e083e979 -->
+<!-- json 26dee1da615a -->
 # Revisión rápida · nmax-horquilla
 
 Horquilla y dirección · Yamaha NMAX 155 · catálogo nmax-bbe4 fig. 18 · página `motor/nmax-horquilla.html` · hermana `cb125f-horquilla` (lo heredado sin cambio ya se revisó allá y va resumido)
@@ -8,22 +8,22 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
 ## Lo que ya midió la máquina (no lo repitas)
 - Validador: 0 errores, 1 avisos.
   - aviso: armado transparente: 19·19 y 53·53 muy juntos (1.3 px de radio); solo se ven al tocar la pieza
-- Medición: Bloqueantes: ninguno · Medible APRUEBA · Notas estimadas (criterios medibles): 6: 4.5 · 8: 4.0 · 9: 4.3 · 10: 5.0 · 11: 4.8 · 12: 4.8  → promedio 4.57
+- Medición: Bloqueantes: ninguno · Medible APRUEBA (faltan las notas a ojo 1-5 y 7: --ojo) · Notas estimadas (criterios medibles): 6: 4.5 · 8: 4.3 · 9: 5.0 · 10: 5.0 · 11: 4.8 · 12: 4.8  → promedio 4.73
 
 ## Catálogo (ref · nombre en la lámina · cantidad · código)
 - 1 FRONT FORK ASSY ×1 · 2 .DAMPER ASSY. (L) ×1 · 3 Botella izquierda ×1 · 4 Retén (izquierda) ×1 · 5 Seguro del retén (izquierda) ×1 · 6 Guardapolvo (izquierda) ×1 · 7 Barra cromada (izquierda) ×1 · 8 Amortiguador (varilla) (izquierda) ×1 · 9 Resorte de rebote (izquierda) ×1 · 10 Aro del pistón (izquierda) ×1 · 11 Cono de tope (izquierda) ×1 · 12 Empaque del allen (izquierda) ×1 · 13 Tornillo allen del fondo (izquierda) ×1 · 14 Resorte de la horquilla (izquierda) ×1 · 15 Empaque del tapón (izquierda) ×1 · 16 Tapón de la barra (izquierda) ×1 · 17 Seguro del tapón (izquierda) ×1 · 18 .DAMPER ASSY. (R) ×1 · 19 Botella derecha ×1 · 20 Retén (derecha) ×1 · 21 Seguro del retén (derecha) ×1 · 22 Guardapolvo (derecha) ×1 · 23 Barra cromada (derecha) ×1 · 24 Amortiguador (varilla) (derecha) ×1 · 25 Resorte de rebote (derecha) ×1 · 26 Aro del pistón (derecha) ×1 · 27 Cono de tope (derecha) ×1 · 28 Empaque del allen (derecha) ×1 · 29 Tornillo allen del fondo (derecha) ×1 · 30 Resorte de la horquilla (derecha) ×1 · 31 Empaque del tapón (derecha) ×1 · 32 Tapón de la barra (derecha) ×1 · 33 Seguro del tapón (derecha) ×1 · 34 Tija inferior ×1 · 35 Guardapolvo de la tija ×1 · 36 Cojinete de abajo de la dirección ×1 · 37 Perno de la tija ×4 · 38 Pista de abajo ×1 · 39 Jaula de bolas de abajo ×1 · 40 Pista de arriba (en el chasis) ×1 · 41 Pista de arriba (en el eje) ×1 · 42 Jaula de bolas de arriba ×1 · 43 Tapa del cojinete de abajo ×1 · 44 Tapa del cojinete de arriba ×1 · 45 Tuerca de la dirección ×3 · 46 Arandela plana de la dirección ×1 · 47 Arandela de traba ×1 · 48 Tapón del eje ×1 · 49 Tapa de abajo de la tija ×1 · 50 Pinza de la manguera del freno (izquierda) ×1 · 51 Tornillo de la pinza (izquierda) ×1 · 52 Pinza de la manguera del freno (derecha) ×1 · 53 Tornillo de la pinza (derecha) ×1
 
-## Grupos
-- **Barra izquierda**: Tapón de la barra (izquierda), Empaque del tapón (izquierda), Seguro del tapón (izquierda), Resorte de la horquilla (izquierda), Barra cromada (izquierda), Guardapolvo (izquierda), Seguro del retén (izquierda), Retén (izquierda), Amortiguador (varilla) (izquierda), Aro del pistón (izquierda), Resorte de rebote (izquierda), Cono de tope (izquierda), Botella izquierda, Pinza de la manguera del freno (izquierda)
-- **Barra derecha**: Tapón de la barra (derecha), Empaque del tapón (derecha), Seguro del tapón (derecha), Resorte de la horquilla (derecha), Barra cromada (derecha), Guardapolvo (derecha), Seguro del retén (derecha), Retén (derecha), Amortiguador (varilla) (derecha), Aro del pistón (derecha), Resorte de rebote (derecha), Cono de tope (derecha), Botella derecha, Pinza de la manguera del freno (derecha)
-- **Tija inferior**: Tija inferior, Tapa de abajo de la tija, Guardapolvo de la tija, Cojinete de abajo de la dirección, Pista de abajo, Jaula de bolas de abajo, Tapa del cojinete de abajo
-- **Cojinetes de arriba**: Pista de arriba (en el chasis), Jaula de bolas de arriba, Pista de arriba (en el eje), Tapa del cojinete de arriba, Tapón del eje
+## Grupos (nombre (id); tornillería aparte)
+- **Barra izquierda** [izq]: Tapón de la barra (izquierda) (16), Empaque del tapón (izquierda) (15), Seguro del tapón (izquierda) (17), Resorte de la horquilla (izquierda) (14), Barra cromada (izquierda) (7), Guardapolvo (izquierda) (6), Seguro del retén (izquierda) (5), Retén (izquierda) (4), Amortiguador (varilla) (izquierda) (8), Aro del pistón (izquierda) (10), Resorte de rebote (izquierda) (9), Cono de tope (izquierda) (11), Botella izquierda (3), Pinza de la manguera del freno (izquierda) (50) · Allen del fondo (13, 12) · Tornillo de la pinza (51)
+- **Barra derecha** [der]: Tapón de la barra (derecha) (32), Empaque del tapón (derecha) (31), Seguro del tapón (derecha) (33), Resorte de la horquilla (derecha) (30), Barra cromada (derecha) (23), Guardapolvo (derecha) (22), Seguro del retén (derecha) (21), Retén (derecha) (20), Amortiguador (varilla) (derecha) (24), Aro del pistón (derecha) (26), Resorte de rebote (derecha) (25), Cono de tope (derecha) (27), Botella derecha (19), Pinza de la manguera del freno (derecha) (52) · Allen del fondo (29, 28) · Tornillo de la pinza (53)
+- **Tija inferior** [tija]: Tija inferior (34), Tapa de abajo de la tija (49), Guardapolvo de la tija (35), Cojinete de abajo de la dirección (36), Pista de abajo (38), Jaula de bolas de abajo (39), Tapa del cojinete de abajo (43) · Pernos de la tija (37)
+- **Cojinetes de arriba** [cojinetes]: Pista de arriba (en el chasis) (40), Jaula de bolas de arriba (42), Pista de arriba (en el eje) (41), Tapa del cojinete de arriba (44), Tapón del eje (48) · Tuercas y arandelas de la dirección (45, 46, 47)
 
 ## Desarme
 1. Barras fuera. Moto en el gato central y calzada bajo el chasis, firme, con la rueda delantera en el aire. Quita la rueda, la pinza del freno y el guardabarros (otras láminas). Suelta las pinzas de la manguera (50).
 2. Tapón. Con la barra aún apretada en la tija, empuja el tapón (16) hacia abajo y saca el seguro del tapón (17); el resorte lo empuja: sujétalo. Afloja los pernos de la tija (37) y saca la barra hacia abajo. Al armar: empaque (15) nuevo.
 3. (heredado)
-4. Tornillo allen del fondo. Suéltalo con la barra cerrada: si el amortiguador (8) gira, sujétalo con la herramienta de taller. Al armar: empaque (12) nuevo, traba roscas y torque del manual de servicio.
+4. Tornillo allen del fondo. Aflójalo. Si el amortiguador (8) gira con él, sujétalo desde arriba con la herramienta de taller (mango en T). Al armar: empaque (12) nuevo, traba roscas y torque del manual de servicio.
 5. Barra y retén. Quita el guardapolvo (6) y el seguro (5), saca el retén (4) con un extractor sin rayar la botella y sube la barra. Al armar: retén nuevo, untado de aceite y metido derecho con su herramienta.
 6. Amortiguador interno. Saca de la barra el amortiguador (8) con su resorte de rebote (9), y del fondo de la botella el cono de tope (11) si se quedó allí. Revisa el aro (10): si está gastado o roto, cámbialo.
 7. Barra derecha. Lo mismo en la botella derecha (19). Lava todo y revisa que las barras estén rectas y sin picaduras. Al armar: mismo aceite y nivel en las dos, barras a la misma altura y pernos de la tija con el torque del manual de servicio.
@@ -95,7 +95,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - arrastra: roto → golpe al extenderse en el amortiguador (8)
   - conecta: 8, 10 · efectos: 0
 - **10 · Aro del pistón (izquierda)** · cambia · taller · RING, PISTON · 1 pieza · también en el kit ref. 2 (barra izquierda completa, B6H-F3102-00) y en el ref. 1 (horquilla completa, B6H-F3100-10) · aprox.: sirve, sintomas, fallas, porque, cuando
-  - que: Un anillo que rodea la cabeza del amortiguador del amortiguador y roza por dentro de la barra.
+  - que: Un anillo que rodea la cabeza del amortiguador y roza por dentro de la barra.
   - sirve: Obliga al aceite a pasar por los orificios del amortiguador: de ahí sale el frenado.
   - porque: (heredado)
   - cuando: (heredado)
@@ -230,7 +230,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - arrastra: roto → golpe al extenderse en el amortiguador derecho (24)
   - conecta: 24, 26 · efectos: 0
 - **26 · Aro del pistón (derecha)** · cambia · taller · RING, PISTON · 1 pieza · también en el kit ref. 18 (barra derecha completa, B6H-F3103-00) y en el ref. 1 (horquilla completa, B6H-F3100-10) · aprox.: sirve, sintomas, fallas, porque, cuando
-  - que: Un anillo que rodea la cabeza del amortiguador del amortiguador y roza por dentro de la barra.
+  - que: Un anillo que rodea la cabeza del amortiguador y roza por dentro de la barra.
   - sirve: Obliga al aceite a pasar por los orificios del amortiguador: de ahí sale el frenado.
   - porque: (heredado)
   - cuando: (heredado)
@@ -505,7 +505,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
 - Aprox.: Aceite de horquilla, torques y ajuste de la dirección: sin dato (manual de servicio).
 
 ## Páginas del manual que aplican (para la mecánica: lee solo estas)
-- `yamaha-nmax-155-2022-B6Y4-manual-propietario.pdf` (112 págs.): págs. del PDF contando desde 1 (Read pages=N; en pymupdf, d[N-1]) 6 (impresa 1-1, 4 piezas), 57 (impresa 7-3, 3 piezas), 70 (impresa 9-9, 3 piezas), 75 (impresa 9-14, 3 piezas), 89 (impresa 9-28, 5 piezas), 109 (impresa 13-1, 4 piezas)
+- `yamaha-nmax-155-2022-B6Y4-manual-propietario.pdf` (manual de propietario, sin torques de chasis ni motor; 112 págs.): págs. del PDF contando desde 1 (Read pages=N; en pymupdf, d[N-1]) 6 (impresa 1-1, 4 piezas), 57 (impresa 7-3, 3 piezas), 70 (impresa 9-9, 3 piezas), 75 (impresa 9-14, 3 piezas), 89 (impresa 9-28, 5 piezas), 109 (impresa 13-1, 4 piezas)
   claves buscadas: abajo, amortiguador, arandela, barra, botella, cojinete, derecha, dirección, empaque, guardapolvo, horquilla, inferior, izquierda, jaula, perno, pinza, pista, pistón, resorte, retén, seguro, tapón, tornillo, tuerca · para más: `buscar_manual.py nmax-bbe4 "palabra,otra" --paginas N-M`
 
 ## Pendientes de la creadora

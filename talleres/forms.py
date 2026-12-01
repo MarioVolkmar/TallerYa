@@ -156,7 +156,7 @@ class PerfilTallerForm(EstiloMixin, forms.ModelForm):
 
     class Meta:
         model = Taller
-        fields = ["descripcion", "nivel_precio", "servicios", "marcas", "foto", "especialidades",
+        fields = ["descripcion", "servicios", "marcas", "foto", "especialidades",
                   "garantia_meses", "compromisos", "multimarca", "latitud", "longitud"]
         labels = {"descripcion": "Descripción corta", "foto": "Foto de portada", "multimarca": "Multimarca"}
         widgets = {

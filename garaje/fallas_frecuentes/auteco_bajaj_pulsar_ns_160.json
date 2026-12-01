@@ -1,0 +1,173 @@
+{
+  "linea": "Auteco Bajaj Pulsar NS 160",
+  "tipo": "calle",
+  "revisado": "2026-11-29",
+  "nota": "Las fallas marcadas como del modelo son reportes de dueños (muchos fuera de Colombia, de la misma moto vendida con otro nombre o en otro mercado); las demás son las usuales del tipo de moto.",
+  "fuentes": {
+    "manual": {
+      "nombre": "Owner's Manual Bajaj Pulsar NS160 BS VI (datos en garaje/intervalos/auteco_bajaj_pulsar_ns_160.json)",
+      "url": ""
+    },
+    "diagnostico": {
+      "nombre": "Diagnóstico guiado de TallerYa (garaje/diagnostico.py): causas usuales por síntoma",
+      "url": ""
+    },
+    "bw-fuga": {
+      "nombre": "BikeWale (India): opinión de un dueño sobre fuga por la tapa de la culata",
+      "url": "https://www.bikewale.com/bajaj-bikes/pulsar-ns-160/reviews/283468/"
+    },
+    "bw-resenas": {
+      "nombre": "BikeWale (India): opiniones de dueños de la Pulsar NS160",
+      "url": "https://www.bikewale.com/bajaj-bikes/pulsar-ns-160/reviews/"
+    }
+  },
+  "fallas": [
+    {
+      "clave": "fuga-aceite-motor",
+      "titulo": "Manchas de aceite en el motor",
+      "sintoma": "Aceite alrededor de la tapa de la culata o goteando por un retén.",
+      "causa": "Entre los reportes de dueños se repiten fugas por el empaque de la tapa de la culata y por retenes.",
+      "gravedad": "cuidado",
+      "que_hacer": "Revisa el nivel, limpia la zona y mira de dónde sale. Si vuelve, pide cambiar el empaque o el retén antes de que baje el aceite.",
+      "tareas": [
+        "aceite"
+      ],
+      "pieza": "motor",
+      "diagnostico": {
+        "s": "fuga",
+        "que": "aceite"
+      },
+      "taller": "Mantenimiento general",
+      "domicilio": "Mantenimiento general",
+      "alcance": "modelo",
+      "fuentes": [
+        "bw-fuga",
+        "bw-resenas"
+      ]
+    },
+    {
+      "clave": "cadena-ruidosa",
+      "titulo": "Cadena que suena o se destensa rápido",
+      "sintoma": "Golpeteo atrás o la cadena vuelve a quedar floja al poco tiempo.",
+      "causa": "Varios reportes de dueños mencionan ruido de cadena, a veces desde las primeras revisiones.",
+      "gravedad": "cuidado",
+      "que_hacer": "Mide la holgura, tensa con la rueda alineada y lubrica. Si sigue, revisa el desgaste de cadena, piñón y corona.",
+      "tareas": [
+        "cadena-lubricar",
+        "kit-arrastre"
+      ],
+      "pieza": "cadena",
+      "diagnostico": {
+        "s": "ruido",
+        "donde": "arrastre"
+      },
+      "taller": "Kit de arrastre",
+      "domicilio": "Kit de arrastre",
+      "alcance": "modelo",
+      "fuentes": [
+        "bw-resenas"
+      ]
+    },
+    {
+      "clave": "arrastre-gastado",
+      "titulo": "Traqueteo de la cadena o tirones al acelerar",
+      "sintoma": "La cadena suena, cuelga o da golpecitos al soltar y dar acelerador.",
+      "causa": "Kit de arrastre gastado por falta de lubricar y tensar; con lluvia, parrillero y lomas se gasta más rápido.",
+      "gravedad": "cuidado",
+      "que_hacer": "Lubrica y tensa ya. Si la corona tiene los dientes en punta, cambia el kit completo.",
+      "tareas": [
+        "cadena-lubricar",
+        "kit-arrastre"
+      ],
+      "pieza": "cadena",
+      "diagnostico": {
+        "s": "ruido",
+        "donde": "arrastre"
+      },
+      "taller": "Kit de arrastre",
+      "domicilio": "Kit de arrastre",
+      "alcance": "tipo",
+      "fuentes": [
+        "diagnostico"
+      ]
+    },
+    {
+      "clave": "freno-tras",
+      "titulo": "El freno de atrás cada vez frena menos",
+      "sintoma": "Tienes que pisar o apretar más para que frene, o chilla al frenar.",
+      "causa": "Pastillas gastadas o líquido de frenos viejo. En las bajadas de Medellín se gastan rápido.",
+      "gravedad": "peligro",
+      "que_hacer": "Revisa el grosor de las pastillas y el nivel del líquido; si están al límite, cámbialas ya.",
+      "tareas": [
+        "pastillas-tras",
+        "liquido-frenos"
+      ],
+      "pieza": "freno_tras",
+      "diagnostico": {
+        "s": "frena_mal",
+        "cual": "tras",
+        "como": "poco"
+      },
+      "taller": "Frenos",
+      "domicilio": "Frenos",
+      "alcance": "tipo",
+      "fuentes": [
+        "diagnostico"
+      ]
+    },
+    {
+      "clave": "valvulas-tic",
+      "titulo": "Un «tic tic» metálico arriba del motor",
+      "sintoma": "Con el motor caliente oyes un golpeteo rápido y parejo que sube con las revoluciones.",
+      "causa": "Válvulas descalibradas: se abren con el uso normal y hay que ajustarlas.",
+      "gravedad": "molestia",
+      "que_hacer": "Pide calibración de válvulas en frío cada 15.000 km, como pide el manual.",
+      "tareas": [
+        "valvulas"
+      ],
+      "pieza": "motor",
+      "diagnostico": {
+        "s": "ruido",
+        "donde": "motor",
+        "tipo": "tic"
+      },
+      "taller": "Mantenimiento general",
+      "domicilio": "Mantenimiento general",
+      "alcance": "tipo",
+      "fuentes": [
+        "manual",
+        "diagnostico"
+      ]
+    }
+  ],
+  "tips": [
+    {
+      "titulo": "El aceite que pide",
+      "texto": "SAE 20W-50. Cada 5.000 km. El manual indio da 10.000 km solo con el aceite 'Bajaj DTS-i 10000' y relleno a los 5.000; con aceite corriente, lo prudente es 5.000 km. Manual de la versión india.",
+      "fuentes": [
+        "manual"
+      ]
+    },
+    {
+      "titulo": "Válvulas",
+      "texto": "Revisar y ajustar en frío, en taller. Cada 15.000 km.",
+      "fuentes": [
+        "manual"
+      ]
+    },
+    {
+      "titulo": "Filtro de aire",
+      "texto": "Cada 20.000 km. Filtro viscoso: se cambia, no se limpia.",
+      "fuentes": [
+        "manual"
+      ]
+    },
+    {
+      "titulo": "Bujía",
+      "texto": "2 bujías; separación 0,7–0,8 mm. Cada 10.000 km. Es limpieza y calibración.",
+      "fuentes": [
+        "manual"
+      ]
+    }
+  ]
+}

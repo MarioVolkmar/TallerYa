@@ -12,7 +12,7 @@
   <p class="etiqueta">Mecánico a domicilio</p>
   <div class="flex flex-wrap items-end justify-between gap-3 mt-3">
     <h1 class="titulo text-4xl md:text-5xl">Tu <span class="text-lava">perfil</span></h1>
-    {% if m.estado == "aprobado" %}<a href="{{ m.get_absolute_url }}" class="boton-seccion" target="_blank" rel="noopener">Ver cómo lo ven los moteros →</a>{% endif %}
+    {% if m.estado == "aprobado" %}<a href="{{ m.get_absolute_url }}" class="enlace-accion" target="_blank" rel="noopener">Ver cómo lo ven los moteros <span aria-hidden="true">→</span></a>{% endif %}
   </div>
   <p class="mt-2"><a href="{% url 'domicilio:resenas' %}" class="pt-enlace">Mis reseñas ({{ n_resenas }})</a></p>
   <p class="text-suave mt-2">Un perfil completo, con foto, zonas claras y trabajos terminados, genera más confianza y más solicitudes.</p>

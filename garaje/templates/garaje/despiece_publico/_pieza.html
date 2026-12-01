@@ -1,0 +1,10 @@
+{# Una pieza de la lista compacta del conjunto: número y nombre; al abrir, su ficha (una a la vez, despiece-conjunto.js) #}
+<li><details class="dc-pieza" data-ref="{{ p.ref }}" id="pieza-{{ p.ref }}">
+  <summary><span class="dp-ref">{{ p.ref }}</span><span class="dc-nombre">{{ p.nombre }}{% if p.cantidad > 1 %} <small>×{{ p.cantidad }}</small>{% endif %}</span>{% if p.guia or p.ayuda %}<span class="dc-mas" aria-hidden="true"></span>{% endif %}</summary>
+  {% if p.guia or p.ayuda %}<div class="dc-ficha">
+    {% if p.guia %}<p>{{ p.guia.que_hace }}</p>{% else %}<p>{{ p.ayuda }}</p>{% endif %}
+    {% if p.guia.cada_cuanto %}<p><strong>Cada cuánto:</strong> {{ p.guia.cada_cuanto }}</p>{% endif %}
+    {% if p.guia.senales %}<p class="dp-sub">Si falla</p><ul>{% for s in p.guia.senales %}<li>{{ s }}</li>{% endfor %}</ul>{% endif %}
+    {% if p.guia.dificultad_texto or p.guia.slug %}<p class="dc-pie">{% if p.guia.dificultad_texto %}<span class="dp-dificultad dp-{{ p.guia.dificultad|default:'taller' }}">{{ p.guia.dificultad_texto }}</span>{% endif %}{% if p.guia.slug %}<a href="{% url 'garaje:despiece_pieza' d.slug p.guia.slug %}" class="enlace-accion" data-dc-mas aria-haspopup="dialog">Ver más <span aria-hidden="true">→</span></a>{% endif %}</p>{% endif %}
+  </div>{% endif %}
+</details></li>

@@ -1,0 +1,1808 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · lámina 3",
+  "titulo": "Válvulas y balancines · Yamaha NMAX 155",
+  "aviso": "Prototipo local. Dibujos propios de TallerYa; números de la lámina 3 del catálogo de partes (NMAX BBE4)."
+ },
+ "visor": {
+  "titulo": "Válvulas y balancines",
+  "sub": "Lámina 3 · 19 piezas"
+ },
+ "textos": {
+  "pestanasAria": "Qué ver de las válvulas",
+  "laminaAria": "Dibujo simplificado, de lado, de la culata de la NMAX 155 en corte: árbol de levas arriba, balancines en sus ejes y válvulas de admisión y escape con sus resortes.",
+  "introFunciona": "Cómo la leva, el balancín y el resorte abren y cierran cada válvula, y qué hace el VVA.",
+  "introCadenas": "Casi todo empieza con la holgura o con aceite viejo.",
+  "introCuando": "Lo que pide el manual para la holgura, y qué mirar."
+ },
+ "pie": "Esquema pedagógico de TallerYa. Holgura, torques y medidas: manual de servicio Yamaha.",
+ "encuadreArmado": [
+  80,
+  60,
+  640,
+  497.8
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 470 700",
+  "vbEscritorio": "0 0 900 440",
+  "pasos": [
+   {
+    "t": "<b>1 · Cerrada.</b> En la compresión la leva no empuja: el [[4|resorte]] tiene la [[1|válvula]] contra su asiento. Entre el [[9|tornillo de ajuste]] y la válvula queda la holgura, un espacio mínimo.",
+    "s": {
+     "leva": 0,
+     "lev": 0,
+     "ang": 0
+    }
+   },
+   {
+    "t": "<b>2 · Abre.</b> El árbol de levas gira a la mitad del cigüeñal. La leva levanta el rodillo del [[8|balancín]], que gira en su [[16|eje]] y empuja la válvula: entra la mezcla y el resorte se comprime.",
+    "s": {
+     "leva": 60,
+     "lev": 3,
+     "levTxt": "3 mm",
+     "ang": 120
+    }
+   },
+   {
+    "t": "<b>3 · Máximo.</b> En la punta de la leva la válvula está del todo abierta. Luego la leva baja y el [[4|resorte]] cierra la válvula; los [[5|seguros]] y el [[6|platillo]] la sostienen.",
+    "s": {
+     "leva": 90,
+     "lev": 6,
+     "levTxt": "6 mm",
+     "ang": 180
+    }
+   },
+   {
+    "t": "<b>4 · VVA.</b> A altas rpm la computadora une el rodillo de la leva alta al [[8|balancín de admisión]]: la válvula abre más y más tiempo. Si el indicador está activado, prende la luz del VVA en el tablero.",
+    "s": {
+     "leva": 90,
+     "lev": 9,
+     "levTxt": "más",
+     "ang": 180,
+     "vva": 1
+    }
+   },
+   {
+    "t": "<b>5 · La holgura.</b> Sin holgura la válvula no cierra y se quema; con mucha, suena tic-tac. Se revisa en frío a los 1.000 km y luego cada 6.000 km o 6 meses, en el taller.",
+    "s": {
+     "leva": 0,
+     "lev": 0,
+     "ang": 0,
+     "hol": "se revisa en frío con galga."
+    }
+   }
+  ]
+ },
+ "fuentes": {
+  "seguro": [
+   "Números, nombres, cantidades y códigos: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 3 «Valve».",
+   "Holgura de válvulas a los 1.000 km y luego cada 6.000 km o 6 meses: manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), pág. 9-2.",
+   "Indicador del VVA (se enciende al pasar a alta velocidad): manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), pág. 6-5."
+  ],
+  "aproximado": [
+   "Dibujo simplificado de lado con las válvulas de pie; forma de los balancines, lugar del rodillo y del eje: proporciones del plano.",
+   "Para qué sirven el resorte del balancín y las placas: plano y práctica de taller (no hay manual de servicio de la NMAX en la carpeta).",
+   "Levantes y ángulos de «Cómo funciona»: aprox., para ilustrar.",
+   "Fallas, síntomas y decisiones: práctica de taller."
+  ],
+  "lista": [
+   "Catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 3.",
+   "Manual del propietario Yamaha NMAX 155 (B6Y4, 2022)."
+  ]
+ },
+ "comun": {
+  "atras": [
+   0.5,
+   -0.32
+  ],
+  "sombra": "url(#v3Sombra)",
+  "colores": {
+   "acero": "url(#v3Acero)",
+   "cromo": "url(#v3Acero)",
+   "rosca": "url(#v3AceroOsc)",
+   "plast": "url(#v3Plast)"
+  }
+ },
+ "lamina": "nmax-fig3",
+ "moto": "nmax-bbe4",
+ "figura": 3,
+ "catalogo": "nmax-bbe4",
+ "intervalos": "yamaha_nmax_155",
+ "arte": "nmax-fig3",
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19"
+ ],
+ "nombres": {
+  "1": "Válvula de admisión",
+  "2": "Válvula de escape",
+  "3": "Retén de válvula",
+  "4": "Resorte de válvula",
+  "5": "Seguros de válvula",
+  "6": "Platillo del resorte",
+  "7": "Asiento del resorte",
+  "8": "Balancín de admisión (VVA)",
+  "9": "Tornillo de ajuste",
+  "10": "Tuerca del tornillo de ajuste",
+  "11": "Resorte del balancín",
+  "12": "Plaquita del eje",
+  "13": "Balancín de escape",
+  "14": "Tornillo de ajuste (escape)",
+  "15": "Tuerca (escape)",
+  "16": "Eje del balancín",
+  "17": "Tornillos allen de la placa",
+  "18": "Placa de los ejes",
+  "19": "Tornillo de la placa"
+ },
+ "ordenChips": [
+  "17",
+  "19",
+  "18",
+  "12",
+  "16",
+  "8",
+  "11",
+  "9",
+  "10",
+  "13",
+  "14",
+  "15",
+  "5",
+  "6",
+  "4",
+  "7",
+  "3",
+  "1",
+  "2"
+ ],
+ "ocultas": [
+  "3",
+  "5",
+  "7",
+  "9",
+  "11",
+  "14",
+  "16"
+ ],
+ "piezas": [
+  {
+   "id": "1",
+   "n": "1",
+   "arte": "arteValvulaAdm",
+   "anc": [
+    220,
+    380
+   ],
+   "et": [
+    -46,
+    0
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "arte": "arteValvulaEsc",
+   "anc": [
+    580,
+    380
+   ],
+   "et": [
+    46,
+    0
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "comun": "reten",
+   "p": {
+    "copias": [
+     [
+      0,
+      0
+     ],
+     [
+      360,
+      0
+     ]
+    ],
+    "r": 7,
+    "ri": 3.5,
+    "ancho": 8,
+    "x": 220,
+    "y": 306,
+    "eje": "vertical"
+   },
+   "anc": [
+    220,
+    306
+   ],
+   "et": [
+    -40,
+    6
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "comun": "arandela",
+   "p": {
+    "copias": [
+     [
+      0,
+      0
+     ],
+     [
+      360,
+      0
+     ]
+    ],
+    "r": 17,
+    "ri": 6,
+    "e": 3,
+    "x": 220,
+    "y": 298,
+    "eje": "vertical"
+   },
+   "anc": [
+    220,
+    298
+   ],
+   "et": [
+    40,
+    8
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "comun": "resorte",
+   "p": {
+    "copias": [
+     [
+      0,
+      0
+     ],
+     [
+      360,
+      0
+     ]
+    ],
+    "r": 15,
+    "largo": 90,
+    "vueltas": 7,
+    "x": 220,
+    "y": 250,
+    "eje": "vertical"
+   },
+   "anc": [
+    220,
+    250
+   ],
+   "et": [
+    -42,
+    0
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "comun": "arandela",
+   "p": {
+    "copias": [
+     [
+      0,
+      0
+     ],
+     [
+      360,
+      0
+     ]
+    ],
+    "r": 16,
+    "ri": 5,
+    "e": 6,
+    "x": 220,
+    "y": 198,
+    "eje": "vertical"
+   },
+   "anc": [
+    220,
+    198
+   ],
+   "et": [
+    42,
+    -4
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "comun": "seguro",
+   "p": {
+    "copias": [
+     [
+      0,
+      0
+     ],
+     [
+      360,
+      0
+     ]
+    ],
+    "r": 6,
+    "x": 220,
+    "y": 202,
+    "eje": "vertical"
+   },
+   "anc": [
+    220,
+    202
+   ],
+   "et": [
+    -40,
+    4
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "13",
+   "n": "13",
+   "arte": "arteBalEsc",
+   "anc": [
+    480,
+    140
+   ],
+   "et": [
+    30,
+    -36
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "arte": "arteBalAdm",
+   "anc": [
+    320,
+    140
+   ],
+   "et": [
+    -62,
+    12
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "11",
+   "n": "11",
+   "comun": "resorte",
+   "p": {
+    "r": 6,
+    "largo": 18,
+    "vueltas": 4,
+    "alambre": 2.4,
+    "x": 330,
+    "y": 178,
+    "eje": "vertical"
+   },
+   "anc": [
+    330,
+    178
+   ],
+   "et": [
+    30,
+    14
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 5,
+    "d": 5,
+    "largo": 16,
+    "x": 220,
+    "y": 160,
+    "eje": "vertical"
+   },
+   "anc": [
+    220,
+    160
+   ],
+   "et": [
+    34,
+    -16
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "comun": "tuerca",
+   "p": {
+    "r": 7,
+    "alto": 5,
+    "x": 220,
+    "y": 170,
+    "eje": "vertical"
+   },
+   "anc": [
+    220,
+    170
+   ],
+   "et": [
+    -36,
+    -4
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "14",
+   "n": "14",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 5,
+    "d": 5,
+    "largo": 16,
+    "x": 580,
+    "y": 160,
+    "eje": "vertical"
+   },
+   "anc": [
+    580,
+    160
+   ],
+   "et": [
+    -34,
+    -16
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "15",
+   "n": "15",
+   "comun": "tuerca",
+   "p": {
+    "r": 7,
+    "alto": 5,
+    "x": 580,
+    "y": 170,
+    "eje": "vertical"
+   },
+   "anc": [
+    580,
+    170
+   ],
+   "et": [
+    36,
+    -4
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "16",
+   "n": "16",
+   "arte": "arteEjes",
+   "anc": [
+    510,
+    128
+   ],
+   "et": [
+    0,
+    30
+   ],
+   "vis": "exp",
+   "oculto": true
+  },
+  {
+   "id": "12",
+   "n": "12",
+   "arte": "artePlaquita",
+   "anc": [
+    290,
+    128
+   ],
+   "et": [
+    -34,
+    8
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "18",
+   "n": "18",
+   "comun": "placa",
+   "p": {
+    "contorno": [
+     [
+      -128,
+      -10
+     ],
+     [
+      128,
+      -10
+     ],
+     [
+      128,
+      10
+     ],
+     [
+      -128,
+      10
+     ]
+    ],
+    "huecos": [
+     [
+      -70,
+      0,
+      4
+     ],
+     [
+      70,
+      0,
+      4
+     ],
+     [
+      0,
+      0,
+      4
+     ]
+    ],
+    "e": 3,
+    "material": "acero",
+    "x": 400,
+    "y": 110
+   },
+   "anc": [
+    400,
+    110
+   ],
+   "et": [
+    0,
+    26
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "17",
+   "n": "17",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 7,
+    "tipo": "allen",
+    "copias": [
+     [
+      0,
+      0
+     ],
+     [
+      140,
+      0
+     ]
+    ],
+    "x": 330,
+    "y": 110
+   },
+   "anc": [
+    330,
+    110
+   ],
+   "et": [
+    -30,
+    -24
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "19",
+   "n": "19",
+   "comun": "tornillo",
+   "p": {
+    "cabeza": 7,
+    "brida": 10,
+    "x": 400,
+    "y": 110
+   },
+   "anc": [
+    400,
+    110
+   ],
+   "et": [
+    28,
+    -24
+   ],
+   "vis": "arm"
+  }
+ ],
+ "pasos": [
+  {
+   "m": {
+    "17": [
+     0,
+     -120
+    ],
+    "19": [
+     0,
+     -150
+    ],
+    "18": [
+     0,
+     -80
+    ]
+   },
+   "t": "<b>Placa (taller).</b> <b>Motor frío</b>, tapa de la culata fuera (fig. 1) y PMS de compresión (fig. 4). Para la holgura basta hasta aquí. Quita los dos [[17|tornillos allen]] y el [[19|tornillo]] y saca la [[18|placa]]. Al armar: tornillos al torque del manual de servicio."
+  },
+  {
+   "m": {
+    "16": [
+     150,
+     -129
+    ],
+    "12": [
+     -146,
+     -122
+    ]
+   },
+   "t": "<b>Ejes (taller).</b> Saca la [[12|plaquita]] y tira de los [[16|ejes]] de los balancines con el martillo deslizante (herramienta especial) enroscado en su punta. Marca cuál es de admisión y cuál de escape. Al armar: aceite de motor en los ejes."
+  },
+  {
+   "m": {
+    "8": [
+     -151,
+     -37
+    ],
+    "9": [
+     -189,
+     -100
+    ],
+    "10": [
+     -160,
+     -60
+    ],
+    "11": [
+     -110,
+     40
+    ],
+    "13": [
+     150,
+     -21
+    ],
+    "14": [
+     170,
+     -100
+    ],
+    "15": [
+     160,
+     -60
+    ]
+   },
+   "t": "<b>Balancines (taller).</b> Saca el [[8|balancín de admisión]] con su [[11|resorte]] y el [[13|de escape]], cada uno con sus tornillos de ajuste ([[9|admisión]], [[14|escape]]) y tuercas ([[10|admisión]], [[15|escape]]). Al armar: aceite en el rodillo y holgura en frío con galga."
+  },
+  {
+   "m": {
+    "5": [
+     -54,
+     -141
+    ],
+    "6": [
+     0,
+     -120
+    ],
+    "4": [
+     0,
+     -40
+    ],
+    "7": [
+     60,
+     30
+    ],
+    "3": [
+     -60,
+     40
+    ],
+    "1": [
+     0,
+     120
+    ],
+    "2": [
+     0,
+     120
+    ]
+   },
+   "t": "<b>Válvulas (taller).</b> Culata y árbol de levas fuera (figs. 2 y 4): comprime el [[4|resorte]] con prensa de válvulas y saca los [[5|seguros]], el [[6|platillo]] y el resorte; luego la [[1|válvula]], el [[3|retén]] y el [[7|asiento]]. Igual las otras tres ([[2|escape]]). Al armar: retén nuevo."
+  }
+ ],
+ "textoArmado": "Armado (de lado, culata en corte; cada válvula tapa a su pareja): la leva empuja el rodillo de cada balancín, el balancín gira en su eje y su tornillo de ajuste abre la válvula; el resorte la cierra.",
+ "fichas": {
+  "1": {
+   "nombre": "Válvula de admisión",
+   "cat": "VALVE, INTAKE · 2 piezas",
+   "que": "Las dos válvulas de acero de cabeza ancha, del lado del cuerpo de aceleración.",
+   "sirve": "Abren para dejar entrar la mezcla de aire y gasolina al cilindro y cierran para la compresión.",
+   "sintomas": [
+    "Mínimo inestable, cuesta prender en frío y falta fuerza.",
+    "Contra explosión en la admisión."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Sin holgura no cierran del todo y el asiento se quema."
+    ],
+    [
+     "desgaste",
+     "Carbón en la cabeza por aceite que pasa por el retén."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Torcida, quemada o con el vástago gastado va nueva y se asienta. Las dos de admisión se revisan juntas.",
+   "dif": "taller",
+   "cuando": "Holgura de válvulas: a los 1.000 km y luego cada 6.000 km o 6 meses, en frío y en el taller.",
+   "arrastra": [
+    "Holgura cerrada → la válvula no asienta → pierde compresión → no prende en frío."
+   ],
+   "conecta": [
+    "4",
+    "8",
+    "3"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ],
+    [
+     "ok",
+     "Holgura de válvulas a los 1.000 km y luego cada 6.000 km o 6 meses: manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), cuadro de mantenimiento (pág. 9-2, fila «Holgura de la válvula»)."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ok",
+    "que": "ok"
+   },
+   "codigo": "BK6-E2111-00"
+  },
+  "2": {
+   "nombre": "Válvula de escape",
+   "cat": "VALVE, EXHAUST · 2 piezas",
+   "que": "Las dos válvulas del lado del escape, de cabeza un poco más chica que las de admisión.",
+   "sirve": "Abren para dejar salir los gases quemados y cierran para la compresión.",
+   "sintomas": [
+    "Mínimo inestable, cuesta prender en frío y falta fuerza.",
+    "Explosiones en el escape al soltar el acelerador."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Sin holgura no cierran y se queman con el calor de los gases."
+    ],
+    [
+     "desgaste",
+     "El asiento se gasta y la holgura se cierra con los kilómetros."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Quemada o torcida va nueva y se asienta; es la que más calor aguanta.",
+   "dif": "taller",
+   "cuando": "Holgura de válvulas: a los 1.000 km y luego cada 6.000 km o 6 meses, en frío y en el taller.",
+   "arrastra": [
+    "Holgura cerrada → la válvula no asienta → los gases la queman → pierde compresión."
+   ],
+   "conecta": [
+    "4",
+    "13",
+    "3"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ],
+    [
+     "ok",
+     "Holgura de válvulas a los 1.000 km y luego cada 6.000 km o 6 meses: manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), cuadro de mantenimiento (pág. 9-2, fila «Holgura de la válvula»)."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ok",
+    "que": "ap"
+   },
+   "codigo": "B3F-E2121-00"
+  },
+  "3": {
+   "nombre": "Retén de válvula",
+   "cat": "SEAL, VALVE STEM · 4 piezas",
+   "que": "Los cuatro retenes de caucho que abrazan el vástago de cada válvula encima de su guía.",
+   "sirve": "No dejan que el aceite de la culata baje por el vástago al cilindro.",
+   "sintomas": [
+    "Humo azul al prender en frío o al soltar el acelerador en bajada.",
+    "Baja el aceite sin goteras."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El caucho se endurece con el calor."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Se cambian siempre que saques las válvulas: no se reutilizan.",
+   "dif": "taller",
+   "cuando": "Cada vez que saques las válvulas.",
+   "arrastra": [
+    "Retén duro → aceite al cilindro → humo azul → carbón en la válvula."
+   ],
+   "conecta": [
+    "1",
+    "2"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "54P-E2119-00"
+  },
+  "4": {
+   "nombre": "Resorte de válvula",
+   "cat": "SPRING, VALVE INNER · 4 piezas",
+   "que": "Los cuatro resortes de acero, uno por válvula, entre el [[7|asiento]] y el [[6|platillo]].",
+   "sirve": "Cierran la válvula con fuerza después de que la leva la abre.",
+   "sintomas": [
+    "Pierde fuerza arriba de rpm.",
+    "Si uno se parte: cuesta prender y la válvula no cierra."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Pierden fuerza con el calor y los kilómetros."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Más corto que el nuevo o torcido va nuevo; se cambian los cuatro juntos. La medida está en el manual de servicio.",
+   "dif": "taller",
+   "cuando": "Cuando saques las válvulas.",
+   "arrastra": [
+    "Resorte cansado → la válvula rebota a altas rpm → pierde fuerza → puede tocar el pistón."
+   ],
+   "conecta": [
+    "5",
+    "6",
+    "7",
+    "1",
+    "2"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "BB8-E2113-01"
+  },
+  "5": {
+   "nombre": "Seguros de válvula",
+   "cat": "LOCK, VALVE SPRING RETAINER · 8 piezas",
+   "que": "Las ocho medias cuñas de acero, dos por válvula, que entran en la ranura del vástago.",
+   "sirve": "Sostienen el [[6|platillo]] en el vástago para que el [[4|resorte]] quede montado.",
+   "sintomas": [
+    "Tic-tac fuerte de repente; si se salen, golpe y el motor se para."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Mal puestos al armar se saltan."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Gastados o con filo van nuevos. Al armar, mira que queden parejos en la ranura.",
+   "dif": "taller",
+   "cuando": "Cuando saques las válvulas.",
+   "arrastra": [
+    "Seguro mal puesto → se suelta la válvula → cae al cilindro → daño grave del motor."
+   ],
+   "conecta": [
+    "6",
+    "4",
+    "1",
+    "2"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "5TL-E2118-00"
+  },
+  "6": {
+   "nombre": "Platillo del resorte",
+   "cat": "RETAINER, VALVE SPRING · 4 piezas",
+   "que": "Los cuatro platillos de acero de arriba del [[4|resorte]], con el hueco cónico de los [[5|seguros]].",
+   "sirve": "Reciben la fuerza del resorte y la pasan a la válvula por los seguros.",
+   "sintomas": [
+    "Tic-tac metálico en la culata, más claro en mínimo."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El cono se gasta y los seguros quedan flojos."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Con el cono gastado va nuevo, con seguros nuevos.",
+   "dif": "taller",
+   "cuando": "Cuando saques las válvulas.",
+   "arrastra": [
+    "Cono gastado → seguros flojos → la válvula se suelta."
+   ],
+   "conecta": [
+    "5",
+    "4"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "2DP-E2117-00"
+  },
+  "7": {
+   "nombre": "Asiento del resorte",
+   "cat": "SEAT, VALVE SPRING 2 · 4 piezas",
+   "que": "Las cuatro arandelas de acero de abajo del [[4|resorte]], apoyadas en la culata.",
+   "sirve": "Protegen la culata de aluminio del roce del resorte.",
+   "sintomas": [
+    "No da síntomas solo."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se marca con el roce del resorte."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Marcada o partida va nueva.",
+   "dif": "taller",
+   "cuando": "Cuando saques las válvulas.",
+   "arrastra": [
+    "Sin asiento → el resorte se come la culata → pierde fuerza."
+   ],
+   "conecta": [
+    "4"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "50C-E2126-00"
+  },
+  "8": {
+   "nombre": "Balancín de admisión (VVA)",
+   "cat": "VALVE ROCKER ARM ASSY · 1 pieza",
+   "que": "El balancín doble de las válvulas de admisión, con dos rodillos y un pasador que, con el VVA, une el de la leva alta al balancín: es la pieza del VVA.",
+   "sirve": "Pasa el empuje de la leva a las dos válvulas de admisión; con el VVA cambia de la leva baja a la alta.",
+   "sintomas": [
+    "Tic-tac metálico en la culata, más claro en mínimo.",
+    "Prende la luz del VVA pero el motor no tira arriba."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El rodillo y su eje se gastan si el aceite está viejo."
+    ],
+    [
+     "maluso",
+     "El pasador del VVA se pega con aceite sucio."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Con el rodillo picado o el pasador pegado va nuevo: viene armado con sus tornillos de ajuste.",
+   "dif": "taller",
+   "cuando": "Holgura de válvulas: a los 1.000 km y luego cada 6.000 km o 6 meses, en frío y en el taller.",
+   "arrastra": [
+    "Aceite viejo → el pasador del VVA se pega → la moto no tira arriba."
+   ],
+   "conecta": [
+    "9",
+    "10",
+    "11",
+    "16",
+    "1"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ],
+    [
+     "ok",
+     "Holgura de válvulas a los 1.000 km y luego cada 6.000 km o 6 meses: manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), cuadro de mantenimiento (pág. 9-2, fila «Holgura de la válvula»)."
+    ],
+    [
+     "ok",
+     "El indicador del VVA se enciende cuando el sistema pasa a alta velocidad: manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), pág. 6-5."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ok",
+    "que": "ap"
+   },
+   "codigo": "2DP-E2150-01"
+  },
+  "9": {
+   "nombre": "Tornillo de ajuste",
+   "cat": "SCREW, VALVE ADJUSTING · 2 piezas",
+   "que": "Los dos tornillos con ranura del [[8|balancín de admisión]], que tocan la punta de cada válvula de admisión.",
+   "sirve": "Con ellos se ajusta la holgura de las válvulas.",
+   "sintomas": [
+    "Tic-tac metálico en la culata, más claro en mínimo."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "La punta se gasta y la holgura se abre."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Con la punta gastada va nuevo, con su tuerca.",
+   "dif": "taller",
+   "cuando": "Holgura de válvulas: a los 1.000 km y luego cada 6.000 km o 6 meses, en frío y en el taller.",
+   "arrastra": [
+    "Punta gastada → holgura grande → tic-tac."
+   ],
+   "conecta": [
+    "10",
+    "8",
+    "1"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ],
+    [
+     "ok",
+     "Holgura de válvulas a los 1.000 km y luego cada 6.000 km o 6 meses: manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), cuadro de mantenimiento (pág. 9-2, fila «Holgura de la válvula»)."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ok",
+    "que": "ok"
+   },
+   "codigo": "33S-E2159-01"
+  },
+  "10": {
+   "nombre": "Tuerca del tornillo de ajuste",
+   "cat": "NUT · 2 piezas",
+   "que": "Las tuercas que frenan cada [[9|tornillo de ajuste]] en su balancín.",
+   "sirve": "Dejan fija la holgura después de ajustarla.",
+   "sintomas": [
+    "Tic-tac metálico en la culata, más claro en mínimo."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Floja, el tornillo se corre y la holgura cambia."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutiliza si la rosca está sana; apriétala sosteniendo el tornillo para que no se mueva la holgura.",
+   "dif": "taller",
+   "cuando": "Holgura de válvulas: a los 1.000 km y luego cada 6.000 km o 6 meses, en frío y en el taller.",
+   "arrastra": [
+    "Tuerca floja → la holgura cambia → tic-tac o válvula sin cerrar."
+   ],
+   "conecta": [
+    "9"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ],
+    [
+     "ok",
+     "Holgura de válvulas a los 1.000 km y luego cada 6.000 km o 6 meses: manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), cuadro de mantenimiento (pág. 9-2, fila «Holgura de la válvula»)."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ok",
+    "que": "ok"
+   },
+   "codigo": "90170-05803"
+  },
+  "11": {
+   "nombre": "Resorte del balancín",
+   "cat": "SPRING, COIL · 1 pieza",
+   "que": "El resorte de torsión chico del [[8|balancín de admisión]].",
+   "sirve": "Mantiene el rodillo de la leva alta contra su leva cuando el VVA no la usa.",
+   "sintomas": [
+    "Ruido en la culata en mínimo."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Pierde fuerza o se parte."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Partido o flojo va nuevo.",
+   "dif": "taller",
+   "cuando": "Cuando saques el balancín.",
+   "arrastra": [
+    "Resorte partido → el rodillo golpea la leva → ruido."
+   ],
+   "conecta": [
+    "8"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ap"
+   },
+   "codigo": "BB8-E2226-00"
+  },
+  "12": {
+   "nombre": "Plaquita del eje",
+   "cat": "PLATE · 1 pieza",
+   "que": "La plaquita de acero de la punta del eje del balancín de admisión.",
+   "sirve": "Frena el [[16|eje]] para que no gire ni se salga.",
+   "sintomas": [
+    "No da síntomas sola."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se pierde al desarmar."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutiliza si no está doblada.",
+   "dif": "taller",
+   "cuando": "Cuando saques los ejes.",
+   "arrastra": [
+    "Plaquita fuera → el eje se corre → el balancín roza."
+   ],
+   "conecta": [
+    "16"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ap"
+   },
+   "codigo": "2DP-E2279-00"
+  },
+  "13": {
+   "nombre": "Balancín de escape",
+   "cat": "VALVE ROCKER ARM ASSY 2 · 1 pieza",
+   "que": "El balancín de las dos válvulas de escape, con un rodillo.",
+   "sirve": "Pasa el empuje de la leva de escape a las dos válvulas de escape.",
+   "sintomas": [
+    "Tic-tac metálico en la culata, más claro en mínimo."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "El rodillo se gasta con aceite viejo."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Con el rodillo picado o juego en el eje va nuevo, con sus tornillos de ajuste.",
+   "dif": "taller",
+   "cuando": "Holgura de válvulas: a los 1.000 km y luego cada 6.000 km o 6 meses, en frío y en el taller.",
+   "arrastra": [
+    "Rodillo gastado → ruido → la holgura cambia."
+   ],
+   "conecta": [
+    "14",
+    "15",
+    "16",
+    "2"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ],
+    [
+     "ok",
+     "Holgura de válvulas a los 1.000 km y luego cada 6.000 km o 6 meses: manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), cuadro de mantenimiento (pág. 9-2, fila «Holgura de la válvula»)."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ok",
+    "que": "ok"
+   },
+   "codigo": "B6H-E2160-01"
+  },
+  "14": {
+   "nombre": "Tornillo de ajuste (escape)",
+   "cat": "SCREW, VALVE ADJUSTING · 2 piezas",
+   "que": "Los tornillos con ranura del [[13|balancín de escape]], que tocan la punta de las válvulas de escape.",
+   "sirve": "Con ellos se ajusta la holgura de las válvulas de escape.",
+   "sintomas": [
+    "Tic-tac metálico en la culata, más claro en mínimo."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "La punta se gasta."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Con la punta gastada va nuevo, con su tuerca.",
+   "dif": "taller",
+   "cuando": "Holgura de válvulas: a los 1.000 km y luego cada 6.000 km o 6 meses, en frío y en el taller.",
+   "arrastra": [
+    "Holgura cerrada → la válvula de escape no asienta → se quema."
+   ],
+   "conecta": [
+    "15",
+    "13"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ],
+    [
+     "ok",
+     "Holgura de válvulas a los 1.000 km y luego cada 6.000 km o 6 meses: manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), cuadro de mantenimiento (pág. 9-2, fila «Holgura de la válvula»)."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ok",
+    "que": "ok"
+   },
+   "codigo": "33S-E2159-01"
+  },
+  "15": {
+   "nombre": "Tuerca (escape)",
+   "cat": "NUT · 2 piezas",
+   "que": "Las tuercas que frenan los [[14|tornillos de ajuste]] del balancín de escape.",
+   "sirve": "Dejan fija la holgura.",
+   "sintomas": [
+    "Tic-tac metálico en la culata, más claro en mínimo."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Floja, la holgura cambia."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutiliza con la rosca sana; apriétala sosteniendo el tornillo.",
+   "dif": "taller",
+   "cuando": "Holgura de válvulas: a los 1.000 km y luego cada 6.000 km o 6 meses, en frío y en el taller.",
+   "arrastra": [
+    "Tuerca floja → holgura que cambia → ruido."
+   ],
+   "conecta": [
+    "14"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ],
+    [
+     "ok",
+     "Holgura de válvulas a los 1.000 km y luego cada 6.000 km o 6 meses: manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), cuadro de mantenimiento (pág. 9-2, fila «Holgura de la válvula»)."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ok",
+    "que": "ok"
+   },
+   "codigo": "90170-05803"
+  },
+  "16": {
+   "nombre": "Eje del balancín",
+   "cat": "SHAFT, ROCKER 2 · 2 piezas",
+   "que": "Los dos ejes de acero en los que giran los balancines, uno de admisión y otro de escape.",
+   "sirve": "Sostienen cada balancín para que gire alineado con su leva.",
+   "sintomas": [
+    "Tic-tac metálico en la culata, más claro en mínimo."
+   ],
+   "fallas": [
+    [
+     "desgaste",
+     "Se gastan donde gira el balancín si el aceite está viejo."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Con marcas o juego con el balancín va nuevo.",
+   "dif": "taller",
+   "cuando": "Cuando saques los balancines.",
+   "arrastra": [
+    "Eje gastado → balancín con juego → tic-tac."
+   ],
+   "conecta": [
+    "8",
+    "13",
+    "12",
+    "18"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "B65-E2156-00"
+  },
+  "17": {
+   "nombre": "Tornillos allen de la placa",
+   "cat": "BOLT, HEXAGON SOCKET HEAD · 2 piezas",
+   "que": "Los dos tornillos de cabeza allen de la [[18|placa]].",
+   "sirve": "Sujetan la placa a la culata.",
+   "sintomas": [
+    "No da síntomas solos."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "La cabeza allen se barre con una llave gastada."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutilizan; al torque del manual de servicio.",
+   "dif": "taller",
+   "cuando": "Cuando saques la placa.",
+   "arrastra": [
+    "Tornillo flojo → la placa se mueve → los ejes se corren."
+   ],
+   "conecta": [
+    "18"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "91312-05016"
+  },
+  "18": {
+   "nombre": "Placa de los ejes",
+   "cat": "PLATE · 1 pieza",
+   "que": "La placa de acero que va sobre las puntas de los ejes de los balancines.",
+   "sirve": "Sostiene los [[16|ejes]] en su sitio.",
+   "sintomas": [
+    "No da síntomas sola."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Se dobla si se aprieta disparejo."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutiliza si está derecha.",
+   "dif": "taller",
+   "cuando": "Cuando saques los balancines.",
+   "arrastra": [
+    "Placa floja → ejes que se corren → el balancín roza."
+   ],
+   "conecta": [
+    "17",
+    "19",
+    "16"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ap"
+   },
+   "codigo": "2DP-E111F-00"
+  },
+  "19": {
+   "nombre": "Tornillo de la placa",
+   "cat": "BOLT, FLANGE DEEP RECESS · 1 pieza",
+   "que": "El tornillo con brida del centro de la [[18|placa]].",
+   "sirve": "Sujeta la placa a la culata junto con los allen.",
+   "sintomas": [
+    "No da síntomas solo."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Pasado de torque barre la rosca de la culata."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Se reutiliza; al torque del manual de servicio.",
+   "dif": "taller",
+   "cuando": "Cuando saques la placa.",
+   "arrastra": [
+    "Rosca barrida → la placa no aprieta → los ejes se corren."
+   ],
+   "conecta": [
+    "18"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre y cantidad: catálogo nmax-bbe4, fig. 3."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ok"
+   },
+   "codigo": "95E32-06014"
+  }
+ },
+ "cadenas": [
+  {
+   "t": "Holgura sin revisar",
+   "p": [
+    [
+     "9",
+     "La holgura se cierra con los kilómetros."
+    ],
+    [
+     "2",
+     "La válvula de escape no asienta y se quema."
+    ],
+    [
+     "2",
+     "Se pierde compresión: cuesta prender en frío."
+    ]
+   ]
+  },
+  {
+   "t": "Aceite viejo",
+   "p": [
+    [
+     "16",
+     "Los ejes de los balancines se gastan."
+    ],
+    [
+     "8",
+     "El pasador del VVA se pega y el rodillo se pica."
+    ],
+    [
+     "9",
+     "La holgura cambia y suena tic-tac."
+    ]
+   ]
+  },
+  {
+   "t": "Retén de válvula duro",
+   "p": [
+    [
+     "3",
+     "El retén deja bajar aceite por el vástago."
+    ],
+    [
+     "1",
+     "Se hace carbón en la cabeza de la válvula."
+    ],
+    [
+     "2",
+     "El carbón también se pega en las de escape y no las deja asentar: menos compresión y fuerza."
+    ]
+   ]
+  }
+ ],
+ "cuando": [
+  {
+   "que": "Holgura de válvulas",
+   "cuando": "Revisar y ajustar en frío a los <b>1.000 km</b> y luego cada <b>6.000 km</b> o <b>6 meses</b> (en el taller).",
+   "fuente": "Manual del propietario Yamaha NM-X 2022 B6Y4 (B6Y-F8199-S0), Yamaha Motor Argentina, cuadro general de mantenimiento (pág. 9-2 a 9-6; cada columna es 'X km o N meses'), fila 'Holgura de las válvulas' (marca en todas las columnas); consultado el 14-nov-2026 <span class=\"esq-s-ok\">Seguro</span>",
+   "tarea": "valvulas"
+  },
+  {
+   "que": "Retenes de válvula",
+   "cuando": "Cada vez que saques las válvulas, nuevos.",
+   "fuente": "Práctica de taller; no hay manual de servicio de la NMAX en la carpeta <span class=\"esq-s-ap\">Aproximado</span>"
+  }
+ ],
+ "sujeta": {
+  "17": [
+   "18"
+  ],
+  "19": [
+   "18"
+  ],
+  "18": [
+   "16",
+   "12"
+  ],
+  "12": [
+   "16"
+  ],
+  "16": [
+   "8",
+   "13"
+  ],
+  "8": [
+   "9",
+   "10",
+   "11"
+  ],
+  "13": [
+   "14",
+   "15"
+  ],
+  "5": [
+   "6",
+   "4",
+   "7",
+   "1",
+   "2",
+   "3"
+  ]
+ },
+ "v2": {
+  "grupos": [
+   {
+    "id": "placa",
+    "nombre": "Placa y ejes de los balancines",
+    "corto": "Placa y ejes",
+    "piezas": [
+     "18",
+     "16",
+     "12"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillos allen de la placa",
+      "corto": "Allen",
+      "ids": [
+       "17"
+      ],
+      "cant": 2
+     },
+     {
+      "nombre": "Tornillo de la placa",
+      "corto": "Tornillo",
+      "ids": [
+       "19"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     0,
+     1
+    ],
+    "marca": [
+     400,
+     88
+    ]
+   },
+   {
+    "id": "bal-adm",
+    "nombre": "Balancín de admisión (VVA)",
+    "corto": "Bal. admisión",
+    "piezas": [
+     "8",
+     "9",
+     "10",
+     "11"
+    ],
+    "torn": [],
+    "pasos": [
+     2
+    ],
+    "marca": [
+     262,
+     112
+    ]
+   },
+   {
+    "id": "bal-esc",
+    "nombre": "Balancín de escape",
+    "corto": "Bal. escape",
+    "piezas": [
+     "13",
+     "14",
+     "15"
+    ],
+    "torn": [],
+    "pasos": [
+     2
+    ],
+    "marca": [
+     538,
+     112
+    ]
+   },
+   {
+    "id": "valvulas",
+    "nombre": "Válvulas y resortes",
+    "corto": "Válvulas",
+    "piezas": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "torn": [],
+    "pasos": [
+     3
+    ],
+    "marca": [
+     400,
+     300
+    ]
+   }
+  ],
+  "con3d": [],
+  "toqueExtra": [],
+  "inicio": "Piezas de las válvulas"
+ },
+ "contexto": [
+  {
+   "arte": "arteCtx",
+   "alPrincipio": true
+  }
+ ],
+ "pendientes": [
+  "Holgura en mm, torques de la placa y de las tuercas de ajuste, largo libre del resorte y límites de vástago y guía: manual de servicio.",
+  "Cómo salen los ejes (martillo deslizante) y a qué rpm cambia el VVA: confirmar con el manual de servicio.",
+  "3D: ninguno por ahora (la válvula sería candidata a `torno`).",
+  "Resorte 11: en el plano es de torsión, junto al eje del balancín; el dibujo lo pinta como espiral (la ficha ya lo dice). Redibujarlo de torsión si se retoca el arte."
+ ]
+}

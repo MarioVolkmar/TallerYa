@@ -767,6 +767,9 @@ class RegistroServicio(models.Model):
     # Si lo registró el taller desde su panel (cita, código o placa): el servicio completo con foto y tareas.
     servicio_taller = models.ForeignKey("ServicioTaller", on_delete=models.SET_NULL, null=True, blank=True,
                                         editable=False, related_name="registros")
+    # Cómo se usaba la moto cuando se hizo el servicio (copia de Moto.perfil_uso al guardarlo): el intervalo real por uso
+    # (garaje/intervalo_real.py) no debe cambiar si el dueño cambia el uso después.
+    perfil_uso = models.CharField(max_length=12, blank=True, editable=False)
     creado = models.DateTimeField(auto_now_add=True)
 
     class Meta:
@@ -778,6 +781,13 @@ class RegistroServicio(models.Model):
 
     def __str__(self):
         return f"{self.moto} · {self.fecha:%d/%m/%Y} · {self.servicios[:40]}"
+
+    def save(self, *args, **kwargs):
+        if not self.perfil_uso and self.moto_id:
+            self.perfil_uso = self.moto.perfil_uso or ""
+            if kwargs.get("update_fields") is not None:
+                kwargs["update_fields"] = {*kwargs["update_fields"], "perfil_uso"}
+        super().save(*args, **kwargs)
 
     @property
     def estado_verificacion(self):
@@ -791,6 +801,27 @@ class RegistroServicio(models.Model):
         if self.mecanico:
             return f"Mecánico a domicilio: {self.mecanico.nombre}"
         return self.taller_otro
+
+
+class IntervaloReal(models.Model):
+    """Caché del intervalo real (garaje/intervalo_real.py): cada cuántos km se hace de verdad una tarea en una línea y un
+    uso, según servicios verificados con PIN. Solo cifras agregadas y anónimas (Ley 1581): sin motos, dueños ni talleres,
+    y nunca un grupo de menos de MIN_CASOS motos. Lo llena el comando calcular_intervalos_reales; nunca una visita."""
+    linea = models.ForeignKey(LineaMoto, on_delete=models.CASCADE, related_name="+")
+    # Valor de Moto.perfil_uso, "" (uso no indicado) o "*" (todos los usos de la línea juntos)
+    perfil_uso = models.CharField(max_length=12, blank=True)
+    tarea = models.ForeignKey(TareaMantenimiento, on_delete=models.CASCADE, related_name="+")
+    intervalo_km = models.PositiveIntegerField()
+    casos = models.PositiveIntegerField(help_text="Motos distintas que entran en la cuenta")
+    calculado = models.DateTimeField(auto_now=True)
+
+    class Meta:
+        unique_together = [("linea", "perfil_uso", "tarea")]
+        verbose_name = "intervalo real"
+        verbose_name_plural = "intervalos reales"
+
+    def __str__(self):
+        return f"{self.linea} · {self.perfil_uso or 'sin uso'} · {self.tarea}: {self.intervalo_km} km ({self.casos})"
 
 
 class CodigoServicio(models.Model):

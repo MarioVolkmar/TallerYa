@@ -10,7 +10,7 @@
       <h1 class="titulo text-3xl md:text-4xl">{{ nombre }}</h1>
       <p class="fo-integrante-sub">
         {% if integrante.taller %}<span class="insignia {% if integrante.taller.verificado %}insignia-verificado{% else %}insignia-lava{% endif %}">{% if integrante.taller.verificado %}✔ Taller verificado{% else %}Taller{% endif %}</span>
-        <a href="{{ integrante.taller.get_absolute_url }}" class="fo-integrante-ficha">Ver ficha del taller →</a>{% endif %}
+        <a href="{{ integrante.taller.get_absolute_url }}" class="fo-integrante-ficha enlace-accion">Ver ficha del taller <span aria-hidden="true">→</span></a>{% endif %}
         <span>Participa desde {{ desde|date:"F \d\e Y"|lower }}</span>
       </p>
     </div>

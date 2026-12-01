@@ -33,6 +33,7 @@
         <span class="enviar-etiqueta">Cuéntale más (opcional)</span>
         <textarea name="nota" rows="3" maxlength="{{ max_nota }}" placeholder="Ej: suena al frenar en bajada, desde hace una semana" data-contador="nota-cuenta">{{ nota }}</textarea>
         <span class="text-xs text-suave"><span id="nota-cuenta">{{ nota|length }}</span>/{{ max_nota }} caracteres. Solo texto; no pongas teléfono ni placa.</span>
+        {% if nota_de_descripcion %}<span class="diag-enviar-desc">Es lo que escribiste en «Describe la falla»: se comparte con quien elijas.</span>{% endif %}
       </label>
     </div>
 

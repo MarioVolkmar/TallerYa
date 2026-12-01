@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "C:\dev\TallerYa\informes_noche\piloto-esquema\motor\medir_lamina.py", line 855, in <module>
+    main()
+    ~~~~^^
+  File "C:\dev\TallerYa\informes_noche\piloto-esquema\motor\medir_lamina.py", line 828, in main
+    N, falla, bloq, base_n = (notas_v2 if modelo == "v2" else notas)(R)
+                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\dev\TallerYa\informes_noche\piloto-esquema\motor\medir_lamina.py", line 647, in notas
+    tq = {w: R[w]["toques"] for w in R}
+             ~~~~^^^^^^^^^^
+KeyError: 'toques'

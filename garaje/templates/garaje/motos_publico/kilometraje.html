@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% load seo humanize pleg static %}
+{% block title %}{{ seo_titulo }}{% endblock %}
+{% block seo %}{% seo titulo=seo_titulo descripcion=seo_desc tipo="article" %}{% endblock %}
+{% block content %}
+{% include "parciales/volver.html" with url=linea.url_publica texto=moto clase="mt-8" %}
+<article class="dp max-w-5xl mx-auto mt-6">
+  <p class="etiqueta">Guía de mantenimiento</p>
+  <h1 class="titulo text-3xl md:text-5xl mt-3">Mantenimiento por kilometraje: <span class="text-lava">{{ moto }}</span></h1>
+  <p class="dp-texto">Según el manual: lo que llegue primero, km o fecha.</p>
+
+  {# Próximo mantenimiento: el JS (guia-km.js) elige el hito según los km; sin JS se ve el primero y la línea enlaza a cada uno #}
+  <section class="km-prox papel" aria-labelledby="km-prox-t" data-km>
+    <div class="km-pregunta" data-km-pregunta hidden>
+      <label for="km-actual" class="campo-label">¿Cuántos km tiene?</label>
+      <div class="km-entrada">
+        <input id="km-actual" class="campo" type="number" inputmode="numeric" min="0" step="500" placeholder="Ej: 8500" autocomplete="off">
+        {% for k in rapidos %}<button type="button" class="boton-suave" data-km-rapido="{{ k }}">{{ k|intcomma }}</button>{% endfor %}
+      </div>
+    </div>
+    <h2 class="dp-marca-titulo" id="km-prox-t">Próximo mantenimiento</h2>
+    {% for p in pasos %}
+    <div class="km-paso" id="km-{{ p.km }}" data-km-paso="{{ p.km }}"{% if not forloop.first %} hidden{% endif %}>
+      <p class="km-a">A los <strong>{{ p.km|intcomma }} km</strong></p>
+      <ul class="km-fichas">{% for t in p.lista %}<li><a href="{{ t.url }}">{{ t.verbo|capfirst }} {{ t.objeto }}</a></li>{% endfor %}</ul>
+      {% if p.sig %}<p class="km-despues">Después: {{ p.sig.0|intcomma }} km · {% for t in p.sig.1 %}{{ t.corto }}{% if not forloop.last %}, {% endif %}{% endfor %}</p>{% endif %}
+    </div>
+    {% endfor %}
+    <ol class="km-carril" aria-label="Kilometrajes">
+      {% for p in pasos %}<li><a href="#km-{{ p.km }}" data-km-ir="{{ p.km }}"{% if forloop.first %} aria-current="step"{% endif %}><span class="km-punto"></span>{{ p.km|intcomma }}</a></li>{% endfor %}
+    </ol>
+    {% if seguido %}<p class="km-siempre"><strong>Muy seguido:</strong> {% for t in seguido %}<a href="{{ t.url }}">{{ t.corto }}</a> ({{ t.km|intcomma }} km){% if not forloop.last %} · {% endif %}{% endfor %}</p>{% endif %}
+  </section>
+
+  {% pleg "km-cada" numero="01" titulo="Cada cuánto" dato=esencial|length|cuenta:"trabajo,trabajos" id="cada-cuanto" clase="papel p-5 md:p-6 mt-4 scroll-mt-24" tam="text-xl md:text-2xl" cerrada=1 %}
+  <ul class="km-tabla">
+    {% for t in esencial %}
+    <li><a class="km-fila" href="{{ t.url }}">
+      <span class="km-que">{{ t.verbo|capfirst }} {{ t.objeto }}</span>
+      <span class="km-cuando">{{ t.texto }}{% if t.aproximado %} <span class="km-aprox">Aproximado</span>{% endif %}</span>
+      <span class="km-ir" aria-hidden="true">›</span>
+    </a></li>
+    {% endfor %}
+  </ul>
+  {% include "garaje/motos_publico/_costos.html" %}
+  {% endpleg %}
+
+  {% if fallas %}
+  {% pleg "km-fallas" numero="02" titulo="Fallas a vigilar" dato=fallas|length|cuenta:"falla,fallas" id="fallas" clase="papel p-5 md:p-6 mt-4 scroll-mt-24" tam="text-xl md:text-2xl" cerrada=1 %}
+  <ul class="dp-lista">{% for f in fallas %}<li><a href="{{ f.url }}">{{ f.titulo }}<small>{{ f.nivel_texto }} · {{ f.sintoma|truncatechars:110 }}</small></a></li>{% endfor %}</ul>
+  {% endpleg %}
+  {% endif %}
+
+  {% include "garaje/motos_publico/_aprende.html" %}
+
+  <aside class="dp-cta mb-12">
+    <p><strong>¿Te avisamos?</strong> Agrega tu {{ linea.nombre }} y te decimos qué toca.</p>
+    <a href="{% url 'garaje:agregar' %}" class="btn btn-lava text-xs px-6 py-3">Agregar mi moto</a>
+    <a class="dp-moto" href="{% url 'talleres:directorio' %}?marca={{ linea.marca_id }}">Talleres {{ linea.marca }}</a>
+    {% if despiece %}<a class="dp-moto" href="{{ despiece.url_publica }}">Despiece de la {{ moto }}</a>{% endif %}
+  </aside>
+</article>
+<script src="{% static 'garaje/js/guia-km.js' %}" defer></script>
+{{ ld }}
+{% endblock %}

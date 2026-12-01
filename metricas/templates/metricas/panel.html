@@ -44,6 +44,16 @@
   {% include "metricas/_barras.html" with titulo="Funciones menos usadas · candidatas a sobrar" filas=menos_eventos vacio="—" %}
 </div>
 
+{% if describe_falla.filas %}
+<section class="mt-caja" aria-labelledby="mt-t-dlf">
+  <h2 class="cs-h3" id="mt-t-dlf">Diagnóstico por camino</h2>
+  <div class="cs-tabla-caja" tabindex="0" role="region" aria-labelledby="mt-t-dlf"><table class="cs-tabla">
+    <thead><tr><th scope="col">Camino</th><th scope="col">Consultas</th><th scope="col">Sin resultado</th><th scope="col">A la ficha</th><th scope="col">Al taller</th><th scope="col">Siguieron</th></tr></thead>
+    <tbody>{% for f in describe_falla.filas %}<tr><th scope="row">{{ f.camino }}</th><td>{{ f.busquedas }}</td><td>{{ f.vacias }}</td><td>{{ f.ficha }}</td><td>{{ f.taller }}</td><td>{{ f.tasa }} %</td></tr>{% endfor %}</tbody>
+  </table></div>
+  <p class="text-sm text-suave mt-2">En la IA, «Sin resultado» son las explicaciones que no llegaron y sus clics también cuentan en su buscador. En el árbol, «Siguieron» son quienes pasaron al taller.</p>
+</section>
+{% endif %}
 <section class="mt-caja" aria-labelledby="mt-t-emb">
   <h2 class="cs-h3" id="mt-t-emb">Embudos</h2>
   <div class="mt-rejilla mt-rejilla-2">

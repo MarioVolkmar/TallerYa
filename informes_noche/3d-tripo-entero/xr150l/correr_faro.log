@@ -1,0 +1,24 @@
+rueda tras: eje [-0.6745, 0.3039] R 0.300  restos fuera del nodo que gira: 0 tri (fijo)
+rueda del: disco de revolución 0.82 -> gira
+rueda del: eje [0.6736, 0.3035] R 0.306  restos fuera del nodo que gira: 0 tri (fijo)
+  recorte mica: y = 0.014·z + 1.052 (33/50 columnas); contorno no; huecos a mica 0 tri
+C:\dev\TallerYa\garaje/static/garaje/modelos/xr150l_tripo1.glb: 1.080 MB, 79548 tri, 34 nodos
+C:\dev\TallerYa\garaje/static/garaje/modelos/xr150l_tripo1.glb: 0.935 MB, 67679 tri, 34 nodos
+escala 1.0028 ejes {'tras': [-0.6745, 0.3039], 'del': [0.6736, 0.3035]} nodos 34
+rueda del: talón llanta r=0.203  pestaña rin r=0.209  hueco -6 mm  rin descentrado 2.2 mm
+rueda del: borde de la llanta 0.303-0.309 (redondez 6.1 mm)  vértices fuera del radio 0
+rueda del: eje real inclinado 0.03° respecto a z
+rueda del: caucho.llanta_del de revolución 0.90
+rueda del: rin.rin_del de revolución 0.27
+rueda del: metal.disco_del de revolución 0.83
+rueda tras: talón llanta r=0.199  pestaña rin r=0.200  hueco -1 mm  rin descentrado 0.5 mm
+rueda tras: borde de la llanta 0.299-0.302 (redondez 3.9 mm)  vértices fuera del radio 0
+rueda tras: eje real inclinado 0.01° respecto a z
+rueda tras: caucho.llanta_tras de revolución 0.89
+rueda tras: rin.rin_tras de revolución 0.50
+gltf-transform validate: sin errores
+xr150l_tripo1.glb: 0.94 MB, 67679 triángulos, 34 nodos, luces {'faro': 2, 'stop': 1, 'direccional': 4}
+FALLA: rueda del: rin.rin_del gira pero no es de revolución (0.27): hueco o bulto que da vueltas; dejarlo fijo
+FALLA: rueda tras: rin.rin_tras gira pero no es de revolución (0.50): hueco o bulto que da vueltas; dejarlo fijo
+REVISIÓN CON 2 FALLAS
+resumen: C:\dev\TallerYa\informes_noche/3d-tripo-entero/xr150l\resumen.png | revisión: CON FALLAS
