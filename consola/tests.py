@@ -71,7 +71,7 @@ class LayoutTests(Base):
     def test_seccion_en_la_url_y_titulo(self):
         r = self.client.get(INICIO + "?seccion=bitacora")
         self.assertContains(r, "<title>Bitácora · Consola</title>", html=False)
-        self.assertContains(r, 'href="?seccion=bitacora" class="cs-nav-item"\n         aria-current="page"', html=False)
+        self.assertContains(r, 'href="?seccion=bitacora" class="cs-nav-item" aria-current="page"', html=False)
         self.assertContains(self.client.get(INICIO), "<title>Usuarios · Consola</title>", html=False)
 
     def test_seccion_desconocida_404_y_planificada_muestra_proximamente(self):

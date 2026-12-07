@@ -10,20 +10,22 @@
       <span class="cs-proto-dato"><strong>{{ vigente.cuentas.criticos }}</strong> críticos</span>
       <span class="cs-proto-dato"><strong>{{ vigente.cuentas.fotos }}</strong> con foto obligatoria</span>
     </div>
-    <p class="cs-sub cs-proto-nota">Cada inspección guarda la versión con la que se hizo: publicar no cambia las ya empezadas.</p>
+    <p class="cs-proto-nota">{% icono "reloj" 14 %}Las inspecciones ya empezadas conservan su versión.</p>
   </div>
   <div class="cs-proto-botones">
     <a class="cs-btn cs-btn-sec" href="{% url 'inspecciones:protocolo_pdf_version' vigente.version %}" target="_blank" rel="noopener">Descargar PDF</a>
     <button type="button" class="cs-btn cs-btn-sec" data-copiar="{{ enlace }}">{% icono "enlace" 16 %}Copiar enlace para el perito</button>
     <a class="cs-btn cs-btn-sec" href="{{ whatsapp }}" target="_blank" rel="noopener noreferrer">Enviar por WhatsApp</a>
   </div>
-  <p class="cs-sub cs-proto-nota">El enlace abre el PDF sin cuenta y vence en {{ dias_enlace }} días.</p>
+  <p class="cs-proto-nota">{% icono "enlace" 14 %}El enlace abre el PDF sin cuenta y vence en {{ dias_enlace }} días.</p>
 </section>
 
 <div class="cs-proto-estado{% if hay_cambios %} cs-proto-cambios{% endif %}" role="status">
-  {% if hay_cambios %}<p><strong>Hay cambios sin publicar.</strong> Las inspecciones nuevas siguen usando la versión {{ vigente.version }} hasta que publiques.</p>
-  {% include "consola/_boton_accion.html" with url=a_publicar texto="Publicar versión nueva" clase="" motivo="¿Qué cambió en esta versión?" %}
-  {% else %}<p>El borrador es igual a la versión {{ vigente.version }}. Edita abajo y publica cuando termines.</p>{% endif %}
+  {% if hay_cambios %}<p class="cs-proto-titulo">Hay cambios sin publicar</p>
+  <p class="cs-proto-pista">Las inspecciones nuevas usan la versión {{ vigente.version }} hasta que publiques.</p>
+  <div class="cs-proto-publicar">{% include "consola/_boton_accion.html" with url=a_publicar texto="Publicar versión nueva" clase="" motivo="¿Qué cambió en esta versión?" %}</div>
+  {% else %}<p class="cs-proto-titulo">Borrador al día</p>
+  <p class="cs-proto-pista">Igual a la versión {{ vigente.version }}. Edita las secciones y publica al terminar.</p>{% endif %}
 </div>
 
 <div class="cs-proto-lista" data-proto>

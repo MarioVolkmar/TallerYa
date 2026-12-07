@@ -32,7 +32,7 @@ def consola(request):
     else:
         plantilla, contexto = "consola/proximamente.html", {}
     return render(request, "consola/consola.html", {
-        "seccion": seccion, "secciones": filas, "total_pendientes": total, "plantilla": plantilla,
+        "seccion": seccion, "secciones": filas, "menu": secciones.menu_agrupado(filas, seccion.key), "total_pendientes": total, "plantilla": plantilla,
         "pendientes_seccion": pendientes_seccion, **contexto,
     })
 

@@ -1,0 +1,17 @@
+{# Menú agrupado. Parámetros: menu, seccion, clase (cs-nav-item o cs-hoja-item), tam (tamaño del icono) #}
+{% load consola %}{% for e in menu %}{% if e.suelta %}{% with s=e.suelta.0 n=e.suelta.1 %}
+<a href="?seccion={{ s.key }}" class="{{ clase }}"{% if s.key == seccion.key %} aria-current="page"{% endif %}>
+  {% icono s.icon tam %}<span class="cs-nav-label">{{ s.label }}</span>
+  {% if n %}<span class="cs-badge" aria-label="{{ n }} pendiente{{ n|pluralize }}">{{ n }}</span>{% endif %}
+</a>{% endwith %}{% else %}
+<details class="cs-grupo"{% if e.abierto %} open{% endif %}>
+  <summary class="cs-grupo-cab"><span class="cs-nav-label">{{ e.grupo }}</span>
+    {% if e.total %}<span class="cs-badge" aria-label="{{ e.total }} pendiente{{ e.total|pluralize }} en {{ e.grupo }}">{{ e.total }}</span>{% endif %}
+    <svg class="cs-grupo-flecha" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+  <div class="cs-grupo-items">{% for s, n in e.items %}
+    <a href="?seccion={{ s.key }}" class="{{ clase }}"{% if s.key == seccion.key %} aria-current="page"{% endif %}>
+      {% icono s.icon tam %}<span class="cs-nav-label">{{ s.label }}</span>
+      {% if n %}<span class="cs-badge" aria-label="{{ n }} pendiente{{ n|pluralize }}">{{ n }}</span>{% endif %}
+    </a>{% endfor %}
+  </div>
+</details>{% endif %}{% endfor %}

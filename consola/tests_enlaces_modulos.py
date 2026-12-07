@@ -98,3 +98,20 @@ class NumeracionSinForoTest(TestCase):
         self.client.force_login(self.u)
         nums = [int(n) for n in self.numeros("/cuenta/")]
         self.assertEqual(sorted(set(nums)), list(range(min(nums), max(nums) + 1)), nums)
+
+
+class MenuAgrupadoTests(TestCase):
+    def test_grupo_de_la_seccion_actual_abierto_y_sin_perder_secciones(self):
+        from . import secciones
+        filas = [(s, 0) for s in secciones.SECCIONES if s.en_menu and s.lista]
+        menu = secciones.menu_agrupado(filas, "inspecciones")
+        abiertos = [e["grupo"] for e in menu if e.get("abierto")]
+        self.assertEqual(abiertos, ["Negocio"])
+        en_menu = [e["suelta"][0].key for e in menu if "suelta" in e] + [s.key for e in menu if "grupo" in e for s, n in e["items"]]
+        self.assertCountEqual(en_menu, [s.key for s, n in filas])
+
+    def test_total_del_grupo_no_repite_lo_de_por_aprobar(self):
+        from . import secciones
+        filas = [(s, 3 if s.key in ("usuarios", "talleres", "citas", "inspecciones") else 0) for s in secciones.SECCIONES if s.en_menu and s.lista]
+        totales = {e["grupo"]: e["total"] for e in secciones.menu_agrupado(filas, "resumen") if "grupo" in e}
+        self.assertEqual((totales["Personas"], totales["Negocio"]), (0, 6))

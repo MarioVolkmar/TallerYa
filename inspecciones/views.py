@@ -229,6 +229,12 @@ def contacto(inspeccion):
     }
 
 
+def _visibles(usuario, qs=None):
+    """El perito ve solo los peritajes asignados a él; el equipo de TallerYa (staff) los ve todos."""
+    qs = Inspeccion.objects.all() if qs is None else qs
+    return qs if usuario.is_staff else qs.filter(inspector=usuario)
+
+
 def _fecha_cita(i):
     return i.cita.fecha_preferida if i.cita else i.fecha_preferida
 
@@ -237,7 +243,8 @@ def _fecha_cita(i):
 def panel(request):
     """Agenda del perito: hoy (y lo atrasado), en revisión, próximas por día, por agendar, por pagar y terminadas."""
     qs = Inspeccion.objects.select_related("paquete", "linea", "linea__marca", "cita", "barrio", "comprador", "inspector")
-    mias = request.GET.get("mias") == "1"
+    qs = _visibles(request.user, qs)
+    mias = request.GET.get("mias") == "1" and request.user.is_staff
     if mias:
         qs = qs.filter(inspector=request.user)
     hoy = timezone.localdate()
@@ -269,7 +276,7 @@ def _faltan_otros(inspeccion):
 @_solo_inspector
 def panel_detalle(request, pk):
     inspeccion = get_object_or_404(
-        Inspeccion.objects.select_related("paquete", "linea", "linea__marca", "cita", "barrio", "comprador", "inspector")
+        _visibles(request.user).select_related("paquete", "linea", "linea__marca", "cita", "barrio", "comprador", "inspector")
         .prefetch_related(Prefetch("resultados", queryset=Resultado.objects.order_by("seccion_orden", "orden", "id"))),
         pk=pk)
     accion = request.POST.get("accion")
@@ -347,6 +354,7 @@ def _quiere_json(request):
 @require_POST
 def punto(request, pk, rid):
     """Guarda un punto. Con fetch (autoguardado del formulario de campo) responde JSON con el progreso."""
+    get_object_or_404(_visibles(request.user), pk=pk)
     resultado = get_object_or_404(Resultado, pk=rid, inspeccion_id=pk, inspeccion__estado=E.EN_CURSO)
     form = ResultadoForm(request.POST, request.FILES, instance=resultado, prefix=f"r{rid}")
     errores = []
@@ -370,7 +378,7 @@ def punto(request, pk, rid):
 @_solo_inspector
 @require_POST
 def foto_llegada(request, pk, vista):
-    inspeccion = get_object_or_404(Inspeccion, pk=pk, estado=E.EN_CURSO)
+    inspeccion = get_object_or_404(_visibles(request.user), pk=pk, estado=E.EN_CURSO)
     if vista not in FotoLlegada.Vista.values:
         raise Http404
     form = FotoLlegadaForm(request.POST, request.FILES)

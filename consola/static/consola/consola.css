@@ -72,6 +72,17 @@ html[data-consola-tema="claro"] .cs-quien-rol { color: var(--cs-acento); }
 .cs-nav-label { flex: 1; }
 .cs-nav-pronto { color: var(--cs-suave) !important; font-weight: 500; }
 .cs-nav-pronto[aria-current="page"] { color: var(--cs-acento-texto) !important; }
+/* Menú agrupado: desplegables nativos (<details>), funcionan sin JS */
+.cs-grupo { margin-top: .35rem; }
+.cs-grupo-cab { display: flex; align-items: center; gap: .5rem; min-height: 44px; padding: .4rem .65rem; border-radius: 9px; cursor: pointer; list-style: none;
+  font-family: "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .14em; font-size: .74rem; font-weight: 600; color: var(--cs-suave); }
+.cs-grupo-cab::-webkit-details-marker { display: none; }
+.cs-grupo-cab:hover { background: var(--cs-papel-2); color: var(--cs-texto); }
+.cs-grupo-cab:focus-visible { outline: 2px solid var(--cs-acento); outline-offset: 2px; }
+.cs-grupo-flecha { flex: none; transition: transform .2s; }
+.cs-grupo[open] > .cs-grupo-cab .cs-grupo-flecha { transform: rotate(180deg); }
+.cs-grupo[open] > .cs-grupo-cab .cs-badge { display: none; }  /* abierto: los contadores salen en cada sección */
+.cs-grupo-items { display: flex; flex-direction: column; gap: 2px; margin-left: .55rem; padding-left: .35rem; border-left: 1px solid var(--cs-borde); }
 .cs-pronto { font-size: .68rem; text-transform: uppercase; letter-spacing: .08em; opacity: .8; }
 .cs-badge {
   min-width: 1.5rem; padding: 0 .4rem; border-radius: 999px; text-align: center;
@@ -112,6 +123,8 @@ html[data-consola-tema="claro"] .cs-tema-oscuro { display: none !important; }
   .cs-hoja-cabeza { display: flex; align-items: center; justify-content: space-between; margin-bottom: .5rem; }
   .cs-hoja-cabeza .cs-btn { min-height: 44px; }
   .cs-hoja-lista { display: flex; flex-direction: column; }
+  .cs-hoja .cs-grupo-cab { min-height: 48px; padding-inline: .5rem; border-bottom: 1px solid var(--cs-borde); border-radius: 0; }
+  .cs-hoja .cs-grupo-items { margin-left: .5rem; }
   .cs-hoja .cs-hoja-item { display: flex; align-items: center; gap: .75rem; min-height: 52px; padding: 0 .5rem; border-bottom: 1px solid var(--cs-borde);
     color: var(--cs-texto); text-decoration: none; font-weight: 600; }
   .cs-hoja .cs-hoja-item[aria-current="page"] { color: var(--cs-acento); }
@@ -432,7 +445,7 @@ html[data-consola-tema="claro"] .cs-sello-pend { color: #8a5a00; }
 @media (min-width: 701px) { .cs-rev-datos > div { display: grid; grid-template-columns: 12rem 1fr; gap: 1rem; } }
 
 /* ---------- Inspecciones: solapas, contadores por estado, lista y editor del protocolo ---------- */
-.cs-solapas { display: flex; gap: .25rem; margin: 0 0 1.25rem; border-bottom: 1.5px solid var(--cs-borde); overflow-x: auto; scrollbar-width: thin; }
+.cs-solapas { display: flex; gap: .25rem; margin: 0 0 1.25rem; border-bottom: 1.5px solid var(--cs-borde); overflow-x: auto; overflow-y: hidden; scrollbar-width: thin; }
 .cs-solapa { display: inline-flex; align-items: center; gap: .45rem; min-height: 44px; padding: 0 1rem; margin-bottom: -1.5px; border: 1.5px solid transparent; border-bottom: 0; border-radius: 10px 10px 0 0; color: var(--cs-suave) !important; text-decoration: none; font-weight: 600; white-space: nowrap; }
 .cs-solapa:hover { color: var(--cs-texto) !important; background: var(--cs-papel-2); }
 .cs-solapa[aria-current="page"] { color: var(--cs-texto) !important; background: var(--cs-papel); border-color: var(--cs-borde); box-shadow: inset 0 3px 0 var(--cs-acento); }
@@ -480,11 +493,17 @@ html[data-consola-tema="claro"] .cs-ins-pedida { color: #8a5a00; }
 .cs-proto-dato strong { color: var(--cs-texto); font-variant-numeric: tabular-nums; }
 .cs-proto-botones { display: flex; flex-wrap: wrap; gap: .5rem; padding-top: 1rem; border-top: 1px solid var(--cs-borde); }
 .cs-proto-botones .cs-btn { min-height: 44px; border-radius: 999px; }
-.cs-proto-nota { margin: 0; font-size: .82rem; }
-.cs-proto-estado { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; justify-content: space-between; padding: .75rem 1rem .75rem 2.6rem; position: relative; margin: 0 0 1rem; border: 1px solid var(--cs-borde); border-radius: 12px; color: var(--cs-suave); background: var(--cs-papel); }
-.cs-proto-estado::before { content: ""; position: absolute; left: 1.05rem; top: 50%; width: .6rem; height: .6rem; margin-top: -.3rem; border-radius: 50%; background: var(--cs-ok); }
+.cs-proto-nota { display: flex; align-items: center; gap: .45rem; margin: .6rem 0 0; font-size: .82rem; color: var(--cs-suave); }
+.cs-proto-nota svg { flex: none; }
+.cs-proto-botones + .cs-proto-nota { margin-top: 0; }
+.cs-proto-estado { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .1rem 1rem; align-items: center; padding: .8rem 1rem .8rem 2.6rem; position: relative; margin: 0 0 1rem; border: 1px solid var(--cs-borde); border-radius: 12px; background: var(--cs-papel); }
+.cs-proto-estado::before { content: ""; position: absolute; left: 1.05rem; top: 1.2rem; width: .6rem; height: .6rem; border-radius: 50%; background: var(--cs-ok); }
 .cs-proto-estado p { margin: 0; }
-.cs-proto-cambios { border: 1.5px solid var(--mostaza, #e3a72f); color: var(--cs-texto); background: rgba(227, 167, 47, .08); }
+.cs-proto-titulo { font-weight: 700; color: var(--cs-texto); }
+.cs-proto-pista { grid-column: 1; font-size: .88rem; color: var(--cs-suave); }
+.cs-proto-publicar { grid-column: 2; grid-row: 1 / span 2; }
+@media (max-width: 700px) { .cs-proto-estado { grid-template-columns: minmax(0, 1fr); } .cs-proto-publicar { grid-column: 1; grid-row: auto; margin-top: .5rem; } .cs-proto-publicar .cs-btn { width: 100%; } }
+.cs-proto-cambios { border: 1.5px solid var(--mostaza, #e3a72f); background: rgba(227, 167, 47, .08); }
 .cs-proto-cambios::before { background: var(--mostaza, #e3a72f); }
 .cs-proto-cambios .cs-btn { min-height: 44px; }
 .cs-proto-lista { display: grid; gap: .5rem; }
@@ -532,3 +551,9 @@ html[data-consola-tema="claro"] .cs-ins-pedida { color: #8a5a00; }
   .cs-ins-perito-form .cs-btn, .cs-ins-perito-form .cs-campo { min-height: 44px; }
   .cs-proto-botones .cs-btn { flex: 1 1 100%; }
 }
+/* Estado del módulo en la cabecera de una sección: pastilla + acción */
+.cs-modulo-estado { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; margin-top: .5rem; }
+.cs-modulo-estado .cs-estado { display: inline-flex; align-items: center; gap: .4rem; padding: .25rem .7rem; border: 1px solid currentColor; border-radius: 999px; text-decoration: none; }
+.cs-modulo-estado .cs-estado::before { content: ""; width: .5rem; height: .5rem; border-radius: 50%; background: currentColor; }
+.cs-modulo-cambiar { font-size: .85rem; font-weight: 600; color: var(--cs-suave) !important; text-decoration: underline; text-underline-offset: 3px; }
+.cs-modulo-cambiar:hover { color: var(--cs-texto) !important; }

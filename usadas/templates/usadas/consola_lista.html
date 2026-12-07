@@ -2,7 +2,8 @@
 <header class="cs-cabeza">
   <h1 class="cs-h1" id="cs-titulo">Motos usadas</h1>
   <p class="cs-sub">{{ total }} publicaci{{ total|pluralize:"ón,ones" }}{% if pendientes_seccion %} · <strong>{{ pendientes_seccion }} por revisar</strong>{% endif %}
-    · Módulo {% if usadas_activo %}<a href="{% url 'usadas:lista' %}">prendido</a>{% else %}apagado{% endif %}{% if request.user.is_superuser %} (<a href="?seccion=configuracion">cambiar</a>){% endif %}</p>
+    </p>
+  <p class="cs-sub cs-modulo-estado">{% if usadas_activo %}<a class="cs-estado cs-est-vigente" href="{% url 'usadas:lista' %}">Visible al público</a>{% else %}<span class="cs-estado cs-off">Oculto al público</span>{% endif %}{% if request.user.is_superuser %}<a class="cs-modulo-cambiar" href="?seccion=configuracion">{% if usadas_activo %}Apagar{% else %}Prender{% endif %} en Configuración</a>{% endif %}</p>
 </header>
 <form method="get" class="cs-filtros" role="search">
   <input type="hidden" name="seccion" value="usadas">

@@ -1,6 +1,6 @@
 {% load consola %}<header class="cs-cabeza">
   <h1 class="cs-h1" id="cs-titulo">Inspecciones</h1>
-  <p class="cs-sub">Módulo {% if inspecciones_activo %}prendido{% else %}apagado{% endif %}{% if request.user.is_superuser %} (<a href="?seccion=configuracion">cambiar</a>){% endif %}{% if pendientes_seccion %} · <strong>{{ pendientes_seccion }} esperando el pago</strong>{% endif %}</p>
+  <p class="cs-sub cs-modulo-estado">{% if inspecciones_activo %}<span class="cs-estado cs-est-vigente">Visible al público</span>{% else %}<span class="cs-estado cs-off">Oculto al público</span>{% endif %}{% if request.user.is_superuser %}<a class="cs-modulo-cambiar" href="?seccion=configuracion">{% if inspecciones_activo %}Apagar{% else %}Prender{% endif %} en Configuración</a>{% endif %}{% if pendientes_seccion %}<strong>{{ pendientes_seccion }} esperando el pago</strong>{% endif %}</p>
 </header>
 <nav class="cs-solapas" aria-label="Partes de Inspecciones">
   <a class="cs-solapa" href="?seccion=inspecciones"{% if vista == "lista" %} aria-current="page"{% endif %}>{% icono "lista" 16 %}Inspecciones</a>

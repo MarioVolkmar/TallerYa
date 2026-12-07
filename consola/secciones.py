@@ -114,3 +114,29 @@ def con_pendientes():
     por_aprobar = sum(n for s, n in filas if s.key in AGRUPADAS)  # la bandeja suma las cuatro, sin consultas nuevas
     filas = [(s, por_aprobar if s.key == "aprobaciones" else n) for s, n in filas]
     return filas, sum(n for s, n in filas if s.key not in AGRUPADAS)
+
+
+# Menú lateral: lo más usado suelto arriba y el resto en desplegables (el de la sección actual va abierto)
+SUELTAS = ("resumen", "aprobaciones")
+GRUPOS = [
+    ("Personas", ("usuarios", "mecanicos", "talleres", "proveedores")),
+    ("Negocio", ("citas", "inspecciones", "usadas", "plus", "cupones")),
+    ("Contenido", ("moderacion", "catalogos", "notificaciones")),
+    ("Sitio", ("metricas", "configuracion", "bitacora")),
+]
+
+
+def menu_agrupado(filas, clave_actual):
+    """filas [(seccion, pendientes)] visibles → [{"suelta": (s, n)}, {"grupo": nombre, "items": [...], "total": n, "abierto": bool}].
+    Una sección que no esté en ningún grupo sale suelta al final, para que no se pierda."""
+    por_clave = {s.key: (s, n) for s, n in filas}
+    usadas = {k for _, claves in GRUPOS for k in claves} | set(SUELTAS)
+    salida = [{"suelta": por_clave[k]} for k in SUELTAS if k in por_clave]
+    for nombre, claves in GRUPOS:
+        items = [por_clave[k] for k in claves if k in por_clave]
+        if items:
+            # los pendientes de «Por aprobar» ya suman usuarios/talleres/mecánicos/proveedores: no se repiten en el grupo
+            total = sum(n for s, n in items if s.key not in AGRUPADAS)
+            salida.append({"grupo": nombre, "items": items, "total": total, "abierto": any(s.key == clave_actual for s, n in items)})
+    salida += [{"suelta": v} for k, v in por_clave.items() if k not in usadas]
+    return salida

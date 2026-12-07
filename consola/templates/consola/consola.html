@@ -17,14 +17,7 @@
       </div>
     </div>
     <nav class="cs-nav" aria-label="Secciones">
-      {% for s, n in secciones %}
-      <a href="?seccion={{ s.key }}" class="cs-nav-item{% if not s.lista %} cs-nav-pronto{% endif %}"
-         {% if s.key == seccion.key %}aria-current="page"{% endif %}>
-        {% icono s.icon %}<span class="cs-nav-label">{{ s.label }}</span>
-        {% if n %}<span class="cs-badge" aria-label="{{ n }} pendiente{{ n|pluralize }}">{{ n }}</span>{% endif %}
-        {% if not s.lista %}<span class="cs-pronto">pronto</span>{% endif %}
-      </a>
-      {% endfor %}
+      {% include "consola/_nav_grupos.html" with menu=menu clase="cs-nav-item" tam=18 %}
     </nav>
     <a href="{% url 'garaje:ver_3d_indice' %}" class="cs-tecnico">Ver modelos 3D</a>
     {% if user.is_superuser %}<a href="{% url 'admin:index' %}" class="cs-tecnico" title="Editar tablas directamente; solo para el equipo técnico">Admin técnico (Django)</a>{% endif %}
@@ -44,12 +37,7 @@
     <div class="cs-hoja-cabeza"><h2 class="cs-h3" id="cs-secciones-titulo">Ir a</h2>
       <button type="button" class="cs-btn cs-btn-sec" data-cerrar-secciones>Cerrar</button></div>
     <nav class="cs-hoja-lista" aria-label="Secciones">
-      {% for s, n in secciones %}
-      <a href="?seccion={{ s.key }}" class="cs-hoja-item"{% if s.key == seccion.key %} aria-current="page"{% endif %}>
-        {% icono s.icon 20 %}<span class="cs-nav-label">{{ s.label }}</span>
-        {% if n %}<span class="cs-badge" aria-label="{{ n }} pendiente{{ n|pluralize }}">{{ n }}</span>{% endif %}
-      </a>
-      {% endfor %}
+      {% include "consola/_nav_grupos.html" with menu=menu clase="cs-hoja-item" tam=20 %}
       <a href="{% url 'garaje:ver_3d_indice' %}" class="cs-hoja-item">{% icono "lista" 20 %}<span class="cs-nav-label">Ver modelos 3D</span></a>
     </nav>
   </dialog>

@@ -464,3 +464,28 @@ class CampoTests(Base):
         self.assertContains(r, "https://wa.me/573001234567")
         self.assertContains(r, "Empezar peritaje")
         self.assertContains(r, "google.com/maps")
+
+
+class PeritoSoloLoSuyoTests(Base):
+    """Un perito (sin staff) ve y trabaja solo los peritajes asignados a él; el staff los ve todos."""
+
+    def test_perito_solo_ve_los_suyos(self):
+        from inspecciones.models import Inspector
+        User = get_user_model()
+        perito = User.objects.create_user("perito-x@t.co", "perito-x@t.co", "clave-segura-123")
+        otro = User.objects.create_user("perito-z@t.co", "perito-z@t.co", "clave-segura-123")
+        for u in (perito, otro):
+            Inspector.objects.create(usuario=u, activo=True)
+        suya = self.nueva(placa="SUY11A", inspector=perito, estado=Inspeccion.Estado.EN_CURSO)
+        ajena = self.nueva(placa="AJE22B", inspector=otro, estado=Inspeccion.Estado.EN_CURSO)
+        self.client.force_login(perito)
+        r = self.client.get(reverse("inspecciones:panel"))
+        self.assertContains(r, "SUY11A")
+        self.assertNotContains(r, "AJE22B")
+        self.assertNotContains(r, "Solo las mías")
+        self.assertEqual(self.client.get(reverse("inspecciones:panel_detalle", args=[suya.pk])).status_code, 200)
+        self.assertEqual(self.client.get(reverse("inspecciones:panel_detalle", args=[ajena.pk])).status_code, 404)
+        self.client.force_login(self.staff)
+        r = self.client.get(reverse("inspecciones:panel"))
+        self.assertContains(r, "SUY11A")
+        self.assertContains(r, "AJE22B")
