@@ -8,10 +8,12 @@
       <h1 class="titulo text-3xl md:text-4xl">Agenda de peritajes</h1>
       <p class="text-suave mt-1">{{ hoy|date:"l j \d\e F" }}{% if por_pagar %} · {{ por_pagar }} esperando el pago{% endif %}</p>
     </div>
-    <div class="ins-agenda-filtro" role="group" aria-label="Qué inspecciones ver">
-      <a href="?" class="ins-chip"{% if not mias %} aria-current="page"{% endif %}>Todas</a>
-      <a href="?mias=1" class="ins-chip"{% if mias %} aria-current="page"{% endif %}>Solo las mías</a>
-      <a href="{% url 'inspecciones:protocolo_pdf' %}" class="ins-chip" target="_blank" rel="noopener">Protocolo (PDF)</a>
+    <div class="ins-agenda-barra">
+      <div class="ins-seg" role="group" aria-label="Qué inspecciones ver">
+        <a href="?" class="ins-seg-op"{% if not mias %} aria-current="page"{% endif %}>Todas</a>
+        <a href="?mias=1" class="ins-seg-op"{% if mias %} aria-current="page"{% endif %}>Solo las mías</a>
+      </div>
+      <a href="{% url 'inspecciones:protocolo_pdf' %}" class="btn btn-borde ins-btn" target="_blank" rel="noopener">{% include "inspecciones/_ic.html" with n="doc" %}Protocolo (PDF)</a>
     </div>
   </div>
 

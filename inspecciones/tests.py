@@ -6,7 +6,7 @@ from io import BytesIO
 from django.contrib.auth import get_user_model
 from django.core.cache import cache
 from django.core.files.uploadedfile import SimpleUploadedFile
-from django.test import TestCase, override_settings
+from django.test import RequestFactory, TestCase, override_settings
 from django.urls import reverse
 from django.utils import timezone
 from PIL import Image
@@ -303,6 +303,46 @@ class ConsolaTests(Base):
         self.assertFalse(SolicitudCita.objects.exists())
 
 
+class AdminSinSuperusuarioTests(Base):
+    """El rol admin (staff sin ser superusuario) usa el panel de peritajes y el protocolo completo."""
+    def setUp(self):
+        super().setUp()
+        self.client.force_login(self.staff)
+
+    def test_panel_y_consola_abren(self):
+        self.assertEqual(self.client.get(reverse("inspecciones:panel")).status_code, 200)
+        self.assertEqual(self.client.get("/consola/?seccion=inspecciones").status_code, 200)
+        self.assertEqual(self.client.get("/consola/?seccion=inspecciones&vista=protocolo").status_code, 200)
+
+    def test_protocolo_pdf_y_enlace_del_perito(self):
+        from . import protocolo
+        r = self.client.get(reverse("inspecciones:protocolo_pdf"))
+        self.assertEqual((r.status_code, r["Content-Type"]), (200, "application/pdf"))
+        self.client.logout()
+        enlace = protocolo.enlace_compartir(RequestFactory().get("/"), protocolo.vigente())
+        self.assertEqual(self.client.get(enlace).status_code, 200)
+
+    def test_editar_y_publicar_protocolo(self):
+        from . import protocolo
+        self.client.force_login(self.staff)
+        punto = Punto.objects.filter(activo=True).first()
+        seccion = punto.seccion
+        datos = {"nombre": seccion.nombre + " editada", "descripcion": "", "en_remota": "on" if seccion.en_remota else "", "activo": "on"}
+        datos = {k: v for k, v in datos.items() if v != ""}
+        r = self.client.post(reverse("consola:accion", args=["inspecciones.editar_seccion", seccion.pk]), datos)
+        self.assertNotEqual(r.status_code, 403)
+        seccion.refresh_from_db()
+        self.assertTrue(seccion.nombre.endswith("editada"))
+        r = self.client.post(reverse("consola:accion", args=["inspecciones.publicar_protocolo", protocolo.vigente().pk]), {"motivo": "Prueba"})
+        self.assertNotEqual(r.status_code, 403)
+        self.assertEqual(Protocolo.objects.order_by("-version").first().version, 2)
+
+    def test_pestana_de_precios_solo_con_permiso(self):
+        self.assertNotContains(self.client.get("/consola/?seccion=inspecciones"), "Paquetes y precios")
+        self.client.force_login(User.objects.create_superuser("su@t.co", "su@t.co", "clave-segura-123"))
+        self.assertContains(self.client.get("/consola/?seccion=inspecciones"), "Paquetes y precios")
+
+
 class ProtocoloTests(Base):
     def test_v1_aprobado_y_borrador_sin_cambios(self):
         from . import protocolo
@@ -376,9 +416,9 @@ class ProtocoloTests(Base):
         i = self.nueva(placa="XYZ98A", estado="agendada")
         self.client.force_login(self.staff)
         r = self.client.get(reverse("consola:inicio") + "?seccion=inspecciones&estado=agendada")
-        self.assertContains(r, 'class="cs-solapa"', count=4)
+        self.assertContains(r, 'class="cs-solapa"', count=3)
         self.assertContains(r, '<span class="cs-placa">XYZ98A</span>', html=False)
-        self.assertContains(r, "Asignar perito")
+        self.assertContains(r, "Asignar</summary>")
         r = self.client.post(reverse("consola:accion", args=["inspecciones.asignar_perito", i.pk]), {"perito": self.staff.pk},
                              HTTP_X_REQUESTED_WITH="fetch")
         self.assertTrue(r.json()["ok"])

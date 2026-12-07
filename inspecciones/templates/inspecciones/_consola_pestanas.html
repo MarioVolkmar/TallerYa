@@ -5,6 +5,6 @@
 <nav class="cs-solapas" aria-label="Partes de Inspecciones">
   <a class="cs-solapa" href="?seccion=inspecciones"{% if vista == "lista" %} aria-current="page"{% endif %}>{% icono "lista" 16 %}Inspecciones</a>
   <a class="cs-solapa" href="?seccion=inspecciones&amp;vista=protocolo"{% if vista == "protocolo" %} aria-current="page"{% endif %}>{% icono "check" 16 %}Lista de chequeo</a>
-  <a class="cs-solapa" href="{% url 'admin:inspecciones_paquete_changelist' %}">{% icono "dinero" 16 %}Paquetes y precios</a>
+  {% if perms.inspecciones.change_paquete %}<a class="cs-solapa" href="{% url 'admin:inspecciones_paquete_changelist' %}">{% icono "dinero" 16 %}Paquetes y precios</a>{% endif %}
   <a class="cs-solapa" href="{% url 'inspecciones:panel' %}">{% icono "calendario" 16 %}Panel del inspector</a>
 </nav>

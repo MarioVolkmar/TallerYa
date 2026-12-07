@@ -32,39 +32,56 @@
 
 /* ---------- Agenda del perito ---------- */
 .ins-agenda-cabeza { display: flex; flex-wrap: wrap; gap: 1rem; align-items: flex-end; justify-content: space-between; }
-.ins-agenda-filtro { display: flex; flex-wrap: wrap; gap: .4rem; }
-.ins-chip { display: inline-flex; align-items: center; min-height: 44px; padding: 0 1rem; border: 1px solid var(--borde); border-radius: 999px; font-weight: 600; font-size: .875rem; color: var(--crema-2); }
-.ins-chip:hover { color: var(--crema); border-color: var(--crema-2); }
-.ins-chip[aria-current="page"] { background: var(--lava); border-color: var(--lava); color: #1a0d05; }
+.ins-agenda-barra { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; }
+/* Una sola familia de botones en la agenda: píldora de 44 px con la tipografía de .btn */
+.ins-btn { min-height: 44px; padding: 0 1.1rem; font-size: .78rem; white-space: nowrap; }
+.ins-ic { flex: none; }
+.ins-seg { display: inline-flex; padding: 3px; border: 1px solid var(--borde); border-radius: 999px; background: rgba(0, 0, 0, .18); }
+.ins-seg-op { display: inline-flex; align-items: center; min-height: 44px; padding: 0 1.1rem; border-radius: 999px; font-family: "Oswald", sans-serif; font-size: .78rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--crema-2); transition: background .2s, color .2s; }
+.ins-seg-op:hover { color: var(--crema); }
+.ins-seg-op[aria-current="page"] { background: linear-gradient(180deg, var(--lava-2), var(--lava)); color: #1a0d05; }
+@media (max-width: 480px) { .ins-agenda-barra, .ins-seg { width: 100%; } .ins-seg-op { flex: 1; justify-content: center; } .ins-agenda-barra > .ins-btn { flex: 1 1 100%; } }
 .ins-agenda-dia { margin-top: 2rem; font-family: "Oswald", sans-serif; font-size: 1.25rem; font-weight: 600; letter-spacing: .02em; }
 .ins-agenda-sub { margin-top: 1rem; font-size: .9rem; font-weight: 600; color: var(--lava-2); text-transform: capitalize; }
 .ins-agenda-lista { display: grid; gap: .75rem; margin-top: .75rem; }
 .ins-vacio { margin-top: .5rem; font-size: .9rem; color: var(--crema-2); }
-.ins-cita { display: grid; gap: .5rem 1.25rem; padding: 1rem 1.1rem; }
+.ins-cita { position: relative; display: grid; gap: .6rem 1.25rem; padding: 1.1rem 1.1rem 1.1rem 1.35rem; overflow: hidden; }
+.ins-cita::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 4px; background: var(--borde); }
+.ins-cita-en_curso::before { background: var(--lava); }
+.ins-cita-agendada::before { background: var(--crema-2); }
+.ins-cita-pagada::before { background: var(--mostaza); }
+.ins-cita-terminada::before { background: var(--ok); }
+.ins-cita-atrasada::before { background: var(--vencido); }
 @media (min-width: 720px) { .ins-cita { grid-template-columns: 6.5rem minmax(0, 1fr); } .ins-cita-acciones { grid-column: 2; } }
 .ins-cita-hora { display: flex; flex-wrap: wrap; gap: .1rem .6rem; align-items: baseline; }
 @media (min-width: 720px) { .ins-cita-hora { flex-direction: column; } }
-.ins-cita-hora strong { font-family: "Oswald", sans-serif; font-size: 1.35rem; color: var(--crema); }
+.ins-cita-hora strong { font-family: "Oswald", sans-serif; font-size: 1.5rem; line-height: 1.1; color: var(--crema); }
 .ins-cita-hora .ins-sin-hora { font-size: 1rem; color: var(--crema-2); }
 .ins-cita-hora span { font-size: .82rem; color: var(--crema-2); }
 .ins-cita-hora .ins-atrasada { color: var(--vencido); font-weight: 600; }
-.ins-cita-moto { font-weight: 700; font-size: 1.05rem; }
+.ins-cita-moto { font-weight: 700; font-size: 1.15rem; line-height: 1.3; }
 .ins-cita-moto a:hover { color: var(--lava-2); }
-.ins-cita-dato { font-size: .9rem; margin-top: .15rem; }
-.ins-placa { display: inline-block; padding: 0 .4rem; border: 1px solid var(--crema-2); border-radius: 4px; font-size: .8em; font-weight: 700; letter-spacing: .05em; white-space: nowrap; vertical-align: .1em; }
+.ins-cita-sub { display: flex; flex-wrap: wrap; gap: .3rem .6rem; align-items: center; margin-top: .2rem; font-size: .9rem; color: var(--crema-2); }
+.ins-cita-datos { display: grid; gap: .3rem; margin-top: .65rem; font-size: .9rem; }
+.ins-cita-datos li { display: flex; gap: .55rem; align-items: baseline; }
+.ins-cita-datos .ins-ic { color: var(--crema-2); transform: translateY(2px); }
+.ins-dato-suave { color: var(--crema-2); }
+.ins-placa { display: inline-block; padding: 0 .45rem; border: 1px solid var(--crema-2); border-radius: 5px; font-size: .75em; font-weight: 700; letter-spacing: .06em; white-space: nowrap; vertical-align: .1em; }
 .ins-placa-grande { font-size: .55em; vertical-align: .3em; }
 .ins-nowrap { white-space: nowrap; }
-.ins-estado { font-weight: 600; white-space: nowrap; }
+.ins-estado { display: inline-block; padding: .05rem .65rem; border: 1.5px solid currentColor; border-radius: 999px; font-size: .78rem; font-weight: 700; white-space: nowrap; }
 .ins-estado-agendada { color: var(--crema); }
 .ins-estado-en_curso { color: var(--lava-2); }
 .ins-estado-terminada { color: var(--ok); }
-.ins-estado-pedida { color: var(--mostaza); }
-.ins-cita-acciones { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
-.ins-accion { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 5.5rem; padding: 0 .9rem; border: 1px solid rgba(239, 230, 210, .28); border-radius: 10px; font-weight: 600; font-size: .875rem; }
-.ins-accion:hover { border-color: var(--crema); background: rgba(255, 255, 255, .06); }
-.ins-empezar { min-height: 44px; padding: 0 1.1rem; font-size: .8rem; }
+.ins-estado-pedida, .ins-estado-pagada { color: var(--mostaza); }
+.ins-cita-acciones { display: flex; flex-wrap: wrap; gap: .6rem 1rem; align-items: center; justify-content: space-between; margin-top: .4rem; padding-top: .85rem; border-top: 1px solid var(--borde); }
+.ins-contacto { display: flex; flex-wrap: wrap; gap: .5rem; }
 .ins-empezar-form { display: contents; }
-@media (max-width: 719px) { .ins-cita-acciones .ins-accion { flex: 1 1 0; min-width: 0; } .ins-empezar, .ins-cita-acciones form .ins-empezar { flex-basis: 100%; width: 100%; justify-content: center; } }
+@media (max-width: 719px) {
+  .ins-contacto { display: grid; grid-template-columns: repeat(3, 1fr); width: 100%; }
+  .ins-contacto .ins-btn { padding: 0 .4rem; min-width: 0; }
+  .ins-empezar, .ins-cita-acciones form .ins-empezar { flex-basis: 100%; width: 100%; }
+}
 .ins-terminadas { margin-top: .5rem; display: grid; gap: .4rem; font-size: .9rem; }
 .ins-terminadas a { font-weight: 600; }
 

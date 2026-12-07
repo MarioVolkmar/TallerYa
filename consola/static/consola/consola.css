@@ -455,23 +455,37 @@ html[data-consola-tema="claro"] .cs-contador-pedida strong { color: #8a5a00; }
 .cs-ins-terminada { color: var(--cs-ok); }
 .cs-ins-cancelada { color: var(--cs-suave); }
 html[data-consola-tema="claro"] .cs-ins-pedida { color: #8a5a00; }
-.cs-ins-acciones { display: flex; flex-wrap: wrap; gap: .4rem; justify-content: flex-end; align-items: flex-start; }
-.cs-ins-perito > summary { list-style: none; cursor: pointer; }
+.cs-ins-acciones { display: flex; flex-wrap: nowrap; gap: .4rem; justify-content: flex-end; align-items: center; }
+.cs-ins-tabla thead th { white-space: nowrap; }
+.cs-ins-tabla td:first-child { min-width: 11rem; }
+@media (max-width: 700px) { .cs-ins-tabla td:first-child { min-width: 0; } }
+.cs-ins-col-perito { min-width: 9rem; }
+.cs-ins-nombre-perito { font-weight: 600; }
+.cs-ins-perito { margin-top: .3rem; }
+.cs-ins-perito > summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: .3rem; padding: .15rem .6rem; border: 1.5px solid var(--cs-borde); border-radius: 999px; font-size: .78rem; font-weight: 700; color: var(--cs-suave); }
 .cs-ins-perito > summary::-webkit-details-marker { display: none; }
-.cs-ins-perito[open] > summary { background: var(--cs-papel-2); }
-.cs-ins-perito-form { display: flex; flex-wrap: wrap; gap: .5rem; align-items: flex-end; margin-top: .5rem; padding: .7rem; border: 1px solid var(--cs-borde); border-radius: 10px; background: var(--cs-papel); text-align: left; }
+.cs-ins-perito > summary:hover, .cs-ins-perito[open] > summary { background: var(--cs-papel-2); color: var(--cs-texto); }
+.cs-ins-perito-form { display: grid; gap: .5rem; margin-top: .5rem; padding: .7rem; border: 1px solid var(--cs-borde); border-radius: 10px; background: var(--cs-papel-2); text-align: left; }
+.cs-ins-perito-form .cs-campo { width: 100%; min-width: 0; }
+.cs-ins-perito-form .cs-btn { justify-self: start; }
 .cs-ins-tabla td { vertical-align: top; }
 .cs-h2 { font-size: 1.15rem; font-weight: 700; margin: 0; }
 .cs-check { display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; font-size: .9rem; cursor: pointer; }
 .cs-check input { width: 1.15rem; height: 1.15rem; accent-color: var(--cs-acento); }
-.cs-proto-cabeza { display: grid; gap: .75rem; padding: 1rem 1.1rem; margin: 0 0 1rem; border: 1px solid var(--cs-borde); border-radius: 12px; background: var(--cs-papel); }
+.cs-proto-cabeza { display: grid; gap: 1rem; padding: 1.2rem 1.3rem; margin: 0 0 1rem; border: 1px solid var(--cs-borde); border-left: 4px solid var(--cs-acento); border-radius: 12px; background: var(--cs-papel); }
+.cs-proto-version .cs-h2 { font-size: 1.3rem; }
 .cs-proto-version .cs-sub { margin: .3rem 0 0; }
-.cs-proto-botones { display: flex; flex-wrap: wrap; gap: .5rem; }
-.cs-proto-botones .cs-btn { min-height: 44px; }
+.cs-proto-datos-fila { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: .75rem; }
+.cs-proto-dato { padding: .2rem .7rem; border: 1px solid var(--cs-borde); border-radius: 999px; font-size: .82rem; color: var(--cs-suave); white-space: nowrap; }
+.cs-proto-dato strong { color: var(--cs-texto); font-variant-numeric: tabular-nums; }
+.cs-proto-botones { display: flex; flex-wrap: wrap; gap: .5rem; padding-top: 1rem; border-top: 1px solid var(--cs-borde); }
+.cs-proto-botones .cs-btn { min-height: 44px; border-radius: 999px; }
 .cs-proto-nota { margin: 0; font-size: .82rem; }
-.cs-proto-estado { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; justify-content: space-between; padding: .75rem 1rem; margin: 0 0 1rem; border: 1px solid var(--cs-borde); border-radius: 12px; color: var(--cs-suave); }
+.cs-proto-estado { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; justify-content: space-between; padding: .75rem 1rem .75rem 2.6rem; position: relative; margin: 0 0 1rem; border: 1px solid var(--cs-borde); border-radius: 12px; color: var(--cs-suave); background: var(--cs-papel); }
+.cs-proto-estado::before { content: ""; position: absolute; left: 1.05rem; top: 50%; width: .6rem; height: .6rem; margin-top: -.3rem; border-radius: 50%; background: var(--cs-ok); }
 .cs-proto-estado p { margin: 0; }
 .cs-proto-cambios { border: 1.5px solid var(--mostaza, #e3a72f); color: var(--cs-texto); background: rgba(227, 167, 47, .08); }
+.cs-proto-cambios::before { background: var(--mostaza, #e3a72f); }
 .cs-proto-cambios .cs-btn { min-height: 44px; }
 .cs-proto-lista { display: grid; gap: .5rem; }
 .cs-proto-sec { border: 1px solid var(--cs-borde); border-radius: 12px; background: var(--cs-papel); }
@@ -514,6 +528,7 @@ html[data-consola-tema="claro"] .cs-ins-pedida { color: #8a5a00; }
   .cs-contador { padding: .5rem .6rem; }
   .cs-contador strong { font-size: 1.2rem; }
   .cs-ins-acciones { justify-content: flex-start; }
-  .cs-ins-perito { flex-basis: 100%; }
-  .cs-ins-perito > summary { min-height: 44px; display: inline-flex; align-items: center; }
+  .cs-ins-perito > summary { min-height: 44px; padding: .15rem 1rem; }
+  .cs-ins-perito-form .cs-btn, .cs-ins-perito-form .cs-campo { min-height: 44px; }
+  .cs-proto-botones .cs-btn { flex: 1 1 100%; }
 }

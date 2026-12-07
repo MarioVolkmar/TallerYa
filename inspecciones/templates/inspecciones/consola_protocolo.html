@@ -3,8 +3,14 @@
 <section class="cs-proto-cabeza" aria-labelledby="proto-titulo">
   <div class="cs-proto-version">
     <h2 class="cs-h2" id="proto-titulo">Protocolo de peritaje · versión {{ vigente.version }}</h2>
-    <p class="cs-sub">Publicada el {{ vigente.publicado|date:"j M Y" }}{% if vigente.publicado_por %} por {{ vigente.publicado_por.get_full_name|default:vigente.publicado_por.username }}{% endif %} · {{ vigente.cuentas.secciones }} secciones · {{ vigente.cuentas.puntos }} puntos · {{ vigente.cuentas.criticos }} críticos · {{ vigente.cuentas.fotos }} con foto obligatoria</p>
-    <p class="cs-sub">Cada inspección guarda la versión con la que se hizo: publicar no cambia las ya empezadas.</p>
+    <p class="cs-sub">Publicada el {{ vigente.publicado|date:"j M Y" }}{% if vigente.publicado_por %} por {{ vigente.publicado_por.get_full_name|default:vigente.publicado_por.username }}{% endif %}</p>
+    <div class="cs-proto-datos-fila">
+      <span class="cs-proto-dato"><strong>{{ vigente.cuentas.secciones }}</strong> secciones</span>
+      <span class="cs-proto-dato"><strong>{{ vigente.cuentas.puntos }}</strong> puntos</span>
+      <span class="cs-proto-dato"><strong>{{ vigente.cuentas.criticos }}</strong> críticos</span>
+      <span class="cs-proto-dato"><strong>{{ vigente.cuentas.fotos }}</strong> con foto obligatoria</span>
+    </div>
+    <p class="cs-sub cs-proto-nota">Cada inspección guarda la versión con la que se hizo: publicar no cambia las ya empezadas.</p>
   </div>
   <div class="cs-proto-botones">
     <a class="cs-btn cs-btn-sec" href="{% url 'inspecciones:protocolo_pdf_version' vigente.version %}" target="_blank" rel="noopener">Descargar PDF</a>

@@ -9,10 +9,10 @@
     <p class="text-suave mt-1">#{{ i.pk }} · {{ i.paquete }} · <span class="ins-estado ins-estado-{{ i.estado }}">{{ i.get_estado_display }}</span> · ${{ i.precio|intcomma }}{% if i.protocolo_version %} · protocolo v{{ i.protocolo_version }}{% endif %}</p>
     <p class="text-sm text-suave mt-1">{{ i.comprador.get_full_name|default:i.comprador.username }} · <span class="ins-nowrap">{{ i.telefono }}</span>{% if i.direccion %} · {{ i.direccion }}{% if i.barrio %} · {{ i.barrio }}{% endif %}{% endif %}{% if i.enlace_anuncio %} · <a class="boton-texto" href="{{ i.enlace_anuncio }}" target="_blank" rel="noopener noreferrer">anuncio</a>{% endif %}</p>
     {% if i.notas %}<p class="text-sm mt-2">«{{ i.notas }}»</p>{% endif %}
-    {% if i.estado != "terminada" and i.estado != "cancelada" %}<div class="ins-cita-acciones mt-3">
-      {% if contacto.tel %}<a class="ins-accion" href="{{ contacto.tel }}">Llamar</a>{% endif %}
-      {% if contacto.whatsapp %}<a class="ins-accion" href="{{ contacto.whatsapp }}" target="_blank" rel="noopener noreferrer">WhatsApp</a>{% endif %}
-      {% if contacto.mapa %}<a class="ins-accion" href="{{ contacto.mapa }}" target="_blank" rel="noopener noreferrer">Mapa</a>{% endif %}
+    {% if i.estado != "terminada" and i.estado != "cancelada" %}<div class="ins-contacto mt-3">
+      {% if contacto.tel %}<a class="btn btn-borde ins-btn" href="{{ contacto.tel }}">{% include "inspecciones/_ic.html" with n="tel" %}Llamar</a>{% endif %}
+      {% if contacto.whatsapp %}<a class="btn btn-borde ins-btn" href="{{ contacto.whatsapp }}" target="_blank" rel="noopener noreferrer">{% include "inspecciones/_ic.html" with n="chat" %}WhatsApp</a>{% endif %}
+      {% if contacto.mapa %}<a class="btn btn-borde ins-btn" href="{{ contacto.mapa }}" target="_blank" rel="noopener noreferrer">{% include "inspecciones/_ic.html" with n="mapa" %}Mapa</a>{% endif %}
     </div>{% endif %}
   </header>
 
