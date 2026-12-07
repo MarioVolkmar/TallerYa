@@ -69,6 +69,15 @@ def tiene_pico_placa(moto, d):
 def resumen(moto, hoy=None):
     """Datos para la tarjeta de la moto."""
     hoy = hoy or timezone.localdate()
+    guardado = getattr(moto, "_resumen_pyp", None)  # la ficha lo pide dos veces (vista y etiqueta) en la misma petición
+    if guardado and guardado[0] == (hoy, moto.placa):
+        return guardado[1]
+    datos = resumen_nuevo(moto, hoy)
+    moto._resumen_pyp = ((hoy, moto.placa), datos)
+    return datos
+
+
+def resumen_nuevo(moto, hoy):
     datos = {"placa": moto.placa, "regla": None}
     regla = regla_vigente(hoy)
     if not moto.placa or not regla:

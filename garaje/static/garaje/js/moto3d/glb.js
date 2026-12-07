@@ -46,6 +46,12 @@ export function adelantarGlb(linea) {
   if (url && !adelantados.has(url)) { adelantados.set(url, fetch(url, { priority: "low" }).catch(() => null)); pideMeshopt(url); }
 }
 
+// Lectura del GLB por adelantado: no depende de la moto, así que puede correr mientras se arma la genérica (moto3d.js)
+const leidos = new Map();
+export function prepararGlb(url) {
+  if (!leidos.has(url)) { const p = leerGlb(url); p.catch(() => {}); leidos.set(url, p); }
+}
+
 async function leerGlb(url) {
   const previa = adelantados.get(url);
   adelantados.delete(url);
@@ -484,7 +490,8 @@ function tornearLlanta(n) {
 
 // Monta el GLB en moto (lo que devuelve construirMoto). Devuelve true si quedó puesto.
 export async function montarGlb(moto, url) {
-  const nodos = await leerGlb(url);
+  const nodos = await (leidos.get(url) ?? leerGlb(url));
+  leidos.delete(url);
   const M = moto.M;
   // Modo «modelo completo» (extras.modelo_completo en la escena, 21-nov-2026): el GLB se muestra tal cual. El visor solo
   // gira las ruedas, enciende las luces del GLB, pinta según Personalizar y aplica Rayos X (y pone la placa): sin pata, espejos,

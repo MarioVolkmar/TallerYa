@@ -9,7 +9,7 @@ import { construirMoto } from "./moto3d/construir.js";
 import { texturaCalca, ponerPlaca } from "./moto3d/texturas.js";
 import { unirEstaticas } from "./moto3d/geometria.js";
 import { rasgosDe } from "./moto3d/rasgos.js";
-import { glbDeLinea, montarGlb } from "./moto3d/glb.js"; // piloto: carrocería GLB con ?modelo3d=glb
+import { glbDeLinea, montarGlb, prepararGlb } from "./moto3d/glb.js"; // piloto: carrocería GLB con ?modelo3d=glb
 
 
 // Línea de tiempo de la carga (ms desde que se abrió la página): __visor.info().tiempos
@@ -167,9 +167,10 @@ async function iniciar(lecturaCache = Promise.resolve()) {
   await lecturaCache;
   const t0Armado = performance.now();
   pedazos.desde = performance.now();
-  const moto = await construirMoto(datos.specs, datos.color, datos.linea || "");
   // Carrocería realista de la línea, si la tiene (moto3d/glb.js; ?modelo3d=procedural la apaga); si falla, queda la procedural
   const urlGlb = glbDeLinea(datos.linea);
+  if (urlGlb) prepararGlb(urlGlb); // (se lee y se decodifica a la par del armado de la genérica)
+  const moto = await construirMoto(datos.specs, datos.color, datos.linea || "");
   if (urlGlb) {
     try { await montarGlb(moto, urlGlb); marcar("glb"); } catch (e) { console.warn("GLB sin cargar: queda la moto procedural", e); }
   }

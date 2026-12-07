@@ -118,13 +118,22 @@ def generar_si_toca(request):
 
 def contexto(request):
     """Procesador de contexto: cantidad de notificaciones sin leer para la campanita."""
-    from consola.ajustes import sin_modulos_apagados
+    from consola.ajustes import prefijos_apagados
+    from garaje.avisos import es_urgente
     usuario = getattr(request, "user", None)
     if not usuario or not usuario.is_authenticated:
         return {}
     generar_si_toca(request)
-    return {"notificaciones_sin_leer": sin_modulos_apagados(Notificacion.objects.filter(usuario=usuario, leida=False)).count(),
-            "notificaciones_urgentes": contar_urgentes(usuario)}
+    # Una sola consulta para las dos cifras (antes: un count y otra lista de claves)
+    filas = list(Notificacion.objects.filter(usuario=usuario, leida=False).values_list("clave", "url"))
+    apagados = tuple(prefijos_apagados())
+    hoy = timezone.localdate()
+    return {"notificaciones_sin_leer": sum(1 for _, url in filas if not (apagados and (url or "").startswith(apagados))),
+            "notificaciones_urgentes": sum(1 for c, _ in filas if _clave_urgente(c) and es_urgente(c, hoy))}
+
+
+def _clave_urgente(clave):
+    return clave.startswith(("doc:", "pyp:")) or ":vencido:" in clave
 
 
 def contar_urgentes(usuario):

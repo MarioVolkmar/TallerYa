@@ -127,6 +127,20 @@ class BuscadorTests(TestCase):
         self.assertEqual(res["irrelevantes"], 0, fallas)
         self.assertEqual(res["vacios_ok"], res["vacios"], fallas)
 
+    def test_banco2_sin_semantica(self):
+        """Banco 2 (jerga, errores de ortografía y síntomas combinados): el modo sin IA ni e5 debe acertar solo."""
+        res, filas = casos.medir(lambda x, t, r: [c["clave"] for c in libre.buscar(x, t, r, semantico=False)],
+                                 casos.CASOS_BANCO2)
+        fallas = [f"{f['texto']!r} → {f['claves']} (esperadas {f['esperadas']})" for f in filas if not f["p1"]]
+        self.assertGreaterEqual(res["top3"], 0.95 * res["con_falla"], fallas)
+        self.assertGreaterEqual(res["top1"], 0.90 * res["con_falla"], fallas)
+        self.assertLessEqual(res["irrelevantes"], 5, fallas)
+
+    def test_errores_de_ortografia(self):
+        self.assertIn("prende", libre.corregir_ortografia("no preende"))
+        self.assertIn("ahoga", libre.corregir_ortografia("se aoga"))
+        self.assertEqual(libre.corregir_ortografia("moto"), "moto")
+
     def test_cuesta_prender_en_frio_no_es_el_clutch(self):
         """El caso que reportó el usuario: primero la mezcla en frío y nada de la caja ni del clutch."""
         for t in ("cadena", "cvt"):

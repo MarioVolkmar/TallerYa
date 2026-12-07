@@ -9,6 +9,7 @@ enlace que daría responder las preguntas. Dos capas, ambas locales y en CPU:
    hojas precalculado por `manage.py indexar_diagnostico`. Solo se usa si están el modelo, el índice al día y las
    librerías; si falta algo queda la capa léxica sola. Ver informes_noche/diagnostico-ia.md para activarla.
 """
+import difflib
 import hashlib
 import json
 import logging
@@ -67,10 +68,10 @@ JERGA = [
      "al frenar chillido agudo chilla pastillas"),
     (r"casca\w*|pistonea\w*|tiquetea|taca ?taca|tic ?tac|tiqui|golpeteo metalico", "tic tic metalico valvulas golpe"),
     (r"traque\w*|matraca|cascajo|suena como (lata|tarro|cadena)|suena suelt\w*|carraca", "traqueteo de cadena suelta ruido"),
-    (r"golpe\w*|tun ?tun|toc ?toc|martill\w*", "golpe seco y hondo"),
+    (r"^(?!.*(manubrio|timon|cacho|direccion|rueda|barras|freno|frenar)).*(golpe\w*|tun ?tun|toc ?toc|martill\w*)", "golpe seco y hondo"),
     (r"zumb\w*|aullido|silbido|zumbido", "zumba chilla"),
     (r"raspa\w*|metal con metal|metal contra metal|chirr\w*|suena a hierro", "raspado de metal contra metal"),
-    (r"(?<!no )\b(suena|ruido|sonido|bulla)", "ruido extrano"),
+    (r"(?<!no )\b(suena|ruido|sonido|bulla|cruj\w*)", "ruido extrano"),
     (r"petarde\w*|explota|explosiones|tira tiros|tiros|truena|revienta|disparos", "petardeo escape"),
     (r"(exhosto|exosto|exhosto|mofle|mofler|silenciador|tubo de escape|escape) (sopla|pita|suena|roto)|sopla el (exhosto|exosto|mofle|escape)", "escape soplido fuga"),
     (r"exhosto|exosto|mofle|mofler|silenciador", "escape"),
@@ -81,15 +82,15 @@ JERGA = [
     (r"bambole\w*|culea|colea|coletea|serpente\w*|se menea|zigzaguea|shimmy|se sacude", "inestable manubrio se sacude a velocidad"),
     (r"se (va|jala|tira|carga) (para|hacia|pa) (un|el) lado|se (va|jala|tira) (a la|para la) (derecha|izquierda)|tumba (para|a) un lado", "se va hacia un lado sin soltar el manubrio"),
     (r"(direccion|cacho|manubrio|timon) (dura|duro|pesada|pesado|tiesa|tieso|se traba|se pega)", "la direccion esta dura o pesada"),
-    (r"(pinch\w*|ponch\w*|desinfl\w*|se baja la llanta|llanta (baja|vacia|bajita)|pinchazo|sin aire la llanta)", "una llanta se ve baja o se desinfla pinchada"),
-    (r"rin (torcido|chueco|doblado)|llanta (torcida|chueca|deforme)", "rin torcido llanta deformada desbalanceada"),
+    (r"(pinch\w*|ponch\w*|desinfl\w*|se baja la llanta|llanta (baja|vacia|bajita)|pinchazo|sin aire la llanta|llanta.{0,30}(sin aire|vacia|baja|desinfl\w*))", "una llanta se ve baja o se desinfla pinchada"),
+    (r"\brin\b.{0,25}(torcid|chuec|dobl)\w*|llanta.{0,25}(torcid|chuec|deform)\w*|rin (torcido|chueco|doblado)", "rin torcido llanta deformada desbalanceada"),
     (r"(policias? acostados?|resaltos?|reductores?|huecos?|baches?|tumbones?)", "al pasar huecos o policias acostados suspension"),
     (r"telescopios?|barras? (delanteras?|de adelante)|botella", "barras de la suspension delantera"),
     (r"monoshock|mono\b|amortiguador(es)?|shock", "amortiguador suspension"),
     (r"tijera|basculante", "suspension trasera rueda trasera"),
     # Frenos
     (r"no frena|frena (muy |bien |re )?(poco|poquito|mal|nada)|no (agarra|coge) el freno|freno (malo|flojo|largo)|cuesta frenar", "frena mal firme pero frena poco"),
-    (r"esponj\w*|se hunde|manigueta (blanda|floja|larga|se va al fondo|llega al manubrio)|(manigueta|pedal).{0,20}\b(llega|se va|toca|pega)\w* (hasta |al |el |con |la )*(fondo|manubrio|puno|timon|cacho|piso)|pedal (blando|se va al fondo|se hunde)", "la manigueta o el pedal se hunde esponjoso aire frenos"),
+    (r"esponj\w*|se hunde|(manigueta|palanca|pedal) (de \w+ )?(esta |anda |queda )?(blanda|blando)|manigueta (blanda|floja|larga|se va al fondo|llega al manubrio)|(manigueta|pedal).{0,20}\b(llega|se va|toca|pega)\w* (hasta |al |el |con |la )*(fondo|manubrio|puno|timon|cacho|piso)|pedal (blando|se va al fondo|se hunde)", "la manigueta o el pedal se hunde esponjoso aire frenos"),
     (r"(freno|rueda) (pegado|pegada|amarrado|amarrada|se queda pegado|se queda frenado)|se queda frenad\w*|se calienta la rueda|rueda caliente", "se queda frenado o la rueda se calienta freno pegado"),
     (r"pastas?|zapatas?|pastilla(s)?|bandas? (de freno|del freno)", "pastillas bandas freno"),
     (r"pulsa|pulsea|late (el freno|la manigueta)|disco (torcido|chueco)", "al frenar pulsa la manigueta o el pedal disco torcido"),
@@ -118,7 +119,7 @@ JERGA = [
     # Eléctrico
     (r"(luces?|farola|bombillos?) (bajitas?|bajas?|titilan|parpade\w*|tiemblan|suben y bajan|debiles)|titila\w*|parpade\w*", "las luces bajan o parpadean con las revoluciones no carga"),
     (r"(no prende|no sirve|no funciona|fundid\w*|quemad\w*) (la |el )?(farola|luz|stop|direccional|bombillo|exploradoras?|pidevias?)|(farola|stop|direccional|bombillo|pidevias?) (no prende|fundid\w*|quemad\w*|no sirve|no funciona|no enciende)", "una luz no prende farola stop o direccional bombillo"),
-    (r"(bateria|pila) (se descarga|se baja|descargada|muerta|no aguanta|no dura|se (le )?acaba)|amanece (sin|descargada)|se descarga (la bateria|sola)|no carga", "la bateria se descarga sola no carga"),
+    (r"(bateria|pila) (se descarga|se baja|descargada|muerta|no aguanta|no dura|se (le )?acaba)|amanece (sin(?! aire)|descargada)|se descarga (la bateria|sola)|no carga", "la bateria se descarga sola no carga"),
     (r"(pito|bocina|tablero|velocimetro|tacometro|odometro|pantalla|indicador(es)?|mandos?|suiche|switch|interruptor) (no )?(suena|sirve|funciona|prende|marca|se apaga)|no (pita|marca)", "el tablero el pito o un mando no funciona fusible"),
     (r"corto|chisp\w* (los|un|del) cables?|cable(s)? (quemad\w*|derretid\w*|pelad\w*)", "cortocircuito cable quemado"),
     (r"fusible", "fusible"),
@@ -128,6 +129,19 @@ JERGA = [
      "frena mal firme pero frena poco"),
     (r"no (suena|sirve|funciona|pita|prende|marca) (el |la )?(pito|bocina|tablero|velocimetro|tacometro|pantalla|mandos?|suiche)",
      "el tablero el pito o un mando no funciona fusible"),
+    # Banco 2 (7-dic)
+    (r"(huele|olor|huelen?) (a )?dulce|dulzon", "refrigerante verde azul o rosado huele dulce humo blanco y espeso empaque de culata"),
+    (r"(bot\w*|gote\w*|chorre\w*|pierd\w*|sale\w*|se va\w*) (el |la |de |un )?(refrigerante|liquido refrigerante|agua verde|agua rosada)", "fuga o goteo de refrigerante manguera radiador"),
+    (r"(boton|arranque|encendido|suiche|darle|doy|di\b|pulso|aprieto)\w*.{0,40}\b(tac|tic|clic|click|chasquido|trac)\b|\b(tac ?){3,}", "no prende no hace nada o solo suena un clic muy debiles bateria descargada"),
+    (r"(burro|motor de arranque|arranque)\b.{0,15}no (gira|da vueltas|mueve)|(se apagan?|se van) las luces.{0,20}(clic|arranque|burro)|(clic|arranque|burro).{0,30}(se apagan?|se van) las luces",
+     "no prende no hace nada o solo suena un clic muy debiles bateria descargada"),
+    (r"no (le )?(entran|entra|pasan|pasa|engranan) (los |las |el |la )?(cambios?|marchas?)|(cambios?|marchas?) (no )?(entran|raspan|crujen)", "cuesta meter los cambios o suenan al entrar clutch"),
+    (r"(manubrio|timon|cacho|direccion|barras?|adelante).{0,40}(golpe\w*|tun ?tun|toc ?toc|clac|clonc|cloc)|(golpe\w*|tun ?tun|toc ?toc|clac|clonc).{0,30}(manubrio|timon|cacho|direccion)",
+     "vibra en el manubrio sobre todo al frenar o en curvas balineras de la direccion o barras"),
+    (r"(zumb\w*|zumbido|silb\w*|ronronea|ronca|suena).{0,30}(rueda|llanta)\b.{0,40}(rod|velocidad|rapido|andando|voy)|(rueda|llanta)\b.{0,30}(zumb\w*|zumbido|ronronea|ronca)",
+     "ruido extrano de las ruedas al rodar balineras de la rueda gastadas"),
+    (r"(tirone\w*|jalone\w*|brinc\w*|patea|cabece\w*|sacude).{0,25}(al|cuando|para) (arrancar|salir|arranque|empezar|iniciar)|(al|cuando) (arrancar|salir|arranque|empezar).{0,25}(tirone\w*|jalone\w*|brinc\w*|patea|sacude)|(huele|olor).{0,12}quemad\w*.{0,30}(arranc|salir|embrague|correa|variador)",
+     "tiembla o vibra al arrancar desde quieta clutch centrifugo o campana gastados"),
 ]
 _JERGA = [(re.compile(p), extra) for p, extra in JERGA]
 
@@ -172,9 +186,48 @@ def _coloquial(t):
     return re.sub(r"\b([a-z]{3,})it([oa]s?)\b", r"\1\2", t)
 
 
+# Errores de ortografía frecuentes que no alcanza a cubrir la comparación difusa
+ERRORES = {"preende": "prende", "prensde": "prende", "aoga": "ahoga", "ahoga": "ahoga", "exoto": "exosto", "exausto": "exosto",
+           "exhausto": "exosto", "esosto": "exosto", "cloch": "clutch", "klutch": "clutch", "clotch": "clutch", "freo": "freno",
+           "fren": "freno", "bateia": "bateria", "baterja": "bateria", "vateria": "bateria", "vibre": "vibra", "bibra": "vibra",
+           "tembla": "tiembla", "temblor": "tiembla", "aselero": "acelero", "asel": "acel", "gazolina": "gasolina",
+           "gasolna": "gasolina", "acite": "aceite", "aseite": "aceite", "aseyte": "aceite", "bujia": "bujia", "buji": "bujia",
+           "carburadro": "carburador", "karburador": "carburador", "cadean": "cadena", "cadenas": "cadena", "lanta": "llanta",
+           "yanta": "llanta", "chanta": "llanta", "suspencion": "suspension", "suspension": "suspension", "ruido": "ruido",
+           "recalienta": "recalienta", "recalentando": "recalienta", "calienta": "calienta", "kalienta": "calienta"}
+
+
+@lru_cache(maxsize=1)
+def _vocabulario():
+    palabras = set()
+    for t in ("cadena", "cvt"):
+        for r in ("", "aire", "liquido"):
+            for h in hojas(t, r):
+                palabras.update(w for w in re.findall(r"[a-z]+", plano(h["texto"])) if len(w) >= 5)
+    for patron, extra in JERGA:
+        palabras.update(w for w in re.findall(r"[a-z]+", plano(extra)) if len(w) >= 5)
+    return palabras
+
+
+def corregir_ortografia(texto):
+    """Texto plano con las palabras mal escritas llevadas a la palabra que probablemente quiso: lista ERRORES y, para
+    palabras de 6+ letras que no están en el vocabulario del árbol, la más parecida (misma inicial, parecido ≥ 0,86)."""
+    vocab = _vocabulario()
+
+    def arreglar(m):
+        w = m.group(0)
+        if w in ERRORES:
+            return ERRORES[w]
+        if len(w) < 6 or w in vocab or raiz(w) in {raiz(v) for v in vocab if v[0] == w[0]}:
+            return w
+        cerca = difflib.get_close_matches(w, [v for v in vocab if v[0] == w[0]], n=1, cutoff=0.86)
+        return cerca[0] if cerca else w
+    return re.sub(r"[a-z]+", arreglar, texto)
+
+
 def expandir(texto):
     """Texto plano (en su forma base) + las expansiones de jerga que dispara, buscadas en las dos formas."""
-    original = plano(texto)
+    original = corregir_ortografia(plano(texto))
     t = _coloquial(original)
     extra = [e for patron, e in _JERGA if patron.search(t) or patron.search(original)]
     return " ".join([t] + list(dict.fromkeys(extra)))

@@ -19,6 +19,13 @@ DIAS_POSPUESTA = 7          # tras «ahora no»
 MIN_DIAS_ESTIMAR = 14       # menos que esto el ritmo no dice nada
 
 
+
+def _ultima_lectura(moto):
+    """La lectura más reciente; si la moto trae las lecturas precargadas (ficha), sin otra consulta."""
+    if "lecturas" in getattr(moto, "_prefetched_objects_cache", {}):
+        return next(iter(moto.lecturas.all()), None)
+    return moto.lecturas.order_by("-fecha", "-creado").first()
+
 def registrar_lectura(moto, km, fecha=None, estimada=False):
     """Guarda una lectura y, si el km sube, lo deja como km actual de la moto. Devuelve la lectura o None si el km
     no sube (una lectura menor no se guarda: la corrección del odómetro va por el formulario de km)."""
@@ -36,7 +43,7 @@ def registrar_lectura(moto, km, fecha=None, estimada=False):
 def km_estimado_hoy(moto, hoy=None):
     """Km que probablemente marca hoy el odómetro (redondeado a 100), o None si no hay con qué estimar."""
     hoy = hoy or timezone.localdate()
-    ultima = moto.lecturas.order_by("-fecha", "-creado").first() if moto.pk else None
+    ultima = _ultima_lectura(moto) if moto.pk else None
     fecha = ultima.fecha if ultima else (timezone.localdate(moto.creado) if moto.creado else hoy)
     dias = (hoy - fecha).days
     ritmo, _ = ritmo_km(moto, hoy)
@@ -51,7 +58,7 @@ def pregunta_km(moto, hoy=None):
     hoy = hoy or timezone.localdate()
     if moto.km_pregunta_pospuesta and (hoy - moto.km_pregunta_pospuesta).days < DIAS_POSPUESTA:
         return None
-    ultima = moto.lecturas.order_by("-fecha", "-creado").first()
+    ultima = _ultima_lectura(moto)
     if not ultima or (hoy - ultima.fecha).days < DIAS_ENTRE_PREGUNTAS:
         return None
     km = km_estimado_hoy(moto, hoy)
@@ -61,6 +68,6 @@ def pregunta_km(moto, hoy=None):
 def km_valido(moto, km, hoy=None):
     """¿Es creíble que la moto tenga `km` hoy? (sube, y no más de lo que permite el ritmo máximo desde la última lectura)."""
     hoy = hoy or timezone.localdate()
-    ultima = moto.lecturas.order_by("-fecha", "-creado").first()
+    ultima = _ultima_lectura(moto)
     desde = ultima.fecha if ultima else hoy
     return moto.km_actual < km <= moto.km_actual + RITMO_MAX * max(1, (hoy - desde).days)

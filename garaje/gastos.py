@@ -66,7 +66,11 @@ def _km_en(puntos, fecha):
 
 def _puntos(moto):
     """(fecha, km) de las lecturas más el km con que se registró la moto, ordenados por fecha."""
-    return sorted([(timezone.localtime(moto.creado).date(), moto.km_inicial)] + list(moto.lecturas.values_list("fecha", "km")))
+    if "lecturas" in getattr(moto, "_prefetched_objects_cache", {}):
+        lecturas = [(lec.fecha, lec.km) for lec in moto.lecturas.all()]
+    else:
+        lecturas = list(moto.lecturas.values_list("fecha", "km"))
+    return sorted([(timezone.localtime(moto.creado).date(), moto.km_inicial)] + lecturas)
 
 
 def movimientos(moto, puntos=None):

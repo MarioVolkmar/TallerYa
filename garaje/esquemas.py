@@ -18,6 +18,7 @@ import hashlib
 import json
 import re
 import shutil
+import time
 from pathlib import Path
 
 from django.conf import settings
@@ -197,6 +198,7 @@ def publicar(origen=None, destino=None):
         if viejo.name not in vivos:
             viejo.unlink()
     _escribir(destino / "indice.json", json.dumps(indice, ensure_ascii=False, indent=1) + "\n")
+    (destino / "indice.json").touch()  # si nada cambió, el índice quedaba más viejo que la fuente y se republicaba en cada visita (DEBUG)
     _cache.clear()
     return indice
 
@@ -219,11 +221,14 @@ def _fuente_mas_nueva(origen, indice):
 def indice():
     """Lista de láminas publicadas (de `indice.json`, en memoria mientras no cambie el archivo)."""
     ruta = DESTINO / "indice.json"
-    if settings.DEBUG and (fuente() / "esquema.js").is_file() and (not ruta.is_file() or _fuente_mas_nueva(fuente(), ruta)):
-        try:
-            publicar()
-        except (OSError, ValueError):
-            pass
+    # En DEBUG se revisa la fuente a lo sumo cada 3 s (antes: ~450 stat() por llamada y varias llamadas por página)
+    if settings.DEBUG and time.monotonic() - _cache.get("revisado", -99) > 3:
+        _cache["revisado"] = time.monotonic()
+        if (fuente() / "esquema.js").is_file() and (not ruta.is_file() or _fuente_mas_nueva(fuente(), ruta)):
+            try:
+                publicar()
+            except (OSError, ValueError):
+                pass
     try:
         mtime = ruta.stat().st_mtime
     except OSError:

@@ -614,6 +614,9 @@ class Despiece(models.Model):
         if guardado and guardado[0] == clave:
             return guardado[1]
         opciones = list(cls.objects.filter(linea_id=moto.linea_id, activo=True))
+        if linea := moto._state.fields_cache.get("linea"):  # la línea ya viene con la moto: no se pide (ni su marca) otra vez
+            for d in opciones:
+                d.linea = linea
         elegido = min(opciones, key=lambda d: (d.anio > moto.modelo, abs(d.anio - moto.modelo))) if opciones else None
         moto._despiece_para = (clave, elegido)
         return elegido

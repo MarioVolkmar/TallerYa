@@ -628,7 +628,7 @@ def _en_curso(usuario):
 @con_motociclista
 def detalle(request, pk):
     # ajustes: los usan el plan y la agenda (una consulta para los dos)
-    moto = (Moto.objects.select_related("linea", "linea__marca").prefetch_related("ajustes")
+    moto = (Moto.objects.select_related("linea", "linea__marca").prefetch_related("ajustes", "lecturas")
             .filter(pk=pk, motociclista=request.motociclista).first())
     if not moto:
         # Puede ser de otra cuenta o haber sido eliminada; no decimos cuál para no revelar nada.

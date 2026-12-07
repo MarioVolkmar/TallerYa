@@ -34,6 +34,11 @@ def _perfil(context):
     return request._perfil_dm
 
 
+def _vigente_o_none(vs, hoy):
+    """La verificación aprobada y sin vencer (la de vence más lejano), o None."""
+    return next((v for v in vs if v.estado == "aprobada" and v.vence and v.vence >= hoy), None)
+
+
 @register.simple_tag(takes_context=True)
 def ruta_menu(context):
     return activo() and _perfil(context) is not None
@@ -61,14 +66,15 @@ def ruta_moto(context, moto, plan):
         datos["invitar"] = prendido and por_uso and _perfil(context) is None
         return datos
     from garaje import pico_placa
-    from ..models import verificacion_vigente
     hoy = timezone.localdate()
     perfil = _perfil(context)
+    # una consulta con las verificaciones aprobadas y pendientes (antes: dos)
+    vs = list(perfil.verificaciones.filter(estado__in=["aprobada", "pendiente"]).order_by("-vence")) if perfil and perfil.pk else []
     datos.update({
         "pyp": pico_placa.resumen(moto, hoy),
         "manana_pyp": pico_placa.tiene_pico_placa(moto, hoy + timedelta(days=1))[0] if moto.placa else False,
-        "verificado": (vigente := verificacion_vigente(perfil, hoy) if perfil else None),
-        "verif_pendiente": bool(perfil) and not vigente and perfil.verificaciones.filter(estado="pendiente").exists(),
+        "verificado": (vigente := _vigente_o_none(vs, hoy)),
+        "verif_pendiente": bool(perfil) and not vigente and any(v.estado == "pendiente" for v in vs),
         "jornada_hoy": perfil.jornadas.filter(fecha=hoy).exists() if perfil else False,
     })
     return datos
