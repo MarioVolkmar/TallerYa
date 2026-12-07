@@ -1,0 +1,8 @@
+{# Un campo del formulario de venta. Variables: f (campo), prefijo, sufijo, clase, sin_opcional #}
+<div class="{{ clase }}">
+  <label class="campo-label" for="{{ f.id_for_label }}"><span>{{ f.label }}{% if not f.field.required and not sin_opcional %} <span class="text-suave font-normal">(opcional)</span>{% endif %}</span></label>
+  {% if prefijo or sufijo %}<div class="vt-grupo{% if f.errors %} con-error{% endif %}">{% if prefijo %}<span class="vt-afijo" aria-hidden="true">{{ prefijo }}</span>{% endif %}{{ f }}{% if sufijo %}<span class="vt-afijo" aria-hidden="true">{{ sufijo }}</span>{% endif %}</div>
+  {% else %}{{ f }}{% endif %}
+  {% if f.help_text %}<p class="text-xs text-suave mt-1.5">{{ f.help_text }}</p>{% endif %}
+  {% for e in f.errors %}<p class="error">{{ e }}</p>{% endfor %}
+</div>

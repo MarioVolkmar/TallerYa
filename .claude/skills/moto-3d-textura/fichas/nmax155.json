@@ -1,0 +1,29 @@
+{
+ "entre_ejes": 1.34, "internos_de": "../../../../garaje/static/garaje/modelos/nmax155_tripo.glb", "franja_mm": 14, "giro": 0,
+ "ruedas": {"del": {"rin": 0.685, "disco": {"r": 0.135, "z": [-0.082, -0.0535]}},
+            "tras": {"rin": 0.665, "disco": {"r": 0.13, "z": [-0.107, -0.074]}}},
+ "pintura": {"luz": [0.5, 2], "sat": [-1, 0.22], "area_min_cm2": 100, "hueco_max_cm2": 5},
+ "con_pintura": [{"x": [0.6, 0.8], "y": [0.78, 0.86], "az": [-1, 0.09], "luz_min": 0.3}],
+ "sin_pintura": [{"az": [0.27, 1], "y": [1.0, 2]}, {"x": [-0.72, -0.6], "y": [0.5, 0.628], "az": [0.12, 0.215]}, {"x": [-0.4, -0.25], "y": [0.36, 0.5]}, {"x": [0.0, 0.35], "y": [1.0, 2]}],
+ "zonas": [
+  {"nodo": "negro_brillo.visor", "poligonos": {"lado": [[0.36, 1.05], [0.42, 1.0], [0.6, 0.80], [0.66, 0.76], [0.78, 0.83], [0.44, 1.24], [0.37, 1.2]]}, "bajo_pintura": true, "extras": {"rol": "visor_fijo", "acabado": {"roughness": 0.3}}},
+  {"nodo": "asiento.asiento", "bajo_pintura": true, "ambos": true, "poligonos": {
+    "arriba": [[-0.83, 0], [-0.825, 0.04], [-0.8, 0.08], [-0.76, 0.12], [-0.6, 0.168], [-0.55, 0.195], [-0.43, 0.215], [-0.234, 0.2], [-0.052, 0.17], [0.03, 0.12], [0.05, 0]],
+    "lado": [[0.04, 0.607], [-0.12, 0.615], [-0.3, 0.67], [-0.4, 0.71], [-0.55, 0.75], [-0.6, 0.8], [-0.85, 0.82], [-0.85, 0.92], [-0.5, 0.92], [0.05, 0.8]]}},
+  {"nodo": "luz.faro_i", "az": [0.02, 1], "z": [0, 1], "x": [0.5, 1], "ambos": true, "poligonos": {"frente": [[0, 0.783], [0.06, 0.792], [0.1, 0.806], [0.165, 0.817], [0.187, 0.807], [0.192, 0.79], [0.178, 0.747], [0.15, 0.715], [0.108, 0.69], [0.05, 0.706], [0, 0.71]]}, "extras": {"lampara": {"tipo": "faro"}, "brillo": 0.35, "acabado": {"roughness": 0.12, "clearcoat": 1, "clearcoatRoughness": 0.04}}},
+  {"nodo": "luz.faro_d", "az": [0.02, 1], "z": [-1, 0], "x": [0.5, 1], "ambos": true, "poligonos": {"frente": [[0, 0.783], [0.06, 0.792], [0.1, 0.806], [0.165, 0.817], [0.187, 0.807], [0.192, 0.79], [0.178, 0.747], [0.15, 0.715], [0.108, 0.69], [0.05, 0.706], [0, 0.71]]}, "extras": {"lampara": {"tipo": "faro"}, "brillo": 0.35, "acabado": {"roughness": 0.12, "clearcoat": 1, "clearcoatRoughness": 0.04}}},
+  {"nodo": "negro_brillo.frente", "az": [-1, 0.0205], "x": [0.5, 1], "ambos": true, "poligonos": {"frente": [[0, 0.783], [0.06, 0.792], [0.06, 0.706], [0, 0.71]]}},
+  {"nodo": "mica_dir.direccional_del_i", "z": [0.19, 1], "poligonos": {"lado": [[0.455, 0.455], [0.505, 0.517], [0.575, 0.517], [0.555, 0.465], [0.52, 0.41], [0.46, 0.41]]}, "extras": {"lampara": {"tipo": "direccional"}, "emisivo": "#9a4200"}},
+  {"nodo": "mica_dir.direccional_del_d", "z": [-1, -0.19], "poligonos": {"lado": [[0.455, 0.455], [0.505, 0.517], [0.575, 0.517], [0.555, 0.465], [0.52, 0.41], [0.46, 0.41]]}, "extras": {"lampara": {"tipo": "direccional"}, "emisivo": "#9a4200"}},
+  {"nodo": "mica_dir.direccional_tras_i", "x": [-1.1, -0.7], "z": [0, 1], "ambos": true, "poligonos": {"atras": [[0.176, 0.773], [0.152, 0.737], [0.128, 0.733], [0.098, 0.77], [0.058, 0.803], [0.07, 0.815], [0.12, 0.805], [0.165, 0.785]]}, "extras": {"lampara": {"tipo": "direccional"}, "emisivo": "#9a4200"}},
+  {"nodo": "mica_dir.direccional_tras_d", "x": [-1.1, -0.7], "z": [-1, 0], "ambos": true, "poligonos": {"atras": [[0.176, 0.773], [0.152, 0.737], [0.128, 0.733], [0.098, 0.77], [0.058, 0.803], [0.07, 0.815], [0.12, 0.805], [0.165, 0.785]]}, "extras": {"lampara": {"tipo": "direccional"}, "emisivo": "#9a4200"}},
+  {"nodo": "stop.stop", "x": [-1.1, -0.82], "ambos": true, "poligonos": {"atras": [[-0.01, 0.85], [0.04, 0.845], [0.066, 0.815], [0.066, 0.803], [0.105, 0.77], [0.132, 0.734], [0.126, 0.707], [-0.01, 0.705]]}, "extras": {"lampara": {"tipo": "stop"}, "emisivo": "#ff1414", "brillo": 0.4, "acabado": {"roughness": 0.1, "clearcoat": 1}}},
+  {"nodo": "luz.luz_placa", "x": [-0.9, -0.83], "az": [-1, 0.075], "y": [0.638, 0.67], "extras": {"brillo": 0.12}},
+  {"nodo": "reflector.naranja", "x": [-1.1, -0.7], "y": [0.36, 0.7], "sat": [0.3, 2], "luz": [0.28, 2]},
+  {"nodo": "dorado.depositos", "x": [-0.74, -0.6], "y": [0.5, 0.64], "az": [0.12, 0.25], "sat": [0.15, 2], "luz": [0.4, 2], "extras": {"pieza": "suspension_tras"}},
+  {"nodo": "metal.posapies", "x": [-0.4, -0.25], "y": [0.36, 0.5], "az": [0.18, 0.4], "luz": [0.45, 2], "extras": {"acabado": {"roughness": 0.4, "metalness": 0.5}}},
+  {"nodo": "oscuro.horquilla", "bajo_pintura": true, "poligonos": {"lado": [[0.55, 0.47], [0.605, 0.47], [0.715, 0.23], [0.655, 0.23]]}, "az": [0.085, 0.145], "extras": {"pieza": "suspension_del"}},
+  {"nodo": "oscuro.amortiguadores", "x": [-0.74, -0.6], "y": [0.3, 0.52], "az": [0.1, 0.17], "extras": {"pieza": "suspension_tras"}}
+ ],
+ "placa": {"c": [-0.932, 0.495, 0], "incl": -0.31, "tam": [0.2, 0.11]}
+}

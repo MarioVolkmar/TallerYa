@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+{% load humanize seo %}
+{% block title %}Inspección de motos usadas antes de comprar · TallerYa{% endblock %}
+{% block seo %}{% seo titulo="Inspección de motos usadas antes de comprar · TallerYa" descripcion="Revisamos la moto usada antes de que la compres en Medellín: números de chasis y motor, RUNT, SIMIT y prenda, choques escondidos y motor maquillado. Informe con puntaje y QR." %}{% endblock %}
+
+{% block hero %}
+<section class="hero relative overflow-hidden">
+  {% include "talleres/_paisaje.html" %}
+  <div class="contenido max-w-6xl mx-auto px-4 pt-12 pb-40 md:pt-20 md:pb-52">
+    <p class="etiqueta">Compraventa</p>
+    <h1 class="titulo text-4xl sm:text-5xl md:text-6xl mt-4">Antes de comprar, <span class="text-lava">que la revise un perito</span></h1>
+    <p class="mt-4 max-w-xl text-lg text-suave">Números adulterados, deudas, choques escondidos o motor maquillado: lo revisamos con fotos y te damos un informe con puntaje que cualquiera puede verificar.</p>
+    <div class="flex flex-wrap gap-3 mt-6">
+      <a href="#paquetes" class="btn btn-lava px-6 py-3 text-sm">Ver paquetes</a>
+      {% if usadas_activo %}<a href="#certificar" class="btn btn-borde px-6 py-3 text-sm">Vendo mi moto</a>{% endif %}
+    </div>
+  </div>
+</section>
+{% endblock %}
+
+{% block content %}
+<div class="relative z-10 -mt-28 md:-mt-36 space-y-6">
+  <section id="paquetes" class="grid gap-5 lg:grid-cols-3 items-stretch scroll-mt-24" aria-label="Paquetes">
+    {% for p in paquetes %}
+    <article class="papel ins-paquete{% if p.slug == 'completa' %} recomendado{% endif %}">
+      <div class="flex items-start justify-between gap-3">
+        <h2 class="titulo text-xl leading-tight">{{ p.nombre }}</h2>
+        {% if p.slug == "completa" %}<span class="insignia insignia-lava shrink-0">La más pedida</span>{% endif %}
+      </div>
+      <p class="text-sm text-suave mt-2">{{ p.resumen }}</p>
+      <p class="mt-4 flex flex-wrap items-baseline gap-x-2"><span class="titulo text-4xl">${{ p.precio|intcomma }}</span><span class="text-xs text-suave">{{ p.get_modalidad_display }}</span></p>
+      <ul class="ins-incluye">
+        {% for linea in p.lista_incluye %}<li>{{ linea }}</li>{% endfor %}
+      </ul>
+      <a href="{% url 'inspecciones:pedir' p.slug %}{% if consulta %}?{{ consulta }}{% endif %}" class="btn {% if p.slug == 'completa' %}btn-lava{% else %}btn-borde{% endif %} w-full py-3 text-sm mt-6" aria-label="Elegir: {{ p.nombre }}">Elegir</a>
+    </article>
+    {% endfor %}
+  </section>
+
+  <section class="papel p-6 md:p-8">
+    <h2 class="titulo text-2xl md:text-3xl">Lo que revisamos</h2>
+    <ul class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      <li><span class="ins-icono" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 10h4M7 14h7"/></svg></span><p class="font-semibold mt-3">Que no sea robada</p><p class="text-sm text-suave mt-1">Chasis y motor sin limaduras, y que coincidan con la tarjeta y el RUNT.</p></li>
+      <li><span class="ins-icono" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span><p class="font-semibold mt-3">Sin deudas ni prenda</p><p class="text-sm text-suave mt-1">RUNT (prenda, SOAT, técnico-mecánica) y SIMIT, con capturas.</p></li>
+      <li><span class="ins-icono" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17h.01"/></svg></span><p class="font-semibold mt-3">Choques escondidos</p><p class="text-sm text-suave mt-1">Soldaduras en el chasis, plásticos de otro tono y manubrio torcido.</p></li>
+      <li><span class="ins-icono" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></span><p class="font-semibold mt-3">Motor maquillado</p><p class="text-sm text-suave mt-1">Arranque en frío, humo, fugas tapadas y kilometraje que no cuadra.</p></li>
+    </ul>
+  </section>
+
+  <section class="papel p-6 md:p-8">
+    <h2 class="titulo text-2xl md:text-3xl">Cómo funciona</h2>
+    <ol class="ins-pasos mt-6">
+      <li><strong>Pides</strong><span>Pega el enlace del anuncio o escribe la placa.</span></li>
+      <li><strong>Pagas</strong><span>Por Nequi; agendamos la visita a donde está la moto.</span></li>
+      <li><strong>La revisamos</strong><span>Punto por punto, con fotos.</span></li>
+      <li><strong>Recibes el informe</strong><span>PDF con puntaje y un QR verificable por {{ dias_vigencia }} días. Si la compras, pásala a tu garaje.</span></li>
+    </ol>
+  </section>
+
+  <section id="certificar" class="papel p-6 md:p-8 grid gap-6 md:grid-cols-[auto_1fr] items-center scroll-mt-24">
+    <div>{% include "inspecciones/_sello.html" %}</div>
+    <div>
+      <h2 class="titulo text-2xl">¿Vendes tu moto? Certifícala</h2>
+      <p class="text-sm text-suave mt-2">Con la inspección completa vigente, {{ puntaje_sello }} puntos o más y sin problemas en RUNT ni SIMIT, tu moto lleva el sello{% if usadas_activo %} y sale destacada en Motos usadas{% endif %}.</p>
+      <div class="flex flex-wrap gap-3 mt-4">
+        <a class="btn btn-lava px-5 py-3 text-xs" href="{% url 'inspecciones:pedir' 'completa' %}{% if consulta %}?{{ consulta }}{% endif %}">Certificar mi moto</a>
+        {% if usadas_activo %}<a class="btn btn-borde px-5 py-3 text-xs" href="{% url 'usadas:publicar' %}">Publicarla gratis</a>{% endif %}
+      </div>
+    </div>
+  </section>
+
+  <p class="descargo-ty max-w-3xl">{{ descargo }}</p>
+  {% if user.is_authenticated %}<p><a class="enlace-accion min-h-[44px]" href="{% url 'inspecciones:mis' %}">Ver mis inspecciones <span aria-hidden="true">→</span></a></p>{% endif %}
+</div>
+{% endblock %}

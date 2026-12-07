@@ -5,7 +5,7 @@ CSP compatible con lo que hay hoy (probado en portada, garaje, 3D, despiece, for
   es pasar a nonces (propuesto en informes_noche/revision-seguridad-velocidad.md). Aun así la política impide cargar
   scripts de otros dominios (jsQR y qrcode-generator van en cupones/static/cupones/vendor/), plugins (object-src), cambiar la
   <base>, enviar formularios a otros sitios y que otra página nos meta en un iframe.
-- img-src admite https: por las fotos de noticias importadas; frame-src solo Google Maps.
+- img-src admite https: por las fotos de noticias importadas; frame-src: Google Maps y el video de las motos usadas (YouTube sin cookies, TikTok).
 Se aplica también en local (DEBUG) para que cualquier bloqueo se vea antes de desplegar.
 """
 from django.conf import settings
@@ -23,7 +23,9 @@ CSP = "; ".join([
     "connect-src 'self' https://huggingface.co https://*.huggingface.co https://*.hf.co",
     "worker-src 'self' blob:",
     "manifest-src 'self'",
-    "frame-src 'self' https://www.google.com",  # 'self': el visor 3D de la moto va en un iframe en portada y bienvenida
+    # 'self': el visor 3D de la moto va en un iframe en portada y bienvenida. YouTube (sin cookies) y TikTok: el video de
+    # una moto usada, que se carga solo al tocar «Reproducir».
+    "frame-src 'self' https://www.google.com https://www.youtube-nocookie.com https://www.tiktok.com",
     "object-src 'none'",
     "base-uri 'self'",
     "form-action 'self' https://accounts.google.com",

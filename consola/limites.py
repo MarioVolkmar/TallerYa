@@ -10,7 +10,7 @@ LIMITES = {
     "contrasena_temporal": {"min": 12, "max": 12},
     "motivo": {"min": 5, "max": 200},          # = SolicitudCita.motivo_cancelacion
 }
-POR_PAGINA = {"usuarios": 10, "bitacora": 15, "talleres": 10, "cupones": 10, "citas": 10, "moderacion": 10}      # tamaño por defecto de cada listado
+POR_PAGINA = {"usuarios": 10, "bitacora": 15, "talleres": 10, "cupones": 10, "citas": 10, "moderacion": 10, "usadas": 10, "inspecciones": 10}      # tamaño por defecto de cada listado
 OPCIONES_POR_PAGINA = (10, 25, 50)                  # lo que puede elegir el administrador (?por=)
 
 

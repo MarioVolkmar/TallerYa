@@ -102,7 +102,7 @@
           <div class="ns-panel papel" id="sub-talleres" hidden>
             <a href="{% url 'talleres:directorio' %}" class="ns-item"{% if request.path == '/talleres/' %} aria-current="page"{% endif %}>
               <span class="ns-icono" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V9l7-5 7 5v12"/><path d="M9 21v-6h6v6"/></svg></span>
-              <span><strong>Directorio de talleres</strong><small>Busca por barrio, servicio y reseñas</small></span>
+              <span><strong>Buscar taller</strong><small>Por barrio, servicio y reseñas</small></span>
             </a>
 {% if mecanicos_activo %}            <a href="{% url 'domicilio:listado' %}" class="ns-item"{% if request.path == '/mecanicos/' %} aria-current="page"{% endif %}>
               <span class="ns-icono" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></span>
@@ -114,6 +114,28 @@
             </a>
           </div>
         </div>
+{% if usadas_activo or inspecciones_activo %}
+        {# Compraventa: marketplace de usadas e inspección antes de comprar #}
+        <div class="ns" data-submenu>
+          <button type="button" class="nav-link ns-boton{% if sec == 'usadas' %} activo{% endif %}" aria-expanded="false" aria-controls="sub-usadas"{% if sec == 'usadas' %} aria-current="true"{% endif %}>
+            Compraventa<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="ns-panel papel" id="sub-usadas" hidden>
+{% if usadas_activo %}            <a href="{% url 'usadas:lista' %}" class="ns-item"{% if request.path == '/usadas/' %} aria-current="page"{% endif %}>
+              <span class="ns-icono" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="16" r="3"/><circle cx="18" cy="16" r="3"/><path d="M6 16h4l3-6h3l2 6M13 10l-2-3H8"/></svg></span>
+              <span><strong>Motos en venta</strong><small>Usadas de particulares en Medellín</small></span>
+            </a>
+            <a href="{% url 'usadas:publicar' %}" class="ns-item"{% if request.path == '/usadas/publicar/' %} aria-current="page"{% endif %}>
+              <span class="ns-icono" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></span>
+              <span><strong>Vende tu moto</strong><small>Publícala gratis por 30 días</small></span>
+            </a>{% endif %}
+{% if inspecciones_activo %}            <a href="{% url 'inspecciones:informacion' %}" class="ns-item"{% if request.path == '/inspecciones/' %} aria-current="page"{% endif %}>
+              <span class="ns-icono" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
+              <span><strong>Inspección antes de comprar</strong><small>Un perito revisa la moto y la certifica</small></span>
+            </a>{% endif %}
+          </div>
+        </div>
+        {% endif %}
         {% if user.is_authenticated %}
         <div class="ns" data-submenu>
           <button type="button" class="nav-link ns-boton{% if sec == 'garaje' %} activo{% endif %}" aria-expanded="false" aria-controls="sub-garaje"{% if sec == 'garaje' %} aria-current="true"{% endif %}>
@@ -236,6 +258,8 @@
             <a href="{% url 'cuentas:mi_cuenta' %}" class="av-item"{% if request.path == '/cuenta/' %} aria-current="page"{% endif %}>Mi cuenta</a>
 {% if plus_activo %}            <a href="{% url 'cuentas:plus' %}" class="av-item av-plus"{% if request.path == '/plus/' %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="m12 2 2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 16.9 5.9 20.4l1.5-6.8L2.2 9l6.9-.7z" fill="currentColor"/></svg>Plus</a>{% endif %}
             <a href="{% url 'logros:mis_insignias' %}" class="av-item">Mis insignias</a>
+{% if inspecciones_activo %}            <a href="{% url 'inspecciones:mis' %}" class="av-item">Mis inspecciones</a>{% endif %}
+{% if usadas_activo %}            <a href="{% url 'usadas:mis' %}" class="av-item">Mis publicaciones</a>{% endif %}
             {% if mi_ruta %}<a href="{% url 'domiciliarios:panel' %}" class="av-item">Mi ruta</a>{% endif %}
             {# En el celular: lo que no está en la barra inferior #}
             <div class="lg:hidden av-grupo">
@@ -245,6 +269,8 @@
               <a href="{% url 'garaje:diagnostico' %}" class="av-item">¿Qué le pasa a tu moto?</a>
               <a href="{% url 'tramites:soat' %}" class="av-item">SOAT</a>
               <a href="{% url 'tramites:tecnomecanica' %}" class="av-item">Técnico-mecánica (CDA)</a>
+{% if usadas_activo %}              <a href="{% url 'usadas:lista' %}" class="av-item">Motos usadas</a>{% endif %}
+{% if inspecciones_activo %}              <a href="{% url 'inspecciones:informacion' %}" class="av-item">Inspección antes de comprar</a>{% endif %}
 {% if foro_activo %}              <a href="{% url 'foro:lista' %}" class="av-item">Foro</a>
               <a href="{% url 'foro:rodadas' %}" class="av-item">Rodadas</a>{% endif %}
             </div>

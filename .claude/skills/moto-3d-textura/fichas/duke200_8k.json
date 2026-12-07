@@ -1,0 +1,53 @@
+{
+ "entre_ejes": 1.367,
+ "giro": 90,
+ "ratio": 0.25,
+ "comprimir": true,
+ "atlas": 3072,
+ "calidad": 80,
+ "franja_mm": 10,
+ "ruedas": {"del":{"margen":0.002,"rin":0.685,"ancho_rin":0.04,"ancho":0.058,"disco":{"r":0.15,"z":[0.05,0.08]}},"tras":{"rin":0.65,"ancho_rin":0.05,"ancho":0.08,"disco":{"r":0.125,"z":[-0.1,-0.065]}}},
+ "pintura": {"luz":[3,4],"area_min_cm2":60,"hueco_max_cm2":4,"claroscuro":0},
+ "con_pintura": [
+  {"ajustar_mm":14,"ambos":true,"luz_min":-1,"poligonos":{"lado":[[0.53,0.605],[0.505,0.68],[0.445,0.765],[0.405,0.83],[0.365,0.89],[0.325,0.937],[0.28,0.965],[0.15,0.975],[0.155,0.957],[0.2,0.93],[0.262,0.888],[0.258,0.868],[0.1,0.9],[0.0,0.915],[-0.03,0.905],[-0.105,0.845],[-0.09,0.835],[0.0,0.793],[0.095,0.735],[0.1,0.71],[0.12,0.707],[0.17,0.716],[0.24,0.721],[0.33,0.698],[0.42,0.655],[0.5,0.61]],"arriba":[[-0.13,0.03],[0.0,0.085],[0.1,0.122],[0.2,0.122],[0.3,0.105],[0.6,0.1],[0.6,0.35],[-0.13,0.35]]}},
+  {"nombre":"guardafango","luz_min":-1,"az":[-1,0.14],"poligonos":{"lado":[[0.6,0.55],[0.625,0.5],[0.66,0.425],[0.712,0.42],[0.712,0.5],[0.81,0.545],[0.81,0.58],[0.64,0.61],[0.56,0.6]]}},
+  {"nombre":"guardafango atrás","luz_min":-1,"az":[-1,0.062],"poligonos":{"lado":[[0.395,0.395],[0.425,0.475],[0.475,0.535],[0.53,0.58],[0.57,0.6],[0.605,0.56],[0.575,0.54],[0.49,0.495],[0.485,0.475],[0.42,0.395]]}}
+ ],
+ "zonas": [
+  {"nodo":"asiento.asiento","ajustar_mm":12,"bajo_pintura":true,"ambos":true,"az":[-1,0.2],"sat":[-1,0.35],"poligonos":{"lado":[[0.1,0.715],[0.095,0.73],[0.0,0.795],[-0.09,0.838],[-0.105,0.845],[-0.14,0.862],[-0.3,0.85],[-0.4,0.865],[-0.46,0.97],[-0.78,0.97],[-0.772,0.93],[-0.65,0.905],[-0.5,0.868],[-0.45,0.855],[-0.4,0.825],[-0.3,0.778],[-0.2,0.733],[-0.11,0.688],[0.09,0.705]]}},
+  {"nodo":"metal.escape","poligonos":{"lado":[[-0.8,0.42],[-0.74,0.57],[-0.6,0.54],[-0.42,0.41],[-0.24,0.28],[-0.25,0.2],[-0.32,0.2],[-0.5,0.3]]},"z":[-0.3,-0.135],"extras":{"padre":"escapeFabrica","acabado":{"roughness":0.4,"metalness":0.5}}},
+  {"nodo":"luz.faro_i","z":[0,1],"x":[0.5,1],"ambos":true,"poligonos":{"frente":[[0.013,0.706],[0.033,0.708],[0.064,0.732],[0.088,0.772],[0.101,0.82],[0.105,0.85],[0.1,0.881],[0.07,0.898],[0.04,0.905],[0.02,0.903],[0.013,0.87]],"lado":[[0.53,0.915],[0.75,0.915],[0.75,0.69],[0.618,0.69],[0.616,0.77],[0.575,0.83],[0.54,0.885]]},"extras":{"lampara":{"tipo":"faro"},"brillo":0.35,"acabado":{"roughness":0.12,"clearcoat":1,"clearcoatRoughness":0.04}}},
+  {"nodo":"luz.faro_d","z":[-1,0],"x":[0.5,1],"ambos":true,"poligonos":{"frente":[[0.013,0.706],[0.033,0.708],[0.064,0.732],[0.088,0.772],[0.101,0.82],[0.105,0.85],[0.1,0.881],[0.07,0.898],[0.04,0.905],[0.02,0.903],[0.013,0.87]],"lado":[[0.53,0.915],[0.75,0.915],[0.75,0.69],[0.618,0.69],[0.616,0.77],[0.575,0.83],[0.54,0.885]]},"extras":{"lampara":{"tipo":"faro"},"brillo":0.35,"acabado":{"roughness":0.12,"clearcoat":1,"clearcoatRoughness":0.04}}},
+  {"nodo":"stop.stop","tinte":"#9c1218","ambos":true,"x":[-0.9,-0.7],"poligonos":{"atras":[[0.006,0.937],[0.05,0.942],[0.103,0.924],[0.093,0.9],[0.08,0.87],[0.07,0.852],[0.012,0.852],[0.01,0.9]],"lado":[[-0.87,0.96],[-0.775,0.96],[-0.7,0.84],[-0.87,0.83]]},"extras":{"lampara":{"tipo":"stop"},"emisivo":"#ff1414","brillo":0.4,"acabado":{"roughness":0.1,"clearcoat":1}}},
+  {"nodo":"mica_dir.direccional_del_i","x":[0.472,0.6],"y":[0.955,1.005],"z":[0.115,0.23],"tinte":"#c8742a","extras":{"lampara":{"tipo":"direccional"},"emisivo":"#9a4200"}},
+  {"nodo":"mica_dir.direccional_tras_i","x":[-1.1,-0.955],"y":[0.735,0.805],"z":[0.1,0.23],"tinte":"#c8742a","extras":{"lampara":{"tipo":"direccional"},"emisivo":"#9a4200"}},
+  {"nodo":"mica_dir.direccional_del_d","x":[0.472,0.6],"y":[0.955,1.005],"z":[-0.23,-0.115],"tinte":"#c8742a","extras":{"lampara":{"tipo":"direccional"},"emisivo":"#9a4200"}},
+  {"nodo":"mica_dir.direccional_tras_d","x":[-1.1,-0.955],"y":[0.735,0.805],"z":[-0.23,-0.1],"tinte":"#c8742a","extras":{"lampara":{"tipo":"direccional"},"emisivo":"#9a4200"}},
+  {"nodo":"oscuro.pinza_del","x":[0.53,0.655],"y":[0.255,0.375],"z":[0.016,0.14],"extras":{"pieza":"freno_del"}}
+ ],
+ "limpieza": [
+  {"nombre":"base","nodos":["plastico","oscuro"],"aplana":0.5},
+  {"nombre":"motor","nodos":["plastico"],"az":[-1,0.2],"x":[-0.15,0.23],"y":[0.19,0.65],"aplana":0.35,"brillo":1.2},
+  {"nombre":"tanque","nodos":["plastico"],"poligonos":{"lado":[[-0.13,0.85],[-0.02,0.99],[0.28,0.975],[0.34,0.94],[0.3,0.85],[0.1,0.86]]},"tono":"#1b1c1f"},
+  {"nombre":"horquilla alta","nodos":["plastico"],"az":[0.06,0.14],"poligonos":{"lado":[[0.42,0.97],[0.5,0.97],[0.575,0.64],[0.525,0.64]]},"tono":"#1f2023","fino":0.5},
+  {"nombre":"reflector","nodos":["plastico"],"az":[0.115,0.16],"x":[0.515,0.585],"y":[0.533,0.628],"tono":"#e8641a","fino":0.6},
+  {"nombre":"subchasis","ambos":true,"x":[-0.52,-0.08],"y":[0.43,0.85],"sat":[0.45,2],"luz":[0.2,2],"tono":"#f05a0a","fino":0.5,"suave":10},
+  {"nombre":"sillín","nodos":["asiento"],"tono":"#26272a","fino":0.7},
+  {"nombre":"llantas","nodos":["caucho"],"tono":"#232427","fino":0.9},
+  {"nombre":"rines","nodos":["rin"],"tono":"#f0560a","fino":0.45},
+  {"nombre":"manzana","nodos":["rin"],"rueda":"tras","r":[-1,0.07],"tono":"#35373a","fino":0.8},
+  {"nombre":"manzana del","nodos":["rin"],"rueda":"del","r":[-1,0.03],"tono":"#35373a","fino":0.8},
+  {"nombre":"discos","nodos":["metal.disco"],"aplana":0.4},
+  {"nombre":"escape","nodos":["metal.escape"],"aplana":0.4},
+  {"nombre":"pintura","nodos":["pintura"],"aplana":0},
+  {"nombre":"tapa tanque","nodos":["plastico"],"x":[-0.05,0.25],"y":[0.985,1.06],"az":[-1,0.1],"tono":"#35373a","fino":1},
+  {"nombre":"direccionales","nodos":["mica_dir"],"tono":"#c8742a"}
+ ],
+ "placa": {"c":[-1.003,0.685,0],"incl":-0.22,"tam":[0.183,0.105]},
+ "hornear": "directo",
+ "fuente_px": 4096,
+ "color_vertice": 1024,
+ "calcas_texel": [
+  {"ambos":true,"poligonos":{"lado":[[-0.1,0.845],[-0.03,0.903],[0.02,0.905],[0.15,0.885],[0.25,0.855],[0.36,0.785],[0.5,0.66],[0.53,0.61],[0.4,0.66],[0.12,0.715],[0.1,0.74]]},"luz_max":0.24,"sat_min":0.62,"borde_mm":5,"filo_mm":1.2}
+ ]
+}

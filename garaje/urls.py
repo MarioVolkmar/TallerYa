@@ -5,6 +5,7 @@ from .vista_diagnostico import despiece_publico, diagnostico
 from .vista_bienvenida import bienvenida, bienvenida_listo, bienvenida_plan, bienvenida_saltar
 from .vista_gastos import gastos_moto
 from . import vista_etiquetar_3d as et3d
+from . import vista_ver_3d as ver3d
 from .vista_ficha_diagnostico import enviar as diagnostico_enviar, ficha as ficha_diagnostico
 from .vista_diagnostico_libre import explicar as diagnostico_explicar
 from .vista_tareas import tarea
@@ -22,6 +23,8 @@ urlpatterns = [
     path("garaje/etiquetar-3d/<str:modelo>/", et3d.pagina, name="etiquetar_3d"),
     path("garaje/etiquetar-3d/<str:modelo>/modelo.glb", et3d.glb, name="etiquetar_3d_glb"),
     path("garaje/etiquetar-3d/<str:modelo>/guardar/", et3d.guardar, name="etiquetar_3d_guardar"),
+    path("garaje/ver-3d/", ver3d.indice, name="ver_3d_indice"),  # solo staff
+    path("garaje/ver-3d/<int:pk>/", ver3d.linea, name="ver_3d"),
     path("bienvenida/", bienvenida, name="bienvenida"),
     path("bienvenida/saltar/", bienvenida_saltar, name="bienvenida_saltar"),
     path("bienvenida/<int:pk>/", bienvenida_plan, name="bienvenida_plan"),

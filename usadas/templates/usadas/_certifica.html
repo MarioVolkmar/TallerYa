@@ -1,0 +1,16 @@
+{% load humanize %}{# Bloque «Certifícala». Variables: certificar (slug, precio), p, extra (clase) #}
+{% if inspecciones_activo and certificar %}
+      <section class="vt-certifica {{ extra }}" aria-label="Certifica tu moto">
+        {% include "inspecciones/_sello.html" %}
+        <h2 class="titulo text-lg mt-3">Certifícala y véndela más rápido</h2>
+        <ul class="vt-cert-lista">
+          <li>Un perito revisa tu moto y le pone un puntaje.</li>
+          <li>Sale destacada y con el sello en el listado.</li>
+          <li>Los compradores confían y regatean menos.</li>
+        </ul>
+        <p class="vt-cert-precio">Desde <strong>${{ certificar.1|intcomma }}</strong></p>
+        {% if p %}<a class="btn btn-lava w-full py-3 text-xs" href="{% url 'inspecciones:pedir' certificar.0 %}?publicacion={{ p.pk }}">Certificar esta moto</a>
+        {% else %}<a class="btn btn-lava w-full py-3 text-xs" href="{% url 'inspecciones:informacion' %}#paquetes">Ver cómo certificarla</a>
+        <p class="text-xs text-suave mt-2">Puedes pedirla cuando tu publicación esté guardada.</p>{% endif %}
+      </section>
+{% endif %}

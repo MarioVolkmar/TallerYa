@@ -1,0 +1,93 @@
+{% extends "base.html" %}
+{% load humanize %}
+{% block title %}Inspección #{{ i.pk }} · TallerYa{% endblock %}
+{% block content %}
+{% url 'inspecciones:mis' as url_volver %}{% include "parciales/volver.html" with url=url_volver texto="Mis inspecciones" clase="mt-6 md:mt-8" %}
+<div class="max-w-4xl mx-auto mt-3 space-y-6">
+  <header>
+    <h1 class="titulo text-3xl md:text-4xl mt-2">{{ i.nombre_moto }}</h1>
+    <p class="text-suave mt-1">{{ i.paquete }} · {{ i.get_estado_display }}{% if i.placa %} · Placa {{ i.placa }}{% endif %}</p>
+  </header>
+
+  {% if i.estado == "pedida" %}
+  <section class="papel p-6 md:p-8 grid gap-6 md:grid-cols-2">
+    <div>
+      <p class="etiqueta">Paso 2 de 3</p>
+      <h2 class="titulo text-2xl mt-2">Haz el pago</h2>
+      <ol class="mt-4 space-y-3 text-sm text-suave list-decimal list-inside">
+        <li>Envía <strong class="text-[#ede3cc]">${{ i.precio|intcomma }}</strong> por Nequi al <strong class="text-[#ede3cc]">{{ nequi }}</strong>.</li>
+        <li>Mándanos el comprobante por WhatsApp.</li>
+        <li>Confirmamos el pago y {% if i.paquete.a_domicilio %}agendamos la visita{% else %}hacemos la revisión{% endif %} en menos de 24 horas.</li>
+      </ol>
+    </div>
+    <div class="flex flex-col gap-3 justify-center">
+      <a href="{{ whatsapp_pago }}" target="_blank" rel="noopener" class="btn btn-whatsapp w-full py-3 text-xs">Enviar comprobante</a>
+      {% if pago_simulado %}<form method="post" action="{% url 'inspecciones:simular_pago' i.pk %}">{% csrf_token %}<button class="btn btn-borde w-full py-3 text-xs">Simular pago (solo en pruebas)</button></form>{% endif %}
+      <form method="post" action="{% url 'inspecciones:cancelar' i.pk %}" data-confirmar="¿Cancelar el pedido?">{% csrf_token %}<button class="boton-texto text-sm">Cancelar el pedido</button></form>
+    </div>
+  </section>
+  {% elif i.estado == "pagada" or i.estado == "agendada" or i.estado == "en_curso" %}
+  <section class="papel p-6 md:p-8">
+    <p class="etiqueta">{% if i.estado == "en_curso" %}Paso 3 de 3{% else %}Pago recibido{% endif %}</p>
+    {% if i.estado == "agendada" and i.cita %}
+      <h2 class="titulo text-2xl mt-2">Visita el {{ i.cita.fecha_preferida|date:"l j \d\e F"|lower }}{% if i.cita.hora %} a las {{ i.cita.hora|time:"g:i a" }}{% endif %}</h2>
+      <p class="text-sm text-suave mt-2">{{ i.direccion }}{% if i.barrio %} · {{ i.barrio }}{% endif %}. El perito te escribe al {{ i.telefono }} antes de llegar.</p>
+    {% elif i.estado == "en_curso" %}
+      <h2 class="titulo text-2xl mt-2">Estamos revisando la moto</h2>
+      <p class="text-sm text-suave mt-2">Te avisamos apenas el informe esté listo.</p>
+    {% else %}
+      <h2 class="titulo text-2xl mt-2">Estamos agendando la visita</h2>
+      <p class="text-sm text-suave mt-2">Te escribimos al {{ i.telefono }} para acordar el día y la hora.</p>
+    {% endif %}
+  </section>
+  {% elif i.estado == "terminada" %}
+  <section class="papel p-6 md:p-8 grid gap-6 md:grid-cols-3 items-start">
+    <div class="flex flex-col items-start gap-3">
+      {% if i.puntaje is not None %}{% include "inspecciones/_puntaje.html" with valor=i.puntaje grande=1 %}{% endif %}
+      {% if i.certificada %}{% include "inspecciones/_sello.html" %}{% endif %}
+      <p class="text-sm text-suave">Hecha el {{ i.terminada|date:"j M Y"|lower }}.{% if i.vigente %} Vigente hasta el {{ i.vence|date:"j M Y"|lower }}.{% else %} Ya no está vigente.{% endif %}</p>
+    </div>
+    <div class="md:col-span-2">
+      {% include "inspecciones/_puntajes.html" with puntajes=i.puntajes %}
+      <div class="flex flex-wrap gap-3 mt-6">
+        <a href="{% url 'inspecciones:informe_pdf' i.pk %}" class="btn btn-lava px-5 py-3 text-xs">Descargar informe PDF</a>
+        <a href="{{ url_verificar }}" class="btn btn-borde px-5 py-3 text-xs">Página de verificación</a>
+      </div>
+    </div>
+  </section>
+
+  {% if hallazgos %}
+  <section class="papel p-6 md:p-8">
+    <h2 class="titulo text-2xl">Hallazgos</h2>
+    <ul class="mt-4 space-y-3">
+      {% for r in hallazgos %}
+      <li class="flex gap-3"><span class="estado {% if r.estado == 'mal' %}estado-vencido{% else %}estado-pronto{% endif %} shrink-0">{% if r.estado == "mal" %}Urgente{% else %}Pronto{% endif %}</span>
+        <div><p class="font-semibold">{{ r.texto }}</p><p class="text-sm text-suave">{{ r.seccion }}{% if r.nota %} · {{ r.nota }}{% endif %}</p>
+          {% if r.foto %}<a href="{% url 'inspecciones:archivo_punto' i.pk 'punto' r.pk %}" target="_blank" rel="noopener" class="boton-texto text-sm">Ver foto</a>{% endif %}</div></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  {% if i.conclusion %}<section class="papel p-6 md:p-8"><h2 class="titulo text-2xl">Conclusión del perito</h2><p class="mt-3 whitespace-pre-line">{{ i.conclusion }}</p></section>{% endif %}
+
+  {% if i.comprador_id == user.pk %}
+  <section class="papel p-6 md:p-8">
+    {% if i.moto_garaje %}
+      <h2 class="titulo text-2xl">Ya está en tu garaje</h2>
+      <a class="btn btn-borde px-5 py-3 text-xs mt-4" href="{% url 'garaje:moto' i.moto_garaje.pk %}">Ver la moto</a>
+    {% else %}
+      <h2 class="titulo text-2xl">¿La compraste?</h2>
+      <p class="text-sm text-suave mt-2">Pásala a tu garaje con el kilometraje de la inspección y empieza su plan de mantenimiento.{% if i.paquete.acompanamiento %} Te acompañamos en el traspaso: escríbenos para acordar el día.{% endif %}</p>
+      <form method="post" action="{% url 'inspecciones:al_garaje' i.pk %}" class="mt-4">{% csrf_token %}<button class="btn btn-lava px-5 py-3 text-xs">Ya la compré: pasarla a mi garaje</button></form>
+    {% endif %}
+  </section>
+  {% endif %}
+  {% elif i.estado == "cancelada" %}
+  <section class="papel p-6"><p>Este pedido está cancelado.</p></section>
+  {% endif %}
+
+  <p class="descargo-ty">{{ descargo }}</p>
+</div>
+{% include "inspecciones/_confirmar.html" %}
+{% endblock %}

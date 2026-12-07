@@ -1,0 +1,136 @@
+{% extends "base.html" %}
+{% load humanize static %}
+{% block title %}{% if p %}Editar publicación{% else %}Vende tu moto{% endif %} · TallerYa{% endblock %}
+{% block content %}
+{% if p %}{% url 'usadas:mis' as url_volver %}{% include "parciales/volver.html" with url=url_volver texto="Mis publicaciones" clase="mt-6 md:mt-8" %}{% else %}{% url 'usadas:lista' as url_volver %}{% include "parciales/volver.html" with url=url_volver texto="Motos usadas" clase="mt-6 md:mt-8" %}{% endif %}
+<div class="max-w-5xl mx-auto mt-3">
+  <h1 class="titulo text-3xl md:text-5xl">{% if p %}Editar publicación{% else %}Vende tu moto <span class="text-lava">gratis</span>{% endif %}</h1>
+  <p class="text-suave mt-2 max-w-2xl">{% if p %}Al guardar, la revisamos de nuevo antes de mostrarla.{% else %}Cuatro pasos y listo. La revisamos antes de publicarla y queda 30 días; los interesados te escriben por WhatsApp.{% endif %}</p>
+
+  <div class="grid gap-6 lg:grid-cols-[minmax(0,1fr)_17rem] mt-6 items-start">
+    <form method="post" enctype="multipart/form-data" class="space-y-5" id="vt-form">
+      {% csrf_token %}
+      {% for e in form.non_field_errors %}<p class="error">{{ e }}</p>{% endfor %}
+
+      <section class="papel vt-paso" aria-labelledby="vt-1">
+        <h2 class="vt-titulo" id="vt-1"><span class="vt-num" aria-hidden="true">1</span>Fotos y video</h2>
+        <p class="text-sm text-suave">Las motos con 5 fotos o más se venden más rápido. La primera es la portada.</p>
+        {% if fotos %}
+        <ul class="vt-fotos mt-4" aria-label="Fotos actuales">
+          {% for f in fotos %}<li><img src="{{ f.imagen.url }}" alt="Foto {{ forloop.counter }}" width="200" height="150" loading="lazy">{% if forloop.first %}<span class="vt-portada">Portada</span>{% endif %}
+            <button class="vt-quitar" formaction="{% url 'usadas:borrar_foto' p.pk f.pk %}" formnovalidate data-confirmar-boton="¿Quitar esta foto?" aria-label="Quitar la foto {{ forloop.counter }}">✕</button></li>{% endfor %}
+        </ul>
+        {% endif %}
+        <label class="vt-zona mt-4{% if form.fotos.errors %} con-error{% endif %}" for="{{ form.fotos.id_for_label }}">
+          <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h3l2-3h6l2 3h3v13H4z"/><circle cx="12" cy="13" r="4"/></svg>
+          <strong>{% if fotos %}Agregar más fotos{% else %}Toca para subir las fotos{% endif %}</strong>
+          <span class="text-xs text-suave">JPG, PNG o WEBP · hasta {{ max_fotos }} en total</span>
+          {{ form.fotos }}
+        </label>
+        <ul class="vt-fotos mt-3" data-vista-fotos aria-live="polite"></ul>
+        <p class="text-xs text-suave mt-2">Consejo: de lado, de frente, el tablero con el kilometraje, el motor y la placa.</p>
+        {% for e in form.fotos.errors %}<p class="error">{{ e }}</p>{% endfor %}
+        <div class="vt-video mt-6">
+          <p class="campo-label"><span>Video <span class="text-suave font-normal">(opcional)</span></span></p>
+          <p class="text-xs text-suave">La moto encendida, el sonido del motor o andando. Con video se venden más rápido.</p>
+          {% if p.video_archivo %}
+          <div class="vt-video-actual mt-3">
+            <video src="{{ p.video_archivo.url }}" controls preload="metadata" playsinline></video>
+            <label class="vt-check">{{ form.quitar_video }} Quitar este video</label>
+          </div>
+          {% endif %}
+          <label class="vt-zona mt-3{% if form.video_archivo.errors %} con-error{% endif %}" for="{{ form.video_archivo.id_for_label }}">
+            <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="15" height="14" rx="2"/><path d="m17 10 5-3v10l-5-3z"/></svg>
+            <strong>{% if p.video_archivo %}Cambiar el video{% else %}Toca para subir un video{% endif %}</strong>
+            <span class="text-xs text-suave">MP4, MOV o WEBM · hasta {{ video_segundos }} s y {{ video_mb }} MB</span>
+            {{ form.video_archivo }}
+          </label>
+          <div class="vt-video-nuevo mt-3" data-vista-video hidden><video controls playsinline muted></video><p class="text-xs text-suave mt-1.5" data-video-info aria-live="polite"></p></div>
+          {% for e in form.video_archivo.errors %}<p class="error">{{ e }}</p>{% endfor %}
+          <details class="vt-enlace mt-2"{% if form.video.value or form.video.errors %} open{% endif %}>
+            <summary class="enlace-accion min-h-[44px]">O pega un enlace de YouTube o TikTok</summary>
+            <div class="pb-1">{% include "usadas/_campo.html" with f=form.video sin_opcional=1 %}</div>
+          </details>
+        </div>
+      </section>
+
+      <section class="papel vt-paso" aria-labelledby="vt-2">
+        <h2 class="vt-titulo" id="vt-2"><span class="vt-num" aria-hidden="true">2</span>La moto</h2>
+        <div class="grid gap-4 sm:grid-cols-2">
+          <div class="sm:col-span-2">
+            {% include "usadas/_campo.html" with f=form.linea sin_opcional=1 %}
+            <button type="button" class="enlace-accion min-h-[44px] mt-1" data-ver-otra hidden><span aria-hidden="true">+</span> Mi moto no está en la lista</button>
+          </div>
+          <div class="sm:col-span-2 grid gap-4 sm:grid-cols-2" data-otra-linea>
+            {% include "usadas/_campo.html" with f=form.marca_texto sin_opcional=1 %}
+            {% include "usadas/_campo.html" with f=form.moto_texto sin_opcional=1 %}
+          </div>
+          {% include "usadas/_campo.html" with f=form.modelo %}
+          {% include "usadas/_campo.html" with f=form.km sufijo="km" %}
+        </div>
+      </section>
+
+      <section class="papel vt-paso" aria-labelledby="vt-3">
+        <h2 class="vt-titulo" id="vt-3"><span class="vt-num" aria-hidden="true">3</span>Precio y ubicación</h2>
+        <div class="grid gap-4 sm:grid-cols-2">
+          {% include "usadas/_campo.html" with f=form.precio prefijo="$" %}
+          {% include "usadas/_campo.html" with f=form.barrio %}
+        </div>
+        <details class="vt-enlace vt-mapa mt-4"{% if form.lat.value or form.punto_exacto.errors %} open{% endif %}>
+          <summary class="enlace-accion min-h-[44px]">Marcar el punto en el mapa (opcional)</summary>
+          <div data-mapa-form data-mapa-leaflet="{% static 'usadas/vendor/leaflet-1.9.4/' %}" class="pb-1">
+            <p class="text-xs text-suave">Por defecto mostramos solo la zona aproximada. Si quieres, marca dónde está la moto y decide si se ve.</p>
+            <div class="vt-mapa-lienzo mt-3" data-mapa-lienzo role="application" aria-label="Mapa para marcar el punto de la moto"></div>
+            <p class="text-xs text-suave mt-2" data-mapa-estado aria-live="polite">Toca el mapa para poner el pin o arrástralo.</p>
+            <div class="flex flex-wrap gap-x-4 gap-y-1">
+              <button type="button" class="enlace-accion min-h-[44px]" data-mapa-ubicacion>Usar mi ubicación</button>
+              <button type="button" class="enlace-accion min-h-[44px]" data-mapa-quitar>Quitar el pin</button>
+            </div>
+            {{ form.lat }}{{ form.lng }}
+            <label class="vt-check mt-1">{{ form.punto_exacto }} {{ form.punto_exacto.label }}</label>
+            <p class="text-xs text-suave">Sin marcar, los compradores ven solo el barrio y un círculo; nunca tu dirección.</p>
+            {% for e in form.punto_exacto.errors %}<p class="error">{{ e }}</p>{% endfor %}
+          </div>
+        </details>
+        {{ zonas_centros|json_script:"vt-centros" }}
+      </section>
+
+      <section class="papel vt-paso" aria-labelledby="vt-4">
+        <h2 class="vt-titulo" id="vt-4"><span class="vt-num" aria-hidden="true">4</span>Descripción y contacto</h2>
+        <div class="grid gap-4">
+          <div>
+            {% include "usadas/_campo.html" with f=form.descripcion %}
+            <div class="vt-sugerencias mt-2" data-sugerencias="{{ form.descripcion.id_for_label }}" role="group" aria-label="Agregar a la descripción">
+              {% for texto, linea in sugerencias %}<button type="button" class="vt-chip" data-linea="{{ linea }}"><span aria-hidden="true">+</span> {{ texto }}</button>{% endfor %}
+            </div>
+            <p class="text-xs text-suave text-right mt-1" data-contador="{{ form.descripcion.id_for_label }}" aria-live="polite"></p>
+          </div>
+          {% include "usadas/_campo.html" with f=form.whatsapp prefijo="+57" clase="sm:max-w-xs" %}
+        </div>
+      </section>
+
+      {% include "usadas/_certifica.html" with extra="vt-certifica-movil" %}
+
+      <div class="vt-acciones">
+        <a class="btn btn-borde px-5 py-3.5 text-sm" href="{% if p %}{% url 'usadas:mis' %}{% else %}{% url 'usadas:lista' %}{% endif %}">Cancelar</a>
+        <button class="btn btn-lava px-6 py-3.5 text-sm flex-1 sm:flex-none">{% if p %}Guardar y enviar a revisión{% else %}Enviar a revisión{% endif %}</button>
+      </div>
+    </form>
+
+    <aside class="papel p-5 lg:sticky lg:top-24 text-sm space-y-3">
+      <h2 class="titulo text-lg">Antes de publicar</h2>
+      <ul class="space-y-2.5 text-suave">
+        <li class="flex gap-2"><span class="text-lava" aria-hidden="true">✓</span>Gratis, sin comisión.</li>
+        <li class="flex gap-2"><span class="text-lava" aria-hidden="true">✓</span>La revisamos en menos de 24 horas.</li>
+        <li class="flex gap-2"><span class="text-lava" aria-hidden="true">✓</span>Queda publicada 30 días.</li>
+        <li class="flex gap-2"><span class="text-lava" aria-hidden="true">✓</span>Fotos de día y con buena luz: se ve mejor la pintura.</li>
+      </ul>
+      {% include "usadas/_certifica.html" with extra="vt-certifica-lateral" %}
+    </aside>
+  </div>
+</div>
+{% include "inspecciones/_confirmar.html" %}
+<script src="{% static 'usadas/js/combobox.js' %}" defer></script>
+<script src="{% static 'usadas/js/usadas.js' %}" defer></script>
+<script src="{% static 'usadas/js/mapa.js' %}" defer></script>
+{% endblock %}

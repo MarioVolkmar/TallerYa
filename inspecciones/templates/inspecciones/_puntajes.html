@@ -1,0 +1,9 @@
+{# Barras de puntaje por categoría. Variable: puntajes = [{seccion, puntaje}] #}
+<ul class="space-y-3">
+  {% for p in puntajes %}
+  <li>
+    <div class="flex justify-between text-sm"><span>{{ p.seccion }}</span><strong>{{ p.puntaje }}</strong></div>
+    <div class="barra-ty mt-1 {% if p.puntaje >= 80 %}p-ok{% elif p.puntaje >= 60 %}p-pronto{% else %}p-mal{% endif %}"><span style="width: {{ p.puntaje }}%"></span></div>
+  </li>
+  {% endfor %}
+</ul>

@@ -21,6 +21,8 @@ SECCIONES = (
     ("/mi-taller", "taller_panel"),
     ("/canjear", "taller_canjear"),
     ("/talleres", "talleres"),
+    ("/usadas", "usadas"),
+    ("/inspecciones", "usadas"),
     ("/taller/", "talleres"),
     ("/mecanicos/mi-panel/servicios", "mecanico_servicios"),
     ("/mecanicos/mi-panel", "mecanico_panel"),

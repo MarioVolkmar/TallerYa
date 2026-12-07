@@ -203,9 +203,9 @@ TIPOS_INDICE = {Tipo.SCOOTER: "Scooter", Tipo.SEMI: "Semiautomática", Tipo.CALL
 _VISOR_GLB = Path(__file__).resolve().parent / "static" / "garaje" / "js" / "moto3d" / "glb.js"
 
 
-def _patrones_3d():
+def _patrones_3d(lista="MODELOS_TRIPO"):
     """Las líneas con modelo 3D realista según el visor (MODELOS_TRIPO de moto3d/glb.js, la única lista)."""
-    bloque = re.search(r"const MODELOS_TRIPO = \{(.*?)\};", _VISOR_GLB.read_text(encoding="utf-8"), re.S)
+    bloque = re.search(rf"const {lista} = \{{(.*?)\}};", _VISOR_GLB.read_text(encoding="utf-8"), re.S)
     claves = re.findall(r'(?:"([^"]+)"|(\w+))\s*:\s*"[^"]*\.glb', bloque[1] if bloque else "")
     return [re.compile(a or b, re.I) for a, b in claves]
 

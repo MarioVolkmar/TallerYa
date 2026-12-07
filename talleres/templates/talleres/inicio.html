@@ -192,6 +192,12 @@
       {% if cda_total %}<span class="tp-dato">{{ cda_total }} CDA</span>{% endif %}
       <span class="tp-ir enlace-accion">Ver CDA <span aria-hidden="true">→</span></span>
     </a>
+    {% if inspecciones_activo or usadas_activo %}{# Motos usadas: página informativa de inspecciones (enlaza al marketplace) o el marketplace solo #}
+    <a href="{% if inspecciones_activo %}{% url 'inspecciones:informacion' %}{% else %}{% url 'usadas:lista' %}{% endif %}" class="tp-tarjeta tp-ancha">
+      <span class="tp-cabeza"><span class="tp-icono" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="16" r="3"/><circle cx="18" cy="16" r="3"/><path d="M6 16h4l3-6h3l2 6M13 10l-2-3H8"/></svg></span><strong>¿Vas a comprar o vender una moto usada?</strong></span>
+      <span class="tp-texto">{% if inspecciones_activo %}Un perito la revisa antes de que pagues: números de chasis y motor, RUNT, SIMIT y prenda, choques escondidos y motor maquillado.{% if usadas_activo %} Y si vendes, publícala gratis y certifícala.{% endif %}{% else %}Motos de particulares en el Valle de Aburrá, revisadas antes de publicarse. Si vendes, publica la tuya gratis.{% endif %}</span>
+      <span class="tp-ir enlace-accion">{% if inspecciones_activo %}Inspección antes de comprar{% else %}Ver motos usadas{% endif %} <span aria-hidden="true">→</span></span>
+    </a>{% endif %}
   </div>
 </section>
 

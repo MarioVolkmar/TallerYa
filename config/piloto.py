@@ -15,6 +15,8 @@ def contexto(request):
         "proveedores_registro": ajuste("proveedores_registro"),
         "herramientas_activo": ajuste("herramientas_activo"),
         "pedir_repuestos_activo": ajuste("pedir_repuestos_activo"),
+        "inspecciones_activo": ajuste("inspecciones_activo"),
+        "usadas_activo": ajuste("usadas_activo"),
     }
 
 

@@ -1,0 +1,98 @@
+{% load consola %}{% include "inspecciones/_consola_pestanas.html" %}
+{% url 'consola:accion' 'inspecciones.publicar_protocolo' vigente.pk as a_publicar %}
+<section class="cs-proto-cabeza" aria-labelledby="proto-titulo">
+  <div class="cs-proto-version">
+    <h2 class="cs-h2" id="proto-titulo">Protocolo de peritaje · versión {{ vigente.version }}</h2>
+    <p class="cs-sub">Publicada el {{ vigente.publicado|date:"j M Y" }}{% if vigente.publicado_por %} por {{ vigente.publicado_por.get_full_name|default:vigente.publicado_por.username }}{% endif %} · {{ vigente.cuentas.secciones }} secciones · {{ vigente.cuentas.puntos }} puntos · {{ vigente.cuentas.criticos }} críticos · {{ vigente.cuentas.fotos }} con foto obligatoria</p>
+    <p class="cs-sub">Cada inspección guarda la versión con la que se hizo: publicar no cambia las ya empezadas.</p>
+  </div>
+  <div class="cs-proto-botones">
+    <a class="cs-btn cs-btn-sec" href="{% url 'inspecciones:protocolo_pdf_version' vigente.version %}" target="_blank" rel="noopener">Descargar PDF</a>
+    <button type="button" class="cs-btn cs-btn-sec" data-copiar="{{ enlace }}">{% icono "enlace" 16 %}Copiar enlace para el perito</button>
+    <a class="cs-btn cs-btn-sec" href="{{ whatsapp }}" target="_blank" rel="noopener noreferrer">Enviar por WhatsApp</a>
+  </div>
+  <p class="cs-sub cs-proto-nota">El enlace abre el PDF sin cuenta y vence en {{ dias_enlace }} días.</p>
+</section>
+
+<div class="cs-proto-estado{% if hay_cambios %} cs-proto-cambios{% endif %}" role="status">
+  {% if hay_cambios %}<p><strong>Hay cambios sin publicar.</strong> Las inspecciones nuevas siguen usando la versión {{ vigente.version }} hasta que publiques.</p>
+  {% include "consola/_boton_accion.html" with url=a_publicar texto="Publicar versión nueva" clase="" motivo="¿Qué cambió en esta versión?" %}
+  {% else %}<p>El borrador es igual a la versión {{ vigente.version }}. Edita abajo y publica cuando termines.</p>{% endif %}
+</div>
+
+<div class="cs-proto-lista" data-proto>
+{% for s in proto_secciones %}{% url 'consola:accion' 'inspecciones.editar_seccion' s.pk as a_sec %}{% url 'consola:accion' 'inspecciones.mover_seccion' s.pk as a_mover_sec %}{% url 'consola:accion' 'inspecciones.agregar_punto' s.pk as a_nuevo %}
+<details class="cs-proto-sec{% if not s.activo %} cs-proto-off{% endif %}" id="sec-{{ s.pk }}">
+  <summary><span class="cs-proto-num">{{ forloop.counter }}</span><span class="cs-proto-nombre">{{ s.nombre }}</span>
+    <span class="cs-proto-datos">{{ s.n_activos }} punto{{ s.n_activos|pluralize }}{% if s.n_criticos %} · {{ s.n_criticos }} crítico{{ s.n_criticos|pluralize }}{% endif %}{% if s.n_fotos %} · {{ s.n_fotos }} con foto{% endif %}{% if s.en_remota %} · remota{% endif %}{% if not s.activo %} · quitada{% endif %}</span></summary>
+  <div class="cs-proto-cuerpo">
+    <div class="cs-proto-orden">{% if not forloop.first %}{% include "consola/_boton_accion.html" with url=a_mover_sec valor="-1" texto="Subir sección" %}{% endif %}{% if not forloop.last %}{% include "consola/_boton_accion.html" with url=a_mover_sec valor="1" texto="Bajar sección" %}{% endif %}</div>
+    <form method="post" action="{{ a_sec }}" data-accion class="cs-proto-form">{% csrf_token %}<input type="hidden" name="volver" value="{{ request.get_full_path }}">
+      <label class="cs-filtro cs-proto-ancho"><span class="cs-etq">Nombre de la sección</span><input name="nombre" value="{{ s.nombre }}" maxlength="80" required class="cs-campo campo"></label>
+      <label class="cs-filtro cs-proto-ancho"><span class="cs-etq">Aviso para el perito (opcional)</span><input name="descripcion" value="{{ s.descripcion }}" maxlength="200" class="cs-campo campo"></label>
+      <label class="cs-check"><input type="checkbox" name="en_remota"{% if s.en_remota %} checked{% endif %}> Va en la revisión remota</label>
+      <label class="cs-check"><input type="checkbox" name="activo"{% if s.activo %} checked{% endif %}> Activa</label>
+      <button class="cs-btn cs-btn-chico cs-btn-sec">Guardar sección</button>
+    </form>
+    <ol class="cs-proto-puntos">
+    {% for p in s.lista %}{% url 'consola:accion' 'inspecciones.editar_punto' p.pk as a_punto %}{% url 'consola:accion' 'inspecciones.mover_punto' p.pk as a_mover %}
+      <li><details class="cs-proto-punto{% if not p.activo %} cs-proto-off{% endif %}" id="punto-{{ p.pk }}">
+        <summary><span class="cs-proto-texto">{{ p.texto }}</span>
+          <span class="cs-proto-marcas"><span class="cs-proto-peso" title="Peso">Peso {{ p.peso }}</span>{% if p.critico %}<span class="cs-proto-critico">Crítico</span>{% endif %}{% if p.foto_obligatoria %}<span class="cs-proto-foto">Foto</span>{% endif %}{% if p.aplica != "todas" %}<span class="cs-proto-aplica">{{ p.get_aplica_display }}</span>{% endif %}{% if not p.activo %}<span>Quitado</span>{% endif %}</span></summary>
+        <form method="post" action="{{ a_punto }}" data-accion class="cs-proto-form">{% csrf_token %}<input type="hidden" name="volver" value="{{ request.get_full_path }}">
+          <label class="cs-filtro cs-proto-ancho"><span class="cs-etq">Punto</span><input name="texto" value="{{ p.texto }}" maxlength="160" required class="cs-campo campo"></label>
+          <label class="cs-filtro cs-proto-ancho"><span class="cs-etq">Qué se mira</span><textarea name="ayuda" rows="2" maxlength="300" class="cs-campo campo">{{ p.ayuda }}</textarea></label>
+          <label class="cs-filtro"><span class="cs-etq">Peso</span><select name="peso" class="cs-campo campo">{% for v, n in pesos %}<option value="{{ v }}"{% if v == p.peso %} selected{% endif %}>{{ n }}</option>{% endfor %}</select></label>
+          <label class="cs-filtro"><span class="cs-etq">Aplica a</span><select name="aplica" class="cs-campo campo">{% for v, n in aplica %}<option value="{{ v }}"{% if v == p.aplica %} selected{% endif %}>{{ n }}</option>{% endfor %}</select></label>
+          <label class="cs-check"><input type="checkbox" name="critico"{% if p.critico %} checked{% endif %}> Crítico (en «Mal» quita el sello)</label>
+          <label class="cs-check"><input type="checkbox" name="foto_obligatoria"{% if p.foto_obligatoria %} checked{% endif %}> Foto obligatoria</label>
+          <label class="cs-check"><input type="checkbox" name="activo"{% if p.activo %} checked{% endif %}> Activo</label>
+          <div class="cs-proto-fila"><button class="cs-btn cs-btn-chico">Guardar punto</button></div>
+        </form>
+        <div class="cs-proto-orden">{% if not forloop.first %}{% include "consola/_boton_accion.html" with url=a_mover valor="-1" texto="Subir" %}{% endif %}{% if not forloop.last %}{% include "consola/_boton_accion.html" with url=a_mover valor="1" texto="Bajar" %}{% endif %}</div>
+      </details></li>
+    {% endfor %}
+    </ol>
+    <details class="cs-proto-nuevo"><summary class="cs-btn cs-btn-chico cs-btn-sec">{% icono "mas" 16 %}Agregar punto a «{{ s.nombre }}»</summary>
+      <form method="post" action="{{ a_nuevo }}" data-accion class="cs-proto-form">{% csrf_token %}<input type="hidden" name="volver" value="{{ request.get_full_path }}">
+        <label class="cs-filtro cs-proto-ancho"><span class="cs-etq">Punto</span><input name="texto" maxlength="160" required class="cs-campo campo"></label>
+        <label class="cs-filtro cs-proto-ancho"><span class="cs-etq">Qué se mira</span><textarea name="ayuda" rows="2" maxlength="300" class="cs-campo campo"></textarea></label>
+        <label class="cs-filtro"><span class="cs-etq">Peso</span><select name="peso" class="cs-campo campo">{% for v, n in pesos %}<option value="{{ v }}"{% if v == 2 %} selected{% endif %}>{{ n }}</option>{% endfor %}</select></label>
+        <label class="cs-filtro"><span class="cs-etq">Aplica a</span><select name="aplica" class="cs-campo campo">{% for v, n in aplica %}<option value="{{ v }}">{{ n }}</option>{% endfor %}</select></label>
+        <label class="cs-check"><input type="checkbox" name="critico"> Crítico</label>
+        <label class="cs-check"><input type="checkbox" name="foto_obligatoria"> Foto obligatoria</label>
+        <div class="cs-proto-fila"><button class="cs-btn cs-btn-chico">Agregar punto</button></div>
+      </form></details>
+  </div>
+</details>
+{% endfor %}
+</div>
+{% url 'consola:accion' 'inspecciones.agregar_seccion' vigente.pk as a_nueva_sec %}
+<details class="cs-proto-nuevo cs-proto-nueva-sec"><summary class="cs-btn cs-btn-sec">{% icono "mas" 16 %}Agregar sección</summary>
+  <form method="post" action="{{ a_nueva_sec }}" data-accion class="cs-proto-form">{% csrf_token %}<input type="hidden" name="volver" value="{{ request.get_full_path }}">
+    <label class="cs-filtro cs-proto-ancho"><span class="cs-etq">Nombre de la sección</span><input name="nombre" maxlength="80" required class="cs-campo campo"></label>
+    <label class="cs-filtro cs-proto-ancho"><span class="cs-etq">Aviso para el perito (opcional)</span><input name="descripcion" maxlength="200" class="cs-campo campo"></label>
+    <label class="cs-check"><input type="checkbox" name="en_remota"> Va en la revisión remota</label>
+    <div class="cs-proto-fila"><button class="cs-btn cs-btn-chico">Agregar sección</button></div>
+  </form></details>
+
+{% if versiones|length > 1 %}<h2 class="cs-h2 cs-proto-hist">Versiones anteriores</h2>
+<ul class="cs-proto-versiones">{% for v in versiones %}{% if not forloop.first %}<li><a href="{% url 'inspecciones:protocolo_pdf_version' v.version %}" target="_blank" rel="noopener">Versión {{ v.version }}</a> · {{ v.publicado|date:"j M Y" }}{% if v.nota %} · {{ v.nota }}{% endif %}</li>{% endif %}{% endfor %}</ul>{% endif %}
+<script>
+(() => {
+  // Recordar qué secciones y puntos estaban abiertos (las acciones recargan la página)
+  const CLAVE = "proto-abiertos", raiz = document.querySelector("[data-proto]");
+  let abiertos = [];
+  try { abiertos = JSON.parse(sessionStorage.getItem(CLAVE) || "[]"); } catch (e) { /* */ }
+  abiertos.forEach((id) => { const d = document.getElementById(id); if (d) d.open = true; });
+  raiz.addEventListener("toggle", () => {
+    try { sessionStorage.setItem(CLAVE, JSON.stringify([...raiz.querySelectorAll("details[open][id]")].map((d) => d.id))); } catch (e) { /* */ }
+  }, true);
+  document.querySelectorAll("[data-copiar]").forEach((b) => b.addEventListener("click", async () => {
+    const original = b.lastChild.textContent;
+    try { await navigator.clipboard.writeText(b.dataset.copiar); b.lastChild.textContent = "Enlace copiado"; }
+    catch (e) { window.prompt("Copia el enlace:", b.dataset.copiar); }
+    setTimeout(() => { b.lastChild.textContent = original; }, 2500);
+  }));
+})();
+</script>

@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Mis inspecciones · TallerYa{% endblock %}
+{% block content %}
+{% url 'inspecciones:informacion' as url_volver %}{% include "parciales/volver.html" with url=url_volver texto="Inspección antes de comprar" clase="mt-6 md:mt-8" %}
+<section class="max-w-3xl mx-auto mt-3">
+  <div class="flex flex-wrap items-end justify-between gap-3">
+    <h1 class="titulo text-3xl md:text-4xl">Mis inspecciones</h1>
+    {% if inspecciones %}<a class="btn btn-lava px-5 py-3 text-xs" href="{% url 'inspecciones:informacion' %}#paquetes">Pedir otra</a>{% endif %}
+  </div>
+  {% if inspecciones %}
+  <ul class="mt-6 space-y-3">
+    {% for i in inspecciones %}
+    <li><a href="{{ i.get_absolute_url }}" class="papel p-4 md:p-5 flex items-center gap-4 hover:brightness-110">
+      {% if i.puntaje is not None %}{% include "inspecciones/_puntaje.html" with valor=i.puntaje %}{% endif %}
+      <span class="flex-1 min-w-0"><strong class="block truncate">{{ i.nombre_moto }}</strong>
+        <span class="text-sm text-suave">{{ i.paquete }} · {{ i.get_estado_display }}{% if i.vigente %} · vigente hasta el {{ i.vence|date:"j M" }}{% endif %}</span></span>
+      <span aria-hidden="true">›</span></a></li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <div class="papel p-6 mt-6"><p class="font-semibold">Aún no has pedido inspecciones</p><p class="text-sm text-suave mt-1">Antes de comprar una moto usada, pide que la revise un perito.</p>
+    <a class="btn btn-lava px-5 py-3 text-xs mt-4" href="{% url 'inspecciones:informacion' %}#paquetes">Ver paquetes</a></div>
+  {% endif %}
+</section>
+{% endblock %}

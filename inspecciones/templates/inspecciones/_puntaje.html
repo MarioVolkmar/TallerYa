@@ -1,0 +1,1 @@
+{# Variables: valor (0-100), grande (opcional) #}<span class="puntaje-ty{% if grande %} grande{% endif %} {% if valor >= 80 %}p-ok{% elif valor >= 60 %}p-pronto{% else %}p-mal{% endif %}" role="img" aria-label="Puntaje {{ valor }} de 100">{{ valor }}</span>

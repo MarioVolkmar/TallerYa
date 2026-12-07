@@ -62,6 +62,8 @@ INSTALLED_APPS = [
     "proveedores",  # grúas, CDA, SOAT y demás proveedores de servicios (no talleres)
     "metricas",  # medición de uso propia; quitar esta línea y el middleware la apaga del todo
     "domiciliarios",  # TallerYa Ruta (plan para domiciliarios); visible solo con DOMICILIARIOS_ACTIVO
+    "inspecciones",  # inspección de motos usadas antes de comprar; interruptor inspecciones_activo en la consola
+    "usadas",  # marketplace de motos usadas; interruptor usadas_activo en la consola
     "cotizador",  # piloto del cotizador de repuestos (apagado con COTIZADOR_ACTIVO=0; ver cotizador/README.md)
 ]
 
@@ -244,6 +246,8 @@ FALLAS_FRECUENTES_ACTIVO = env_bool("FALLAS_FRECUENTES_ACTIVO", False)
 # Pago de PRUEBA del SOAT (no cobra): solo en local y pruebas. En producción apagado salvo que se active a propósito,
 # para que nadie marque su pedido como pagado sin pagar (tramites/pagos.py).
 SOAT_PAGO_SIMULADO = env_bool("SOAT_PAGO_SIMULADO", DEBUG or sys.argv[1:2] == ["test"])
+# Igual para las inspecciones: botón «Simular pago» solo en local y pruebas; en producción el pago Nequi se confirma a mano.
+INSPECCIONES_PAGO_SIMULADO = env_bool("INSPECCIONES_PAGO_SIMULADO", DEBUG or sys.argv[1:2] == ["test"])
 
 # Contacto de TallerYa para el footer. Lo que quede vacío no se muestra.
 CONTACTO = {

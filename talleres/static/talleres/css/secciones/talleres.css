@@ -293,6 +293,7 @@
 }
 /* Portada: trámites de tu moto */
 .tp-rejilla { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.tp-ancha { grid-column: 1 / -1; }
 .tp-dato { align-self: flex-start; padding: .2rem .65rem; border-radius: 999px; background: rgba(232, 169, 42, .12); color: var(--mostaza, #e8a92a); font-size: .76rem; font-weight: 700; }
 @media (max-width: 860px) {
   .tp-rejilla { grid-template-columns: 1fr; }

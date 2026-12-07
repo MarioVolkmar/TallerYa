@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% load humanize %}
+{% block title %}Pedir {{ paquete.nombre|lower }} · TallerYa{% endblock %}
+{% block content %}
+{% url "inspecciones:informacion" as url_info %}{% with url_volver=url_info|add:"#paquetes" %}{% include "parciales/volver.html" with url=url_volver texto="Paquetes" clase="mt-6 md:mt-8" %}{% endwith %}
+<section class="papel max-w-2xl mx-auto mt-3 p-5 md:p-8">
+  <p class="etiqueta">{% if publicacion %}Certifica tu moto{% else %}Inspección antes de comprar{% endif %}</p>
+  <h1 class="titulo text-3xl md:text-4xl mt-1">{{ paquete.nombre }}</h1>
+  <p class="text-suave mt-2">${{ paquete.precio|intcomma }} · {{ paquete.get_modalidad_display }}. Pagas por Nequi en el siguiente paso.</p>
+  <form method="post" class="grid grid-cols-1 gap-5 sm:grid-cols-2 mt-6">
+    {% csrf_token %}{% if publicacion %}<input type="hidden" name="publicacion" value="{{ publicacion.pk }}">{% endif %}
+    {% include "inspecciones/_campos.html" with anchos="enlace_anuncio direccion notas" %}
+    <p class="descargo-ty sm:col-span-2">{{ descargo }}</p>
+    <button class="btn btn-lava sm:col-span-2 py-3.5 text-sm">Pedir la inspección</button>
+  </form>
+</section>
+{% endblock %}

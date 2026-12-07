@@ -1,0 +1,40 @@
+{# Galería de la publicación: fotos y video (archivo subido o enlace de YouTube o TikTok) en una pista con flechas, contador, miniaturas y pantalla completa (static/usadas/js/galeria.js). #}
+{% with total=fotos|length|add:tiene_video %}
+<div class="gl papel" data-galeria>
+  <div class="gl-marco">
+    <ul class="gl-pista" data-pista tabindex="0" aria-label="Fotos{% if tiene_video %} y video{% endif %} de la moto" aria-roledescription="carrusel">
+      {% for f in fotos %}
+      <li class="gl-item" aria-roledescription="diapositiva" aria-label="{{ forloop.counter }} de {{ total }}">
+        <button type="button" class="gl-ampliar" data-ampliar aria-label="Ver la foto {{ forloop.counter }} en pantalla completa"><img src="{{ f.imagen.url }}" alt="{{ p.titulo }}, foto {{ forloop.counter }}" width="1200" height="900"{% if not forloop.first %} loading="lazy"{% endif %} draggable="false"></button>
+      </li>
+      {% if forloop.first and tiene_video %}
+      <li class="gl-item gl-es-video" aria-roledescription="diapositiva" aria-label="Video">
+        <button type="button" class="gl-play" {% if p.video_archivo %}data-video-archivo="{{ p.video_archivo.url }}"{% else %}data-video="{{ p.video_reproductor }}"{% endif %} aria-label="Reproducir el video de la moto">
+          {% if p.video_miniatura %}<img src="{{ p.video_miniatura }}" alt="" loading="lazy" referrerpolicy="no-referrer" width="480" height="360">{% endif %}
+          <span class="gl-play-boton" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+          <span class="gl-play-texto">Ver video</span>
+        </button>
+      </li>
+      {% endif %}
+      {% endfor %}
+    </ul>
+    {% if total > 1 %}
+    <button type="button" class="gl-flecha gl-ant" data-ant aria-label="Anterior"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+    <button type="button" class="gl-flecha gl-sig" data-sig aria-label="Siguiente"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+    <span class="gl-contador" data-contador aria-live="polite">1/{{ total }}</span>
+    {% endif %}
+    <button type="button" class="gl-expandir" data-expandir aria-label="Ver en pantalla completa"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+  </div>
+  {% if total > 1 %}
+  <div class="gl-miniaturas" data-miniaturas>
+    {% for f in fotos %}
+    <button type="button" class="gl-mini" data-ir="{% if tiene_video and not forloop.first %}{{ forloop.counter }}{% else %}{{ forloop.counter0 }}{% endif %}" aria-label="Ir a la foto {{ forloop.counter }}"><img src="{{ f.imagen.url }}" alt="" width="120" height="90" loading="lazy"></button>
+    {% if forloop.first and tiene_video %}<button type="button" class="gl-mini gl-mini-video" data-ir="1" aria-label="Ir al video">{% if p.video_miniatura %}<img src="{{ p.video_miniatura }}" alt="" width="120" height="90" loading="lazy" referrerpolicy="no-referrer">{% endif %}<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>{% endif %}
+    {% endfor %}
+  </div>
+  {% endif %}
+</div>
+<dialog class="gl-pantalla" data-pantalla aria-label="Fotos en pantalla completa">
+  <button type="button" class="gl-cerrar" data-cerrar aria-label="Cerrar"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+</dialog>
+{% endwith %}

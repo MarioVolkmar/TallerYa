@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block title %}3D de {{ linea }} · TallerYa{% endblock %}
+
+{% block content %}
+{% url 'garaje:ver_3d_indice' as url_indice %}{% include "parciales/volver.html" with url=url_indice texto="Modelos 3D" %}
+<h1 class="titulo text-3xl md:text-4xl mt-3">{{ linea }}</h1>
+<p class="text-suave mt-1">Vista de prueba: los cambios no se guardan en ninguna moto.</p>
+
+<div class="ver3d-barra mt-4">
+  <label class="ver3d-selector">
+    <span>Línea</span>
+    <select class="campo !mt-0" id="ver3d-linea">
+      {% for l in lineas %}<option value="{% url 'garaje:ver_3d' l.pk %}"{% if l.pk == linea.pk %} selected{% endif %}>{{ l }}</option>{% endfor %}
+    </select>
+  </label>
+  {% if dos_modelos %}
+  <nav class="ver3d-modelos" aria-label="Modelo 3D que se muestra">
+    <a href="?" {% if not anterior %}aria-current="page"{% endif %}>Con textura</a>
+    <a href="?modelo3d=tripo" {% if anterior %}aria-current="page"{% endif %}>Anterior</a>
+  </nav>
+  {% else %}
+  <p class="text-sm text-suave">{% if linea.con_textura %}Solo tiene el modelo con textura.{% else %}Esta línea no tiene modelo con textura.{% endif %}</p>
+  {% endif %}
+</div>
+
+<section class="papel p-3 mt-4 moto-3d ver3d-visor" aria-label="Modelo 3D de {{ linea }}">
+  {% include "garaje/_visor_3d.html" %}
+</section>
+{# La foto de «mientras carga» se guarda por dirección y aquí confundiría los dos modelos: se descarta #}
+<script>try { localStorage.removeItem("ty3d-previa:" + location.pathname); } catch (e) {}</script>
+<script>
+  document.getElementById("ver3d-linea").addEventListener("change", function () { location.href = this.value; });
+  // Se abre en «Moto» (con su pintura); Rayos X queda a un toque
+  document.addEventListener("moto3d-pintado", function () {
+    document.querySelector('#visor .visor-modo [data-modo="moto"]').click();
+  }, { once: true });
+</script>
+{% include "garaje/_visor_3d_scripts.html" %}
+{% include "garaje/_cajon_personalizar.html" %}
+{{ datos_3d|json_script:"datos-moto" }}
+{% include "garaje/_visor_3d_respaldo.html" %}
+{% endblock %}

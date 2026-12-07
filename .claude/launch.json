@@ -129,15 +129,33 @@
     {
       "name": "vel-antes-temporal",
       "runtimeExecutable": "venv/Scripts/python.exe",
-      "runtimeArgs": ["C:/Users/volkm/AppData/Local/Temp/claude/8d4b7eebc15d2ff0/de73f205-44ef-430e-ab1c-afdc00f9e657/scratchpad/server_antes.py"],
+      "runtimeArgs": [
+        "C:/Users/volkm/AppData/Local/Temp/claude/8d4b7eebc15d2ff0/de73f205-44ef-430e-ab1c-afdc00f9e657/scratchpad/server_antes.py"
+      ],
       "port": 8041,
       "autoPort": false
     },
     {
       "name": "vel-despues-temporal",
       "runtimeExecutable": "venv/Scripts/python.exe",
-      "runtimeArgs": ["manage.py", "runserver", "127.0.0.1:8042", "--noreload"],
+      "runtimeArgs": [
+        "manage.py",
+        "runserver",
+        "127.0.0.1:8042",
+        "--noreload"
+      ],
       "port": 8042,
+      "autoPort": false
+    },
+    {
+      "name": "tallerya-inspecciones",
+      "runtimeExecutable": "venv/Scripts/python.exe",
+      "runtimeArgs": [
+        "manage.py",
+        "runserver",
+        "127.0.0.1:8031"
+      ],
+      "port": 8031,
       "autoPort": false
     }
   ]

@@ -1,0 +1,146 @@
+{% load static %}
+<!-- Personalización del modelo 3D: cajón lateral que se abre desde el visor -->
+<aside id="personalizar" class="cajon" hidden role="dialog" aria-modal="false" aria-labelledby="personalizar-titulo">
+  <div class="cajon-cabeza">
+    <div>
+      <p class="cajon-titulo" id="personalizar-titulo">Personaliza tu moto</p>
+      <p class="cajon-sub">Los cambios se ven en vivo en el modelo</p>
+    </div>
+    <button type="button" class="cajon-cerrar" id="cerrar-personalizar" aria-label="Cerrar personalización">×</button>
+  </div>
+
+  <div class="cajon-pestanas" role="tablist" aria-label="Qué personalizar">
+    <button type="button" role="tab" id="tab-pintura" aria-controls="panel-pintura" aria-selected="true">Pintura</button>
+    <button type="button" role="tab" class="solo-generica" id="tab-estilo" aria-controls="panel-estilo" aria-selected="false">Estilo</button>
+    <button type="button" role="tab" class="con-calcas" id="tab-calcas" aria-controls="panel-calcas" aria-selected="false">
+      Calcas <span class="pestana-cuenta" id="p-contador"></span>
+    </button>
+  </div>
+
+  <div class="cajon-cuerpo">
+    <!-- Pintura -->
+    <section id="panel-pintura" role="tabpanel" aria-labelledby="tab-pintura">
+      <p class="cajon-etiqueta">Color moto</p>
+      <div class="muestras" id="p-color"></div>
+
+      <p class="cajon-etiqueta mt-6">Rines y detalles</p>
+      <div class="muestras" id="p-secundario"></div>
+
+      <div class="cajon-fila mt-6 solo-generica">
+        <p class="cajon-etiqueta">Dos tonos</p>
+        <label class="interruptor"><input type="checkbox" id="p-dos-tonos"><span aria-hidden="true"></span><span class="sr-only">Pintar el colín de otro color</span></label>
+      </div>
+      <div id="p-caja-tono" class="solo-generica" hidden>
+        <div class="muestras mt-3" id="p-color2"></div>
+      </div>
+
+      <button type="button" class="cajon-desplegar solo-generica" id="p-mas-colores" aria-expanded="false" aria-controls="p-caja-zonas">
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+        Chasis y asiento
+      </button>
+      <div id="p-caja-zonas" class="solo-generica" hidden>
+        <p class="cajon-etiqueta mt-4 fila-quitar">Chasis <button type="button" class="boton-quitar" data-quitar="chasis" hidden>De fábrica</button></p>
+        <div class="muestras" id="p-chasis"></div>
+        <p class="cajon-etiqueta mt-6 fila-quitar">Asiento <button type="button" class="boton-quitar" data-quitar="asiento" hidden>De fábrica</button></p>
+        <div class="muestras" id="p-asiento"></div>
+      </div>
+    </section>
+
+    <!-- Estilo: acabado, rines y accesorios -->
+    <section id="panel-estilo" role="tabpanel" aria-labelledby="tab-estilo" hidden>
+      <p class="cajon-etiqueta">Acabado de la pintura</p>
+      <div class="rejilla-opciones rejilla-acabados" id="p-acabado" role="radiogroup" aria-label="Acabado de la pintura"></div>
+
+      <p class="cajon-etiqueta mt-6">Rines</p>
+      <div class="rejilla-opciones rejilla-rines" id="p-rin" role="radiogroup" aria-label="Estilo de rin"></div>
+
+      <p class="cajon-etiqueta mt-6">Retrovisores</p>
+      <div class="rejilla-opciones rejilla-espejos" id="p-espejos" role="radiogroup" aria-label="Estilo de retrovisores"></div>
+
+      <p class="cajon-etiqueta mt-6">Accesorios <span class="cajon-nota">toca para ponerlos o quitarlos</span></p>
+      <div class="rejilla-opciones rejilla-accesorios" id="p-accesorios"></div>
+      <div id="p-caja-led" hidden>
+        <p class="cajon-etiqueta mt-4">Color del LED</p>
+        <div class="muestras" id="p-led"></div>
+      </div>
+    </section>
+
+    <!-- Calcas -->
+    <section id="panel-calcas" role="tabpanel" aria-labelledby="tab-calcas" hidden>
+      <div class="visor-modo calcas-subpestanas" role="tablist" aria-label="Qué calcas ver">
+        <button type="button" role="tab" id="sub-fabrica" aria-controls="sub-panel-fabrica" aria-selected="true" aria-pressed="true">De fábrica</button>
+        <button type="button" role="tab" id="sub-propias" aria-controls="sub-panel-propias" aria-selected="false" aria-pressed="false">Personalizadas</button>
+      </div>
+      <div id="sub-panel-fabrica" role="tabpanel" aria-labelledby="sub-fabrica">
+        <p class="cajon-ayuda">Las calcas que tu moto trae de serie. Quita las que no quieras y vuelve a ponerlas cuando quieras.</p>
+        <div class="calcas-fabrica" id="p-fabrica"></div>
+        <button type="button" class="boton-suave mt-3" id="p-fabrica-restaurar">Restaurar todas</button>
+        <div class="calca-editor" id="p-fab-editor" hidden>
+          <div class="calca-editor-cabeza">
+            <span class="calca-editor-nombre" id="p-fab-nombre"></span>
+          </div>
+          <p class="cajon-etiqueta !mt-1 !mb-1.5">Color principal</p>
+          <div class="muestras muestras-chicas" id="p-fab-color1"></div>
+          <p class="cajon-etiqueta !mt-3 !mb-1.5">Color secundario</p>
+          <div class="muestras muestras-chicas" id="p-fab-color2"></div>
+          <button type="button" class="boton-suave mt-3" id="p-fab-original">Color original</button>
+        </div>
+      </div>
+      <div id="sub-panel-propias" role="tabpanel" aria-labelledby="sub-propias" hidden>
+      <p class="cajon-etiqueta"><span class="paso">1</span> Elige un diseño</p>
+      <div class="calcas-catalogo" id="p-catalogo"></div>
+      <p class="calcas-limite" id="p-limite" hidden>
+        Ya tienes las 4 calcas permitidas. Quita una para poner otra.
+      </p>
+
+      <p class="cajon-etiqueta mt-6"><span class="paso">2</span> Toca la moto para pegarla</p>
+      <p class="cajon-ayuda">Después arrástrala sobre la moto para moverla.</p>
+
+      <div class="calcas-puestas" id="p-puestas" role="listbox" aria-label="Tus calcas"></div>
+      <div class="calca-editor" id="p-editor" hidden>
+        <div class="calca-editor-cabeza">
+          <span class="calca-editor-nombre" id="p-ed-nombre"></span>
+          <button type="button" class="calca-quitar" id="p-ed-quitar" aria-label="Quitar esta calca">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2l1-12M9 7V4h6v3"/></svg>
+          </button>
+        </div>
+        <label class="calca-campo" id="p-ed-texto-caja" hidden>
+          <span id="p-ed-texto-etq">Texto</span>
+          <input type="text" class="campo !mt-0 text-sm" id="p-ed-texto">
+        </label>
+        <label class="calca-campo">
+          <span>Tamaño <output id="p-ed-tamano-v"></output></span>
+          <input type="range" id="p-ed-tamano" min="0.4" max="1.6" step="0.05">
+        </label>
+        <label class="calca-campo">
+          <span>Giro <output id="p-ed-giro-v"></output></span>
+          <input type="range" id="p-ed-giro" min="-90" max="90" step="1">
+        </label>
+        <p class="cajon-etiqueta !mt-3 !mb-1.5">Color calca</p>
+        <div class="muestras muestras-chicas" id="p-ed-color"></div>
+        <label class="calca-interruptor">
+          <input type="checkbox" id="p-ed-ambos">
+          <span>Ponerla en ambos lados</span>
+        </label>
+      </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="cajon-pie">
+    <button type="button" class="btn btn-lava text-xs px-5 py-3" id="p-guardar">Guardar diseño</button>
+    <div class="cajon-pie-secundarios">
+      <button type="button" class="boton-suave" id="p-atras" title="Quita solo el último cambio (Ctrl+Z)">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg>
+        Atrás
+      </button>
+      <button type="button" class="boton-suave" id="p-deshacer" title="Deja la moto como estaba antes de tus cambios">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+        Deshacer todo
+      </button>
+    </div>
+    <p class="cajon-estado" id="p-estado" aria-live="polite"></p>
+  </div>
+</aside>
+{{ personalizacion|json_script:"datos-personalizacion" }}
+<script src="{% static 'garaje/js/personalizar.js' %}" defer></script>

@@ -1,0 +1,22 @@
+{# Tarjeta de la agenda del perito. Parámetros: i (con i.contacto, i.fecha_cita, i.atrasada), con_fecha (muestra el día) #}
+<article class="ins-cita papel">
+  <div class="ins-cita-hora">
+    {% if i.cita.hora %}<strong>{{ i.cita.hora|time:"g:i a" }}</strong>{% else %}<strong class="ins-sin-hora">Sin hora</strong>{% endif %}
+    {% if con_fecha and i.fecha_cita %}<span>{{ i.fecha_cita|date:"D j M" }}</span>{% endif %}
+    {% if i.atrasada %}<span class="ins-atrasada">Atrasada · era el {{ i.fecha_cita|date:"j M" }}</span>{% endif %}
+  </div>
+  <div class="ins-cita-cuerpo">
+    <h3 class="ins-cita-moto"><a href="{% url 'inspecciones:panel_detalle' i.pk %}">{{ i.nombre_moto }}</a>{% if i.placa %} <span class="ins-placa">{{ i.placa }}</span>{% endif %}</h3>
+    <p class="ins-cita-dato">{{ i.paquete }} · <span class="ins-estado ins-estado-{{ i.estado }}">{{ i.get_estado_display }}</span></p>
+    {% if i.direccion %}<p class="ins-cita-dato">{{ i.direccion }}{% if i.barrio %} · {{ i.barrio }}{% endif %}</p>{% elif not i.paquete.a_domicilio %}<p class="ins-cita-dato">Remota: no hay que ir a la moto</p>{% endif %}
+    <p class="ins-cita-dato text-suave">{{ i.comprador.get_full_name|default:i.comprador.username }} · <span class="ins-nowrap">{{ i.telefono }}</span>{% if i.inspector %} · Perito: {{ i.inspector.get_full_name|default:i.inspector.username }}{% else %} · Sin perito{% endif %}</p>
+  </div>
+  <div class="ins-cita-acciones">
+    {% if i.contacto.tel %}<a class="ins-accion" href="{{ i.contacto.tel }}">Llamar</a>{% endif %}
+    {% if i.contacto.whatsapp %}<a class="ins-accion" href="{{ i.contacto.whatsapp }}" target="_blank" rel="noopener noreferrer">WhatsApp</a>{% endif %}
+    {% if i.contacto.mapa %}<a class="ins-accion" href="{{ i.contacto.mapa }}" target="_blank" rel="noopener noreferrer">Mapa</a>{% endif %}
+    {% if i.estado == "en_curso" %}<a class="btn btn-lava ins-empezar" href="{% url 'inspecciones:panel_detalle' i.pk %}#llegada">Continuar peritaje</a>
+    {% elif i.estado == "agendada" %}<form method="post" action="{% url 'inspecciones:panel_detalle' i.pk %}" class="ins-empezar-form">{% csrf_token %}<input type="hidden" name="accion" value="empezar"><button class="btn btn-lava ins-empezar">Empezar peritaje</button></form>
+    {% else %}<a class="btn btn-borde ins-empezar" href="{% url 'inspecciones:panel_detalle' i.pk %}">Agendar</a>{% endif %}
+  </div>
+</article>

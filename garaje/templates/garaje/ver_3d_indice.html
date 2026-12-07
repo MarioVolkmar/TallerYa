@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Ver modelos 3D · TallerYa{% endblock %}
+
+{% block content %}
+{% url 'consola:inicio' as url_consola %}{% include "parciales/volver.html" with url=url_consola texto="Consola" %}
+<h1 class="titulo text-3xl mt-3">Ver modelos 3D</h1>
+<p class="text-suave mt-1">Escoge una línea para ver su modelo en el visor del garaje. No crea motos ni guarda cambios.</p>
+<ul class="ver3d-lista mt-6">
+  {% for l in lineas %}
+  <li><a class="tarjeta ver3d-fila" href="{% url 'garaje:ver_3d' l.pk %}">
+    <span class="ver3d-nombre">{{ l }}</span>
+    {% if l.con_textura %}<span class="ver3d-chip">Con textura</span>{% endif %}
+  </a></li>
+  {% empty %}
+  <li class="text-suave">No hay líneas del catálogo con modelo 3D.</li>
+  {% endfor %}
+</ul>
+{% endblock %}

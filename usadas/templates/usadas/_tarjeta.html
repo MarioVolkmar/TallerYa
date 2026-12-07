@@ -1,0 +1,14 @@
+{% load humanize static %}{% with foto=p.fotos.all.0 n_fotos=p.fotos.all|length cert=p.certificada %}
+<a href="{{ p.get_absolute_url }}" class="papel us-tarjeta{% if con_sello and cert %} destacada{% endif %}">
+  <span class="us-media">
+    {% if foto %}<img src="{{ foto.imagen.url }}" alt="" class="us-foto" loading="lazy" width="400" height="300">
+    {% else %}<span class="us-sinfoto"><img src="{% static 'garaje/img/moto-respaldo.svg' %}" alt="" width="160" height="88" loading="lazy"><span>Sin fotos</span></span>{% endif %}
+    {% if con_sello and cert %}<span class="us-chip us-chip-sello" title="Moto certificada TallerYa"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>Certificada{% if p.inspeccion.puntaje is not None %} · {{ p.inspeccion.puntaje }}/100{% endif %}</span>{% endif %}
+    {% if n_fotos > 1 %}<span class="us-chip us-chip-fotos"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h3l2-3h6l2 3h3v13H4z"/><circle cx="12" cy="13" r="3.5"/></svg>{{ n_fotos }}<span class="sr-only"> fotos</span></span>{% endif %}
+  </span>
+  <span class="us-cuerpo">
+    <span class="us-precio">${{ p.precio|intcomma }}</span>
+    <strong class="us-nombre">{{ p.titulo }}</strong>
+    <span class="us-datos"><span>{{ p.km|intcomma }} km</span><span>{{ p.barrio }}</span></span>
+  </span>
+</a>{% endwith %}

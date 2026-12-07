@@ -1,0 +1,32 @@
+{% load consola humanize %}{% include "inspecciones/_consola_pestanas.html" %}
+<nav class="cs-contadores" aria-label="Filtrar por estado">
+  <a class="cs-contador" href="?seccion=inspecciones"{% if not estado %} aria-current="page"{% endif %}><strong>{{ total_todas }}</strong><span>Todas</span></a>
+  {% for clave, nombre, n in contadores %}<a class="cs-contador cs-contador-{{ clave }}" href="?seccion=inspecciones&amp;estado={{ clave }}"{% if estado == clave %} aria-current="page"{% endif %}><strong>{{ n }}</strong><span>{{ nombre }}</span></a>{% endfor %}
+</nav>
+{% if filas %}
+<div class="cs-tabla-caja"><table class="cs-tabla cs-tabla-tarjetas cs-ins-tabla">
+  <caption class="sr-only">Inspecciones{% if estado %} filtradas por estado{% endif %}</caption>
+  <thead><tr><th scope="col">Moto</th><th scope="col">Cliente</th><th scope="col">Agendada</th><th scope="col">Perito</th><th scope="col">Estado</th><th scope="col" class="cs-col-acc">Acciones</th></tr></thead>
+  <tbody>
+  {% for i in filas %}{% url 'consola:accion' 'inspecciones.confirmar_pago' i.pk as a_pago %}{% url 'consola:accion' 'inspecciones.asignar_perito' i.pk as a_perito %}
+  <tr>
+    <td><a class="cs-cuenta-nombre" href="{% url 'inspecciones:panel_detalle' i.pk %}">{{ i.nombre_moto }}</a> <span class="cs-id">#{{ i.pk }}</span>
+      <span class="cs-cuenta-correo">{% if i.placa %}<span class="cs-placa">{{ i.placa }}</span> · {% endif %}{{ i.paquete }} · ${{ i.precio|intcomma }}</span></td>
+    <td data-etq="Cliente">{{ i.comprador.get_full_name|default:i.comprador.username }}<span class="cs-cuenta-correo"><span class="cs-nowrap">{{ i.telefono }}</span></span></td>
+    <td data-etq="Agendada">{% if i.cita %}<span class="cs-nowrap">{{ i.cita.fecha_preferida|date:"D j M" }}</span>{% if i.cita.hora %} <span class="cs-nowrap">{{ i.cita.hora|time:"g:i a" }}</span>{% endif %}{% elif i.fecha_preferida and i.estado != "terminada" and i.estado != "cancelada" %}<span class="cs-suave">Prefiere el {{ i.fecha_preferida|date:"j M" }}</span>{% elif i.terminada %}<span class="cs-suave cs-nowrap">Hecha el {{ i.terminada|date:"j M" }}</span>{% else %}<span class="cs-suave">Sin fecha</span>{% endif %}</td>
+    <td data-etq="Perito">{% if i.inspector %}{{ i.inspector.get_full_name|default:i.inspector.username }}{% else %}<span class="cs-suave">Sin asignar</span>{% endif %}</td>
+    <td data-etq="Estado"><span class="cs-ins-estado cs-ins-{{ i.estado }}">{% if i.estado == "terminada" %}Terminada · {{ i.puntaje }}/100{% else %}{{ i.get_estado_display }}{% endif %}</span>
+      {% if i.estado == "pedida" %}{% include "consola/_boton_accion.html" with url=a_pago texto="Confirmar pago" icono="check" clase="cs-pildora-aprobar" motivo="Referencia del comprobante Nequi" %}{% endif %}</td>
+    <td class="cs-col-acc"><div class="cs-ins-acciones">
+      <a class="cs-btn cs-btn-chico cs-btn-sec" href="{% url 'inspecciones:panel_detalle' i.pk %}">Abrir</a>
+      {% if i.estado == "terminada" %}<a class="cs-btn cs-btn-chico cs-btn-sec" href="{% url 'inspecciones:informe_pdf' i.pk %}" target="_blank" rel="noopener">PDF</a>
+      {% elif i.estado != "cancelada" %}<details class="cs-ins-perito"><summary class="cs-btn cs-btn-chico cs-btn-sec">{% if i.inspector %}Cambiar perito{% else %}Asignar perito{% endif %}</summary>
+        <form method="post" action="{{ a_perito }}" data-accion class="cs-ins-perito-form">{% csrf_token %}<input type="hidden" name="volver" value="{{ request.get_full_path }}">
+          <label class="cs-filtro"><span class="cs-etq">Perito de la #{{ i.pk }}</span><select name="perito" class="cs-campo campo"><option value="">Sin asignar</option>{% for p in peritos %}<option value="{{ p.pk }}"{% if p.pk == i.inspector_id %} selected{% endif %}>{{ p.get_full_name|default:p.username }}</option>{% endfor %}</select></label>
+          <button class="cs-btn cs-btn-chico">Guardar</button></form></details>{% endif %}
+    </div></td>
+  </tr>
+  {% endfor %}
+  </tbody></table></div>
+{% include "consola/_paginacion.html" %}
+{% else %}<p class="cs-vacio">{% if estado %}No hay inspecciones en «{{ estado_nombre|default:"ese estado" }}».{% else %}Aún no hay inspecciones.{% endif %}</p>{% endif %}

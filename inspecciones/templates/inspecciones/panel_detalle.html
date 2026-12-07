@@ -1,0 +1,148 @@
+{% extends "base.html" %}
+{% load humanize static %}
+{% block title %}Inspección #{{ i.pk }} · Panel del inspector{% endblock %}
+{% block content %}
+{% url 'inspecciones:panel' as url_volver %}{% include "parciales/volver.html" with url=url_volver texto="Agenda" clase="mt-6 md:mt-8" %}
+<div class="max-w-4xl mx-auto mt-3 space-y-6">
+  <header class="ins-ficha">
+    <h1 class="titulo text-3xl md:text-4xl mt-2">{{ i.nombre_moto }}{% if i.placa %} <span class="ins-placa ins-placa-grande">{{ i.placa }}</span>{% endif %}</h1>
+    <p class="text-suave mt-1">#{{ i.pk }} · {{ i.paquete }} · <span class="ins-estado ins-estado-{{ i.estado }}">{{ i.get_estado_display }}</span> · ${{ i.precio|intcomma }}{% if i.protocolo_version %} · protocolo v{{ i.protocolo_version }}{% endif %}</p>
+    <p class="text-sm text-suave mt-1">{{ i.comprador.get_full_name|default:i.comprador.username }} · <span class="ins-nowrap">{{ i.telefono }}</span>{% if i.direccion %} · {{ i.direccion }}{% if i.barrio %} · {{ i.barrio }}{% endif %}{% endif %}{% if i.enlace_anuncio %} · <a class="boton-texto" href="{{ i.enlace_anuncio }}" target="_blank" rel="noopener noreferrer">anuncio</a>{% endif %}</p>
+    {% if i.notas %}<p class="text-sm mt-2">«{{ i.notas }}»</p>{% endif %}
+    {% if i.estado != "terminada" and i.estado != "cancelada" %}<div class="ins-cita-acciones mt-3">
+      {% if contacto.tel %}<a class="ins-accion" href="{{ contacto.tel }}">Llamar</a>{% endif %}
+      {% if contacto.whatsapp %}<a class="ins-accion" href="{{ contacto.whatsapp }}" target="_blank" rel="noopener noreferrer">WhatsApp</a>{% endif %}
+      {% if contacto.mapa %}<a class="ins-accion" href="{{ contacto.mapa }}" target="_blank" rel="noopener noreferrer">Mapa</a>{% endif %}
+    </div>{% endif %}
+  </header>
+
+  {% if i.estado == "pedida" %}
+  <section class="papel p-5 md:p-6">
+    <h2 class="titulo text-xl">Confirmar el pago</h2>
+    <form method="post" class="mt-3 flex flex-wrap gap-3 items-end">{% csrf_token %}<input type="hidden" name="accion" value="pago">
+      <label class="campo-label flex-1 min-w-[14rem]"><span>Referencia del comprobante Nequi</span><input name="referencia" class="campo" maxlength="120"></label>
+      <button class="btn btn-lava px-5 py-3 text-xs">Confirmar pago</button></form>
+  </section>
+  {% endif %}
+
+  {% if i.estado == "pagada" or i.estado == "agendada" %}
+  <section class="papel p-5 md:p-6">
+    <h2 class="titulo text-xl">{% if i.cita %}Cambiar la cita{% else %}Agendar la visita{% endif %}</h2>
+    <form method="post" class="mt-3 flex flex-wrap gap-3 items-end">{% csrf_token %}<input type="hidden" name="accion" value="agendar">
+      <label class="campo-label"><span>Fecha</span><input type="date" name="fecha" class="campo" value="{{ agendar_form.fecha.value|date:'Y-m-d' }}" required></label>
+      <label class="campo-label"><span>Hora</span><input type="time" name="hora" class="campo" value="{{ agendar_form.hora.value|time:'H:i' }}"></label>
+      <button class="btn btn-borde px-5 py-3 text-xs">Guardar en la agenda</button></form>
+    <form method="post" class="mt-4">{% csrf_token %}<input type="hidden" name="accion" value="empezar"><button class="btn btn-lava px-5 py-3 text-xs">Empezar el peritaje</button></form>
+  </section>
+  {% endif %}
+
+  {% if i.estado == "en_curso" %}
+  <div class="ins-campo" data-campo data-inspeccion="{{ i.pk }}" data-total="{{ total_puntos }}">
+    <div class="ins-barra-campo">
+      <div class="ins-barra-fila"><strong data-hechos-texto>{{ hechos }} de {{ total_puntos }} puntos</strong><span class="ins-guardado" data-guardado role="status" aria-live="polite">Se guarda solo</span></div>
+      <div class="ins-progreso" role="progressbar" aria-label="Avance del peritaje" aria-valuemin="0" aria-valuemax="{{ total_puntos }}" aria-valuenow="{{ hechos }}"><span data-barra style="width: {% widthratio hechos total_puntos|default:1 100 %}%"></span></div>
+      <nav class="ins-pasos-nav" aria-label="Secciones del peritaje">
+        {% if i.paquete.incluye_tecnica %}<a href="#llegada" class="ins-paso-chip" data-chip="llegada">Llegada</a>{% endif %}
+        {% for s in secciones %}<a href="#s{{ s.orden }}" class="ins-paso-chip{% if s.progreso.completa %} completa{% endif %}" data-chip="s{{ s.orden }}"><span>{{ s.orden }}. {{ s.nombre }}</span> <b data-cuenta="{{ s.orden }}">{{ s.progreso.hechos }}/{{ s.progreso.total }}</b></a>{% endfor %}
+        {% if legal_form %}<a href="#legal" class="ins-paso-chip" data-chip="legal">Legal</a>{% endif %}
+        <a href="#fin" class="ins-paso-chip" data-chip="fin">Terminar</a>
+      </nav>
+    </div>
+
+    {% if i.paquete.incluye_tecnica %}
+    <section class="ins-paso papel" id="llegada" data-paso="llegada">
+      <h2 class="titulo text-xl">Al llegar</h2>
+      <p class="text-sm text-suave mt-1">Fotos generales, sin calificar. Ficha: {{ specs.transmision|upper }} · freno del. {{ specs.freno_delantero }} · tras. {{ specs.freno_trasero }}{% if specs.refrigeracion == "liquido" %} · radiador{% endif %} · {{ specs.suspension_trasera }}.</p>
+      <div class="ins-llegada">
+        {% for clave, nombre, foto in fotos_llegada %}
+        <form method="post" enctype="multipart/form-data" action="{% url 'inspecciones:foto_llegada' i.pk clave %}" class="ins-llegada-foto{% if foto %} tiene{% endif %}" data-llegada>{% csrf_token %}
+          <label class="ins-foto-obl">
+            {% if foto %}<img src="{% url 'inspecciones:archivo_punto' i.pk 'llegada' foto.pk %}" alt="" loading="lazy" data-mini>{% else %}<img alt="" hidden data-mini>{% endif %}
+            <span class="ins-foto-icono" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></span>
+            <span class="ins-foto-texto" data-foto-texto>{% if foto %}{{ nombre }} ✓{% else %}{{ nombre }}{% endif %}</span>
+            <input type="file" name="foto" accept="image/*" capture="environment" class="sr-only" required>
+          </label>
+          <button class="btn btn-borde text-xs ins-sin-js">Subir</button>
+        </form>
+        {% endfor %}
+      </div>
+      <form method="post" class="ins-datos">{% csrf_token %}<input type="hidden" name="accion" value="datos">
+        {% include "inspecciones/_campos.html" with form=datos_form %}
+        <button class="btn btn-borde py-3 text-xs">Guardar datos</button></form>
+      <a href="#s{{ secciones.0.orden }}" class="btn btn-lava ins-siguiente" data-siguiente>Empezar la lista: {{ secciones.0.nombre }}</a>
+    </section>
+    {% endif %}
+
+    {% for s in secciones %}
+    <section class="ins-paso papel" id="s{{ s.orden }}" data-paso="s{{ s.orden }}" data-seccion="{{ s.orden }}">
+      <div class="ins-paso-cabeza"><h2 class="titulo text-xl">{{ s.orden }}. {{ s.nombre }}</h2><span class="ins-paso-cuenta" data-cuenta="{{ s.orden }}">{{ s.progreso.hechos }}/{{ s.progreso.total }}</span></div>
+      {% if s.descripcion %}<p class="ins-aviso">{{ s.descripcion }}</p>{% endif %}
+      {% for r, form in s.filas %}
+      <form id="r{{ r.pk }}" method="post" enctype="multipart/form-data" action="{% url 'inspecciones:punto' i.pk r.pk %}" class="ins-p" data-punto="{{ r.pk }}" data-prefijo="r{{ r.pk }}"{% if r.foto_obligatoria %} data-foto-obl{% endif %}{% if r.foto %} data-tiene-foto{% endif %}{% if r.critico %} data-critico{% endif %}>{% csrf_token %}
+        <div class="ins-p-cabeza"><span class="ins-p-cod">{{ r.codigo }}</span><h3 class="ins-p-texto">{{ r.texto }}</h3>
+          {% if r.critico %}<span class="ins-marca ins-marca-critico" title="Si sale «Mal», el informe no lleva sello">Crítico</span>{% endif %}</div>
+        {% if r.ayuda %}<p class="ins-p-ayuda">{{ r.ayuda }}</p>{% endif %}
+        <fieldset class="ins-op"><legend class="sr-only">Estado de «{{ r.texto }}»</legend>
+          {% for op in form.estado %}{% if op.data.value != "pendiente" %}<label class="ins-op-{{ op.data.value }}">{{ op.tag }}<span>{% if op.data.value == "regular" %}Regular{% elif op.data.value == "mal" %}Mal{% elif op.data.value == "no_aplica" %}No aplica{% else %}{{ op.choice_label }}{% endif %}</span></label>{% endif %}{% endfor %}
+        </fieldset>
+        <label class="ins-p-nota"><span>Qué encontraste</span><textarea name="r{{ r.pk }}-nota" maxlength="300" rows="2" class="campo">{{ r.nota }}</textarea></label>
+        <label class="{% if r.foto_obligatoria %}ins-foto-obl{% else %}ins-foto-op{% endif %}{% if r.foto %} tiene{% endif %}">
+          {% if r.foto %}<img src="{% url 'inspecciones:archivo_punto' i.pk 'punto' r.pk %}" alt="" loading="lazy" data-mini>{% else %}<img alt="" hidden data-mini>{% endif %}
+          <span class="ins-foto-icono" aria-hidden="true"><svg viewBox="0 0 24 24" width="{% if r.foto_obligatoria %}24{% else %}18{% endif %}" height="{% if r.foto_obligatoria %}24{% else %}18{% endif %}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></span>
+          <span class="ins-foto-texto" data-foto-texto>{% if r.foto %}Foto tomada · cambiar{% elif r.foto_obligatoria %}Foto obligatoria{% else %}Agregar foto{% endif %}</span>
+          <input type="file" name="r{{ r.pk }}-foto" accept="image/*" capture="environment" class="sr-only">
+        </label>
+        <p class="ins-p-aviso" data-aviso{% if not r.falta_foto or r.estado == "pendiente" %} hidden{% endif %}>Falta la foto obligatoria.</p>
+        <p class="ins-p-aviso ins-p-critico" data-aviso-critico{% if not r.critico or r.estado != "mal" %} hidden{% endif %}>Punto crítico en «Mal»: el informe saldrá sin sello.</p>
+        <button class="btn btn-borde text-xs ins-sin-js">Guardar</button>
+      </form>
+      {% endfor %}
+      <div class="ins-paso-pie">
+        <p class="ins-paso-falta" data-falta hidden></p>
+        {% if s.siguiente %}<a href="#s{{ s.siguiente.orden }}" class="btn btn-lava ins-siguiente" data-siguiente>Siguiente: {{ s.siguiente.nombre }}</a>
+        {% else %}<a href="{% if legal_form %}#legal{% else %}#fin{% endif %}" class="btn btn-lava ins-siguiente" data-siguiente>Siguiente: {% if legal_form %}revisión legal{% else %}terminar{% endif %}</a>{% endif %}
+      </div>
+    </section>
+    {% endfor %}
+
+    {% if legal_form %}
+    <section class="ins-paso papel" id="legal" data-paso="legal">
+      <h2 class="titulo text-xl">Revisión legal (manual)</h2>
+      <p class="text-sm text-suave mt-1">Consulta en <a class="boton-texto" href="https://www.runt.gov.co/" target="_blank" rel="noopener noreferrer">RUNT</a> y <a class="boton-texto" href="https://www.fcm.org.co/simit/" target="_blank" rel="noopener noreferrer">SIMIT</a> y sube la captura de cada una.</p>
+      <form method="post" enctype="multipart/form-data" class="grid grid-cols-1 gap-4 sm:grid-cols-2 mt-3">{% csrf_token %}<input type="hidden" name="accion" value="legal">
+        {% include "inspecciones/_campos.html" with form=legal_form anchos="runt_notas runt_captura simit_notas simit_captura tecnicomecanica_no_exige" %}
+        <p class="text-sm sm:col-span-2">{% if i.legal.runt_captura %}<a class="boton-texto" target="_blank" href="{% url 'inspecciones:archivo' i.pk 'runt' %}">Ver captura RUNT</a>{% endif %}
+          {% if i.legal.simit_captura %} · <a class="boton-texto" target="_blank" href="{% url 'inspecciones:archivo' i.pk 'simit' %}">Ver captura SIMIT</a>{% endif %}</p>
+        <button class="btn btn-borde sm:col-span-2 py-3 text-xs">Guardar revisión legal</button></form>
+      <a href="#fin" class="btn btn-lava ins-siguiente" data-siguiente>Siguiente: terminar</a>
+    </section>
+    {% endif %}
+
+    <section class="ins-paso papel" id="fin" data-paso="fin">
+      <h2 class="titulo text-xl">Terminar</h2>
+      <div class="ins-resumen" data-resumen>
+        <h3 class="ins-resumen-titulo">Pendientes</h3>
+        <ul class="ins-pendientes" data-pendientes>
+          {% for s in secciones %}{% for r, form in s.filas %}{% if r.estado == "pendiente" or r.falta_foto %}<li><a href="#r{{ r.pk }}">{{ r.codigo }} {{ r.texto }}</a> · {% if r.estado == "pendiente" %}sin calificar{% else %}falta la foto{% endif %}</li>{% endif %}{% endfor %}{% endfor %}
+          {% for f in faltan_otros %}<li data-otro>{{ f }}</li>{% endfor %}
+        </ul>
+        <p class="ins-listo" data-listo{% if faltan %} hidden{% endif %}>Todo listo para terminar.</p>
+      </div>
+      <form method="post" class="mt-4">{% csrf_token %}<input type="hidden" name="accion" value="conclusion">
+        {% include "inspecciones/_campos.html" with form=conclusion_form %}
+        <button class="btn btn-borde py-3 text-xs mt-3">Guardar conclusión</button></form>
+      {% if puntajes %}<div class="mt-5 max-w-md">{% include "inspecciones/_puntajes.html" %}</div><p class="mt-3">Total provisional: <strong>{{ total }}/100</strong> · sello con {{ puntaje_sello }} o más y ningún crítico en «Mal».</p>{% endif %}
+      <form method="post" class="mt-4" data-confirmar="¿Terminar la inspección? El cliente verá el informe y ya no se puede editar.">{% csrf_token %}<input type="hidden" name="accion" value="terminar">
+        <button class="btn btn-lava px-5 py-3 text-xs" data-terminar{% if faltan %} disabled{% endif %}>Terminar e informar al cliente</button></form>
+    </section>
+  </div>
+  <script src="{% static 'inspecciones/campo.js' %}" defer></script>
+  {% endif %}
+
+  {% if i.estado == "terminada" %}
+  <section class="papel p-5 md:p-6"><p>Terminada con <strong>{{ i.puntaje }}/100</strong>{% if i.criticos_mal %} · sin sello: {{ i.criticos_mal }} crítico{{ i.criticos_mal|pluralize }} en «Mal»{% endif %}.</p>
+    <a class="btn btn-borde px-5 py-3 text-xs mt-3" href="{% url 'inspecciones:informe_pdf' i.pk %}">Ver informe PDF</a></section>
+  {% endif %}
+</div>
+{% include "inspecciones/_confirmar.html" %}
+{% endblock %}

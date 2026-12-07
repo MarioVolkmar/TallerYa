@@ -33,6 +33,16 @@ def _proveedores_pendientes():
     return pendientes()
 
 
+def _usadas_pendientes():
+    from usadas.consola import pendientes
+    return pendientes()
+
+
+def _inspecciones_pendientes():
+    from inspecciones.consola import pendientes
+    return pendientes()
+
+
 def _mecanicos_pendientes():
     from domicilio.consola import pendientes
     return pendientes()
@@ -76,6 +86,10 @@ SECCIONES = [
             descripcion="Grúas, CDA, SOAT y demás proveedores de servicios: alta asistida, inscripciones y verificación."),
     Seccion("citas", "Citas y servicios", "calendario", "consola.vistas.citas.seccion", badge=_citas_pendientes,
             descripcion="Citas pedidas a los talleres y servicios registrados en la hoja de vida."),
+    Seccion("inspecciones", "Inspecciones", "check", "inspecciones.consola.seccion", badge=_inspecciones_pendientes,
+            descripcion="Inspecciones de motos usadas: confirmar pagos Nequi y seguir cada una. El trabajo del inspector va en su panel."),
+    Seccion("usadas", "Motos usadas", "bandera", "usadas.consola.seccion", badge=_usadas_pendientes,
+            descripcion="Publicaciones del marketplace de usadas: se aprueban antes de mostrarse."),
     Seccion("plus", "Pagos y Plus", "estrella",  # sin vista ni insignia: las solicitudes Plus se resuelven en el admin técnico
             descripcion="Solicitudes de TallerYa Plus por Nequi/transferencia: activar, renovar, cancelar."),
     Seccion("cupones", "Cupones", "cupon", "consola.vistas.cupones.seccion", descripcion="Cupones de los talleres, códigos entregados y canjes."),

@@ -14,7 +14,7 @@ const ACCESORIOS_GLB = ["baul", "led"];
 // «Textura pintable» (30-nov-2026; por defecto en las líneas que lo tienen, ?modelo3d=tripo vuelve al anterior): el Tripo CON su textura horneada (calcas, faros,
 // dos tonos) en un atlas, más una máscara que dice dónde va la pintura de Personalizar. Lo arma
 // .claude/herramientas/textura3d/armar_textura.py. Las líneas sin modelo de estos siguen con el de siempre.
-const MODELOS_TEXTURA = { aerox: "../../modelos/aerox155_textura1.glb?v=3" };
+const MODELOS_TEXTURA = { aerox: "../../modelos/aerox155_textura1.glb?v=3", nmax: "../../modelos/nmax155_textura2.glb?v=4&meshopt=1", "duke[ _-]*200": "../../modelos/duke200_textura2.glb?v=2&meshopt=1", "mt[ _-]*03": "../../modelos/mt03_textura1.glb?v=24&meshopt=1", "fz[ _-]*25": "../../modelos/fz25_textura1.glb?v=8&meshopt=1" };
 
 export function glbDeLinea(linea) {
   // Por defecto, el modelo realista de la línea (si lo tiene). ?modelo3d=procedural deja la moto genérica y
@@ -32,17 +32,24 @@ export function glbDeLinea(linea) {
   return clave ? new URL(modelos[clave], import.meta.url).href : null;
 }
 
+// GLB con la malla comprimida (EXT_meshopt_compression, .claude/herramientas/textura3d/comprimir.mjs): el decodificador (wasm,
+// ~8 KB) se baja solo con los que lo piden en su URL (meshopt=1), a la par del GLB.
+let decodificador = null;
+const meshopt = () => (decodificador ||= import("../../vendor/meshopt-1.2.0/meshopt_decoder.js").then(async ({ MeshoptDecoder: d }) => { await d.ready; return d; }));
+const pideMeshopt = (url) => { if (url.includes("meshopt=1")) meshopt().catch(() => { decodificador = null; }); };
+
 // Descarga adelantada (moto3d-carga.js): el GLB baja a la par de los módulos y no cuando la escena ya está armada.
 // Prioridad baja para no quitarle red al primer pintado de la ficha.
 const adelantados = new Map();
 export function adelantarGlb(linea) {
   const url = glbDeLinea(linea);
-  if (url && !adelantados.has(url)) adelantados.set(url, fetch(url, { priority: "low" }).catch(() => null));
+  if (url && !adelantados.has(url)) { adelantados.set(url, fetch(url, { priority: "low" }).catch(() => null)); pideMeshopt(url); }
 }
 
 async function leerGlb(url) {
   const previa = adelantados.get(url);
   adelantados.delete(url);
+  pideMeshopt(url);
   const r = (await previa) || (await fetch(url));
   if (!r.ok) throw new Error(`GLB ${r.status}`);
   const buf = await r.arrayBuffer();
@@ -54,10 +61,23 @@ async function leerGlb(url) {
   const base = 20 + largoJson + 8;
   const TIPOS = { 5120: Int8Array, 5121: Uint8Array, 5122: Int16Array, 5123: Uint16Array, 5125: Uint32Array, 5126: Float32Array };
   const COMP = { SCALAR: 1, VEC2: 2, VEC3: 3 };
+  // (vistas comprimidas: se abren una vez a su propio búfer)
+  const COMPRIMIDA = "EXT_meshopt_compression", abiertas = new Map();
+  const deco = g.extensionsUsed?.includes(COMPRIMIDA) ? await meshopt() : null;
+  const vista = (i) => {
+    const e = g.bufferViews[i].extensions?.[COMPRIMIDA];
+    if (!e) return [buf, base + (g.bufferViews[i].byteOffset || 0)];
+    if (!abiertas.has(i)) {
+      const out = new Uint8Array(e.count * e.byteStride);
+      deco.decodeGltfBuffer(out, e.count, e.byteStride, new Uint8Array(buf, base + (e.byteOffset || 0), e.byteLength), e.mode, e.filter);
+      abiertas.set(i, out.buffer);
+    }
+    return [abiertas.get(i), 0];
+  };
   const atributo = (i) => {
     const a = g.accessors[i], bv = g.bufferViews[a.bufferView], T = TIPOS[a.componentType];
     const stride = (bv.byteStride || T.BYTES_PER_ELEMENT * COMP[a.type]) / T.BYTES_PER_ELEMENT;
-    const arr = new T(buf, base + (bv.byteOffset || 0), a.count * stride);
+    const [datos, desde] = vista(a.bufferView), arr = new T(datos, desde, a.count * stride);
     if (a.type === "SCALAR") return new THREE.BufferAttribute(arr, 1);
     // Se descuantiza a Float32 sin entrelazar: el visor une mallas y proyecta calcas leyendo .array directamente
     // (con int16 entrelazado salía geometría basura). El archivo sigue cuantizado: solo pesa más en memoria.

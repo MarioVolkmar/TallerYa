@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}Verificación de inspección {{ i.codigo }} · TallerYa{% endblock %}
+{% block seo %}<meta name="robots" content="noindex">{% endblock %}
+{% block content %}
+{% if publicacion %}{% include "parciales/volver.html" with url=publicacion.get_absolute_url texto=publicacion.titulo clase="mt-6 md:mt-8" %}{% else %}{% url 'inspecciones:informacion' as url_volver %}{% include "parciales/volver.html" with url=url_volver texto="Inspección antes de comprar" clase="mt-6 md:mt-8" %}{% endif %}
+<section class="papel max-w-2xl mx-auto mt-3 p-5 md:p-8">
+  <p class="etiqueta">Verificación de informe</p>
+  {% if i.vigente %}
+    <p class="estado estado-ok mt-3">Informe auténtico y vigente</p>
+  {% else %}
+    <p class="estado estado-vencido mt-3">Informe auténtico, pero vencido</p>
+  {% endif %}
+  <h1 class="titulo text-3xl md:text-4xl mt-3">{{ i.nombre_moto }}</h1>
+  <p class="text-suave mt-1">{% if placa %}Placa {{ placa }} · {% endif %}{% if i.km %}{{ i.km }} km · {% endif %}código {{ i.codigo }}</p>
+  <p class="text-sm text-suave mt-1">Inspección hecha el {{ i.terminada|date:"j M Y"|lower }}; vale hasta el {{ i.vence|date:"j M Y"|lower }}. {{ i.paquete }}.</p>
+  {% if i.certificada %}<div class="mt-4">{% include "inspecciones/_sello.html" %}</div>{% endif %}
+  {% if i.puntaje is not None %}
+  <div class="mt-6 grid gap-6 sm:grid-cols-3 items-start">
+    <div>{% include "inspecciones/_puntaje.html" with valor=i.puntaje grande=1 %}</div>
+    <div class="sm:col-span-2">{% include "inspecciones/_puntajes.html" with puntajes=i.puntajes %}</div>
+  </div>
+  {% endif %}
+  {% if legal %}
+  <h2 class="titulo text-xl mt-6">Revisión legal</h2>
+  <dl class="vf-legal mt-3">
+    {% for dato, texto, tono in legal.resumen %}<div class="vf-fila"><dt>{{ dato }}</dt><dd class="vf-{{ tono|default:'nada' }}">{{ texto }}</dd></div>{% endfor %}
+  </dl>
+  {% endif %}
+  <p class="text-xs text-suave mt-6"><a class="boton-texto" href="{% url 'talleres:legal' 'terminos' %}">Términos de la inspección</a></p>
+</section>
+{% endblock %}

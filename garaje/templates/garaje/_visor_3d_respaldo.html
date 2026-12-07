@@ -1,0 +1,26 @@
+{% load static %}
+<script>
+  // Si la librería 3D no carga (sin internet o bloqueada): dibujo fijo de una moto (o scooter) con el aviso,
+  // en vez de quedarse "armando".
+  setTimeout(function () {
+    var aviso = document.getElementById("visor-cargando");
+    // (si el 3D ya arrancó pero va lento, se sigue esperando: sus propios errores los avisa moto3d.js)
+    if (!aviso || window.__moto3dListo || window.__moto3dEsperando || window.__moto3dArranco) return;
+    var tipo = "";
+    try { tipo = JSON.parse(document.getElementById("datos-moto").textContent).specs.tipo; } catch (e) {}
+    var img = document.createElement("img");
+    img.src = tipo === "scooter" ? "{% static 'garaje/img/moto-respaldo-scooter.svg' %}" : "{% static 'garaje/img/moto-respaldo.svg' %}";
+    img.alt = "Dibujo de una moto";
+    var texto = document.createElement("p");
+    texto.textContent = "No pudimos cargar el modelo 3D. Revisa tu conexión; el plan sigue disponible abajo.";
+    aviso.textContent = "";
+    aviso.style.backgroundImage = "";
+    aviso.classList.remove("visor-previa", "visor-silueta");
+    aviso.classList.add("visor-respaldo");
+    aviso.append(img, texto);
+    var ayuda = document.getElementById("visor-ayuda");
+    if (ayuda) ayuda.hidden = true;
+    var controles = document.querySelector("#visor .visor-controles");
+    if (controles) controles.style.display = "none";
+  }, 9000);
+</script>

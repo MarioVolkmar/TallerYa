@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% load humanize %}
+{% block title %}Mis publicaciones · TallerYa{% endblock %}
+{% block content %}
+{% url 'usadas:lista' as url_volver %}{% include "parciales/volver.html" with url=url_volver texto="Motos usadas" clase="mt-6 md:mt-8" %}
+<section class="max-w-3xl mx-auto mt-3">
+  <div class="flex flex-wrap items-end justify-between gap-3">
+    <h1 class="titulo text-3xl md:text-4xl">Mis publicaciones</h1>
+    {% if publicaciones %}<a class="btn btn-lava px-5 py-3 text-xs" href="{% url 'usadas:publicar' %}">Publicar otra moto</a>{% endif %}
+  </div>
+  {% if publicaciones %}
+  <ul class="mt-6 space-y-4">
+    {% for p in publicaciones %}{% with foto=p.fotos.all.0 %}
+    <li class="papel p-4 md:p-5">
+      <div class="flex gap-4">
+        {% if foto %}<img src="{{ foto.imagen.url }}" alt="" class="us-foto rounded-lg w-28 shrink-0" width="112" height="84" loading="lazy">{% endif %}
+        <div class="flex-1 min-w-0">
+          <a href="{{ p.get_absolute_url }}" class="font-semibold boton-texto">{{ p.titulo }}</a>
+          <p class="text-sm text-suave">${{ p.precio|intcomma }} · {{ p.km|intcomma }} km</p>
+          <p class="text-sm mt-1">{% if p.visible %}<span class="estado estado-ok">Publicada hasta el {{ p.vence|date:"j M" }}</span>{% elif p.estado == "publicada" %}<span class="estado estado-desconocido">Venció</span>{% elif p.estado == "por_revisar" %}<span class="estado estado-pronto">En revisión</span>{% elif p.estado == "rechazada" %}<span class="estado estado-vencido">Necesita cambios</span> {{ p.motivo_rechazo }}{% else %}<span class="estado estado-desconocido">{{ p.get_estado_display }}</span>{% endif %}</p>
+        </div>
+      </div>
+      {% if p.estado != "vendida" and p.estado != "retirada" %}
+      <div class="flex flex-wrap gap-3 mt-4">
+        <a class="btn btn-borde px-4 py-2.5 text-xs" href="{% url 'usadas:editar' p.pk %}">Editar</a>
+        <form method="post" action="{% url 'usadas:cerrar' p.pk %}" data-confirmar="¿Marcarla como vendida? Deja de mostrarse.">{% csrf_token %}<input type="hidden" name="estado" value="vendida"><button class="btn btn-borde px-4 py-2.5 text-xs">La vendí</button></form>
+        <form method="post" action="{% url 'usadas:cerrar' p.pk %}" data-confirmar="¿Retirar la publicación?">{% csrf_token %}<input type="hidden" name="estado" value="retirada"><button class="boton-texto text-xs min-h-[44px]">Retirar</button></form>
+      </div>
+      {% if con_sello %}
+        {% if p.inspeccion_vigente %}<p class="text-sm mt-3">{% if p.certificada %}{% include "inspecciones/_sello.html" %}{% else %}Inspección vigente: {{ p.inspeccion.puntaje }}/100{% endif %}</p>
+        {% else %}<a href="{% url 'inspecciones:pedir' 'completa' %}?publicacion={{ p.pk }}" class="papel mt-4 p-3 flex flex-wrap items-center gap-3 hover:brightness-110">{% include "inspecciones/_sello.html" %}<span class="text-sm flex-1 min-w-[12rem]"><strong>Certifica tu moto</strong> <span class="text-suave">y sale destacada, con sello y puntaje. Se vende más rápido.</span></span><span class="boton-texto text-sm">Pedir inspección</span></a>{% endif %}
+      {% endif %}
+      {% endif %}
+    </li>{% endwith %}
+    {% endfor %}
+  </ul>
+  {% else %}
+  <div class="papel p-6 mt-6"><p class="font-semibold">Aún no has publicado motos</p><p class="text-sm text-suave mt-1">Publícala gratis: la revisamos y queda 30 días.</p><a class="btn btn-lava px-5 py-3 text-xs mt-4" href="{% url 'usadas:publicar' %}">Vende tu moto gratis</a></div>
+  {% endif %}
+</section>
+{% include "inspecciones/_confirmar.html" %}
+{% endblock %}

@@ -26,6 +26,7 @@
       </a>
       {% endfor %}
     </nav>
+    <a href="{% url 'garaje:ver_3d_indice' %}" class="cs-tecnico">Ver modelos 3D</a>
     {% if user.is_superuser %}<a href="{% url 'admin:index' %}" class="cs-tecnico" title="Editar tablas directamente; solo para el equipo técnico">Admin técnico (Django)</a>{% endif %}
   </aside>
 
@@ -49,6 +50,7 @@
         {% if n %}<span class="cs-badge" aria-label="{{ n }} pendiente{{ n|pluralize }}">{{ n }}</span>{% endif %}
       </a>
       {% endfor %}
+      <a href="{% url 'garaje:ver_3d_indice' %}" class="cs-hoja-item">{% icono "lista" 20 %}<span class="cs-nav-label">Ver modelos 3D</span></a>
     </nav>
   </dialog>
 

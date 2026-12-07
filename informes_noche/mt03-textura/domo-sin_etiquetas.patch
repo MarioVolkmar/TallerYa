@@ -1,0 +1,18 @@
+--- a/.claude/herramientas/textura3d/sin_etiquetas.py
++++ b/.claude/herramientas/textura3d/sin_etiquetas.py
+@@ -299,6 +299,15 @@
+         nz = memo("normales_z2", lambda a, r_, p_, n0, _: normales_(a, r_, cKDTree(PV[sub]), AV[sub] * paso, NW[sub], n0), P1[q], rn, paso, N1[q], HUELLA)
+         nz = np.where(((nz * N1[q]).sum(1) > .3)[:, None], nz, N1[q])
+         k_ = np.clip(den[q] / .004 + 1, 0, 1)[:, None]; m_ = N1[q] * (1 - k_) + nz * k_; N1 = N1.copy(); N1[q] = m_ / np.maximum(np.linalg.norm(m_, axis=1, keepdims=True), 1e-9); print("normales lisas:", z_["nodo"], len(q))
++# («domo» 0-1 de una zona: lente plano de Tripo (faro, cocuyo) que se ve como calcomanía; inclina los normales hacia afuera desde
++# el centro de la zona, como un lente abombado, y el barniz toma un brillo que corre al girar. La geometría no cambia)
++for z_ in [z_ for z_ in zonas if z_.get("domo")]:
++    den = forma(P1, z_); q = np.flatnonzero(den > -.004)
++    if len(q) > 2:
++        dentro = q[den[q] > 0] if (den[q] > 0).sum() > 2 else q; c_ = np.array(z_["domo_centro"], float) if "domo_centro" in z_ else P1[dentro].mean(0); nm = N1[dentro].mean(0); nm /= np.linalg.norm(nm)
++        d_ = P1[q] - c_; d_ -= (d_ @ nm)[:, None] * nm; r_ = np.percentile(np.linalg.norm(d_[np.isin(q, dentro)], axis=1), 95) + 1e-6  # («domo_centro» [x,y,z]: un lente partido en dos zonas, faro_i y faro_d, con un solo domo)
++        k_ = np.clip(den[q] / .004 + 1, 0, 1)[:, None]; m_ = N1[q] + z_["domo"] * k_ * np.clip(d_ / r_, -1.2, 1.2)
++        N1 = N1.copy(); N1[q] = m_ / np.maximum(np.linalg.norm(m_, axis=1, keepdims=True), 1e-9); print("domo:", z_["nodo"], len(q))
+ V = np.hstack([P1, N1, U1] + [c[1][:, None] for c in campos]); T = I1
+ for k in range(K):
+     f = V[:, 8 + k].copy(); f[abs(f) < 6e-4] = 0; V[:, 8 + k] = f; s = np.sign(f)

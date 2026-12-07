@@ -402,6 +402,7 @@ input[type="checkbox"] { accent-color: var(--lava); width: 1rem; height: 1rem; }
 .volver:hover { color: var(--crema); }
 /* Si la página va en una columna centrada más angosta que <main>, el volver arranca en el mismo margen que ella */
 main > .volver:has(+ .mx-auto.max-w-5xl) { margin-left: max(0px, calc(50% - 32rem)); }
+main > .volver:has(+ .mx-auto.max-w-4xl) { margin-left: max(0px, calc(50% - 28rem)); }
 main > .volver:has(+ .mx-auto.max-w-3xl) { margin-left: max(0px, calc(50% - 24rem)); }
 main > .volver:has(+ .articulo) { margin-left: max(0px, calc(50% - 23rem)); }
 main > .volver:has(+ .mx-auto.max-w-2xl) { margin-left: max(0px, calc(50% - 21rem)); }
@@ -3952,3 +3953,15 @@ main > .aviso-correo ~ div.relative.z-10, main > .mensaje ~ div.relative.z-10 { 
 .en-curso.lista { background: rgba(63, 191, 107, .1); border-color: rgba(63, 191, 107, .35); }
 .en-curso p { margin: 0; flex: 1 1 16rem; }
 .ciclo-volver { justify-self: start; }
+
+/* Inspecciones y motos usadas: sello «Moto certificada TallerYa», puntaje y barras (se usan en las dos secciones y en la portada) */
+.sello-ty { display: inline-flex; align-items: center; gap: .4rem; border: 1.5px solid var(--mostaza); color: var(--mostaza);
+  border-radius: 999px; padding: .2rem .7rem .2rem .45rem; font-size: .75rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; line-height: 1.2; }
+.sello-ty svg { flex: none; }
+.puntaje-ty { display: inline-grid; place-items: center; width: 3.25rem; height: 3.25rem; border-radius: 999px; border: 3px solid currentColor;
+  font-family: "Oswald", sans-serif; font-size: 1.35rem; font-weight: 700; flex: none; }
+.puntaje-ty.grande { width: 5.5rem; height: 5.5rem; font-size: 2.3rem; }
+.p-ok { color: var(--ok); } .p-pronto { color: var(--pronto); } .p-mal { color: var(--vencido); }
+.barra-ty { height: .5rem; border-radius: 999px; background: var(--pizarra-2); overflow: hidden; }
+.barra-ty > span { display: block; height: 100%; border-radius: inherit; background: currentColor; }
+.descargo-ty { border-left: 3px solid var(--borde); padding-left: .85rem; font-size: .8125rem; color: var(--crema-2); }

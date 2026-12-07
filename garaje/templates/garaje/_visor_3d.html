@@ -1,0 +1,30 @@
+{# Visor 3D con sus controles: página de la moto y «Ver 3D» de staff (ver_3d.html) #}
+    <div class="visor" id="visor">
+      <noscript><div class="visor-aviso">Activa JavaScript para ver el modelo 3D de tu moto.</div></noscript>
+      {# Mientras se arma el 3D: la silueta (primera visita) o la foto de la visita anterior (moto3d-carga.js) #}
+      <div class="visor-aviso visor-silueta" id="visor-cargando">{% if datos_3d.specs.tipo == "scooter" %}{% include "garaje/_silueta_scooter.html" %}{% else %}{% include "garaje/_silueta_moto.html" %}{% endif %}<span>Armando tu moto…</span></div>
+      <div class="visor-controles">
+        <div class="visor-modo" role="group" aria-label="Vista del modelo">
+          <button type="button" data-modo="rayos" aria-pressed="true">Rayos X</button>
+          <button type="button" data-modo="moto" aria-pressed="false">Moto</button>
+        </div>
+        <div class="flex gap-2">
+          <button type="button" class="visor-boton" id="abrir-personalizar" hidden
+                  aria-controls="personalizar" aria-expanded="false" aria-label="Personalizar">🎨 <span class="solo-ancho">Personalizar</span></button>
+          <button type="button" class="visor-boton" id="visor-centrar" aria-label="Centrar"><svg class="solo-movil" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg><span class="solo-ancho">Centrar</span></button>
+        </div>
+      </div>
+      <div class="visor-vivo" id="visor-vivo" role="group" aria-label="Moto viva" hidden>
+        <button type="button" class="visor-boton" id="vivo-encender" aria-pressed="false">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v8"/><path d="M6.3 7.4a8 8 0 1 0 11.4 0"/></svg>
+          <span>Encender</span>
+        </button>
+        <button type="button" class="visor-boton" id="vivo-noche" aria-pressed="false" aria-label="Modo noche">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+          <span class="solo-ancho">Noche</span>
+        </button>
+      </div>
+      <p class="visor-ayuda" id="visor-ayuda">Arrastra para girar · toca una pieza</p>
+      <p class="visor-colocar" id="visor-colocar" hidden>Toca la moto donde quieres la calca · <kbd>Esc</kbd> para cancelar</p>
+      <div class="visor-ficha" id="visor-ficha" hidden aria-live="polite"></div>
+    </div>

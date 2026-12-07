@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block title %}Panel del inspector · TallerYa{% endblock %}
+{% block content %}
+{% if user.is_staff %}{% url 'consola:inicio' as url_consola %}{% with url_volver=url_consola|add:"?seccion=inspecciones" %}{% include "parciales/volver.html" with url=url_volver texto="Consola" clase="mt-6 md:mt-8" %}{% endwith %}{% endif %}
+<section class="max-w-4xl mx-auto {% if user.is_staff %}mt-3{% else %}mt-6 md:mt-10{% endif %}">
+  <div class="ins-agenda-cabeza">
+    <div>
+      <h1 class="titulo text-3xl md:text-4xl">Agenda de peritajes</h1>
+      <p class="text-suave mt-1">{{ hoy|date:"l j \d\e F" }}{% if por_pagar %} · {{ por_pagar }} esperando el pago{% endif %}</p>
+    </div>
+    <div class="ins-agenda-filtro" role="group" aria-label="Qué inspecciones ver">
+      <a href="?" class="ins-chip"{% if not mias %} aria-current="page"{% endif %}>Todas</a>
+      <a href="?mias=1" class="ins-chip"{% if mias %} aria-current="page"{% endif %}>Solo las mías</a>
+      <a href="{% url 'inspecciones:protocolo_pdf' %}" class="ins-chip" target="_blank" rel="noopener">Protocolo (PDF)</a>
+    </div>
+  </div>
+
+  <h2 class="ins-agenda-dia">Hoy</h2>
+  {% if de_hoy %}<div class="ins-agenda-lista">{% for i in de_hoy %}{% include "inspecciones/_cita.html" %}{% endfor %}</div>
+  {% else %}<p class="ins-vacio">No hay peritajes para hoy.</p>{% endif %}
+
+  {% if en_curso %}<h2 class="ins-agenda-dia">En revisión</h2>
+  <div class="ins-agenda-lista">{% for i in en_curso %}{% include "inspecciones/_cita.html" with con_fecha=True %}{% endfor %}</div>{% endif %}
+
+  <h2 class="ins-agenda-dia">Próximas</h2>
+  {% for dia, lista in proximas %}
+  <h3 class="ins-agenda-sub">{% if dia %}{{ dia|date:"l j \d\e F" }}{% else %}Sin fecha{% endif %}</h3>
+  <div class="ins-agenda-lista">{% for i in lista %}{% include "inspecciones/_cita.html" %}{% endfor %}</div>
+  {% empty %}<p class="ins-vacio">No hay más visitas agendadas.</p>{% endfor %}
+
+  {% if por_agendar %}<h2 class="ins-agenda-dia">Pagadas, por agendar</h2>
+  <div class="ins-agenda-lista">{% for i in por_agendar %}{% include "inspecciones/_cita.html" %}{% endfor %}</div>{% endif %}
+
+  {% if terminadas %}<h2 class="ins-agenda-dia">Terminadas hace poco</h2>
+  <ul class="ins-terminadas">{% for i in terminadas %}<li><a href="{% url 'inspecciones:panel_detalle' i.pk %}">{{ i.nombre_moto }}</a>{% if i.placa %} <span class="ins-placa">{{ i.placa }}</span>{% endif %} · {{ i.puntaje }}/100 · {{ i.terminada|date:"j M" }}</li>{% endfor %}</ul>{% endif %}
+  <p class="text-sm text-suave mt-8">Las visitas también salen en la agenda del taller «TallerYa Inspecciones».</p>
+</section>
+{% endblock %}

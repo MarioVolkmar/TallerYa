@@ -1,0 +1,10 @@
+{# Campos de un formulario en rejilla de 2 columnas. Variables: form, anchos (nombres que ocupan las 2 columnas) #}
+{% for field in form %}
+  <div class="{% if field.name in anchos %}sm:col-span-2{% endif %}">
+    {% if field.field.widget.input_type == "checkbox" %}<label class="opcion">{{ field }} {{ field.label }}</label>
+    {% else %}<label class="campo-label"><span>{{ field.label }}{% if not field.field.required %} <span class="text-suave font-normal">(opcional)</span>{% endif %}</span>{{ field }}</label>{% endif %}
+    {% if field.help_text %}<p class="text-xs text-suave mt-1.5">{{ field.help_text }}</p>{% endif %}
+    {% for e in field.errors %}<p class="error">{{ e }}</p>{% endfor %}
+  </div>
+{% endfor %}
+{% for e in form.non_field_errors %}<p class="error sm:col-span-2">{{ e }}</p>{% endfor %}

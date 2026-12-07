@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+{% load humanize seo static %}
+{% block title %}Motos usadas en Medellín · TallerYa{% endblock %}
+{% block seo %}{% seo titulo="Motos usadas en Medellín · TallerYa" descripcion="Motos usadas de particulares en Medellín y el Valle de Aburrá, revisadas antes de publicarse. Las certificadas tienen inspección de un perito con puntaje." %}{% endblock %}
+{% block content %}
+<div class="mt-6 md:mt-10">
+  <div class="flex flex-wrap items-end justify-between gap-4">
+    <div>
+      <p class="etiqueta">Compraventa</p>
+      <h1 class="titulo text-4xl md:text-5xl mt-1">Motos usadas en Medellín</h1>
+      <p class="text-suave mt-2 max-w-xl">De particulares, revisadas antes de publicarse.{% if con_sello %} Las certificadas ya pasaron por un perito.{% endif %}</p>
+    </div>
+    <div class="flex flex-wrap gap-3">
+      {% if user.is_authenticated %}<a class="btn btn-borde px-5 py-3 text-xs" href="{% url 'usadas:mis' %}">Mis publicaciones</a>{% endif %}
+      <a class="btn btn-lava px-5 py-3 text-xs" href="{% url 'usadas:publicar' %}">Vende tu moto gratis</a>
+    </div>
+  </div>
+
+  <form method="get" class="papel us-filtros mt-6" role="search" aria-label="Filtrar motos">
+    <label class="us-filtro"><span>Marca</span><select name="marca" class="campo"><option value="">Todas</option>{% for m in marcas %}<option{% if filtros.marca == m.nombre %} selected{% endif %}>{{ m.nombre }}</option>{% endfor %}</select></label>
+    <label class="us-filtro"><span>Línea</span><select name="linea" class="campo" data-combobox data-nativo data-todas="Todas" data-buscar="Todas · escribe para buscar"><option value="">Todas</option>{% regroup lineas by marca as por_marca %}{% for g in por_marca %}<optgroup label="{{ g.grouper }}">{% for l in g.list %}<option value="{{ l.pk }}"{% if filtros.linea == l.pk %} selected{% endif %}>{{ l.nombre }}</option>{% endfor %}</optgroup>{% endfor %}</select></label>
+    <fieldset class="us-filtro us-rango"><legend>Precio</legend>
+      <div><input type="text" name="precio_min" value="{{ filtros.precio_min|default_if_none:'' }}" class="campo" inputmode="numeric" data-miles placeholder="Desde" aria-label="Precio desde">
+        <input type="text" name="precio_max" value="{{ filtros.precio_max|default_if_none:'' }}" class="campo" inputmode="numeric" data-miles placeholder="Hasta" aria-label="Precio hasta"></div></fieldset>
+    <label class="us-filtro"><span>Año desde</span><input type="text" name="anio_min" value="{{ filtros.anio_min|default_if_none:'' }}" class="campo" inputmode="numeric" maxlength="4" placeholder="2018"></label>
+    <label class="us-filtro"><span>Zona</span><select name="zona" class="campo" data-combobox data-nativo data-todas="Todo el Valle de Aburrá" data-buscar="Todo el Valle de Aburrá"><option value="">Todo el Valle de Aburrá</option>{% for ciudad, bs in zonas.items %}<optgroup label="{{ ciudad }}"><option value="m:{{ ciudad }}"{% if zona == "m:"|add:ciudad %} selected{% endif %}>Todo {{ ciudad }}</option>{% for b in bs %}<option value="{{ b.pk }}"{% if zona == b.pk|stringformat:"s" %} selected{% endif %}>{{ b.nombre }}</option>{% endfor %}</optgroup>{% endfor %}</select></label>
+    <div class="us-filtro us-filtro-boton"><button class="btn btn-lava py-3 px-6 text-xs w-full">Buscar</button></div>
+  </form>
+
+  <div class="flex flex-wrap items-center justify-between gap-3 mt-5">
+    <p class="text-sm text-suave"><strong class="text-[#ede3cc]">{{ total }}</strong> moto{{ total|pluralize }}{% if hay_filtros %} con esos filtros · <a class="boton-texto" href="{% url 'usadas:lista' %}">Quitar filtros</a>{% endif %}</p>
+    {% if con_sello %}<a class="us-conmutador{% if filtros.certificadas %} activo{% endif %}" href="?{% if filtros.certificadas %}{{ consulta_sin_cert }}{% else %}{% if consulta %}{{ consulta }}&amp;{% endif %}certificadas=1{% endif %}" aria-pressed="{% if filtros.certificadas %}true{% else %}false{% endif %}" role="button"><span class="us-interruptor" aria-hidden="true"></span>Solo certificadas</a>{% endif %}
+  </div>
+
+  {% if publicaciones %}
+  <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 mt-4">
+    {% for p in publicaciones %}{% include "usadas/_tarjeta.html" %}{% endfor %}
+  </div>
+  {% if pagina.has_other_pages %}
+  <nav class="flex justify-center items-center gap-4 mt-8" aria-label="Páginas">
+    {% if pagina.has_previous %}<a class="btn btn-borde px-5 py-3 text-xs" href="?{% if consulta %}{{ consulta }}&amp;{% endif %}pagina={{ pagina.previous_page_number }}">Anteriores</a>{% endif %}
+    <span class="text-sm text-suave">Página {{ pagina.number }} de {{ pagina.paginator.num_pages }}</span>
+    {% if pagina.has_next %}<a class="btn btn-borde px-5 py-3 text-xs" href="?{% if consulta %}{{ consulta }}&amp;{% endif %}pagina={{ pagina.next_page_number }}">Siguientes</a>{% endif %}
+  </nav>
+  {% endif %}
+  {% else %}
+  <div class="papel p-8 mt-4 text-center"><p class="titulo text-xl">No hay motos {% if hay_filtros %}con esos filtros{% else %}publicadas todavía{% endif %}</p>
+    <p class="text-sm text-suave mt-2">{% if hay_filtros %}Prueba con un rango de precio más amplio o quita algún filtro.{% else %}Sé el primero en publicar la tuya: es gratis.{% endif %}</p>
+    <a class="btn btn-lava px-5 py-3 text-xs mt-5" href="{% if hay_filtros %}{% url 'usadas:lista' %}{% else %}{% url 'usadas:publicar' %}{% endif %}">{% if hay_filtros %}Ver todas{% else %}Publicar la mía{% endif %}</a></div>
+  {% endif %}
+
+  {% if inspecciones_activo %}
+  <a href="{% url 'inspecciones:informacion' %}" class="papel us-aviso mt-8">
+    {% include "inspecciones/_sello.html" %}
+    <span class="flex-1 min-w-0"><strong class="block">¿Vas a comprar una?</strong><span class="text-sm text-suave">Un perito la revisa antes: números de chasis y motor, RUNT, SIMIT, choques y motor.</span></span>
+    <span class="enlace-accion">Pedir inspección <span aria-hidden="true">→</span></span>
+  </a>
+  {% endif %}
+</div>
+<script src="{% static 'usadas/js/combobox.js' %}" defer></script>
+<script src="{% static 'usadas/js/usadas.js' %}" defer></script>
+{% endblock %}

@@ -1,0 +1,10 @@
+{% load consola %}<header class="cs-cabeza">
+  <h1 class="cs-h1" id="cs-titulo">Inspecciones</h1>
+  <p class="cs-sub">Módulo {% if inspecciones_activo %}prendido{% else %}apagado{% endif %}{% if request.user.is_superuser %} (<a href="?seccion=configuracion">cambiar</a>){% endif %}{% if pendientes_seccion %} · <strong>{{ pendientes_seccion }} esperando el pago</strong>{% endif %}</p>
+</header>
+<nav class="cs-solapas" aria-label="Partes de Inspecciones">
+  <a class="cs-solapa" href="?seccion=inspecciones"{% if vista == "lista" %} aria-current="page"{% endif %}>{% icono "lista" 16 %}Inspecciones</a>
+  <a class="cs-solapa" href="?seccion=inspecciones&amp;vista=protocolo"{% if vista == "protocolo" %} aria-current="page"{% endif %}>{% icono "check" 16 %}Lista de chequeo</a>
+  <a class="cs-solapa" href="{% url 'admin:inspecciones_paquete_changelist' %}">{% icono "dinero" 16 %}Paquetes y precios</a>
+  <a class="cs-solapa" href="{% url 'inspecciones:panel' %}">{% icono "calendario" 16 %}Panel del inspector</a>
+</nav>
