@@ -1,0 +1,15 @@
+{
+ "entre_ejes": 1.35, "giro": 90, "ratio": 0.24, "comprimir": true, "hornear": "directo", "atlas": 3072, "atlas_mascara": 2048, "calidad": 82, "franja_mm": 3, "filete_mm": 6, "ruedas": {"del": {"margen": 0, "rin": 0.72, "ancho": 0.05, "ancho_rin": 0.001}, "tras": {"rin": 0.7, "ancho_rin": 0.001}}, "pintura": {"luz": [0.08, 2], "sat": [0.42, 2], "area_min_cm2": 40, "hueco_max_cm2": 4},
+ "sin_pintura": [{"ambos": true, "poligonos": {"lado": [[0.12, 1.05], [-0.66, 1.05], [-0.66, 0.89], [-0.4, 0.86], [-0.1, 0.83], [0.05, 0.85], [0.1, 0.9]], "arriba": [[0.12, 0.0], [0.12, 0.16], [-0.66, 0.16], [-0.66, 0.0]]}}],
+ "zonas": [{"nodo": "asiento.asiento", "ambos": true, "poligonos": {"lado": [[0.12, 1.05], [-0.66, 1.05], [-0.66, 0.89], [-0.4, 0.86], [-0.1, 0.83], [0.05, 0.85], [0.1, 0.9]], "arriba": [[0.12, 0.0], [0.12, 0.16], [-0.66, 0.16], [-0.66, 0.0]]}},
+  {"nodo": "rin.rin_del", "rueda": "del", "r": [0.235, 0.285], "az": [-1, 0.05], "luz": [0.3, 2], "extras": {"rueda": "del", "pieza": "llanta_del", "rin": true}},
+  {"nodo": "rin.rin_tras", "rueda": "tras", "r": [0.2, 0.25], "az": [-1, 0.06], "luz": [0.3, 2], "extras": {"rueda": "tras", "pieza": "llanta_tras", "rin": true}},
+  {"nodo": "luz.faro", "x": [0.4, 1.1], "poligonos": {"frente": [[-0.08, 1.01], [0.08, 1.01], [0.08, 0.9], [0.03, 0.875], [-0.03, 0.875], [-0.08, 0.9]]}, "radio_normal_mm": 30, "domo": 0.5, "extras": {"lampara": {"tipo": "faro"}, "brillo": 0.35, "acabado": {"roughness": 0.12, "clearcoat": 1, "clearcoatRoughness": 0.04}}},
+  {"nodo": "stop.stop", "x": [-1.1, -0.78], "poligonos": {"atras": [[-0.06, 0.85], [0.06, 0.85], [0.06, 0.955], [-0.06, 0.955]]}, "extras": {"lampara": {"tipo": "stop"}, "emisivo": "#ff1414", "brillo": 0.4, "acabado": {"roughness": 0.1, "clearcoat": 1}}},
+  {"nodo": "mica_dir.direccional_del_i", "x": [0.3, 0.75], "y": [0.97, 1.04], "z": [0.13, 0.24], "extras": {"lampara": {"tipo": "direccional"}, "emisivo": "#9a4200", "acabado": {"roughness": 0.12, "clearcoat": 1}}},
+  {"nodo": "mica_dir.direccional_del_d", "x": [0.3, 0.75], "y": [0.97, 1.04], "z": [-0.24, -0.13], "extras": {"lampara": {"tipo": "direccional"}, "emisivo": "#9a4200", "acabado": {"roughness": 0.12, "clearcoat": 1}}},
+  {"nodo": "mica_dir.direccional_tras_i", "x": [-1.1, -0.7], "y": [0.87, 0.93], "z": [0.13, 0.24], "extras": {"lampara": {"tipo": "direccional"}, "emisivo": "#9a4200", "acabado": {"roughness": 0.12, "clearcoat": 1}}},
+  {"nodo": "mica_dir.direccional_tras_d", "x": [-1.1, -0.7], "y": [0.87, 0.93], "z": [-0.24, -0.13], "extras": {"lampara": {"tipo": "direccional"}, "emisivo": "#9a4200", "acabado": {"roughness": 0.12, "clearcoat": 1}}}],
+ "placa": {"c": [-0.93, 0.75, 0], "incl": -0.6, "tam": [0.183, 0.105]},
+ "limpieza": [{"nombre": "sillín", "nodos": ["asiento"], "tono": "#5a5c60", "fino": 0.25}]
+}

@@ -14,7 +14,7 @@ const ACCESORIOS_GLB = ["baul", "led"];
 // «Textura pintable» (30-nov-2026; por defecto en las líneas que lo tienen, ?modelo3d=tripo vuelve al anterior): el Tripo CON su textura horneada (calcas, faros,
 // dos tonos) en un atlas, más una máscara que dice dónde va la pintura de Personalizar. Lo arma
 // .claude/herramientas/textura3d/armar_textura.py. Las líneas sin modelo de estos siguen con el de siempre.
-const MODELOS_TEXTURA = { aerox: "../../modelos/aerox155_textura1.glb?v=3", nmax: "../../modelos/nmax155_textura2.glb?v=4&meshopt=1", "duke[ _-]*200": "../../modelos/duke200_textura2.glb?v=2&meshopt=1", "mt[ _-]*03": "../../modelos/mt03_textura1.glb?v=24&meshopt=1", "fz[ _-]*25": "../../modelos/fz25_textura1.glb?v=8&meshopt=1" };
+const MODELOS_TEXTURA = { aerox: "../../modelos/aerox155_textura1.glb?v=3", nmax: "../../modelos/nmax155_textura2.glb?v=4&meshopt=1", "duke[ _-]*200": "../../modelos/duke200_textura2.glb?v=2&meshopt=1", "mt[ _-]*03": "../../modelos/mt03_textura1.glb?v=24&meshopt=1", "fz[ _-]*25": "../../modelos/fz25_textura1.glb?v=8&meshopt=1", nkd: "../../modelos/nkd125_textura1.glb?v=2&meshopt=1", crypton: "../../modelos/crypton115_textura1.glb?v=1&meshopt=1", "fz[ _-]*2[.]?0": "../../modelos/fz20_textura1.glb?v=2&meshopt=1", "xtz[ _-]*125": "../../modelos/xtz125_textura1.glb?v=1&meshopt=1" };
 
 export function glbDeLinea(linea) {
   // Por defecto, el modelo realista de la línea (si lo tiene). ?modelo3d=procedural deja la moto genérica y

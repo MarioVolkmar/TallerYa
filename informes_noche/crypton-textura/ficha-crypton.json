@@ -1,0 +1,20 @@
+{
+ "entre_ejes": 1.23, "giro": 90, "ratio": 0.24, "comprimir": true, "hornear": "directo", "atlas": 3072, "atlas_mascara": 2048, "calidad": 82, "franja_mm": 3, "filete_mm": 6, "ruedas": {"del": {"margen": 0, "rin": 0.7, "ancho": 0.055, "ancho_rin": 0.001}, "tras": {"rin": 0.7, "ancho_rin": 0.001}}, "pintura": {"luz": [3, 4], "area_min_cm2": 60, "hueco_max_cm2": 4, "claroscuro": 0.6},
+ "con_pintura": [{"nombre": "escudo", "ajustar_mm": 6, "ambos": true, "luz_min": -1, "poligonos": {"lado": [[0.6, 0.72], [0.52, 0.84], [0.4, 0.88], [0.3, 0.9], [0.2, 0.88], [0.22, 0.75], [0.25, 0.6], [0.26, 0.45], [0.27, 0.3], [0.27, 0.17], [0.33, 0.16], [0.38, 0.3], [0.42, 0.4], [0.5, 0.48], [0.6, 0.55], [0.63, 0.65]]}},
+  {"nombre": "cubremanubrio", "ajustar_mm": 6, "ambos": true, "luz_min": -1, "poligonos": {"lado": [[0.44, 1.13], [0.3, 1.11], [0.2, 1.03], [0.18, 0.9], [0.25, 0.86], [0.42, 0.9], [0.46, 1.0]]}},
+  {"nombre": "tapas laterales y colín", "ajustar_mm": 6, "ambos": true, "luz_min": -1, "poligonos": {"lado": [[0.09, 0.5], [0.03, 0.74], [-0.15, 0.765], [-0.4, 0.795], [-0.66, 0.835], [-0.79, 0.87], [-0.8, 0.8], [-0.76, 0.68], [-0.55, 0.62], [-0.35, 0.56], [-0.07, 0.45], [0.08, 0.41]]}},
+  {"nombre": "guardafango", "luz_min": -1, "rueda": "del", "r": [0.27, 0.42], "az": [-1, 0.08], "y": [0.4, 0.75]}],
+ "sin_pintura": [{"ambos": true, "poligonos": {"lado": [[0.04, 0.95], [-0.66, 0.95], [-0.66, 0.835], [-0.4, 0.8], [-0.15, 0.77], [0.0, 0.735], [0.04, 0.76]], "arriba": [[0.04, 0.0], [0.04, 0.17], [-0.66, 0.17], [-0.66, 0.0]]}}],
+ "zonas": [{"nodo": "asiento.asiento", "ambos": true, "poligonos": {"lado": [[0.04, 0.95], [-0.66, 0.95], [-0.66, 0.835], [-0.4, 0.8], [-0.15, 0.77], [0.0, 0.735], [0.04, 0.76]], "arriba": [[0.04, 0.0], [0.04, 0.17], [-0.66, 0.17], [-0.66, 0.0]]}},
+  {"nodo": "rin.rin_del", "rueda": "del", "r": [-1, 0.2], "az": [-1, 0.05], "luz": [-1, 0.35], "extras": {"rueda": "del", "pieza": "llanta_del", "rin": true}},
+  {"nodo": "rin.rin_tras", "rueda": "tras", "r": [-1, 0.2], "az": [-1, 0.06], "luz": [-1, 0.35], "extras": {"rueda": "tras", "pieza": "llanta_tras", "rin": true}},
+  {"nodo": "luz.faro", "x": [0.3, 1.1], "y": [0.93, 1.09], "poligonos": {"frente": [[-0.085, 0.95], [0.085, 0.95], [0.09, 1.02], [0.06, 1.065], [-0.06, 1.065], [-0.09, 1.02]]}, "radio_normal_mm": 30, "domo": 0.5, "extras": {"lampara": {"tipo": "faro"}, "brillo": 0.35, "acabado": {"roughness": 0.12, "clearcoat": 1, "clearcoatRoughness": 0.04}}},
+  {"nodo": "stop.stop", "x": [-1.1, -0.6], "tinte": "#5c0c10", "poligonos": {"atras": [[-0.1, 0.76], [0.1, 0.76], [0.1, 0.84], [-0.1, 0.84]]}, "extras": {"lampara": {"tipo": "stop"}, "emisivo": "#ff1414", "brillo": 0.4, "acabado": {"roughness": 0.1, "clearcoat": 1}}},
+  {"nodo": "mica_dir.direccional_del_i", "x": [0.3, 0.75], "y": [0.71, 0.83], "z": [0.08, 0.2], "extras": {"lampara": {"tipo": "direccional"}, "emisivo": "#9a4200", "acabado": {"roughness": 0.12, "clearcoat": 1}}},
+  {"nodo": "mica_dir.direccional_del_d", "x": [0.3, 0.75], "y": [0.71, 0.83], "z": [-0.2, -0.08], "extras": {"lampara": {"tipo": "direccional"}, "emisivo": "#9a4200", "acabado": {"roughness": 0.12, "clearcoat": 1}}},
+  {"nodo": "mica_dir.direccional_tras_i", "x": [-1.1, -0.6], "y": [0.66, 0.72], "z": [0.12, 0.2], "extras": {"lampara": {"tipo": "direccional"}, "emisivo": "#9a4200", "acabado": {"roughness": 0.12, "clearcoat": 1}}},
+  {"nodo": "mica_dir.direccional_tras_d", "x": [-1.1, -0.6], "y": [0.66, 0.72], "z": [-0.2, -0.12], "extras": {"lampara": {"tipo": "direccional"}, "emisivo": "#9a4200", "acabado": {"roughness": 0.12, "clearcoat": 1}}}],
+ "calcas_texel": [{"ambos": true, "poligonos": {"lado": [[0.65, 0.95], [-0.85, 0.95], [-0.85, 0.15], [0.65, 0.15]]}, "luz_max": 0.1, "sat_min": 0.4, "naranja": "#b5c44e", "borde_mm": 5, "filo_mm": 0.8}],
+ "placa": {"c": [-0.78, 0.57, 0], "incl": -0.2, "tam": [0.183, 0.105]},
+ "limpieza": [{"nombre": "sillín", "nodos": ["asiento"], "tono": "#26272a", "fino": 0.25}]
+}
