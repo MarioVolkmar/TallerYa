@@ -5,7 +5,7 @@
   "anio": 2024,
   "formato": "hero2",
   "variante": "CBS",
-  "fuente": "Catálogo de repuestos Hero Hunk 125CC R (dic-2024), copia parcial entregada por el usuario (faltan freno delantero, bomba de aceite, batería y llantas)",
+  "fuente": "Catálogo de repuestos Hero Hunk 125CC R (dic-2024), copia parcial entregada por el usuario (faltan bomba de aceite, batería y llantas)",
   "especificaciones": {
     "freno_trasero": "tambor"
   },
@@ -140,6 +140,24 @@
       "titulo_es": "Selector de cambios",
       "pieza": "motor",
       "diagrama": "transmision"
+    },
+    {
+      "figura": "F-4A-CBS",
+      "titulo_es": "Bomba de freno delantera",
+      "pieza": "freno_del",
+      "reglas": {
+        "MASTER CYL SUB": "liquido-frenos"
+      },
+      "diagrama": "bomba_freno"
+    },
+    {
+      "figura": "F-8A-CBS",
+      "titulo_es": "Caliper delantero y pastillas",
+      "pieza": "freno_del",
+      "reglas": {
+        "PAD SET": "pastillas-del"
+      },
+      "diagrama": "freno_disco"
     }
   ]
 }

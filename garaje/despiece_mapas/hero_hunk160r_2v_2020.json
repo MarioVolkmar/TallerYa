@@ -1,0 +1,225 @@
+{
+  "marca": "Hero",
+  "linea": "Hunk 160R 4V",
+  "version": "2V Bolivia aprox.",
+  "anio": 2020,
+  "formato": "hero_grupo",
+  "variante": "",
+  "_nota": "APROXIMADO: catálogo de repuestos de otra versión, Hero Hunk 160R FI de 2 válvulas (Bolivia, abr-2020), usado para la Hunk 160R 4V; confirmar la referencia con el número de chasis. Excluido por ser distinto en la 4V: tapa de culata, culata (con su junta y la bujía), árbol de levas, válvulas y balancines, cigüeñal y pistón, y suspensión delantera (la 4V colombiana trae horquilla invertida). No se incluyen dirección, carrocería ni las variantes de freno de tambor.",
+  "fuente": "http://www.accesoparts.com.bo/Catalogos/Catalogo_de_Partes_de_Hunk_160_Apr_2020.pdf",
+  "variante": "Aproximado: catálogo de la 160R 2V",
+  "especificaciones": {
+    "freno_trasero": "disco"
+  },
+  "laminas": [
+    {
+      "figura": "F-4B",
+      "titulo_es": "Caliper delantero y pastillas",
+      "pieza": "freno_del",
+      "reglas": {
+        "PAD SET": "pastillas-del"
+      },
+      "diagrama": "freno_disco"
+    },
+    {
+      "figura": "F-4A",
+      "titulo_es": "Bomba de freno delantera y mangueras",
+      "pieza": "freno_del",
+      "reglas": {
+        "M/C SUB ASSY": "liquido-frenos"
+      },
+      "diagrama": "bomba_freno"
+    },
+    {
+      "figura": "F-8A-DISC",
+      "titulo_es": "Caliper trasero y pastillas",
+      "pieza": "freno_tras",
+      "reglas": {
+        "PAD SET": "pastillas-tras"
+      },
+      "diagrama": "freno_disco"
+    },
+    {
+      "figura": "F-8-DISC",
+      "titulo_es": "Bomba de freno trasera",
+      "pieza": "freno_tras",
+      "reglas": {
+        "CAP M/C": "liquido-frenos"
+      },
+      "diagrama": "bomba_freno"
+    },
+    {
+      "figura": "F-9-DISC",
+      "titulo_es": "Rueda trasera y sprocket",
+      "pieza": "llanta_tras",
+      "reglas": {
+        "SPROCKET FINAL DRIVEN": "kit-arrastre"
+      },
+      "diagrama": "rueda_trasera"
+    },
+    {
+      "figura": "F-16",
+      "titulo_es": "Cadena y tensores",
+      "pieza": "cadena",
+      "reglas": {
+        "CHAIN DRIVE": "kit-arrastre",
+        "ADJUSTER, R CHAIN": "cadena-lubricar"
+      },
+      "diagrama": "transmision"
+    },
+    {
+      "figura": "F-18A",
+      "titulo_es": "Basculante y guarda de cadena",
+      "pieza": "suspension_tras",
+      "diagrama": "amortiguadores"
+    },
+    {
+      "figura": "F-19",
+      "titulo_es": "Amortiguador trasero",
+      "pieza": "suspension_tras",
+      "reglas": {
+        "CUSHION ASSY": "suspension-tras"
+      },
+      "diagrama": "amortiguadores"
+    },
+    {
+      "figura": "F-7",
+      "titulo_es": "Rueda delantera",
+      "pieza": "llanta_del",
+      "diagrama": "rueda"
+    },
+    {
+      "figura": "F-13",
+      "titulo_es": "Filtro de aire",
+      "pieza": "filtro_aire",
+      "reglas": {
+        "ELEMENT COMP": "filtro-aire"
+      },
+      "diagrama": "admision"
+    },
+    {
+      "figura": "E-3B",
+      "titulo_es": "Cárter y tapón de drenaje",
+      "pieza": "aceite",
+      "reglas": {
+        "BOLT, PLUG, DRAIN": "aceite",
+        "WASHER, PLUG, DRAIN": "aceite"
+      },
+      "diagrama": "carcasa"
+    },
+    {
+      "figura": "E-6",
+      "titulo_es": "Bomba y filtro de aceite",
+      "pieza": "aceite",
+      "reglas": {
+        "SCREEN, OIL FILTER": "aceite",
+        "ROTOR, OIL FILTER": null,
+        "GASKET, OIL FILTER CAP": "aceite"
+      },
+      "diagrama": "aceite"
+    },
+    {
+      "figura": "E-3",
+      "titulo_es": "Tapa derecha del cárter",
+      "pieza": "aceite",
+      "diagrama": "carcasa"
+    },
+    {
+      "figura": "E-3A",
+      "titulo_es": "Tapa izquierda del cárter",
+      "pieza": "motor",
+      "diagrama": "carcasa"
+    },
+    {
+      "figura": "E-4",
+      "titulo_es": "Clutch",
+      "pieza": "motor",
+      "diagrama": "clutch"
+    },
+    {
+      "figura": "E-8",
+      "titulo_es": "Transmisión",
+      "pieza": "cadena",
+      "reglas": {
+        "SPROCKET DRIVE": "kit-arrastre"
+      },
+      "diagrama": "transmision"
+    },
+    {
+      "figura": "E-10",
+      "titulo_es": "Selector de cambios",
+      "pieza": "motor",
+      "diagrama": "transmision"
+    },
+    {
+      "figura": "E-9",
+      "titulo_es": "Arranque de pedal y embrague de arranque",
+      "pieza": "motor",
+      "diagrama": "transmision"
+    },
+    {
+      "figura": "E-1B",
+      "titulo_es": "Cilindro",
+      "pieza": "motor",
+      "diagrama": "cilindro_piston"
+    },
+    {
+      "figura": "E-2",
+      "titulo_es": "Cadenilla y tensor",
+      "pieza": "motor",
+      "diagrama": "distribucion"
+    },
+    {
+      "figura": "E-5",
+      "titulo_es": "Volante y estator",
+      "pieza": "motor",
+      "diagrama": "electrico"
+    },
+    {
+      "figura": "E-5A",
+      "titulo_es": "Motor de arranque y sensores",
+      "pieza": "motor",
+      "diagrama": "electrico"
+    },
+    {
+      "figura": "E-11",
+      "titulo_es": "Cuerpo de aceleración",
+      "pieza": "motor",
+      "diagrama": "inyeccion"
+    },
+    {
+      "figura": "E-11A",
+      "titulo_es": "Inyector y múltiple de admisión",
+      "pieza": "motor",
+      "diagrama": "inyeccion"
+    },
+    {
+      "figura": "F-11",
+      "titulo_es": "Tanque y bomba de gasolina",
+      "pieza": "motor",
+      "diagrama": "inyeccion"
+    },
+    {
+      "figura": "F-14",
+      "titulo_es": "Escape y silenciador",
+      "pieza": "motor",
+      "diagrama": "escape"
+    },
+    {
+      "figura": "F-24",
+      "titulo_es": "Cableado, bobina y regulador",
+      "pieza": "bateria",
+      "diagrama": "electrico"
+    },
+    {
+      "figura": "F-24B",
+      "titulo_es": "Batería",
+      "pieza": "bateria",
+      "reglas": {
+        "BOX BATTERY": null,
+        "BATTERY ASSY": "bateria"
+      },
+      "diagrama": "electrico"
+    }
+  ]
+}

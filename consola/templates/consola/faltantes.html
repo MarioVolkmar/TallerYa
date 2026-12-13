@@ -1,0 +1,71 @@
+{% load consola %}
+<header class="cs-cabeza cs-fal-cabeza">
+  <div>
+    <h1 class="cs-h1" id="cs-titulo">Qué le falta a cada moto</h1>
+    <p class="cs-sub">{{ resumen.motos }} línea{{ resumen.motos|pluralize }} del catálogo · avance promedio {{ resumen.promedio }} % · se recalcula cada 2 minutos</p>
+  </div>
+  <a class="cs-btn" href="{% url 'consola:faltantes_pdf' %}">{% icono "descarga" 16 %} Descargar PDF</a>
+</header>
+
+<div class="cs-contadores">
+  <a class="cs-contador" href="?seccion=faltantes&amp;prioridad=alta"><strong>{{ resumen.alta }}</strong><span>Prioridad alta</span></a>
+  <a class="cs-contador" href="?seccion=faltantes&amp;prioridad=media"><strong>{{ resumen.media }}</strong><span>Prioridad media</span></a>
+  <a class="cs-contador" href="?seccion=faltantes&amp;prioridad=baja"><strong>{{ resumen.baja }}</strong><span>Prioridad baja</span></a>
+  <div class="cs-contador"><strong>{{ resumen.pendientes }}</strong><span>Pendientes</span></div>
+  <div class="cs-contador"><strong>{{ resumen.tareas.aprox }}</strong><span>Intervalos aprox.</span></div>
+</div>
+
+<section class="cs-tarjeta cs-fal-barras" aria-labelledby="fal-cat">
+  <h2 class="cs-h3" id="fal-cat">Por categoría</h2>
+  <ul class="cs-fal-leyenda" aria-hidden="true">
+    <li><i class="cs-fal-c-completo"></i>Completo</li><li><i class="cs-fal-c-parcial"></i>Parcial</li><li><i class="cs-fal-c-falta"></i>Falta</li>
+  </ul>
+  <ul class="cs-fal-lista">{% for c in resumen.columnas %}
+    <li>
+      <a class="cs-fal-cat" href="?seccion=faltantes&amp;columna={{ c.clave }}">{{ c.etiqueta }}</a>
+      <span class="cs-fal-barra" role="img" aria-label="{{ c.etiqueta }}: {{ c.completo }} completas, {{ c.parcial }} parciales, {{ c.falta }} con falta{% if c.na %}, {{ c.na }} sin datos{% endif %}">
+        {% if c.completo %}<span class="cs-fal-c-completo" style="flex: {{ c.completo }}"></span>{% endif %}{% if c.parcial %}<span class="cs-fal-c-parcial" style="flex: {{ c.parcial }}"></span>{% endif %}{% if c.falta %}<span class="cs-fal-c-falta" style="flex: {{ c.falta }}"></span>{% endif %}
+      </span>
+      <span class="cs-fal-num">{{ c.completo }}/{{ c.medibles }}</span>
+    </li>{% endfor %}
+  </ul>
+</section>
+
+<form method="get" class="cs-filtros" role="search">
+  {% include "consola/_filtros_inicio.html" with clave="faltantes" placeholder="Marca o línea" %}
+  <label class="cs-filtro"><span class="cs-etq">Categoría</span>{{ form.columna }}</label>
+  <label class="cs-filtro"><span class="cs-etq">Estado</span>{{ form.estado }}</label>
+  <label class="cs-filtro"><span class="cs-etq">Prioridad</span>{{ form.prioridad }}</label>
+  <button class="cs-btn">{% icono "lupa" 16 %} Filtrar</button>
+  {% if filtrado %}<a class="cs-btn cs-btn-sec" href="?seccion=faltantes">Quitar filtros</a>{% endif %}
+</form>
+
+{% if fichas %}
+<div class="cs-fal-sobre">
+  <p class="cs-sub cs-fal-cuantas">{{ fichas|length }} de {{ total }} · la que más le falta primero</p>
+  <ul class="cs-fal-leyenda" aria-hidden="true">
+    <li><i class="cs-fal-c-completo"></i>Completo</li><li><i class="cs-fal-c-parcial"></i>Parcial</li><li><i class="cs-fal-c-falta"></i>Falta</li>
+  </ul>
+</div>
+<div class="cs-tabla-caja"><table class="cs-tabla cs-tabla-tarjetas cs-fal-tabla">
+  <caption class="sr-only">Estado del contenido de cada moto</caption>
+  <thead><tr><th scope="col">Moto</th>{% for clave, etiqueta, corta in columnas %}<th scope="col" class="cs-fal-col" title="{{ etiqueta }}"><span aria-hidden="true">{{ corta }}</span><span class="sr-only">{{ etiqueta }}</span></th>{% endfor %}</tr></thead>
+  <tbody>
+  {% for f in fichas %}
+  <tr>
+    <td class="cs-fal-moto">
+      <span class="cs-cuenta-nombre">{{ f.nombre }}</span>
+      <span class="cs-fal-avance"><span class="cs-fal-pct">{{ f.porcentaje }} %</span> <span class="cs-fal-prio cs-fal-prio-{{ f.prioridad }}">Prioridad {{ f.prioridad }}</span></span>
+      {% if f.pendientes %}<details class="cs-fal-det"><summary>{{ f.pendientes|length }} pendiente{{ f.pendientes|length|pluralize }}</summary>
+        <ul>{% for c, prio in f.pendientes %}<li><span class="cs-fal-prio cs-fal-prio-{{ prio }}">{{ prio|capfirst }}</span> <strong>{{ c.etiqueta }}.</strong> {{ c.falta }}</li>{% endfor %}</ul>
+      </details>{% endif %}
+    </td>
+    {% for c in f.columnas %}
+    <td class="cs-fal-celda" title="{{ c.etiqueta }}: {{ c.etiqueta_estado }} · {{ c.detalle }}">
+      <span class="cs-fal-est cs-fal-e-{{ c.estado }}"><span class="cs-fal-punto" aria-hidden="true"></span><span class="cs-fal-corta" aria-hidden="true">{{ c.corta }}</span><span class="cs-fal-txt">{{ c.etiqueta }}: {{ c.etiqueta_estado }}</span></span>
+      <span class="cs-fal-detalle">{{ c.detalle }}</span>
+    </td>{% endfor %}
+  </tr>
+  {% endfor %}
+  </tbody></table></div>
+{% else %}<p class="cs-vacio">Ninguna moto con esos filtros.</p>{% endif %}

@@ -37,6 +37,7 @@ ICONOS = {
     "llave": '<circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M16 7l3 3"/>',
     "encendido": '<path d="M12 3v8"/><path d="M6.3 6.8a8 8 0 1 0 11.4 0"/>',
     "atras": '<path d="M15 18l-6-6 6-6"/>',
+    "descarga": '<path d="M12 3v12M7 10l5 5 5-5M5 21h14"/>',
 }
 
 

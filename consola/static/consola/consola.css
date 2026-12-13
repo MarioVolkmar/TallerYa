@@ -557,3 +557,67 @@ html[data-consola-tema="claro"] .cs-ins-pedida { color: #8a5a00; }
 .cs-modulo-estado .cs-estado::before { content: ""; width: .5rem; height: .5rem; border-radius: 50%; background: currentColor; }
 .cs-modulo-cambiar { font-size: .85rem; font-weight: 600; color: var(--cs-suave) !important; text-decoration: underline; text-underline-offset: 3px; }
 .cs-modulo-cambiar:hover { color: var(--cs-texto) !important; }
+
+/* Qué le falta a cada moto (consola/templates/consola/faltantes.html) */
+.consola { --cs-medio: #f2b134; }
+html[data-consola-tema="claro"] .consola { --cs-medio: #8a5a00; }
+.cs-fal-cabeza { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: .75rem 1rem; }
+.cs-fal-barras { margin-bottom: 1.25rem; }
+.cs-fal-barras .cs-h3 { margin: 0; }
+.cs-fal-leyenda { display: flex; flex-wrap: wrap; gap: .35rem 1rem; list-style: none; margin: .35rem 0 .75rem; padding: 0; font-size: .82rem; color: var(--cs-suave); }
+.cs-fal-leyenda li { display: inline-flex; align-items: center; gap: .35rem; }
+.cs-fal-leyenda i { width: .75rem; height: .75rem; border-radius: 3px; }
+.cs-fal-lista { list-style: none; margin: 0; padding: 0; display: grid; gap: .15rem; }
+.cs-fal-lista li { display: grid; grid-template-columns: 11rem 1fr 3.2rem; align-items: center; gap: .75rem; }
+.cs-fal-cat { display: inline-flex; align-items: center; min-height: 32px; color: var(--cs-texto) !important; text-decoration: none; font-weight: 600; font-size: .92rem; }
+.cs-fal-cat:hover { color: var(--cs-enlace) !important; }
+.cs-fal-barra { display: flex; height: .8rem; border-radius: 999px; overflow: hidden; background: var(--cs-papel-2); gap: 2px; }
+.cs-fal-num { text-align: right; font-variant-numeric: tabular-nums; font-size: .85rem; color: var(--cs-suave); }
+.cs-fal-c-completo { background: var(--cs-ok); }
+.cs-fal-c-parcial { background: var(--cs-medio); }
+.cs-fal-c-falta { background: var(--cs-off); }
+.cs-fal-cuantas { margin: 0 0 .5rem; font-size: .88rem; }
+.cs-fal-tabla th.cs-fal-col { font-size: .75rem; line-height: 1.2; vertical-align: bottom; }
+.cs-fal-moto { min-width: 12rem; }
+.cs-fal-moto .cs-cuenta-nombre { display: block; }
+.cs-fal-avance { display: flex; align-items: center; gap: .5rem; margin-top: .2rem; }
+.cs-fal-pct { font-weight: 700; font-variant-numeric: tabular-nums; }
+.cs-fal-prio { display: inline-flex; align-items: center; padding: 1px 8px; border-radius: 999px; font-size: .74rem; font-weight: 700; white-space: nowrap; border: 1px solid currentColor; }
+.cs-fal-prio-alta { color: var(--cs-off); }
+.cs-fal-prio-media { color: var(--cs-medio); }
+.cs-fal-prio-baja { color: var(--cs-suave); }
+.cs-fal-det { margin-top: .35rem; font-size: .85rem; }
+.cs-fal-det summary { cursor: pointer; color: var(--cs-enlace); font-weight: 600; min-height: 32px; display: inline-flex; align-items: center; }
+.cs-fal-det ul { margin: .25rem 0 0; padding: 0; list-style: none; display: grid; gap: .4rem; max-width: 26rem; }
+.cs-fal-det li { line-height: 1.35; }
+/* Escritorio: cada celda es un punto de color (matriz); el texto queda para lectores de pantalla y el title */
+.cs-fal-tabla th.cs-fal-col, .cs-fal-tabla td.cs-fal-celda { text-align: center; padding-left: .3rem; padding-right: .3rem; }
+.cs-fal-est { display: inline-flex; align-items: center; justify-content: center; gap: .3rem; font-size: .78rem; font-weight: 700; white-space: nowrap; }
+.cs-fal-punto { width: 1rem; height: 1rem; border-radius: 50%; background: currentColor; flex: none; }
+.cs-fal-e-completo { color: var(--cs-ok); }
+.cs-fal-e-parcial { color: var(--cs-medio); }
+.cs-fal-e-falta { color: var(--cs-off); }
+.cs-fal-e-na { color: var(--cs-suave); }
+.cs-fal-e-na .cs-fal-punto { background: transparent; border: 2px solid currentColor; }
+.cs-fal-est .cs-fal-txt, .cs-fal-detalle { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.cs-fal-corta { display: none; }
+.cs-fal-cabeza .cs-btn { min-height: 44px; }
+@media (max-width: 700px) {
+  .cs-fal-lista li { grid-template-columns: 7.5rem 1fr 2.6rem; gap: .5rem; }
+  .cs-fal-cat { min-height: 44px; font-size: .85rem; }
+  .cs-fal-det summary { min-height: 44px; }
+  /* Tarjeta compacta: nombre arriba y las 9 categorías como pastillas de 3 en fondo */
+  .cs-fal-tabla tbody tr { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .4rem; }
+  .cs-fal-tabla td.cs-fal-moto { grid-column: 1 / -1; min-width: 0; }
+  .cs-fal-tabla td + td { margin-top: 0; }
+  .cs-fal-tabla td.cs-fal-celda { padding: .3rem .45rem; border: 1px solid var(--cs-borde); border-radius: 999px; text-align: left; }
+  .cs-fal-est { gap: .35rem; color: inherit; font-weight: 600; font-size: .8rem; }
+  .cs-fal-est .cs-fal-punto { width: .65rem; height: .65rem; }
+  .cs-fal-e-completo .cs-fal-punto { background: var(--cs-ok); }
+  .cs-fal-e-parcial .cs-fal-punto { background: var(--cs-medio); }
+  .cs-fal-e-falta .cs-fal-punto { background: var(--cs-off); }
+  .cs-fal-e-na .cs-fal-punto { background: transparent; border-color: var(--cs-suave); }
+  .cs-fal-corta { display: inline; }
+}
+.cs-fal-sobre { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .25rem 1rem; margin-bottom: .5rem; }
+.cs-fal-sobre .cs-fal-cuantas, .cs-fal-sobre .cs-fal-leyenda { margin: 0; }

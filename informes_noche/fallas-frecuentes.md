@@ -118,3 +118,6 @@ La tabla de arriba y la lista de fuentes quedaron desactualizadas para NMAX, NS 
 
 ## 29-nov-2026
 Fallas del modelo nuevas en Wave 110S, Hunk 150, Hunk 125R, Eco Deluxe 100, FZ 25 y Apache RTR 160 4V. Detalle en `fallas-faltantes.md`.
+
+## 13-dic-2026 (ronda 4)
+Revisadas las 14 líneas sin falla propia (Dynamic Pro, Special 110, TT 125, NKD, CR4, CB 110, Best 125, BWS, Libero, Crypton, Boxer CT 125 y CT 100, Victory One, Sport 100): 2 búsquedas por modelo y ninguna fuente propia suficiente. Quedan con 3 o 4 fallas «del tipo»; se corrigieron datos desfasados frente a `intervalos` y textos de seguridad. La Pulsar 180 no se tocó (otra sesión).

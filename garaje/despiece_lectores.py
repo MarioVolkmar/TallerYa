@@ -9,6 +9,7 @@ renderiza el dibujo solo cuando hace falta (así no se procesan las láminas que
 - hero: catálogos Hero, por bloques como Honda pero con texto normal y el dibujo en la misma página.
 - hero2: catálogos Hero nuevos (Hunk 125R): "E-2 : TÍTULO", códigos con cola de 5 cifras y dibujo en la página anterior.
 - suzuki: catálogos Suzuki "FIG.103A (1-B-2) TÍTULO" o "Fig. 1 / TÍTULO".
+- hero_grupo: catálogos Hero de exportación con "Group Number: E-7" en las tablas (Hunk 160R 2V FI).
 - fichas: carpeta con fichas.json (secciones con imagen PNG y partes), bajadas de tiendas en línea.
 """
 import json
@@ -242,8 +243,8 @@ def leer_hero(documento):
 
 
 # Hero nuevos (Hunk 125R, dic-2024): encabezado "E-2 : CILINDRO / CULATA" y códigos con cola de 5 cifras
-# ("12191-AAN-B0099", "14401-AAG-00099"); el dibujo va en la página anterior a la tabla. Bloques con variante: "F-7-CBS"
-RE_BLOQUE_TITULO = re.compile(r"^([EF]-\d+(?:-[0-9A-Z]+)?)\s*:\s*(.+)$")
+# ("12191-AAN-B0099", "14401-AAG-00099"); el dibujo va en la página anterior a la tabla. Bloques con variante: "F-7-CBS", "F-4A-CBS"
+RE_BLOQUE_TITULO = re.compile(r"^([EF]-\d+[A-Z]?(?:-[0-9A-Z]+)?)\s*:\s*(.+)$")
 RE_CODIGO_HERO2 = re.compile(r"\d{5}-[A-Z0-9]{2,5}-[A-Z0-9]{3,6}(?![A-Z0-9])|\d{5}-\d{5}(?:-[A-Z0-9]{2})?")
 
 
@@ -294,6 +295,91 @@ def leer_fichas(carpeta):
                           "nivel": 0, "cantidad": int(p["cantidad"] or 1), "espanol": ""})
         figuras[clave.upper()] = {"titulo": clave.replace("-", " ").upper(), "numero": n, "filas": filas,
                                   "imagen": hacer}
+    return figuras
+
+
+# Hero 2V de exportación (Hunk 160R FI, Bolivia 2020): la página de la tabla no repite el título del bloque, solo
+# "Group Number: E-7 Model :: ..."; el dibujo va en la página anterior (o en la misma, en los bloques cortos)
+RE_GRUPO_HERO = re.compile(r"(?:Group Number|N\S{1,2}mero De Grupo):\s*([EF]-\d+[A-Z]?(?:-[A-Z]+)?)")
+RE_CODIGO_GRUPO = re.compile(r"\d{4}[0-9A-Z]-[A-Z0-9]{2,5}-[A-Z0-9]{3,6}(?![A-Z0-9])|\d{5}-\d{5}(?:-[A-Z0-9]{2})?")
+
+
+def _con_ref_de_variante(lineas):
+    """Las filas de otra versión de la misma referencia no repiten el número: antes del código queda la cantidad de
+    la fila anterior, que _filas leería como referencia. Se les antepone la referencia verdadera."""
+    salida, ref = [], None
+    for linea in lineas:
+        if RE_CODIGO_GRUPO.fullmatch(linea.strip()) and len(salida) >= 3 and salida[-1].strip().isdigit():
+            if not salida[-2].strip().isdigit() and RE_CODIGO_GRUPO.fullmatch(salida[-3].strip()) and ref:
+                salida.append(ref)
+            else:
+                ref = salida[-1].strip()
+        salida.append(linea)
+    return salida
+
+
+def _render_sin_panel(documento, numero_pagina):
+    """Página de solo dibujo: se quita el panel del título (a la izquierda) y el blanco de alrededor."""
+    def hacer():
+        import io
+        import pymupdf
+        from PIL import Image, ImageOps
+        pagina = documento[numero_pagina]
+        cajas = [(pymupdf.Rect(w[:4]) * pagina.rotation_matrix, w[4]) for w in pagina.get_text("words")]
+        panel = [r.x1 for r, t in cajas if r.x0 < pagina.rect.width * 0.35 and re.search("[A-Za-z]", t)]
+        # 24 pt de margen: la hoja trae un borde fino que impediría recortar el blanco
+        clip = pymupdf.Rect((max(panel) + 8) if panel else 24, 24, pagina.rect.width - 24, pagina.rect.height - 24)
+        pix = pagina.get_pixmap(matrix=pymupdf.Matrix(3, 3), clip=clip)
+        img = Image.open(io.BytesIO(pix.tobytes("png"))).convert("L")
+        # Las rayas del marco de la hoja van de borde a borde: se borran para que no impidan recortar el blanco
+        ancho, alto = img.size
+        oscuro = img.point(lambda v: 255 if v < 215 else 0)
+        for x in range(ancho):
+            if oscuro.crop((x, 0, x + 1, alto)).histogram()[255] > alto * 0.9:
+                img.paste(255, (x, 0, x + 1, alto))
+        for y in range(alto):
+            if oscuro.crop((0, y, ancho, y + 1)).histogram()[255] > ancho * 0.9:
+                img.paste(255, (0, y, ancho, y + 1))
+        caja = ImageOps.invert(img).point(lambda v: 255 if v > 40 else 0).getbbox() or (0, 0, img.width, img.height)
+        img = img.crop(caja)
+        salida = io.BytesIO()
+        img.save(salida, "PNG", optimize=True)
+        return {"image": salida.getvalue(), "width": img.width, "height": img.height, "ext": "png"}
+    return hacer
+
+
+def leer_hero_grupo(documento):
+    figuras, dibujos, anterior = {}, {}, None
+    for n, pagina in enumerate(documento):
+        texto = pagina.get_text()
+        lineas = [l.strip() for l in texto.splitlines()]
+        if "BLOCK INDEX" in texto or "PARTS INDEX" in texto:
+            break
+        grupo = RE_GRUPO_HERO.search(texto)
+        encabezado = next((i for i, l in enumerate(lineas) if re.fullmatch(r"[EF]-\d+[A-Z]?(-[A-Z]+)?", l)), None)
+        clave = grupo.group(1) if grupo else (lineas[encabezado] if encabezado is not None else None)
+        if encabezado is not None:
+            titulo = []
+            for linea in lineas[encabezado + 1: encabezado + 3]:
+                if not linea or linea.startswith("Service"):
+                    break
+                titulo.append(linea)
+            dibujos[lineas[encabezado]] = (n, " ".join(titulo))
+        if not RE_CODIGO_GRUPO.search(texto):
+            continue
+        clave = clave or anterior                       # segunda página de una tabla larga
+        if not clave:
+            continue
+        anterior = clave
+        fig = figuras.get(clave)
+        if not fig:
+            dibujo, titulo = dibujos.get(clave, (n, ""))
+            render = _render if dibujo == n else _render_sin_panel
+            fig = figuras[clave] = {"titulo": f"{clave} {titulo}".strip().upper(), "numero": _numero_bloque_hero(clave),
+                                    "filas": [], "imagen": render(documento, dibujo)}
+        vistas = {(f["ref"], f["codigo"]) for f in fig["filas"]}
+        fig["filas"].extend(f for f in _filas(_con_ref_de_variante(lineas), RE_CODIGO_GRUPO)
+                            if (f["ref"], f["codigo"]) not in vistas)
     return figuras
 
 
@@ -386,4 +472,4 @@ def quitar_marca_studocu(documento):
 
 
 FORMATOS_EXTRA = {"honda": leer_honda, "hero": leer_hero, "hero2": leer_hero2, "suzuki": leer_suzuki, "fichas": leer_fichas,
-                  "akt": leer_akt}
+                  "akt": leer_akt, "hero_grupo": leer_hero_grupo}

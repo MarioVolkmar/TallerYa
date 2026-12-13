@@ -1,0 +1,42 @@
+{
+  "marca": "Hero",
+  "linea": "Hunk 125R",
+  "version": "Hunk 125R CBS (dic-2024)",
+  "anio": 2024,
+  "formato": "hero_grupo",
+  "variante": "CBS",
+  "fuente": "Catálogo de repuestos Hero Hunk 125CC R (dic-2024), copia parcial entregada por el usuario (faltan bomba de aceite, batería y llantas)",
+  "especificaciones": {
+    "freno_trasero": "tambor"
+  },
+  "laminas": [
+    {
+      "figura": "E-8A",
+      "titulo_es": "Bomba de aceite",
+      "pieza": "aceite",
+      "reglas": {
+        "ELEMENT OIL FILTER": "aceite"
+      },
+      "descripciones": {
+        "15331-KRM-840": "TROCOIDE INT. BOMBA LUBRICACION",
+        "15332-KRM-840": "TROCOIDE EXT. BOMBA LUBRICACION"
+      },
+      "diagrama": "aceite"
+    },
+    {
+      "figura": "F-25A",
+      "titulo_es": "Batería",
+      "pieza": "bateria",
+      "reglas": {
+        "PERNO": null,
+        "BATERIA": "bateria"
+      },
+      "descripciones": {
+        "90306-KVT-941": "TUERCA TERMINAL BATERIA",
+        "90122-KVT-941": "PERNO TERMINAL BATERIA",
+        "83543-RAA-000": "RUBBER GROMMET BATTERY BOX"
+      },
+      "diagrama": "electrico"
+    }
+  ]
+}
