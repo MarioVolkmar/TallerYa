@@ -1,0 +1,1925 @@
+{
+ "cabeza": {
+  "cinta": "TallerYa · esquema piloto · lámina 19",
+  "titulo": "Tanque de gasolina · Yamaha NMAX 155",
+  "aviso": "Prototipo local. Dibujos propios de TallerYa; números de la lámina 19 del catálogo de partes (NMAX BBE4). La gasolina es inflamable: trabaja con el motor frío y sin fuego cerca."
+ },
+ "visor": {
+  "titulo": "Tanque de gasolina",
+  "sub": "Lámina 19 · 20 piezas"
+ },
+ "textos": {
+  "pestanasAria": "Qué ver del tanque de gasolina",
+  "laminaAria": "Dibujo simplificado, de lado izquierdo, del tanque de gasolina de la NMAX 155 bajo el piso: el cuello con la bandeja de llenado y el tapón, la bomba metida por debajo y la manguera de la gasolina hacia el inyector. Cada grupo abre sus piezas.",
+  "introFunciona": "Cómo la bomba lleva la gasolina al inyector, cómo se mide lo que queda y qué pasa al tanquear.",
+  "introCadenas": "Casi todo empieza en un tapón mal cerrado, un filtro sucio o un anillo de la bomba reusado.",
+  "introCuando": "La gasolina, sin plomo de 90 octanos o más; el tapón, bien cerrado en cada tanqueo; las fijaciones, cada 6.000 km o 6 meses."
+ },
+ "pie": "Esquema pedagógico de TallerYa. Torques: manual de servicio Yamaha.",
+ "encuadreArmado": [
+  40,
+  60,
+  840,
+  653.3
+ ],
+ "radioToqueMin": 9,
+ "funciona": {
+  "vbCelular": "0 0 470 700",
+  "vbEscritorio": "0 0 900 440",
+  "pasos": [
+   {
+    "t": "<b>1 · Contacto.</b> Al dar contacto, la [[5|bomba]] gira unos segundos y llena de presión la [[4|manguera]] hasta el inyector: así el motor prende al primer intento.",
+    "s": {
+     "p": 3,
+     "l": 4,
+     "flujo": 1,
+     "t": "la bomba llena la manguera"
+    }
+   },
+   {
+    "t": "<b>2 · Motor andando.</b> La bomba chupa por el [[6|filtro]] y mantiene la presión mientras el inyector rocía (unos 3 bar, aprox.). Lo que no usa el motor se queda en el tanque.",
+    "s": {
+     "p": 3,
+     "l": 3.5,
+     "flujo": 1,
+     "t": "gasolina al inyector"
+    }
+   },
+   {
+    "t": "<b>3 · Medidor.</b> El [[7|flotador]] baja con la gasolina y el tablero lo muestra. Con 1,7 L estás en reserva (pág. 6-15): tanquea pronto, la gasolina también enfría la bomba.",
+    "s": {
+     "p": 3,
+     "l": 1.7,
+     "flujo": 1,
+     "t": "reserva: tanquea pronto"
+    }
+   },
+   {
+    "t": "<b>4 · Filtro tapado.</b> Con sucio en el fondo, el [[6|filtro]] se tapa: la bomba no alcanza y la moto se ahoga al acelerar o en subida.",
+    "s": {
+     "p": 1,
+     "l": 3,
+     "flujo": 1,
+     "tapado": 1,
+     "t": "poca presión: se ahoga"
+    }
+   },
+   {
+    "t": "<b>5 · Tanquear.</b> Llena solo hasta el borde de abajo del tubo de llenado (7,1 L). Lo que se riega cae en la [[12|bandeja]] y sale por la [[14|manguera de rebose]]. Cierra bien el [[11|tapón]].",
+    "s": {
+     "p": 0,
+     "l": 7.1,
+     "rebose": 1,
+     "t": "lleno: 7,1 L"
+    }
+   }
+  ]
+ },
+ "fuentes": {
+  "seguro": [
+   "Números, nombres, cantidades y códigos: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 19 «Fuel tank».",
+   "Tanque de 7,1 L, reserva 1,7 L, gasolina sin plomo de 90 octanos (E10 aceptable), nivel máximo en el borde del tubo de llenado (págs. 6-15 y 11-1); apertura con «OPEN» y «FUEL» y cierre del tapón con la marca adelante (pág. 6-14); fijaciones cada 6.000 km o 6 meses (fila 13, pág. 9-5): manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4)."
+  ],
+  "aproximado": [
+   "Dibujo simplificado, de lado izquierdo (el plano lo muestra de tres cuartos).",
+   "Acceso al tanque y a la bandeja (piso, tapas bajas, cubierta baja, tapa central) y orden del desarme: práctica de taller; no hay manual de servicio de la NMAX en la carpeta.",
+   "Presión de la bomba (unos 3 bar) y cifras de «Cómo funciona»: aproximadas, para mostrar la idea.",
+   "Función del caucho 3, el amortiguador 20, las grapas 18 y la tapa 13: deducida del plano.",
+   "Fallas, síntomas y decisiones: práctica de taller."
+  ],
+  "lista": [
+   "catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 19 «Fuel tank».",
+   "Manual del propietario Yamaha NMAX 155 (B6Y4, 2022)."
+  ]
+ },
+ "comun": {
+  "atras": [
+   0.5,
+   -0.32
+  ],
+  "sombra": "url(#m19Sombra)",
+  "colores": {
+   "acero": "url(#m19Acero)",
+   "cromo": "url(#m19Acero)",
+   "rosca": "url(#m19AceroOsc)",
+   "plast": "#2a3034",
+   "caucho": "url(#m19Caucho)"
+  }
+ },
+ "lamina": "nmax-fig19",
+ "moto": "nmax-bbe4",
+ "figura": 19,
+ "catalogo": "nmax-bbe4",
+ "intervalos": "yamaha_nmax_155",
+ "arte": "nmax-fig19",
+ "refsFigura": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20"
+ ],
+ "nombres": {
+  "1": "Tanque de gasolina",
+  "2": "Tornillos del tanque",
+  "3": "Caucho de abajo del tanque",
+  "4": "Manguera de la gasolina",
+  "5": "Bomba de gasolina",
+  "6": "Filtro de la bomba",
+  "7": "Flotador del medidor",
+  "8": "Anillo de la brida",
+  "9": "Soporte de la bomba",
+  "10": "Tornillos del soporte de la bomba",
+  "11": "Tapón de la gasolina",
+  "12": "Bandeja de llenado",
+  "13": "Tapa de la bandeja",
+  "14": "Manguera de rebose",
+  "15": "Abrazadera de la manguera de rebose",
+  "16": "Soporte de la manguera",
+  "17": "Tornillo del soporte de la manguera",
+  "18": "Grapas del tanque",
+  "19": "Sello del cuello",
+  "20": "Amortiguador del tanque"
+ },
+ "ordenChips": [
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "19",
+  "4",
+  "16",
+  "17",
+  "1",
+  "3",
+  "20",
+  "18",
+  "2",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10"
+ ],
+ "ocultas": [
+  "6",
+  "7",
+  "8",
+  "19"
+ ],
+ "piezas": [
+  {
+   "id": "14",
+   "n": "14",
+   "comun": "manguera",
+   "p": {
+    "x": 240,
+    "y": 240,
+    "g": 7,
+    "puntos": [
+     [
+      0,
+      0
+     ],
+     [
+      -40,
+      60
+     ],
+     [
+      -50,
+      180
+     ],
+     [
+      -40,
+      290
+     ]
+    ]
+   },
+   "anc": [
+    240,
+    240
+   ],
+   "et": [
+    38,
+    0
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "15",
+   "n": "15",
+   "comun": "abrazadera",
+   "p": {
+    "x": 238,
+    "y": 244,
+    "r": 7
+   },
+   "anc": [
+    238,
+    244
+   ],
+   "et": [
+    -38,
+    0
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "1",
+   "n": "1",
+   "arte": "arteTanque",
+   "anc": [
+    460,
+    410
+   ],
+   "et": [
+    27,
+    27
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "20",
+   "n": "20",
+   "arte": "arteAmort20",
+   "anc": [
+    630,
+    404
+   ],
+   "et": [
+    37,
+    -10
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "3",
+   "n": "3",
+   "arte": "arteCaucho3",
+   "anc": [
+    600,
+    478
+   ],
+   "et": [
+    0,
+    38
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "2",
+   "n": "2",
+   "comun": "tornillo",
+   "p": {
+    "x": 244,
+    "y": 336,
+    "cabeza": 6,
+    "brida": 8,
+    "largo": 16,
+    "d": 6,
+    "eje": "vertical",
+    "copias": [
+     [
+      0,
+      0
+     ],
+     [
+      430,
+      0
+     ]
+    ]
+   },
+   "anc": [
+    244,
+    336
+   ],
+   "et": [
+    0,
+    38
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "18",
+   "n": "18",
+   "comun": "abrazadera",
+   "p": {
+    "x": 410,
+    "y": 326,
+    "r": 6,
+    "copias": [
+     [
+      0,
+      0
+     ],
+     [
+      60,
+      0
+     ]
+    ]
+   },
+   "anc": [
+    410,
+    326
+   ],
+   "et": [
+    19,
+    -33
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "8",
+   "n": "8",
+   "arte": "arteSello8",
+   "anc": [
+    500,
+    465
+   ],
+   "et": [
+    0,
+    -40
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "6",
+   "n": "6",
+   "arte": "arteFiltro",
+   "anc": [
+    500,
+    452
+   ],
+   "et": [
+    0,
+    -40
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "7",
+   "n": "7",
+   "arte": "arteFlotador",
+   "anc": [
+    600,
+    390
+   ],
+   "et": [
+    0,
+    -40
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "5",
+   "n": "5",
+   "arte": "arteBomba",
+   "anc": [
+    500,
+    472
+   ],
+   "et": [
+    10,
+    37
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "9",
+   "n": "9",
+   "arte": "arteSoporte9",
+   "anc": [
+    470,
+    487
+   ],
+   "et": [
+    -37,
+    10
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "10",
+   "n": "10",
+   "comun": "tornillo",
+   "p": {
+    "x": 452,
+    "y": 500,
+    "cabeza": 5,
+    "brida": 6,
+    "largo": 12,
+    "d": 5,
+    "eje": "vertical",
+    "copias": [
+     [
+      0,
+      0
+     ],
+     [
+      32,
+      0
+     ],
+     [
+      64,
+      0
+     ],
+     [
+      96,
+      0
+     ]
+    ]
+   },
+   "anc": [
+    452,
+    500
+   ],
+   "et": [
+    13,
+    50
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "4",
+   "n": "4",
+   "comun": "manguera",
+   "p": {
+    "x": 510,
+    "y": 490,
+    "g": 8,
+    "puntos": [
+     [
+      0,
+      0
+     ],
+     [
+      60,
+      30
+     ],
+     [
+      190,
+      10
+     ],
+     [
+      200,
+      -150
+     ],
+     [
+      250,
+      -260
+     ]
+    ]
+   },
+   "anc": [
+    510,
+    490
+   ],
+   "et": [
+    45,
+    -26
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "16",
+   "n": "16",
+   "arte": "arteSoporte16",
+   "anc": [
+    708,
+    320
+   ],
+   "et": [
+    19,
+    -33
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "17",
+   "n": "17",
+   "comun": "tornillo",
+   "p": {
+    "x": 716,
+    "y": 304,
+    "cabeza": 5,
+    "brida": 7,
+    "largo": 12,
+    "d": 6
+   },
+   "anc": [
+    716,
+    304
+   ],
+   "et": [
+    -19,
+    33
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "12",
+   "n": "12",
+   "arte": "arteBandeja",
+   "anc": [
+    260,
+    236
+   ],
+   "et": [
+    -26,
+    -45
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "19",
+   "n": "19",
+   "arte": "arteSello19",
+   "anc": [
+    330,
+    246
+   ],
+   "et": [
+    0,
+    -40
+   ],
+   "vis": "exp"
+  },
+  {
+   "id": "13",
+   "n": "13",
+   "arte": "arteTapa13",
+   "anc": [
+    408,
+    205
+   ],
+   "et": [
+    -10,
+    -37
+   ],
+   "vis": "arm"
+  },
+  {
+   "id": "11",
+   "n": "11",
+   "arte": "arteTapon",
+   "anc": [
+    330,
+    204
+   ],
+   "et": [
+    -10,
+    -37
+   ],
+   "vis": "arm"
+  }
+ ],
+ "pasos": [
+  {
+   "m": {
+    "11": [
+     0,
+     -90
+    ]
+   },
+   "t": "<b>Tapón.</b> Motor apagado, sin chispas cerca. Contacto en «OPEN» y el botón de la gasolina: se abre la tapa. Gira el [[11|tapón]] contra el reloj. Al armar: con el reloj hasta la marca adelante y que no gotee (pág. 6-14)."
+  },
+  {
+   "m": {
+    "12": [
+     -40,
+     -110
+    ],
+    "13": [
+     -20,
+     -150
+    ],
+    "14": [
+     -110,
+     -60
+    ],
+    "15": [
+     -90,
+     -110
+    ],
+    "19": [
+     0,
+     -60
+    ]
+   },
+   "t": "<b>Bandeja de llenado (taller).</b> Sin la tapa central del piso (fig. 28), suelta la [[15|abrazadera]] de la [[14|manguera de rebose]] y saca la [[12|bandeja]] con su [[13|tapa]]. Al armar: [[19|sello]] sano y la manguera sin dobleces."
+  },
+  {
+   "m": {
+    "4": [
+     120,
+     30
+    ],
+    "16": [
+     80,
+     -60
+    ],
+    "17": [
+     110,
+     -50
+    ]
+   },
+   "t": "<b>Manguera de la gasolina (taller).</b> Sin pisaderas ni tapas bajas (figs. 16 y 27), motor frío, contacto apagado, sin chispas y un trapo bajo la unión: aprieta el seguro, saca la [[4|manguera]] y quita el [[17|tornillo]] del [[16|soporte]]. Al armar: que no gotee."
+  },
+  {
+   "m": {
+    "1": [
+     0,
+     -40
+    ],
+    "2": [
+     0,
+     -120
+    ],
+    "3": [
+     80,
+     60
+    ],
+    "18": [
+     0,
+     -100
+    ],
+    "20": [
+     60,
+     -40
+    ],
+    "5": [
+     0,
+     -40
+    ],
+    "6": [
+     0,
+     -40
+    ],
+    "7": [
+     0,
+     -40
+    ],
+    "8": [
+     0,
+     -40
+    ],
+    "9": [
+     0,
+     -40
+    ],
+    "10": [
+     0,
+     -40
+    ]
+   },
+   "t": "<b>Tanque (taller).</b> Vacíalo antes con una bomba de trasvase por la boca, nunca chupando. Sin la cubierta baja (fig. 27), desconecta el cable de la bomba, suelta las [[18|grapas]], quita los cuatro [[2|tornillos]] y saca el [[1|tanque]] con sus cauchos."
+  },
+  {
+   "m": {
+    "5": [
+     -150,
+     130
+    ],
+    "6": [
+     -280,
+     150
+    ],
+    "7": [
+     200,
+     40
+    ],
+    "8": [
+     100,
+     60
+    ],
+    "9": [
+     0,
+     110
+    ],
+    "10": [
+     0,
+     150
+    ]
+   },
+   "t": "<b>Bomba (taller).</b> Tanque vacío, con el tapón puesto otra vez y boca abajo sobre un trapo: quita los cuatro [[10|tornillos]] en cruz y el [[9|soporte]], y saca la [[5|bomba]] con su [[6|filtro]] y el [[7|flotador]] sin doblar el brazo. Al armar: [[8|anillo]] nuevo."
+  }
+ ],
+ "textoArmado": "Armado, de lado izquierdo (el frente a la izquierda): el tanque bajo el piso, entre tus pies, con su pestaña atornillada; arriba, el cuello con la bandeja de llenado, su tapa y el tapón, y la manguera de rebose que baja; abajo, la brida de la bomba con su soporte y sus tornillos; a la derecha, la manguera de la gasolina que sube hacia el inyector con su soporte. La bomba, su filtro y el flotador van por dentro.",
+ "fichas": {
+  "1": {
+   "nombre": "Tanque de gasolina",
+   "cat": "FUEL TANK COMP. · 1 pieza",
+   "que": "El tanque de 7,1 litros bajo el piso, entre tus pies, con el cuello de llenado arriba y la bomba metida por debajo.",
+   "sirve": "Guarda la gasolina; la [[5|bomba]] la toma desde adentro.",
+   "sintomas": [
+    "Olor a gasolina en el piso.",
+    "Mancha húmeda bajo la moto.",
+    "El indicador marca raro después de un golpe."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "Un golpe por debajo lo abolla o lo fisura."
+    ],
+    [
+     "edad",
+     "El óxido o el sucio del fondo tapan el filtro."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Fisurado, nuevo: no se suelda en casa. Abollado sin fuga se deja. Gasolina: motor frío, contacto apagado, sin fuego ni chispas cerca y con un trapo para lo que gotee.",
+   "dif": "taller",
+   "cuando": "Usa gasolina sin plomo de 90 octanos o más y llena solo hasta el borde de abajo del tubo de llenado (RON 90: pág. 11-1).",
+   "arrastra": [
+    "Golpe por debajo → fisura → gotea gasolina → riesgo de incendio."
+   ],
+   "conecta": [
+    "11",
+    "12",
+    "5",
+    "2",
+    "3",
+    "20"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 19 «Fuel tank», ref. 1."
+    ],
+    [
+     "ok",
+     "Tanque de 7,1 L con reserva de 1,7 L; gasolina sin plomo de 90 octanos (RON, pág. 11-1; la 6-15 dice 91) o más, E10 aceptable; llenar solo hasta el borde de abajo del tubo de llenado (pág. 6-15): manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4)."
+    ],
+    [
+     "ap",
+     "Lugar y forma: deducidos del plano; sin manual de servicio de la NMAX."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ok",
+    "que": "ok"
+   },
+   "codigo": "BBE-F4110-01"
+  },
+  "2": {
+   "nombre": "Tornillos del tanque",
+   "cat": "BOLT, WITH WASHER · 4 piezas",
+   "que": "Los cuatro tornillos con arandela de la pestaña del [[1|tanque]].",
+   "sirve": "Lo sujetan al chasis.",
+   "sintomas": [
+    "Tanque que suena en los huecos."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Flojos, el tanque vibra; apretados de más, dañan la rosca."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sanos se vuelven a poner, en cruz. Al armar: torque del manual de servicio, no a ojo.",
+   "dif": "taller",
+   "cuando": "Cada 6.000 km o 6 meses: que el taller compruebe las fijaciones del chasis (fila 13, pág. 9-5).",
+   "arrastra": [
+    "Tornillo flojo → el tanque vibra → roza y se fisura."
+   ],
+   "conecta": [
+    "1"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 19 «Fuel tank», ref. 2."
+    ],
+    [
+     "ok",
+     "Comprobar todos los herrajes y fijaciones del chasis cada 6.000 km o 6 meses, en el concesionario (tabla de mantenimiento, fila 13, pág. 9-5): manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4)."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ok",
+    "que": "ap"
+   },
+   "codigo": "90119-068B7"
+  },
+  "3": {
+   "nombre": "Caucho de abajo del tanque",
+   "cat": "DAMPER, PLATE · 1 pieza",
+   "que": "La almohadilla de caucho bajo el [[1|tanque]], entre él y el chasis.",
+   "sirve": "Apoya el tanque en el chasis sin ruido, aprox.",
+   "sintomas": [
+    "Zumbido bajo el piso."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Se despega o se aplasta."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Perdido, nuevo: es barato.",
+   "dif": "taller",
+   "cuando": "Cuando saques el tanque.",
+   "arrastra": [
+    "Caucho perdido → el tanque toca el chasis → zumba y lo raspa."
+   ],
+   "conecta": [
+    "1"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 19 «Fuel tank», ref. 3."
+    ],
+    [
+     "ap",
+     "Lugar y forma: deducidos del plano; sin manual de servicio de la NMAX."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ap"
+   },
+   "codigo": "90520-15803"
+  },
+  "4": {
+   "nombre": "Manguera de la gasolina",
+   "cat": "PIPE, FUEL 1 · 1 pieza",
+   "que": "La manguera con acoples rápidos que va de la [[5|bomba]] al inyector (fig. 8).",
+   "sirve": "Lleva la gasolina con presión de la bomba al inyector; aun con el motor apagado queda con presión: suéltala con un trapo encima.",
+   "sintomas": [
+    "Olor a gasolina con el motor andando.",
+    "Goteo en un acople.",
+    "La moto prende mal o se apaga."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El calor la reseca y los acoples pierden el seguro."
+    ],
+    [
+     "maluso",
+     "Sacar el acople sin apretar el seguro lo parte."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Rajada o con un acople roto, nueva: no se repara con cinta. Gasolina: motor frío, contacto apagado, sin fuego ni chispas cerca y con un trapo para lo que gotee.",
+   "dif": "taller",
+   "cuando": "Mírala cuando quites las tapas bajas: sin grietas ni olor.",
+   "arrastra": [
+    "Acople flojo → gotea gasolina con presión → riesgo de incendio."
+   ],
+   "conecta": [
+    "5",
+    "16",
+    "17"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 19 «Fuel tank», ref. 4."
+    ],
+    [
+     "ap",
+     "Lugar y forma: deducidos del plano; sin manual de servicio de la NMAX."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ap"
+   },
+   "codigo": "B6H-E3971-00"
+  },
+  "5": {
+   "nombre": "Bomba de gasolina",
+   "cat": "FUEL PUMP COMP. · 1 pieza",
+   "que": "La bomba eléctrica metida por debajo del [[1|tanque]], con su [[6|filtro]] y el [[7|flotador]] del medidor (vienen con ella).",
+   "sirve": "Chupa la gasolina por el filtro y la empuja con presión por la [[4|manguera]] al inyector.",
+   "sintomas": [
+    "La moto da arranque y no prende.",
+    "Se apaga o pierde fuerza al acelerar en subida.",
+    "No oyes la bomba unos segundos al dar contacto."
+   ],
+   "fallas": [
+    [
+     "suciedad",
+     "Sucio o agua en el tanque la tapan y la recalientan."
+    ],
+    [
+     "maluso",
+     "Andar siempre en reserva la calienta: la gasolina la enfría."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Si no da presión, nueva o el filtro nuevo; la mide el taller con manómetro. Gasolina: motor frío, contacto apagado, sin fuego ni chispas cerca y con un trapo para lo que gotee.",
+   "dif": "taller",
+   "cuando": "No andes siempre en reserva: la gasolina enfría la bomba.",
+   "arrastra": [
+    "Filtro tapado → la bomba no alcanza → la moto se ahoga al acelerar."
+   ],
+   "conecta": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "4"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 19 «Fuel tank», ref. 5."
+    ],
+    [
+     "ap",
+     "Lugar y forma: deducidos del plano; sin manual de servicio de la NMAX."
+    ],
+    [
+     "ok",
+     "Ref. 5 trae las refs. 6 y 7: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 19 «Fuel tank»."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ap"
+   },
+   "codigo": "B6H-E3907-01"
+  },
+  "6": {
+   "nombre": "Filtro de la bomba",
+   "cat": "FILTER, FUEL SUCTION · 1 pieza",
+   "que": "La malla en la entrada de la [[5|bomba]], en el fondo del tanque.",
+   "sirve": "Ataja el sucio antes de que entre a la bomba.",
+   "sintomas": [
+    "Pierde fuerza al acelerar.",
+    "Se apaga con poca gasolina."
+   ],
+   "fallas": [
+    [
+     "suciedad",
+     "Sucio u óxido del tanque la tapan."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Tapado, nuevo: no se lava bien.",
+   "dif": "taller",
+   "cuando": "Cuando saques la bomba.",
+   "arrastra": [
+    "Filtro tapado → poca gasolina → la moto se ahoga."
+   ],
+   "conecta": [
+    "5"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 19 «Fuel tank», ref. 6."
+    ],
+    [
+     "ap",
+     "Lugar y forma: deducidos del plano; sin manual de servicio de la NMAX."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ap"
+   },
+   "codigo": "54P-E3915-00"
+  },
+  "7": {
+   "nombre": "Flotador del medidor",
+   "cat": "SENDER · 1 pieza",
+   "que": "El brazo con flotador de la [[5|bomba]] que mide cuánta gasolina queda.",
+   "sirve": "Sube y baja con la gasolina y le dice al tablero el nivel.",
+   "sintomas": [
+    "El indicador no se mueve o marca mal."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Doblado al sacar la bomba."
+    ],
+    [
+     "edad",
+     "La pista se gasta."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Doblado o sin señal, nuevo.",
+   "dif": "taller",
+   "cuando": "Cuando saques la bomba: no lo dobles.",
+   "arrastra": [
+    "Brazo doblado → el indicador marca mal → te quedas sin gasolina."
+   ],
+   "conecta": [
+    "5"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 19 «Fuel tank», ref. 7."
+    ],
+    [
+     "ap",
+     "Lugar y forma: deducidos del plano; sin manual de servicio de la NMAX."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ap"
+   },
+   "codigo": "BK6-H5752-00"
+  },
+  "8": {
+   "nombre": "Anillo de la brida",
+   "cat": "SEAL · 1 pieza",
+   "que": "El anillo de caucho entre la brida de la [[5|bomba]] y el [[1|tanque]].",
+   "sirve": "Cierra la boca del tanque por debajo.",
+   "sintomas": [
+    "Olor a gasolina bajo el piso.",
+    "Goteo alrededor de la bomba."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "La gasolina lo reseca."
+    ],
+    [
+     "maluso",
+     "Reusado, no sella."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Siempre nuevo al sacar la bomba: es barato.",
+   "dif": "taller",
+   "cuando": "Cada vez que saques la bomba.",
+   "arrastra": [
+    "Anillo reusado → gotea gasolina por debajo → riesgo de incendio."
+   ],
+   "conecta": [
+    "5",
+    "9"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 19 «Fuel tank», ref. 8."
+    ],
+    [
+     "ap",
+     "Lugar y forma: deducidos del plano; sin manual de servicio de la NMAX."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ap"
+   },
+   "codigo": "54P-F414G-10"
+  },
+  "9": {
+   "nombre": "Soporte de la bomba",
+   "cat": "BRACKET, FUEL PUMP · 1 pieza",
+   "que": "El anillo de acero que aprieta la brida de la [[5|bomba]] contra el tanque.",
+   "sirve": "Reparte el apriete de los tornillos sobre el [[8|anillo]].",
+   "sintomas": [
+    "Goteo alrededor de la bomba."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Tornillos sin cruz lo tuercen."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sano se vuelve a poner; torcido, nuevo.",
+   "dif": "taller",
+   "cuando": "Cuando saques la bomba.",
+   "arrastra": [
+    "Soporte torcido → el anillo aprieta disparejo → gotea."
+   ],
+   "conecta": [
+    "5",
+    "10",
+    "8"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 19 «Fuel tank», ref. 9."
+    ],
+    [
+     "ap",
+     "Lugar y forma: deducidos del plano; sin manual de servicio de la NMAX."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ap"
+   },
+   "codigo": "B6H-F4491-00"
+  },
+  "10": {
+   "nombre": "Tornillos del soporte de la bomba",
+   "cat": "BOLT, HEXAGON SOCKET HEAD · 4 piezas",
+   "que": "Los cuatro tornillos Allen del [[9|soporte de la bomba]].",
+   "sirve": "Aprietan la bomba contra el tanque.",
+   "sintomas": [
+    "Goteo alrededor de la bomba."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretados de una vez y sin cruz dejan el anillo disparejo."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sanos se vuelven a poner, en cruz y parejos. Al armar: torque del manual de servicio, no a ojo.",
+   "dif": "taller",
+   "cuando": "Cuando saques la bomba. Al armar: torque del manual de servicio, no a ojo.",
+   "arrastra": [
+    "Tornillos disparejos → el anillo no cierra → gotea gasolina."
+   ],
+   "conecta": [
+    "9"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 19 «Fuel tank», ref. 10."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ap"
+   },
+   "codigo": "91312-05010"
+  },
+  "11": {
+   "nombre": "Tapón de la gasolina",
+   "cat": "CAP ASSY · 1 pieza",
+   "que": "El tapón de rosca del cuello del [[1|tanque]], bajo la tapa que abre el botón de la gasolina.",
+   "sirve": "Cierra el tanque para que la gasolina no se riegue ni se evapore.",
+   "sintomas": [
+    "Olor a gasolina en el piso.",
+    "Gasolina alrededor del cuello.",
+    "Tapón que no cierra con la marca adelante."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Mal cerrado o pasado de rosca deja salir gasolina."
+    ],
+    [
+     "edad",
+     "El empaque del tapón se reseca."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Empaque reseco o rosca dañada: tapón nuevo. Una fuga de gasolina es riesgo de incendio.",
+   "dif": "facil",
+   "cuando": "Cada vez que tanquees: ciérralo hasta que la marca quede adelante (pág. 6-14).",
+   "arrastra": [
+    "Tapón mal cerrado → se riega gasolina → olor y riesgo de incendio."
+   ],
+   "conecta": [
+    "12",
+    "1"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 19 «Fuel tank», ref. 11."
+    ],
+    [
+     "ok",
+     "La tapa se abre con el contacto en «OPEN» y el botón «FUEL»; el tapón se saca contra el reloj y se pone con el reloj hasta que la marca quede adelante; mal puesto hay riesgo de incendio (pág. 6-14): manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4)."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ok",
+    "que": "ok"
+   },
+   "codigo": "B6H-F4610-01"
+  },
+  "12": {
+   "nombre": "Bandeja de llenado",
+   "cat": "COVER, FILLER · 1 pieza",
+   "que": "La bandeja negra alrededor del cuello del [[1|tanque]], con su [[13|tapa]] y la [[14|manguera de rebose]] (las dos vienen con ella).",
+   "sirve": "Recoge la gasolina que se riega al tanquear y la saca por la manguera de rebose, lejos del piso.",
+   "sintomas": [
+    "Gasolina en el piso después de tanquear.",
+    "Bandeja rajada."
+   ],
+   "fallas": [
+    [
+     "golpe",
+     "La boquilla del surtidor la golpea."
+    ],
+    [
+     "edad",
+     "El plástico se cristaliza."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Rajada, nueva: con ella vienen la tapa y la manguera de rebose.",
+   "dif": "taller",
+   "cuando": "Mírala al tanquear: no debe quedar gasolina en ella.",
+   "arrastra": [
+    "Bandeja rajada → la gasolina regada cae dentro → olor y riesgo de incendio."
+   ],
+   "conecta": [
+    "13",
+    "14",
+    "19",
+    "11"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 19 «Fuel tank», ref. 12."
+    ],
+    [
+     "ap",
+     "Lugar y forma: deducidos del plano; sin manual de servicio de la NMAX."
+    ],
+    [
+     "ok",
+     "Ref. 12 trae las refs. 13 y 14: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 19 «Fuel tank»."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ap"
+   },
+   "codigo": "B6H-F414A-01"
+  },
+  "13": {
+   "nombre": "Tapa de la bandeja",
+   "cat": "COVER · 1 pieza",
+   "que": "La tapa pequeña de la [[12|bandeja de llenado]] (el catálogo solo dice «cover»).",
+   "sirve": "Cubre un lado de la bandeja, aprox.",
+   "sintomas": [
+    "Tapa suelta."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Forzada al abrir, se parte."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Partida, nueva o con la bandeja.",
+   "dif": "taller",
+   "cuando": "Cuando saques la bandeja.",
+   "arrastra": [
+    "Tapa partida → entra polvo a la bandeja → tapa la manguera de rebose."
+   ],
+   "conecta": [
+    "12"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 19 «Fuel tank», ref. 13."
+    ],
+    [
+     "ap",
+     "Lugar y forma: deducidos del plano; sin manual de servicio de la NMAX."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ap"
+   },
+   "codigo": "B6H-F4217-00"
+  },
+  "14": {
+   "nombre": "Manguera de rebose",
+   "cat": "PIPE, OVERFLOW · 1 pieza",
+   "que": "La manguera que baja de la [[12|bandeja de llenado]] hasta debajo de la moto.",
+   "sirve": "Saca la gasolina regada al tanquear y el agua de lluvia que caiga en la bandeja.",
+   "sintomas": [
+    "Gasolina o agua estancada en la bandeja.",
+    "Goteo bajo la moto después de tanquear (normal si se regó)."
+   ],
+   "fallas": [
+    [
+     "suciedad",
+     "Barro o insectos la tapan."
+    ],
+    [
+     "maluso",
+     "Doblada al armar no deja pasar nada."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Tapada, se sopla; rajada, nueva. Nunca la tapes.",
+   "dif": "taller",
+   "cuando": "Cuando saques la bandeja: sóplala.",
+   "arrastra": [
+    "Manguera tapada → la gasolina regada se queda en la bandeja → olor y riesgo de incendio."
+   ],
+   "conecta": [
+    "12",
+    "15"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 19 «Fuel tank», ref. 14."
+    ],
+    [
+     "ap",
+     "Lugar y forma: deducidos del plano; sin manual de servicio de la NMAX."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ap"
+   },
+   "codigo": "B6H-F4318-01"
+  },
+  "15": {
+   "nombre": "Abrazadera de la manguera de rebose",
+   "cat": "CLAMP · 1 pieza",
+   "que": "La abrazadera de resorte que aprieta la [[14|manguera de rebose]] en su unión de abajo.",
+   "sirve": "La aprieta para que no se zafe.",
+   "sintomas": [
+    "Manguera zafada."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El resorte pierde fuerza."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Floja, nueva.",
+   "dif": "taller",
+   "cuando": "Cuando saques la bandeja.",
+   "arrastra": [
+    "Abrazadera floja → la manguera se zafa → la gasolina regada cae dentro."
+   ],
+   "conecta": [
+    "14"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 19 «Fuel tank», ref. 15."
+    ],
+    [
+     "ap",
+     "Lugar y forma: deducidos del plano; sin manual de servicio de la NMAX."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ap"
+   },
+   "codigo": "90464-30001"
+  },
+  "16": {
+   "nombre": "Soporte de la manguera",
+   "cat": "HOLDER · 1 pieza",
+   "que": "La platina que sujeta la [[4|manguera de la gasolina]] al chasis.",
+   "sirve": "La guía sin que roce ni se doble.",
+   "sintomas": [
+    "Manguera que vibra o roza."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Doblado al desarmar."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sano se vuelve a poner; doblado, nuevo.",
+   "dif": "taller",
+   "cuando": "Cuando quites la manguera.",
+   "arrastra": [
+    "Soporte flojo → la manguera roza → se pela y gotea."
+   ],
+   "conecta": [
+    "4",
+    "17"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 19 «Fuel tank», ref. 16."
+    ],
+    [
+     "ap",
+     "Lugar y forma: deducidos del plano; sin manual de servicio de la NMAX."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ap"
+   },
+   "codigo": "B6H-F419A-10"
+  },
+  "17": {
+   "nombre": "Tornillo del soporte de la manguera",
+   "cat": "BOLT, FLANGE DEEP RECESS · 1 pieza",
+   "que": "El tornillo con brida que une el [[16|soporte]] al chasis.",
+   "sirve": "Mantiene firme el soporte.",
+   "sintomas": [
+    "Soporte flojo."
+   ],
+   "fallas": [
+    [
+     "maluso",
+     "Apretado de más barre la rosca."
+    ]
+   ],
+   "decision": "reutiliza",
+   "porque": "Sano se vuelve a poner. Al armar: torque del manual de servicio, no a ojo.",
+   "dif": "taller",
+   "cuando": "Cada 6.000 km o 6 meses: que el taller compruebe las fijaciones del chasis (fila 13, pág. 9-5).",
+   "arrastra": [
+    "Tornillo flojo → la manguera vibra → roza."
+   ],
+   "conecta": [
+    "16"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 19 «Fuel tank», ref. 17."
+    ],
+    [
+     "ok",
+     "Comprobar todos los herrajes y fijaciones del chasis cada 6.000 km o 6 meses, en el concesionario (tabla de mantenimiento, fila 13, pág. 9-5): manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4)."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ok",
+    "que": "ap"
+   },
+   "codigo": "95E37-06012"
+  },
+  "18": {
+   "nombre": "Grapas del tanque",
+   "cat": "CLAMP · 2 piezas",
+   "que": "Las dos grapas sobre el [[1|tanque]] que sujetan cables y mangueras.",
+   "sirve": "Los guían sin que rocen, aprox.",
+   "sintomas": [
+    "Cable suelto sobre el tanque."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "El plástico se quiebra."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Partida, nueva.",
+   "dif": "taller",
+   "cuando": "Cuando saques el tanque.",
+   "arrastra": [
+    "Grapa partida → el cable roza → se pela."
+   ],
+   "conecta": [
+    "1"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 19 «Fuel tank», ref. 18."
+    ],
+    [
+     "ap",
+     "Lugar y forma: deducidos del plano; sin manual de servicio de la NMAX."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ap"
+   },
+   "codigo": "90464-14002"
+  },
+  "19": {
+   "nombre": "Sello del cuello",
+   "cat": "SEAL · 1 pieza",
+   "que": "El sello de caucho entre el cuello del [[1|tanque]] y la [[12|bandeja de llenado]].",
+   "sirve": "Cierra la unión para que lo regado no pase de la bandeja al tanque por fuera.",
+   "sintomas": [
+    "Gasolina sobre el tanque.",
+    "Sello cortado."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "La gasolina y el calor lo resecan."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Reseco o cortado, nuevo.",
+   "dif": "taller",
+   "cuando": "Cuando saques la bandeja.",
+   "arrastra": [
+    "Sello cortado → lo regado baja por fuera del tanque → olor."
+   ],
+   "conecta": [
+    "12",
+    "1"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 19 «Fuel tank», ref. 19."
+    ],
+    [
+     "ap",
+     "Lugar y forma: deducidos del plano; sin manual de servicio de la NMAX."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ap"
+   },
+   "codigo": "5D9-F414G-00"
+  },
+  "20": {
+   "nombre": "Amortiguador del tanque",
+   "cat": "DAMPER · 1 pieza",
+   "que": "La lámina de caucho al lado del [[1|tanque]].",
+   "sirve": "Lo aísla del chasis y quita el ruido, aprox.",
+   "sintomas": [
+    "Zumbido bajo el piso."
+   ],
+   "fallas": [
+    [
+     "edad",
+     "Se despega."
+    ]
+   ],
+   "decision": "cambia",
+   "porque": "Perdido, nuevo.",
+   "dif": "taller",
+   "cuando": "Cuando saques el tanque.",
+   "arrastra": [
+    "Amortiguador perdido → el tanque roza → se pela la pintura y se oxida."
+   ],
+   "conecta": [
+    "1"
+   ],
+   "certeza": [
+    [
+     "ok",
+     "Nombre, código y cantidad: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 19 «Fuel tank», ref. 20."
+    ],
+    [
+     "ap",
+     "Lugar y forma: deducidos del plano; sin manual de servicio de la NMAX."
+    ]
+   ],
+   "certezaDe": {
+    "sirve": "ap",
+    "sintomas": "ap",
+    "fallas": "ap",
+    "porque": "ap",
+    "cuando": "ap",
+    "que": "ap"
+   },
+   "codigo": "5TP-F139X-00"
+  }
+ },
+ "cadenas": [
+  {
+   "t": "Tapón mal cerrado",
+   "p": [
+    [
+     "11",
+     "El tapón queda sin la marca adelante."
+    ],
+    [
+     "12",
+     "La gasolina se riega en la bandeja en cada curva."
+    ],
+    [
+     "14",
+     "Sale por la manguera de rebose: olor y riesgo de incendio."
+    ]
+   ]
+  },
+  {
+   "t": "Siempre en reserva",
+   "p": [
+    [
+     "1",
+     "Se anda con menos de 1,7 L y el sucio del fondo se mueve."
+    ],
+    [
+     "6",
+     "El filtro se tapa y la bomba se calienta sin gasolina que la enfríe."
+    ],
+    [
+     "5",
+     "La bomba no da presión: la moto se ahoga y deja de prender."
+    ]
+   ]
+  },
+  {
+   "t": "Anillo reusado",
+   "p": [
+    [
+     "8",
+     "Al cambiar la bomba se vuelve a poner el anillo viejo."
+    ],
+    [
+     "10",
+     "Aunque se aprieten en cruz, el anillo viejo ya aplastado no cierra."
+    ],
+    [
+     "5",
+     "Gotea gasolina por debajo del tanque: riesgo de incendio."
+    ]
+   ]
+  }
+ ],
+ "cuando": [
+  {
+   "que": "Gasolina",
+   "cuando": "Sin plomo de <b>90 octanos</b> o más (E10 sirve). Llena solo hasta el borde de abajo del tubo de llenado; reserva: 1,7 L.",
+   "fuente": "manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), pág. 11-1 (RON 90; la 6-15 dice 91) y pág. 6-15 <span class=\"esq-s-ok\">Seguro</span>"
+  },
+  {
+   "que": "Tapón",
+   "cuando": "En cada tanqueo: ciérralo con el reloj hasta que la marca quede adelante.",
+   "fuente": "manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), pág. 6-14 <span class=\"esq-s-ok\">Seguro</span>"
+  },
+  {
+   "que": "Fijaciones del chasis: comprobar",
+   "cuando": "Cada <b>6.000 km o 6 meses</b>, en el concesionario: tornillos del tanque incluidos.",
+   "fuente": "manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), fila 13 (pág. 9-5) <span class=\"esq-s-ok\">Seguro</span>"
+  },
+  {
+   "que": "Anillo de la bomba",
+   "cuando": "<b>Nuevo</b> cada vez que se saque la bomba.",
+   "fuente": "Práctica de taller <span class=\"esq-s-ap\">Aproximado</span>"
+  }
+ ],
+ "sujeta": {
+  "15": [
+   "14"
+  ],
+  "12": [
+   "1"
+  ],
+  "17": [
+   "16"
+  ],
+  "16": [
+   "4"
+  ],
+  "4": [
+   "1"
+  ],
+  "2": [
+   "1"
+  ],
+  "18": [
+   "1"
+  ],
+  "10": [
+   "9",
+   "5"
+  ],
+  "9": [
+   "5"
+  ]
+ },
+ "v2": {
+  "grupos": [
+   {
+    "id": "tapon",
+    "nombre": "Tapón de la gasolina",
+    "corto": "Tapón",
+    "piezas": [
+     "11"
+    ],
+    "torn": [],
+    "pasos": [
+     0
+    ],
+    "marca": [
+     330,
+     150
+    ]
+   },
+   {
+    "id": "llenado",
+    "nombre": "Bandeja de llenado",
+    "corto": "Bandeja",
+    "piezas": [
+     "12",
+     "13",
+     "14",
+     "15",
+     "19"
+    ],
+    "torn": [],
+    "pasos": [
+     1
+    ],
+    "marca": [
+     150,
+     230
+    ]
+   },
+   {
+    "id": "manguera",
+    "nombre": "Manguera de la gasolina",
+    "corto": "Manguera",
+    "piezas": [
+     "4",
+     "16"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillo del soporte de la manguera",
+      "corto": "Tornillo",
+      "ids": [
+       "17"
+      ],
+      "cant": 1
+     }
+    ],
+    "pasos": [
+     2
+    ],
+    "marca": [
+     780,
+     330
+    ]
+   },
+   {
+    "id": "tanque",
+    "nombre": "Tanque",
+    "corto": "Tanque",
+    "piezas": [
+     "1",
+     "3",
+     "20",
+     "18"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillos del tanque",
+      "corto": "Tornillos",
+      "ids": [
+       "2"
+      ],
+      "cant": 4
+     }
+    ],
+    "pasos": [
+     3
+    ],
+    "marca": [
+     340,
+     420
+    ]
+   },
+   {
+    "id": "bomba",
+    "nombre": "Bomba de gasolina",
+    "corto": "Bomba",
+    "piezas": [
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ],
+    "torn": [
+     {
+      "nombre": "Tornillos del soporte de la bomba",
+      "corto": "Tornillos",
+      "ids": [
+       "10"
+      ],
+      "cant": 4
+     }
+    ],
+    "pasos": [
+     4
+    ],
+    "marca": [
+     560,
+     540
+    ]
+   }
+  ],
+  "con3d": [],
+  "toqueExtra": [],
+  "inicio": "Piezas del tanque de gasolina"
+ },
+ "contexto": [
+  {
+   "arte": "arteCtx",
+   "alPrincipio": true
+  }
+ ],
+ "kits": {},
+ "pendientes": [
+  "Torques del tanque y del soporte de la bomba, y presión de la gasolina: no hay manual de servicio de la NMAX.",
+  "Qué hay que quitar para sacar el tanque y llegar a la bandeja de llenado (figs. 16, 27 y 28): confirmar con el manual de servicio.",
+  "3D: ninguno (las piezas se entienden en el dibujo)."
+ ]
+}

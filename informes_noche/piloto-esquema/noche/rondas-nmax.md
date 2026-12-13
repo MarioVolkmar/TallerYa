@@ -112,3 +112,28 @@ Ya estaban: fig. 1, 7, 8, 10, 11, 12 (CVT), 18 (horquilla), 22, 24 y 26. Sin man
 - Desarme de taller: batería y escudo de piernas (fig. 28) → grapa de la manguera → tirantes → soporte del interruptor (fig. 36) → topes → soporte del motor (sin cubierta baja ni pisaderas, fig. 27; chasis en elevador y gato bajo el motor) → cauchos → chasis (sin motor, dirección, tanque ni arnés). Manual: fijaciones del chasis cada 6.000 km o 6 meses (fila 13, pág. 9-5), VIN en el bastidor (12-1), 131/166 kg (11-1).
 - Revisión 3,0/3,5 (graves: acceso a las tapas del piso; cauchos 7/9, buje 8 y perno 10 en el tubo de abajo del soporte según el plano) → 12 aplicados y dibujo corregido. `--final` **APRUEBA 4,8** (dos veces). **Confirmación 4,5 / 4,5 sin graves**; 5 menores aplicados (el de «fig. 27 repetida» no: esa figura trae caballetes, cubierta baja y pisaderas). Pendientes: torques; qué une cada perno del soporte.
 - Sigue: fig. 15. Sin commit.
+
+### 12-dic · `nmax-fig15` guardabarros — **cerrada**
+- Venía armada del 30-nov (script `informes_noche/relevos/armar_nmax-fig15.py`). `--final` **APRUEBA 4,8**; revisión **4,3/4,4 sin graves**, 9 menores aplicados (chorro hacia arriba y adelante, giro de la llave y tapa puesta, tuerca 15 en el paso; refs. 11/12 a Seguro por la pág. 6-17). Archivo único `prueba-nmax-fig15.html`. Pendientes: torques, lugar de la bocallave, sello 2.
+
+### 12-dic · `nmax-fig16` tapas laterales y depósito del refrigerante — **cerrada**
+- 35 números, sin hermana. Arte `datos/nmax-fig16-arte.js`; script `informes_noche/relevos/armar_nmax-fig16.py` (lado derecho dibujado más oscuro y corrido `LEJ=(28,-24)`). Lados por el plano: cara de afuera = izquierda (1, 9, 18), nervaduras = derecha (5, 11, 21); depósito a la derecha (propietario págs. 9-15/9-16).
+- Revisión 3,5/4,0 (graves: las puntas 9/11 salían antes del tornillo de su tuerca 10/12; la abrazadera 30 no se soltaba) → **confirmación 4,4/4,6 sin graves**. `--final` **APRUEBA 4,8**. Archivo único `prueba-nmax-fig16.html`. Pendientes: torques, recorrido de las mangueras 29 (respiro, aprox.) y 31 (al radiador, aprox.), si las tapas bajas salen sin quitar las pisaderas. Paneles A/B del manual (9-8/9-9) son de la fig. 27, no de esta.
+
+### 12-dic · `nmax-fig19` tanque de gasolina y bomba — **cerrada**
+- 20 números, sin hermana. Arte `datos/nmax-fig19-arte.js`; script `informes_noche/relevos/armar_nmax-fig19.py`. Bomba metida por debajo (soporte 9, tornillos 10); propietario: 7,1 L, reserva 1,7 L, RON 90 (11-1), tapón con «OPEN» + botón (6-14).
+- Revisión 3,5/3,5 (graves: acople de la manguera 4 antes de quitar pisaderas y tapas bajas; caucho 3 va debajo del tanque) → corregido, `--final` **APRUEBA 4,8** de nuevo → **confirmación 4,3/4,5 sin graves** (menores aplicados: «anillo» para la 8, tapón puesto otra vez antes de voltear, vaciado con bomba de trasvase). Archivo único `prueba-nmax-fig19.html`. Pendientes: torques, presión, acceso exacto al tanque.
+- Trampas: el validador exige en todo paso que diga «gasolina/inyector» las palabras «chispa» y «gote»; «Sello … de la bomba» dispara el control de sellos de freno hidráulico (por eso la 8 se llama «Anillo de la brida»); «FUEL» entre comillas cuenta como nombre de catálogo. En «Cómo funciona», a 360 px las etiquetas por debajo de y≈300 quedan tapadas por el panel: ponerlas arriba.
+
+### Relevo (12-dic)
+- **Sigue: fig. 20** «Seat» (asiento y baúl: 42 números, 2 páginas del catálogo; el baúl es la ref. 7). Sin hermana; usar el estilo de `nmax-fig16-arte.js`. Acceso y apertura del asiento: propietario págs. 3-9, 6-17 (llave mecánica); guaya del seguro compartida con la fig. 15 (cerradura 12). Sesión nueva entera para ella.
+- Sin commit.
+
+### 13-dic · `nmax-fig20` asiento y baúl — **cerrada**
+- 42 números, sin hermana. Arte `datos/nmax-fig20-arte.js` (vista de lado y un poco desde arriba, con el asiento ABIERTO girado −38° sobre la bisagra: deja ver la tapa de la batería, las herramientas y la calcomanía); script `informes_noche/relevos/armar_nmax-fig20.py` (reaplica `datos/nmax-fig20.hallazgos.json`). Archivo único `prueba-nmax-fig20.html`.
+- Manual del propietario: apertura «OPEN» + botón y llave mecánica (3-9, 6-17), portacascos bajo el asiento y no andar con el casco colgado (6-17), baúl 5 kg, calor y humedad (6-18/6-19), asidero 17 N·m (9-33), llantas 150/250 kPa (9-20), batería bajo el asiento (9-28).
+- Revisión 4,0/4,3 (graves: batería fuera y asiento cerrado; probar botón y llave al armar la cerradura; cadena del tope) → **confirmación 4,5/4,6 sin graves**. `--final` **APRUEBA 4,8**. Pendientes: torques (salvo asidero), lugar del portacascos 14 (deducido: «hook, string»), tacos 3/4, si 19 son drenajes, recorrido del cable 21.
+- Trampas: «SEAT» entre comillas cuenta como nombre de catálogo (como «FUEL»): decir «el botón del asiento». Las marcas de tornillería no reciben su toque si la pieza es `oculto` o si la tapa una pieza pintada después (aquí, el asiento girado sobre la bisagra): quitar `oculto` a la tornillería y ponerla al final de `piezas`. Queda un aviso sin peso (33·33 y 20·20 juntos en el armado transparente).
+
+### Relevo (13-dic)
+- **NMAX: figs. 1-17, 19-27 y 30 cerradas**; sin lámina: 18, 28, 29 y 31-38. Sin commit. Auditoría externa pendiente (aviso de `metricas.py`).

@@ -14,6 +14,8 @@ garaje/intervalos/<marca>_<linea>.json   (ej.: yamaha_nmax_155.json; slug = marc
 - Versiones por año del modelo (opcional): "versiones": [{"nombre": "FI ABS", "desde": 2020, "hasta": null,
   "tareas": {...}}]. Para una moto de ese rango de años, cada tarea de la versión reemplaza la de la línea
   (desde/hasta inclusivos; hasta null = sin tope). Los rangos no deben cruzarse.
+- "sin_dato" (opcional): {"clave": "No está en el manual (...)"}: trabajos que se buscaron en el manual y no traen
+  plazo. Es solo constancia: el plan usa el general, marcado como aproximado. No puede repetir una tarea con km o días.
 - Los archivos que empiezan por "_" (como _ejemplo.json) no se leen.
 - Un solo lugar de lectura, cacheado por proceso; el plan aplica estos valores y de ahí salen colores, avisos y textos.
 """
@@ -44,6 +46,13 @@ def validar(datos, nombre="archivo"):
     if not isinstance(datos, dict) or not isinstance(datos.get("tareas"), dict):
         raise IntervaloInvalido(f"{nombre}: falta el objeto \"tareas\".")
     _validar_tareas(datos["tareas"], nombre)
+    sin_dato = datos.get("sin_dato", {})
+    if not isinstance(sin_dato, dict) or not all(isinstance(v, str) and v.strip() for v in sin_dato.values()):
+        raise IntervaloInvalido(f"{nombre}: \"sin_dato\" es un objeto {{clave: por qué no hay dato}}.")
+    for clave in sin_dato:
+        dato = datos["tareas"].get(clave, {})
+        if dato.get("km") is not None or dato.get("dias") is not None:
+            raise IntervaloInvalido(f"{nombre}: \"{clave}\" está en \"sin_dato\" y a la vez tiene plazo.")
     versiones = datos.get("versiones", [])
     if not isinstance(versiones, list):
         raise IntervaloInvalido(f"{nombre}: \"versiones\" debe ser una lista.")

@@ -1,4 +1,4 @@
-<!-- json 4033abf3b441 -->
+<!-- json 2cb6fe24e03b -->
 # Revisión rápida · victory-clutch
 
 Clutch · Victory One MP · catálogo victory-one fig. 7 · página `motor/victory-clutch.html` · hermana `sport100-clutch` (lo heredado sin cambio ya se revisó allá y va resumido)
@@ -6,9 +6,8 @@ Clutch · Victory One MP · catálogo victory-one fig. 7 · página `motor/victo
 Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máximo 12, graves primero, en el formato de `aplicar_hallazgos.py`.
 
 ## Lo que ya midió la máquina (no lo repitas)
-- Validador: 0 errores, 2 avisos.
+- Validador: 0 errores, 1 avisos.
   - aviso: armado transparente: 11·11 y 28·28 muy juntos (1.9 px de radio); solo se ven al tocar la pieza
-  - aviso: regresión: «nuev» aparecía 22 vez(es) antes de la corrección y ahora 21; revisa que no se perdiera un aviso o un paso
 - Medición: Bloqueantes: ninguno · Medible APRUEBA · Notas estimadas (criterios medibles): 6: 5 · 8: 5.0 · 9: 4.3 · 10: 5.0 · 11: 4.7 · 12: 4.8  → promedio 4.8
 
 ## Catálogo (ref · nombre en la lámina · cantidad · código)
@@ -21,15 +20,15 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
 - **Piñón primario y corona** [primario]: Piñón primario (21), Buje del piñón primario (5), Corona del piñón primario (19) · Seguro de la corona (18)
 
 ## Desarme
-1. Antes. Motor frío y moto en el soporte central. Drena el aceite, quita el pedal de arranque y la tapa derecha del motor, la que trae el empujador del clutch. Al armar: empaque nuevo, 900 cc de 10W-40 JASO MA/MA2 y ajuste del clutch (p. 42).
+1. Antes. Motor frío y moto en el soporte central. Drena el aceite, quita el pedal de arranque y la tapa derecha del motor, con el empujador del clutch. Al armar: empaque nuevo, 900 cc de 10W-40 JASO MA/MA2 y ajuste del clutch (manual de servicio).
 2. Tapa del clutch. Afloja en cruz los cuatro tornillos (28) y saca la tapa (2) con su rodamiento (29) y el empaque (3). Al armar: empaque nuevo, rodamiento que gire suave y tornillos en cruz (torque: manual de servicio).
 3. Soltar la tuerca. Traba el clutch con su sujetador y afloja la tuerca (22) con la llave especial (manual de servicio); saca la arandela (23) y la de asiento (24). Al armar: arandelas en su orden y tuerca al torque del manual de servicio.
-4. Todo el clutch afuera. Sácalo del cigüeñal derecho, sin golpes ni palancas, y llévalo a un banco limpio. Mira el estriado del cigüeñal. Al armar: estrías limpias y aceitadas, y que entre hasta el fondo.
+4. Todo el clutch afuera. Sácalo del cigüeñal derecho, sin golpes ni palancas, y déjalo en un banco limpio para abrirlo después. Mira el estriado del cigüeñal. Al armar: estrías limpias y aceitadas, y que entre hasta el fondo.
 5. Piñón primario. Solo si revisas el primario, todavía en la moto, saca el piñón primario (21) con su buje (5). Revisa los dientes y el buje: si el buje tiene juego, el piñón suena. Al armar: buje aceitado y dientes sin picaduras.
 6. Corona. Solo si revisas el primario: quita el seguro (18) con pinzas y saca la corona (19), que engrana con el piñón primario. Al armar: seguro nuevo o firme, bien asentado en su ranura.
 7. En el banco: seguro. Quita el seguro (26) con pinzas y saca las arandelas grande (31) y de seguridad (17). Al armar: el seguro entero dentro de su ranura, sin quedar flojo.
 8. En el banco: discos. Saca los discos de fricción (6), los discos metálicos de afuera (7) y de adentro (8) y los resortes separadores (12), fijándote en el orden. Al armar: discos remojados en aceite del motor, en el mismo orden.
-9. En el banco: corona interna. Saca el buje porta discos (20), los pines (14) y la corona interna (4). Revisa sus estrías: si tienen escalones, los discos se traban y el clutch no suelta parejo.
+9. En el banco: corona interna. Saca el buje porta discos (20), los 32 pines (14) (sobre un trapo limpio y contándolos) y la corona interna (4). Revisa sus estrías: si tienen escalones, los discos se traban y el clutch no suelta parejo.
 10. En el banco: resortes. Saca los antivibrantes (32) y la arandela del porta resorte (15). Afloja en cruz los tornillos (27) con sus arandelas (25): salen los resortes del clutch (13) y los del centrífugo (11). Al armar: en cruz y parejo.
 11. En el banco: porta resorte. Separa el porta resorte (10) y la arandela de la corona (16) de la corona (1). Mira las caras de apoyo y las ranuras: si están marcadas, el clutch patina o arranca a saltos.
 
@@ -44,8 +43,8 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - arrastra: Ventanas con escalones → los discos (6) no se separan y el clutch arrastra.
   - conecta: 6, 10, 27 · efectos: 0
 - **2 · Tapa del clutch** · reutiliza · taller · Tapa porta resortes · 1 pieza · aprox.: sirve, porque, cuando
-  - que: La tapa de afuera del clutch, con cuatro orejas (el catálogo la llama «tapa porta resortes»; no es la «tapa carcasa clutch» de la tapa derecha del motor): lleva el rodamiento (29) en el centro y se sujeta con cuatro tornillos (28) y su empaque (3).
-  - sirve: Recibe el empuje del empujador de la tapa derecha del motor («Cubierta clutch» en el catálogo) por el rodamiento (29) y separa los discos al cambiar.
+  - que: La tapa de afuera del clutch, con cuatro orejas (el catálogo: «tapa porta resortes»); no es la tapa derecha del motor. Lleva el rodamiento (29) en el centro y se sujeta con cuatro tornillos (28) y su empaque (3).
+  - sirve: Va atornillada al porta resorte (10) (aprox.): el empujador de la tapa derecha del motor la presiona por el rodamiento (29) y, con ella, mueve el porta resorte para soltar los discos al cambiar.
   - porque: Si no tiene grietas ni la cara del rodamiento marcada, vuelve a su lugar con empaque nuevo.
   - cuando: Revísala cada vez que abras la tapa derecha.
   - fallas: desgaste: La cara donde apoya el empujador se marca con los años.; armado: Tornillos apretados disparejos: la tapa queda torcida y suelta el clutch a medias.
@@ -53,8 +52,8 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - arrastra: Tapa torcida → los discos (6) no se separan parejo y la caja sufre en cada cambio.
   - conecta: 29, 28 · efectos: 0
 - **3 · Empaque de la tapa del clutch** · cambia · taller · Empaque · 1 pieza · aprox.: sirve, porque, cuando
-  - que: El empaque delgado que va entre la tapa del clutch (2) y la corona (1).
-  - sirve: Sella la unión de la tapa (2) con la corona (1).
+  - que: El empaque delgado que va entre la tapa del clutch (2) y el porta resorte (10), que se mueven juntos (aprox.).
+  - sirve: Sella la unión de la tapa (2) con el porta resorte (10). Todo va bañado en aceite: en los clutch de este tipo, por ahí pasa el aceite que va al cigüeñal (aprox.).
   - porque: Es barato y se daña al soltarlo: siempre nuevo.
   - cuando: Cámbialo cada vez que saques la tapa del clutch.
   - fallas: armado: Se rompe o se aplasta al desarmar: no se reutiliza.
@@ -62,7 +61,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - arrastra: — falta
   - conecta: 2, 1 · efectos: 0
 - **4 · Corona interna del clutch** · reutiliza · taller · Corona interna clutch · 1 pieza · también en el kit ref. 30 (clutch completo, PGD22100A0A00) · aprox.: sirve, porque, cuando
-  - que: El centro del clutch (el catálogo: «corona interna clutch»): por fuera engranan los discos metálicos (7) y lleva el buje porta discos (20).
+  - que: El centro del clutch (el catálogo: «corona interna clutch»): por fuera engranan los discos metálicos de afuera (7) y de adentro (8) y lleva el buje porta discos (20).
   - sirve: Recibe la fuerza de los discos metálicos (7) y la pasa al piñón primario (21), que la lleva a la caja.
   - porque: Si las estrías están lisas, vuelve; con escalones, va nueva o el clutch completo.
   - cuando: Revisa las estrías cada vez que cambies discos.
@@ -89,7 +88,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - arrastra: Discos gastados → el clutch patina y el calor tuerce o azula los discos metálicos (7).
   - conecta: 1, 7 · efectos: 0
 - **7 · Disco metálico de afuera** · reutiliza · taller · Disco metalico clutch · 1 pieza · también en el kit ref. 9 (kit discos y separadores, KITDISCL-AD110/125) · también en el kit ref. 30 (clutch completo, PGD22100A0A00) · aprox.: sirve, porque, cuando
-  - que: Uno de los dos discos lisos de acero del paquete, el del lado de la corona interna (4) (posición del plano); van entre los discos de fricción (6).
+  - que: Uno de los dos discos lisos de acero del paquete, el primero del paquete, del lado del porta resorte (10) (posición del plano); van entre los discos de fricción (6).
   - sirve: Hace de cara de apoyo para los discos de fricción (6) y gira con la corona interna (4).
   - porque: Plano y sin color azul, vuelve; torcido o azul, va nuevo.
   - cuando: Revísalo sobre un vidrio cada vez que cambies discos.
@@ -108,16 +107,16 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - conecta: 6, 7 · efectos: 0
 - **10 · Porta resorte del clutch** · reutiliza · taller · Porta resorte clutch · 1 pieza · también en el kit ref. 30 (clutch completo, PGD22100A0A00) · aprox.: sirve, porque, cuando
   - que: El plato del centrífugo (el catálogo: «porta resorte clutch»): va dentro de la corona (1) y es el que aprieta los discos cuando subes de vueltas (aprox., por el plano).
-  - sirve: Con las rpm, la fuerza centrífuga lo empuja contra el paquete de discos (6) y el clutch pega; en ralentí, los resortes del centrífugo (11) lo devuelven.
+  - sirve: Con las rpm, sus contrapesos salen y lo empujan contra el paquete de discos (6), y el clutch pega; en ralentí, los resortes del clutch (13) lo devuelven. Al cambiar, la tapa (2) lo mueve y los discos se sueltan.
   - porque: Si las caras y las ranuras están lisas, vuelve; marcado o trabado, va nuevo o el clutch completo.
   - cuando: Revísalo cada vez que desarmes el clutch.
   - fallas: desgaste: Las ranuras y las caras de apoyo se marcan y el plato se traba.
   - sintomas: La moto arranca a saltos o patina al salir.; Se arrastra en ralentí.
   - arrastra: Plato trabado → el clutch no suelta en mínimo o no pega parejo.
-  - conecta: 11, 1, 6 · efectos: 0
+  - conecta: 11, 1, 6, 2, 13 · efectos: 0
 - **11 · Resortes del centrífugo** · cambia · taller · Resorte auto clutch · 4 piezas · también en el kit ref. 30 (clutch completo, PGD22100A0A00) · aprox.: sirve, porque, cuando
-  - que: Los cuatro resortes del centrífugo (el catálogo: «resorte auto clutch»), entre la corona (1) y el porta resorte (10) (aprox., por el plano).
-  - sirve: Separan los discos en ralentí: hasta que las rpm suben, ganan a la fuerza centrífuga y la moto no avanza.
+  - que: Los cuatro resortes del centrífugo (el catálogo: «resorte auto clutch»), que mantienen recogidos los contrapesos del porta resorte (10) (aprox., por el plano).
+  - sirve: Deciden a qué rpm empieza a pegar el clutch: hasta que las vueltas suben, los contrapesos no salen y la moto no avanza. Cansados, el clutch pega antes y a tirones.
   - porque: Cansados o partidos, va el juego de cuatro.
   - cuando: Revísalos si la moto se arrastra en ralentí con el mínimo bien ajustado.
   - fallas: fatiga: Se cansan o se parten con el uso y el calor.
@@ -131,20 +130,20 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - cuando: Revísalos cada vez que cambies discos.
   - fallas: fatiga: Se cansan o se pierden al desarmar.
   - sintomas: La moto se arrastra en ralentí o los cambios entran duro.
-  - arrastra: — falta
+  - arrastra: Resortes cansados → los discos (6) siguen rozando con el clutch suelto, la moto se arrastra en mínimo y se gastan parados.
   - conecta: 7, 8 · efectos: 0
 - **13 · Resortes del clutch** · cambia · taller · Resorte clutch · 4 piezas · también en el kit ref. 30 (clutch completo, PGD22100A0A00) · aprox.: sirve, porque, cuando
-  - que: Los cuatro resortes que los tornillos (27) comprimen sobre la corona (1) (el catálogo: «resorte clutch»).
-  - sirve: Dan la fuerza con que el centrífugo aprieta el paquete de discos con la moto andando; al pisar el pedal, el empujador los vence y los discos se sueltan (aprox.).
+  - que: Los cuatro resortes del clutch (el catálogo: «resorte clutch»), que van en los tornillos (27), atornillados a la corona (1) a través del porta resorte (10), comprimidos entre la cabeza del tornillo y el porta resorte (aprox.).
+  - sirve: Alejan el porta resorte (10) de los discos: en ralentí ganan a la fuerza centrífuga y el clutch queda suelto; con las rpm, los contrapesos los vencen y aprietan los discos (aprox.).
   - porque: Si están más cortos que el largo del manual de servicio, va el juego de cuatro: nunca uno solo.
   - cuando: Mídelos cada vez que cambies discos.
   - fallas: fatiga: Con el calor y los años pierden largo y fuerza.
-  - sintomas: El motor sube de vueltas y la moto no avanza igual, sobre todo en subida.
-  - arrastra: Resortes cansados → los discos (6) patinan, se calientan y se vitrifican.
+  - sintomas: En primera y en mínimo la moto se arrastra, y los cambios entran duro.
+  - arrastra: Resortes cansados → el porta resorte (10) no se aleja del todo, los discos (6) rozan en mínimo y se gastan parados.
   - conecta: 27, 6 · efectos: 0
 - **14 · Pines de la corona interna** · reutiliza · taller · Pin arandela clutch · 32 piezas · también en el kit ref. 30 (clutch completo, PGD22100A0A00) · aprox.: sirve, porque, cuando
   - que: Los 32 pines pequeños que el plano dibuja junto a la corona interna (4) (el catálogo: «pin arandela clutch»).
-  - sirve: Van entre la corona interna (4) y el buje (20); su función exacta no la da el catálogo (aprox.).
+  - sirve: Van entre la corona interna (4) y el buje (20): 32 piezas iguales en ese sitio trabajan como agujas de rodillo, que dejan girar suelta la corona interna (aprox.).
   - porque: Si están completos y sin desgaste, vuelven; si falta uno, se reponen.
   - cuando: Cuéntalos cada vez que desarmes el clutch.
   - fallas: armado: Se caen y se pierden al desarmar sobre un banco sucio.
@@ -172,7 +171,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
 - **17 · Arandela de seguridad del paquete** · cambia · taller · Arandela seguridad · 1 pieza · también en el kit ref. 30 (clutch completo, PGD22100A0A00) · aprox.: sirve, porque, cuando
   - que: La arandela grande de seguridad que va al final del paquete de discos (el catálogo: «arandela seguridad»; posición del plano).
   - sirve: Junto con el seguro (26), mantiene el paquete de discos dentro de la corona (1) (aprox.).
-  - porque: Deformada, va nueva.
+  - porque: Es la que asegura el paquete: si salió deformada o marcada, va nueva; en duda, nueva.
   - cuando: Revísala cada vez que desarmes el clutch.
   - fallas: armado: Se deforma si se saca a la fuerza.
   - sintomas: Ruido o juego en el paquete de discos.
@@ -189,7 +188,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - conecta: 19 · efectos: 0
 - **19 · Corona del piñón primario** · reutiliza · taller · Piñon corona clutch · 1 pieza · aprox.: sirve, porque, cuando
   - que: La corona dentada grande que engrana con el piñón primario (21) (el catálogo: «piñón corona clutch»); se sujeta con su seguro (18).
-  - sirve: Recibe el giro del piñón primario (21) y lo lleva hacia la caja (aprox.).
+  - sirve: Va en el eje principal de la caja (aprox., por el plano): recibe el giro del piñón primario (21) y lo pasa a la caja.
   - porque: Con dientes picados, va nueva, y se revisa el piñón primario (21).
   - cuando: Revísala cada vez que saques el clutch.
   - fallas: desgaste: Dientes picados por aceite sucio.
@@ -243,7 +242,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - conecta: 22, 23 · efectos: 0
 - **25 · Arandelas de los tornillos de los resortes** · reutiliza · taller · Arandela m5 · 4 piezas · también en el kit ref. 30 (clutch completo, PGD22100A0A00) · aprox.: sirve, porque, cuando
   - que: Las cuatro arandelas M5 que van debajo de los tornillos de los resortes (27).
-  - sirve: Reparten el apriete de los tornillos (27) sobre los resortes (13).
+  - sirve: Reparten el apriete de los tornillos (27) sobre los resortes del clutch (13).
   - porque: Si están planas, vuelven; deformadas, van nuevas.
   - cuando: Revísalas cada vez que desarmes el clutch.
   - fallas: armado: Si se pierde una, ese tornillo no aprieta igual que los otros.
@@ -251,7 +250,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - arrastra: — falta
   - conecta: 27 · efectos: 0
 - **26 · Seguro del paquete** · reutiliza · taller · Pin seguridad 45 · 1 pieza · también en el kit ref. 30 (clutch completo, PGD22100A0A00) · aprox.: sirve, porque, cuando
-  - que: El seguro (anillo elástico) de 45 que cierra el clutch completo por dentro (el catálogo: «pin seguridad 45»).
+  - que: El seguro (anillo elástico) de 45 que cierra el paquete de discos dentro de la corona (1) (el catálogo: «pin seguridad 45»).
   - sirve: Mantiene adentro todo el paquete: arandelas, discos y corona interna (4).
   - porque: Si conserva su forma y su fuerza, vuelve; abierto o flojo, va nuevo.
   - cuando: Revísalo cada vez que desarmes el clutch.
@@ -261,15 +260,15 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - conecta: 31, 17, 4 · efectos: 0
 - **27 · Tornillos de los resortes** · reutiliza · taller · Tornillo 5×12 · 4 piezas · también en el kit ref. 30 (clutch completo, PGD22100A0A00) · aprox.: sirve, porque, cuando
   - que: Los cuatro tornillos M5 × 12 que, con sus arandelas (25), sujetan los resortes del clutch (13) en la corona (1) (aprox., por el plano).
-  - sirve: Mantienen comprimidos los resortes del clutch (13) sobre la corona (1), sin trabar el porta resorte (10), que tiene que quedar libre para moverse (aprox.).
+  - sirve: Van atornillados a la corona (1) y mantienen los resortes del clutch (13) comprimidos contra el porta resorte (10), que tiene que quedar libre para moverse (aprox.).
   - porque: Si la rosca está sana, vuelven en cruz al torque del manual de servicio.
   - cuando: Revísalos cada vez que desarmes el clutch.
   - fallas: armado: Apretados disparejos o de más, se barre la rosca o los resortes trabajan torcidos.
-  - sintomas: Clutch que patina después de un armado.; Ruido metálico dentro del clutch.
-  - arrastra: Tornillo flojo → uno de los resortes (13) aprieta menos y el clutch patina de un lado.
+  - sintomas: Clutch que arrastra o pega disparejo después de un armado.; Ruido metálico dentro del clutch.
+  - arrastra: Tornillo flojo → uno de los resortes (13) tira menos del porta resorte y el clutch arrastra de un lado.
   - conecta: 25, 13, 1 · efectos: 0
 - **28 · Tornillos de la tapa del clutch** · reutiliza · taller · Tornillo 5×10 · 4 piezas · aprox.: sirve, porque, cuando
-  - que: Los cuatro tornillos M5 × 10 que sujetan la tapa del clutch (2).
+  - que: Los cuatro tornillos M5 × 10 que sujetan la tapa del clutch (2) al porta resorte (10) (aprox., por el plano).
   - sirve: Sujetan la tapa (2) y aprietan su empaque (3) parejo.
   - porque: Si la rosca y la cabeza están sanas, vuelven en cruz al torque del manual de servicio.
   - cuando: Revísalos cada vez que saques la tapa del clutch.
@@ -306,15 +305,15 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - conecta: 4, 10 · efectos: 0
 
 ## Cómo funciona
-1. 1 · Ralentí en primera. El cigüeñal gira a unas 1.500 rpm, pero la fuerza centrífuga casi no empuja el porta resorte (10) y los resortes del centrífugo (11) mantienen los discos separados: la caja queda quieta y la moto no avanza.
+1. 1 · Ralentí en primera. El cigüeñal gira a unas 1.500 rpm, pero los contrapesos casi no salen y los resortes del clutch (13) mantienen el porta resorte (10) lejos de los discos: la caja queda quieta y la moto no avanza.
 2. 2 · Aceleras. Con más vueltas, la fuerza centrífuga empuja el porta resorte (10) contra los discos: empiezan a rozar y patinan un poco, y la moto sale suave. Aquí es donde más se gastan los discos de fricción (6).
 3. 3 · Andando. Ya arriba de vueltas, los discos quedan apretados: el cigüeñal mueve la corona (1), que arrastra a la corona interna (4) (aprox.); el piñón primario (21) mueve la corona (19) y toda la fuerza va a la caja.
-4. 4 · Pisas el pedal de cambios. No hay palanca de clutch: el pedal gira las levas de la tapa derecha y el empujador presiona la tapa (2) por su rodamiento (29). Mientras lo tienes pisado, los discos quedan separados y el cambio entra sin golpe.
-5. 5 · Sueltas el pedal. El centrífugo, con la fuerza de los resortes del clutch (13), vuelve a apretar los discos. Baja cambios sin acelerar de más: a altas rpm daña el motor y la llanta trasera puede deslizarse (manual, p. 30).
+4. 4 · Pisas el pedal de cambios. No hay palanca de clutch: el pedal gira las levas de la tapa derecha y el empujador presiona la tapa (2) por su rodamiento (29); la tapa mueve el porta resorte (10) y los discos se sueltan.
+5. 5 · Sueltas el pedal. Los contrapesos vuelven a empujar el porta resorte (10) contra los discos, venciendo los resortes del clutch (13). Baja cambios sin acelerar de más: a altas rpm daña el motor y la llanta trasera puede deslizarse (manual, p. 30).
 
 ## Si falla
-- **Patina: sube de vueltas y no avanza**: Discos de fricción: Los discos de fricción (6) se gastan o se vitrifican, sobre todo con aceite sin JASO MA o muy viejo. → Resortes del clutch: Los resortes del clutch (13) cansados aprietan menos el paquete. → Corona del clutch: Los discos resbalan dentro de la corona (1): el motor sube de rpm, la moto no responde en subidas y huele a quemado. Revisa primero el aceite y el ajuste del clutch.
-- **Se va hacia adelante en ralentí**: Resortes del centrífugo: Los resortes del centrífugo (11) se cansan o se parten y ya no separan los discos en ralentí. → Porta resorte del clutch: El porta resorte (10) se queda pegado contra los discos. → Corona interna del clutch: La corona interna (4) sigue arrastrada por los discos: en primera y en mínimo la moto se arrastra o se apaga al frenar. Antes de abrir, revisa que el ralentí esté en 1.500 ± 100 rpm.
+- **Patina: sube de vueltas y no avanza**: Discos de fricción: Los discos de fricción (6) se gastan o se vitrifican, sobre todo con aceite sin JASO MA o muy viejo. → Porta resorte del clutch: Con los discos más delgados, el porta resorte (10) tiene que correr más para apretarlos y los contrapesos llegan a su tope con el paquete todavía flojo (aprox.). → Corona del clutch: Los discos resbalan dentro de la corona (1): el motor sube de rpm, la moto no responde en subidas y huele a quemado. Revisa primero el aceite y el ajuste del clutch.
+- **Se va hacia adelante en ralentí**: Resortes del centrífugo: Los resortes del centrífugo (11) se cansan o se parten y los contrapesos salen ya en ralentí. → Porta resorte del clutch: El porta resorte (10) se queda pegado contra los discos. → Corona interna del clutch: La corona interna (4) sigue arrastrada por los discos: en primera y en mínimo la moto se arrastra o se apaga al frenar. Antes de abrir, revisa que el ralentí esté en 1.500 ± 100 rpm.
 - **Los cambios entran duro o con golpe**: Rodamiento de la tapa del clutch: El rodamiento (29) de la tapa del clutch se pone duro, o el ajuste del clutch en la tapa derecha queda corrido. → Tapa del clutch: La tapa del clutch (2) no alcanza a separar los discos al pisar el pedal. → Disco metálico de afuera: Los discos metálicos (7) no se separan del todo: cada cambio suena «clac», la moto da un tirón y se gastan los dientes de la caja. Haz el ajuste del clutch que pide el manual en cada revisión.
 
 ## Cuándo
@@ -340,6 +339,6 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
 - Torques de la tuerca del cigüeñal y de los tornillos, largo libre de los resortes, espesor de los discos y procedimiento del ajuste del clutch: manual de servicio (no está en el del propietario).
 - Qué son exactamente los 32 pines 14 («pin arandela clutch»), los antivibrantes 32 y las arandelas 15, 16, 17 y 31, y el orden interno del clutch completo: deducidos del plano; confirmar en un clutch desarmado.
 - Los contrapesos del centrífugo no tienen número propio en la figura (vendrían con el porta resorte 10 o con el clutch completo 30).
-- Dónde va la corona 19 (eje de la caja u otro): el plano la dibuja aparte; aprox.
+- Hacia qué lado empujan el centrífugo y el empujador del desembrague, y cómo se apoyan los resortes 11 y 13: los textos dan el efecto sin la dirección (deducido del plano y de los clutch tipo cub); confirmar con el manual de servicio.
 - La tarea «sistema de clutch» (p. 42) no está en garaje/intervalos/victory_one.json.
 - El kit 9 (discos y separadores) trae 6, 7 y 8 (aprox., por su nombre); el clutch completo 30, todo lo del recuadro del plano.

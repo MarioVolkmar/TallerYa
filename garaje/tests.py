@@ -17,6 +17,14 @@ from .utiles_pruebas import usar_intervalos_generales  # noqa: E402
 User = get_user_model()
 
 
+def linea_sin_manual():
+    """Copia de la NKD 125 sin archivo en garaje/intervalos/: la moto a la que le aplica el plan general."""
+    linea = LineaMoto.objects.get(nombre="NKD 125")
+    linea.pk, linea.nombre = None, "Sin manual 125"
+    linea.save()
+    return linea
+
+
 class GarajeTests(TestCase):
     """El catálogo y las tareas vienen de la migración de datos 0002."""
 
@@ -24,7 +32,7 @@ class GarajeTests(TestCase):
         self.usuario = User.objects.create_user("sofia@x.com", "sofia@x.com", "x", first_name="Sofía")
         self.perfil = Motociclista.objects.create(nombre="Sofía", celular="573001112233", usuario=self.usuario)
         self.client.force_login(self.usuario)
-        self.nkd = LineaMoto.objects.get(nombre="NKD 125")
+        self.nkd = linea_sin_manual()
         self.nmax = LineaMoto.objects.get(nombre="NMAX 155")
 
     def crear_moto(self, linea=None, km=1000, **extra):
@@ -265,12 +273,12 @@ class DespieceTests(TestCase):
         self.assertEqual(datos["laminas"][0]["estado"], "vencido")
 
     def test_a_400_km_es_roja_en_plan_3d_despiece_y_campana(self):
-        """Un solo criterio de color: pastillas (cada 6.000 km) a 400 km es "urgente" → roja en todas partes."""
+        """Un solo criterio de color: pastillas (NMAX 2024: cada 4.000 km) a 400 km es "urgente" → roja en todas partes."""
         from garaje.avisos import es_urgente
         from notificaciones.servicios import generar_para
         from .views import _grupos_agenda, datos_despiece
         pastillas = TareaMantenimiento.objects.get(clave="pastillas-del")
-        Mantenimiento.objects.create(moto=self.moto, tarea=pastillas, km=30000 - 5600, fecha=timezone.localdate())
+        Mantenimiento.objects.create(moto=self.moto, tarea=pastillas, km=30000 - 3600, fecha=timezone.localdate())
         plan = calcular_plan(self.moto)
         t = next(t for t in plan.tareas if t.tarea == pastillas)
         self.assertEqual((t.estado, t.nivel, t.color, t.km_restantes), ("pronto", "urgente", "vencido", 400))
@@ -446,7 +454,7 @@ class EstimacionSinRegistroTests(TestCase):
     def setUp(self):
         usuario = get_user_model().objects.create_user("estima", password="x")
         self.perfil = Motociclista.objects.create(usuario=usuario)
-        self.nkd = LineaMoto.objects.get(nombre="NKD 125")
+        self.nkd = linea_sin_manual()
         self.hoy = timezone.localdate()
 
     def moto(self, km, **extra):

@@ -1,0 +1,116 @@
+{
+ "nota": {
+  "mecanica": 3.5,
+  "ux": 4.3
+ },
+ "hallazgos": [
+  {
+   "gravedad": "grave",
+   "lado": "mecanica",
+   "categoria": "dato-tecnico",
+   "campo": "fichas.2.sirve",
+   "reemplazar": "Recibe el empuje del empujador de la tapa derecha del motor («Cubierta clutch» en el catálogo) por el [[29|rodamiento]] y separa los discos al cambiar.",
+   "por": "Va atornillada al [[10|porta resorte]] (aprox.): el empujador de la tapa derecha del motor la presiona por el [[29|rodamiento]] y, con ella, aleja el porta resorte de los discos al cambiar.",
+   "texto": "Camino de la fuerza (r2): la tapa va al porta resorte y los resortes del clutch lo alejan de los discos (aprox.)."
+  },
+  {
+   "gravedad": "grave",
+   "lado": "mecanica",
+   "categoria": "dato-tecnico",
+   "campo": "fichas.28.que",
+   "reemplazar": "Los cuatro tornillos M5 × 10 que sujetan la [[2|tapa del clutch]].",
+   "por": "Los cuatro tornillos M5 × 10 que sujetan la [[2|tapa del clutch]] al [[10|porta resorte]] (aprox., por el plano).",
+   "texto": "Camino de la fuerza (r2): la tapa va al porta resorte y los resortes del clutch lo alejan de los discos (aprox.)."
+  },
+  {
+   "gravedad": "grave",
+   "lado": "mecanica",
+   "categoria": "dato-tecnico",
+   "campo": "fichas.10.sirve",
+   "reemplazar": "Con las rpm, la fuerza centrífuga lo empuja contra el paquete de [[6|discos]] y el clutch pega; en ralentí, los [[11|resortes del centrífugo]] lo devuelven.",
+   "por": "Con las rpm, sus contrapesos salen y lo empujan contra el paquete de [[6|discos]], y el clutch pega; en ralentí, los [[13|resortes del clutch]] lo devuelven. Al cambiar, la [[2|tapa]] lo aleja.",
+   "texto": "Camino de la fuerza (r2): la tapa va al porta resorte y los resortes del clutch lo alejan de los discos (aprox.)."
+  },
+  {
+   "gravedad": "grave",
+   "lado": "mecanica",
+   "categoria": "dato-tecnico",
+   "campo": "fichas.11.que",
+   "reemplazar": "Los cuatro resortes del centrífugo (el catálogo: «resorte auto clutch»), entre la [[1|corona]] y el [[10|porta resorte]] (aprox., por el plano).",
+   "por": "Los cuatro resortes del centrífugo (el catálogo: «resorte auto clutch»), que mantienen recogidos los contrapesos del [[10|porta resorte]] (aprox., por el plano).",
+   "texto": "Camino de la fuerza (r2): la tapa va al porta resorte y los resortes del clutch lo alejan de los discos (aprox.)."
+  },
+  {
+   "gravedad": "grave",
+   "lado": "mecanica",
+   "categoria": "dato-tecnico",
+   "campo": "fichas.11.sirve",
+   "reemplazar": "Separan los discos en ralentí: hasta que las rpm suben, ganan a la fuerza centrífuga y la moto no avanza.",
+   "por": "Deciden a qué rpm empieza a pegar el clutch: hasta que las vueltas suben, los contrapesos no salen y la moto no avanza. Cansados, el clutch pega antes y a tirones.",
+   "texto": "Camino de la fuerza (r2): la tapa va al porta resorte y los resortes del clutch lo alejan de los discos (aprox.)."
+  },
+  {
+   "gravedad": "grave",
+   "lado": "mecanica",
+   "categoria": "dato-tecnico",
+   "campo": "fichas.13.que",
+   "reemplazar": "Los cuatro resortes que los [[27|tornillos]] comprimen sobre la [[1|corona]] (el catálogo: «resorte clutch»).",
+   "por": "Los cuatro resortes del clutch (el catálogo: «resorte clutch»), que los [[27|tornillos]] comprimen entre la [[1|corona]] y el [[10|porta resorte]] (aprox.).",
+   "texto": "Camino de la fuerza (r2): la tapa va al porta resorte y los resortes del clutch lo alejan de los discos (aprox.)."
+  },
+  {
+   "gravedad": "grave",
+   "lado": "mecanica",
+   "categoria": "dato-tecnico",
+   "campo": "fichas.13.sirve",
+   "reemplazar": "Dan la fuerza con que el centrífugo aprieta el paquete de discos con la moto andando; al pisar el pedal, el empujador los vence y los discos se sueltan (aprox.).",
+   "por": "Alejan el [[10|porta resorte]] de los discos: en ralentí ganan a la fuerza centrífuga y el clutch queda suelto; con las rpm, los contrapesos los vencen y aprietan los discos (aprox.).",
+   "texto": "Camino de la fuerza (r2): la tapa va al porta resorte y los resortes del clutch lo alejan de los discos (aprox.)."
+  },
+  {
+   "gravedad": "grave",
+   "lado": "mecanica",
+   "categoria": "dato-tecnico",
+   "campo": "funciona.pasos.0.t",
+   "reemplazar": "<b>1 · Ralentí en primera.</b> El cigüeñal gira a unas 1.500 rpm, pero la fuerza centrífuga casi no empuja el [[10|porta resorte]] y los [[11|resortes del centrífugo]] mantienen los discos separados: la caja queda quieta y la moto no avanza.",
+   "por": "<b>1 · Ralentí en primera.</b> El cigüeñal gira a unas 1.500 rpm, pero los contrapesos casi no salen y los [[13|resortes del clutch]] mantienen el [[10|porta resorte]] lejos de los discos: la caja queda quieta y la moto no avanza.",
+   "texto": "Camino de la fuerza (r2): la tapa va al porta resorte y los resortes del clutch lo alejan de los discos (aprox.)."
+  },
+  {
+   "gravedad": "grave",
+   "lado": "mecanica",
+   "categoria": "dato-tecnico",
+   "campo": "funciona.pasos.3.t",
+   "reemplazar": "<b>4 · Pisas el pedal de cambios.</b> No hay palanca de clutch: el pedal gira las levas de la tapa derecha y el empujador presiona la [[2|tapa]] por su [[29|rodamiento]]. Mientras lo tienes pisado, los discos quedan separados y el cambio entra sin golpe.",
+   "por": "<b>4 · Pisas el pedal de cambios.</b> No hay palanca de clutch: el pedal gira las levas de la tapa derecha y el empujador presiona la [[2|tapa]] por su [[29|rodamiento]]; la tapa aleja el [[10|porta resorte]] y los discos se separan.",
+   "texto": "Camino de la fuerza (r2): la tapa va al porta resorte y los resortes del clutch lo alejan de los discos (aprox.)."
+  },
+  {
+   "gravedad": "grave",
+   "lado": "mecanica",
+   "categoria": "dato-tecnico",
+   "campo": "funciona.pasos.4.t",
+   "reemplazar": "<b>5 · Sueltas el pedal.</b> El centrífugo, con la fuerza de los [[13|resortes del clutch]], vuelve a apretar los discos. Baja cambios sin acelerar de más: a altas rpm daña el motor y la llanta trasera puede deslizarse (manual, p. 30).",
+   "por": "<b>5 · Sueltas el pedal.</b> Los contrapesos vuelven a empujar el [[10|porta resorte]] contra los discos, venciendo los [[13|resortes del clutch]]. Baja cambios sin acelerar de más: a altas rpm daña el motor y la llanta trasera puede deslizarse (manual, p. 30).",
+   "texto": "Camino de la fuerza (r2): la tapa va al porta resorte y los resortes del clutch lo alejan de los discos (aprox.)."
+  },
+  {
+   "gravedad": "menor",
+   "lado": "mecanica",
+   "categoria": "cadena-no-causal",
+   "campo": "cadenas.1.p.0.1",
+   "reemplazar": "Los [[11|resortes del centrífugo]] se cansan o se parten y ya no separan los discos en ralentí.",
+   "por": "Los [[11|resortes del centrífugo]] se cansan o se parten y los contrapesos salen ya en ralentí.",
+   "texto": "Camino de la fuerza (r2): la tapa va al porta resorte y los resortes del clutch lo alejan de los discos (aprox.)."
+  },
+  {
+   "gravedad": "menor",
+   "lado": "mecanica",
+   "categoria": "dato-tecnico",
+   "campo": "fichas.25.sirve",
+   "reemplazar": "Reparten el apriete de los [[27|tornillos]] sobre los [[13|resortes]].",
+   "por": "Reparten el apriete de los [[27|tornillos]] sobre los [[13|resortes del clutch]].",
+   "texto": "resortes con nombre propio"
+  }
+ ]
+}

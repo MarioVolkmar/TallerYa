@@ -160,7 +160,7 @@ def _filas_auteco(palabras, enc):
         variantes = [w[0] for w in enc.values() if w[0] > desc[0] + 60 and abs(w[1] - desc[1]) < 15
                      and not w[4].upper().startswith("OBSERVACI")]
         x_cant = (min(variantes) if variantes else desc[0] + 100) - 8
-    y_tabla = desc[3] + 4
+    y_tabla = min(desc[3], desc[1] + 12) + 4   # hay catálogos (NS 160 FI) con cajas de texto de ~65 pt en el encabezado
     filas_y = {}
     for w in sorted((w for w in palabras if w[0] >= x_min and w[1] > y_tabla), key=_centro):
         clave = next((y for y in filas_y if abs(y - _centro(w)) < 3), _centro(w))

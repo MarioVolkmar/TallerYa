@@ -249,3 +249,10 @@ for r in d["kits"]["30"]:
     if "ref. 9" not in c and r in d["kits"]["9"]: c += K9
     if "ref. 30" not in c: c += K30
     d["fichas"][r]["cat"] = c
+
+# r3 (12-dic): la ficha 10 llega a la tapa y a los resortes 13
+for _n in ("2","13"):
+    if _n not in d["fichas"]["10"]["conecta"]: d["fichas"]["10"]["conecta"].append(_n)
+
+# r4 (12-dic): arrastra de los resortes separadores
+if not d["fichas"]["12"].get("arrastra"): d["fichas"]["12"]["arrastra"] = ["Resortes cansados → los [[6|discos]] siguen rozando con el clutch suelto, la moto se arrastra en mínimo y se gastan parados."]

@@ -71,7 +71,7 @@ d["pasos"] = [
     {"m": {"9": [0, 110], "10": [0, 150]},
      "t": "<b>Plancha de abajo.</b> Por debajo del [[6|guardabarros trasero]], quita los tres [[10|tornillos]] y saca la [[9|plancha]]. Al armar: son tornillos de rosca para plástico; apriétalos suave para no barrer el hueco."},
     {"m": {"11": [0, 60], "12": [0, -40], "13": [-70, -70], "14": [-40, -130], "15": [60, -20]},
-     "t": "<b>Cerradura de emergencia (taller).</b> Contacto apagado. Abre el asiento y quita asiento y baúl (fig. 20). Saca la [[11|tapa]], desengancha la guaya del seguro (fig. 20), quita el [[14|tornillo]] y salen el [[13|soporte]] y la [[12|cerradura]]. Al armar: prueba la llave mecánica."},
+     "t": "<b>Cerradura de emergencia (taller).</b> Contacto apagado; abre y quita asiento y baúl (fig. 20). Saca la [[11|tapa]], suelta la guaya (fig. 20), quita el [[14|tornillo]] (con su [[15|tuerca]] de resorte) y salen el [[13|soporte]] y la [[12|cerradura]]. Al armar: prueba la llave mecánica."},
     {"m": {"6": [0, -80], "7": [-50, -20], "8": [40, -100]},
      "t": "<b>Guardabarros trasero (taller).</b> Sin baúl ni tapas laterales, del stop y del guardabarros (fig. 16), desconecta la luz de la placa (fig. 37). Quita los [[7|tornillos]] y los [[8|de atrás]]; saca el [[6|guardabarros]] hacia arriba sin forzar cables."},
 ]
@@ -94,7 +94,7 @@ FIJ = "Cada 6.000 km o 6 meses: que el taller compruebe las fijaciones del chasi
 C_FIJ = [["ok", f"Comprobar todos los herrajes y fijaciones del chasis cada 6.000 km o 6 meses, en el concesionario (tabla de mantenimiento, fila 13, pág. 9-5): {PROP}."]]
 C_LUGAR = [["ap", "Lugar y forma: deducidos del plano; sin manual de servicio de la NMAX."]]
 C_LLAVE = [["ok", f"Con la batería descargada, el asiento se abre con la llave mecánica: se abre la tapa de la bocallave, se mete la llave en la cerradura del asiento y se gira (págs. 3-3 y 6-17): {PROP}."],
-           ["ap", "Que esta cerradura y su tapa sean las refs. 12 y 11: deducido del nombre («rotor», «cap, rotor») y del plano; confirmar con una foto."]]
+           ["ok", f"La «tapa de la bocallave» y la «cerradura del asiento» que se abre con la llave mecánica (pág. 6-17): {PROP}; refs. 11 y 12 por su nombre en el catálogo («cap, rotor», «rotor»)."], ["ap", "Lugar exacto de la bocallave: deducido del plano; confirmar con una foto."]]
 TORQ = "Al armar: torque del manual de servicio, no a ojo."
 
 # ---------- delantero ----------
@@ -189,7 +189,7 @@ d["nombres"] = {n: F[n]["nombre"] for n in F}
 
 d["funciona"] = {"vbCelular": "0 0 470 700", "vbEscritorio": "0 0 900 440", "pasos": [
     {"t": "<b>1 · Moto quieta.</b> Los [[1|guardabarros]] no hacen nada hasta que la rueda gira: son tapas de plástico que cubren la llanta por arriba y por detrás.", "s": {"v": 0}},
-    {"t": "<b>2 · Lluvia adelante.</b> A unos 40 km/h (aprox.) la llanta levanta el agua y la lanza por la tangente, hacia arriba y atrás. El [[1|delantero]] la ataja y la devuelve al piso, lejos de la horquilla y de tus pies.", "s": {"v": 40, "agua": 1, "llega": "poca", "t": "el agua cae al piso"}},
+    {"t": "<b>2 · Lluvia adelante.</b> Con la rueda girando, la llanta lanza el agua por la tangente, arriba y adelante. El [[1|delantero]] la ataja y la devuelve al piso, lejos de la horquilla; lo que sale hacia atrás lo ataja el interior.", "s": {"v": 40, "agua": 1, "llega": "poca", "t": "el agua cae al piso"}},
     {"t": "<b>3 · Sin guardabarros delantero.</b> El chorro sube libre: te moja las piernas y llena de barro la horquilla y el escudo. Por eso no se anda sin él.", "s": {"v": 40, "agua": 1, "sinD": 1, "llega": "mucha adelante", "t": "barro en piernas y horquilla"}},
     {"t": "<b>4 · Atrás.</b> La rueda trasera lanza el agua hacia arriba y adelante; el [[6|trasero]] y la [[9|plancha]] la atajan. Rotos o sin plancha, el agua sube: bajo el asiento se moja todo y la [[12|cerradura]] se oxida.", "s": {"v": 40, "agua": 1, "sinT": 1, "oxido": 1, "llega": "mucha atrás", "t": "agua bajo el asiento"}},
     {"t": "<b>5 · Batería descargada.</b> La llave inteligente no abre el asiento. Abre la [[11|tapa]], mete la llave mecánica en la [[12|cerradura]] y gírala: suelta el seguro del asiento (pág. 6-17).", "s": {"v": 0, "llave": 1, "t": "el asiento se abre"}},
@@ -218,14 +218,14 @@ d["fuentes"] = {
     "seguro": [f"Números, nombres, cantidades y códigos (el delantero en cinco colores): {CAT}.",
                f"Fijaciones del chasis cada 6.000 km o 6 meses (fila 13, pág. 9-5); el asiento se abre con la llave mecánica tras abrir la tapa de la bocallave (págs. 3-3 y 6-17); botón «SEAT» de la llave inteligente (pág. 3-9): {PROP}."],
     "aproximado": ["Dibujo simplificado, de lado izquierdo (el plano lo muestra de tres cuartos).",
-                   "Que las refs. 12 y 11 sean la cerradura de emergencia del asiento y su tapa: deducido del nombre en el catálogo y del manual del propietario; confirmar con una foto.",
+                   "Lugar exacto de la bocallave de la cerradura de emergencia: deducido del plano; confirmar con una foto.",
                    "Lugar de cada tornillo, la luz de la placa en la cola del guardabarros y qué es el sello 2: deducidos del plano (no hay manual de servicio de la NMAX en la carpeta).",
                    "Orden del desarme: práctica de taller y manual del propietario.",
                    "Cifras de «Cómo funciona»: aproximadas, para mostrar la idea.",
                    "Fallas, síntomas y decisiones: práctica de taller."],
     "lista": [f"{CAT}.", "Manual del propietario Yamaha NMAX 155 (B6Y4, 2022)."]}
 d["pendientes"] = ["Torques de los tornillos de los guardabarros y del soporte de la cerradura: no hay manual de servicio de la NMAX.",
-                   "Confirmar con una foto que las refs. 12 y 11 son la cerradura de emergencia del asiento y su tapa, y dónde queda la bocallave.",
+                   "Confirmar con una foto dónde queda la bocallave de la cerradura de emergencia.",
                    "Qué es exactamente el sello 2 y si la luz de la placa y el reflector (fig. 37) van en la cola del guardabarros trasero.",
                    "3D: ninguno (las piezas se entienden en el dibujo)."]
 G["con3d"] = []

@@ -1,4 +1,4 @@
-<!-- json 7d49e47ea8d2 -->
+<!-- json 4a40fad914db -->
 # Revisión rápida · nmax-fig15
 
 Guardabarros · Yamaha NMAX 155 · catálogo nmax-bbe4 fig. 15 · página `motor/nmax-fig15.html`
@@ -6,8 +6,11 @@ Guardabarros · Yamaha NMAX 155 · catálogo nmax-bbe4 fig. 15 · página `motor
 Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máximo 12, graves primero, en el formato de `aplicar_hallazgos.py`.
 
 ## Lo que ya midió la máquina (no lo repitas)
-- Validador: 0 errores, 1 avisos.
+- Validador: 0 errores, 4 avisos.
   - aviso: armado transparente: 14·14 y 15·15 muy juntos (4.4 px de radio); solo se ven al tocar la pieza
+  - aviso: regresión: «torque» aparecía 8 vez(es) antes de la corrección y ahora 4; revisa que no se perdiera un aviso o un paso
+  - aviso: regresión: «manual de servicio» aparecía 8 vez(es) antes de la corrección y ahora 4; revisa que no se perdiera un aviso o un paso
+  - aviso: pasos[4]: «las tapas», pero el catálogo trae 1
 - Medición: Bloqueantes: ninguno · Medible APRUEBA · Notas estimadas (criterios medibles): 6: 5 · 8: 5.0 · 9: 4.3 · 10: 5.0 · 11: 4.7 · 12: 4.8  → promedio 4.8
 
 ## Catálogo (ref · nombre en la lámina · cantidad · código)
@@ -24,8 +27,8 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
 1. Guardabarros delantero. Moto en el caballete central, en piso plano. Quita los cuatro tornillos (3), dos por barra de la horquilla, y baja el guardabarros (1) hacia adelante sin rayarlo. Al armar: tornillos parejos, sin apretar de más.
 2. Guardabarros interior. Sin el delantero (paso 1) llegas mejor; gira el manubrio para alcanzar cada uno. Saca los ocho remaches (5): hunde el pasador del centro y tira de la cabeza. Sale el interior (4). Al armar: remache partido, nuevo.
 3. Plancha de abajo. Por debajo del guardabarros trasero (6), quita los tres tornillos (10) y saca la plancha (9). Al armar: son tornillos de rosca para plástico; apriétalos suave para no barrer el hueco.
-4. Cerradura de emergencia (taller). Contacto apagado. Abre el asiento y quita asiento y baúl (fig. 20). Saca la tapa (11), desengancha la guaya del seguro (fig. 20), quita el tornillo (14) y salen el soporte (13) y la cerradura (12). Al armar: prueba la llave mecánica.
-5. Guardabarros trasero (taller). Sin baúl ni tapas laterales, del stop y del guardabarros (fig. 16), desconecta la luz de la placa (fig. 37). Quita los tornillos (7) y los de atrás (8); saca el guardabarros (6) hacia arriba sin forzar cables.
+4. Cerradura de emergencia (taller). Contacto apagado; abre y quita asiento y baúl (fig. 20). Saca la tapa (11), suelta la guaya (fig. 20), quita el tornillo (14) (con su tuerca (15) de resorte) y salen el soporte (13) y la cerradura (12). Al armar: prueba la llave mecánica.
+5. Guardabarros trasero (taller). Sin baúl (fig. 20) ni las tapas laterales y del stop (fig. 16), desconecta la luz de la placa si va en él (fig. 37). Quita los dos tornillos (7) y los dos de atrás (8); saca el guardabarros (6) hacia arriba sin forzar cables.
 
 ## Fichas (todos los campos; «(heredado)» = igual que en la hermana, ya revisado; «— falta» = vacío; aprox. = sin fuente)
 - **1 · Guardabarros delantero** · cambia · facil · FENDER, FRONT · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando, que
@@ -50,7 +53,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - que: Los cuatro tornillos que unen el guardabarros (1) a la horquilla, dos por barra.
   - sirve: Lo sostienen firme sobre la rueda.
   - porque: Sanos se vuelven a poner; con la rosca dañada, nuevos. Al armar: torque del manual de servicio, no a ojo.
-  - cuando: Cada 6.000 km o 6 meses: que el taller compruebe las fijaciones del chasis (fila 13, pág. 9-5). Al armar: torque del manual de servicio, no a ojo.
+  - cuando: Cada 6.000 km o 6 meses: que el taller compruebe las fijaciones del chasis (fila 13, pág. 9-5).
   - fallas: maluso: Apretados de más rajan el plástico; flojos, se pierden con la vibración.
   - sintomas: Guardabarros que vibra.; Tornillo flojo o perdido.
   - arrastra: Tornillo perdido → el guardabarros vibra → se raja en el hueco.
@@ -86,7 +89,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - que: Los dos tornillos de la bandeja: uno adelante y otro abajo, junto a la cola.
   - sirve: Unen el guardabarros trasero (6) al chasis, aprox.
   - porque: Sanos se vuelven a poner. Al armar: torque del manual de servicio, no a ojo.
-  - cuando: Cada 6.000 km o 6 meses: que el taller compruebe las fijaciones del chasis (fila 13, pág. 9-5). Al armar: torque del manual de servicio, no a ojo.
+  - cuando: Cada 6.000 km o 6 meses: que el taller compruebe las fijaciones del chasis (fila 13, pág. 9-5).
   - fallas: maluso: Apretados de más rajan el plástico.
   - sintomas: Guardabarros flojo.; Tornillo perdido.
   - arrastra: Tornillo flojo → la bandeja vibra → se raja en el hueco.
@@ -95,7 +98,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - que: Los dos tornillos de la parte de atrás, arriba, del guardabarros trasero (6).
   - sirve: Sostienen la cola del guardabarros.
   - porque: Sanos se vuelven a poner. Al armar: torque del manual de servicio, no a ojo.
-  - cuando: Cada 6.000 km o 6 meses: que el taller compruebe las fijaciones del chasis (fila 13, pág. 9-5). Al armar: torque del manual de servicio, no a ojo.
+  - cuando: Cada 6.000 km o 6 meses: que el taller compruebe las fijaciones del chasis (fila 13, pág. 9-5).
   - fallas: maluso: Apretados de más rajan el plástico.
   - sintomas: Cola que vibra.; Tornillo perdido.
   - arrastra: Tornillo perdido → la cola vibra → se raja.
@@ -122,7 +125,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - que: La tapa redonda de caucho que cierra la bocallave de la cerradura de emergencia (12), por debajo del guardabarros.
   - sirve: No deja entrar agua ni barro a la cerradura.
   - porque: Perdida o rajada, nueva: protege la cerradura.
-  - cuando: Mírala cuando uses la llave mecánica.
+  - cuando: Mírala cuando uses la llave mecánica y déjala siempre puesta: el manual lo pide (pág. 6-17).
   - fallas: edad: El caucho se reseca y se pierde.
   - sintomas: Tapa perdida.; Bocallave con barro.
   - arrastra: Tapa perdida → entra barro → la cerradura se traba.
@@ -149,7 +152,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - que: El tornillo con brida que une el soporte (13) al guardabarros.
   - sirve: Mantiene firme la cerradura.
   - porque: Sano se vuelve a poner. Al armar: torque del manual de servicio, no a ojo.
-  - cuando: Cuando cambies la cerradura. Al armar: torque del manual de servicio, no a ojo.
+  - cuando: Cuando cambies la cerradura.
   - fallas: maluso: Apretado de más barre la tuerca de resorte.
   - sintomas: Cerradura floja.
   - arrastra: Tornillo flojo → la cerradura se mueve → no abre el asiento.
@@ -175,10 +178,10 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
 
 ## Cómo funciona
 1. 1 · Moto quieta. Los guardabarros (1) no hacen nada hasta que la rueda gira: son tapas de plástico que cubren la llanta por arriba y por detrás.
-2. 2 · Lluvia adelante. A unos 40 km/h (aprox.) la llanta levanta el agua y la lanza por la tangente, hacia arriba y atrás. El delantero (1) la ataja y la devuelve al piso, lejos de la horquilla y de tus pies.
+2. 2 · Lluvia adelante. Con la rueda girando, la llanta lanza el agua por la tangente, arriba y adelante. El delantero (1) la ataja y la devuelve al piso, lejos de la horquilla; lo que sale hacia atrás lo ataja el interior.
 3. 3 · Sin guardabarros delantero. El chorro sube libre: te moja las piernas y llena de barro la horquilla y el escudo. Por eso no se anda sin él.
 4. 4 · Atrás. La rueda trasera lanza el agua hacia arriba y adelante; el trasero (6) y la plancha (9) la atajan. Rotos o sin plancha, el agua sube: bajo el asiento se moja todo y la cerradura (12) se oxida.
-5. 5 · Batería descargada. La llave inteligente no abre el asiento. Abre la tapa (11), mete la llave mecánica en la cerradura (12) y gírala: suelta el seguro del asiento (pág. 6-17).
+5. 5 · Batería descargada. La llave inteligente no abre el asiento. Abre la tapa (11), mete la llave mecánica en la cerradura (12) y gírala en el sentido del reloj: suelta el seguro del asiento. Luego vuelve a poner la tapa (pág. 6-17).
 
 ## Si falla
 - **Plancha de abajo perdida**: Plancha de abajo del guardabarros: La plancha se cae porque sus tornillos barrieron el plástico. → Guardabarros trasero: El agua de la rueda trasera sube por la bandeja abierta. → Cerradura de emergencia del asiento: La cerradura de emergencia se oxida: el día que la batería se descarga, no abre el asiento.
@@ -194,7 +197,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
 - Seguro: Números, nombres, cantidades y códigos (el delantero en cinco colores): catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 15 «Fender».
 - Seguro: Fijaciones del chasis cada 6.000 km o 6 meses (fila 13, pág. 9-5); el asiento se abre con la llave mecánica tras abrir la tapa de la bocallave (págs. 3-3 y 6-17); botón «SEAT» de la llave inteligente (pág. 3-9): manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4).
 - Aprox.: Dibujo simplificado, de lado izquierdo (el plano lo muestra de tres cuartos).
-- Aprox.: Que las refs. 12 y 11 sean la cerradura de emergencia del asiento y su tapa: deducido del nombre en el catálogo y del manual del propietario; confirmar con una foto.
+- Aprox.: Lugar exacto de la bocallave de la cerradura de emergencia: deducido del plano; confirmar con una foto.
 - Aprox.: Lugar de cada tornillo, la luz de la placa en la cola del guardabarros y qué es el sello 2: deducidos del plano (no hay manual de servicio de la NMAX en la carpeta).
 - Aprox.: Orden del desarme: práctica de taller y manual del propietario.
 - Aprox.: Cifras de «Cómo funciona»: aproximadas, para mostrar la idea.
@@ -206,6 +209,6 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
 
 ## Pendientes de la creadora
 - Torques de los tornillos de los guardabarros y del soporte de la cerradura: no hay manual de servicio de la NMAX.
-- Confirmar con una foto que las refs. 12 y 11 son la cerradura de emergencia del asiento y su tapa, y dónde queda la bocallave.
+- Confirmar con una foto dónde queda la bocallave de la cerradura de emergencia.
 - Qué es exactamente el sello 2 y si la luz de la placa y el reflector (fig. 37) van en la cola del guardabarros trasero.
 - 3D: ninguno (las piezas se entienden en el dibujo).

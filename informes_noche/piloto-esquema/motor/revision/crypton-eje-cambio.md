@@ -1,4 +1,4 @@
-<!-- json 538118dd30ee -->
+<!-- json e889784eab0e -->
 # Revisión rápida · crypton-eje-cambio
 
 Eje de cambio y pedal · catálogo crypton-bf24 fig. 15 · página `motor/crypton-eje-cambio.html`
@@ -23,11 +23,11 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
 
 ## Desarme
 1. Pedal. Marca la posición del pedal (23) en el estriado, saca el perno (25) y retíralo con su funda (24). Al armar: en la misma marca; apriete del perno a 23 N·m (manual de taller, p. 4-56).
-2. Desembrague (si lo revisas). Con aceite drenado, la tapa derecha y el embrague fuera (fig. 12), en la tapa afloja la contratuerca (19) y saca el tornillo de ajuste (17), su anillo O (18) y el brazo de desembrague (16). Al armar: anillo O nuevo y ajustar el desembrague.
-3. Guía de cambio. Saca la arandela (14), el resorte (13), la guía de cambio (3) con el pasador de cambio (15), el soporte del trinquete (4), el pasador (6) y la guía (2). Al armar: trinquetes en su ventana.
+2. Desembrague (si lo revisas). Con aceite drenado y la tapa derecha fuera (fig. 12), afloja la contratuerca (19) y saca el tornillo de ajuste (17), su anillo O (18) y el brazo de desembrague (16). Al armar: anillo O nuevo y ajustar el desembrague.
+3. Guía de cambio. Con aceite drenado, tapa derecha y embrague fuera (fig. 12), saca la arandela (14), el resorte (13), la guía de cambio (3) con el pasador de cambio (15), el soporte del trinquete (4), la guía (2) y su pasador (6). Al armar: trinquetes en su ventana.
 4. Cojinete. Retira las arandelas (10) y el cojinete de empuje (11) de la punta del tambor. Al armar: el cojinete entre sus dos arandelas, con grasa de litio (LS en el dibujo, p. 4-56).
 5. Palanca de tope. Saca el seguro (20), la arandela (21), el soporte (22) y la palanca de tope (7) con su resorte (8). Al armar: seguro nuevo, puntas del resorte en la palanca y en el saliente del cárter; rodillo asentado en el segmento.
-6. Eje de cambio. Saca el eje (1) por el lado del embrague, con la palanca de cambio (fig. 14), y luego el tope de su resorte (9); revisa el pasador (12) y el sello (5). Al armar: punta del resorte en su tope; sello que gotea, nuevo, con grasa en el labio.
+6. Eje de cambio. Saca el eje (1) por el lado del embrague, con la palanca de cambio (fig. 14), y luego el tope de su resorte (9); revisa el pasador (12) y el sello (5). Al armar: resorte en su tope; sello que gotea, nuevo, con grasa en el labio y cinta en el estriado.
 
 ## Fichas (todos los campos; «(heredado)» = igual que en la hermana, ya revisado; «— falta» = vacío; aprox. = sin fuente)
 - **1 · Eje de cambio** · cambia · taller · EJE SELECTOR COMPLETO · 1 pieza · aprox.: sirve, sintomas, fallas, cuando
@@ -107,7 +107,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - sirve: Da el punto de apoyo para que el resorte devuelva el pedal al centro.
   - porque: Sano se vuelve a poner y se aprieta firme (el dibujo del manual, p. 4-56, no le da torque).
   - cuando: Revísalo cuando saques el embrague.
-  - fallas: maluso: Se olvida enganchar el resorte al armar.; desgaste: Se afloja con la vibración.
+  - fallas: maluso: Se olvida enganchar el resorte al armar.; maluso: Se afloja con la vibración.
   - sintomas: Pedal que no regresa o queda flojo.
   - arrastra: Resorte fuera de su tope → el eje no regresa → el pedal queda abajo.
   - conecta: 1 · efectos: 0
@@ -122,7 +122,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - conecta: 11 · efectos: 0
 - **11 · Cojinete de empuje** · cambia · taller · COJINETES CON RODAMIENTOS · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando
   - que: El cojinete plano de agujas que va entre sus dos arandelas (10), en la punta del tambor.
-  - sirve: Deja que el mecanismo del cambio gire suave aunque lo empujen de lado.
+  - sirve: Deja que el mecanismo del cambio gire suave aunque lo empujen en el sentido del tambor.
   - porque: Con agujas picadas, flojas o que giran áspero, va nuevo junto con sus arandelas.
   - cuando: Revísalo cuando saques el embrague.
   - fallas: desgaste: Con aceite viejo se pican las agujas.
@@ -166,7 +166,7 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
   - arrastra: Pasador gastado → la guía no arrastra el trinquete → la marcha no entra.
   - conecta: 3, 4 · efectos: 0
 - **16 · Brazo de desembrague** · cambia · taller · BRAZO, DE CAMBIO 3 · 1 pieza · aprox.: sintomas, fallas, cuando
-  - que: La palanca del lado derecho que, al pisar el pedal, empuja la varilla del embrague (fig. 12) y separa los discos.
+  - que: La palanca de la tapa derecha que, movida por la punta del eje de cambio (1) al pisar el pedal, empuja la varilla del embrague (fig. 12) y separa los discos.
   - sirve: Suelta el embrague mientras cambias, para que la marcha entre sin manigueta (el embrague es automático: zapatas centrífugas y discos).
   - porque: Dañado o gastado, va nuevo (manual de taller).
   - cuando: Revísalo cuando saques el embrague.
@@ -264,9 +264,9 @@ Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máxi
 5. 5 · El pedal no regresa. Con el resorte del eje vencido o el eje doblado por una caída, el pedal se queda abajo y el siguiente cambio no entra (taller).
 
 ## Si falla
-- **Caída sobre el lado izquierdo**: Pedal de cambio: El pedal se dobla y le pega al eje. → Eje de cambio: El eje se dobla y roza en el cárter. → Sello del eje de cambio: El sello se rompe y gotea aceite.
+- **Caída sobre el lado izquierdo**: Pedal de cambio: El pedal se dobla y el golpe pasa al eje por el estriado. → Eje de cambio: El eje se dobla y roza en el cárter. → Sello del eje de cambio: El sello se rompe y gotea aceite.
 - **Contratuerca floja**: Contratuerca del tornillo de ajuste: La vibración afloja la contratuerca. → Tornillo de ajuste del desembrague: El tornillo gira y se corre el ajuste. → Brazo de desembrague: El brazo empuja de más: el embrague queda medio suelto, patina en las subidas y se quema.
-- **Aceite vencido**: Guía de cambio: Con aceite vencido se gasta la ventana de la guía de cambio. → Soporte del trinquete: El trinquete engancha a medias y se redondean sus uñas. → Palanca de tope: El tambor queda entre dos marchas y el tope no lo sostiene: se sale el cambio.
+- **Aceite vencido**: Guía de cambio: Con aceite vencido se gasta la ventana de la guía de cambio. → Soporte del trinquete: El trinquete engancha a medias y se redondean sus uñas. → Palanca de tope: El tambor queda a medio paso; el tope lo empuja al hueco más cercano y la marcha se sale o cae en neutro.
 
 ## Cuándo
 - Aceite del motor (también lubrica el mecanismo del cambio): A los 1.000 km y luego cada 2.000 km. También lubrica la caja. · Manual del propietario Yamaha Crypton FI (T115FL-5, códigos BF2), copia entregada por el usuario, cuadro de mantenimiento (cap. 7; columnas 1.000 km o 1 mes, 3.000 o 4, 5.000 o 7, 7.000 o 10, 9.000 o 13; después se repite el ciclo cada 2.000 km), fila 20 'Aceite de motor: cambiar. En los primeros 1000 km y cada 2000 km'; consultado el 14-nov-2026 Seguro

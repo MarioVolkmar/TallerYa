@@ -1,0 +1,452 @@
+<!-- json bbb67d1dce6c -->
+# Revisión rápida · nmax-fig20
+
+Asiento y baúl · Yamaha NMAX 155 · catálogo nmax-bbe4 fig. 20 · página `motor/nmax-fig20.html`
+
+Guía: `informes_noche/piloto-esquema/guia-revision-rapida.md`. Hallazgos: máximo 12, graves primero, en el formato de `aplicar_hallazgos.py`.
+
+## Lo que ya midió la máquina (no lo repitas)
+- Validador: 0 errores, 1 avisos.
+  - aviso: armado transparente: 33·33 y 20·20 muy juntos (1.1 px de radio); solo se ven al tocar la pieza
+- Medición: Bloqueantes: ninguno · Medible APRUEBA · Notas estimadas (criterios medibles): 6: 5 · 8: 5.0 · 9: 4.3 · 10: 5.0 · 11: 4.7 · 12: 4.8  → promedio 4.8
+
+## Catálogo (ref · nombre en la lámina · cantidad · código)
+- 1 Asiento ×1 · 2 Forro del asiento ×1 · 3 Tacos del asiento ×2 · 4 Taco del centro del asiento ×1 · 5 Empaque del asiento ×1 · 6 Tuercas del asiento ×3 · 7 Baúl ×1 · 8 Cauchos de los tornillos del baúl ×2 · 9 Tornillos del baúl ×4 · 10 Tuercas de resorte del baúl ×4 · 11 Tapón del baúl ×1 · 12 Bisagra del asiento ×1 · 13 Grapa del cable del botón ×1 · 14 Gancho del portacascos ×1 · 15 Resortes de la bisagra ×2 · 16 Pasador de la bisagra ×1 · 17 Grapa del pasador ×1 · 18 Soporte de la batería ×1 · 19 Mangueras de drenaje del baúl ×2 · 20 Tornillos del soporte de la batería ×2 · 21 Cable del botón del asiento ×1 · 22 Cerradura del asiento ×1 · 23 Tornillos de la cerradura ×2 · 24 Tope del asiento ×1 · 25 Tapa de la cerradura ×1 · 26 Remaches de la tapa de la cerradura ×2 · 27 Asidero ×1 · 28 Pernos del asidero ×4 · 29 Arandelas del asidero ×4 · 30 Collares delgados del asidero ×2 · 31 Collares gruesos del asidero ×2 · 32 Cauchos del asidero ×4 · 33 Tapa de la batería ×1 · 34 Tornillos de la tapa de la batería ×2 · 35 Faldón ×1 · 36 Remaches del faldón ×3 · 37 Bandeja de las herramientas ×1 · 38 Tornillo de la bandeja de las herramientas ×1 · 39 Guaya de emergencia del asiento ×1 · 40 Llave de bujía ×1 · 41 Destornillador del juego de herramientas ×1 · 42 Calcomanía de las llantas ×1
+
+## Grupos (nombre (id); tornillería aparte)
+- **Herramientas** [herramientas]: Bandeja de las herramientas (37), Llave de bujía (40), Destornillador del juego de herramientas (41), Calcomanía de las llantas (42) · Tornillo de la bandeja de las herramientas (38)
+- **Tapa y soporte de la batería** [bateria]: Tapa de la batería (33), Soporte de la batería (18) · Tornillos de la tapa de la batería (34) · Tornillos del soporte de la batería (20)
+- **Asidero** [asidero]: Asidero (27) · Pernos del asidero (28) · Arandelas del asidero (29) · Collares delgados del asidero (30) · Collares gruesos del asidero (31) · Cauchos del asidero (32)
+- **Asiento** [asiento]: Asiento (1), Forro del asiento (2), Tacos del asiento (3), Taco del centro del asiento (4), Empaque del asiento (5) · Tuercas del asiento (6)
+- **Bisagra y portacascos** [bisagra]: Bisagra del asiento (12), Gancho del portacascos (14), Resortes de la bisagra (15), Pasador de la bisagra (16) · Grapa del pasador (17)
+- **Cerradura y cables del seguro** [cerradura]: Cerradura del asiento (22), Tope del asiento (24), Tapa de la cerradura (25), Cable del botón del asiento (21), Guaya de emergencia del asiento (39) · Tornillos de la cerradura (23) · Remaches de la tapa de la cerradura (26) · Grapa del cable del botón (13)
+- **Baúl** [baul]: Baúl (7), Cauchos de los tornillos del baúl (8), Tapón del baúl (11), Mangueras de drenaje del baúl (19), Faldón (35) · Tornillos del baúl (9) · Tuercas de resorte del baúl (10) · Remaches del faldón (36)
+
+## Desarme
+1. Herramientas. Abre el asiento: contacto en «OPEN» y pulsa el botón del asiento (o la llave mecánica, pág. 6-17). Quita el tornillo (38) de la bandeja (37) y saca la llave de bujía (40) y el destornillador (41). Ahí ves la calcomanía (42) de las llantas.
+2. Batería. Contacto apagado. Quita los tornillos (34) y la tapa (33), luego los tornillos (20) y el soporte (18). Suelta el negativo (−) y luego el positivo; saca la batería. Sin ella no cierres el asiento: solo abriría con la llave mecánica. Al armar: positivo primero.
+3. Asidero. Con el asiento abierto, quita los cuatro pernos (28) con sus arandelas (29) y saca el asidero (27); guarda en su orden los collares delgados (30), los gruesos (31) y los cauchos (32). Al armar: 17 N·m (pág. 9-33).
+4. Asiento. Sostén el asiento (1) abierto, quita las tres tuercas (6) de la bisagra y levántalo. Mira el empaque (5) y los tacos (3). Al armar: que cierre parejo y trabe al primer empujón.
+5. Bisagra (taller). Sujeta la bisagra: sin asiento, los resortes la cierran de golpe. Desengancha los resortes (15) con un alicate; quita el portacascos (14), la grapa (17) y el pasador (16), y saca la bisagra (12). Al armar: pasador con grasa.
+6. Cerradura (taller). Empuja el centro de los remaches (26) y saca la tapa (25). Suelta la grapa (13), el cable del botón (21) y la guaya de emergencia (39); quita los tornillos (23) y saca la cerradura (22) y el tope (24). Al armar: prueba el botón y la llave mecánica antes de cerrar.
+7. Baúl (taller). Sin asiento, batería, asidero ni cerradura: quita los cuatro tornillos (9) de sus tuercas de resorte (10) y los dos cauchos (8) de adelante; saca el baúl (7) sin pellizcar cables. Debajo: drenajes (19), tapón (11) y faldón (35) con remaches (36).
+
+## Fichas (todos los campos; «(heredado)» = igual que en la hermana, ya revisado; «— falta» = vacío; aprox. = sin fuente)
+- **1 · Asiento** · cambia · taller · DOUBLE SEAT ASSY · 1 pieza · aprox.: sirve, sintomas, fallas, porque, que
+  - que: El asiento doble, con su base dura; con él vienen el forro (2), los tacos (3), el taco del centro (4) y el empaque (5).
+  - sirve: Te sienta a ti y al pasajero y tapa el baúl (7): adelante gira en la bisagra (12) y atrás lo traba la cerradura (22).
+  - porque: Base partida o gancho torcido: asiento nuevo (trae forro, tacos y empaque). Si solo se rajó el forro, cambia el forro.
+  - cuando: Antes de andar: comprueba que quedó bien trabado (pág. 6-17).
+  - fallas: golpe: Cerrarlo de un golpe con algo atravesado tuerce la base o su gancho.; edad: El sol cuartea el forro y el agua llega a la espuma.
+  - sintomas: Asiento flojo que suena en los huecos.; No traba al cerrarlo.; Entra agua al baúl.
+  - arrastra: Asiento sin trabar → se abre andando → lo del baúl se cae o te desequilibra.
+  - conecta: 2, 3, 5, 6, 12, 22 · efectos: 0
+- **2 · Forro del asiento** · cambia · taller · SEAT COVER COMP. · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: El tapizado que cubre la espuma del asiento (1).
+  - sirve: Protege la espuma del agua y del sol.
+  - porque: Rajado, cámbialo pronto, antes de que el agua pudra la espuma.
+  - cuando: Lávalo con agua y jabón suave; si puedes, parquea a la sombra.
+  - fallas: edad: El sol lo cuartea.; maluso: Lo que llevas en el bolsillo de atrás lo raja.
+  - sintomas: Forro rajado o descosido.; Espuma mojada que tarda en secar.
+  - arrastra: Forro rajado → entra agua a la espuma → se pudre y huele.
+  - conecta: 1 · efectos: 0
+- **3 · Tacos del asiento** · cambia · facil · PAD, SEAT · 2 piezas · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: Los dos tacos de caucho bajo la base del asiento (1).
+  - sirve: Apoyan el asiento cerrado sobre el borde del baúl (7) sin ruido.
+  - porque: Perdido, nuevo: es barato.
+  - cuando: Cuando el asiento suene al pasar huecos.
+  - fallas: edad: Se endurecen o se caen.
+  - sintomas: El asiento suena o vibra cerrado.
+  - arrastra: Taco perdido → la base golpea el baúl → suena y se raja.
+  - conecta: 1, 7 · efectos: 0
+- **4 · Taco del centro del asiento** · cambia · facil · PAD, SEAT · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: El taco de caucho del centro, bajo la base del asiento (1) (otro código que los tacos (3) de los lados).
+  - sirve: Apoya el centro del asiento sobre el baúl (7) para que no se hunda.
+  - porque: Perdido, nuevo: es barato.
+  - cuando: Cuando el asiento suene al pasar huecos.
+  - fallas: edad: Se aplasta o se cae.
+  - sintomas: El asiento se hunde o suena en el centro.
+  - arrastra: Taco perdido → la base se apoya en el baúl → suena y se raja.
+  - conecta: 1, 3 · efectos: 0
+- **5 · Empaque del asiento** · cambia · facil · SEAL · 1 pieza · aprox.: sirve, sintomas, fallas, porque, que
+  - que: El caucho que rodea por debajo la base del asiento (1) y cierra contra el borde del baúl (7).
+  - sirve: No deja entrar agua ni polvo al baúl.
+  - porque: Despegado o cortado, nuevo.
+  - cuando: Cuando encuentres agua en el baúl; al lavar, no le apuntes con presión: el baúl puede mojarse (pág. 6-19).
+  - fallas: edad: Se reseca y se despega.; maluso: El chorro a presión al lavar lo levanta.
+  - sintomas: Agua en el baúl después de llover o lavar.; Polvo adentro.
+  - arrastra: Empaque despegado → entra agua → se moja lo guardado.
+  - conecta: 1, 7 · efectos: 0
+- **6 · Tuercas del asiento** · reutiliza · taller · NUT, FLANGE · 3 piezas · aprox.: sirve, sintomas, fallas, porque, que
+  - que: Las tres tuercas con brida que unen la base del asiento (1) a la bisagra (12).
+  - sirve: Sujetan el asiento a la bisagra.
+  - porque: Sanas se vuelven a poner. Al armar: torque del manual de servicio, no a ojo.
+  - cuando: Cada 6.000 km o 6 meses: que el taller compruebe las fijaciones del chasis (fila 13, pág. 9-5).
+  - fallas: maluso: Apretadas de más rajan la base plástica.
+  - sintomas: Asiento flojo adelante.; Golpeteo al pasar huecos.
+  - arrastra: Tuerca floja → el asiento baila → la bisagra se raja.
+  - conecta: 1, 12 · efectos: 0
+- **7 · Baúl** · cambia · taller · BOX 1 · 1 pieza · aprox.: sintomas, fallas, porque
+  - que: El baúl plástico bajo el asiento (1), con el espacio de la batería adelante. Algunos cascos no caben (pág. 6-18).
+  - sirve: Guarda tus cosas, hasta 5 kg, y lleva la tapa de la batería (33), las herramientas (37) y la cerradura (22).
+  - porque: Rajado, nuevo: el agua llega a la batería y al arnés.
+  - cuando: No pases de 5 kg; no guardes nada inflamable ni sensible al calor: se calienta con el sol y el motor (pág. 6-19).
+  - fallas: maluso: Más de 5 kg o cosas pesadas sueltas rajan el fondo.; golpe: Una caída lo raja por los tornillos.
+  - sintomas: Agua en el fondo.; Baúl rajado o que suena.; Lo guardado sale caliente.
+  - arrastra: Más de 5 kg → el fondo se raja → entra agua y polvo.
+  - conecta: 1, 9, 19, 33, 37, 35 · efectos: 0
+- **8 · Cauchos de los tornillos del baúl** · reutiliza · taller · DAMPER, PLATE · 2 piezas · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: Las dos placas de caucho bajo los tornillos (9) de adelante del baúl (7).
+  - sirve: Aíslan el baúl para que no vibre.
+  - porque: Sanas se vuelven a poner; aplastadas, nuevas.
+  - cuando: Cuando saques el baúl.
+  - fallas: edad: Se aplastan.
+  - sintomas: Baúl que suena adelante.
+  - arrastra: Caucho aplastado → el baúl vibra → se raja por el tornillo.
+  - conecta: 9, 7 · efectos: 0
+- **9 · Tornillos del baúl** · reutiliza · taller · BOLT · 4 piezas · aprox.: sirve, sintomas, fallas, porque, que
+  - que: Los cuatro tornillos del borde del baúl (7).
+  - sirve: Lo sujetan al chasis.
+  - porque: Sanos se vuelven a poner. Al armar: torque del manual de servicio, no a ojo.
+  - cuando: Cada 6.000 km o 6 meses: que el taller compruebe las fijaciones del chasis (fila 13, pág. 9-5).
+  - fallas: maluso: Apretados de más rajan el plástico.
+  - sintomas: Baúl que suena o se mueve.
+  - arrastra: Tornillo flojo → el baúl vibra → se raja.
+  - conecta: 7, 10, 8 · efectos: 0
+- **10 · Tuercas de resorte del baúl** · cambia · taller · NUT, SPRING · 4 piezas · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: Las cuatro grapas metálicas con rosca donde entran los tornillos del baúl (9).
+  - sirve: Reciben la rosca del tornillo sin una tuerca suelta.
+  - porque: Abierta, nueva: es barata.
+  - cuando: Cuando saques el baúl.
+  - fallas: maluso: Apretadas de más, se abren.
+  - sintomas: Tornillo que gira loco.
+  - arrastra: Grapa abierta → el tornillo no aprieta → el baúl vibra.
+  - conecta: 9 · efectos: 0
+- **11 · Tapón del baúl** · cambia · facil · PLUG, BLIND · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: El tapón de caucho que cierra un hueco del baúl (7).
+  - sirve: Tapa el hueco para que no entre agua ni polvo.
+  - porque: Perdido, nuevo: es barato.
+  - cuando: Cuando limpies el baúl.
+  - fallas: edad: Se reseca y se cae.
+  - sintomas: Polvo o agua por ese hueco.
+  - arrastra: Tapón perdido → entra barro → se ensucia lo guardado.
+  - conecta: 7 · efectos: 0
+- **12 · Bisagra del asiento** · cambia · taller · HINGE, SEAT · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: La bisagra de adelante del baúl (7) donde gira el asiento (1); la cruza el pasador (16) y la tiran los resortes (15).
+  - sirve: Deja girar el asiento y, con los resortes, lo sostiene abierto.
+  - porque: Torcida o rajada, nueva: el asiento ya no cierra parejo.
+  - cuando: Cuando el asiento no se quede abierto o tenga juego adelante.
+  - fallas: maluso: Apoyarse en el asiento abierto la tuerce.; edad: El hueco del pasador se gasta.
+  - sintomas: El asiento no se queda abierto y se te cae encima.; Juego o ruido adelante.
+  - arrastra: Bisagra torcida → el asiento no cierra parejo → la cerradura no traba.
+  - conecta: 1, 6, 14, 15, 16 · efectos: 0
+- **13 · Grapa del cable del botón** · cambia · taller · CLIP · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: La grapa que sujeta el cable del botón (21) en su recorrido.
+  - sirve: Lo guía sin que roce ni se enrede.
+  - porque: Partida, nueva: es barata.
+  - cuando: Cuando saques la cerradura.
+  - fallas: edad: El plástico se quiebra.
+  - sintomas: Cable suelto que roza.
+  - arrastra: Grapa partida → el cable roza → se pela y se traba.
+  - conecta: 21 · efectos: 0
+- **14 · Gancho del portacascos** · cambia · taller · HOOK, STRING · 1 pieza · aprox.: sintomas, fallas, que
+  - que: El gancho bajo el asiento (1), junto a la bisagra (12), donde cuelgas la correa del casco (el catálogo lo llama «gancho de cuerda»).
+  - sirve: Deja el casco asegurado: cuelgas la correa en el gancho y cierras bien el asiento (pág. 6-17).
+  - porque: Doblado, nuevo. Nunca andes con el casco colgado del portacascos: puede golpear algo y hacerte perder el control (pág. 6-17).
+  - cuando: Para dejar el casco: abre el asiento, cuelga la correa y cierra bien; quítalo antes de andar (pág. 6-17).
+  - fallas: maluso: Andar con el casco colgado lo dobla y es peligroso.
+  - sintomas: El casco se suelta al cerrar el asiento.; Gancho doblado o flojo.
+  - arrastra: Casco colgado andando → golpea la llanta o el piso → pierdes el control.
+  - conecta: 12, 1 · efectos: 0
+- **15 · Resortes de la bisagra** · cambia · taller · SPRING, TENSION · 2 piezas · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: Los dos resortes de tensión de la bisagra (12).
+  - sirve: Te ayudan a levantar el asiento y lo sostienen abierto.
+  - porque: Flojos o estirados, los dos nuevos a la vez.
+  - cuando: Cuando el asiento no se quede abierto.
+  - fallas: edad: Pierden fuerza.; maluso: Estirados de más al desengancharlos.
+  - sintomas: El asiento no se queda abierto y se cae.; Cuesta levantarlo.
+  - arrastra: Resorte flojo → el asiento se cierra solo → te golpea la mano o la cabeza.
+  - conecta: 12, 16 · efectos: 0
+- **16 · Pasador de la bisagra** · reutiliza · taller · PIN, SEAT FITTING · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: El pasador que cruza la bisagra (12): el eje donde gira el asiento.
+  - sirve: Une la bisagra al baúl y la deja girar.
+  - porque: Sano se vuelve a poner con un poco de grasa; gastado, nuevo.
+  - cuando: Cuando saques la bisagra.
+  - fallas: edad: Se gasta y queda con juego.; suciedad: Seco y con polvo, chilla.
+  - sintomas: Juego o chillido al abrir el asiento.
+  - arrastra: Pasador gastado → la bisagra baila → el asiento cierra torcido.
+  - conecta: 12, 17 · efectos: 0
+- **17 · Grapa del pasador** · cambia · taller · CLIP · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: El seguro que traba el pasador (16) en la bisagra (12).
+  - sirve: Impide que el pasador se salga.
+  - porque: Deformada, nueva: es barata.
+  - cuando: Cuando saques la bisagra.
+  - fallas: maluso: Se abre al sacarla.
+  - sintomas: Pasador que se corre de lado.
+  - arrastra: Grapa perdida → el pasador se sale → el asiento queda suelto adelante.
+  - conecta: 16 · efectos: 0
+- **18 · Soporte de la batería** · reutiliza · taller · SUPT. ,BATTERY · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: La platina que sujeta la batería en su espacio, bajo la tapa (33).
+  - sirve: No deja que la batería salte en los huecos.
+  - porque: Sano se vuelve a poner siempre.
+  - cuando: Cada vez que saques la batería.
+  - fallas: maluso: No volver a ponerlo al cambiar la batería.
+  - sintomas: Batería que suena.; La moto se apaga en un hueco (borne flojo).
+  - arrastra: Sin soporte → la batería salta → el borne se afloja → la moto se apaga andando.
+  - conecta: 20, 33 · efectos: 0
+- **19 · Mangueras de drenaje del baúl** · cambia · taller · HOSE 3 · 2 piezas · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: Las dos mangueras que salen del fondo del baúl (7).
+  - sirve: Sacan el agua que entra al baúl al lavar la moto o con lluvia.
+  - porque: Tapadas, se soplan; rajadas, nuevas. Nunca las tapes.
+  - cuando: Cuando haya agua en el baúl: sóplalas.
+  - fallas: suciedad: Barro o insectos las tapan.
+  - sintomas: Agua estancada en el fondo del baúl.
+  - arrastra: Drenaje tapado → el agua se queda → se moja lo guardado.
+  - conecta: 7 · efectos: 0
+- **20 · Tornillos del soporte de la batería** · reutiliza · taller · BOLT, WITH WASHER · 2 piezas · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: Los dos tornillos con arandela del soporte de la batería (18).
+  - sirve: Aprietan el soporte.
+  - porque: Sanos se vuelven a poner.
+  - cuando: Cada vez que saques la batería.
+  - fallas: maluso: Perdidos al cambiar la batería.
+  - sintomas: Batería suelta.
+  - arrastra: Tornillo perdido → el soporte se suelta → la batería salta.
+  - conecta: 18 · efectos: 0
+- **21 · Cable del botón del asiento** · cambia · taller · CABLE, SEAT LOCK · 1 pieza · aprox.: sintomas, fallas, porque, cuando, que
+  - que: El cable que va del interruptor principal (el botón del asiento) a la cerradura del asiento (22), sujeto por una grapa (13).
+  - sirve: Con el interruptor en «OPEN», al pulsar el botón del asiento tira del seguro de la cerradura y suelta el asiento.
+  - porque: Estirado o trabado, nuevo; mientras, ábrelo con la llave mecánica (pág. 6-17).
+  - cuando: Cuando el botón no suelte el asiento.
+  - fallas: edad: Se estira o se oxida por dentro.; maluso: Pellizcado al poner el baúl.
+  - sintomas: Pulsas el botón del asiento y el asiento no se suelta.; Hay que pulsar varias veces.
+  - arrastra: Cable estirado → la cerradura no suelta → no llegas a la batería ni al baúl.
+  - conecta: 22, 13 · efectos: 0
+- **22 · Cerradura del asiento** · cambia · taller · SEAT LOCK ASSY · 1 pieza · aprox.: sirve, sintomas, fallas, porque, que
+  - que: El seguro atrás del baúl (7), bajo su tapa (25), que agarra el gancho de la cola del asiento (1).
+  - sirve: Traba el asiento cerrado; la sueltan el cable del botón (21) o la guaya de emergencia (39).
+  - porque: Trabada, se limpia y lleva un poco de lubricante seco; torcida, nueva.
+  - cuando: Antes de andar: comprueba que el asiento quedó trabado (pág. 6-17).
+  - fallas: suciedad: Polvo y óxido la traban.; maluso: Cerrar de un golpe con algo atravesado la tuerce.
+  - sintomas: El asiento no traba y salta en los huecos.; No abre ni con el botón ni con la llave mecánica.
+  - arrastra: Cerradura sucia → no agarra el gancho → el asiento se abre andando.
+  - conecta: 1, 21, 39, 23, 25 · efectos: 0
+- **23 · Tornillos de la cerradura** · reutiliza · taller · BOLT, FLANGE DEEP RECESS · 2 piezas · aprox.: sirve, sintomas, fallas, porque, que
+  - que: Los dos tornillos con brida y cabeza hueca de la cerradura (22).
+  - sirve: La sujetan firme.
+  - porque: Sanos se vuelven a poner. Al armar: torque del manual de servicio, no a ojo.
+  - cuando: Cada 6.000 km o 6 meses: que el taller compruebe las fijaciones del chasis (fila 13, pág. 9-5).
+  - fallas: maluso: Sin torque se aflojan con la vibración.
+  - sintomas: Cerradura floja: el asiento cierra torcido.
+  - arrastra: Tornillo flojo → la cerradura se corre → no traba.
+  - conecta: 22 · efectos: 0
+- **24 · Tope del asiento** · cambia · facil · STOPPER · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: El tope de caucho junto a la cerradura (22).
+  - sirve: Apoya la cola del asiento cerrado para que no golpee ni suene.
+  - porque: Perdido, nuevo: es barato.
+  - cuando: Cuando el asiento suene atrás.
+  - fallas: edad: Se endurece o se cae.
+  - sintomas: La cola del asiento suena en los huecos.
+  - arrastra: Tope perdido → el asiento golpea → la cerradura se gasta.
+  - conecta: 22, 1 · efectos: 0
+- **25 · Tapa de la cerradura** · reutiliza · taller · COVER, SEAT LOCK · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: La tapa plástica que cubre la cerradura (22), sujeta con dos remaches (26).
+  - sirve: La protege de golpes y de lo que guardes en el baúl.
+  - porque: Sana se vuelve a poner con remaches nuevos.
+  - cuando: Cuando saques la cerradura.
+  - fallas: maluso: Remaches arrancados sin empujar el centro.
+  - sintomas: Tapa suelta.; Cosas que traban la cerradura.
+  - arrastra: Tapa suelta → algo del baúl se mete en la cerradura → no abre.
+  - conecta: 26, 22 · efectos: 0
+- **26 · Remaches de la tapa de la cerradura** · cambia · taller · RIVET · 2 piezas · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: Los dos remaches de presión de la tapa de la cerradura (25).
+  - sirve: La sujetan sin tornillos.
+  - porque: Sácalos empujando primero el centro; partido, uno nuevo: es barato.
+  - cuando: Cuando saques la tapa.
+  - fallas: maluso: Sacados sin empujar el centro, se parten.
+  - sintomas: Tapa suelta.
+  - arrastra: Remache partido → la tapa se suelta → algo traba la cerradura.
+  - conecta: 25 · efectos: 0
+- **27 · Asidero** · reutiliza · facil · HANDLE, SEAT · 1 pieza · aprox.: sintomas, fallas, porque, que
+  - que: El asidero de atrás del asiento, donde se agarra el pasajero.
+  - sirve: Le sirve al pasajero para sujetarse con las dos manos.
+  - porque: Sano se vuelve a poner; rajado, nuevo. Pernos a 17 N·m.
+  - cuando: Al armar: pernos a 17 N·m (pág. 9-33). Cada 6.000 km o 6 meses: que el taller compruebe las fijaciones del chasis (fila 13, pág. 9-5).
+  - fallas: maluso: Levantar la moto de él para subirla a un andén lo afloja.; golpe: Una caída lo raya o lo parte.
+  - sintomas: Asidero flojo o que suena.; Grietas junto a los pernos.
+  - arrastra: Pernos flojos → el asidero se mueve → el pasajero pierde de dónde agarrarse.
+  - conecta: 28, 29, 30, 31, 32 · efectos: 0
+- **28 · Pernos del asidero** · reutiliza · facil · BOLT, FLANGE DEEP RECESS · 4 piezas · aprox.: sirve, sintomas, fallas, que
+  - que: Los cuatro pernos con brida y cabeza hueca del asidero (27).
+  - sirve: Unen el asidero al chasis.
+  - porque: Sanos se vuelven a poner a 17 N·m (pág. 9-33).
+  - cuando: Al armar: 17 N·m (pág. 9-33).
+  - fallas: maluso: Sin torque, se aflojan; de más, se barre la rosca.
+  - sintomas: Asidero flojo.
+  - arrastra: Perno flojo → el asidero se mueve → raja el plástico de alrededor.
+  - conecta: 27, 29 · efectos: 0
+- **29 · Arandelas del asidero** · reutiliza · facil · WASHER, PLATE · 4 piezas · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: Las cuatro arandelas planas bajo los pernos del asidero (28).
+  - sirve: Reparten el apriete sobre el asidero (27).
+  - porque: Sanas se vuelven a poner.
+  - cuando: Cuando saques el asidero.
+  - fallas: maluso: Olvidarlas al armar.
+  - sintomas: Marcas o grietas bajo la cabeza del perno.
+  - arrastra: Sin arandela → el perno se clava → raja el asidero.
+  - conecta: 28, 27 · efectos: 0
+- **30 · Collares delgados del asidero** · reutiliza · facil · COLLAR · 2 piezas · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: Los dos collares de acero más delgados que van con los pernos del asidero (28).
+  - sirve: Fijan la altura del asidero para que el apriete no aplaste los cauchos (32).
+  - porque: Sanos se vuelven a poner en el mismo lugar.
+  - cuando: Cuando saques el asidero: no los cambies con los gruesos (31).
+  - fallas: maluso: Cambiados de lugar con los gruesos.
+  - sintomas: Asidero que se hunde o baila.
+  - arrastra: Collar en otro lugar → el caucho se aplasta → el asidero vibra.
+  - conecta: 28, 31, 32 · efectos: 0
+- **31 · Collares gruesos del asidero** · reutiliza · facil · COLLAR · 2 piezas · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: Los dos collares de acero más gruesos que van con los pernos del asidero (28).
+  - sirve: Fijan la altura del asidero para que el apriete no aplaste los cauchos (32).
+  - porque: Sanos se vuelven a poner en el mismo lugar.
+  - cuando: Cuando saques el asidero: no los cambies con los delgados (30).
+  - fallas: maluso: Cambiados de lugar con los delgados.
+  - sintomas: Asidero que se hunde o baila.
+  - arrastra: Collar en otro lugar → el caucho se aplasta → el asidero vibra.
+  - conecta: 28, 30, 32 · efectos: 0
+- **32 · Cauchos del asidero** · cambia · facil · GROMMET · 4 piezas · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: Los cuatro cauchos donde se apoya el asidero (27).
+  - sirve: Lo aíslan del chasis y quitan la vibración.
+  - porque: Rajados, nuevos: son baratos.
+  - cuando: Cuando saques el asidero.
+  - fallas: edad: Se endurecen y se rajan.
+  - sintomas: Asidero que vibra o suena.
+  - arrastra: Caucho rajado → el asidero vibra → se aflojan los pernos.
+  - conecta: 27, 30, 31 · efectos: 0
+- **33 · Tapa de la batería** · reutiliza · facil · COVER, BATTERY · 1 pieza · aprox.: sirve, sintomas, fallas, porque
+  - que: La tapa plástica adelante en el baúl (7), con dos tornillos (34), que cubre la batería.
+  - sirve: Protege la batería y sus bornes de lo que guardes y del agua.
+  - porque: Sana se vuelve a poner; partida, nueva.
+  - cuando: Al revisar la batería: comprueba que sus cables estén apretados (pág. 9-28).
+  - fallas: maluso: Sin la tapa, algo de metal en el baúl puede tocar los bornes y hacer corto.
+  - sintomas: Tapa suelta.; Agua o sucio sobre los bornes.
+  - arrastra: Tapa suelta → algo metálico toca los bornes → corto y chispa.
+  - conecta: 34, 18, 7 · efectos: 0
+- **34 · Tornillos de la tapa de la batería** · reutiliza · facil · SCREW, TRUSS HEAD TAPPING · 2 piezas · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: Los dos tornillos de rosca para plástico de la tapa de la batería (33).
+  - sirve: La sujetan al baúl.
+  - porque: Sanos se vuelven a poner, sin forzar.
+  - cuando: Cuando revises la batería.
+  - fallas: maluso: Apretados de más barren el plástico.
+  - sintomas: Tapa suelta.
+  - arrastra: Tornillo barrido → la tapa vibra → se suelta.
+  - conecta: 33 · efectos: 0
+- **35 · Faldón** · cambia · taller · FLAP · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: La lámina de caucho bajo la cola del baúl (7), con tres remaches (36).
+  - sirve: Ataja el barro y el agua que lanza la llanta trasera hacia el baúl.
+  - porque: Rasgado, nuevo.
+  - cuando: Cuando laves la moto: míralo.
+  - fallas: golpe: Un andén o un hueco lo rasga.
+  - sintomas: Barro bajo el baúl y en la cola.
+  - arrastra: Faldón roto → el barro sube → ensucia el baúl y la cerradura.
+  - conecta: 36, 7 · efectos: 0
+- **36 · Remaches del faldón** · cambia · taller · RIVET · 3 piezas · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: Los tres remaches de presión del faldón (35).
+  - sirve: Lo sujetan al baúl sin tornillos.
+  - porque: Sácalos empujando primero el centro; partido, uno nuevo: es barato.
+  - cuando: Cuando saques el faldón.
+  - fallas: maluso: Sacados sin empujar el centro, se parten.
+  - sintomas: Faldón suelto que golpea.
+  - arrastra: Remache partido → el faldón golpea la llanta → se rasga.
+  - conecta: 35 · efectos: 0
+- **37 · Bandeja de las herramientas** · reutiliza · facil · COVER 2 · 1 pieza · aprox.: sintomas, fallas, porque, cuando, que
+  - que: La bandeja plástica dentro del baúl (7) (el catálogo dice «tapa 2») donde van la llave de bujía (40) y el destornillador (41), con un tornillo (38).
+  - sirve: Guarda el juego de herramientas de la moto en su sitio (pág. 9-1).
+  - porque: Sana se vuelve a poner; partida, nueva.
+  - cuando: Comprueba que las herramientas estén en su lugar antes de un viaje.
+  - fallas: maluso: Perder el tornillo deja la bandeja suelta.
+  - sintomas: Herramientas sueltas que suenan en el baúl.
+  - arrastra: Sin bandeja → las herramientas ruedan → rayan el baúl y se pierden.
+  - conecta: 38, 40, 41 · efectos: 0
+- **38 · Tornillo de la bandeja de las herramientas** · reutiliza · facil · BOLT, HEXAGON SOCKET BUTTON · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: El tornillo Allen de cabeza redonda de la bandeja (37).
+  - sirve: La sujeta al baúl.
+  - porque: Sano se vuelve a poner, sin forzar.
+  - cuando: Cuando saques las herramientas.
+  - fallas: maluso: Apretado de más barre el plástico.
+  - sintomas: Bandeja suelta.
+  - arrastra: Tornillo perdido → la bandeja se suelta → las herramientas se pierden.
+  - conecta: 37 · efectos: 0
+- **39 · Guaya de emergencia del asiento** · cambia · taller · WIRE, SEAT LOCK 2 · 1 pieza · aprox.: sintomas, fallas, porque, que
+  - que: La guaya que va de la cerradura de emergencia (fig. 15), bajo el guardabarros, a la cerradura del asiento (22).
+  - sirve: Con la batería descargada, la llave mecánica tira de ella y abre el asiento para llegar a la batería.
+  - porque: Trabada o rota, nueva: sin ella no hay cómo abrir con la batería descargada.
+  - cuando: Después de usar la llave mecánica, vuelve a poner la tapa de la bocallave (pág. 6-17). Prueba esa apertura de vez en cuando.
+  - fallas: edad: El barro la oxida y se traba.; maluso: Desconectada al trabajar atrás.
+  - sintomas: La llave mecánica gira y el asiento no abre.
+  - arrastra: Guaya oxidada → la llave no abre → con la batería descargada no llegas a ella.
+  - conecta: 22 · efectos: 0
+- **40 · Llave de bujía** · cambia · facil · BOX, SPARK PLUG · 1 pieza · aprox.: sirve, sintomas, fallas, porque, que
+  - que: La llave de tubo del juego de herramientas (el catálogo dice «caja de bujía»).
+  - sirve: Saca y pone la bujía; la giras con el destornillador (41) metido de través.
+  - porque: Redondeada, nueva.
+  - cuando: Bujía: luz de 0,8–0,9 mm y 13 N·m al ponerla (pág. 9-11).
+  - fallas: maluso: Girar torcido redondea el tubo o parte la porcelana de la bujía.
+  - sintomas: El tubo resbala en la bujía.
+  - arrastra: Tubo torcido → se parte la porcelana → la bujía falla.
+  - conecta: 41, 37 · efectos: 0
+- **41 · Destornillador del juego de herramientas** · cambia · facil · DRIVER · 1 pieza · aprox.: sirve, sintomas, fallas, porque, cuando, que
+  - que: El destornillador del juego de herramientas (el catálogo dice «driver»).
+  - sirve: Para tornillos de la moto y, metido en la llave de bujía (40), de palanca para girarla.
+  - porque: Gastado o doblado, nuevo.
+  - cuando: Antes de un viaje: que esté en la bandeja.
+  - fallas: maluso: Usarlo de palanca en otras cosas lo dobla.
+  - sintomas: Punta gastada que resbala.
+  - arrastra: Punta gastada → barre las cabezas de los tornillos → no salen.
+  - conecta: 40, 37 · efectos: 0
+- **42 · Calcomanía de las llantas** · cambia · facil · LABEL, TIRE · 1 pieza · aprox.: sintomas, fallas, porque, que
+  - que: La calcomanía con la presión de las llantas, bajo el asiento (1), en el baúl (7).
+  - sirve: Te recuerda la presión en frío: 150 kPa (22 psi) adelante y 250 kPa (36 psi) atrás.
+  - porque: Borrada, nueva: es barata.
+  - cuando: Antes de cada uso: revisa la presión con las llantas frías (pág. 9-20).
+  - fallas: edad: El calor del baúl la despega.
+  - sintomas: Calcomanía borrada o despegada.
+  - arrastra: Calcomanía borrada → presión a ojo → la llanta se gasta y la moto se va de lado.
+  - conecta: 7 · efectos: 0
+
+## Cómo funciona
+1. 1 · Cerrado. La cerradura (22) agarra el gancho de la cola del asiento (1) y el empaque (5) cierra el baúl (7): no entra agua y nadie lo abre sin la llave.
+2. 2 · Botón del asiento. Con el interruptor en «OPEN», pulsas el botón del asiento: el cable del botón (21) tira del seguro y la cerradura suelta el gancho (págs. 3-9 y 6-17).
+3. 3 · Abrir. Levantas la cola del asiento: gira en la bisagra (12) y los resortes (15) lo sostienen abierto. No te apoyes en él: la bisagra se tuerce.
+4. 4 · Sin batería. Con la batería descargada el botón no sirve: la llave mecánica en la cerradura de emergencia tira de la guaya (39) y abre igual (pág. 6-17).
+5. 5 · Cerrar. Hasta 5 kg en el baúl y nada inflamable (pág. 6-19). Empuja la cola hacia abajo hasta que encaje y comprueba que quedó trabado antes de andar. No dejes la moto sola con el asiento abierto (pág. 6-18).
+
+## Si falla
+- **Empaque reseco**: Empaque del asiento: El caucho del asiento se reseca y se despega del borde. → Baúl: Al lavar o con lluvia entra agua al baúl y se moja lo guardado. → Tapa de la batería: El agua se mete bajo la tapa de la batería y sulfata los bornes: la moto prende mal.
+- **Cable del botón estirado**: Cable del botón del asiento: El cable se estira o se oxida por dentro. → Cerradura del asiento: Pulsas el botón del asiento y la cerradura no suelta el asiento. → Guaya de emergencia del asiento: Toca abrir con la llave mecánica; si la guaya también está trabada, no llegas a la batería.
+- **Asiento sin trabar**: Tope del asiento: Algo quedó atravesado o el tope está corrido, y el asiento no baja del todo. → Cerradura del asiento: La cerradura no agarra el gancho de la cola. → Asiento: El asiento se abre andando: lo guardado se cae y te distrae.
+
+## Cuándo
+- Asiento trabado: Antes de andar: empuja la cola hasta que encaje y comprueba que quedó sujeto. · manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), pág. 6-17 Seguro
+- Carga del baúl: Hasta 5 kg; nada inflamable ni sensible al calor; lo húmedo, en bolsa. · manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), pág. 6-19 Seguro
+- Pernos del asidero: Al armar: 17 N·m. · manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), pág. 9-33 Seguro
+- Presión de las llantas (calcomanía): Antes de cada uso, en frío: 150 kPa adelante y 250 kPa atrás. · manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), pág. 9-20 Seguro
+- Cables de la batería: Comprobar que estén apretados cuando abras la tapa. · manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), pág. 9-28 Seguro
+- Fijaciones del chasis: comprobar: Cada 6.000 km o 6 meses, en el concesionario: baúl, asidero y cerradura incluidos. · manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), fila 13 (pág. 9-5) Seguro
+
+## Fuentes y certezas
+- Seguro: Números, nombres, cantidades y códigos: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 20 «Seat».
+- Seguro: Apertura con «OPEN» y el botón del asiento o con la llave mecánica, cierre y comprobación antes de andar (págs. 3-9 y 6-17); baúl de 5 kg máximo, calor y humedad (págs. 6-18 y 6-19); asidero y sus pernos a 17 N·m (págs. 9-32 y 9-33); agarre del pasajero (pág. 1-2); herramientas (pág. 9-1) y bujía (pág. 9-11); presión de las llantas (pág. 9-20); batería bajo el asiento (págs. 9-28 y 9-29); fijaciones cada 6.000 km o 6 meses (fila 13, pág. 9-5): manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4).
+- Aprox.: Dibujo simplificado, de lado izquierdo y un poco desde arriba, con el asiento abierto (el plano lo muestra desarmado de tres cuartos).
+- Aprox.: Recorrido de los dos cables del seguro, lugar de la cerradura, del tope, de la calcomanía y de la bandeja de las herramientas: deducidos del plano.
+- Aprox.: Que el gancho 14 («gancho de cuerda») sea el portacascos; función de las mangueras 19 (drenaje), la tapa 37 (bandeja de las herramientas), los collares 30/31 y el faldón 35: deducida del plano y del nombre.
+- Aprox.: Orden del desarme (batería, asidero, asiento, bisagra, cerradura y baúl): práctica de taller; no hay manual de servicio de la NMAX en la carpeta.
+- Aprox.: Fallas, síntomas y decisiones: práctica de taller.
+
+## Páginas del manual que aplican (para la mecánica: lee solo estas)
+- `yamaha-nmax-155-2022-B6Y4-manual-propietario.pdf` (manual de propietario, sin torques de chasis ni motor; 112 págs.): págs. del PDF contando desde 1 (Read pages=N; en pymupdf, d[N-1]) 57 (impresa 7-3, 4 piezas), 89 (impresa 9-28, 3 piezas), 93 (impresa 9-32, 4 piezas), 94 (impresa 9-33, 4 piezas), 109 (impresa 13-1, 4 piezas), 110 (impresa 13-2, 3 piezas)
+  claves buscadas: arandelas, asidero, asiento, bandeja, batería, bisagra, cable, calcomanía, cauchos, centro, cerradura, collares, destornillador, empaque, faldón, forro, gancho, grapa, guaya, llave, mangueras, pasador, pernos, remaches, resortes, soporte, tacos, tapón, tornillo, tornillos, tuercas · para más: `buscar_manual.py nmax-bbe4 "palabra,otra" --paginas N-M`
+
+## Pendientes de la creadora
+- Torques del asiento, la bisagra, la cerradura y los tornillos del baúl: no hay manual de servicio de la NMAX (el del asidero, 17 N·m, sí está).
+- Confirmar con una foto el lugar del portacascos 14 y dónde van los tacos 3/4 y si las mangueras 19 son drenajes del baúl.
+- Recorrido del cable del botón 21 hasta el interruptor principal y qué hay que quitar adelante para cambiarlo.
+- «Cuándo» sin tarea en garaje/intervalos (asiento, baúl, asidero): filas tomadas del manual del propietario.
+- 3D: ninguno (las piezas se entienden en el dibujo).

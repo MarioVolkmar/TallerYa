@@ -16,11 +16,12 @@ class FichasMantenimientoTests(TestCase):
         linea, tareas = self.tareas("NKD 125")
         _, otras = self.tareas("TT 125 DS")
         self.assertEqual(set(tareas), set(otras))
-        self.assertEqual(tareas["aceite"]["texto"], "Cada 2.500 km o cada 4 meses")  # el general, sin inventar
-        self.assertTrue(tareas["bujia"]["fila_aprox"])
+        self.assertEqual(tareas["kit-arrastre"]["texto"], "Cada 18.000 km")  # el manual no lo da: el general, sin inventar
+        self.assertFalse(tareas["bujia"]["fila_aprox"])  # manual de garantías AKT
+        self.assertTrue(tareas["cadena-lubricar"]["fila_aprox"])
         self.assertEqual(tareas["cadena-lubricar"]["km"], 500)  # el manual manda
         r = self.client.get(reverse("garaje:moto_publica", args=[slugify(str(linea))]))
-        self.assertEqual(r.content.decode().count('class="km-aprox"'), len(tareas))
+        self.assertEqual(r.content.decode().count('class="km-aprox"'), sum(t["fila_aprox"] for t in tareas.values()))
         self.assertNotContains(r, "Plazos aproximados")
         self.assertEqual(self.client.get(tareas["bujia"]["url"]).status_code, 200)
 

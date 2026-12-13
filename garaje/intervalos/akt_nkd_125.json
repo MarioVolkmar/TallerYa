@@ -2,12 +2,11 @@
   "linea": "AKT NKD 125",
   "tareas": {
     "aceite": {
-      "km": null,
+      "km": 2000,
       "dias": null,
-      "fuente": "Manual del propietario AKT NKD 125 (escaneado, sin cuadro de intervalos por km), copia entregada por el usuario; lectura del Auditor mecánico; consultado el 14-nov-2026",
-      "aproximado": true,
-      "especificacion": "SAE 20W-50, JASO MA2, API SN",
-      "notas": ""
+      "fuente": "Manual de usuario AKT NKD 125 CBS, 'Aceite de motor 4T', p. 41 (cada 2.000 a 2.500 km), y Manual de garantías AKT (oficial, general para motos AKT), cupones de revisión, PDF pp. 16-34, fila 'Aceite motor': cambiar en cada revisión (cada 2.500 km); consultado el 13-dic-2026",
+      "aproximado": false,
+      "especificacion": "SAE 20W-50, JASO MA2, API SN"
     },
     "cadena-lubricar": {
       "km": 500,
@@ -15,6 +14,68 @@
       "fuente": "Manual del propietario AKT NKD 125 (escaneado, sin cuadro de intervalos por km), copia entregada por el usuario; lectura del Auditor mecánico; consultado el 14-nov-2026",
       "aproximado": true,
       "notas": ""
+    },
+    "bujia": {
+      "km": 10500,
+      "dias": null,
+      "fuente": "Manual de usuario AKT NKD 125 CBS, desprendibles pp. 65-83, y Manual de garantías AKT (oficial, general para motos AKT), cupones de revisión, PDF pp. 16-34, fila 'Bujía': cambiar en las revisiones de 10.500 y 23.000 km; consultado el 13-dic-2026",
+      "aproximado": false
+    },
+    "valvulas": {
+      "km": 2500,
+      "dias": null,
+      "fuente": "Manual de usuario AKT NKD 125 CBS, desprendibles pp. 65-83, y Manual de garantías AKT (oficial, general para motos AKT), cupones de revisión, PDF pp. 16-34, fila 'Holgura de válvulas': verificar y ajustar en cada revisión (cada 2.500 km); consultado el 13-dic-2026",
+      "aproximado": false,
+      "especificacion": "Revisar y ajustar en frío, en taller"
+    },
+    "pastillas-del": {
+      "km": 2500,
+      "dias": null,
+      "fuente": "Manual de usuario AKT NKD 125 CBS, desprendibles pp. 65-83, y Manual de garantías AKT (oficial, general para motos AKT), cupones de revisión, PDF pp. 16-34, fila 'Freno delantero': limpiar y ajustar en cada revisión (cada 2.500 km); consultado el 13-dic-2026",
+      "aproximado": false,
+      "notas": "Es revisión: se cambian según el desgaste."
+    },
+    "bandas-tras": {
+      "km": 2500,
+      "dias": null,
+      "fuente": "Manual de usuario AKT NKD 125 CBS, desprendibles pp. 65-83, y Manual de garantías AKT (oficial, general para motos AKT), cupones de revisión, PDF pp. 16-34, fila 'Freno trasero': limpiar y ajustar en cada revisión (cada 2.500 km); consultado el 13-dic-2026",
+      "aproximado": false,
+      "notas": "Es revisión: se cambian según el desgaste."
+    },
+    "suspension-del": {
+      "km": 13000,
+      "dias": null,
+      "fuente": "Manual de usuario AKT NKD 125 CBS, cuadro de revisiones AKT, desprendibles pp. 65-83 (marcas leídas por el color de cada celda), fila 'Aceite de suspensión': cambiar en la revisión de 13.000 km; consultado el 12-dic-2026",
+      "aproximado": false
+    },
+    "suspension-tras": {
+      "km": 2500,
+      "dias": null,
+      "fuente": "Manual de usuario AKT NKD 125 CBS, desprendibles pp. 65-83, y Manual de garantías AKT (oficial, general para motos AKT), cupones de revisión, PDF pp. 16-34, fila 'Suspensión trasera': verificar y ajustar en cada revisión (cada 2.500 km); consultado el 13-dic-2026",
+      "aproximado": false
+    },
+    "bateria": {
+      "km": 2500,
+      "dias": null,
+      "fuente": "Manual de usuario AKT NKD 125 CBS, desprendibles pp. 65-83, y Manual de garantías AKT (oficial, general para motos AKT), cupones de revisión, PDF pp. 16-34, fila 'Batería': verificar y ajustar en cada revisión (cada 2.500 km); consultado el 13-dic-2026",
+      "aproximado": false
+    },
+    "liquido-frenos": {
+      "km": 13000,
+      "dias": 365,
+      "fuente": "Manual de usuario AKT NKD 125 CBS, 'Freno delantero', p. 24 (cada año), y Manual de garantías AKT (oficial, general para motos AKT), cupones de revisión, PDF pp. 16-34, fila 'Líquido de frenos': cambiar en la revisión de 13.000 km; consultado el 13-dic-2026",
+      "aproximado": false,
+      "especificacion": "DOT 3 o DOT 4"
+    },
+    "filtro-aire": {
+      "km": 2500,
+      "dias": null,
+      "fuente": "Manual de usuario AKT NKD 125 CBS, desprendibles pp. 65-83, y Manual de garantías AKT (oficial, general para motos AKT), cupones de revisión, PDF pp. 16-34, fila 'Filtro de aire': limpiar en cada revisión; consultado el 13-dic-2026",
+      "aproximado": false,
+      "notas": "Es revisión: el filtro es de espuma y se lava; el cuadro de la NKD marca cambiarlo a los 20.500 km."
     }
+  },
+  "sin_dato": {
+    "kit-arrastre": "No está en el manual (manual de usuario NKD 125 CBS): solo manda revisar cadena y piñones; no fija cambio del kit."
   }
 }

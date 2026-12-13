@@ -26,19 +26,18 @@
     },
     "valvulas": {
       "km": 3000,
-      "dias": null,
-      "fuente": "Manual del propietario Hero Eco Deluxe (español), copia entregada por el usuario, sección de mantenimiento periódico (revisar la holgura en cada servicio); consultado el 14-nov-2026",
-      "aproximado": true,
+      "dias": 90,
+      "fuente": "Manual del propietario Hero Eco Deluxe, Colombia (Hero Motos), 'Programa de mantenimiento', fila 'Válvulas' (inspeccionar y ajustar en cada servicio), p. 25 (numeración impresa); consultado el 13-dic-2026",
+      "aproximado": false,
       "especificacion": "Revisar y ajustar en frío, en taller",
-      "notas": "El manual dice 'en cada servicio'; los servicios son cada 3.000 km aproximadamente."
+      "notas": "Se revisan y ajustan en cada servicio."
     },
     "cadena-lubricar": {
       "km": 600,
       "dias": null,
-      "fuente": "Manual del propietario Hero Eco Deluxe (español), copia entregada por el usuario, sección 'Cadena'; consultado el 14-nov-2026; TallerYa unifica la lubricación de la cadena a 600 km para todas las líneas (decisión del 15-nov-2026)",
+      "fuente": "Manual del propietario Hero Eco Deluxe, Colombia (Hero Motos), 'Programa de mantenimiento', fila 'Cadena de transmisión' (inspección, limpieza, lubricación y ajuste cada 2.000 km), p. 25 (numeración impresa); consultado el 13-dic-2026; TallerYa unifica la lubricación de la cadena a 600 km para todas las líneas (decisión del 15-nov-2026)",
       "aproximado": true,
-      "especificacion": "Lubricar con aceite SAE 90",
-      "notas": ""
+      "notas": "Lubricar con aceite SAE 90; antes si andas con lluvia o polvo. El manual pide cada 2.000 km."
     },
     "liquido-frenos": {
       "km": 30000,
@@ -68,22 +67,22 @@
     },
     "bateria": {
       "km": 3000,
-      "dias": null,
-      "fuente": "Manual del propietario Hero Eco Deluxe (español), copia entregada por el usuario, 'Trabajos aplicables a servicios periódicos' p. 69 del PDF (servicios cada 3.000 km aprox.), punto 14 (revisar el voltaje en cada servicio); consultado el 29-nov-2026",
-      "aproximado": true
+      "dias": 90,
+      "fuente": "Manual del propietario Hero Eco Deluxe, Colombia (Hero Motos), 'Programa de mantenimiento', fila 'Voltaje batería' (inspeccionar), p. 25 (numeración impresa); consultado el 13-dic-2026",
+      "aproximado": false
     },
     "bandas-del": {
       "km": 3000,
-      "dias": null,
-      "fuente": "Manual del propietario Hero Eco Deluxe (español), copia entregada por el usuario, 'Trabajos aplicables a servicios periódicos' p. 69 del PDF (servicios cada 3.000 km aprox.), punto 15 (inspeccionar el desgaste en cada servicio); consultado el 29-nov-2026",
-      "aproximado": true,
+      "dias": 90,
+      "fuente": "Manual del propietario Hero Eco Deluxe, Colombia (Hero Motos), 'Programa de mantenimiento', fila 'Zapata del freno' (inspeccionar y ajustar), p. 25 (numeración impresa); consultado el 13-dic-2026",
+      "aproximado": false,
       "notas": "Es revisión: se cambian según el desgaste."
     },
     "bandas-tras": {
       "km": 3000,
-      "dias": null,
-      "fuente": "Manual del propietario Hero Eco Deluxe (español), copia entregada por el usuario, 'Trabajos aplicables a servicios periódicos' p. 69 del PDF (servicios cada 3.000 km aprox.), punto 15 (inspeccionar el desgaste en cada servicio); consultado el 29-nov-2026",
-      "aproximado": true,
+      "dias": 90,
+      "fuente": "Manual del propietario Hero Eco Deluxe, Colombia (Hero Motos), 'Programa de mantenimiento', fila 'Zapata del freno' (inspeccionar y ajustar), p. 25 (numeración impresa); consultado el 13-dic-2026",
+      "aproximado": false,
       "notas": "Es revisión: se cambian según el desgaste."
     },
     "suspension-tras": {
@@ -92,5 +91,8 @@
       "fuente": "Manual del propietario Hero Eco Deluxe (español), copia entregada por el usuario, 'Trabajos aplicables a servicios periódicos' p. 69 del PDF (servicios cada 3.000 km aprox.), punto 25 (inspeccionar la suspensión trasera en cada servicio); consultado el 29-nov-2026",
       "aproximado": true
     }
+  },
+  "sin_dato": {
+    "kit-arrastre": "No está en el manual (manual Eco Deluxe): solo manda revisar cadena y piñones; no fija cambio del kit."
   }
 }

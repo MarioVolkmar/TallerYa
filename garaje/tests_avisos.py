@@ -296,6 +296,13 @@ class IntervalosLineaTests(TestCase):
         self.assertIsNone(intervalo_para("no-existe"))
         self.assertEqual(texto(10000, 365), "Cada 10.000 km o cada 12 meses")
 
+    def test_sin_dato_no_repite_una_tarea_con_plazo(self):
+        from .intervalos import IntervaloInvalido, validar
+        dato = {"km": 500, "dias": None, "fuente": "Manual, p. 1"}
+        validar({"tareas": {"aceite": dato}, "sin_dato": {"kit-arrastre": "No está en el manual."}})
+        with self.assertRaises(IntervaloInvalido):
+            validar({"tareas": {"aceite": dato}, "sin_dato": {"aceite": "No está en el manual."}})
+
     def test_versiones_por_anio_ganan_sobre_la_linea(self):
         import json
         from .intervalos import IntervaloInvalido, de_linea, intervalo_para, validar

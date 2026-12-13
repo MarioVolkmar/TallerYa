@@ -1,0 +1,80 @@
+{
+ "nota": {
+  "mecanica": 3.5,
+  "ux": 4.3
+ },
+ "hallazgos": [
+  {
+   "gravedad": "menor",
+   "lado": "mecanica",
+   "categoria": "cadena-no-causal",
+   "campo": "cadenas.0.p.1.1",
+   "reemplazar": "Los [[13|resortes del clutch]] cansados aprietan menos el paquete.",
+   "por": "Con los discos más delgados, los [[13|resortes del clutch]] quedan más estirados y aprietan menos el paquete; si además están cansados, peor.",
+   "texto": "El segundo eslabón no sigue del primero: resortes cansados es una causa paralela, no una consecuencia de los discos gastados. Con el paquete más delgado los resortes pierden precarga: así sí encadena."
+  },
+  {
+   "gravedad": "menor",
+   "lado": "mecanica",
+   "categoria": "dato-tecnico",
+   "campo": "fichas.3.sirve",
+   "reemplazar": "Sella la unión de la [[2|tapa]] con la [[1|corona]].",
+   "por": "Sella la unión de la [[2|tapa]] con la [[1|corona]]. Todo va bañado en aceite: en los clutch de este tipo, por ahí pasa el aceite que va al cigüeñal (aprox.).",
+   "texto": "Un empaque dentro del baño de aceite no «sella» contra fugas al exterior; la ficha deja al lector preguntándose para qué sirve. En los clutch tipo cub la tapa guía el aceite de la tapa derecha hacia el cigüeñal; marcado como aprox."
+  },
+  {
+   "gravedad": "menor",
+   "lado": "mecanica",
+   "categoria": "dato-tecnico",
+   "campo": "fichas.14.sirve",
+   "reemplazar": "Van entre la [[4|corona interna]] y el [[20|buje]]; su función exacta no la da el catálogo (aprox.).",
+   "por": "Van entre la [[4|corona interna]] y el [[20|buje]]: 32 piezas iguales en ese sitio trabajan como agujas de rodillo, que dejan girar suelta la corona interna (aprox.).",
+   "texto": "La ficha 20 ya dice que el buje deja girar suelta la corona interna; los 32 pines entre ambos son, casi seguro, las agujas de ese giro. Decirlo da sentido a la pieza y a por qué se cuentan."
+  },
+  {
+   "gravedad": "menor",
+   "lado": "ux",
+   "categoria": "claridad",
+   "campo": "pasos.8.t",
+   "reemplazar": "Saca el [[20|buje porta discos]], los [[14|pines]] y la [[4|corona interna]].",
+   "por": "Saca el [[20|buje porta discos]], los 32 [[14|pines]] (sobre un trapo limpio y contándolos) y la [[4|corona interna]].",
+   "texto": "La ficha 14 avisa que los pines se pierden y hay que contarlos, pero el paso donde salen no lo dice. Queda en ~225 caracteres."
+  },
+  {
+   "gravedad": "menor",
+   "lado": "ux",
+   "categoria": "claridad",
+   "campo": "fichas.4.que",
+   "reemplazar": "por fuera engranan los [[7|discos metálicos]]",
+   "por": "por fuera engranan los discos metálicos [[7|de afuera]] y [[8|de adentro]]",
+   "texto": "Engranan los dos discos metálicos (7 y 8), no solo el 7; la ficha 8 dice que gira con la corona interna y aquí no aparece."
+  },
+  {
+   "gravedad": "menor",
+   "lado": "mecanica",
+   "categoria": "otro",
+   "campo": "fichas.17.porque",
+   "reemplazar": "Deformada, va nueva.",
+   "por": "Es la que asegura el paquete: si salió deformada o marcada, va nueva; en duda, nueva.",
+   "texto": "La ficha dice «cambia» y el porqué solo la cambia si está deformada; la razón es corta y no dice qué revisar."
+  },
+  {
+   "gravedad": "menor",
+   "lado": "ux",
+   "categoria": "claridad",
+   "campo": "pasos.3.t",
+   "reemplazar": "y llévalo a un banco limpio.",
+   "por": "y déjalo en un banco limpio para abrirlo después.",
+   "texto": "El paso 4 manda al banco y los pasos 5 y 6 vuelven a la moto («todavía en la moto»): el lector cree que ya terminó en la moto. Basta con decir que el banco viene después."
+  },
+  {
+   "gravedad": "menor",
+   "lado": "ux",
+   "categoria": "jerga",
+   "campo": "fichas.2.que",
+   "reemplazar": "La tapa de afuera del clutch, con cuatro orejas (el catálogo la llama «tapa porta resortes»; no es la «tapa carcasa clutch» de la tapa derecha del motor): lleva",
+   "por": "La tapa de afuera del clutch, con cuatro orejas (el catálogo: «tapa porta resortes»); no es la tapa derecha del motor. Lleva",
+   "texto": "Dos nombres de catálogo en un paréntesis largo cuestan más de 20 s; basta con uno y aclarar que no es la tapa derecha."
+  }
+ ]
+}

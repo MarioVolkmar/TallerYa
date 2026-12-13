@@ -1,0 +1,77 @@
+{
+ "nota": {
+  "mecanica": 4.7,
+  "ux": 4.6
+ },
+ "hallazgos": [
+  {
+   "gravedad": "menor",
+   "lado": "mecanica",
+   "categoria": "desarme-orden",
+   "campo": "pasos.1.t",
+   "reemplazar": "Con aceite drenado, la tapa derecha y el embrague fuera (fig. 12), en la tapa afloja",
+   "por": "En la tapa derecha ya fuera, afloja",
+   "texto": "La condición «aceite drenado, tapa derecha y embrague fuera» va en un paso opcional («si lo revisas»): quien se lo salta llega al paso 3 sin que nada le diga que el embrague debe estar fuera. Además el brazo y el tornillo están en la tapa: para ellos no hace falta sacar el embrague. Mover la condición al paso 3."
+  },
+  {
+   "gravedad": "menor",
+   "lado": "mecanica",
+   "categoria": "desarme-orden",
+   "campo": "pasos.2.t",
+   "reemplazar": "<b>Guía de cambio.</b> Saca la",
+   "por": "<b>Guía de cambio.</b> Con aceite drenado, tapa derecha y embrague fuera (fig. 12), saca la",
+   "texto": "Complemento del anterior: el paso 3 es el primero que de verdad exige el embrague fuera (manual, tabla p. 4-56: «Embrague» antes de la guía); debe decirlo él."
+  },
+  {
+   "gravedad": "menor",
+   "lado": "mecanica",
+   "categoria": "claridad",
+   "campo": "fichas.16.que",
+   "reemplazar": "La palanca del lado derecho que, al pisar el pedal, empuja la varilla del embrague (fig. 12) y separa los discos.",
+   "por": "La palanca de la tapa derecha que, movida por la punta del eje de cambio (1) al pisar el pedal, empuja la varilla del embrague (fig. 12) y separa los discos.",
+   "texto": "La ficha no dice dónde va ni qué la mueve (guía, punto 3); el paso 2 la saca «en la tapa» y «Cómo funciona» dice que la mueve el eje: decirlo igual en la ficha."
+  },
+  {
+   "gravedad": "menor",
+   "lado": "mecanica",
+   "categoria": "seguridad",
+   "campo": "pasos.5.t",
+   "reemplazar": "Al armar: punta del resorte en su tope; sello que gotea, nuevo, con grasa en el labio.",
+   "por": "Al armar: resorte en su tope; sello que gotea, nuevo, con grasa en el labio y cinta en el estriado.",
+   "texto": "El eje sale y entra por el lado del embrague, así que el estriado del pedal cruza el labio del sello: sin cinta lo corta y queda goteando. Práctica de taller corta que falta."
+  },
+  {
+   "gravedad": "menor",
+   "lado": "mecanica",
+   "categoria": "cadena-no-causal",
+   "campo": "cadenas.2.p.2.1",
+   "reemplazar": "El tambor queda entre dos marchas y el tope no lo sostiene: se sale el cambio.",
+   "por": "El tambor queda a medio paso; el tope lo empuja al hueco más cercano y la marcha se sale o cae en neutro.",
+   "texto": "El último eslabón culpa al tope («no lo sostiene») cuando el tope está sano: lo que pasa es que el tambor quedó a medio paso. Decir qué hace el tope con el tambor mal girado."
+  },
+  {
+   "gravedad": "menor",
+   "lado": "mecanica",
+   "categoria": "cadena-no-causal",
+   "campo": "cadenas.0.p.0.1",
+   "reemplazar": "El pedal se dobla y le pega al eje.",
+   "por": "El pedal se dobla y el golpe pasa al eje por el estriado.",
+   "texto": "«Le pega al eje» no se entiende: el pedal está montado en el eje; el golpe se transmite por el estriado."
+  },
+  {
+   "gravedad": "menor",
+   "lado": "mecanica",
+   "categoria": "otro",
+   "campo": "fichas.9.fallas.1.0",
+   "reemplazar": "desgaste",
+   "por": "maluso",
+   "texto": "«Se afloja con la vibración» no es desgaste del tope: es apriete insuficiente al armar (la ficha misma dice «se aprieta firme»). Clasificarlo como mal uso o montaje."
+  },
+  {
+   "gravedad": "menor",
+   "lado": "ux",
+   "categoria": "claridad",
+   "texto": "La captura (30-nov) muestra «7 pasos» en el control del desarme y el resumen tiene 6 pasos: comprobar que el contador cuente los pasos del desarme (o que el séptimo sea el armado y se diga así)."
+  }
+ ]
+}

@@ -1,0 +1,229 @@
+{
+  "marca": "Auteco Bajaj",
+  "linea": "Pulsar 180",
+  "version": "NEON",
+  "anio": 2021,
+  "formato": "auteco",
+  "fuente": "https://upmotos.com/wp-content/uploads/2026/09/Manual-PULSAR-180-2021-NEON.pdf",
+  "variante": "Neon (disco atrás)",
+  "especificaciones": {
+    "freno_trasero": "disco"
+  },
+  "laminas": [
+    {
+      "figura": 3,
+      "titulo_es": "Culata",
+      "pieza": "motor",
+      "reglas": {},
+      "diagrama": "culata"
+    },
+    {
+      "figura": 1,
+      "titulo_es": "Tapa de culata",
+      "pieza": "motor",
+      "reglas": {},
+      "diagrama": "culata"
+    },
+    {
+      "figura": 4,
+      "titulo_es": "Válvulas",
+      "pieza": "motor",
+      "reglas": {
+        "VÁLVULA ADMISIÓN": "valvulas",
+        "VÁLVULA ESCAPE": "valvulas",
+        "KIT VÁLVULAS": "valvulas"
+      },
+      "diagrama": "valvulas"
+    },
+    {
+      "figura": 5,
+      "titulo_es": "Árbol de levas y cadenilla",
+      "pieza": "motor",
+      "reglas": {},
+      "diagrama": "distribucion"
+    },
+    {
+      "figura": 6,
+      "titulo_es": "Cilindro, pistón y anillos",
+      "pieza": "motor",
+      "reglas": {},
+      "diagrama": "cilindro_piston"
+    },
+    {
+      "figura": 9,
+      "titulo_es": "Transmisión y piñón de salida",
+      "pieza": "cadena",
+      "reglas": {
+        "PIÑÓN SALIDA": "kit-arrastre"
+      },
+      "diagrama": "transmision"
+    },
+    {
+      "figura": 13,
+      "titulo_es": "Carcasa izquierda y tapón de drenaje",
+      "pieza": "aceite",
+      "reglas": {
+        "TAPÓN DRENAJE": "aceite"
+      },
+      "diagrama": "carcasa"
+    },
+    {
+      "figura": 14,
+      "titulo_es": "Cubierta del clutch y nivel de aceite",
+      "pieza": "motor",
+      "reglas": {
+        "TAPÓN ACEITE": "aceite"
+      },
+      "diagrama": "carcasa"
+    },
+    {
+      "figura": 16,
+      "titulo_es": "Clutch",
+      "pieza": "motor",
+      "reglas": {},
+      "diagrama": "clutch"
+    },
+    {
+      "figura": 17,
+      "titulo_es": "Carburador",
+      "pieza": "motor",
+      "reglas": {},
+      "diagrama": "carburador"
+    },
+    {
+      "figura": 18,
+      "titulo_es": "Filtro de aire",
+      "pieza": "filtro_aire",
+      "reglas": {
+        "CAJA FILTRO": null,
+        "FILTRO AIRE": "filtro-aire"
+      },
+      "diagrama": "admision"
+    },
+    {
+      "figura": 19,
+      "titulo_es": "Escape y silenciador",
+      "pieza": "motor",
+      "reglas": {},
+      "diagrama": "escape"
+    },
+    {
+      "figura": 21,
+      "titulo_es": "Bomba y filtro de aceite",
+      "pieza": "aceite",
+      "reglas": {
+        "FILTRO BOMBA ACEITE": "aceite"
+      },
+      "diagrama": "aceite"
+    },
+    {
+      "figura": 22,
+      "titulo_es": "Encendido y bujía",
+      "pieza": "bujia",
+      "reglas": {
+        "CAPUCHÓN": null,
+        "BUJÍA": "bujia"
+      },
+      "diagrama": "encendido"
+    },
+    {
+      "figura": 26,
+      "titulo_es": "Brazo oscilante y amortiguadores",
+      "pieza": "suspension_tras",
+      "reglas": {
+        "KIT MONTAJE": null,
+        "AMORTIGUADOR": "suspension-tras",
+        "TENSOR CADENA": "cadena-lubricar"
+      },
+      "diagrama": "amortiguadores"
+    },
+    {
+      "figura": 30,
+      "titulo_es": "Llantas y rines",
+      "pieza": "llanta_del",
+      "reglas": {
+        "LLANTA DEL": "llanta-del",
+        "LLANTA TRAS": "llanta-tras"
+      },
+      "diagrama": "rueda"
+    },
+    {
+      "figura": 31,
+      "titulo_es": "Rueda delantera",
+      "pieza": "llanta_del",
+      "reglas": {},
+      "diagrama": "rueda"
+    },
+    {
+      "figura": 32,
+      "titulo_es": "Bomba de freno delantera y líquido",
+      "pieza": "freno_del",
+      "reglas": {
+        "DIAFRAGMA BOMBA FRENO": "liquido-frenos",
+        "TAPA BOMBA FRENO": "liquido-frenos",
+        "TAPA TANQUE LIQUIDO FRENOS": "liquido-frenos"
+      },
+      "diagrama": "bomba_freno"
+    },
+    {
+      "figura": 33,
+      "titulo_es": "Caliper delantero",
+      "pieza": "freno_del",
+      "reglas": {
+        "PASTAS FRENO": "pastillas-del"
+      },
+      "diagrama": "freno_disco"
+    },
+    {
+      "figura": 38,
+      "titulo_es": "Suspensión delantera",
+      "pieza": "suspension_del",
+      "reglas": {
+        "ANILLO RETENEDOR": null,
+        "RETEN TUBO TELESCÓPICO": "suspension-del",
+        "RESORTE TUBO TELESCÓPICO": "suspension-del",
+        "RESORTE SUSPENSIÓN": "suspension-del",
+        "RETEN": "suspension-del"
+      },
+      "diagrama": "suspension_delantera"
+    },
+    {
+      "figura": 46,
+      "titulo_es": "Equipo eléctrico y batería",
+      "pieza": "bateria",
+      "reglas": {
+        "BATERÍA 12V": "bateria"
+      },
+      "diagrama": "electrico"
+    },
+    {
+      "figura": 34,
+      "titulo_es": "Rueda trasera y arrastre",
+      "pieza": "cadena",
+      "reglas": {
+        "KIT SPROCKET": "kit-arrastre",
+        "TENSOR CADENA": "cadena-lubricar"
+      },
+      "diagrama": "rueda_trasera"
+    },
+    {
+      "figura": 35,
+      "titulo_es": "Freno trasero de disco",
+      "pieza": "freno_tras",
+      "reglas": {
+        "PASTAS FRENO": "pastillas-tras",
+        "DIAFRAGMA BOMBA FRENO": "liquido-frenos",
+        "TAPA BOMBA FRENO": "liquido-frenos",
+        "TAPA TANQUE LIQUIDO FRENOS": "liquido-frenos"
+      },
+      "diagrama": "freno_trasero"
+    },
+    {
+      "figura": 36,
+      "titulo_es": "Pedal de freno",
+      "pieza": "freno_tras",
+      "reglas": {},
+      "diagrama": "freno_trasero"
+    }
+  ]
+}

@@ -26,8 +26,8 @@
     "liquido-frenos": {
       "km": 13000,
       "dias": null,
-      "fuente": "Manual de usuario AKT AK 125/150 TTR, copia entregada por el usuario, 'Cuadro de mantenimiento' p. 34 del PDF (revisiones cada 2.500 km, de 500-1.000 a 18.000-18.500 km), fila 'Líquido de frenos' (cambiar en la columna de 13.000-13.500 km, la única dentro del cuadro); consultado el 29-nov-2026",
-      "aproximado": true,
+      "fuente": "Manual de usuario AKT AK 125/150 TTR, 'Cuadro de mantenimiento' (p. 34 del PDF), y Manual de garantías AKT (oficial, general para motos AKT), cupones de revisión, PDF pp. 16-34, fila 'Líquido de frenos': cambiar en la revisión de 13.000 km; consultado el 13-dic-2026",
+      "aproximado": false,
       "especificacion": "DOT 4",
       "notas": "El cuadro solo marca un cambio, a los 13.000 km; también aplica el plazo por tiempo."
     },
@@ -74,16 +74,25 @@
     "bujia": {
       "km": 10500,
       "dias": null,
-      "fuente": "Manual de usuario AKT AK 125/150 TTR, copia entregada por el usuario, 'Cuadro de mantenimiento' p. 34 del PDF (revisiones cada 2.500 km, de 500-1.000 a 18.000-18.500 km), fila 'Bujía' (cambiar en la columna de 10.500-11.000 km, la única dentro del cuadro); consultado el 29-nov-2026",
-      "aproximado": true,
-      "notas": "El cuadro solo marca un cambio, a los 10.500 km."
+      "fuente": "Manual de usuario AKT AK 125/150 TTR, 'Cuadro de mantenimiento' (p. 34 del PDF), y Manual de garantías AKT (oficial, general para motos AKT), cupones de revisión, PDF pp. 16-34, fila 'Bujía': cambiar en las revisiones de 10.500 y 23.000 km; consultado el 13-dic-2026",
+      "aproximado": false,
+      "notas": "Se cambia a los 10.500 y 23.000 km."
     },
     "suspension-del": {
       "km": 13000,
       "dias": null,
       "fuente": "Manual de usuario AKT AK 125/150 TTR, copia entregada por el usuario, 'Cuadro de mantenimiento' p. 34 del PDF (revisiones cada 2.500 km, de 500-1.000 a 18.000-18.500 km), fila 'Aceite de suspensión' (cambiar en la columna de 13.000-13.500 km, la única dentro del cuadro); consultado el 29-nov-2026",
-      "aproximado": true,
+      "aproximado": false,
       "notas": "El cuadro solo marca un cambio, a los 13.000 km."
+    },
+    "suspension-tras": {
+      "km": 2500,
+      "dias": null,
+      "fuente": "Manual de garantías AKT (oficial, general para motos AKT), cupones de revisión, PDF pp. 16-34, fila 'Suspensión trasera': verificar y ajustar en cada revisión (cada 2.500 km); consultado el 13-dic-2026",
+      "aproximado": false
     }
+  },
+  "sin_dato": {
+    "kit-arrastre": "No está en el manual (manual de la TT 125, cuadro de mantenimiento p. 34): solo manda revisar cadena y piñones; no fija cambio del kit."
   }
 }

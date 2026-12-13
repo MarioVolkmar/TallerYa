@@ -1,0 +1,63 @@
+{
+ "nota": {
+  "mecanica": 4.6,
+  "ux": 4.6
+ },
+ "hallazgos": [
+  {
+   "gravedad": "menor",
+   "lado": "mecanica",
+   "categoria": "dato-sin-fuente",
+   "campo": "pasos.0.t",
+   "reemplazar": "ajuste del clutch (p. 42)",
+   "por": "ajuste del clutch (manual de servicio)",
+   "texto": "La p. 42 solo da cuándo inspeccionar y ajustar el clutch, no cómo; citarla en «Al armar» hace creer que el procedimiento está ahí (los pendientes ya dicen que va en el manual de servicio)."
+  },
+  {
+   "gravedad": "menor",
+   "lado": "ux",
+   "categoria": "claridad",
+   "campo": "pasos.0.t",
+   "reemplazar": "la tapa derecha del motor, la que trae el empujador del clutch",
+   "por": "la tapa derecha del motor, con el empujador del clutch",
+   "texto": "Acortar para que quepa la cita correcta del ajuste (mismo sentido)."
+  },
+  {
+   "gravedad": "menor",
+   "lado": "ux",
+   "categoria": "claridad",
+   "campo": "fichas.7.que",
+   "reemplazar": "el del lado de la [[4|corona interna]] (posición del plano)",
+   "por": "el primero del paquete, del lado del [[10|porta resorte]] (posición del plano)",
+   "texto": "«del lado de la corona interna» no ubica nada: todos los discos metálicos van en la corona interna. Ubicarlo en el paquete, frente al disco 8 que va al final, junto a la arandela 17."
+  },
+  {
+   "gravedad": "menor",
+   "lado": "ux",
+   "categoria": "claridad",
+   "campo": "fichas.26.que",
+   "reemplazar": "que cierra el clutch completo por dentro",
+   "por": "que cierra el paquete de discos dentro de la [[1|corona]]",
+   "texto": "«cierra el clutch completo por dentro» es vago; decir qué encierra y dónde, igual que en su «sirve» y en la ficha 17."
+  },
+  {
+   "gravedad": "menor",
+   "lado": "mecanica",
+   "categoria": "cadena-no-causal",
+   "campo": "fichas.12.arrastra",
+   "texto": "La ficha 12 (resortes separadores) no tiene «arrastra» y es la que explica el arrastre en mínimo con discos sanos. Sugerido: «Resortes cansados → los discos (6) siguen rozando con el clutch suelto, la moto se arrastra en mínimo y se gastan parados.» (a mano: el campo está vacío)."
+  },
+  {
+   "gravedad": "menor",
+   "lado": "ux",
+   "categoria": "etiqueta",
+   "texto": "Aviso del validador: en el armado transparente las marcas 11·11 y 28·28 quedan casi encima (1,9 px); separarlas un poco para que se distingan sin tocar la pieza."
+  },
+  {
+   "gravedad": "menor",
+   "lado": "mecanica",
+   "categoria": "otro",
+   "texto": "Pendiente 5: la tarea «sistema de clutch: inspeccionar y ajustar» (500 km y cada 5.000 km, p. 42) sigue sin estar en garaje/intervalos/victory_one.json; la lámina la da como Seguro en «Cuándo» y el plan de mantenimiento de la moto no la muestra. Sumarla al JSON de intervalos."
+  }
+ ]
+}

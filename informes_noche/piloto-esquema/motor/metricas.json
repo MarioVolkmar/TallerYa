@@ -3416,10 +3416,10 @@
    "pct_seguro": null,
    "pct_certeza_total": null,
    "pendientes": 3,
-   "explicacion": "Catálogo 9 min por leer el manual traducido a máquina (desembrague en p. 4-50); dos revisiones extra: la 1.ª bajó por datos (torque del pedal, desembrague con discos) y la 2.ª por la compuerta de una marca sin toque a 390. Final 4,6/4,5 sin graves, medición 4,8.",
+   "explicacion": "Catálogo 9 min por leer el manual traducido a máquina (desembrague en p. 4-50). Revisiones: 1.ª 3,8/4,2; 2.ª 3,5/3,4 (compuerta por una marca sin toque a 390, corregida); 3.ª 4,6/4,5; 4.ª (12-dic) 4,7/4,6, 7 menores aplicados; 5.ª 4,7/4,7 sin graves: sus 3 menores (orden guía/pasador, drenar antes del paso 2, empuje axial del cojinete) eran lo único que separaba del 4,8 según la revisora y ya están aplicados. Medición 4,8.",
    "notas_revision": {
-    "mecanica": 4.6,
-    "ux": 4.5
+    "mecanica": 4.7,
+    "ux": 4.7
    }
   },
   "apache-freno": {
@@ -4176,7 +4176,7 @@
      "fin": "2026-11-30T06:37"
     },
     "revision_espera": {
-     "inicio": "2026-11-30T06:19",
+     "inicio": "2026-12-12T22:43",
      "fin": "2026-11-30T06:30"
     },
     "revision": {
@@ -4195,10 +4195,10 @@
    "pct_seguro": null,
    "pct_certeza_total": null,
    "pendientes": [],
-   "explicacion": "",
+   "explicacion": "Revisiones: 1.ª 4,0/4,2 (30-nov); 2.ª 3,5/4,3 (12-dic, grave: el camino de la fuerza no cerraba, tapa y resortes sobre la corona); 3.ª 3,4/3,5 (la dirección del empuje seguía contradiciendo el orden del banco); 4.ª 4,6/4,6 sin graves, el camino cierra. No llega a 4,8 porque no hay manual de servicio del motor 110 tipo cub: la dirección exacta del empuje, la función de los pines 14 y los torques van como pendientes de dato. Medición 4,8.",
    "notas_revision": {
-    "mecanica": 4.0,
-    "ux": 4.2
+    "mecanica": 4.6,
+    "ux": 4.6
    }
   },
   "nmax-fig15": {
@@ -4218,10 +4218,19 @@
      "fin": "2026-11-30T06:38"
     },
     "mediciones": {
-     "inicio": "2026-11-30T06:38"
+     "inicio": "2026-12-12T22:45",
+     "fin": "2026-12-12T22:51"
+    },
+    "revision_espera": {
+     "inicio": "2026-12-12T22:51",
+     "fin": "2026-12-12T22:54"
+    },
+    "revision": {
+     "inicio": "2026-12-12T22:54",
+     "fin": "2026-12-12T22:55"
     }
    },
-   "rondas_revision": 0,
+   "rondas_revision": 1,
    "rondas_correccion": 0,
    "errores_revisoras": {},
    "piezas_3d": [],
@@ -4231,8 +4240,16 @@
    "notas_ux": {},
    "pct_seguro": null,
    "pct_certeza_total": null,
-   "pendientes": [],
-   "explicacion": ""
+   "pendientes": [
+    "Torques (sin manual de servicio)",
+    "Lugar exacto de la bocallave (foto)",
+    "Qué es el sello 2 y si la luz de la placa va en la cola"
+   ],
+   "explicacion": "Retomada el 12-dic (catálogo, dibujo y contenido del 30-nov). Revisora 4,3/4,4 sin graves: los 9 menores aplicados (dirección del chorro, giro de la llave y tapa puesta, tuerca 15 en el paso, torques repetidos; refs. 11/12 a Seguro por la pág. 6-17). Sin ronda de confirmación para ahorrar contexto: no hubo graves. Regresión de «torque» a propósito (se quitó lo repetido en «cuando»).",
+   "notas_revision": {
+    "mecanica": 4.3,
+    "ux": 4.4
+   }
   },
   "hunk-rueda-trasera": {
    "lamina": "hunk-rueda-trasera",
@@ -4258,6 +4275,139 @@
    "pct_certeza_total": null,
    "pendientes": [],
    "explicacion": ""
+  },
+  "nmax-fig16": {
+   "lamina": "nmax-fig16",
+   "fecha": "2026-12-12",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-12-12T22:49",
+     "fin": "2026-12-12T23:05"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-12-12T23:05",
+     "fin": "2026-12-12T22:58"
+    },
+    "validacion": {
+     "inicio": "2026-12-12T22:58",
+     "fin": "2026-12-12T23:03"
+    },
+    "mediciones": {
+     "inicio": "2026-12-12T23:03"
+    }
+   },
+   "rondas_revision": 0,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {
+    "integrada": 3.5
+   },
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [
+    "Torques (sin manual de servicio)",
+    "Recorrido exacto de las mangueras 29 y 31",
+    "Si las tapas bajas salen sin quitar las pisaderas"
+   ],
+   "explicacion": "Revisión 3,5/4,0 (3 graves de orden del desarme: puntas antes del tornillo de su tuerca, abrazadera 30) → corregidos en el script → confirmación 4,4/4,6 sin graves, 3 menores aplicados. Mecánica bajo 4,8: quedan aproximados el recorrido de las mangueras 29/31 y los torques (sin manual de servicio).",
+   "notas_revision": {
+    "mecanica": 4.4,
+    "ux": 4.6
+   }
+  },
+  "nmax-fig19": {
+   "lamina": "nmax-fig19",
+   "fecha": "2026-12-12",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-12-12T23:02",
+     "fin": "2026-12-12T23:05"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-12-12T23:05",
+     "fin": "2026-12-12T23:10"
+    },
+    "validacion": {
+     "inicio": "2026-12-12T23:10",
+     "fin": "2026-12-12T23:13"
+    },
+    "mediciones": {
+     "inicio": "2026-12-12T23:13",
+     "fin": "2026-12-12T23:16"
+    },
+    "revision_espera": {
+     "inicio": "2026-12-12T23:16",
+     "fin": "2026-12-12T23:18"
+    },
+    "revision": {
+     "inicio": "2026-12-12T23:18",
+     "fin": "2026-12-12T23:24"
+    }
+   },
+   "rondas_revision": 1,
+   "rondas_correccion": 0,
+   "errores_revisoras": {},
+   "piezas_3d": [],
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": null,
+   "pct_certeza_total": null,
+   "pendientes": [
+    "Torques y presión de la bomba (sin manual de servicio)",
+    "Qué se quita para llegar al tanque y a la bandeja (figs. 16, 27, 28)"
+   ],
+   "explicacion": "Revisión 3,5/3,5 (graves: acceso al acople de la manguera 4 y caucho 3 bajo el tanque) → corregidos → confirmación 4,3/4,5 sin graves, menores aplicados. Mecánica bajo 4,8 por lo aproximado: acceso al tanque y presión sin manual de servicio.",
+   "notas_revision": {
+    "mecanica": 4.3,
+    "ux": 4.5
+   }
+  },
+  "nmax-fig20": {
+   "lamina": "nmax-fig20",
+   "fecha": "2026-12-12",
+   "fases": {
+    "catalogo": {
+     "inicio": "2026-12-12T23:32",
+     "fin": "2026-12-12T23:35"
+    },
+    "dibujo_contenido": {
+     "inicio": "2026-12-12T23:35",
+     "fin": "2026-12-12T23:43"
+    },
+    "validacion": {
+     "inicio": "2026-12-12T23:43",
+     "fin": "2026-12-12T23:45"
+    },
+    "mediciones": {
+     "inicio": "2026-12-12T23:45"
+    },
+    "revision": {
+     "inicio": "2026-12-12T23:55",
+     "fin": "2026-12-12T23:55"
+    }
+   },
+   "rondas_revision": 1,
+   "rondas_correccion": 0,
+   "errores_revisoras": 0,
+   "piezas_3d": 0,
+   "contexto_creadora": {},
+   "uso_plan": {},
+   "notas_mecanica": {},
+   "notas_ux": {},
+   "pct_seguro": 100,
+   "pct_certeza_total": 12,
+   "pendientes": 5,
+   "explicacion": "Mecánica 4,0 en la 1.ª revisión: faltaban avisos (batería fuera y asiento cerrado, probar las dos aperturas, bisagra con resortes) y el 14 era el portacascos; corregido. Pasó la meta de 10 min por 42 números y 4 corridas de --final por marcas sin toque (piezas ocultas o tapadas por el asiento girado).",
+   "notas_revision": {
+    "mecanica": 4.5,
+    "ux": 4.6
+   }
   }
  },
  "creacion_meta_min": 10,

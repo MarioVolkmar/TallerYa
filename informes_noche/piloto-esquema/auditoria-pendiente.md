@@ -1,6 +1,6 @@
-# Auditoría externa pendiente (2026-11-30)
+# Auditoría externa pendiente (2026-12-13)
 
-73 láminas desde la última auditoría.
+76 láminas desde la última auditoría.
 
 | lámina | fecha | min (creación + revisión) | revisión integrada | nota UX | nota mecánica | pendientes |
 |---|---|---|---|---|---|---|
@@ -59,7 +59,7 @@
 | victory-carburador | 2026-11-29 | 31 | {'mecanica': 4.5, 'ux': 4.5} | 4.6 | - | 6 |
 | ns200-clutch | 2026-11-29 | 142 | {'mecanica': 4.6, 'ux': 4.6} | - | - | 0 |
 | bws-cvt | 2026-11-29 | 0 | {'mecanica': 4.6, 'ux': 4.6} | - | - | 0 |
-| crypton-eje-cambio | 2026-11-30 | 27 | {'mecanica': 4.6, 'ux': 4.5} | - | - | 3 |
+| crypton-eje-cambio | 2026-11-30 | 27 | {'mecanica': 4.7, 'ux': 4.7} | - | - | 3 |
 | apache-freno | 2026-11-30 | 38 | {'mecanica': 3.5, 'ux': 4.0} | 4.67 | - | 0 |
 | xtz150-bomba-freno | 2026-11-30 | 11 | {'mecanica': 4.6, 'ux': 4.6} | 4.61 | - | 0 |
 | nmax-fig25 | 2026-11-30 | 34 | {'mecanica': 4.5, 'ux': 4.5} | - | - | 1 |
@@ -74,9 +74,12 @@
 | xtz150-admision | 2026-11-30 | 33 | {'mecanica': 4.5, 'ux': 4.5} | - | - | 4 |
 | cb125f-carburador | 2026-11-30 | 41 | {'mecanica': 4.5, 'ux': 4.5} | 4.6 | - | 4 |
 | nmax-fig14 | 2026-11-30 | 37 | {'mecanica': 4.5, 'ux': 4.5} | - | - | 0 |
-| victory-clutch | 2026-11-30 | 72 | {'mecanica': 4.0, 'ux': 4.2} | - | - | 0 |
-| nmax-fig15 | 2026-11-30 | 21 | - | - | - | 0 |
+| victory-clutch | 2026-11-30 | -18192 | {'mecanica': 4.6, 'ux': 4.6} | - | - | 0 |
+| nmax-fig15 | 2026-11-30 | 31 | {'mecanica': 4.3, 'ux': 4.4} | - | - | 3 |
 | hunk-rueda-trasera | 2026-11-30 | 9 | - | - | - | 0 |
+| nmax-fig16 | 2026-12-12 | 14 | {'mecanica': 4.4, 'ux': 4.6} | - | - | 3 |
+| nmax-fig19 | 2026-12-12 | 22 | {'mecanica': 4.3, 'ux': 4.5} | - | - | 2 |
+| nmax-fig20 | 2026-12-12 | 13 | {'mecanica': 4.5, 'ux': 4.6} | - | - | 5 |
 
 ## Brief para la sesión auditora (pegar tal cual)
-Eres la auditora externa del esquema pedagógico de TallerYa (C:\dev\TallerYa). Sigue `informes_noche/piloto-esquema/guia-auditoria-externa.md` con estas láminas: cb125f-freno, cb125f-culata, cb125f-clutch, cb125f-horquilla, crypton-freno, nkd-transmision, nmax-horquilla, boxer-carburador, cb125f-suspension-trasera, nkd-freno, apache-clutch, crypton-horquilla, crypton-rueda-trasera, crypton-embrague, crypton-bomba-freno, crypton-admision, crypton-culata, crypton-rueda-delantera, crypton-suspension-trasera, nmax-fig23, nmax-fig21, nmax-fig17, crypton-bomba-aceite, nmax-fig4, crypton-carter, nmax-fig6, nmax-fig5, crypton-ciguenal, nmax-fig13, crypton-levas, nmax-fig3, crypton-valvulas, bws-freno, sport100-clutch, fz30-freno, sport100-carburador, libero-freno, crypton-transmision, boxer-rueda-trasera, nmax-fig2, boxer-rueda-delantera, discover-freno, bws-fig10, nmax-fig9, crypton-cambio, victory-freno, cr4-freno, hunk-freno, cr4-rueda-trasera, ns200-freno, cb125f-rueda-trasera, xtz150-freno, victory-carburador, ns200-clutch, bws-cvt, crypton-eje-cambio, apache-freno, xtz150-bomba-freno, nmax-fig25, xtz150-rueda-trasera, apache-rueda-trasera, sport100-freno, xtz150-clutch, nmax-fig27, nmax-fig30, apache-carburador, sport100-rueda-trasera, xtz150-admision, cb125f-carburador, nmax-fig14, victory-clutch, nmax-fig15, hunk-rueda-trasera. Sortea 2, revísalas a fondo (mecánica y UX) contra el manual y la CVT (fig. 12), compara con las notas de la revisión integrada (tabla de arriba), mira la tendencia y entrega una página con veredicto sigue / ajustar / parar. Registra con `venv/Scripts/python.exe informes_noche/piloto-esquema/motor/metricas.py auditoria hunk-rueda-trasera <veredicto>`. Los PDF solo se leen; sin commit.
+Eres la auditora externa del esquema pedagógico de TallerYa (C:\dev\TallerYa). Sigue `informes_noche/piloto-esquema/guia-auditoria-externa.md` con estas láminas: cb125f-freno, cb125f-culata, cb125f-clutch, cb125f-horquilla, crypton-freno, nkd-transmision, nmax-horquilla, boxer-carburador, cb125f-suspension-trasera, nkd-freno, apache-clutch, crypton-horquilla, crypton-rueda-trasera, crypton-embrague, crypton-bomba-freno, crypton-admision, crypton-culata, crypton-rueda-delantera, crypton-suspension-trasera, nmax-fig23, nmax-fig21, nmax-fig17, crypton-bomba-aceite, nmax-fig4, crypton-carter, nmax-fig6, nmax-fig5, crypton-ciguenal, nmax-fig13, crypton-levas, nmax-fig3, crypton-valvulas, bws-freno, sport100-clutch, fz30-freno, sport100-carburador, libero-freno, crypton-transmision, boxer-rueda-trasera, nmax-fig2, boxer-rueda-delantera, discover-freno, bws-fig10, nmax-fig9, crypton-cambio, victory-freno, cr4-freno, hunk-freno, cr4-rueda-trasera, ns200-freno, cb125f-rueda-trasera, xtz150-freno, victory-carburador, ns200-clutch, bws-cvt, crypton-eje-cambio, apache-freno, xtz150-bomba-freno, nmax-fig25, xtz150-rueda-trasera, apache-rueda-trasera, sport100-freno, xtz150-clutch, nmax-fig27, nmax-fig30, apache-carburador, sport100-rueda-trasera, xtz150-admision, cb125f-carburador, nmax-fig14, victory-clutch, nmax-fig15, hunk-rueda-trasera, nmax-fig16, nmax-fig19, nmax-fig20. Sortea 2, revísalas a fondo (mecánica y UX) contra el manual y la CVT (fig. 12), compara con las notas de la revisión integrada (tabla de arriba), mira la tendencia y entrega una página con veredicto sigue / ajustar / parar. Registra con `venv/Scripts/python.exe informes_noche/piloto-esquema/motor/metricas.py auditoria nmax-fig20 <veredicto>`. Los PDF solo se leen; sin commit.
