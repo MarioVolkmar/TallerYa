@@ -2,7 +2,7 @@
 # Uso: bash .claude/skills/moto-3d-tripo/scripts/una_malla/vuelta.sh <moto> <T carpeta de trabajo con s_*.bin> <carpeta informe> [solo-armado]
 # OJO: despiezar.py SOBREESCRIBE garaje/etiquetas_3d/modelo-3d-despiece-<moto>.json. Si el usuario ya corrigió etiquetas,
 # pasar «solo-armado» (corre solo correr.py).
-set -u; cd /c/dev/TallerYa
+set -u; cd /c/PROYECTOS/TALLERYA/TallerYa
 M=$1; T=$2; INF=$3; S=.claude/skills/moto-3d-tripo/scripts; L=$T/vuelta.log; : > $L
 if [ "${4:-}" != "solo-armado" ]; then
   venv/Scripts/python.exe -I $S/ciclo.py $S $T $S/fichas/$M.py $T/x.glb --hasta cortar >> $L 2>&1 || { tail -5 $L; exit 1; }

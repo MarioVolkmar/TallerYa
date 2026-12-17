@@ -1,7 +1,7 @@
 """Captura del visor 3D en Chrome sin ventana (local). Uso: cap.py salida.png [pk] [luces 0/1]
 Vistas relativas al centro de la caja de la moto, en coordenadas de la escena (x adelante, y arriba, +z derecha/escape)."""
 import base64, json, os, sys, time
-sys.path.insert(0, r"C:\dev\TallerYa\.claude\skills\optimizar-velocidad")
+sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parents[2] / ".claude/skills/optimizar-velocidad"))
 import medir_chrome as mc
 
 salida = sys.argv[1]

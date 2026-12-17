@@ -2,7 +2,7 @@
 
 Uso:  python -I .claude/herramientas/uso_tokens.py [--desde AAAA-MM-DD] [--hasta AAAA-MM-DD] [--sesiones N]
 
-Lee las transcripciones locales (~/.claude/projects/C--dev-TallerYa*/*.jsonl) y muestra:
+Lee las transcripciones locales (~/.claude/projects/C--dev-TallerYa* y C--PROYECTOS-TALLERYA-TallerYa*) y muestra:
 contexto releído por turno (media y mediana), % de turnos sobre 150 mil, gasto por día y por modelo,
 y las sesiones más caras. Línea base (16 al 19-nov-2026): 231 mil por turno, 76 % de turnos > 150 mil.
 No manda nada a ningún lado.
@@ -26,7 +26,7 @@ desde = a.desde or (dt.date.today() - dt.timedelta(days=7)).isoformat()
 hasta = a.hasta or "9999"
 
 turnos, por_dia, por_modelo, sesiones = [], collections.Counter(), collections.Counter(), []
-for d in glob.glob(os.path.expanduser("~/.claude/projects/C--dev-TallerYa*")):
+for d in glob.glob(os.path.expanduser("~/.claude/projects/C--dev-TallerYa*")) + glob.glob(os.path.expanduser("~/.claude/projects/C--PROYECTOS-TALLERYA-TallerYa*")):
     for f in glob.glob(d + "/*.jsonl"):
         tot = n = 0
         mayor = 0
