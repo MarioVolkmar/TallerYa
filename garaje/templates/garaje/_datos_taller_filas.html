@@ -1,0 +1,3 @@
+<dl class="datos-filas mt-3">
+  {% for f in filas %}<dt>{{ f.0 }}</dt><dd>{{ f.1 }}{% if f.2 %}<span class="block text-xs text-suave">{{ f.2 }}</span>{% endif %}</dd>{% endfor %}
+</dl>

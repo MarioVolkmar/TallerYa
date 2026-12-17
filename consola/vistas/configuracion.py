@@ -19,7 +19,13 @@ def _cambiar(request, obj):
     return {"ctx": {"verbo": "Prendió" if obj.valor else "Apagó"}}
 
 
+def _filas(lista):
+    return [(m, ajustes.ajuste(m.clave), reverse("consola:ajuste", args=[m.clave])) for m in lista]
+
+
 def seccion(request):
-    filas = [(m, ajustes.ajuste(m.clave), reverse("consola:ajuste", args=[m.clave])) for m in ajustes.MODULOS]
-    pres = [(m, ajustes.ajuste(m.clave), reverse("consola:ajuste", args=[m.clave])) for m in ajustes.PRESENTACION]
-    return "consola/configuracion.html", {"modulos": filas, "presentacion": pres}
+    return "consola/configuracion.html", {"modulos": _filas(ajustes.MODULOS), "grupos": [
+        ("Quién ve los datos de taller", "Se pueden combinar. La administración siempre los ve y sin cuenta no los ve nadie.",
+         _filas(ajustes.AUDIENCIA)),
+        ("Presentación", "Detalles de cómo se ve el sitio; no son módulos.", _filas(ajustes.PRESENTACION)),
+    ]}

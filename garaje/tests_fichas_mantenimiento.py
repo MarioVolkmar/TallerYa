@@ -18,7 +18,8 @@ class FichasMantenimientoTests(TestCase):
         self.assertEqual(set(tareas), set(otras))
         self.assertEqual(tareas["kit-arrastre"]["texto"], "Cada 18.000 km")  # el manual no lo da: el general, sin inventar
         self.assertFalse(tareas["bujia"]["fila_aprox"])  # manual de garantías AKT
-        self.assertTrue(tareas["cadena-lubricar"]["fila_aprox"])
+        self.assertFalse(tareas["cadena-lubricar"]["fila_aprox"])  # manual de usuario AKT, p. 50
+        self.assertTrue(any(t["fila_aprox"] for t in tareas.values()))
         self.assertEqual(tareas["cadena-lubricar"]["km"], 500)  # el manual manda
         r = self.client.get(reverse("garaje:moto_publica", args=[slugify(str(linea))]))
         self.assertEqual(r.content.decode().count('class="km-aprox"'), sum(t["fila_aprox"] for t in tareas.values()))
@@ -26,6 +27,8 @@ class FichasMantenimientoTests(TestCase):
         self.assertEqual(self.client.get(tareas["bujia"]["url"]).status_code, 200)
 
     def test_lo_del_manual_va_sin_insignia(self):
-        _, tareas = self.tareas("NMAX 155")
+        _, tareas = self.tareas("Apache RTR 160")  # manual del propietario de Colombia
         self.assertFalse(tareas["aceite"]["fila_aprox"])
+        _, tareas = self.tareas("NMAX 155")  # plazos base: manual argentino
+        self.assertTrue(tareas["aceite"]["fila_aprox"])
         self.assertTrue(tareas["llanta-del"]["fila_aprox"])

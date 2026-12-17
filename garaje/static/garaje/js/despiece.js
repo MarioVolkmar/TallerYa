@@ -1037,11 +1037,27 @@
         cartas.si_no.appendChild(el("p", "guia-texto", g.si_no));
       }
 
+      // Cifras del manual de servicio (el servidor decide cuáles puede ver cada quien)
+      let taller = null;
+      if (g.taller) {
+        taller = seccion("Datos de taller", "📏", "guia-taller");
+        // La nota dice para qué versión son las cifras: va antes de leerlas
+        if (g.taller.nota) taller.appendChild(el("p", "text-sm text-suave mb-2", g.taller.nota));
+        const lista = el("dl", "guia-datos");
+        g.taller.filas.forEach(([que, cuanto, referencia]) => {
+          const dd = el("dd", "", cuanto);
+          if (referencia) dd.appendChild(el("span", "block text-xs text-suave", referencia));
+          lista.append(el("dt", "", que), dd);
+        });
+        taller.append(lista, el("p", "text-xs text-suave mt-2", g.taller.origen));
+        taller.classList.add("guia-ancha");
+      }
       for (const [a, b] of [["que", "cada"], ["senales", "revisar"], ["hazlo", "compra"], ["consejos", "si_no"]]) {
         const fila = [cartas[a], cartas[b]].filter(Boolean);
         if (fila.length === 1) fila[0].classList.add("guia-ancha");
         cuerpo.append(...fila);
       }
+      if (taller) cuerpo.appendChild(taller);
       guia.appendChild(cuerpo);
 
       // Acciones

@@ -3,16 +3,16 @@
   "tareas": {
     "aceite": {
       "km": 6000,
-      "dias": null,
-      "fuente": "Manual del propietario Hero Eco Deluxe (español), copia entregada por el usuario, sección 'Aceite del motor'; consultado el 14-nov-2026",
+      "dias": 180,
+      "fuente": "Manual del propietario Hero Eco Deluxe, Colombia, sección 'Aceite para el motor', p. 18 (impresa): cada 6.000 km o 6 meses; consultado el 13-dic-2026",
       "aproximado": false,
-      "especificacion": "4T Plus SAE 10W-30 SJ, JASO MA; 1,05 L",
+      "especificacion": "4T Plus SAE 10W-30 SJ, JASO MA; 0,85 L en el cambio (1,05 L solo con el motor desarmado)",
       "notas": "Se completa el nivel cada 3.000 km. La malla del aceite y el filtro centrífugo se limpian cada 6.000 km."
     },
     "bujia": {
       "km": 12000,
       "dias": null,
-      "fuente": "Manual del propietario Hero Eco Deluxe (español), copia entregada por el usuario, sección 'Bujía'; consultado el 14-nov-2026",
+      "fuente": "Manual del propietario HeroCorp ECO Deluxe, Colombia (IB0B), 'Trabajos aplicables a servicios periódicos', punto 6 (PDF p. 58) y especificaciones (PDF p. 6); consultado el 13-dic-2026",
       "aproximado": false,
       "especificacion": "NGK CR7HSA (o Bosch UR4AC, Champion P-RZ9HC); separación 0,6–0,7 mm",
       "notas": "Se limpia en cada servicio."
@@ -20,7 +20,7 @@
     "filtro-aire": {
       "km": 12000,
       "dias": null,
-      "fuente": "Manual del propietario Hero Eco Deluxe (español), copia entregada por el usuario, sección 'Filtro de aire'; consultado el 14-nov-2026",
+      "fuente": "Manual del propietario HeroCorp ECO Deluxe, Colombia (IB0B), 'Trabajos aplicables a servicios periódicos', punto 5 (limpiar en cada servicio, reemplazar cada 12.000 km; PDF p. 58); consultado el 13-dic-2026",
       "aproximado": false,
       "notas": "Es de papel seco: se sopla con aire desde adentro hacia afuera y nunca se lava."
     },
@@ -43,25 +43,26 @@
       "km": 30000,
       "dias": 730,
       "fuente": "Manual del propietario Hero Eco Deluxe (español), copia entregada por el usuario, sección 'Líquido de frenos' (versión con disco); consultado el 14-nov-2026",
-      "aproximado": false
+      "aproximado": true,
+      "notas": "Solo para versiones con freno de disco. La Eco Deluxe 100 que se vende en Colombia es de tambor adelante y atrás y no usa líquido de frenos (manual del propietario de Colombia, especificaciones, p. 7 del PDF)."
     },
     "suspension-del": {
       "km": 30000,
       "dias": 730,
-      "fuente": "Manual del propietario Hero Eco Deluxe (español), copia entregada por el usuario, sección 'Suspensión delantera' (cambio del aceite); consultado el 14-nov-2026",
+      "fuente": "Manual del propietario HeroCorp ECO Deluxe, Colombia (IB0B), 'Trabajos aplicables a servicios periódicos', punto 26 (aceite cada 2 años o 30.000 km; PDF p. 58); consultado el 13-dic-2026",
       "aproximado": false
     },
     "llanta-del": {
       "km": null,
       "dias": null,
-      "fuente": "Manual del propietario Hero Eco Deluxe (español), copia entregada por el usuario; consultado el 14-nov-2026",
+      "fuente": "Manual del propietario HeroCorp ECO Deluxe, Colombia (IB0B), 'Presión del aire' (PDF p. 23); consultado el 13-dic-2026",
       "aproximado": false,
       "especificacion": "2.75-18; presión en frío 25 psi"
     },
     "llanta-tras": {
       "km": null,
       "dias": null,
-      "fuente": "Manual del propietario Hero Eco Deluxe (español), copia entregada por el usuario; consultado el 14-nov-2026",
+      "fuente": "Manual del propietario HeroCorp ECO Deluxe, Colombia (IB0B), 'Presión del aire' (PDF p. 23); consultado el 13-dic-2026",
       "aproximado": false,
       "especificacion": "2.75-18; presión en frío 28 psi (40 psi con pasajero)"
     },
@@ -88,7 +89,7 @@
     "suspension-tras": {
       "km": 3000,
       "dias": null,
-      "fuente": "Manual del propietario Hero Eco Deluxe (español), copia entregada por el usuario, 'Trabajos aplicables a servicios periódicos' p. 69 del PDF (servicios cada 3.000 km aprox.), punto 25 (inspeccionar la suspensión trasera en cada servicio); consultado el 29-nov-2026",
+      "fuente": "Manual del propietario HeroCorp ECO Deluxe, Colombia (IB0B), 'Trabajos aplicables a servicios periódicos', punto 25 (inspeccionar en cada servicio; PDF p. 58); consultado el 13-dic-2026",
       "aproximado": true
     }
   },

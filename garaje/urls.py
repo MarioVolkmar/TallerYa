@@ -6,6 +6,7 @@ from .vista_bienvenida import bienvenida, bienvenida_listo, bienvenida_plan, bie
 from .vista_gastos import gastos_moto
 from . import vista_etiquetar_3d as et3d
 from . import vista_ver_3d as ver3d
+from . import vista_datos_taller as taller
 from .vista_ficha_diagnostico import enviar as diagnostico_enviar, ficha as ficha_diagnostico
 from .vista_diagnostico_libre import explicar as diagnostico_explicar
 from .vista_tareas import tarea
@@ -18,6 +19,8 @@ app_name = "garaje"
 
 urlpatterns = [
     path("garaje/", views.garaje, name="garaje"),
+    path("datos-taller/", taller.indice, name="datos_taller_indice"),  # fichas de manuales: solo taller y mecánico
+    path("datos-taller/<slug:slug>/", taller.ficha, name="datos_taller"),
     path("garaje/agregar/", views.agregar, name="agregar"),
     path("garaje/etiquetar-3d/", et3d.indice, name="etiquetar_3d_indice"),  # solo staff
     path("garaje/etiquetar-3d/<str:modelo>/", et3d.pagina, name="etiquetar_3d"),

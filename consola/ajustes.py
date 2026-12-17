@@ -59,6 +59,12 @@ MODULOS = [
     Modulo("esquemas_activo", "Esquemas interactivos del despiece",
            "Láminas del esquema pedagógico (armado, cómo funciona, si falla). Prendido: salen en el despiece público de cada moto (por ejemplo /despiece/yamaha-nmax-155/) y en el visor del garaje. Apagado: no se ven ni se enlazan.",
            _bandera("ESQUEMAS_ACTIVO")),
+    Modulo("datos_taller_activo", "Manuales de taller (fichas y guías resumidas)",
+           "Todo lo que sale de los manuales de taller, redactado por TallerYa: límites, fluidos, fallas y pares, en las fichas de piezas, el diagnóstico y /datos-taller/. Lo ven solo los de «Quién ve los datos de taller» y la administración. Apagado: no se muestra nada de esto y /datos-taller/ da 404.",
+           lambda: True, ("/datos-taller/",)),
+    Modulo("pares_taller_activo", "Pares de apriete y códigos de falla",
+           "Para quien vea los datos como taller o mecánico, y la administración; nunca para dueños de moto. Apagado: nadie los ve. Pensado para ofrecerlo luego como función de pago.",
+           lambda: True),
     Modulo("pedir_repuestos_activo", "Pedir repuestos",
            "Botón «Pedir repuesto» en las láminas y el despiece. Prender solo cuando haya un proveedor que reciba los pedidos. Apagado: el botón no aparece.",
            lambda: False),
@@ -83,7 +89,17 @@ PRESENTACION = [
            "En el plan y los recordatorios: «según N motos como la tuya, te toca en ~800 km», con el intervalo del manual al lado. Sale de servicios verificados con PIN (anónimos, grupos de 5 motos o más); lo calcula a diario el comando calcular_intervalos_reales. Apagado: no se muestra.",
            lambda: False),
 ]
-POR_CLAVE = {m.clave: m for m in MODULOS + PRESENTACION}
+# Quién ve los datos de los manuales de taller (se combinan). La administración siempre ve; lo aplica garaje/fichas_manual.py
+AUDIENCIA = [
+    Modulo("datos_taller_ve_taller", "Talleres",
+           "Cuentas de talleres publicados (la del taller y las de sus inspectores). Ven también pares de apriete y códigos.",
+           lambda: True),
+    Modulo("datos_taller_ve_mecanico", "Mecánicos a domicilio",
+           "Mecánicos a domicilio con el perfil aprobado. Ven también pares de apriete y códigos.", lambda: False),
+    Modulo("datos_taller_ve_dueno", "Dueños de moto",
+           "Cualquier cuenta registrada. Nunca ven pares de apriete ni códigos de falla.", lambda: False),
+]
+POR_CLAVE = {m.clave: m for m in MODULOS + PRESENTACION + AUDIENCIA}
 
 
 def _guardados():

@@ -38,7 +38,7 @@ from django.http import FileResponse, Http404, HttpResponse, JsonResponse
 from django.views.decorators.cache import cache_control
 from django.views.decorators.clickjacking import xframe_options_sameorigin
 
-from . import diagramas, fallas, pico_placa
+from . import diagramas, fallas, fichas_manual, pico_placa
 from .despiece_variantes import (quitar_modelo, datos_tecnicos, nombre_por_sistema, nombres_de_empaques, nombres_de_sellos,
                                  nombres_distintos,
                                  separar_nombre, texto_tecnico)
@@ -723,7 +723,8 @@ def despiece_json(request, pk):
     # Las guías de las piezas son más de la mitad del peso (≈290 de 490 KB en la NMAX) y solo se leen al abrir la
     # guía de una pieza: van aparte (?guias=1) y el visor las pide después de pintar el esquema.
     if request.GET.get("guias"):
-        respuesta = JsonResponse({"guias": {str(p["id"]): p["guia"] for l in datos["laminas"] for p in l["partes"] if p.get("guia")}})
+        guias = {str(p["id"]): p["guia"] for l in datos["laminas"] for p in l["partes"] if p.get("guia")}
+        respuesta = JsonResponse({"guias": fichas_manual.agregar_a_guias(guias, datos["laminas"], despiece.linea, request.user)})
     else:
         registrar_evento(request, "despiece_abierto")
         # Láminas con esquema interactivo publicado (garaje/esquemas.py): el visor muestra «Ver cómo funciona»

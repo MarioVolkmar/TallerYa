@@ -1,0 +1,1 @@
+<span class="cs-estado {% if f.estado == 'verificada' %}cs-ok{% elif f.estado == 'por_corregir' %}cs-off{% else %}cs-est-vencido{% endif %}">{{ f.estado_nombre }}</span>{% if f.cambio %}<span class="cs-cuenta-correo">Cambió desde que se revisó</span>{% endif %}

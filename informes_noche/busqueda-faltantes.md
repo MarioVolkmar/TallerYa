@@ -2,6 +2,187 @@
 
 **Descargados 28 PDF** en `manual_despiece/` (13-dic), autorizados por Mario. Solo en local (fuera de git). Sin cuentas, sin pagos, sin captcha, sin commit, nada importado. La sección 00 es la lista completa con tamaño y fuente; la 0 da las páginas de mantenimiento; las 1 a 4 son la búsqueda original (lo que allí dice «no descargado» queda reemplazado por esta lista).
 
+## Ronda 9 (13-dic): mejorar aproximados
+**Bajados 5 PDF a Descargas** (portada y páginas comprobadas, ninguno en blanco). **Special 110 y Sport 100 ya tienen manual de taller.** Para copiar, el script.
+
+| Moto | Scribd | Qué es | Mejora |
+|---|---|---|---|
+| AKT Special 110 | [313416800](https://es.scribd.com/document/313416800) | manual de servicios AKT AK110S, español, 193 p. | primer taller de la línea (**exacto**, AK110S; no nombra la 110X CBS 2024) |
+| TVS Sport 100 | [615565255](https://es.scribd.com/document/615565255) | servicio Auteco TVS Sport 100 ELS/KLS, Colombia, 2021, 27 p. | primer taller de la línea (**exacto**, resumido) |
+| Libero 125 | [412984569](https://es.scribd.com/document/412984569) | servicio YBR125 2008 (27S-F8197-S0), español, 326 p. | en español y más nuevo que el YBR125ED 2005 (aproximado) |
+| Duke 200 | [644435431](https://es.scribd.com/document/644435431) | reparación KTM 200 Duke 2018, inglés, 302 p. | más nuevo que el 2016 |
+| Wave 110S | [389964177](https://es.scribd.com/document/389964177) | shop manual AFS110 2018 (Tailandia), inglés, 128 p. | **no mejora**: es de inyección y la colombiana es de carburador; no va en el script |
+
+- **Siguen sin taller:** CR4 125 (solo propietario y partes), CB 110 (solo propietario), Hunk 125R (solo propietario Xtreme 125R).
+- **Sin versión mejor:** Gixxer FI (fichas y catálogos), FZ 3.0 (propietario), XR 150L (el mismo anexo), Dio 110 (propietario 2023), CB 125F (catálogo GLR125 2015 y un resumen sin fuente), Hunk 160R 4V (el 2022 que ya hay).
+- **Fuentes gratuitas, nada de taller:** Yamaha Argentina (`/modelo/descargar-manual-de-servicio/<modelo>`) entrega manuales del propietario; los suplementos YBR125 Factor de curtomoto piden un manual base que está en 4shared con cuenta.
+- Scribd solo responde con la ventana de Chrome visible, y aun así lento.
+
+## Ronda 8 (13-dic): los 6 sin manual de taller
+| Moto | Bajado (en Descargas) | Qué es |
+|---|---|---|
+| Boxer CT 125 | `manualsplus-bajaj-ct125-ug-training-notes.pdf` ([manuals.plus](https://manuals.plus/bajaj/ct-125-ug-training-notes-manual), gratis, tercero) | Training Notes CT 125 UG, Bajaj India 2021, inglés, 133 p.: servicio y mantenimiento. **Exacto** (mercado India) |
+| Boxer CT 125 (apoyo) | [587455898](https://es.scribd.com/document/587455898) | servicio Boxer BM 125, Grupo Crosland (Perú), 124,6 cc, español, 37 p. |
+
+**Siguen sin taller:** CR4 125, Special 110, Hunk 125R, CB 110, TVS Sport 100. Probado en Scribd: TVS HLX 100/125 (solo catálogo y propietario), CB Twister/Livo/Dream Yuga, Xtreme 125R (solo propietario), Lifan 110 (solo catálogo), AKT 110/125 CR; en la web: HLX 100, CB Twister y Boxer BM125.
+**Falta:** probar más nombres y sitios para esos 5 (manuals.plus, portugués, indonesio, chino) y las mejoras de los aproximados (Libero, Gixxer FI, FZ 3.0, XR 150L, Wave 110S, Dio 110, CB 125F, Hunk 160R 4V). Candidato sin abrir: Platina 125 training [481092851](https://es.scribd.com/document/481092851) (116 p.).
+
+## Ronda 7 (13-dic): Scribd y fuentes de marca
+**Estado: 8 de 8 bajados** a Descargas y comprobados (portada, texto y páginas). Para copiarlos, el script de abajo. Chrome frenaba las descargas; se resolvió cerrando la pestaña y abriendo otra.
+
+| Moto | Scribd | Qué es | Mejora | Estado |
+|---|---|---|---|---|
+| XTZ 150 | [827193271](https://es.scribd.com/document/827193271) | servicio Crosser XTZ150 S/Z ABS 2020-2022, Brasil, portugués, 386 p. | primer manual de servicio (Flex y ABS: aproximado) | **bajado**, 386 p.: Yamaha Amazônia, XTZ150 S/Z ABS BlueFlex 2020-2022, Brasil |
+| Apache 160 2V | [784601905](https://es.scribd.com/document/784601905) | ficha técnica de servicio, 42 p., español | primera fuente de taller 2V | **bajado**, 42 p.: Auteco TVS Colombia, RTR 160 2V carburada, 2019-2020 |
+| CB 125F | [866795714](https://es.scribd.com/document/866795714) | shop manual 2015, 109 p. (mercado sin comprobar) | reemplaza al CBF125M 2009 | **bajado**, 109 p. escaneadas: Honda GLR125WH (2015), inyección, inglés; no es el mercado colombiano |
+| BWS 125 | [408420254](https://es.scribd.com/document/408420254) | servicio YW125/YW125X 2016, Yamaha Taiwán, español, 295 p. | primer servicio de la línea (es de inyección) | **bajado**, 295 p.: Yamaha Taiwán, YW125/YW125X BA4 2016, inyección, español |
+| Dynamic Pro 125 | [570278937](https://es.scribd.com/document/570278937) | manual técnico AKT Dynamic R 125 / Jet, 44 p. | aproximado, motor y transmisión | **bajado**, 44 p.: centro de entrenamiento AKT, nombra Dynamic R, Dynamic Pro y Jet 5; solo motor y transmisión |
+| FZ 25 | [755276153](https://es.scribd.com/document/755276153) | servicio Fazer 250 ABS 2018, Brasil, portugués, 388 p. | el manual base que faltaba (aproximado) | **bajado**, 388 p.: Yamaha Amazônia, Fazer 250 ABS BC5 2018, Brasil |
+| GN 125 | [873077567](https://es.scribd.com/document/873077567) | taller GN125F 2014 (Dachangjiang), español, 148 p. | más reciente que el de 1990 | **bajado**, 148 p.: Suzuki GN125F 2014 (China), traducido por máquina |
+| Pulsar 180 | [359606476](https://es.scribd.com/document/359606476) | manual de taller Pulsar 180/150, 124 p. (generación anterior) | PDF en vez del .doc | **bajado**, 124 p.: Bajaj Pulsar 180/150 DTS-i (Motomex), español, c. 2010 |
+
+- **AKT Special 110:** el catálogo actual ya está en `Downloads\Manuales y Catalogos Faltantes` (CBS 2024-2026); quedó en el script.
+- **No apareció servicio:** CR4 125 (solo propietario y catálogos), Boxer CT 125, TVS Sport 100, CB 110 (solo propietario, ya hay), Hunk 125R (solo propietario Xtreme 125R, ya hay), Libero 125 propietario de Colombia, Gixxer 150 FI (lo que hay es catálogo o el manual 2015 con carburador), FZ 3.0.
+- **No bajado por no mejorar:** XR 150L (es el mismo anexo), Activa SCV110 2009 (más antiguo que el Dio 2013), YBR125 2003.
+- Fuentes de marca (Bajaj, Hero, TVS, Suzuki): solo manuales del propietario.
+
+Segunda pasada (NKD, TT 125, Wave 110S, Eco Deluxe, Hunk 150, RC 200, Best 125, Raider): no apareció nada más nuevo o más completo que lo que ya hay.
+
+**XR 190L CT/S 2025 ([1063691491](https://es.scribd.com/document/1063691491)) no sirve:** 97 de sus 102 páginas están en blanco; el archivo subido es una captura de la web de Scribd, así que volver a bajarlo da lo mismo, y la búsqueda no mostró otra copia. No se borró y el script ya no lo copia. Usar `manual_despiece/honda-xr190l/MANUAL DE TALLER XR190L.pdf` (2017, español, 159 p. con texto).
+
+### Manual de taller de las 44 líneas
+Exacto: 21 · aproximado: 20 · ninguno: 3. Cuenta lo que está en `manual_despiece/`, en Descargas. «Exacto» = mismo modelo según título y primeras páginas.
+
+| Línea | Taller | Con qué |
+|---|---|---|
+| AKT CR4 125 | **ninguno** | solo propietario y catálogo |
+| AKT Dynamic Pro 125 | aproximado | guía AKT de motor y transmisión (la nombra) |
+| AKT NKD 125 | aproximado | servicio NKD y NKDR 2011-2012 |
+| AKT Special 110 | exacto | servicio AK110S (193 p.) |
+| AKT TT 125 DS | aproximado | AK125/150 TTR 2013 |
+| Bajaj Boxer CT 100 | aproximado | taller 2004-2006; Boxer KS-ES-Titanium |
+| Bajaj Boxer CT 125 | exacto | notas de entrenamiento y servicio CT 125 UG (133 p.) |
+| Bajaj Discover 125 | aproximado | servicio 153 p., versión anterior |
+| Bajaj Pulsar 180 | aproximado | UG (.doc); taller 180/150 |
+| Bajaj Pulsar NS 160 | exacto | servicio 2016 |
+| Bajaj Pulsar NS 200 | exacto | servicio |
+| Bajaj Pulsar RS 200 | exacto | servicio |
+| Hero Eco Deluxe 100 | aproximado | taller CD Dawn/Deluxe |
+| Hero Hunk 125R | **ninguno** | solo propietario y catálogo |
+| Hero Hunk 150 | aproximado | servicio Thriller 150 |
+| Hero Hunk 160R 4V | aproximado | taller Hunk 160R 2022 (sin comprobar 2V/4V) |
+| Honda CB 110 | **ninguno** | solo propietario y catálogo |
+| Honda CB 125F | aproximado | CBF125M 2009; 2015 |
+| Honda Dio 110 | aproximado | taller 2013 |
+| Honda Wave 110S | aproximado | servicio Wave 110 2012 |
+| Honda XR 150L | aproximado | solo anexo XR150LEK |
+| Honda XR 190L | exacto | taller XR190L 2017 (159 p., con anexo XR190CT), ya en disco |
+| KTM Duke 200 | exacto | reparación 2018 y 2016 |
+| KTM RC 200 | aproximado | motor de la Duke 200 |
+| Suzuki Best 125 | exacto | servicio 2015 |
+| Suzuki DR 150 | exacto | taller |
+| Suzuki Gixxer 150 | aproximado | servicio 2015, carburada |
+| Suzuki GN 125 | aproximado | servicio 1990; GN125F 2014 |
+| TVS Apache 160 (2V) | exacto | servicio Auteco 2019-2020 (carburada) |
+| TVS Apache 160 4V | exacto | servicio FI |
+| TVS Raider 125 | exacto | servicio FI 2023 |
+| TVS Sport 100 | exacto | servicio Auteco ELS/KLS 2021 (27 p.) |
+| Victory One | exacto | servicio |
+| Yamaha Aerox 155 | exacto | servicio 2021 |
+| Yamaha BWS 125 | exacto | YW125/YW125X 2016 inyección; Zuma 2009 |
+| Yamaha Crypton FI 115 | exacto | taller |
+| Yamaha FZ 2.0 | exacto | FZN150 2015 y complementario 2018 |
+| Yamaha FZ 25 | aproximado | suplemento 2019; Fazer 250 2018 |
+| Yamaha FZ 3.0 | aproximado | FZN150 2015/2018 |
+| Yamaha Libero 125 | aproximado | YBR125 2008 en español; YBR125ED 2005 y Custom |
+| Yamaha MT-03 | exacto | servicio 2018 |
+| Yamaha NMAX 155 | exacto | servicio 2022 (Indonesia) |
+| Yamaha XTZ 125 | exacto | taller |
+| Yamaha XTZ 150 | aproximado | Crosser XTZ150 Brasil 2020-2022 |
+
+## Ronda 6 (Scribd ya pagado, 13-dic): 29 PDF en Descargas
+Con las 2 de la ronda 5 suman 29. **Para copiarlos** a `manual_despiece/<moto>/` (la regla de permisos no deja hacerlo desde la sesión):
+```powershell
+powershell -ExecutionPolicy Bypass -File C:\dev\TallerYa\informes_noche\copiar-manuales-scribd.ps1
+```
+Ninguno reemplaza ni borra lo que hay. Las rutas y nombres finales están en el script.
+
+| Moto | Bajado | Ojo |
+|---|---|---|
+| NMAX 155 | servicio GPD155-A 2022 (507 p.) | Indonesia, inglés |
+| Aerox 155 | servicio GDR155-A 2021 (462 p.) | inglés |
+| Victory One | servicio (133 p.) | — |
+| AKT NKD | servicio NKD (243 p., escaneado) y AK125 SLR/NKDR 2011 (244 p.) | versiones anteriores |
+| AKT TT 125 | servicio AK125/150 TTR 2013 (264 p.) | |
+| AKT Special 110 | catálogo de partes AK110S 2004-2012 (83 p.) | antiguo |
+| Pulsar 180 | servicio UG (**archivo .doc**, no PDF) | modelo anterior |
+| NS 160 / NS 200 / RS 200 | servicio 176 p. / NS200 / 240 p. | |
+| Discover 125 / Boxer | servicio 153 p. (escaneado) / Boxer KS-ES-Titanium 115 p. | |
+| Apache 160 4V / Raider 125 | servicio FI 320 p. / Raider FI 2023 303 p. | |
+| Duke 200 | reparación 2016 (357 p., escaneado) | |
+| MT-03 | servicio 2018 (538 p.) | |
+| FZ 25 | suplementario FZN250-A 2019 (232 p.) | solo cambios, no el base |
+| FZ 2.0 / 3.0 | FZN150 2015 (310 p.) y complementario FZN150D 2018 (114 p.) | |
+| XTZ 125 | taller (292 p., escaneado) | |
+| BWS 125 | servicio Zuma YW125 2009 (338 p.); propietario 37D 2008 | carburada |
+| Wave 110S | servicio Wave 110 2012 (230 p.) | misma línea |
+| Eco Deluxe 100 | taller CD Dawn/Deluxe (64 p.) | misma línea, antiguo |
+| XR 190L | taller CT/S 2025 (102 p.) | **inservible: hojas en blanco** (ver Ronda 7) |
+| Hunk 160R 4V | catálogo 4V (247 p.) y taller Hunk 160R 2022 (502 p.) | comprobar si el taller es 2V o 4V |
+| Hunk 150 | servicio Thriller 150 (404 p.) | misma línea |
+
+Sin manual de servicio todavía: CR4 125, Dynamic Pro, Boxer CT 125, TVS Sport 100, Apache 160 2V, CB 110, CB 125F (ya hay uno de 2009), Dio 110 (hay 2013), XR 150L (hay anexo), Hunk 125R, Gixxer FI, FZ 3.0 propio, XTZ 150, Libero (hay YBR125ED 2005). Año y mercado se miraron solo en las primeras páginas.
+
+**Sigue:** copiar, y resumir cada manual en una ficha corta (torques, holguras, fluidos, diagnóstico, revisiones) para mejorar consejos y diagnósticos.
+
+## Ronda 5 (Scribd, 13-dic)
+**Solo se pudieron bajar 2 documentos:** la cuenta está en **prueba gratuita con 2 descargas** (quedan 0), no en premium. No se pagó ni se aceptó nada. El aviso ofrece la mensual a US$12,99 «a partir del 13/12/2026»; conviene revisar en la cuenta cuándo se cobra la prueba. Sin commit.
+
+**Segundo intento (13-dic, «mejorar lo que convenga»):** Scribd sigue en 0 descargas. Quedaron en `Downloads\Manuales`: XTZ 150 propietario Brasil 2025 (complementa; `XTZ150.pdf` en disco ya es manual de garantía de Colombia, mayo-2025) y Wave 110S catálogo 2016 de Bolivia, que **no hace falta** (el que ya está es de 2019).
+
+### Para copiar (la regla de permisos no deja escribir en `manual_despiece/`)
+Los dos PDF están en Descargas, comprobados (PDF real; portada y número de páginas):
+```powershell
+Copy-Item "$HOME\Downloads\913859599-CATALOGO-DE-REPUESTOS-HUNK-160-4V.pdf" "C:\dev\TallerYa\manual_despiece\hero-hunk-160r-4v\hunk-160r-4v-colombia-catalogo-repuestos-247p-scribd.pdf"
+```
+```powershell
+Copy-Item "$HOME\Downloads\740047365-*.pdf" "C:\dev\TallerYa\manual_despiece\yamaha-nmax-155\nmax155-gpd155a-bbd-2022-manual-servicio-indonesia-scribd.pdf"
+```
+
+### Por moto
+Lo de la última columna se identificó solo por título y páginas en el buscador: falta comprobar año y mercado al abrirlo.
+
+| Moto | Bajado o leído | Reemplaza | En Scribd sin bajar / no apareció |
+|---|---|---|---|
+| NMAX 155 | **servicio GPD155-A 2022 (BBD-F8197-EK), PT Yamaha Indonesia, inglés, 507 p.** | nada: es el primer manual de servicio | — |
+| Hunk 160R 4V | **catálogo de repuestos Colombia «HUNK 160 4V ACRB (Pre-Release)», 247 p.** | mejora el despiece aproximado de la 2V y el folleto de 1 página que había como «catálogo» | taller: [851594117](https://es.scribd.com/document/851594117) (502 p.; sin comprobar si es 2V o 4V) |
+| Victory One | — | — | servicio [408202586](https://es.scribd.com/document/408202586) (133 p.) |
+| AKT NKD 125 | — | — | servicio [444258414](https://es.scribd.com/document/444258414) (243 p.), [276845166](https://es.scribd.com/document/276845166) (AK 125 SLR/NKDR) |
+| AKT TT 125 DS | — | — | servicio AK 125/150 TTR [285795768](https://es.scribd.com/document/285795768) |
+| AKT Special 110 | — | — | catálogo [317636780](https://es.scribd.com/document/317636780) (83 p.), [616670409](https://es.scribd.com/document/616670409) |
+| AKT CR4 125 / Dynamic Pro | — | — | **no apareció** (solo la CR5) |
+| Pulsar 180 / NS 160 / NS 200 / RS 200 | — | — | servicio [427732805](https://es.scribd.com/document/427732805), [530081588](https://es.scribd.com/document/530081588), [430287251](https://es.scribd.com/document/430287251), [530084223](https://es.scribd.com/document/530084223) |
+| Discover 125 / Boxer CT 100 | — | — | servicio [306047136](https://es.scribd.com/document/306047136), [694985224](https://es.scribd.com/document/694985224) |
+| Boxer CT 125 | — | — | **no apareció** |
+| Aerox 155 | — | — | servicio 2021 [888692526](https://es.scribd.com/document/888692526) (462 p.) |
+| BWS 125 | leído en línea: propietario YW125CB 37D en español [702209489](https://es.scribd.com/document/702209489) | no reemplaza (ver abajo) | FI de Colombia: **no apareció**; taller Zuma 125 2009 [1052859180](https://es.scribd.com/document/1052859180) |
+| Libero 125 | — | — | [374767056](https://es.scribd.com/document/374767056), que figuraba como manual, es el **catálogo de partes** 1BV3 (ya está); propietario de Colombia: **no apareció** (hay YBR125ED Brasil [841935311](https://es.scribd.com/document/841935311), no mejora) |
+| TVS Apache 160 4V / Raider 125 | — | — | servicio [836112696](https://es.scribd.com/document/836112696), [824464992](https://es.scribd.com/document/824464992) |
+| TVS Sport 100 / Apache 160 2V | — | — | **no apareció** |
+| KTM Duke 200 / RC 200 | — | — | reparación Duke 125/200 2016 [566988961](https://es.scribd.com/document/566988961); RC 200 propia: no apareció |
+| MT-03 / FZ 25 / FZ 2.0 | — | — | servicio [834893386](https://es.scribd.com/document/834893386), [827258250](https://es.scribd.com/document/827258250), [669277291](https://es.scribd.com/document/669277291); FZ 150/160 [636148074](https://es.scribd.com/document/636148074) |
+| XTZ 125 / XTZ 150 | — | — | XTZ 125 [867140580](https://es.scribd.com/document/867140580); XTZ 150: no apareció servicio |
+| Wave 110S / Eco Deluxe 100 | — | — | Wave 110 [618260085](https://es.scribd.com/document/618260085); Eco [306120358](https://es.scribd.com/document/306120358) (64 p.) |
+| Honda CB 110, Dio 110, XR 150L, CB 125F; Hunk 125R y 150; Gixxer, GN 125; FZ 3.0 | — | — | **no apareció** servicio útil (XR 190L 2025: [1063691491](https://es.scribd.com/document/1063691491); Hunk 150: quizá Thriller 150 [611089624](https://es.scribd.com/document/611089624)) |
+
+### Intervalos
+**No se cambió ninguno** (por eso no se corrieron pruebas: no hay cambios de código ni de datos).
+- NMAX: ya son exactos con los manuales del propietario de Colombia, que mandan sobre un manual de servicio de Indonesia.
+- BWS: el 37D es de la versión con **carburador**, edición en español para Europa (menciona el Reino Unido; impreso en Taiwán, 2008). La ficha usa la Zuma 125 de inyección, más cercana a la BWS FI. Difiere en: aceite cada 2.000 km (hoy 3.000), válvulas cada 6.000 (hoy 3.000), frenos a los 1.000 y luego cada 6.000 (hoy 3.000). Coincide en: aceite 0,85 L, caja 0,13 L, bujía U22ESR-N, correa 18.000 y líquido de frenos cada 2 años. **Decide Mario** si el aceite baja a 2.000 (adelanta el aviso).
+
+### Sigue
+Con la suscripción paga, bajar en este orden: Victory One, NKD, TT, Pulsar/NS/RS, Discover, Boxer, Apache, Raider, Aerox, Duke, MT-03, FZ. Importar el despiece de la Hunk 160R 4V con el catálogo nuevo.
+
 ## Ronda 4 (13-dic): búsqueda, carga y lo que sigue sin fuente
 Sin commit. PDF nuevos solo en local. Regla del usuario aplicada: si no está la referencia exacta, sirve otra de la misma línea, marcada como aproximada. No se tocaron la NMAX (intervalos) ni la Pulsar 180.
 

@@ -431,7 +431,7 @@ RESULTADOS = {
         "causa": "Clutch patinando: discos gastados, resortes vencidos o cable sin juego",
         "explicacion": "Si sube de vueltas y no empuja, los discos de fricción ya no agarran. Primero se revisa el juego del "
                        "cable; si está bien, toca cambiar discos y resortes. Un aceite que no es para moto también lo hace patinar.",
-        "revisa": "Que la manigueta del clutch tenga juego libre (en la mayoría, 10 a 20 mm en la punta).",
+        "revisa": "Que la manigueta del clutch tenga juego libre (el que diga tu manual).",
         "piezas": [r"disco", r"separador", r"resorte (del |de )?(clutch|embrague)", r"plato", r"cable del clutch", r"canasta", r"centro"],
     },
     "clutch_no_suelta": {
@@ -487,15 +487,15 @@ RESULTADOS = {
         "sistema": "Transmisión CVT", "urgencia": "parar",
         "causa": "Mínimo muy alto o resortes del clutch centrífugo vencidos",
         "explicacion": "Si la rueda trasera gira en mínimo, el clutch centrífugo está agarrando antes de tiempo. Es peligroso "
-                       "en un semáforo: baja el mínimo o cambia los resortes del clutch.",
+                       "en un semáforo: no la sueltes sin freno y llévala al taller.",
         "piezas": [r"resorte", r"zapata", r"clutch", r"campana", r"tornillo de m[ií]nimo"],
         "otros_sistemas": ["Admisión"],
     },
     "transmision_final": {
         "sistema": "Transmisión final", "urgencia": "pronto",
         "causa": "Aceite de la transmisión final bajo o vencido, o retenedor que bota",
-        "explicacion": "La caja de la rueda trasera lleva su propio aceite. Si zumba o gotea, revisa el nivel y el retenedor "
-                       "del eje; sin aceite los engranajes se gastan rápido. Si el aceite llega a la llanta "
+        "explicacion": "La caja de la rueda trasera lleva su propio aceite. Si zumba o gotea, busca fugas en la caja y en el retenedor "
+                       "del eje; el aceite se cambia según el plan, y sin él los engranajes se gastan rápido. Si el aceite llega a la llanta "
                        "o al freno trasero, no la ruedes: patina.",
         "piezas": [r"aceite", r"retenedor", r"engranaje", r"pi[nñ][oó]n", r"eje", r"empaque", r"balinera"],
     },
@@ -527,8 +527,8 @@ RESULTADOS = {
     "frenos_chillan": {
         "sistema": "Frenos", "urgencia": "pronto",
         "causa": "Pastillas cristalizadas, sucias o al límite",
-        "explicacion": "El chillido suele ser polvo, pastillas cristalizadas o el aviso de desgaste. Se limpia, se lijan o "
-                       "se cambian; revisa también el disco.",
+        "explicacion": "El chillido suele ser polvo, pastillas cristalizadas o el aviso de desgaste. El taller las revisa o cambia; "
+                       "no soples el polvo. Revisa también el disco.",
         "piezas": [r"past(?:illa|a)s?\b", r"banda", r"disco", r"campana", r"caliper"],
     },
     "freno_pegado": {

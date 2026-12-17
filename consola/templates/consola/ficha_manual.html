@@ -1,0 +1,48 @@
+{% load consola %}
+<a href="?seccion=fichas" class="cs-volver">{% icono "atras" 16 %} Todas las fichas</a>
+<header class="cs-cabeza">
+  <h1 class="cs-h1" id="cs-titulo">{{ f.linea }}</h1>
+  <p class="cs-sub">{% include "consola/_estado_ficha.html" %}</p>
+  {% if f.revision.revisado_en %}<p class="cs-sub">Última revisión: {{ f.revision.revisado_por_nombre }}, {{ f.revision.revisado_en|date:"j M Y, H:i" }}.</p>{% endif %}
+</header>
+
+<section class="cs-tarjeta cs-ficha-bloque" aria-labelledby="ficha-fuentes">
+  <h2 class="cs-h3" id="ficha-fuentes">Fuentes</h2>
+  {% for nombre, datos in fuentes %}
+  <p class="cs-ficha-fuente"><strong>{{ nombre }}.</strong> {% for etq, v in datos %}{{ etq }}: {{ v }}{% if not forloop.last %} · {% endif %}{% endfor %}</p>
+  {% endfor %}
+  <p class="cs-ficha-fuente"><strong>{% if f.aproximado %}Datos aproximados.{% else %}Datos de su versión.{% endif %}</strong> {{ nota_aproximado }}</p>
+</section>
+
+{% if diferencias_ficha %}
+<details class="cs-tarjeta cs-ficha-bloque" open>
+  <summary class="cs-h3">Diferencias ({{ diferencias_ficha|length }})</summary>
+  <ul class="cs-ficha-lista">{% for d in diferencias_ficha %}<li>{{ d }}</li>{% endfor %}</ul>
+</details>
+{% endif %}
+
+{% for t in tablas %}
+<details class="cs-tarjeta cs-ficha-bloque">
+  <summary class="cs-h3">{{ t.titulo }} ({{ t.filas|length }})</summary>
+  {% if t.filas %}
+  <div class="cs-tabla-caja"><table class="cs-tabla cs-tabla-tarjetas cs-ficha-tabla">
+    <caption class="sr-only">{{ t.titulo }}</caption>
+    <thead><tr>{% for c in t.columnas %}<th scope="col">{{ c }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for fila in t.filas %}
+    <tr>{% for c in fila %}{% if c.lista %}<td data-etq="{{ c.etq }}"><ul class="cs-ficha-lista">{% for x in c.lista %}<li>{{ x }}</li>{% endfor %}</ul></td>{% elif c.texto != "" %}<td data-etq="{{ c.etq }}">{{ c.texto }}</td>{% else %}<td class="cs-ficha-nada"></td>{% endif %}{% endfor %}</tr>{% endfor %}
+    </tbody></table></div>
+  {% else %}<p class="cs-vacio">Esta ficha no trae datos aquí.</p>{% endif %}
+</details>
+{% endfor %}
+
+<section class="cs-tarjeta cs-ficha-bloque" aria-labelledby="ficha-marcar">
+  <h2 class="cs-h3" id="ficha-marcar">Tu revisión</h2>
+  <form method="post" action="{% url 'consola:revisar_ficha' f.slug %}" data-accion class="cs-form">
+    {% csrf_token %}<input type="hidden" name="volver" value="{{ request.get_full_path }}"><input type="hidden" name="huella" value="{{ huella }}">
+    <label class="cs-filtro"><span class="cs-etq">Estado</span>
+      <select name="estado" class="cs-campo campo">{% for valor, nombre in estados %}<option value="{{ valor }}"{% if valor == f.estado %} selected{% endif %}>{{ nombre }}</option>{% endfor %}</select></label>
+    <label class="cs-filtro"><span class="cs-etq">Nota</span>
+      <textarea name="nota" class="cs-campo cs-ficha-nota" rows="4" maxlength="1000" placeholder="Qué revisaste o qué hay que corregir">{{ f.revision.nota }}</textarea></label>
+    <button class="cs-btn">{% icono "check" 16 %} Guardar revisión</button>
+  </form>
+</section>

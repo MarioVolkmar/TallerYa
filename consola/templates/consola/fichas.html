@@ -1,0 +1,32 @@
+{% load consola %}
+<header class="cs-cabeza">
+  <h1 class="cs-h1" id="cs-titulo">Datos de taller</h1>
+  <p class="cs-sub">Lo resumido de los manuales de servicio de {{ total }} moto{{ total|pluralize }}. Revisa cada una y márcala; si el archivo cambia, vuelve a quedar sin revisar.</p>
+</header>
+
+<div class="cs-contadores">{% for valor, nombre, n in contadores %}
+  <a class="cs-contador" href="?seccion=fichas&amp;estado={{ valor }}"{% if form.estado.value == valor %} aria-current="page"{% endif %}><strong>{{ n }}</strong><span>{{ nombre }}</span></a>{% endfor %}
+</div>
+
+<form method="get" class="cs-filtros" role="search">
+  {% include "consola/_filtros_inicio.html" with clave="fichas" placeholder="Marca o línea" %}
+  <label class="cs-filtro"><span class="cs-etq">Estado</span>{{ form.estado }}</label>
+  <button class="cs-btn">{% icono "lupa" 16 %} Filtrar</button>
+  {% if filtrado %}<a class="cs-btn cs-btn-sec" href="?seccion=fichas">Quitar filtros</a>{% endif %}
+</form>
+
+{% if filas %}
+<div class="cs-tabla-caja"><table class="cs-tabla cs-tabla-tarjetas">
+  <caption class="sr-only">Estado de la revisión de cada moto</caption>
+  <thead><tr><th scope="col">Moto</th><th scope="col">Estado</th><th scope="col">Revisión</th><th scope="col">Datos</th></tr></thead>
+  <tbody>
+  {% for f in filas %}
+  <tr>
+    <td><a class="cs-cuenta-nombre" href="?seccion=fichas&amp;ficha={{ f.slug }}">{{ f.linea }}</a></td>
+    <td>{% include "consola/_estado_ficha.html" %}</td>
+    <td>{% if f.revision.revisado_en %}{{ f.revision.revisado_por_nombre }}, {{ f.revision.revisado_en|date:"j M Y, H:i" }}{% if f.revision.nota %}<span class="cs-cuenta-correo">{{ f.revision.nota|truncatechars:120 }}</span>{% endif %}{% else %}<span class="cs-off">Nadie la ha revisado</span>{% endif %}</td>
+    <td>{% if f.aproximado %}Aproximados{% else %}De su versión{% endif %}{% if f.diferencias %}<span class="cs-cuenta-correo">{{ f.diferencias }} diferencia{{ f.diferencias|pluralize }} por mirar</span>{% endif %}</td>
+  </tr>
+  {% endfor %}
+  </tbody></table></div>
+{% else %}<p class="cs-vacio">Ninguna moto con esos filtros.</p>{% endif %}

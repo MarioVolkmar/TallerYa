@@ -196,8 +196,8 @@ function fnAplicar(s,$){
   // manómetro (0 a 5 bar en 180°)
   $("fn7-aguja").style.transform=`rotate(${(-90+180*Math.min(1,(s.bar||0)/5)).toFixed(1)}deg)`;
   $("fn7-bar").textContent=(s.bar||0).toLocaleString("es-CO",{minimumFractionDigits:1,maximumFractionDigits:1})+" bar";
-  // color del aceite según los km (nuevo color miel; a 6.000 km casi negro)
-  const k=Math.min(1,(s.km||0)/6000),mez=(a,b)=>Math.round(a+(b-a)*k),col=`rgb(${mez(217,46)},${mez(164,30)},${mez(65,14)})`;
+  // color del aceite según los km (nuevo color miel; a 4.000 km casi negro)
+  const k=Math.min(1,(s.km||0)/4000),mez=(a,b)=>Math.round(a+(b-a)*k),col=`rgb(${mez(217,46)},${mez(164,30)},${mez(65,14)})`;
   $("fn7-gota").setAttribute("fill",col);$("fn7-aceite").setAttribute("fill",col);
   $("fn7-km").textContent=(s.km||0).toLocaleString("es-CO")+" km";
   $("fn7-aceite").style.transform=`scaleY(${s.vacio?.03:1})`;

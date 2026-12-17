@@ -435,6 +435,13 @@ summary.agenda-titulo::-webkit-details-marker { display: none; }
 .guia-revisar { order: 4; }
 .guia-hazlo { order: 5; }
 .guia-si-no { order: 6; }
+.guia-datos, .datos-filas { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); font-size: .9rem; line-height: 1.4; }
+.guia-datos dt, .datos-filas dt { color: var(--crema-2); padding-right: .9rem; }
+.guia-datos dt, .guia-datos dd, .datos-filas dt, .datos-filas dd { padding-block: .4rem; border-top: 1px solid var(--borde); }
+.guia-datos dd, .datos-filas dd { color: var(--crema); overflow-wrap: anywhere; }
+.datos-mas > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; justify-content: space-between; font-weight: 600; }
+.datos-mas > summary::after { content: "›"; color: var(--lava); font-size: 1.3rem; transition: transform .2s; }
+.datos-mas[open] > summary::after { transform: rotate(90deg); }
 .guia-compra { order: 7; }
 .guia-consejos { order: 8; }
 .guia-senales { border-left: 3px solid var(--mostaza); }

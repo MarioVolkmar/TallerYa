@@ -53,3 +53,30 @@ class Ajuste(models.Model):
         super().delete(*args, **kwargs)
         from .ajustes import invalidar
         invalidar()
+
+
+class RevisionFicha(models.Model):
+    """Lo que la administración marcó al revisar la ficha de manual de una moto (garaje/fichas_manual/<slug>.json).
+    `huella` es la del contenido revisado: si el JSON cambia, la revisión deja de valer y vuelve a salir pendiente."""
+
+    class Estado(models.TextChoices):
+        SIN_REVISAR = "sin_revisar", "Sin revisar"
+        VERIFICADA = "verificada", "Verificada"
+        POR_CORREGIR = "por_corregir", "Por corregir"
+
+    slug = models.CharField(max_length=80, unique=True)
+    linea = models.CharField("línea", max_length=120)
+    estado = models.CharField(max_length=12, choices=Estado.choices, default=Estado.SIN_REVISAR)
+    nota = models.TextField(blank=True, max_length=1000)
+    huella = models.CharField(max_length=64, blank=True)
+    revisado_por = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL, null=True, blank=True,
+                                     related_name="+")
+    revisado_por_nombre = models.CharField("quién", max_length=200, blank=True, help_text="Se guarda aparte por si borran la cuenta")
+    revisado_en = models.DateTimeField("cuándo", null=True, blank=True)
+
+    class Meta:
+        verbose_name = "revisión de ficha de taller"
+        verbose_name_plural = "revisiones de fichas de taller"
+
+    def __str__(self):
+        return self.linea or self.slug

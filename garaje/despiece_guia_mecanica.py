@@ -966,7 +966,7 @@ GUIA.update({
                 ["Si un hilo está roto, cámbiala: no esperes a que se reviente"], "facil"),
     "guaya_clutch": _g("Es la guaya del clutch: lleva la fuerza de la manigueta izquierda al mecanismo que separa los discos del clutch.",
                        "Lubrícala y ajusta su juego en cada mantenimiento.", ["Manigueta dura", "Los cambios entran duro o la moto se arrastra en neutro"],
-                       ["La manigueta debe tener un juego de 10 a 20 mm antes de empezar a halar."], "Si se revienta, no puedes desembragar para cambiar.",
+                       ["La manigueta debe tener un juego antes de empezar a halar: el que diga tu manual."], "Si se revienta, no puedes desembragar para cambiar.",
                        ["Ajusta el juego con el tensor de la manigueta"], "facil"),
     "sensor_gasolina": _g("Es el sensor de la gasolina (flotador del tanque): mide cuánta gasolina queda y mueve la aguja o las rayitas del tablero.",
                           _SIN_CAMBIO, ["El indicador marca mal o se queda quieto"], ["Compara lo que marca con lo que echas al tanquear."],

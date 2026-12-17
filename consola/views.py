@@ -11,7 +11,7 @@ from cuentas.limites import ip_cliente
 
 from . import ajustes, secciones
 from .acciones import ACCIONES, ErrorAccion, correr
-from .models import Ajuste
+from .models import Ajuste, RevisionFicha
 from .permisos import es_superusuario, solo_admin, solo_superusuario
 
 
@@ -66,6 +66,18 @@ def ajuste(request, clave):
         raise Http404("Ese módulo no existe.")
     obj, _ = Ajuste.objects.get_or_create(clave=clave, defaults={"valor": ajustes.ajuste(clave)})
     return _correr(request, ACCIONES["ajustes.cambiar"], obj)
+
+
+@solo_admin
+@require_POST
+def revisar_ficha(request, slug):
+    """Marca la revisión de una ficha de taller. La fila nace aquí, en la primera revisión."""
+    from .vistas.fichas import leer
+    ficha = leer(slug)
+    if not ficha:
+        raise Http404("Sin ficha de taller.")
+    obj, _ = RevisionFicha.objects.get_or_create(slug=slug, defaults={"linea": ficha[0]["linea"]})
+    return _correr(request, ACCIONES["fichas.revisar"], obj)
 
 
 def _correr(request, regla, obj):

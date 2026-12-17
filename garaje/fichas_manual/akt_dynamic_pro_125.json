@@ -1,0 +1,324 @@
+{
+ "linea": "AKT Dynamic Pro 125",
+ "fuentes": {
+  "servicio": {
+   "nombre": "Guía del Centro de Entrenamiento Técnico AKT: motor, transmisión y caja (Dynamic R, Dynamic Pro y Jet 5)",
+   "anio": null,
+   "mercado": "Colombia",
+   "codigo": ""
+  },
+  "propietario": {
+   "nombre": "Manual de usuario AKT Dynamic Pro CBS + Potencia",
+   "anio": 2021,
+   "mercado": "Colombia",
+   "codigo": ""
+  }
+ },
+ "aproximado": true,
+ "nota_aproximado": "Las medidas de motor y transmisión vienen de una guía de entrenamiento AKT sin año, común a Dynamic R, Dynamic Pro y Jet 5, y no traen pares de apriete ni datos de frenos, suspensión o sistema eléctrico. Confirmar ante cualquier diferencia física.",
+ "torques": [],
+ "holguras": [
+  {
+   "comp": "valvulas",
+   "que": "Válvula de admisión, en frío",
+   "valor": "0,10",
+   "unidad": "mm",
+   "pag": "10",
+   "fuente": "servicio"
+  },
+  {
+   "comp": "valvulas",
+   "que": "Válvula de escape, en frío",
+   "valor": "0,10",
+   "unidad": "mm",
+   "pag": "10",
+   "fuente": "servicio"
+  },
+  {
+   "comp": "ciguenal",
+   "que": "Juego lateral de la cabeza de biela, nuevo",
+   "valor": "0,10–0,35",
+   "unidad": "mm",
+   "pag": "41",
+   "fuente": "servicio"
+  },
+  {
+   "comp": "variador",
+   "que": "Peso de cada rodillo del variador (roller)",
+   "valor": "8",
+   "unidad": "g",
+   "pag": "17-18",
+   "fuente": "servicio"
+  },
+  {
+   "comp": "llanta",
+   "que": "Presión de llanta delantera en frío (120/70-12)",
+   "valor": "26",
+   "unidad": "psi",
+   "pag": "44-45 (43-44)",
+   "fuente": "propietario",
+   "lado": "del"
+  },
+  {
+   "comp": "llanta",
+   "que": "Presión de llanta trasera en frío, solo conductor (130/70-12)",
+   "valor": "28",
+   "unidad": "psi",
+   "pag": "44-45 (43-44)",
+   "fuente": "propietario",
+   "lado": "tras"
+  },
+  {
+   "comp": "llanta",
+   "que": "Presión de llanta trasera en frío, con pasajero",
+   "valor": "32",
+   "unidad": "psi",
+   "pag": "44-45 (43-44)",
+   "fuente": "propietario",
+   "lado": "tras"
+  }
+ ],
+ "fluidos": [
+  {
+   "comp": "aceite_motor",
+   "que": "Aceite de motor 4T",
+   "especificacion": "SAE 20W-50 o 10W-40, API SL o superior",
+   "cantidad": "800 cm³ en cambio; 900 cm³ con motor desarmado",
+   "pag": "40-41 (39-40); 43 de la guía",
+   "fuente": "propietario"
+  },
+  {
+   "comp": "aceite_transmision",
+   "que": "Aceite de transmisión final",
+   "especificacion": "SAE 80W-90",
+   "cantidad": "170 cm³ en cambio; 180 cm³ al reparar",
+   "pag": "31",
+   "fuente": "servicio"
+  }
+ ],
+ "limites": [
+  {
+   "comp": "cilindro_piston",
+   "sistema": "motor",
+   "pieza": "Pistón: diámetro mínimo",
+   "nuevo": "52,37–52,38 mm",
+   "limite": "52,32 mm",
+   "pag": "13",
+   "fuente": "servicio"
+  },
+  {
+   "comp": "ciguenal",
+   "sistema": "motor",
+   "pieza": "Juego lateral de la cabeza de biela, máximo",
+   "nuevo": "0,10–0,35 mm",
+   "limite": "0,55 mm",
+   "pag": "41",
+   "fuente": "servicio"
+  },
+  {
+   "comp": "motor",
+   "sistema": "lubricacion",
+   "pieza": "Bomba de aceite: holgura máxima entre rotor interno y externo",
+   "nuevo": "0,08 mm",
+   "limite": "0,12 mm",
+   "pag": "39",
+   "fuente": "servicio"
+  },
+  {
+   "comp": "motor",
+   "sistema": "lubricacion",
+   "pieza": "Bomba de aceite: holgura máxima entre rotores y base",
+   "nuevo": "0,06–0,08 mm",
+   "limite": "0,20 mm",
+   "pag": "39",
+   "fuente": "servicio"
+  },
+  {
+   "comp": "motor",
+   "sistema": "lubricacion",
+   "pieza": "Bomba de aceite: holgura máxima entre rotor externo y carcasa",
+   "nuevo": "0,06–0,08 mm",
+   "limite": "0,12 mm",
+   "pag": "39",
+   "fuente": "servicio"
+  },
+  {
+   "comp": "correa",
+   "sistema": "cvt",
+   "pieza": "Correa: ancho mínimo con calibrador (la guía lo llama «diámetro externo», pero es el ancho)",
+   "nuevo": "19,7 mm",
+   "limite": "18,7 mm",
+   "pag": "19",
+   "fuente": "servicio"
+  },
+  {
+   "comp": "clutch",
+   "sistema": "cvt",
+   "pieza": "Zapatas del clutch: espesor mínimo del material de fricción",
+   "nuevo": "3,7 mm",
+   "limite": "2,8 mm",
+   "pag": "20",
+   "fuente": "servicio"
+  },
+  {
+   "comp": "clutch",
+   "sistema": "cvt",
+   "pieza": "Campana del clutch: diámetro interior máximo (promedio de 3 medidas)",
+   "nuevo": "125 mm",
+   "limite": "126 mm",
+   "pag": "21",
+   "fuente": "servicio"
+  }
+ ],
+ "fallas": [
+  {
+   "sintoma": "Nivel bajo en el depósito del líquido de freno delantero",
+   "urgencia": "parar",
+   "aviso": "Puede perder el freno delantero; no rodar hasta revisarlo.",
+   "causas": [
+    {
+     "causa": "Líquido degradado o contaminado",
+     "como_comprobar": "Si se ve oscuro o sucio, cambiar todo el líquido"
+    },
+    {
+     "causa": "Pastillas gastadas",
+     "como_comprobar": "Si el líquido se ve claro, mirar el desgaste de las pastillas"
+    },
+    {
+     "causa": "Fuga en el sistema",
+     "como_comprobar": "Revisar manguera, bomba y mordaza"
+    }
+   ],
+   "pag": "31-33 (30-32)",
+   "fuente": "propietario"
+  },
+  {
+   "sintoma": "La manigueta del freno trasero tiene mucho juego",
+   "urgencia": "pronto",
+   "aviso": "El freno trasero también acciona levemente el delantero (CBS).",
+   "causas": [
+    {
+     "causa": "Varilla desajustada",
+     "como_comprobar": "Ajustar la tuerca del extremo de la varilla y probar el recorrido"
+    },
+    {
+     "causa": "Bandas gastadas",
+     "como_comprobar": "Si hay que ajustar demasiado, destapar y revisar las bandas"
+    }
+   ],
+   "pag": "43 (42)",
+   "fuente": "propietario"
+  },
+  {
+   "sintoma": "Llantas con desgaste disparejo o frenada poco efectiva",
+   "urgencia": "pronto",
+   "causas": [
+    {
+     "causa": "Presión alta",
+     "como_comprobar": "Desgaste en el centro y la llanta rebota al frenar: medir en frío"
+    },
+    {
+     "causa": "Presión baja",
+     "como_comprobar": "Desgaste en los bordes y se desliza en curva: medir en frío"
+    }
+   ],
+   "pag": "44 (43)",
+   "fuente": "propietario"
+  }
+ ],
+ "codigos": [],
+ "revisiones": [
+  {
+   "que": "Primer servicio: aceite de motor y apriete general",
+   "accion": "Cambiar aceite y apretar tornillería",
+   "km": 1000,
+   "meses": null,
+   "pag": "10 (9)",
+   "fuente": "propietario"
+  },
+  {
+   "que": "Aceite de motor",
+   "accion": "Cambiar; nivel con la moto fría y el medidor sin roscar",
+   "km": 2000,
+   "meses": null,
+   "pag": "39 (38)",
+   "fuente": "propietario"
+  },
+  {
+   "que": "Holgura de válvulas",
+   "accion": "Revisar y ajustar en frío",
+   "km": 2500,
+   "meses": null,
+   "pag": "16-34 (manual de garantías AKT)",
+   "fuente": "garantias"
+  },
+  {
+   "que": "Frenos (pastillas y bandas)",
+   "accion": "Limpiar y ajustar; cambiar según desgaste",
+   "km": 2500,
+   "meses": null,
+   "pag": "16-34 (manual de garantías AKT)",
+   "fuente": "garantias"
+  },
+  {
+   "que": "Batería y suspensión trasera",
+   "accion": "Revisar y ajustar",
+   "km": 2500,
+   "meses": null,
+   "pag": "16-34 (manual de garantías AKT)",
+   "fuente": "garantias"
+  },
+  {
+   "que": "Correa CVT",
+   "accion": "Revisar (primera a los 3.000 km, luego cada 6.000); cambiar si está gastada",
+   "km": 6000,
+   "meses": null,
+   "pag": "42 (41)",
+   "fuente": "propietario"
+  },
+  {
+   "que": "Filtro de aire",
+   "accion": "Revisar en cada servicio y cambiar; antes si hay mucho polvo; no soplar con aire a presión",
+   "km": 6000,
+   "meses": null,
+   "pag": "36 (35)",
+   "fuente": "propietario"
+  },
+  {
+   "que": "Clutch de zapatas",
+   "accion": "Mantenimiento preventivo; grasa fina en los ejes del soporte",
+   "km": 6000,
+   "meses": null,
+   "pag": "30",
+   "fuente": "servicio"
+  },
+  {
+   "que": "Aceite de transmisión",
+   "accion": "Cambiar (revisiones de 5.500, 10.500 y 18.000 km)",
+   "km": 6000,
+   "meses": null,
+   "pag": "16-34 (manual de garantías AKT)",
+   "fuente": "garantias"
+  },
+  {
+   "que": "Bujía",
+   "accion": "Cambiar (revisiones de 10.500 y 23.000 km)",
+   "km": 10500,
+   "meses": null,
+   "pag": "16-34 (manual de garantías AKT)",
+   "fuente": "garantias"
+  },
+  {
+   "que": "Líquido de frenos",
+   "accion": "Cambiar cada año o en la revisión de 13.000 km",
+   "km": 13000,
+   "meses": 12,
+   "pag": "32 (31); 16-34 (manual de garantías AKT)",
+   "fuente": "propietario"
+  }
+ ],
+ "diferencias": [
+  "Correa CVT: el manual del usuario manda revisarla a los 3.000 km y luego cada 6.000; la guía de entrenamiento recomienda cambiarla cada 12.000 km o al llegar al límite.",
+  "Aceite de motor: la guía indica solo SAE 20W-50; el manual del usuario admite también 10W-40."
+ ]
+}

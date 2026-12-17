@@ -9,6 +9,7 @@ from django.urls import reverse
 from talleres.models import Servicio, Taller
 
 from . import diagnostico as dx
+from . import fichas_manual
 from .models import Despiece
 from .plan import calcular_plan
 from .views import base_en_cache, datos_despiece
@@ -61,7 +62,16 @@ def despiece_publico(request, pk):
     sin_moto = SimpleNamespace(pk=0, km_actual=0, nombre_completo=str(despiece.linea))
     datos = datos_despiece(despiece, SimpleNamespace(moto=sin_moto, tareas=[], piezas=lambda: {}))
     datos.pop("registro", None)   # registrar mantenimiento no aplica sin moto del garaje
-    return JsonResponse(datos)
+    guias = {str(p["id"]): p["guia"] for l in datos["laminas"] for p in l["partes"] if p.get("guia")}
+    guias = fichas_manual.agregar_a_guias(guias, datos["laminas"], despiece.linea, request.user)
+    for l in datos["laminas"]:
+        for p in l["partes"]:
+            if str(p["id"]) in guias:
+                p["guia"] = guias[str(p["id"])]
+    respuesta = JsonResponse(datos)
+    if request.user.is_authenticated:
+        respuesta["Cache-Control"] = "private, no-store"   # puede llevar datos de taller, que dependen de la cuenta
+    return respuesta
 
 
 def _tarjetas_diagnostico(talleres, moto, usuario):
@@ -207,6 +217,7 @@ def diagnostico(request):
         "datos_url": (reverse("garaje:despiece_json", args=[moto.pk]) if moto and despiece
                       else reverse("garaje:diagnostico_despiece", args=[despiece.pk]) if despiece else None),
         "servicio": servicio, "nombre_servicio": nombre_servicio,
+        "datos_taller": fichas_manual.para_diagnostico(despiece.linea, clave, subgrupo, request.user) if despiece else None,
         "talleres": _tarjetas_diagnostico(talleres.order_by("-destacado", "-verificado", "nombre")[:3], moto, request.user),
         "directorio": _url(reverse("talleres:directorio"), servicio=servicio.pk if servicio else None),
     })

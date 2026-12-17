@@ -10,4 +10,5 @@ urlpatterns = [
     path("consola/alta-taller/", alta_taller.alta, name="alta_taller"),
     path("consola/ajuste/<str:clave>/", views.ajuste, name="ajuste"),
     path("consola/accion/<str:clave>/<int:pk>/", views.ejecutar, name="accion"),
+    path("consola/ficha-taller/<slug:slug>/revisar/", views.revisar_ficha, name="revisar_ficha"),
 ]

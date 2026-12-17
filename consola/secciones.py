@@ -100,6 +100,8 @@ SECCIONES = [
             descripcion="Vistas del perfil y clics en WhatsApp y llamar por taller, mes a mes."),
     Seccion("faltantes", "Qué le falta a cada moto", "llave", "consola.vistas.faltantes.seccion",
             descripcion="Intervalos, fallas, despiece, láminas, 3D, fotos y fuentes de cada línea del catálogo, con su infográfico en PDF."),
+    Seccion("fichas", "Datos de taller", "sello", "consola.vistas.fichas.seccion",
+            descripcion="Revisar lo resumido de los manuales de servicio de cada moto y marcarlo como verificado o por corregir."),
     Seccion("catalogos", "Catálogos", "lista", descripcion="Barrios, servicios, marcas y líneas de moto."),
     Seccion("notificaciones", "Notificaciones", "campana", descripcion="Notificaciones y correos enviados con su estado."),
     Seccion("configuracion", "Configuración", "ajustes", "consola.vistas.configuracion.seccion", superusuario=True,
@@ -123,7 +125,7 @@ SUELTAS = ("resumen", "aprobaciones")
 GRUPOS = [
     ("Personas", ("usuarios", "mecanicos", "talleres", "proveedores")),
     ("Negocio", ("citas", "inspecciones", "usadas", "plus", "cupones")),
-    ("Contenido", ("moderacion", "faltantes", "catalogos", "notificaciones")),
+    ("Contenido", ("moderacion", "faltantes", "fichas", "catalogos", "notificaciones")),
     ("Sitio", ("metricas", "configuracion", "bitacora")),
 ]
 

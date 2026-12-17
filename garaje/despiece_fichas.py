@@ -25,7 +25,7 @@ FICHAS = {
     # ---------------- Frenos ----------------
     "BRAKE PAD KIT": _f(
         "Son las piezas que aprietan el disco para frenar. Tienen un material de fricción que se va gastando con cada frenada.",
-        "Revísalas cada 3.000 km y cámbialas cuando les queden unos 2 mm de material. En ciudad, con mucho pare y arranque, se gastan más rápido.",
+        "Revísalas cada 3.000 km aprox. y cámbialas cuando les queden unos 2 mm de material (aprox.). En ciudad, con mucho pare y arranque, se gastan más rápido.",
         ["Chillido metálico al frenar", "La manigueta llega más cerca del puño", "La moto tarda más en detenerse", "Rayas profundas en el disco"],
         ["Cambia siempre el juego completo, nunca una sola pastilla", "Después de cambiarlas, frena suave los primeros 100 km para que asienten",
          "Si llegan al metal dañan el disco y la reparación sale mucho más cara", "Prefiere repuesto original o de marca reconocida"],
@@ -151,7 +151,7 @@ FICHAS = {
         "Se cambia cuando lo pide el plan de tu moto (según el modelo, entre 6.000 y 15.000 km, y en algunas más); antes, si la moto prende mal.",
         ["La moto prende con dificultad", "Se apaga en ralentí o tiene tirones", "Consume más gasolina"],
         ["Usa siempre la referencia indicada para tu moto", "El color de la punta dice mucho: café claro es lo normal; negra indica mezcla rica",
-         "Aprieta con la mano y luego un cuarto de vuelta con la llave"],
+         "Enróscala a mano y apriétala al torque del manual, con el motor frío"],
         "facil", "Lo puedes hacer tú con una llave de bujías"),
     "VALVE, INTAKE": _f(
         "Abre y cierra el paso de la mezcla de aire y gasolina hacia el cilindro.",
@@ -193,7 +193,7 @@ FICHAS = {
         "Se quita en cada cambio de aceite. Lo que se cambia es su arandela o empaque, no el tapón.",
         ["Goteo de aceite debajo del motor"],
         ["Cambia su arandela de sello si está aplastada", "No lo aprietes de más: puedes dañar la rosca del cárter",
-         "Saca el aceite con el motor tibio: sale mejor"],
+         "Con el motor tibio sale mejor; cuidado: el aceite y el escape queman"],
         "facil", "Lo puedes hacer tú con una llave y una vasija"),
     "STRAINER, OIL": _f(
         "Es una malla que atrapa partículas metálicas y suciedad del aceite antes de que lleguen al motor.",
@@ -293,7 +293,7 @@ FICHAS = {
         ["La moto se hunde mucho al frenar", "Queda más baja adelante"], ["Si llevas parrillero seguido, puede convenir un resorte más firme"], "taller"),
     "SHOCK ABSORBER": _f(
         "Es el amortiguador trasero: absorbe los golpes y controla que la moto no rebote.",
-        "Revísalo cada 20.000 km (orientativo; fugas y rebote), o antes si rebota o bota aceite; dura entre 20.000 y 40.000 km según el uso.",
+        "Revísalo cada 20.000 km (orientativo; fugas y rebote), o antes si rebota o bota aceite; dura entre 20.000 y 40.000 km aprox. según el uso.",
         ["La moto rebota después de un hueco", "Aceite en el cuerpo del amortiguador", "Golpe seco al pasar resaltos"],
         ["Ajusta la precarga si llevas parrillero o carga", "Cambia los dos al tiempo si la moto tiene doble amortiguador"],
         "media"),
@@ -341,6 +341,54 @@ FICHAS = {
     "STOP SWITCH": _f(
         "Prende la luz de freno cuando aprietas la manigueta.", "Revisa la luz de freno cada semana.",
         ["La luz de freno no prende o queda prendida"], ["Pídele a alguien que te mire la luz mientras frenas"], "media"),
+
+    # ---------------- Versiones genéricas: la misma palabra fuera del sistema de la ficha de arriba ----------------
+    "*BALINERA": _f(
+        "Es un rodamiento (balinera): deja que un eje o un piñón gire suave y sin juego.",
+        "No tiene cambio periódico; se cambia si suena, tiene juego o gira áspero al desarmar.",
+        ["Zumbido o ruido que crece con las revoluciones o la velocidad", "Juego en el eje"],
+        ["Al montarla no la golpees por la pista que no está ajustando"], "taller"),
+    "*RETEN": _f(
+        "Es un retén: un sello de caucho que evita que se salga el aceite por donde un eje entra o sale de una tapa.",
+        "Se cambia si hay fuga o cuando se desarma esa parte.",
+        ["Manchas o goteo de aceite alrededor del eje"],
+        ["Se monta nuevo y con cuidado de no cortar el labio", "Si el aceite puede llegar al freno o a la llanta, no la ruedes"], "taller"),
+    "*PALANCA": _f(
+        "Es una palanca: transmite el movimiento de la mano, el pie o una guaya a otra pieza.",
+        "No tiene cambio periódico; se cambia si está doblada, rota o con juego.",
+        ["Palanca dura, floja o que no regresa"], ["Revisa que su eje y su resorte estén en buen estado"], "media"),
+
+    # ---------------- Piezas de desgaste con otros nombres ----------------
+    "*BANDAS": _f(
+        "Son las bandas del freno de tambor: se abren dentro de la campana y frenan la rueda.",
+        "Revísalas según el plan de tu moto y cámbialas cuando el material esté delgado.",
+        ["Hay que pisar o apretar mucho para frenar", "Chillido o roce al frenar", "La moto tarda más en detenerse"],
+        ["Cambia el juego completo", "No soples el polvo del tambor", "Al armar, ajusta el freno y pruébalo quieto antes de rodar"],
+        "media", "Con herramienta y práctica; si dudas, mejor en el taller"),
+    "*CADENA": _f(
+        "Es la cadena de transmisión: lleva la fuerza del motor a la rueda trasera.",
+        "Revísala, lubrícala y ténsala seguido (ver el plan de tu moto). Se cambia junto con los piñones.",
+        ["Golpeteo o ruido al acelerar", "Eslabones tiesos u oxidados", "Ya no se puede tensar más"],
+        ["Límpiala y lubrícala con el motor apagado", "Cambia cadena y piñones como juego"], "media"),
+    "*SPROCKETS": _f(
+        "Son los piñones de la cadena: el de salida del motor y la corona de la rueda trasera.",
+        "Revísalos con la cadena; se cambian junto con ella.",
+        ["Dientes en forma de gancho o afilados", "La cadena salta o suena"],
+        ["No pongas cadena nueva sobre piñones gastados"], "taller"),
+    "*DISCOS": _f(
+        "Son los discos del clutch: al soltar la manigueta se aprietan entre sí y pasan la fuerza del motor a la caja.",
+        "No tienen cambio periódico; se cambian cuando el clutch patina o se pega.",
+        ["El motor sube de revoluciones pero la moto no avanza igual", "Los cambios entran duros", "Tirones al salir"],
+        ["Cambia el juego completo y usa el aceite que pide tu moto", "Revisa antes el juego de la manigueta"], "taller"),
+    "*PLATO": _f(
+        "Es el plato de presión del clutch: los resortes lo empujan para apretar los discos.",
+        "No tiene cambio periódico; se revisa al cambiar discos.",
+        ["El clutch patina o no desacopla bien"], ["Revisa que esté plano y sin marcas"], "taller"),
+    "*FILTRO_ACEITE": _f(
+        "Atrapa la suciedad del aceite antes de que vuelva al motor.",
+        "Se cambia o se limpia en el cambio de aceite, según el tipo y el plan de tu moto.",
+        ["Aceite muy sucio poco después del cambio", "Goteo por la tapa del filtro"],
+        ["Cambia también el o-ring de la tapa", "Motor apagado y tibio, no caliente"], "media"),
 }
 
 # Guías genéricas por tipo de pieza (palabra principal de la descripción).
@@ -393,10 +441,30 @@ _CATEGORIA_POR_PALABRA = {
     "COVER": "tapas", "CAP": "tapas", "PLUG": "tapas",
 }
 
-# Ajustes según el sistema (la misma pieza cumple funciones distintas según dónde está).
-_POR_SISTEMA = {
-    ("OIL SEAL", "llanta_del"): "WHEEL OIL SEAL", ("OIL SEAL", "llanta_tras"): "WHEEL OIL SEAL",
-}
+# Otros nombres de piezas de desgaste (también en español, de AKT y Victory): (patrón, ficha, sistemas donde vale o None).
+_FRENOS = ("freno_del", "freno_tras", "llanta_del", "llanta_tras")
+_TRACCION = ("cadena", "llanta_tras", "suspension_tras", "freno_tras")
+_POR_PATRON = [
+    (r"^RET[EÉ]N(EDOR)? (DE )?V[AÁ]LVULA", "SEAL, VALVE STEM", None),
+    (r"^RET[EÉ]N(EDOR)?\b(?!.*(RESORTE|RODAMIENTO|BALINERA|BALINES|GUAYA|CABLE|MANGUERA))", "OIL SEAL", None),
+    (r"^(BALL BEARING|RODAMIENTO|BALINERA)\b", "BEARING", None),
+    (r"^(SHOE SET(?!.*CLUTCH)|BRAKE SHOE|SHOE COMP|KIT BANDAS|BANDAS? (DE )?(FRENO|DEL|TRAS))", "*BANDAS", _FRENOS),
+    (r"^(PAD SET|PAD KIT|PAD ASSY|BRAKE PAD|KIT PASTILLAS|PASTILLAS?\b)", "BRAKE PAD KIT", _FRENOS),
+    (r"^(DIS[KC], ?((FR|RR)\.? |FRONT |REAR )?BRAKE|BRAKE DIS[KC]|DISCO (DE )?FRENO)", "DISK, BRAKE",
+     _FRENOS + ("cadena",)),
+    (r"^((KIT )?CADENA(?!,? ?LEVA)|KIT SPROCKET Y CADENA|CHAIN(,? ?(DRIVE|ASSY))*$|CHAIN ASSY, ?DRIVE|CHAIN, ?DRIVE|CHAIN DRIVE)",
+     "*CADENA", _TRACCION),
+    (r"^(SPROCKET(?!.*CAM)|KIT SPROCKET|KIT CORONA|CORONA\b|PIÑON,? SALIDA|PIÑON CONDUCTOR RELACI|PIÑON CONDUCIDO DE LA TRA)",
+     "*SPROCKETS", _TRACCION),
+    (r"^(DIS[CK], ?CLUTCH PRESSURE|PLATE, ?CLUTCH PRESSURE|PRESIONADOR DISCOS)", "*PLATO", None),
+    (r"^(DIS[CK]( B)?,? ?CLUTCH FRICTION|DISCOS? MET[AÁ]LICOS? (DE )?(CLUTCH|EMBRAGUE)|PLATE, ?CLUTCH( DRIVEN?( NO)?| FRICTION)?$|KIT DISCOS|DISCOS? (DE )?(CLUTCH|EMBRAGUE|SEPARADOR))",
+     "*DISCOS", None),
+    (r"^(PISTON RING SET|RING SET, ?PISTON|(KIT )?ANILLOS\b|ANILLO, JUEGO DEL PIST)", "RING, PISTON", None),
+    (r"^(FILTRO (DE )?ACEITE|ELEMENTO?\b.*FILTR.*ACEITE|CEDAZO|SCREEN, ?OIL|ELEMENT,? (ASSY, )?OIL|OIL FILTER)", "*FILTRO_ACEITE", None),
+    (r"^(FILTRO (DE )?AIRE|ELEMENTO?\b(?!.*ACEITE).*FILTRO? (DE(L)? )?AIRE|ELEMENTO? FILTR(?!.*ACEITE)|ESPUMA FILTRO|AIR FILTER)", "ELEMENT, AIR CLEANER", None),
+]
+# Palancas que no son maniguetas de freno (clutch, choke, cambios, llave de gasolina, leva del freno de tambor).
+_NO_MANIGUETA = r"CLUTCH|CHOKE|COCK|SHIFT|GEAR|CAM|PUSH"
 
 
 def _normalizar(texto):
@@ -424,14 +492,34 @@ def _vale(k, pieza):
     return k not in _SOLO_CVT or pieza == "correa"
 
 
-def ficha_para(descripcion, pieza=""):
-    clave = _normalizar(descripcion)
-    clave = _POR_SISTEMA.get((clave, pieza), clave)
+def _ficha_base(clave, pieza):
+    """Clave de la ficha que corresponde por nombre (exacta, por prefijo o por patrón), sin mirar aún el sistema."""
     if clave in _FICHAS and _vale(clave, pieza):
-        return dict(_FICHAS[clave])
+        return clave
     candidatos = [k for k in _FICHAS if _prefijo(clave, k) and _vale(k, pieza)]
     if candidatos:
-        return dict(_FICHAS[max(candidatos, key=len)])
+        return max(candidatos, key=len)
+    return next((ficha for patron, ficha, piezas in _POR_PATRON
+                 if (piezas is None or pieza in piezas) and re.search(patron, clave)), None)
+
+
+def _clave_ficha(clave, pieza):
+    """Como _ficha_base, pero el texto de rueda, de barra o de manigueta solo vale en su sistema."""
+    k = _ficha_base(clave, pieza)
+    if k == "BEARING" and pieza not in ("llanta_del", "llanta_tras"):
+        return "*BALINERA"
+    if k == "OIL SEAL" and pieza != "suspension_del":
+        return "WHEEL OIL SEAL" if pieza in ("llanta_del", "llanta_tras") else "*RETEN"
+    if k == "LEVER" and (pieza not in ("", "freno_del", "freno_tras") or re.search(_NO_MANIGUETA, clave)):
+        return "*PALANCA"
+    return k
+
+
+def ficha_para(descripcion, pieza=""):
+    clave = _normalizar(descripcion)
+    k = _clave_ficha(clave, pieza)
+    if k:
+        return dict(_FICHAS[k])
     palabra = re.split(r"[ ,]", clave, maxsplit=1)[0]
     return dict(CATEGORIAS[_CATEGORIA_POR_PALABRA.get(palabra, "general")])
 
@@ -445,7 +533,7 @@ def _x(como_revisar, si_no, al_comprar):
 
 EXTRAS = {
     "BRAKE PAD KIT": _x(
-        ["Mira por el caliper, desde abajo o de lado: debe quedar material de fricción visible (más de 2 mm).",
+        ["Mira por el caliper, desde abajo o de lado: debe quedar material de fricción visible (más de 2 mm aprox.).",
          "Si la pastilla tiene una ranura en el centro y ya no se ve, está gastada.",
          "Aprieta la manigueta: debe sentirse firme y frenar antes de llegar al puño."],
         "Al llegar al metal, la pastilla raya el disco, el freno pierde fuerza y el arreglo pasa de unas pastillas a pastillas más disco.",
@@ -589,12 +677,12 @@ EXTRAS = {
         "Resortes vencidos hacen que la moto se hunda al frenar y toque fondo en los huecos.",
         ["Si llevas parrillero o carga seguido, pregunta por resortes más firmes."]),
     "SHOCK ABSORBER": _x(
-        ["Empuja la parte trasera hacia abajo y suelta: debe subir una vez y quedarse quieta.",
+        ["Con la moto bien soportada, empuja la parte trasera hacia abajo y suelta: debe subir una vez y quedarse quieta.",
          "Mira el cuerpo del amortiguador: no debe tener aceite."],
         "Un amortiguador vencido hace rebotar la moto, cansa al conductor y gasta más la llanta trasera.",
         ["Si tu moto tiene dos, cámbialos en pareja."]),
     "BATTERY ASSY": _x(
-        ["Si tienes multímetro: con la moto apagada debe marcar unos 12,6 V; con el motor encendido, entre 13,5 y 14,5 V.",
+        ["Si tienes multímetro: con la moto apagada debe marcar unos 12,6 V aprox.; con el motor encendido, entre 13,5 y 14,5 V aprox.",
          "Revisa que los bornes estén limpios y apretados.",
          "Si la moto prende lento en las mañanas, es la primera señal."],
         "Una batería débil puede dejarte sin arranque y afectar la inyección y el tablero.",
@@ -612,6 +700,42 @@ EXTRAS = {
         ["Si la moto tarda en reconocer la llave o el tablero avisa batería baja, cambia la pila."],
         "Con la pila agotada, la moto no reconoce la llave y no te deja prender.",
         ["La pila es tipo moneda (normalmente CR2032); revisa la que trae la tuya antes de comprar."]),
+    "*BALINERA": _x(
+        ["Con la pieza desarmada, gírala con la mano: debe rodar suave, sin ruido ni juego."],
+        "Una balinera dañada hace ruido, desgasta el eje y puede trabar el conjunto.",
+        ["Lleva la vieja: la referencia viene marcada en la pista."]),
+    "*RETEN": _x(
+        ["Busca aceite alrededor del eje y de la tapa."],
+        "Una fuga baja el nivel de aceite y puede dañar lo que hay al otro lado.",
+        ["Compra la medida exacta: viene marcada en el retén."]),
+    "*PALANCA": _x(
+        ["Acciónala: debe moverse suave, sin juego de lado, y regresar."],
+        "Una palanca doblada o floja no mueve bien la pieza que acciona.",
+        ["Lleva la vieja de muestra y di el modelo y año de tu moto."]),
+    "*BANDAS": _x(
+        ["Mira el indicador de desgaste del freno, si tu moto lo tiene, y el recorrido del pedal o la manigueta."],
+        "Sin material, el freno pierde fuerza y el metal daña la campana.",
+        ["Pide el juego de tu moto y revisa la campana al cambiarlas."]),
+    "*CADENA": _x(
+        ["Con el motor apagado, revisa el juego de la cadena y compáralo con el del manual o la etiqueta del basculante."],
+        "Una cadena floja o gastada puede salirse o romperse y trabar la rueda.",
+        ["Compra el paso y la cantidad de eslabones de tu moto, mejor en kit con los piñones."]),
+    "*SPROCKETS": _x(
+        ["Con el motor apagado, mira los dientes de la corona: deben ser parejos, sin forma de gancho."],
+        "Piñones gastados dañan la cadena nueva y la hacen saltar.",
+        ["Respeta el número de dientes original."]),
+    "*DISCOS": _x(
+        ["Si al acelerar en subida suben las revoluciones y la moto no responde, puede estar patinando."],
+        "El clutch patina cada vez más y puede dejarte varado.",
+        ["Pide el juego completo de tu modelo, con empaque de la tapa."]),
+    "*PLATO": _x(
+        ["El taller revisa que esté plano y sin marcas al destapar el clutch."],
+        "Un plato torcido hace que el clutch patine o arrastre.",
+        ["Cámbialo solo si está marcado o torcido."]),
+    "*FILTRO_ACEITE": _x(
+        ["En el cambio de aceite, mira el filtro y su o-ring."],
+        "Un filtro tapado o mal sellado deja el motor con aceite sucio o con fugas.",
+        ["Compra el filtro de tu modelo con su o-ring."]),
 }
 
 EXTRAS_CATEGORIA = {
@@ -661,7 +785,7 @@ SISTEMAS = {
     "freno_del": "el freno delantero", "freno_tras": "el freno trasero",
     "correa": "la transmisión automática (variador y clutch)", "aceite": "la lubricación del motor",
     "filtro_aire": "la admisión de aire y la inyección", "bujia": "el cilindro y la culata",
-    "motor": "las válvulas del motor", "refrigeracion": "el sistema de refrigeración",
+    "motor": "el motor", "refrigeracion": "el sistema de refrigeración",
     "llanta_del": "la rueda delantera", "llanta_tras": "la rueda trasera",
     "suspension_del": "la suspensión delantera y la dirección", "suspension_tras": "el basculante y los amortiguadores",
     "bateria": "el sistema eléctrico",
@@ -677,16 +801,21 @@ def _categoria(clave):
 def tiene_guia_propia(descripcion):
     """¿El catálogo de guías conoce esta pieza por su nombre (no solo por su categoría)?"""
     clave = _normalizar(_ALIAS.get(_normalizar(descripcion)) or descripcion)
-    if clave in _FICHAS or any(_prefijo(clave, k) for k in _FICHAS):
-        return True
-    return clave in _QUE_HACE or any(clave.startswith(k + ",") or clave.startswith(k + " ") for k in _QUE_HACE)
+    candidatos = [k for k in _FICHAS if _prefijo(clave, k)]
+    if candidatos:
+        # Balinera, retén y palanca sirven en muchos sistemas: manda la guía del papel que hacen en el dibujo
+        k = max(candidatos, key=len)
+        return k not in ("BEARING", "OIL SEAL") and not (k == "LEVER" and re.search(_NO_MANIGUETA, clave))
+    candidatos = [k for k in _QUE_HACE if clave == k or clave.startswith((k + ",", k + " "))]
+    return bool(candidatos) and max(candidatos, key=len) != "CYLINDER"
 
 
 def ficha_completa(descripcion, pieza=""):
     """Guía completa: ficha base + cómo revisarla, consecuencias, consejos de compra y contexto del sistema."""
     alias = _ALIAS.get(_normalizar(descripcion))
     ficha = ficha_para(alias or descripcion, pieza)
-    clave = alias or _POR_SISTEMA.get((_normalizar(descripcion), pieza), _normalizar(descripcion))
+    clave = _normalizar(alias or descripcion)
+    propia = _clave_ficha(clave, pieza)
     if ficha["que_hace"] in _GENERICOS:
         # En vez del texto genérico de la categoría, una descripción propia de la pieza.
         que_hace, cada_cuanto = que_hace_especifico(descripcion, pieza)
@@ -694,8 +823,10 @@ def ficha_completa(descripcion, pieza=""):
             ficha["que_hace"] = que_hace
         if cada_cuanto:
             ficha["cada_cuanto"] = cada_cuanto
-    especifica = _EXTRAS.get(clave)
-    if not especifica:
+    especifica = _EXTRAS.get(propia) or _EXTRAS.get(clave)
+    if propia and propia.startswith("*"):
+        especifica = _EXTRAS.get(propia)
+    elif not especifica:
         candidatos = [k for k in _EXTRAS if clave.startswith(k)]
         especifica = _EXTRAS[max(candidatos, key=len)] if candidatos else None
     categoria = _categoria(clave)
@@ -756,7 +887,7 @@ QUE_HACE = {
     "MAIN SWITCH STEERING LOCK": _q("Es el switch de encendido: prende y apaga la moto, y en la posición de bloqueo traba el manubrio para dificultar un robo.",
                                     "No tiene mantenimiento; si se pone duro o falla a veces, haz que lo revisen antes de que te deje varado."),
     "MANIFOLD": _q("Es el múltiple de admisión: une el cuerpo de aceleración con la culata y lleva la mezcla de aire y gasolina al motor."),
-    "PIN, DOWEL": _q("Son guías de centrado: aseguran que el cilindro y la culata queden perfectamente alineados al armar el motor."),
+    "PIN, DOWEL": _q("Son guías de centrado: aseguran que dos piezas que se arman juntas queden bien alineadas."),
     "PIN, GUIDE": _q("Es un pasador guía que mantiene alineadas las poleas traseras de la transmisión."),
     "PIN, PAD": _q("Es el pasador que sostiene las pastillas dentro del caliper y les permite moverse.", "Se limpia y se revisa en cada cambio de pastillas."),
     "PIPE, BREATHER": _q("Es la manguera del respiradero: lleva los vapores del motor hacia la caja del filtro para que no salgan al ambiente."),
@@ -768,7 +899,7 @@ QUE_HACE = {
     "PLUG, STRAIGHT SCREW": _q("Es un tapón roscado que cierra un conducto del motor."),
     "RETAINER, BALL BEARING": _q("Es el seguro que mantiene en su sitio el rodamiento de la dirección."),
     "RETAINER, VALVE SPRING": _q("Es el platillo que sostiene por arriba el resorte de la válvula."),
-    "ROD": _q("Es una varilla del conjunto: sirve de guía o de unión entre piezas de esta parte de la moto."),
+    "ROD": _q("Es una varilla: sirve de guía o de unión entre dos piezas de esta parte de la moto."),
     "SEAT, SECONDARY SPRING": _q("Es la base sobre la que se apoya el resorte de torque del clutch."),
     "SEAT, VALVE SPRING": _q("Es la base sobre la que se apoya el resorte de la válvula en la culata."),
     "SECONDARY FIXED SHEAVE COMP": _q("Es la polea fija trasera de la transmisión: junto con la polea móvil forma el canal donde corre la correa atrás.",
@@ -783,7 +914,7 @@ QUE_HACE = {
                          "Se revisa y se engrasa junto con los rodamientos de la dirección."),
     "SPRING, CLUTCH WEIGHT": _q("Son los resortes que mantienen cerradas las zapatas del clutch hasta que el motor sube de revoluciones.",
                                 "Se revisan junto con las zapatas, cuando se revisa la correa."),
-    "SPRING, COIL": _q("Es un resorte del mecanismo de las válvulas."),
+    "SPRING, COIL": _q("Es un resorte en espiral: mantiene una pieza en su sitio o la hace regresar."),
     "SPRING, COMPRESSION": _q("Es el resorte que mantiene la malla del aceite apretada en su lugar.", "Se revisa al limpiar la malla en el cambio de aceite."),
     "SPRING, PLUNGER": _q("Es un resorte del émbolo del cuerpo de aceleración."),
     "SPRING, SUB": _q("Es un resorte auxiliar dentro de la barra que ayuda a absorber el final del recorrido de la suspensión."),
@@ -803,8 +934,8 @@ QUE_HACE = {
     "BRACKET, MASTER CYLINDER": _q("Es la abrazadera que sujeta la bomba de freno al manubrio."),
     "CAP, CLEANER CASE": _q("Es la tapa de la caja del filtro de aire: se quita para revisar o cambiar el filtro.", "Se abre cada vez que se revisa o se cambia el filtro."),
     "BAND": _q("Es una abrazadera plástica que mantiene los cables organizados y sujetos al chasis."),
-    "BOLT, STUD": _q("Es un espárrago: una varilla roscada en los dos extremos que une el cilindro y la culata con el cárter.",
-                     "No tiene cambio; se revisa la rosca cuando se desarma el motor."),
+    "BOLT, STUD": _q("Es un espárrago: una varilla roscada en los dos extremos; una punta queda en una pieza y en la otra se aprieta la tuerca.",
+                     "No tiene cambio; se revisa la rosca cuando se desarma esa unión."),
     "BOLT, CAP": _q("Es el tapón superior de la barra: la cierra arriba y sostiene el resorte.", "Se quita al cambiar el aceite de las barras."),
     "BOLT, LEVER": _q("Es el tornillo sobre el que gira la manigueta del freno.", "Engrásalo cada 6 meses para que la manigueta se mueva suave."),
     "BOLT, UNION": _q("Es el tornillo banjo: une la manguera de freno con la bomba o el caliper y deja pasar el líquido por dentro.",
@@ -821,7 +952,7 @@ _PIEZAS_SISTEMA = {
     "aceite": "la bomba de aceite y las tapas del sistema de lubricación",
     "filtro_aire": "la caja del filtro, los ductos y el cuerpo de aceleración",
     "bujia": "la culata, el cilindro y sus tapas",
-    "motor": "el mecanismo de las válvulas",
+    "motor": "las piezas internas del motor (culata, clutch, caja y cigüeñal)",
     "refrigeracion": "el radiador, sus mangueras y protecciones",
     "llanta_del": "la rueda delantera y sus accesorios, como el sensor del ABS",
     "llanta_tras": "la rueda trasera y sus accesorios",
@@ -899,11 +1030,23 @@ _GENERICOS = {v["que_hace"] for v in CATEGORIAS.values()}
 def que_hace_especifico(descripcion, pieza=""):
     """Devuelve (que_hace, cada_cuanto) específicos, o (None, None) si la pieza ya tiene guía propia."""
     clave = _normalizar(descripcion)
+    if pieza in ("motor", "bujia") and re.match(r"(ROD, CONNECTING|CONNECTING ROD|BIELA\b)", clave):
+        return ("Es la biela: une el pistón con el cigüeñal y convierte el sube y baja en giro.",
+                "No tiene cambio periódico; se cambia al reparar el motor si tiene juego o golpea.")
     if clave in _QUE_HACE:
         dato = _QUE_HACE[clave]
     else:
         candidatos = [k for k in _QUE_HACE if clave.startswith(k + ",") or clave.startswith(k + " ") or clave == k]
         dato = _QUE_HACE[max(candidatos, key=len)] if candidatos else None
+    if dato is _QUE_HACE["CYLINDER"] and pieza not in ("bujia", "motor", ""):
+        # "CYLINDER" fuera del motor es la bomba o el caliper del freno, o el de la horquilla
+        if pieza in ("freno_del", "freno_tras"):
+            return ("Es el cilindro de la bomba o del caliper del freno: dentro se mueve un pistón que empuja el líquido "
+                    "o recibe su presión."), None
+        if pieza == "suspension_del":
+            return (_QUE_HACE["CYLINDER COMP., FRONT FORK"]["que_hace"],
+                    _QUE_HACE["CYLINDER COMP., FRONT FORK"]["cada_cuanto"])
+        dato = None
     if dato:
         return dato["que_hace"], dato["cada_cuanto"]
     return _comunes(clave, pieza), None

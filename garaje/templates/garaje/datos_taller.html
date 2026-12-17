@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block title %}{% if ficha %}Ficha de taller: {{ ficha.linea }}{% else %}Fichas de taller{% endif %} · TallerYa{% endblock %}
+{% block content %}
+<div class="max-w-3xl mx-auto px-4 py-8">
+{% if negado %}
+  <h1 class="titulo text-3xl">Fichas de taller</h1>
+  <p class="papel p-4 mt-4">{% if quienes %}Esta información es para {% for q in quienes %}{% if not forloop.first %}{% if forloop.last %} y {% else %}, {% endif %}{% endif %}{{ q }}{% endfor %} en TallerYa. Si ya te registraste como uno de ellos, se activa cuando revisemos tu perfil.{% else %}Por ahora esta información no está abierta a tu cuenta.{% endif %}</p>
+{% elif ficha %}
+  <p><a href="{% url 'garaje:datos_taller_indice' %}" class="enlace-accion" style="min-height:44px"><span aria-hidden="true">←</span> Todas las fichas</a></p>
+  <h1 class="titulo text-3xl mt-4">{{ ficha.linea }}</h1>
+  <p class="text-sm text-suave mt-2">{{ origen }}. {{ ficha.nota_aproximado }}</p>
+  {% for clave, titulo, filas in secciones %}
+  <details class="papel p-4 mt-4">
+    <summary class="titulo text-xl" style="cursor:pointer;min-height:44px">{{ titulo }} ({{ filas|length }})</summary>
+    <dl class="datos-filas mt-3">
+      {% for que, cuanto, nota in filas %}<dt>{{ que|capfirst }}</dt><dd>{{ cuanto }}{% if nota %}<span class="block text-xs text-suave">{{ nota }}</span>{% endif %}</dd>{% endfor %}
+    </dl>
+  </details>
+  {% endfor %}
+  {% if fallas %}
+  <h2 class="titulo text-2xl mt-8">Si falla</h2>
+  {% for f in fallas %}
+  <details class="papel p-4 mt-3">
+    <summary style="cursor:pointer;min-height:44px"><strong>{{ f.sintoma }}</strong> <span class="fp-grav fp-grav-{% if f.urgencia == 'parar' %}peligro{% elif f.urgencia == 'pronto' %}cuidado{% else %}molestia{% endif %}">{{ f.info.texto }}</span></summary>
+    {% if f.aviso %}<p class="mt-2"><strong>Ojo:</strong> {{ f.aviso }}</p>{% endif %}
+    <ol class="mt-2" style="list-style:decimal;padding-left:1.2rem">
+      {% for c in f.causas %}<li class="mt-1"><strong>{{ c.causa }}</strong>{% if c.como_comprobar %}: {{ c.como_comprobar }}{% endif %}</li>{% endfor %}
+    </ol>
+  </details>
+  {% endfor %}
+  {% endif %}
+{% else %}
+  <h1 class="titulo text-3xl">Fichas de taller</h1>
+  <p class="text-suave mt-2">Límites, fluidos{% if pares %}, pares de apriete{% endif %} y fallas resumidos de los manuales de servicio.</p>
+  {% for marca, lineas in marcas %}
+  <details class="papel p-4 mt-3">
+    <summary class="titulo text-xl" style="cursor:pointer;min-height:44px">{{ marca }} ({{ lineas|length }})</summary>
+    <ul class="mt-2 grid grid-cols-2 gap-2">
+      {% for slug, modelo in lineas %}<li><a href="{% url 'garaje:datos_taller' slug %}" class="btn btn-borde text-xs px-3 py-3 w-full h-full text-center">{{ modelo }}</a></li>{% endfor %}
+    </ul>
+  </details>
+  {% empty %}<p class="text-suave mt-4">Todavía no hay fichas.</p>{% endfor %}
+{% endif %}
+</div>
+{% endblock %}

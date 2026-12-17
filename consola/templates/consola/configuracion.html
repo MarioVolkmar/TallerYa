@@ -18,13 +18,14 @@
   {% endfor %}
   </tbody></table></div>
 
-<h2 class="cs-h1 cs-subtitulo">Presentación</h2>
-<p class="cs-sub">Detalles de cómo se ve el sitio; no son módulos.</p>
+{% for titulo, nota, filas in grupos %}
+<h2 class="cs-h1 cs-subtitulo">{{ titulo }}</h2>
+<p class="cs-sub">{{ nota }}</p>
 <div class="cs-tabla-caja"><table class="cs-tabla">
-  <caption class="sr-only">Presentación</caption>
+  <caption class="sr-only">{{ titulo }}</caption>
   <thead><tr><th scope="col">Ajuste</th><th scope="col">Estado</th><th scope="col">Acción</th></tr></thead>
   <tbody>
-  {% for m, activo, url in presentacion %}
+  {% for m, activo, url in filas %}
   <tr>
     <td><span class="cs-cuenta-nombre">{{ m.etiqueta }}</span><span class="cs-cuenta-correo">{{ m.descripcion }}</span></td>
     <td>{% if activo %}<span class="cs-estado cs-est-vigente">Prendido</span>{% else %}<span class="cs-estado cs-off">Apagado</span>{% endif %}</td>
@@ -35,3 +36,4 @@
   </tr>
   {% endfor %}
   </tbody></table></div>
+{% endfor %}

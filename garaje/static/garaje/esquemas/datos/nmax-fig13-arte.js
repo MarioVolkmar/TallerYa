@@ -102,7 +102,7 @@ function fnAplicar(s,$){
   $("fn13-m1").style.opacity=s.par===1||s.par===3?1:0;$("fn13-m2").style.opacity=s.par===2||s.par===3?1:0;
   const giro=(id,rpm,inv)=>{$(id).style.animation=rpm&&!red?`${inv?"esq13gi":"esq13g"} ${Math.max(.15,60/rpm*8).toFixed(2)}s linear infinite`:"none"};
   giro("fn13-e",e,0);giro("fn13-i",i,1);giro("fn13-ip",i,1);giro("fn13-r",r,0);
-  $("fn13-ta").textContent=s.aceite?"Cámbialo cada 12.000 km o 1 año.":"Baña los engranajes.";
+  $("fn13-ta").textContent=s.aceite?"Cámbialo cada 12.000 km.":"Baña los engranajes.";
 }
 return {defs:DEFS,arteCtx,arteIntermedio,arteEngranaje,arteEntrada,arteEjeRueda,funciona:{svg:FN_SVG,aplicar:fnAplicar}};
 })();

@@ -1,0 +1,50 @@
+﻿# Copia a manual_despiece los PDF bajados de Scribd (13-dic). No mueve ni sobrescribe.
+$d = "$HOME\Downloads"; $m = "C:\dev\TallerYa\manual_despiece"
+$o = Get-ChildItem "$d\913859599-*.pdf" | Select-Object -First 1; $t = "$m\hero-hunk-160r-4v\hunk160r-4v-colombia-catalogo-repuestos-247p.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\740047365-*.pdf" | Select-Object -First 1; $t = "$m\yamaha-nmax-155\nmax155-gpd155a-2022-manual-servicio-indonesia.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\408202586-*.pdf" | Select-Object -First 1; $t = "$m\victory-one\victory-one-100-manual-servicio.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\444258414-*.pdf" | Select-Object -First 1; $t = "$m\akt-nkd-125\nkd125-manual-servicio-escaneado.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\276845166-*.pdf" | Select-Object -First 1; $t = "$m\akt-nkd-125\ak125-slr-nkdr-2011-manual-servicio.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\285795768-*.pdf" | Select-Object -First 1; $t = "$m\akt-tt-125\ak125-150-ttr-2013-manual-servicio.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\317636780-*.pdf" | Select-Object -First 1; $t = "$m\akt-special-110\ak110s-special-2004-2012-catalogo-partes.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\427732805-*.doc" | Select-Object -First 1; $t = "$m\auteco-bajaj-pulsar-180\pulsar-180-ug-manual-servicio.doc"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\530081588-*.pdf" | Select-Object -First 1; $t = "$m\auteco-bajaj-pulsar-ns-160\ns160-manual-servicio-2016.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\442033878-*.pdf" | Select-Object -First 1; $t = "$m\auteco-bajaj-pulsar-ns-200\ns200-manual-servicio.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\530084223-*.pdf" | Select-Object -First 1; $t = "$m\auteco-bajaj-pulsar-rs-200\rs200-manual-servicio.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\306047136-*.pdf" | Select-Object -First 1; $t = "$m\auteco-bajaj-discover-125\discover125-manual-servicio-escaneado.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\694985224-*.pdf" | Select-Object -First 1; $t = "$m\auteco-bajaj-boxer-ct-100\boxer-ks-es-titanium-manual-servicio.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\888692526-*.pdf" | Select-Object -First 1; $t = "$m\yamaha-aerox-155\aerox155-gdr155a-2021-manual-servicio.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\1052859180-*.pdf" | Select-Object -First 1; $t = "$m\yamaha-bws-125\zuma125-yw125-2009-manual-servicio.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\702209489-*.pdf" | Select-Object -First 1; $t = "$m\yamaha-bws-125\yw125cb-37d-2008-manual-propietario-europa.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\836112696-*.pdf" | Select-Object -First 1; $t = "$m\tvs-apache-rtr-160\apache160-4v-fi-manual-servicio.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\824464992-*.pdf" | Select-Object -First 1; $t = "$m\tvs-raider-125\raider125-fi-2023-manual-servicio.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\566988961-*.pdf" | Select-Object -First 1; $t = "$m\ktm-duke-200\duke200-2016-manual-reparacion-escaneado.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\834893386-*.pdf" | Select-Object -First 1; $t = "$m\yamaha-mt-03\mt03-2018-manual-servicio.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\827258250-*.pdf" | Select-Object -First 1; $t = "$m\yamaha-fz-25\fz25-2019-manual-servicio-suplementario.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\669277291-*.pdf" | Select-Object -First 1; $t = "$m\yamaha-fz-2-0\fzn150d-2018-manual-servicio-complementario.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\636148074-*.pdf" | Select-Object -First 1; $t = "$m\yamaha-fz-2-0\fzn150-2015-manual-servicio.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\867140580-*.pdf" | Select-Object -First 1; $t = "$m\yamaha-xtz-125\xtz125-manual-taller-escaneado.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\618260085-*.pdf" | Select-Object -First 1; $t = "$m\honda-wave-110s\wave110-manual-servicio-2012.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\306120358-*.pdf" | Select-Object -First 1; $t = "$m\hero-eco-deluxe-100\cd-dawn-deluxe-manual-taller.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+# No se copia: XR 190L CT/S 2025 salio en blanco; el bueno ya esta en honda-xr190l
+# $o = Get-ChildItem "$d\1063691491-*.pdf" | Select-Object -First 1; $t = "$m\honda-xr190l\xr190l-ct-2025-manual-taller.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\851594117-*.pdf" | Select-Object -First 1; $t = "$m\hero-hunk-160r-4v\hunk160r-2022-manual-taller.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\611089624-*.pdf" | Select-Object -First 1; $t = "$m\hero-hunk-150\thriller150-manual-servicio.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+# Ronda 7 (13-dic)
+$o = Get-ChildItem "$d\827193271-*.pdf" | Select-Object -First 1; $t = "$m\yamaha-xtz150\xtz150-2020-2022-brasil-manual-servicio-portugues.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\784601905-*.pdf" | Select-Object -First 1; $t = "$m\tvs-apache-rtr-160\apache160-2v-auteco-manual-servicio.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\866795714-*.pdf" | Select-Object -First 1; $t = "$m\honda-cb-125f\cb125f-2015-manual-taller.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\408420254-*.pdf" | Select-Object -First 1; $t = "$m\yamaha-bws-125\yw125-2016-manual-servicio-es.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\570278937-*.pdf" | Select-Object -First 1; $t = "$m\akt-dynamic-pro-125\dynamic-r-125-manual-tecnico-aproximado.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\755276153-*.pdf" | Select-Object -First 1; $t = "$m\yamaha-fz-25\fazer250-fz25-2018-brasil-manual-servicio-portugues.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\873077567-*.pdf" | Select-Object -First 1; $t = "$m\suzuki-gn-125\gn125f-2014-manual-taller.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = "$d\Manuales y Catalogos Faltantes\110SpecialX-110NVX CBS -2024-2026 CATALOGO.pdf"; $t = "$m\akt-special-110\special110x-nvx-cbs-2024-2026-catalogo-partes.pdf"; if ((Test-Path -LiteralPath $o) -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o $t; "copiado $t" }
+$o = Get-ChildItem "$d\359606476-*.pdf" | Select-Object -First 1; $t = "$m\auteco-bajaj-pulsar-180\pulsar-180-150-manual-taller.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+# Ronda 8 (13-dic)
+$o = "$d\manualsplus-bajaj-ct125-ug-training-notes.pdf"; $t = "$m\bajaj-boxer-ct125\ct125-ug-training-notes-servicio-en.pdf"; if ((Test-Path -LiteralPath $o) -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o $t; "copiado $t" }
+$o = Get-ChildItem "$d\587455898-*.pdf" | Select-Object -First 1; $t = "$m\bajaj-boxer-ct125\boxer-bm125-manual-servicio-peru.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+# Ronda 9 (13-dic)
+$o = Get-ChildItem "$d\313416800-*.pdf" | Select-Object -First 1; $t = "$m\akt-special-110\ak110s-special-manual-servicio.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\615565255-*.pdf" | Select-Object -First 1; $t = "$m\tvs-sport-100\sport100-els-kls-auteco-2021-manual-servicio.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\412984569-*.pdf" | Select-Object -First 1; $t = "$m\yamaha-libero-125\ybr125-2008-manual-servicio-es.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }
+$o = Get-ChildItem "$d\644435431-*.pdf" | Select-Object -First 1; $t = "$m\ktm-duke-200\duke200-2018-manual-reparacion-en.pdf"; if ($o -and -not (Test-Path $t)) { Copy-Item -LiteralPath $o.FullName $t; "copiado $t" }

@@ -621,3 +621,16 @@ html[data-consola-tema="claro"] .consola { --cs-medio: #8a5a00; }
 }
 .cs-fal-sobre { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .25rem 1rem; margin-bottom: .5rem; }
 .cs-fal-sobre .cs-fal-cuantas, .cs-fal-sobre .cs-fal-leyenda { margin: 0; }
+
+/* Revisión de fichas de taller */
+.cs-ficha-bloque { margin-bottom: .75rem; }
+.cs-ficha-bloque > summary { cursor: pointer; min-height: 44px; margin-bottom: 0; }
+.cs-ficha-bloque[open] > summary { margin-bottom: .5rem; }
+.cs-ficha-bloque > summary::after { content: "›"; margin-left: auto; color: var(--cs-acento); font-size: 1.3rem; }
+.cs-ficha-bloque[open] > summary::after { transform: rotate(90deg); }
+.cs-ficha-fuente { margin-top: .4rem; overflow-wrap: anywhere; }
+.cs-ficha-lista { list-style: disc; padding-left: 1.1rem; overflow-wrap: anywhere; }
+.cs-ficha-tabla { font-size: .86rem; }
+.cs-ficha-tabla th, .cs-ficha-tabla td { vertical-align: top; padding-inline: .5rem; overflow-wrap: anywhere; }
+.cs-ficha-nota { min-height: 5rem; resize: vertical; width: 100%; }
+@media (max-width: 700px) { .cs-tabla-tarjetas td.cs-ficha-nada { display: none; } }
