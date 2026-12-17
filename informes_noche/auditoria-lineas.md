@@ -60,7 +60,7 @@ Las fuentes web se leyeron por el resumen del buscador, sin abrir cada página: 
 ## Pendientes
 - **Sin falla del modelo** tras buscar: NKD, CT 100 (solo opiniones sueltas), Gixxer, Hunk 125R (2 reportes de fuga, insuficiente), FZ 2.0, Crypton. **Sin búsqueda de reportes de dueños** (Dio, CB 125F, Wave y Apache 4V solo se buscaron llamados a revisión, sin resultado): Boxer CT 125, Dio, CB 125F, Wave, Hunk 150, AKT CR4/TT/Dynamic Pro, Eco Deluxe, Best, Apache 160 y 4V. FZ 25 ya trae su llamado a revisión como tip. Mejor vía: reportes de talleres aliados.
 - **Intervalos aproximados que quedan:** Hunk 150 (falta su manual); NKD (manual sin cuadro por km); Duke/RC 200, GN 125, Gixxer, NS 200, CT 100, Apache 160 y algunas tareas sueltas, por diferencias de versión o lectura a ojo (contenido existente, no lo toqué).
-- **Tareas sin cifra propia** (usan el plan general) en casi todas: batería, kit de arrastre, pastillas/bandas, suspensión trasera. Hay manuales en `Downloads\Manuales` y `Desktop\Manuales Faltantes` para llenarlas; falta decidir si las filas de solo «inspeccionar» deben fijar intervalo.
+- **Tareas sin cifra propia** (usan el plan general) en casi todas: batería, kit de arrastre, pastillas/bandas, suspensión trasera. Hay manuales en `Downloads\Manuales` y `C:\PROYECTOS\TALLERYA\Manuales Faltantes` para llenarlas; falta decidir si las filas de solo «inspeccionar» deben fijar intervalo.
 - **Despiece:** falta en Wave 110S y Apache 4V (otras sesiones: despiece, láminas y 3D no se tocaron).
 
 ## Relevo
