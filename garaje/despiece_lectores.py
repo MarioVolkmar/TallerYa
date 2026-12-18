@@ -10,6 +10,7 @@ renderiza el dibujo solo cuando hace falta (así no se procesan las láminas que
 - hero2: catálogos Hero nuevos (Hunk 125R): "E-2 : TÍTULO", códigos con cola de 5 cifras y dibujo en la página anterior.
 - suzuki: catálogos Suzuki "FIG.103A (1-B-2) TÍTULO" o "Fig. 1 / TÍTULO".
 - hero_grupo: catálogos Hero de exportación con "Group Number: E-7" en las tablas (Hunk 160R 2V FI).
+- hero_grupo2: catálogos Hero de Colombia con "Número De Grupo: F-4A_W/O-CONN" (Hunk 160R 4V): descripciones en varios renglones.
 - fichas: carpeta con fichas.json (secciones con imagen PNG y partes), bajadas de tiendas en línea.
 """
 import json
@@ -383,6 +384,77 @@ def leer_hero_grupo(documento):
     return figuras
 
 
+# Hero de Colombia (Hunk 160R 4V): "F-4A_W/O-CONN : TÍTULO" en todas las páginas; el dibujo va solo en la página
+# anterior a la tabla. Las celdas de la tabla salen una por renglón y la descripción puede ocupar varios.
+RE_TITULO_GRUPO2 = re.compile(r"^([EF]-\d+[A-Z]?)(?:_W/O-CONN)?\s*:\s*(.+)$")
+
+
+def filas_hero_grupo2(lineas, ref=None):
+    """Filas [ref] / código / descripción (uno o más renglones) / cantidad. Sin ref, la fila es otra versión de la
+    pieza anterior (`ref` trae la última de la página de antes). "5A" se guarda como 5."""
+    codigos = [i for i, l in enumerate(lineas) if RE_CODIGO_GRUPO.fullmatch(l)]
+    filas = []
+    for n, i in enumerate(codigos):
+        # Antes del código va su ref; si el renglón anterior es la cantidad de la otra fila, esta no trae ref
+        previas = lineas[codigos[n - 1] + 1:i] if n else lineas[:i]
+        m = re.fullmatch(r"(\d{1,3})[A-Z]?", previas[-1]) if previas else None
+        if m and (n == 0 or (len(previas) >= 3 and re.fullmatch(r"\d{1,2}", previas[-2]))):
+            ref = int(m.group(1))
+        texto, cantidad = [], 1
+        for linea in lineas[i + 1:codigos[n + 1] if n + 1 < len(codigos) else len(lineas)]:
+            if re.fullmatch(r"\d{1,2}", linea):
+                cantidad = int(linea)
+                break
+            texto.append(linea)
+        if ref is None or not texto:
+            continue
+        filas.append({"ref": ref, "codigo": lineas[i][:30], "descripcion": " ".join(" ".join(texto).split())[:120],
+                      "nivel": 0, "cantidad": cantidad, "espanol": ""})
+    return filas
+
+
+def _render_marco(documento, numero_pagina):
+    """El dibujo es una imagen con marco: se recorta por dentro del marco y se le quita el blanco."""
+    def hacer():
+        import io
+        import pymupdf
+        from PIL import Image, ImageOps
+        pagina = documento[numero_pagina]
+        # get_image_info da la hoja sin girar; el recorte va sobre la hoja como se ve
+        marco = max((pymupdf.Rect(i["bbox"]) * pagina.rotation_matrix for i in pagina.get_image_info()), key=lambda r: r.get_area())
+        pix = pagina.get_pixmap(matrix=pymupdf.Matrix(3, 3), clip=marco + (3, 3, -3, -3))
+        img = Image.open(io.BytesIO(pix.tobytes("png"))).convert("L")
+        caja = ImageOps.invert(img).point(lambda v: 255 if v > 40 else 0).getbbox() or (0, 0, img.width, img.height)
+        img = img.crop(caja)
+        salida = io.BytesIO()
+        img.save(salida, "PNG", optimize=True)
+        return {"image": salida.getvalue(), "width": img.width, "height": img.height, "ext": "png"}
+    return hacer
+
+
+def leer_hero_grupo2(documento):
+    figuras, dibujos = {}, {}
+    for n, pagina in enumerate(documento):
+        lineas = [l.strip() for l in pagina.get_text().splitlines() if l.strip()]
+        m = RE_TITULO_GRUPO2.match(lineas[0]) if lineas else None
+        if not m:
+            continue                                       # portada, resumen e índices
+        clave = m.group(1)
+        if not any(RE_CODIGO_GRUPO.fullmatch(l) for l in lineas):
+            dibujos.setdefault(clave, n)
+            continue
+        if clave not in dibujos:
+            continue
+        fig = figuras.setdefault(clave, {"titulo": f"{clave} {m.group(2)}".upper(), "numero": _numero_bloque_hero(clave),
+                                         "filas": [], "imagen": _render_marco(documento, dibujos[clave])})
+        vistas = {(f["ref"], f["codigo"]) for f in fig["filas"]}
+        for fila in filas_hero_grupo2(lineas[1:], fig["filas"][-1]["ref"] if fig["filas"] else None):
+            if (fila["ref"], fila["codigo"]) not in vistas:
+                vistas.add((fila["ref"], fila["codigo"]))
+                fig["filas"].append(fila)
+    return figuras
+
+
 RE_BLOQUE_AKT = re.compile(r"^([EF])-\s*(\d+[A-Z]?)\s*$")
 RE_REF_AKT = re.compile(r"^[EF]\d+[A-Z]?-(\d+)[A-Z]?$")
 
@@ -472,4 +544,4 @@ def quitar_marca_studocu(documento):
 
 
 FORMATOS_EXTRA = {"honda": leer_honda, "hero": leer_hero, "hero2": leer_hero2, "suzuki": leer_suzuki, "fichas": leer_fichas,
-                  "akt": leer_akt, "hero_grupo": leer_hero_grupo}
+                  "akt": leer_akt, "hero_grupo": leer_hero_grupo, "hero_grupo2": leer_hero_grupo2}

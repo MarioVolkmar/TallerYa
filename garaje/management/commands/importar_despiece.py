@@ -421,7 +421,10 @@ def tarea_al_sello(partes):
     return list({id(q): q for q in cambios}.values())
 
 
-def _nombre_es(fila):
+def _nombre_es(fila, nombres=None):
+    """nombres: los del mapa ({descripción: nombre}), que mandan sobre el glosario y la traducción por palabras."""
+    if (nombres or {}).get(fila["descripcion"]):
+        return nombres[fila["descripcion"]]
     nombre = traducir(fila["descripcion"])
     if nombre:
         return nombre
@@ -478,7 +481,7 @@ class Command(BaseCommand):
                 numero = fig.get("numero") or int(re.match(r"\d+", clave_fig).group())
                 existente = despiece.laminas.filter(figura=numero).first()
                 if existente and reenlazar and not reemplazar:
-                    self._reenlazar(existente, item, fig, tareas, clave_fig)
+                    self._reenlazar(existente, item, fig, tareas, clave_fig, conf.get("nombres"))
                     continue
                 if existente and not reemplazar:
                     if existente.diagrama != item.get("diagrama", ""):
@@ -513,7 +516,7 @@ class Command(BaseCommand):
                     tarea = tareas.get(clave) if clave else None
                     enlazadas += bool(tarea)
                     datos = {k: v for k, v in fila.items() if k != "espanol"}
-                    ParteDespiece.objects.create(lamina=lamina, nombre_es=_nombre_es(fila),
+                    ParteDespiece.objects.create(lamina=lamina, nombre_es=_nombre_es(fila, conf.get("nombres")),
                                                  ayuda=ayuda_para(fila["descripcion"]), tarea=tarea, **datos)
                 ParteDespiece.objects.bulk_update(tarea_al_sello(list(lamina.partes.all())), ["tarea"])
                 self.stdout.write(self.style.SUCCESS(
@@ -523,7 +526,7 @@ class Command(BaseCommand):
                 self.stdout.write(f"Enlaces por defecto (tareas sin pieza en el mapa): {nuevas}")
         self.stdout.write(f"Listo: {despiece}. Marca las piezas en el admin > Láminas de despiece.")
 
-    def _reenlazar(self, lamina, item, fig, tareas, clave_fig):
+    def _reenlazar(self, lamina, item, fig, tareas, clave_fig, nombres=None):
         """Refresca una lámina existente sin perder sus marcas: título, pieza, diagrama y, en cada parte, tarea, nombre y ayuda."""
         lamina.titulo_es = item.get("titulo_es", lamina.titulo_es)
         lamina.pieza = item.get("pieza", lamina.pieza)
@@ -539,7 +542,7 @@ class Command(BaseCommand):
                     fila = {**fila, "espanol": parte.descripcion}
             clave = tarea_para(item.get("reglas", {}), parte.descripcion, fila.get("espanol", ""))
             parte.tarea = tareas.get(clave) if clave else None
-            parte.nombre_es = (nombre_por_sistema(lamina.diagrama, parte.descripcion)
+            parte.nombre_es = ((nombres or {}).get(parte.descripcion) or nombre_por_sistema(lamina.diagrama, parte.descripcion)
                                or _nombre_es({**fila, "descripcion": parte.descripcion}))
             parte.ayuda = ayuda_para(parte.descripcion)
             enlazadas += bool(parte.tarea)

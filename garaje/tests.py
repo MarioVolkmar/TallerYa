@@ -1242,6 +1242,21 @@ class LectoresDespieceTests(TestCase):
         self.assertEqual([(f["ref"], f["descripcion"], f["cantidad"]) for f in filas],
                          [(1, "COVER, CYLINDER HEAD", 1), (2, "BOLT (7X37)", 2)])
 
+    def test_hero_colombia_descripcion_partida_variantes_y_cambio_de_pagina(self):
+        from garaje.despiece_lectores import filas_hero_grupo2
+        filas = filas_hero_grupo2(["1", "06451-KCC-841", "JUEGO SELLOS PISTON CALIPER", "DEL.", "2",
+                                   "2", "06455-KVE-861", "PASTILLAS FRENO DEL.", "1",
+                                   "06455-AAN-211", "PASTILLAS FRENO DEL.", "1",
+                                   "5A", "45126-ACR-300", "BRAKE HOSE ASSY", "1", "78"])
+        self.assertEqual([(f["ref"], f["codigo"], f["descripcion"], f["cantidad"]) for f in filas], [
+            (1, "06451-KCC-841", "JUEGO SELLOS PISTON CALIPER DEL.", 2),
+            (2, "06455-KVE-861", "PASTILLAS FRENO DEL.", 1),
+            (2, "06455-AAN-211", "PASTILLAS FRENO DEL.", 1),     # otra versión: no repite la referencia
+            (5, "45126-ACR-300", "BRAKE HOSE ASSY", 1),
+        ])
+        # La página siguiente empieza con otra versión de la última pieza de la anterior
+        self.assertEqual(filas_hero_grupo2(["83550-ACR-000G", "COVER B R SIDE", "1"], 38)[0]["ref"], 38)
+
 
 class PicoPlacaTests(TestCase):
     def setUp(self):
