@@ -1248,7 +1248,7 @@
     "Sube de vueltas pero no de velocidad.",
     "Ves surcos o escalones en la cara del cono."
    ],
-   "cuando": "Revísala cada vez que abras la CVT para la correa (cambio cada 18.000 km). Como práctica de taller, límpiale el polvo de correa al revisar el filtro de la caja, cada 6.000 km.",
+   "cuando": "Revísala cada vez que abras la CVT para la correa (cambio cada 25.000 km). Como práctica de taller, límpiale el polvo de correa al revisar el filtro de la caja, cada 4.000 km.",
    "decision": "cambia",
    "dif": "taller",
    "conecta": [
@@ -1273,11 +1273,11 @@
     ],
     [
      "ok",
-     "Correa cada 18.000 km (indicador V-BELT del tablero): manual del propietario NMAX 2022 y plan de TallerYa."
+     "Correa cada 25.000 km (indicador V-BELT del tablero): manual del propietario NMAX 155 BBE 2024 Colombia, p. 10-7, y plan de TallerYa."
     ],
     [
      "ap",
-     "Limpiar el polvo de correa a los 6.000 km: práctica de taller, no lo pide el manual."
+     "Limpiar el polvo de correa cada 4.000 km: práctica de taller, no lo pide el manual."
     ]
    ],
    "porque": "Si los canales tienen escalón o la cara tiene surcos, cámbiala. Si solo está sucia, límpiala sin grasa en la cara.",
@@ -1317,7 +1317,7 @@
     "No alcanza su velocidad normal.",
     "Golpeteo o traqueteo en el variador al soltar el acelerador."
    ],
-   "cuando": "Revísalos con la correa (cada 18.000 km). Cámbialos si alguno está plano, ovalado o más delgado que los otros. Revisa a la vez la [[3|rampa]] y los [[4|deslizadores]].",
+   "cuando": "Revísalos con la correa (cada 25.000 km). Cámbialos si alguno está plano, ovalado o más delgado que los otros. Revisa a la vez la [[3|rampa]] y los [[4|deslizadores]].",
    "decision": "cambia",
    "dif": "taller",
    "conecta": [
@@ -1695,7 +1695,7 @@
     "Vibra o tiembla al arrancar.",
     "Chilla al arrancar."
    ],
-   "cuando": "Revísalas con la correa (cada 18.000 km). Cámbialas si el forro está delgado, vidriado o disparejo.",
+   "cuando": "Revísalas con la correa (cada 25.000 km). Cámbialas si el forro está delgado, vidriado o disparejo.",
    "decision": "cambia",
    "dif": "taller",
    "conecta": [
@@ -2686,7 +2686,7 @@
     "Ves grietas entre los dientes.",
     "Chilla o golpetea en la CVT."
    ],
-   "cuando": "Cámbiala cada <b>18.000 km</b> (cuando parpadea el aviso de correa del tablero). Si la moto anda mucho en loma y trancón, mírala antes. El filtro de la caja se revisa cada 6.000 km.",
+   "cuando": "Cámbiala cada <b>25.000 km</b> (cuando parpadea el aviso de correa del tablero). Si la moto anda mucho en loma y trancón, mírala antes. El filtro de la caja se revisa cada 4.000 km.",
    "decision": "cambia",
    "dif": "taller",
    "conecta": [
@@ -2703,11 +2703,11 @@
     ],
     [
      "ok",
-     "Correa cada 18.000 km (indicador V-BELT del tablero): manual del propietario NMAX 2022 y plan de TallerYa."
+     "Correa cada 25.000 km (indicador V-BELT del tablero): manual del propietario NMAX 155 BBE 2024 Colombia, p. 10-7, y plan de TallerYa."
     ],
     [
      "ok",
-     "Filtro de la caja de la correa cada 6.000 km: manual del propietario NMAX 2022."
+     "Filtro de la caja de la correa cada 4.000 km: manual del propietario NMAX 155 BBE 2024 Colombia."
     ],
     [
      "ok",
@@ -3074,7 +3074,7 @@
     "Chilla la correa después de lluvia.",
     "Sale polvo negro por las juntas."
    ],
-   "cuando": "Revisa el filtro de la caja cada 6.000 km.",
+   "cuando": "Revisa el filtro de la caja cada 4.000 km.",
    "decision": "repara",
    "dif": "taller",
    "conecta": [
@@ -3084,7 +3084,7 @@
    "certeza": [
     [
      "ok",
-     "Filtro de la caja de la correa cada 6.000 km: manual del propietario NMAX 2022."
+     "Filtro de la caja de la correa cada 4.000 km: manual del propietario NMAX 155 BBE 2024 Colombia."
     ]
    ],
    "porque": "Pon empaque nuevo si se ve reseco y deja limpio el filtro de la caja.",
@@ -3103,7 +3103,7 @@
    "p": [
     [
      "25",
-     "La correa pasa de los 18.000 km, se angosta y se cristaliza."
+     "La correa pasa de los 25.000 km, se angosta y se cristaliza."
     ],
     [
      "1",
@@ -3183,7 +3183,7 @@
    "p": [
     [
      "tapa",
-     "El filtro de la caja se tapa con polvo y nadie lo revisa a los 6.000 km."
+     "El filtro de la caja se tapa con polvo y nadie lo revisa a los 4.000 km."
     ],
     [
      "25",
@@ -3199,17 +3199,17 @@
  "cuando": [
   {
    "que": "Cambiar correa",
-   "cuando": "<b>Cada 18.000 km</b>. Antes si parpadea V-BELT en el tablero.",
-   "fuente": "Manual del propietario Yamaha NMAX 2022 (B6Y4) y plan de TallerYa (tarea «Correa CVT»). Es el manual de la versión 2022: la BBE4 usa el mismo indicador. <span class=\"esq-s-ok\">Seguro</span>",
+   "cuando": "<b>Cada 25.000 km</b>. Antes si parpadea V-BELT en el tablero.",
+   "fuente": "Manual del propietario NMAX 155 BBE 2024 Colombia, p. 10-7, y plan de TallerYa (tarea «Correa CVT»). <span class=\"esq-s-ok\">Seguro</span>",
    "tarea": "correa-cvt",
-   "plazo": "Cada 18.000 km",
+   "plazo": "Cada 25.000 km",
    "detalle": "Antes si parpadea V-BELT en el tablero."
   },
   {
    "que": "Revisar filtro de la caja de la correa",
-   "cuando": "<b>Cada 6.000 km</b>. Cámbialo si hace falta.",
+   "cuando": "<b>Cada 4.000 km</b>. Cámbialo si hace falta.",
    "fuente": "Manual del propietario Yamaha NMAX 2022. <span class=\"esq-s-ok\">Seguro</span>",
-   "plazo": "Cada 6.000 km",
+   "plazo": "Cada 4.000 km",
    "detalle": "Cámbialo si hace falta."
   },
   {
@@ -3342,7 +3342,7 @@
   "seguro": [
    "Números, nombres y cantidades de las 33 piezas: catálogo de partes de la NMAX BBE4, figura 12 «Clutch».",
    "Transmisión automática por correa en V con clutch centrífugo seco; potencia máxima a 8.000 rpm (ficha técnica, 1000PS).",
-   "Correa cada <b>18.000 km</b> con indicador V-BELT y filtro de la caja de la correa cada <b>6.000 km</b> (manual del propietario NMAX 2022, plan de TallerYa)."
+   "Correa cada <b>25.000 km</b> con indicador V-BELT y filtro de la caja de la correa cada <b>4.000 km</b> (manual del propietario NMAX 155 BBE 2024 Colombia, pp. 10-4 y 10-7)."
   ],
   "aproximado": [
    "Proporciones y orden del dibujo: tomados del plano y de la disposición general de una CVT de scooter, sin medir piezas reales.",
@@ -3353,7 +3353,7 @@
   ],
   "lista": [
    "Catálogo de partes Yamaha NMAX BBE4, fig. 12 (solo local, no se publica).",
-   "Manual del propietario Yamaha NMAX 2022 B6Y4 (Yamaha Motor Argentina): indicador V-BELT y filtro de la caja (ver garaje/intervalos/yamaha_nmax_155.json).",
+   "Manual del propietario NMAX 155 BBE 2024 Colombia: indicador V-BELT y filtro de la caja (ver garaje/intervalos/yamaha_nmax_155.json).",
    "<a href=\"https://www.1000ps.com/en-us/model/8865/yamaha-nmax-155\">1000PS: ficha técnica de la Yamaha NMAX 155</a>.",
    "<a href=\"https://mototrade.gr/en/?p=9497393\">Mototrade: rodillo original Yamaha 20×12, 13 g (NMAX 155 2019-2022)</a>.",
    "<a href=\"https://thai.webike.net/en/review/article/795648\">Webike: correa original Yamaha 2DP-E7641-00</a>.",

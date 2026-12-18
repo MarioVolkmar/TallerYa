@@ -76,7 +76,7 @@
     }
    },
    {
-    "t": "<b>6 · Cambio de aceite.</b> Tibio y apagado, sacas el [[3|tapón B]]: salen el aceite viejo, el resorte y el tamiz. <b>Quema:</b> usa guantes. Lava el tamiz y llena con 0,90 L de SAE 10W-40. Cada 6.000 km.",
+    "t": "<b>6 · Cambio de aceite.</b> Tibio y apagado, sacas el [[3|tapón B]]: salen el aceite viejo, el resorte y el tamiz. <b>Quema:</b> usa guantes. Lava el tamiz y llena con 0,90 L de SAE 10W-40. Cada 4.000 km.",
     "s": {
      "rpm": 0,
      "flujo": 0,
@@ -102,7 +102,7 @@
   "seguro": [
    "Números, nombres y cantidades: catálogo de piezas Yamaha NMAX 155 (BBE4), fig. 7 «Oil pump».",
    "Aceite SAE 10W-40, API SG o superior, JASO MA o MB, 0,90 L; tapones A y B a 20 N·m; junta tórica y junta nuevas; tamiz lavado con disolvente (manual del propietario, págs. 9-12, 9-13 y 11-1).",
-   "Cambio a los 1.000 km y cada 6.000 km; tamiz cada 12.000 km (plan de la NMAX en TallerYa, del cuadro del manual)."
+   "Cambio a los 1.000 km, a los 3.000 y luego cada 4.000 km; tamiz a los 1.000 km y en la revisión anual (manual del propietario NMAX 155 BBE 2024 Colombia, fila «Depurador del aceite del motor»)."
   ],
   "aproximado": [
    "Cómo va movida la bomba y su recorrido de aceite; fallas y síntomas: práctica de taller.",
@@ -110,7 +110,7 @@
   ],
   "lista": [
    "Catálogo de partes Yamaha NMAX 155 BBE4 (Colombia, 2024), fig. 7 «Oil pump». Copia local, solo referencia.",
-   "Manual del propietario Yamaha NM-X 2022 B6Y4 (Yamaha Motor Argentina): cuadro de mantenimiento págs. 9-4 a 9-6; aceite y tamiz págs. 9-12 y 9-13; especificaciones pág. 11-1. Copia local."
+   "Manual del propietario NMAX 155 BBE 2024 Colombia (BBE-F8199-S0): plazos. Manual Yamaha NM-X 2022 B6Y4 (otra versión): aceite y tamiz págs. 9-12 y 9-13; especificaciones pág. 11-1. Copia local."
   ]
  },
  "comun": {
@@ -431,7 +431,7 @@
    "decision": "reutiliza",
    "porque": "Se vuelve a poner si la rosca está sana, siempre con [[6|junta tórica]] nueva y apretado a 20 N·m (manual). Con la cabeza o la rosca dañadas, va nuevo.",
    "dif": "facil",
-   "cuando": "Se quita en cada cambio de aceite: a los 1.000 km y luego cada 6.000 km (manual).",
+   "cuando": "Se quita en cada cambio de aceite: a los 1.000 km, a los 3.000 y luego cada 4.000 km (manual).",
    "arrastra": [
     "Tapón barrido → fuga de aceite → el nivel baja y el motor se daña."
    ],
@@ -485,7 +485,7 @@
    "decision": "repara",
    "porque": "Se lava con disolvente y se revisa (manual). Si la malla está rota, se cambia: deja pasar la mugre a la bomba.",
    "dif": "facil",
-   "cuando": "Límpialo cada 12.000 km (plan de la NMAX en TallerYa, del cuadro del manual) y siempre que saques el tapón B; mira que la malla no esté rota.",
+   "cuando": "Límpialo a los 1.000 km, en la revisión anual (manual del propietario NMAX 155 BBE 2024 Colombia) y siempre que saques el tapón B; mira que la malla no esté rota.",
    "arrastra": [
     "Tamiz tapado → la bomba aspira poco → el motor se lubrica mal."
    ],
@@ -501,7 +501,7 @@
     ],
     [
      "ok",
-     "Limpiar con disolvente y cambiar si está dañado (manual, pág. 9-13); cada 12.000 km (plan de la NMAX en TallerYa)."
+     "Limpiar con disolvente y cambiar si está dañado (manual B6Y4, pág. 9-13); a los 1.000 km y en la revisión anual (manual del propietario NMAX 155 BBE 2024 Colombia)."
     ]
    ],
    "certezaDe": {
@@ -685,9 +685,9 @@
     ]
    ],
    "decision": "cambia",
-   "porque": "No se completa para siempre: se cambia completo a los 1.000 km y luego cada 6.000 km, con el tamiz limpio y juntas nuevas.",
+   "porque": "No se completa para siempre: se cambia completo a los 1.000 km, a los 3.000 y luego cada 4.000 km, con el tamiz limpio y juntas nuevas.",
    "dif": "facil",
-   "cuando": "Revisa el nivel antes de rodar; cámbialo a los 1.000 km y luego cada 6.000 km (manual).",
+   "cuando": "Revisa el nivel antes de rodar; cámbialo a los 1.000 km, a los 3.000 y luego cada 4.000 km (manual).",
    "arrastra": [
     "Aceite viejo → tamiz tapado → bomba y motor gastados."
    ],
@@ -703,7 +703,7 @@
     ],
     [
      "ok",
-     "Cambio a los 1.000 km y cada 6.000 km (manual)."
+     "Cambio a los 1.000 km, a los 3.000 y luego cada 4.000 km (manual)."
     ]
    ],
    "certezaDe": {
@@ -769,10 +769,10 @@
  "cuando": [
   {
    "que": "Cambiar aceite del motor",
-   "cuando": "<b>A los 1.000 km y luego cada 6.000 km</b>. Lo avisa el indicador del tablero.",
-   "fuente": "Plan de la NMAX en TallerYa = manual del propietario Yamaha NM-X 2022 (B6Y-F8199-S0), cuadro de mantenimiento y «Aceite del motor y tamiz de aceite» (pág. 9-12). <span class=\"esq-s-ok\">Seguro</span>",
+   "cuando": "<b>A los 1.000 km, a los 3.000 y luego cada 4.000 km</b>. Lo avisa el indicador del tablero.",
+   "fuente": "Manual del propietario NMAX 155 BBE 2024 Colombia, aviso de cambio de aceite y pp. 10-3 a 10-7. <span class=\"esq-s-ok\">Seguro</span>",
    "tarea": "aceite",
-   "plazo": "A los 1.000 km y luego cada 6.000 km",
+   "plazo": "A los 1.000 km, 3.000 y cada 4.000 km",
    "detalle": "Lo avisa el indicador del tablero."
   },
   {
@@ -784,9 +784,9 @@
   },
   {
    "que": "Limpiar tamiz de aceite",
-   "cuando": "<b>Cada 12.000 km</b>.",
+   "cuando": "<b>A los 1.000 km y en la revisión anual</b>.",
    "fuente": "Plan de la NMAX en TallerYa (notas de la tarea de aceite), según el cuadro del manual (pág. 9-6). <span class=\"esq-s-ok\">Seguro</span>",
-   "plazo": "Cada 12.000 km",
+   "plazo": "A los 1.000 km y cada año",
    "detalle": ""
   },
   {

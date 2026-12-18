@@ -962,7 +962,7 @@
     "Fuga de líquido en el cáliper.",
     "La manigueta se va al fondo (entró aire)."
    ],
-   "cuando": "Cámbialos cada 2 años, junto con el [[liquido|líquido]] (manual de Yamaha, pp. 9-7 y 9-25: «Juntas de freno: cada 2 años»), o antes si hay fuga o el freno queda pegado.",
+   "cuando": "Cámbialos cada 2 años, junto con el [[liquido|líquido]] (manual del propietario NMAX 155 BBE 2024 Colombia, p. 10-8), o antes si hay fuga o el freno queda pegado.",
    "decision": "cambia",
    "dif": "taller",
    "conecta": [
@@ -1165,7 +1165,7 @@
     "Frena menos y tienes que apretar más.",
     "El nivel del depósito baja poco a poco."
    ],
-   "cuando": "Revísalas en cada servicio: a los 1.000 km y luego cada 6.000 km (manual de Yamaha). Cámbialas cuando la ranura indicadora casi desaparezca.",
+   "cuando": "Revísalas a los 1.000 km y luego cada 4.000 km o cada año (manual del propietario NMAX 155 BBE 2024 Colombia). Cámbialas cuando la ranura indicadora casi desaparezca.",
    "decision": "cambia",
    "dif": "taller",
    "conecta": [
@@ -1182,7 +1182,7 @@
     ],
     [
      "ok",
-     "6.000 km: plan general de TallerYa."
+     "Revisión cada 4.000 km o cada año: manual del propietario NMAX 155 BBE 2024 Colombia, filas 6 y 7 (pp. 10-4 y 10-5)."
     ]
    ],
    "porque": "Se cambia el juego completo, siempre, cuando la ranura casi desaparece.",
@@ -1526,7 +1526,7 @@
    "certeza": [
     [
      "ok",
-     "Cambio cada 4 años (manual, p. 9-4)."
+     "Cambio cada 4 años (manual del propietario NMAX 155 BBE 2024 Colombia, fila 8, p. 10-5)."
     ],
     [
      "ok",
@@ -1753,15 +1753,15 @@
  "cuando": [
   {
    "que": "Revisar pastillas",
-   "cuando": "<b>A los 1.000 km y luego cada 6.000 km</b>. Cámbialas cuando la ranura casi desaparezca.",
-   "fuente": "Manual de Yamaha: revisarlas a los 1.000 km y luego cada 6.000 km. El plan general de TallerYa (tarea «Pastillas de freno traseras») dice 8.000 km; aquí manda el manual. <span class=\"esq-s-ok\">Seguro</span>",
-   "plazo": "A los 1.000 km y luego cada 6.000 km",
+   "cuando": "<b>A los 1.000 km y luego cada 4.000 km</b>. Cámbialas cuando la ranura casi desaparezca.",
+   "fuente": "Manual del propietario NMAX 155 BBE 2024 Colombia, fila 7 «Freno trasero» (p. 10-5): revisión a los 1.000 km y luego cada 4.000 km o cada año; las pastas se cambian al llegar al límite. <span class=\"esq-s-ok\">Seguro</span>",
+   "plazo": "A los 1.000 km y luego cada 4.000 km",
    "detalle": "Cámbialas cuando la ranura casi desaparezca."
   },
   {
    "que": "Cambiar líquido de frenos DOT 4",
    "cuando": "<b>Cada 2 años</b>. Aunque ruedes poco.",
-   "fuente": "Plan de la NMAX en TallerYa = manual del propietario (cuadro de mantenimiento, p. 9-4). <span class=\"esq-s-ok\">Seguro</span>",
+   "fuente": "Manual del propietario NMAX 155 BBE 2024 Colombia, fila 9 «Líquido de frenos» (p. 10-5). <span class=\"esq-s-ok\">Seguro</span>",
    "tarea": "liquido-frenos",
    "plazo": "Cada 2 años",
    "detalle": "Aunque ruedes poco."
@@ -1769,7 +1769,7 @@
   {
    "que": "Cambiar mangueras del freno",
    "cuando": "<b>Cada 4 años</b>. Busca grietas en cada servicio.",
-   "fuente": "Manual del propietario, p. 9-4. En TallerYa solo aparece como nota del líquido. <span class=\"esq-s-ok\">Seguro</span>",
+   "fuente": "Manual del propietario NMAX 155 BBE 2024 Colombia, fila 8 «Mangueras de los frenos» (p. 10-5). En TallerYa solo aparece como nota del líquido. <span class=\"esq-s-ok\">Seguro</span>",
    "plazo": "Cada 4 años",
    "detalle": "Busca grietas en cada servicio."
   },
@@ -1790,7 +1790,7 @@
   {
    "que": "Cambiar sellos del cáliper y de la bomba",
    "cuando": "<b>Cada 2 años</b>. Con el líquido, o antes si hay fuga o el freno queda pegado.",
-   "fuente": "Manual del propietario: p. 9-7 («cada dos años cambie los componentes internos de las bombas de freno y de las pinzas») y p. 9-25 («Juntas de freno: cada 2 años»). La ficha de TallerYa no da intervalo (anotado para el equipo). <span class=\"esq-s-ok\">Seguro</span>",
+   "fuente": "Manual del propietario NMAX 155 BBE 2024 Colombia, p. 10-8: cambiar cada dos años los componentes internos de las bombas y las mordazas de freno. <span class=\"esq-s-ok\">Seguro</span>",
    "tarea": "liquido-frenos",
    "plazo": "Cada 2 años",
    "detalle": "Con el líquido, o antes si hay fuga o el freno queda pegado."
@@ -1891,7 +1891,7 @@
    "Números, nombres y cantidad de piezas: catálogo de partes de la NMAX BBE4, figura 24 «Rear brake caliper».",
    "Caliper flotante de <b>un pistón</b>, con soporte y dos guardapolvos de pasador (catálogo).",
    "<b>Tres tornillos</b> del disco (catálogo, fig. 24, ref. 2) y <b>dos mangueras</b>: bomba trasera → ABS y ABS → cáliper (fig. 26, ref. 34 y 38).",
-   "Empaques de la bomba y del caliper cada 2 años, junto con el líquido (manual, pp. 9-7 y 9-25).",
+   "Empaques de la bomba y del caliper cada 2 años, junto con el líquido (manual del propietario NMAX 155 BBE 2024 Colombia, p. 10-8).",
    "Líquido DOT 4 cada 2 años, mangueras cada 4 años, pastillas con ranura indicadora, revisión de frenos en cada servicio (manual del propietario).",
    "El líquido DOT 4 absorbe agua y su punto de ebullición baja (mínimos de la norma: 230 °C seco, 155 °C húmedo).",
    "La manigueta izquierda acciona el freno trasero en las scooter (ficha de TallerYa de la bomba trasera)."
@@ -1905,7 +1905,7 @@
   ],
   "lista": [
    "Catálogo de partes Yamaha NMAX 155 BBE4 (Colombia, 2024), fig. 24 «Rear brake caliper». Copia local, solo referencia (catálogo público en <a href=\"https://motoblu.co/catalogo/catalogo-partes-despiece-yamaha-n-max/\">motoblu.co</a>).",
-   "Manual del propietario Yamaha NM-X 2022 B6Y4 (Yamaha Motor Argentina): cuadro de mantenimiento p. 9-4; pastillas y líquido pp. 9-23 a 9-25; especificaciones. Copia local.",
+   "Manual del propietario NMAX 155 BBE 2024 Colombia: tablas pp. 10-4, 10-5 y 10-8 (plazos). Manual Yamaha NM-X 2022 B6Y4 (otra versión): pastillas y líquido pp. 9-23 a 9-25; especificaciones. Copia local.",
    "Ficha NMAX 155 2025: <a href=\"https://www.1000ps.com/en-us/model/8865/yamaha-nmax-155/2025\">1000ps.com</a>",
    "Líquido DOT 4, puntos de ebullición (FMVSS 116): <a href=\"https://azupim01.motul.com/media/motulData/DO/base/27300_en.pdf\">ficha Motul</a> · por qué envejece: <a href=\"https://blog.febi.com/en/brake-fluid-safety-in-liquid-form/\">febi</a>",
    "Grosor mínimo del disco y cómo medirlo: <a href=\"https://www.bremboparts.com/europe/en/support/maintenance/minimum-brake-disc-thickness-212337\">Brembo</a> · <a href=\"https://www.hella.com/techworld/es/ti/pdf/Comprobar-el-grosor-minimo-del-disco-de-freno/Comprobar-el-grosor-minimo-del-disco-de-freno.pdf\">Hella</a>",

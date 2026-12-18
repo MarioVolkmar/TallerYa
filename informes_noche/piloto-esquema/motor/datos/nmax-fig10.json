@@ -140,7 +140,7 @@
   "seguro": [
    "Números, nombres y cantidades: catálogo de piezas Yamaha NMAX 155 (BBE4), fig. 10 «Crankcase».",
    "Perno de drenaje A con junta nueva a 20 N·m; varilla: nivel entre la punta y la marca de máximo; aceite 10W-40, 0,90 L (manual del propietario, págs. 9-12, 9-13 y 11-1).",
-   "Transmisión final: tapón de llenado con junta tórica, perno de drenaje con junta nueva aceitada a 20 N·m, 0,10 L de 10W-40 SG, cambio a los 1.000 km y cada 12.000 km o 1 año (manual, págs. 9-14, 9-15 y 11-1)."
+   "Transmisión final: 0,10 L de SAE 10W-30 SE o superior (o 85W GL-3), cambio a los 1.000 km y cada 12.000 km (manual del propietario NMAX 155 BBE 2024 Colombia, pp. 10-7 y 12-1). Tapón de llenado con junta tórica y perno de drenaje con junta nueva aceitada a 20 N·m: manual B6Y4, págs. 9-14 y 9-15."
   ],
   "aproximado": [
    "Dibujo simplificado: las dos mitades del cárter como una sola silueta; ubicación de la tapa de la transmisión final (18), de la del respiradero (24) y de los tapones según el plano.",
@@ -148,7 +148,7 @@
   ],
   "lista": [
    "Catálogo de partes Yamaha NMAX 155 BBE4 (Colombia, 2024), fig. 10 «Crankcase». Copia local, solo referencia.",
-   "Manual del propietario Yamaha NM-X 2022 B6Y4 (Yamaha Motor Argentina): aceite del motor págs. 9-12 y 9-13; transmisión final págs. 9-14 y 9-15; especificaciones pág. 11-1. Copia local."
+   "Manual del propietario NMAX 155 BBE 2024 Colombia (BBE-F8199-S0): plazos y aceite de la transmisión. Manual Yamaha NM-X 2022 B6Y4 (otra versión): aceite del motor págs. 9-12 y 9-13; transmisión final págs. 9-14 y 9-15; especificaciones pág. 11-1. Copia local."
   ]
  },
  "comun": {
@@ -1015,7 +1015,7 @@
    }
   },
   {
-   "t": "<b>Perno de drenaje de la transmisión final.</b> Sale con su junta. <b>Al armar:</b> junta nueva aceitada, 20 N·m y 0,10 L de aceite 10W-40; que no caiga aceite en la llanta ni en el freno.",
+   "t": "<b>Perno de drenaje de la transmisión final.</b> Sale con su junta. <b>Al armar:</b> junta nueva aceitada, 20 N·m y 0,10 L de aceite 10W-30 SE o 85W GL-3; que no caiga aceite en la llanta ni en el freno.",
    "m": {
     "12": [
      39,
@@ -1564,7 +1564,7 @@
    "decision": "reutiliza",
    "porque": "Se vuelve a poner con [[11|junta]] nueva y apretado a 20 N·m (manual).",
    "dif": "facil",
-   "cuando": "Se quita en cada cambio de aceite: a los 1.000 km y luego cada 6.000 km (manual).",
+   "cuando": "Se quita en cada cambio de aceite: a los 1.000 km, a los 3.000 y luego cada 4.000 km (manual).",
    "arrastra": [
     "Perno barrido → fuga → nivel bajo."
    ],
@@ -1661,7 +1661,7 @@
    "decision": "reutiliza",
    "porque": "Se vuelve a poner con [[13|junta]] nueva aceitada y apretado a 20 N·m (manual).",
    "dif": "facil",
-   "cuando": "En cada cambio de ese aceite: a los 1.000 km y luego cada 12.000 km o cada año.",
+   "cuando": "En cada cambio de ese aceite: a los 1.000 km y luego cada 12.000 km.",
    "arrastra": [
     "Gotea → el aceite cae cerca de la llanta y del freno trasero."
    ],
@@ -1910,7 +1910,7 @@
    "cat": "PLUG, OIL · 1 pieza",
    "que": "El tapón de arriba de la caja de la transmisión final, atrás en el [[1|cárter]].",
    "corto": "Por aquí se echa el aceite de los engranajes de la rueda trasera. Es el tapón de arriba de la caja de la transmisión final, atrás en el motor.",
-   "sirve": "Por aquí entra el aceite de los engranajes de la rueda trasera: 0,10 L de 10W-40.",
+   "sirve": "Por aquí entra el aceite de los engranajes de la rueda trasera: 0,10 L de 10W-30 SE o 85W GL-3.",
    "sintomas": [
     "Aceite alrededor del tapón."
    ],
@@ -1923,7 +1923,7 @@
    "decision": "reutiliza",
    "porque": "Se vuelve a poner con su junta tórica (manual).",
    "dif": "facil",
-   "cuando": "Se quita en cada cambio de ese aceite: a los 1.000 km y luego cada 12.000 km o cada año (manual).",
+   "cuando": "Se quita en cada cambio de ese aceite: a los 1.000 km y luego cada 12.000 km (manual).",
    "arrastra": [
     "Tapón mal cerrado → se sale el aceite → los engranajes se gastan."
    ],
@@ -1939,7 +1939,7 @@
     ],
     [
      "ok",
-     "Aceite 10W-40 SG, 0,10 L (manual, págs. 9-14 y 11-1)."
+     "Aceite SAE 10W-30 SE o superior (o 85W GL-3), 0,10 L (manual del propietario NMAX 155 BBE 2024 Colombia, p. 12-1)."
     ],
     [
      "ap",
@@ -2691,10 +2691,10 @@
  "cuando": [
   {
    "que": "Cambiar aceite del motor",
-   "cuando": "<b>A los 1.000 km y luego cada 6.000 km</b>.",
-   "fuente": "Plan de la NMAX en TallerYa = manual del propietario Yamaha NM-X 2022 (B6Y-F8199-S0), cuadro de mantenimiento y pág. 9-12. <span class=\"esq-s-ok\">Seguro</span>",
+   "cuando": "<b>A los 1.000 km, a los 3.000 y luego cada 4.000 km</b>.",
+   "fuente": "Manual del propietario NMAX 155 BBE 2024 Colombia, aviso de cambio de aceite y pp. 10-3 a 10-7. <span class=\"esq-s-ok\">Seguro</span>",
    "tarea": "aceite",
-   "plazo": "A los 1.000 km y luego cada 6.000 km",
+   "plazo": "A los 1.000 km, 3.000 y cada 4.000 km",
    "detalle": ""
   },
   {
@@ -2706,10 +2706,10 @@
   },
   {
    "que": "Cambiar aceite de la transmisión final",
-   "cuando": "<b>A los 1.000 km y luego cada 12.000 km o 1 año</b>.",
-   "fuente": "Plan de la NMAX en TallerYa = manual del propietario Yamaha NM-X 2022 (B6Y-F8199-S0), cuadro de mantenimiento y págs. 9-14 y 9-15. <span class=\"esq-s-ok\">Seguro</span>",
+   "cuando": "<b>A los 1.000 km y luego cada 12.000 km</b>.",
+   "fuente": "Manual del propietario NMAX 155 BBE 2024 Colombia, p. 10-7. <span class=\"esq-s-ok\">Seguro</span>",
    "tarea": "aceite-caja",
-   "plazo": "A los 1.000 km y luego cada 12.000 km o 1 año",
+   "plazo": "A los 1.000 km y luego cada 12.000 km",
    "detalle": ""
   },
   {

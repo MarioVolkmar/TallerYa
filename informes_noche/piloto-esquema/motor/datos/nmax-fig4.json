@@ -64,8 +64,8 @@
  "fuentes": {
   "seguro": [
    "Números, nombres, cantidades y códigos: catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 4 «Camshaft & chain».",
-   "Holgura de válvulas en frío cada 6.000 km y aceite 10W-40 (0,90 L) cada 6.000 km: manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), cuadro de mantenimiento y especificaciones.",
-   "Aviso de aceite (OIL): a los 1.000 km, a los 5.000 km siguientes y luego cada 6.000 km (manual del propietario B6Y4, pág. 6-7)."
+   "Holgura de válvulas en frío cada 8.000 km y aceite 10W-40 (0,90 L) cada 4.000 km: manual del propietario NMAX 155 BBE 2024 Colombia.",
+   "Aviso de aceite (OIL): a los 1.000 km, a los 3.000 y luego cada 4.000 km (manual del propietario NMAX 155 BBE 2024 Colombia)."
   ],
   "aproximado": [
    "Dibujo simplificado de lado, con el cilindro acostado como en el plano y el árbol de levas hacia atrás desde el piñón para que se vean sus levas.",
@@ -75,7 +75,7 @@
   ],
   "lista": [
    "Catálogo de partes Yamaha NMAX 155 (BBE4, Colombia), fig. 4.",
-   "Manual del propietario Yamaha NMAX 155 (B6Y4, 2022)."
+   "Manual del propietario Yamaha NMAX 155 BBE 2024 Colombia (plazos) y B6Y4, 2022 (procedimientos)."
   ]
  },
  "comun": {
@@ -536,7 +536,7 @@
    "decision": "cambia",
    "porque": "Una leva gastada o picada no se rellena: el árbol va nuevo y se revisan los balancines (fig. 3) que trabajan contra él. Al armar: aceite de motor en levas y apoyos.",
    "dif": "taller",
-   "cuando": "Holgura de válvulas: a los 1.000 km y luego cada 6.000 km o 6 meses, en frío y en el taller. Aceite a los 1.000 km, a los 5.000 km siguientes y luego cada 6.000 km.",
+   "cuando": "Holgura de válvulas: cada 8.000 km, en frío y en el taller. Aceite a los 1.000 km, a los 3.000 y luego cada 4.000 km.",
    "arrastra": [
     "Leva gastada → la válvula abre menos → el motor respira mal y pierde fuerza."
    ],
@@ -557,7 +557,7 @@
     ],
     [
      "ok",
-     "Holgura de válvulas cada 6.000 km y aceite cada 6.000 km: manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), cuadro de mantenimiento."
+     "Holgura de válvulas cada 8.000 km y aceite cada 4.000 km: manual del propietario NMAX 155 BBE 2024 Colombia."
     ]
    ],
    "certezaDe": {
@@ -908,7 +908,7 @@
    "decision": "cambia",
    "porque": "Estirada va nueva, junto con las guías y el tensor si están gastados. Si salta un diente, las válvulas pueden tocar el pistón: no la uses con ruido fuerte.",
    "dif": "taller",
-   "cuando": "Aceite a los 1.000 km, a los 5.000 km siguientes y luego cada 6.000 km (aviso OIL, pág. 6-7; 10W-40 y 0,90 L, pág. 11-1; manual del propietario B6Y4, otra versión). Revísala si suena.",
+   "cuando": "Aceite a los 1.000 km, a los 3.000 y luego cada 4.000 km (aviso OIL; 10W-40 y 0,90 L; manual del propietario NMAX 155 BBE 2024 Colombia). Revísala si suena.",
    "arrastra": [
     "Cadena estirada → el tensor llega al final → la cadena golpea las guías y puede saltar un diente."
    ],
@@ -925,7 +925,7 @@
     ],
     [
      "ok",
-     "Aceite SAE 10W-40, 0,90 L en el cambio, cada 6.000 km: manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4)."
+     "Aceite SAE 10W-40, 0,90 L en el cambio, cada 4.000 km: manual del propietario NMAX 155 BBE 2024 Colombia."
     ]
    ],
    "certezaDe": {
@@ -1236,19 +1236,19 @@
  "cuando": [
   {
    "que": "Revisar holgura de válvulas",
-   "cuando": "<b>A los 1.000 km y luego cada 6.000 km o 6 meses</b>. Revisar y ajustar en frío, en el taller.",
-   "fuente": "Plan de la NMAX en TallerYa = manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), cuadro de mantenimiento (págs. 9-2 a 9-6, fila «Holgura de las válvulas») <span class=\"esq-s-ok\">Seguro</span>",
+   "cuando": "<b>Cada 8.000 km</b>. Revisar y ajustar en frío, en el taller.",
+   "fuente": "Manual del propietario NMAX 155 BBE 2024 Colombia, p. 10-3, fila «Válvulas». <span class=\"esq-s-ok\">Seguro</span>",
    "tarea": "valvulas",
-   "plazo": "A los 1.000 km y luego cada 6.000 km o 6 meses",
+   "plazo": "Cada 8.000 km",
    "detalle": "Revisar y ajustar en frío, en el taller."
   },
   {
    "que": "Cambiar aceite del motor",
-   "cuando": "<b>Primero a los 1.000 km</b>. Otra vez 5.000 km después y luego cada 6.000 km. SAE 10W-40, API SG o más, JASO MA o MB; 0,90 L. Avisa OIL.",
-   "fuente": "Plan de la NMAX en TallerYa = manual del propietario NMAX 155 (B6Y4, 2022: otra versión de la BBE4), secciones «Aceite del motor» y «Especificaciones» <span class=\"esq-s-ok\">Seguro</span>",
+   "cuando": "<b>Primero a los 1.000 km</b>. Luego a los 3.000 y desde ahí cada 4.000 km. SAE 10W-40, API SG o más, JASO MA o MB; 0,90 L. Avisa OIL.",
+   "fuente": "Manual del propietario NMAX 155 BBE 2024 Colombia, aviso de cambio de aceite y especificaciones. <span class=\"esq-s-ok\">Seguro</span>",
    "tarea": "aceite",
    "plazo": "Primero a los 1.000 km",
-   "detalle": "Otra vez 5.000 km después y luego cada 6.000 km. SAE 10W-40, API SG o más, JASO MA o MB; 0,90 L. Avisa OIL."
+   "detalle": "Luego a los 3.000 km y desde ahí cada 4.000 km. SAE 10W-40, API SG o más, JASO MA o MB; 0,90 L. Avisa OIL."
   },
   {
    "que": "Revisar cadena, guías y tensor",
